@@ -1,0 +1,49 @@
+﻿name: Sync Hadith Library
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hadith-library-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout repository
+        id: checkout
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Download missing hadith pages
+        env:
+          MAX_PAGES_PER_RUN: 1
+          REQUEST_DELAY_MS: 5000
+        run: node scripts/sync-hadith.mjs
+
+      - name: Save downloaded pages to GitHub
+        if: always() && steps.checkout.outcome == 'success'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/hadith
+          if git diff --cached --quiet; then
+            echo "No new hadith pages to save."
+          else
+            git commit -m "Sync hadith library pages"
+            git push origin main
+          fi
+
+

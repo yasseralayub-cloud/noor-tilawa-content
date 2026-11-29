@@ -1,0 +1,99 @@
+﻿{
+    "version":  1,
+    "perPage":  50,
+    "totalBooks":  18,
+    "totalHadiths":  48731,
+    "totalPages":  983,
+    "books":  [
+                  {
+                      "slug":  "bukhari",
+                      "hadithCount":  7278,
+                      "totalPages":  146
+                  },
+                  {
+                      "slug":  "muslim",
+                      "hadithCount":  7459,
+                      "totalPages":  150
+                  },
+                  {
+                      "slug":  "abudawud",
+                      "hadithCount":  5276,
+                      "totalPages":  106
+                  },
+                  {
+                      "slug":  "tirmidhi",
+                      "hadithCount":  4053,
+                      "totalPages":  82
+                  },
+                  {
+                      "slug":  "nasai",
+                      "hadithCount":  5768,
+                      "totalPages":  116
+                  },
+                  {
+                      "slug":  "ibnmajah",
+                      "hadithCount":  4345,
+                      "totalPages":  87
+                  },
+                  {
+                      "slug":  "malik",
+                      "hadithCount":  1985,
+                      "totalPages":  40
+                  },
+                  {
+                      "slug":  "ahmad",
+                      "hadithCount":  1374,
+                      "totalPages":  28
+                  },
+                  {
+                      "slug":  "riyadussalihin",
+                      "hadithCount":  1896,
+                      "totalPages":  38
+                  },
+                  {
+                      "slug":  "adab",
+                      "hadithCount":  1326,
+                      "totalPages":  27
+                  },
+                  {
+                      "slug":  "bulugh",
+                      "hadithCount":  1767,
+                      "totalPages":  36
+                  },
+                  {
+                      "slug":  "mishkat",
+                      "hadithCount":  5319,
+                      "totalPages":  107
+                  },
+                  {
+                      "slug":  "shamail",
+                      "hadithCount":  402,
+                      "totalPages":  9
+                  },
+                  {
+                      "slug":  "hisn",
+                      "hadithCount":  268,
+                      "totalPages":  6
+                  },
+                  {
+                      "slug":  "nawawi40",
+                      "hadithCount":  42,
+                      "totalPages":  1
+                  },
+                  {
+                      "slug":  "qudsi40",
+                      "hadithCount":  40,
+                      "totalPages":  1
+                  },
+                  {
+                      "slug":  "shahwaliullah40",
+                      "hadithCount":  40,
+                      "totalPages":  1
+                  },
+                  {
+                      "slug":  "virtues",
+                      "hadithCount":  93,
+                      "totalPages":  2
+                  }
+              ]
+}
