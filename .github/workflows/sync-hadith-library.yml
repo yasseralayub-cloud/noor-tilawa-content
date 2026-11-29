@@ -29,7 +29,7 @@ jobs:
 
       - name: Download missing hadith pages
         env:
-          MAX_PAGES_PER_RUN: 1
+          MAX_PAGES_PER_RUN: 5
           REQUEST_DELAY_MS: 5000
         run: node scripts/sync-hadith.mjs
 
@@ -45,5 +45,6 @@ jobs:
             git commit -m "Sync hadith library pages"
             git push origin main
           fi
+
 
 
