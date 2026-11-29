@@ -1,3 +1,4 @@
 ﻿name = "noor-hadith-api"
 main = "worker.js"
 compatibility_date = "2026-11-28"
+account_id = "5e98c8fc45aa8e2430af9ba0f3128aa0"
