@@ -1,0 +1,1265 @@
+{
+  "book": {
+    "slug": "bukhari",
+    "name": "Sahih al-Bukhari",
+    "arabicName": "صحيح البخاري",
+    "languagePair": "arabic_english",
+    "hadithCount": 7278
+  },
+  "page": 5,
+  "perPage": 50,
+  "total": 7278,
+  "totalPages": 146,
+  "hadiths": [
+    {
+      "id": 201,
+      "hadithNumber": "201",
+      "chapterId": "4",
+      "bookSlug": "bukhari",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو نُعَيْمٍ ، قَالَ حَدَّثَنَا مِسْعَرٌ ، قَالَ حَدَّثَنِي ابْنُ جَبْرٍ ، قَالَ سَمِعْتُ أَنَسًا ، يَقُولُ كَانَ النَّبِيُّ صلى الله عليه وسلم يَغْسِلُ ـ أَوْ كَانَ يَغْتَسِلُ ـ بِالصَّاعِ إِلَى خَمْسَةِ أَمْدَادٍ، وَيَتَوَضَّأُ بِالْمُدِّ‏.‏",
+        "heading": "باب الْوُضُوءِ بِالْمُدِّ"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) used to take a bath with one Sa` up to five Mudds (1 Sa` = [??] Mudds) of water and used to perform ablution with one Mudd of water.",
+        "heading": "Chapter: To perform ablution with one Mudd of water. (Mudd is practically 2/3 of the kilogram)",
+        "narrator": "Narrated Anas:"
+      },
+      "chapter": {
+        "number": "4",
+        "arabic": "كتاب الوضوء",
+        "english": "Ablutions (Wudu')"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sahih al-Bukhari 201",
+      "inBookRef": "Book 4, Hadith 67",
+      "gradeArabic": ""
+    },
+    {
+      "id": 202,
+      "hadithNumber": "202",
+      "chapterId": "4",
+      "bookSlug": "bukhari",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَصْبَغُ بْنُ الْفَرَجِ الْمِصْرِيُّ ، عَنِ ابْنِ وَهْبٍ ، قَالَ حَدَّثَنِي عَمْرٌو ، حَدَّثَنِي أَبُو النَّضْرِ ، عَنْ أَبِي سَلَمَةَ بْنِ عَبْدِ الرَّحْمَنِ ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ ، عَنْ سَعْدِ بْنِ أَبِي وَقَّاصٍ ، عَنِ النَّبِيِّ صلى الله عليه وسلم أَنَّهُ مَسَحَ عَلَى الْخُفَّيْنِ‏.‏ وَأَنَّ عَبْدَ اللَّهِ بْنَ عُمَرَ سَأَلَ عُمَرَ عَنْ ذَلِكَ فَقَالَ نَعَمْ إِذَا حَدَّثَكَ شَيْئًا سَعْدٌ عَنِ النَّبِيِّ صلى الله عليه وسلم فَلاَ تَسْأَلْ عَنْهُ غَيْرَهُ‏.‏ وَقَالَ مُوسَى بْنُ عُقْبَةَ أَخْبَرَنِي أَبُو النَّضْرِ أَنَّ أَبَا سَلَمَةَ أَخْبَرَهُ أَنَّ سَعْدًا حَدَّثَهُ فَقَالَ عُمَرُ لِعَبْدِ اللَّهِ‏.‏ نَحْوَهُ ‏.‏",
+        "heading": "باب الْمَسْحِ عَلَى الْخُفَّيْنِ"
+      },
+      "english": {
+        "hadith": "Sa`d bin Abi Waqqas said, \"The Prophet (ﷺ) passed wet hands over his Khuffs (socks made from thick fabric or leather).\" `Abdullah bin `Umar asked `Umar about it. `Umar replied in the affirmative and added, \"Whenever Sa`d narrates a Hadith from the Prophet, there is no need to ask anyone else about it.\"",
+        "heading": "Chapter: To pass wet hands over Khuffain [two leather socks covering the ankles]",
+        "narrator": "Narrated `Abdullah bin `Umar:"
+      },
+      "chapter": {
+        "number": "4",
+        "arabic": "كتاب الوضوء",
+        "english": "Ablutions (Wudu')"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sahih al-Bukhari 202",
+      "inBookRef": "Book 4, Hadith 68",
+      "gradeArabic": ""
+    },
+    {
+      "id": 203,
+      "hadithNumber": "203",
+      "chapterId": "4",
+      "bookSlug": "bukhari",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَمْرُو بْنُ خَالِدٍ الْحَرَّانِيُّ ، قَالَ حَدَّثَنَا اللَّيْثُ ، عَنْ يَحْيَى بْنِ سَعِيدٍ ، عَنْ سَعْدِ بْنِ إِبْرَاهِيمَ ، عَنْ نَافِعِ بْنِ جُبَيْرٍ ، عَنْ عُرْوَةَ بْنِ الْمُغِيرَةِ ، عَنْ أَبِيهِ الْمُغِيرَةِ بْنِ شُعْبَةَ ، عَنْ رَسُولِ اللَّهِ صلى الله عليه وسلم أَنَّهُ خَرَجَ لِحَاجَتِهِ فَاتَّبَعَهُ الْمُغِيرَةُ بِإِدَاوَةٍ فِيهَا مَاءٌ، فَصَبَّ عَلَيْهِ حِينَ فَرَغَ مِنْ حَاجَتِهِ ، فَتَوَضَّأَ وَمَسَحَ عَلَى الْخُفَّيْنِ‏.‏",
+        "heading": "باب الْمَسْحِ عَلَى الْخُفَّيْنِ"
+      },
+      "english": {
+        "hadith": "Once Allah's Messenger (ﷺ) went out to answer the call of nature and I followed him with a tumbler containing water, and when he finished, I poured water and he performed ablution and passed wet hands over his Khuffs (socks made from thick fabric or leather).",
+        "heading": "Chapter: To pass wet hands over Khuffain [two leather socks covering the ankles]",
+        "narrator": "Narrated Al-Mughira bin Shu`ba:"
+      },
+      "chapter": {
+        "number": "4",
+        "arabic": "كتاب الوضوء",
+        "english": "Ablutions (Wudu')"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sahih al-Bukhari 203",
+      "inBookRef": "Book 4, Hadith 69",
+      "gradeArabic": ""
+    },
+    {
+      "id": 204,
+      "hadithNumber": "204",
+      "chapterId": "4",
+      "bookSlug": "bukhari",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو نُعَيْمٍ ، قَالَ حَدَّثَنَا شَيْبَانُ ، عَنْ يَحْيَى ، عَنْ أَبِي سَلَمَةَ ، عَنْ جَعْفَرِ بْنِ عَمْرِو بْنِ أُمَيَّةَ الضَّمْرِيِّ ، أَنَّ أَبَاهُ ، أَخْبَرَهُ أَنَّهُ، رَأَى النَّبِيَّ صلى الله عليه وسلم يَمْسَحُ عَلَى الْخُفَّيْنِ‏.‏ وَتَابَعَهُ حَرْبُ بْنُ شَدَّادٍ وَأَبَانُ عَنْ يَحْيَى ‏.‏",
+        "heading": "باب الْمَسْحِ عَلَى الْخُفَّيْنِ"
+      },
+      "english": {
+        "hadith": "My father said, \"I saw the Prophet (ﷺ) passing wet hands over his Khuffs (socks made from thick fabric or leather).\"",
+        "heading": "Chapter: To pass wet hands over Khuffain [two leather socks covering the ankles]",
+        "narrator": "Narrated Ja`far bin `Amr bin Umaiya Ad-Damri:"
+      },
+      "chapter": {
+        "number": "4",
+        "arabic": "كتاب الوضوء",
+        "english": "Ablutions (Wudu')"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sahih al-Bukhari 204",
+      "inBookRef": "Book 4, Hadith 70",
+      "gradeArabic": ""
+    },
+    {
+      "id": 205,
+      "hadithNumber": "205",
+      "chapterId": "4",
+      "bookSlug": "bukhari",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدَانُ ، قَالَ أَخْبَرَنَا عَبْدُ اللَّهِ ، قَالَ أَخْبَرَنَا الأَوْزَاعِيُّ ، عَنْ يَحْيَى ، عَنْ أَبِي سَلَمَةَ ، عَنْ جَعْفَرِ بْنِ عَمْرٍو ، عَنْ أَبِيهِ ، قَالَ رَأَيْتُ النَّبِيَّ صلى الله عليه وسلم يَمْسَحُ عَلَى عِمَامَتِهِ وَخُفَّيْهِ‏.‏ وَتَابَعَهُ مَعْمَرٌ عَنْ يَحْيَى عَنْ أَبِي سَلَمَةَ عَنْ عَمْرٍو قَالَ رَأَيْتُ النَّبِيَّ صلى الله عليه وسلم ‏.‏",
+        "heading": "باب الْمَسْحِ عَلَى الْخُفَّيْنِ"
+      },
+      "english": {
+        "hadith": "My father said, \"I saw the Prophet (ﷺ) passing wet hands over his turban and Khuffs (socks made from thick fabric or leather).",
+        "heading": "Chapter: To pass wet hands over Khuffain [two leather socks covering the ankles]",
+        "narrator": "Narrated Ja`far bin `Amr:"
+      },
+      "chapter": {
+        "number": "4",
+        "arabic": "كتاب الوضوء",
+        "english": "Ablutions (Wudu')"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sahih al-Bukhari 205",
+      "inBookRef": "Book 4, Hadith 71",
+      "gradeArabic": ""
+    },
+    {
+      "id": 206,
+      "hadithNumber": "206",
+      "chapterId": "4",
+      "bookSlug": "bukhari",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو نُعَيْمٍ ، قَالَ حَدَّثَنَا زَكَرِيَّاءُ ، عَنْ عَامِرٍ ، عَنْ عُرْوَةَ بْنِ الْمُغِيرَةِ ، عَنْ أَبِيهِ ، قَالَ كُنْتُ مَعَ النَّبِيِّ صلى الله عليه وسلم فِي سَفَرٍ، فَأَهْوَيْتُ لأَنْزِعَ خُفَّيْهِ فَقَالَ ‏\"‏ دَعْهُمَا، فَإِنِّي أَدْخَلْتُهُمَا طَاهِرَتَيْنِ ‏\"‏‏.‏ فَمَسَحَ عَلَيْهِمَا‏.‏",
+        "heading": "باب إِذَا أَدْخَلَ رِجْلَيْهِ وَهُمَا طَاهِرَتَانِ"
+      },
+      "english": {
+        "hadith": "My father said, \"Once I was in the company of the Prophet (ﷺ) on a journey and I dashed to take off his Khuffs (socks made from thick fabric or leather). He ordered me to leave them as he had put them after performing ablution. So he passed wet hands over them.",
+        "heading": "Chapter: If one puts on (Khuff) just after performing ablution (ther is no need to wash one's feet again in ablution) (24 hours for non-travellers and three days for travelers)",
+        "narrator": "Narrated `Urwa bin Al-Mughira:"
+      },
+      "chapter": {
+        "number": "4",
+        "arabic": "كتاب الوضوء",
+        "english": "Ablutions (Wudu')"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sahih al-Bukhari 206",
+      "inBookRef": "Book 4, Hadith 72",
+      "gradeArabic": ""
+    },
+    {
+      "id": 207,
+      "hadithNumber": "207",
+      "chapterId": "4",
+      "bookSlug": "bukhari",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ ، قَالَ أَخْبَرَنَا مَالِكٌ ، عَنْ زَيْدِ بْنِ أَسْلَمَ ، عَنْ عَطَاءِ بْنِ يَسَارٍ ، عَنْ عَبْدِ اللَّهِ بْنِ عَبَّاسٍ ،‏.‏ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم أَكَلَ كَتِفَ شَاةٍ، ثُمَّ صَلَّى وَلَمْ يَتَوَضَّأْ‏.‏",
+        "heading": "باب مَنْ لَمْ يَتَوَضَّأْ مِنْ لَحْمِ الشَّاةِ وَالسَّوِيقِ"
+      },
+      "english": {
+        "hadith": "Allah's Messenger (ﷺ) ate a piece of cooked mutton from the shoulder region and prayed without repeating ablution.",
+        "heading": "Chapter: Not repeating ablution after eating mutton and As-Sawiq",
+        "narrator": "Narrated `Abdullah bin `Abbas:"
+      },
+      "chapter": {
+        "number": "4",
+        "arabic": "كتاب الوضوء",
+        "english": "Ablutions (Wudu')"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sahih al-Bukhari 207",
+      "inBookRef": "Book 4, Hadith 73",
+      "gradeArabic": ""
+    },
+    {
+      "id": 208,
+      "hadithNumber": "208",
+      "chapterId": "4",
+      "bookSlug": "bukhari",
+      "arabic": {
+        "hadith": "حَدَّثَنَا يَحْيَى بْنُ بُكَيْرٍ ، قَالَ حَدَّثَنَا اللَّيْثُ ، عَنْ عُقَيْلٍ ، عَنِ ابْنِ شِهَابٍ ، قَالَ أَخْبَرَنِي جَعْفَرُ بْنُ عَمْرِو بْنِ أُمَيَّةَ ، أَنَّ أَبَاهُ ، أَخْبَرَهُ أَنَّهُ، رَأَى رَسُولَ اللَّهِ صلى الله عليه وسلم يَحْتَزُّ مِنْ كَتِفِ شَاةٍ، فَدُعِيَ إِلَى الصَّلاَةِ فَأَلْقَى السِّكِّينَ فَصَلَّى وَلَمْ يَتَوَضَّأْ‏.‏",
+        "heading": "باب مَنْ لَمْ يَتَوَضَّأْ مِنْ لَحْمِ الشَّاةِ وَالسَّوِيقِ"
+      },
+      "english": {
+        "hadith": "My father said, \"I saw Allah's Messenger (ﷺ) taking a piece of (cooked) mutton from the shoulder region and then he was called for prayer. He put his knife down and prayed without repeating ablution.\"",
+        "heading": "Chapter: Not repeating ablution after eating mutton and As-Sawiq",
+        "narrator": "Narrated Ja`far bin `Amr bin Umaiya:"
+      },
+      "chapter": {
+        "number": "4",
+        "arabic": "كتاب الوضوء",
+        "english": "Ablutions (Wudu')"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sahih al-Bukhari 208",
+      "inBookRef": "Book 4, Hadith 74",
+      "gradeArabic": ""
+    },
+    {
+      "id": 209,
+      "hadithNumber": "209",
+      "chapterId": "4",
+      "bookSlug": "bukhari",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ ، قَالَ أَخْبَرَنَا مَالِكٌ ، عَنْ يَحْيَى بْنِ سَعِيدٍ ، عَنْ بُشَيْرِ بْنِ يَسَارٍ ، مَوْلَى بَنِي حَارِثَةَ أَنَّ سُوَيْدَ بْنَ النُّعْمَانِ ، أَخْبَرَهُ‏.‏ أَنَّهُ، خَرَجَ مَعَ رَسُولِ اللَّهِ صلى الله عليه وسلم عَامَ خَيْبَرَ، حَتَّى إِذَا كَانُوا بِالصَّهْبَاءِ ـ وَهِيَ أَدْنَى خَيْبَرَ ـ فَصَلَّى الْعَصْرَ، ثُمَّ دَعَا بِالأَزْوَادِ، فَلَمْ يُؤْتَ إِلاَّ بِالسَّوِيقِ، فَأَمَرَ بِهِ فَثُرِّيَ، فَأَكَلَ رَسُولُ اللَّهِ صلى الله عليه وسلم وَأَكَلْنَا، ثُمَّ قَامَ إِلَى الْمَغْرِبِ، فَمَضْمَضَ وَمَضْمَضْنَا، ثُمَّ صَلَّى وَلَمْ يَتَوَضَّأْ‏.‏",
+        "heading": "باب مَنْ مَضْمَضَ مِنَ السَّوِيقِ وَلَمْ يَتَوَضَّأْ"
+      },
+      "english": {
+        "hadith": "In the year of the conquest of Khaibar I went with Allah's Messenger (ﷺ) till we reached Sahba, a place near Khaibar, where Allah's Messenger (ﷺ) offered the `Asr prayer and asked for food. Nothing but saweeq was brought. He ordered it to be moistened with water. He and all of us ate it and the Prophet (ﷺ) got up for the evening prayer (Maghrib prayer), rinsed his mouth with water and we did the same, and he then prayed without repeating the ablution.",
+        "heading": "Chapter: Rinsing one's mouth (with water) after eating As-Sawiq without repaying ablution",
+        "narrator": "Narrated Suwaid bin Al-Nu`man:"
+      },
+      "chapter": {
+        "number": "4",
+        "arabic": "كتاب الوضوء",
+        "english": "Ablutions (Wudu')"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sahih al-Bukhari 209",
+      "inBookRef": "Book 4, Hadith 75",
+      "gradeArabic": ""
+    },
+    {
+      "id": 210,
+      "hadithNumber": "210",
+      "chapterId": "4",
+      "bookSlug": "bukhari",
+      "arabic": {
+        "hadith": "وَحَدَّثَنَا أَصْبَغُ ، قَالَ أَخْبَرَنَا ابْنُ وَهْبٍ ، قَالَ أَخْبَرَنِي عَمْرٌو ، عَنْ بُكَيْرٍ ، عَنْ كُرَيْبٍ ، عَنْ مَيْمُونَةَ ، أَنَّ النَّبِيَّ صلى الله عليه وسلم أَكَلَ عِنْدَهَا كَتِفًا، ثُمَّ صَلَّى وَلَمْ يَتَوَضَّأْ‏.‏",
+        "heading": "باب مَنْ مَضْمَضَ مِنَ السَّوِيقِ وَلَمْ يَتَوَضَّأْ"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) ate (a piece of) mutton from the shoulder region and then prayed without repeating the ablution.",
+        "heading": "Chapter: Rinsing one's mouth (with water) after eating As-Sawiq without repaying ablution",
+        "narrator": "Narrated Maimuna:"
+      },
+      "chapter": {
+        "number": "4",
+        "arabic": "كتاب الوضوء",
+        "english": "Ablutions (Wudu')"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sahih al-Bukhari 210",
+      "inBookRef": "Book 4, Hadith 76",
+      "gradeArabic": ""
+    },
+    {
+      "id": 211,
+      "hadithNumber": "211",
+      "chapterId": "4",
+      "bookSlug": "bukhari",
+      "arabic": {
+        "hadith": "حَدَّثَنَا يَحْيَى بْنُ بُكَيْرٍ ، وَقُتَيْبَةُ ، قَالاَ حَدَّثَنَا اللَّيْثُ ، عَنْ عُقَيْلٍ ، عَنِ ابْنِ شِهَابٍ ، عَنْ عُبَيْدِ اللَّهِ بْنِ عَبْدِ اللَّهِ بْنِ عُتْبَةَ ، عَنِ ابْنِ عَبَّاسٍ ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم شَرِبَ لَبَنًا، فَمَضْمَضَ وَقَالَ ‏\"‏ إِنَّ لَهُ دَسَمًا ‏\" ‏‏.‏ تَابَعَهُ يُونُسُ وَصَالِحُ بْنُ كَيْسَانَ عَنِ الزُّهْرِيِّ ‏.‏",
+        "heading": "باب هَلْ يُمَضْمِضُ مِنَ اللَّبَنِ"
+      },
+      "english": {
+        "hadith": "Allah's Messenger (ﷺ) drank milk, rinsed his mouth and said, \"It has fat.\"",
+        "heading": "Chapter: Whether to rinse the mouth after drinking milk",
+        "narrator": "Narrated Ibn `Abbas:"
+      },
+      "chapter": {
+        "number": "4",
+        "arabic": "كتاب الوضوء",
+        "english": "Ablutions (Wudu')"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sahih al-Bukhari 211",
+      "inBookRef": "Book 4, Hadith 77",
+      "gradeArabic": ""
+    },
+    {
+      "id": 212,
+      "hadithNumber": "212",
+      "chapterId": "4",
+      "bookSlug": "bukhari",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ ، قَالَ أَخْبَرَنَا مَالِكٌ ، عَنْ هِشَامٍ ، عَنْ أَبِيهِ ، عَنْ عَائِشَةَ ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏\"‏ إِذَا نَعَسَ أَحَدُكُمْ وَهُوَ يُصَلِّي فَلْيَرْقُدْ حَتَّى يَذْهَبَ عَنْهُ النَّوْمُ، فَإِنَّ أَحَدَكُمْ إِذَا صَلَّى وَهُوَ نَاعِسٌ لاَ يَدْرِي لَعَلَّهُ يَسْتَغْفِرُ فَيَسُبَّ نَفْسَهُ ‏\" ‏‏.‏",
+        "heading": "بَابُ الْوُضُوءِ مِنَ النَّوْمِ وَمَنْ لَمْ يَرَ مِنَ النَّعْسَةِ وَالنَّعْسَتَيْنِ أَوِ الْخَفْقَةِ وُضُوءًا"
+      },
+      "english": {
+        "hadith": "Allah's Messenger (ﷺ) said, \"If anyone of you feels drowsy while praying he should go to bed (sleep) till his slumber is over because in praying while drowsy one does not know whether one is asking for forgiveness or for a bad thing for oneself.\"",
+        "heading": "Chapter: Ablution after sleep. And whoever considers it unnecessary to repeat ablution after dozing once or twice or after nodding once in slumber",
+        "narrator": "Narrated `Aisha:"
+      },
+      "chapter": {
+        "number": "4",
+        "arabic": "كتاب الوضوء",
+        "english": "Ablutions (Wudu')"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sahih al-Bukhari 212",
+      "inBookRef": "Book 4, Hadith 78",
+      "gradeArabic": ""
+    },
+    {
+      "id": 213,
+      "hadithNumber": "213",
+      "chapterId": "4",
+      "bookSlug": "bukhari",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو مَعْمَرٍ ، قَالَ حَدَّثَنَا عَبْدُ الْوَارِثِ ، حَدَّثَنَا أَيُّوبُ ، عَنْ أَبِي قِلاَبَةَ ، عَنْ أَنَسٍ ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏\"‏ إِذَا نَعَسَ أَحَدُكُمْ فِي الصَّلاَةِ فَلْيَنَمْ حَتَّى يَعْلَمَ مَا يَقْرَأُ ‏\" ‏‏.‏",
+        "heading": "بَابُ الْوُضُوءِ مِنَ النَّوْمِ وَمَنْ لَمْ يَرَ مِنَ النَّعْسَةِ وَالنَّعْسَتَيْنِ أَوِ الْخَفْقَةِ وُضُوءًا"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"If anyone of you feels drowsy while praying, he should sleep till he understands what he is saying (reciting).",
+        "heading": "Chapter: Ablution after sleep. And whoever considers it unnecessary to repeat ablution after dozing once or twice or after nodding once in slumber",
+        "narrator": "Narrated Anas:"
+      },
+      "chapter": {
+        "number": "4",
+        "arabic": "كتاب الوضوء",
+        "english": "Ablutions (Wudu')"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sahih al-Bukhari 213",
+      "inBookRef": "Book 4, Hadith 79",
+      "gradeArabic": ""
+    },
+    {
+      "id": 214,
+      "hadithNumber": "214",
+      "chapterId": "4",
+      "bookSlug": "bukhari",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ يُوسُفَ ، قَالَ حَدَّثَنَا سُفْيَانُ ، عَنْ عَمْرِو بْنِ عَامِرٍ ، قَالَ سَمِعْتُ أَنَسًا ، ح قَالَ وَحَدَّثَنَا مُسَدَّدٌ ، قَالَ حَدَّثَنَا يَحْيَى ، عَنْ سُفْيَانَ ، قَالَ حَدَّثَنِي عَمْرُو بْنُ عَامِرٍ ، عَنْ أَنَسٍ ، قَالَ كَانَ النَّبِيُّ صلى الله عليه وسلم يَتَوَضَّأُ عِنْدَ كُلِّ صَلاَةٍ‏.‏ قُلْتُ كَيْفَ كُنْتُمْ تَصْنَعُونَ قَالَ يُجْزِئُ أَحَدَنَا الْوُضُوءُ مَا لَمْ يُحْدِثْ ‏.‏",
+        "heading": "باب الْوُضُوءِ مِنْ غَيْرِ حَدَثٍ"
+      },
+      "english": {
+        "hadith": "Anas said, \"The Prophet (ﷺ) used to perform ablution for every prayer.\" I asked Anas, \"What did you used to do?' Anas replied, \"We used to pray with the same ablution until we break it with Hadath.\"",
+        "heading": "Chapter: To perform ablution even on having no Hadath",
+        "narrator": "Narrated `Amr bin `Amir:"
+      },
+      "chapter": {
+        "number": "4",
+        "arabic": "كتاب الوضوء",
+        "english": "Ablutions (Wudu')"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sahih al-Bukhari 214",
+      "inBookRef": "Book 4, Hadith 80",
+      "gradeArabic": ""
+    },
+    {
+      "id": 215,
+      "hadithNumber": "215",
+      "chapterId": "4",
+      "bookSlug": "bukhari",
+      "arabic": {
+        "hadith": "حَدَّثَنَا خَالِدُ بْنُ مَخْلَدٍ ، قَالَ حَدَّثَنَا سُلَيْمَانُ ، قَالَ حَدَّثَنِي يَحْيَى بْنُ سَعِيدٍ ، قَالَ أَخْبَرَنِي بُشَيْرُ بْنُ يَسَارٍ ، قَالَ أَخْبَرَنِي سُوَيْدُ بْنُ النُّعْمَانِ ، قَالَ خَرَجْنَا مَعَ رَسُولِ اللَّهِ صلى الله عليه وسلم عَامَ خَيْبَرَ، حَتَّى إِذَا كُنَّا بِالصَّهْبَاءِ، صَلَّى لَنَا رَسُولُ اللَّهِ صلى الله عليه وسلم الْعَصْرَ، فَلَمَّا صَلَّى دَعَا بِالأَطْعِمَةِ، فَلَمْ يُؤْتَ إِلاَّ بِالسَّوِيقِ، فَأَكَلْنَا وَشَرِبْنَا، ثُمَّ قَامَ النَّبِيُّ صلى الله عليه وسلم إِلَى الْمَغْرِبِ فَمَضْمَضَ، ثُمَّ صَلَّى لَنَا الْمَغْرِبَ وَلَمْ يَتَوَضَّأْ‏.‏",
+        "heading": "باب الْوُضُوءِ مِنْ غَيْرِ حَدَثٍ"
+      },
+      "english": {
+        "hadith": "In the year of the conquest of Khaibar I went with Allah's Messenger (ﷺ) till we reached As-Sahba' where Allah's Messenger (ﷺ) led the `Asr prayer and asked for the food. Nothing but saweeq was brought and we ate it and drank (water). The Prophet (ﷺ) got up for the (Maghrib) Prayer, rinsed his mouth with water and then led the prayer without repeating the ablution.",
+        "heading": "Chapter: To perform ablution even on having no Hadath",
+        "narrator": "Narrated Suwaid bin Nu`man:"
+      },
+      "chapter": {
+        "number": "4",
+        "arabic": "كتاب الوضوء",
+        "english": "Ablutions (Wudu')"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sahih al-Bukhari 215",
+      "inBookRef": "Book 4, Hadith 81",
+      "gradeArabic": ""
+    },
+    {
+      "id": 216,
+      "hadithNumber": "216",
+      "chapterId": "4",
+      "bookSlug": "bukhari",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عُثْمَانُ ، قَالَ حَدَّثَنَا جَرِيرٌ ، عَنْ مَنْصُورٍ ، عَنْ مُجَاهِدٍ ، عَنِ ابْنِ عَبَّاسٍ ، قَالَ مَرَّ النَّبِيُّ صلى الله عليه وسلم بِحَائِطٍ مِنْ حِيطَانِ الْمَدِينَةِ أَوْ مَكَّةَ، فَسَمِعَ صَوْتَ إِنْسَانَيْنِ يُعَذَّبَانِ فِي قُبُورِهِمَا، فَقَالَ النَّبِيُّ صلى الله عليه وسلم ‏\"‏ يُعَذَّبَانِ، وَمَا يُعَذَّبَانِ فِي كَبِيرٍ ‏\"‏، ثُمَّ قَالَ ‏\"‏ بَلَى، كَانَ أَحَدُهُمَا لاَ يَسْتَتِرُ مِنْ بَوْلِهِ، وَكَانَ الآخَرُ يَمْشِي بِالنَّمِيمَةِ ‏\"‏‏.‏ ثُمَّ دَعَا بِجَرِيدَةٍ فَكَسَرَهَا كِسْرَتَيْنِ، فَوَضَعَ عَلَى كُلِّ قَبْرٍ مِنْهُمَا كِسْرَةً‏.‏ فَقِيلَ لَهُ يَا رَسُولَ اللَّهِ لِمَ فَعَلْتَ هَذَا قَالَ ‏\"‏ لَعَلَّهُ أَنْ يُخَفَّفَ عَنْهُمَا مَا لَمْ تَيْبَسَا أَوْ إِلَى أَنْ يَيْبَسَا ‏\" ‏‏.‏",
+        "heading": "باب مِنَ الْكَبَائِرِ أَنْ لاَ يَسْتَتِرَ مِنْ بَوْلِهِ"
+      },
+      "english": {
+        "hadith": "Once the Prophet, while passing through one of the graveyards of Medina or Mecca heard the voices of two persons who were being tortured in their graves. The Prophet (ﷺ) said, \"These two persons are being tortured not for a major sin (to avoid).\" The Prophet (ﷺ) then added, \"Yes! (they are being tortured for a major sin). Indeed, one of them never saved himself from being soiled with his urine while the other used to go about with calumnies (to make enmity between friends). The Prophet (ﷺ) then asked for a green leaf of a date-palm tree, broke it into two pieces and put one on each grave. On being asked why he had done so, he replied, \"I hope that their torture might be lessened, till these get dried.\"",
+        "heading": "Chapter: One of the major sins is not to protect oneself (one's clothes and body) from one's urine (i.e., from being soiled with it)",
+        "narrator": "Narrated Ibn `Abbas:"
+      },
+      "chapter": {
+        "number": "4",
+        "arabic": "كتاب الوضوء",
+        "english": "Ablutions (Wudu')"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sahih al-Bukhari 216",
+      "inBookRef": "Book 4, Hadith 82",
+      "gradeArabic": ""
+    },
+    {
+      "id": 217,
+      "hadithNumber": "217",
+      "chapterId": "4",
+      "bookSlug": "bukhari",
+      "arabic": {
+        "hadith": "حَدَّثَنَا يَعْقُوبُ بْنُ إِبْرَاهِيمَ ، قَالَ حَدَّثَنَا إِسْمَاعِيلُ بْنُ إِبْرَاهِيمَ ، قَالَ حَدَّثَنِي رَوْحُ بْنُ الْقَاسِمِ ، قَالَ حَدَّثَنِي عَطَاءُ بْنُ أَبِي مَيْمُونَةَ ، عَنْ أَنَسِ بْنِ مَالِكٍ ، قَالَ كَانَ النَّبِيُّ صلى الله عليه وسلم إِذَا تَبَرَّزَ لِحَاجَتِهِ أَتَيْتُهُ بِمَاءٍ فَيَغْسِلُ بِهِ‏.‏",
+        "heading": "باب مَا جَاءَ فِي غَسْلِ الْبَوْلِ"
+      },
+      "english": {
+        "hadith": "Whenever the Prophet (ﷺ) went to answer the call of nature, I used to bring water with which he used to clean his private parts.",
+        "heading": "Chapter: What is said regarding washing out urine",
+        "narrator": "Narrated Anas bin Malik:"
+      },
+      "chapter": {
+        "number": "4",
+        "arabic": "كتاب الوضوء",
+        "english": "Ablutions (Wudu')"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sahih al-Bukhari 217",
+      "inBookRef": "Book 4, Hadith 83",
+      "gradeArabic": ""
+    },
+    {
+      "id": 218,
+      "hadithNumber": "218",
+      "chapterId": "4",
+      "bookSlug": "bukhari",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى ، قَالَ حَدَّثَنَا مُحَمَّدُ بْنُ خَازِمٍ ، قَالَ حَدَّثَنَا الأَعْمَشُ ، عَنْ مُجَاهِدٍ ، عَنْ طَاوُسٍ ، عَنِ ابْنِ عَبَّاسٍ ، قَالَ مَرَّ النَّبِيُّ صلى الله عليه وسلم بِقَبْرَيْنِ فَقَالَ ‏\"‏ إِنَّهُمَا لَيُعَذَّبَانِ، وَمَا يُعَذَّبَانِ فِي كَبِيرٍ أَمَّا أَحَدُهُمَا فَكَانَ لاَ يَسْتَتِرُ مِنَ الْبَوْلِ، وَأَمَّا الآخَرُ فَكَانَ يَمْشِي بِالنَّمِيمَةِ ‏\"‏‏.‏ ثُمَّ أَخَذَ جَرِيدَةً رَطْبَةً، فَشَقَّهَا نِصْفَيْنِ، فَغَرَزَ فِي كُلِّ قَبْرٍ وَاحِدَةً‏.‏ قَالُوا يَا رَسُولَ اللَّهِ، لِمَ فَعَلْتَ هَذَا قَالَ ‏\"‏ لَعَلَّهُ يُخَفَّفُ عَنْهُمَا مَا لَمْ يَيْبَسَا ‏\" ‏‏.‏ قَالَ ابْنُ الْمُثَنَّى وَحَدَّثَنَا وَكِيعٌ قَالَ حَدَّثَنَا الأَعْمَشُ قَالَ سَمِعْتُ مُجَاهِدًا مِثْلَهُ ‏\"‏ يَسْتَتِرُ مِنْ بَوْلِهِ ‏\"‏‏.‏",
+        "heading": "باب"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) once passed by two graves and said, \"These two persons are being tortured not for a major sin (to avoid). One of them never saved himself from being soiled with his urine, while the other used to go about with calumnies (to make enmity between friends).\" The Prophet (ﷺ) then took a green leaf of a date-palm tree, split it into (pieces) and fixed one on each grave. They said, \"O Allah's Apostle! Why have you done so?\" He replied, \"I hope that their punishment might be lessened till these (the pieces of the leaf) become dry.\" (See the footnote of Hadith 215).",
+        "heading": "Chapter:",
+        "narrator": "Narrated Ibn `Abbas:"
+      },
+      "chapter": {
+        "number": "4",
+        "arabic": "كتاب الوضوء",
+        "english": "Ablutions (Wudu')"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sahih al-Bukhari 218",
+      "inBookRef": "Book 4, Hadith 84",
+      "gradeArabic": ""
+    },
+    {
+      "id": 219,
+      "hadithNumber": "219",
+      "chapterId": "4",
+      "bookSlug": "bukhari",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُوسَى بْنُ إِسْمَاعِيلَ ، قَالَ حَدَّثَنَا هَمَّامٌ ، أَخْبَرَنَا إِسْحَاقُ ، عَنْ أَنَسِ بْنِ مَالِكٍ ، أَنَّ النَّبِيَّ صلى الله عليه وسلم رَأَى أَعْرَابِيًّا يَبُولُ فِي الْمَسْجِدِ فَقَالَ ‏\"‏ دَعُوهُ ‏\"‏‏.‏ حَتَّى إِذَا فَرَغَ دَعَا بِمَاءٍ فَصَبَّهُ عَلَيْهِ‏.‏",
+        "heading": "باب تَرْكِ النَّبِيِّ صلى الله عليه وسلم وَالنَّاسِ الأَعْرَابِيَّ حَتَّى فَرَغَ مِنْ بَوْلِهِ فِي الْمَسْجِدِ"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) saw a Bedouin making water in the mosque and told the people not to disturb him. When he finished, the Prophet (ﷺ) asked for some water and poured it over (the urine).",
+        "heading": "Chapter: The Prophet (saw) and the people left the bedouin undisturbed till he finished urinating in the mosque",
+        "narrator": "Narrated Anas bin Malik:"
+      },
+      "chapter": {
+        "number": "4",
+        "arabic": "كتاب الوضوء",
+        "english": "Ablutions (Wudu')"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sahih al-Bukhari 219",
+      "inBookRef": "Book 4, Hadith 85",
+      "gradeArabic": ""
+    },
+    {
+      "id": 220,
+      "hadithNumber": "220",
+      "chapterId": "4",
+      "bookSlug": "bukhari",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو الْيَمَانِ ، قَالَ أَخْبَرَنَا شُعَيْبٌ ، عَنِ الزُّهْرِيِّ ، قَالَ أَخْبَرَنِي عُبَيْدُ اللَّهِ بْنُ عَبْدِ اللَّهِ بْنِ عُتْبَةَ بْنِ مَسْعُودٍ ، أَنَّ أَبَا هُرَيْرَةَ ، قَالَ قَامَ أَعْرَابِيٌّ فَبَالَ فِي الْمَسْجِدِ فَتَنَاوَلَهُ النَّاسُ، فَقَالَ لَهُمُ النَّبِيُّ صلى الله عليه وسلم ‏\"‏ دَعُوهُ وَهَرِيقُوا عَلَى بَوْلِهِ سَجْلاً مِنْ مَاءٍ، أَوْ ذَنُوبًا مِنْ مَاءٍ، فَإِنَّمَا بُعِثْتُمْ مُيَسِّرِينَ، وَلَمْ تُبْعَثُوا مُعَسِّرِينَ ‏\" ‏‏.‏",
+        "heading": "باب صَبِّ الْمَاءِ عَلَى الْبَوْلِ فِي الْمَسْجِدِ"
+      },
+      "english": {
+        "hadith": "A Bedouin stood up and started making water in the mosque. The people caught him but the Prophet (ﷺ) ordered them to leave him and to pour a bucket or a tumbler of water over the place where he had passed the urine. The Prophet (ﷺ) then said, \"You have been sent to make things easy and not to make them difficult.\"",
+        "heading": "Chapter: The pouring of water over the urine in the mosque",
+        "narrator": "Narrated Abu Huraira:"
+      },
+      "chapter": {
+        "number": "4",
+        "arabic": "كتاب الوضوء",
+        "english": "Ablutions (Wudu')"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sahih al-Bukhari 220",
+      "inBookRef": "Book 4, Hadith 86",
+      "gradeArabic": ""
+    },
+    {
+      "id": 40752,
+      "hadithNumber": "221",
+      "chapterId": "4",
+      "bookSlug": "bukhari",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدَانُ ، قَالَ أَخْبَرَنَا عَبْدُ اللَّهِ ، قَالَ أَخْبَرَنَا يَحْيَى بْنُ سَعِيدٍ ، قَالَ سَمِعْتُ أَنَسَ بْنَ مَالِكٍ ، عَنِ النَّبِيِّ صلى الله عليه وسلم ‏.‏",
+        "heading": "باب صَبِّ الْمَاءِ عَلَى الْبَوْلِ فِي الْمَسْجِدِ"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said as above (219).",
+        "heading": "Chapter: The pouring of water over the urine in the mosque",
+        "narrator": "Narrated Anas bin Malik:"
+      },
+      "chapter": {
+        "number": "4",
+        "arabic": "كتاب الوضوء",
+        "english": "Ablutions (Wudu')"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sahih al-Bukhari 221",
+      "inBookRef": "Book 4, Hadith 87",
+      "gradeArabic": ""
+    },
+    {
+      "id": 222,
+      "hadithNumber": "222",
+      "chapterId": "4",
+      "bookSlug": "bukhari",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ ، قَالَ أَخْبَرَنَا مَالِكٌ ، عَنْ هِشَامِ بْنِ عُرْوَةَ ، عَنْ أَبِيهِ ، عَنْ عَائِشَةَ أُمِّ الْمُؤْمِنِينَ، أَنَّهَا قَالَتْ أُتِيَ رَسُولُ اللَّهِ صلى الله عليه وسلم بِصَبِيٍّ، فَبَالَ عَلَى ثَوْبِهِ، فَدَعَا بِمَاءٍ فَأَتْبَعَهُ إِيَّاهُ‏.‏",
+        "heading": "باب بَوْلِ الصِّبْيَانِ"
+      },
+      "english": {
+        "hadith": "(the mother of faithful believers) A child was brought to Allah's Messenger (ﷺ) and it urinated on the garment of the Prophet. The Prophet (ﷺ) asked for water and poured it over the soiled place.",
+        "heading": "Chapter: The urine of children",
+        "narrator": "Narrated `Aisha:"
+      },
+      "chapter": {
+        "number": "4",
+        "arabic": "كتاب الوضوء",
+        "english": "Ablutions (Wudu')"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sahih al-Bukhari 222",
+      "inBookRef": "Book 4, Hadith 88",
+      "gradeArabic": ""
+    },
+    {
+      "id": 223,
+      "hadithNumber": "223",
+      "chapterId": "4",
+      "bookSlug": "bukhari",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ ، قَالَ أَخْبَرَنَا مَالِكٌ ، عَنِ ابْنِ شِهَابٍ ، عَنْ عُبَيْدِ اللَّهِ بْنِ عَبْدِ اللَّهِ بْنِ عُتْبَةَ ، عَنْ أُمِّ قَيْسٍ بِنْتِ مِحْصَنٍ ، أَنَّهَا أَتَتْ بِابْنٍ لَهَا صَغِيرٍ، لَمْ يَأْكُلِ الطَّعَامَ إِلَى رَسُولِ اللَّهِ صلى الله عليه وسلم، فَأَجْلَسَهُ رَسُولُ اللَّهِ صلى الله عليه وسلم فِي حِجْرِهِ، فَبَالَ عَلَى ثَوْبِهِ، فَدَعَا بِمَاءٍ فَنَضَحَهُ وَلَمْ يَغْسِلْهُ‏.‏",
+        "heading": "باب بَوْلِ الصِّبْيَانِ"
+      },
+      "english": {
+        "hadith": "I brought my young son, who had not started eating (ordinary food) to Allah's Messenger (ﷺ) who took him and made him sit in his lap. The child urinated on the garment of the Prophet, so he asked for water and poured it over the soiled (area) and did not wash it.",
+        "heading": "Chapter: The urine of children",
+        "narrator": "Narrated Um Qais bint Mihsin:"
+      },
+      "chapter": {
+        "number": "4",
+        "arabic": "كتاب الوضوء",
+        "english": "Ablutions (Wudu')"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sahih al-Bukhari 223",
+      "inBookRef": "Book 4, Hadith 89",
+      "gradeArabic": ""
+    },
+    {
+      "id": 224,
+      "hadithNumber": "224",
+      "chapterId": "4",
+      "bookSlug": "bukhari",
+      "arabic": {
+        "hadith": "حَدَّثَنَا آدَمُ ، قَالَ حَدَّثَنَا شُعْبَةُ ، عَنِ الأَعْمَشِ ، عَنْ أَبِي وَائِلٍ ، عَنْ حُذَيْفَةَ ، قَالَ أَتَى النَّبِيُّ صلى الله عليه وسلم سُبَاطَةَ قَوْمٍ فَبَالَ قَائِمًا، ثُمَّ دَعَا بِمَاءٍ، فَجِئْتُهُ بِمَاءٍ فَتَوَضَّأَ‏.‏",
+        "heading": "باب الْبَوْلِ قَائِمًا وَقَاعِدًا"
+      },
+      "english": {
+        "hadith": "Once the Prophet (ﷺ) went to the dumps of some people and passed urine while standing. He then asked for water and so I brought it to him and he performed ablution.",
+        "heading": "Chapter: To pass urine while standing and sitting",
+        "narrator": "Narrated Hudhaifa:"
+      },
+      "chapter": {
+        "number": "4",
+        "arabic": "كتاب الوضوء",
+        "english": "Ablutions (Wudu')"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sahih al-Bukhari 224",
+      "inBookRef": "Book 4, Hadith 90",
+      "gradeArabic": ""
+    },
+    {
+      "id": 225,
+      "hadithNumber": "225",
+      "chapterId": "4",
+      "bookSlug": "bukhari",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عُثْمَانُ بْنُ أَبِي شَيْبَةَ ، قَالَ حَدَّثَنَا جَرِيرٌ ، عَنْ مَنْصُورٍ ، عَنْ أَبِي وَائِلٍ ، عَنْ حُذَيْفَةَ ، قَالَ رَأَيْتُنِي أَنَا وَالنَّبِيُّ، صلى الله عليه وسلم نَتَمَاشَى، فَأَتَى سُبَاطَةَ قَوْمٍ خَلْفَ حَائِطٍ، فَقَامَ كَمَا يَقُومُ أَحَدُكُمْ فَبَالَ، فَانْتَبَذْتُ مِنْهُ، فَأَشَارَ إِلَىَّ فَجِئْتُهُ، فَقُمْتُ عِنْدَ عَقِبِهِ حَتَّى فَرَغَ‏.‏",
+        "heading": "باب الْبَوْلِ عِنْدَ صَاحِبِهِ وَالتَّسَتُّرِ بِالْحَائِطِ"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) and I walked till we reached the dumps of some people. He stood, as any one of you stands, behind a wall and urinated. I went away, but he beckoned me to come. So I approached him and stood near his back till he finished.",
+        "heading": "Chapter: To urinate beside one's companion while screened by a wall",
+        "narrator": "Narrated Hudhaifa':"
+      },
+      "chapter": {
+        "number": "4",
+        "arabic": "كتاب الوضوء",
+        "english": "Ablutions (Wudu')"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sahih al-Bukhari 225",
+      "inBookRef": "Book 4, Hadith 91",
+      "gradeArabic": ""
+    },
+    {
+      "id": 226,
+      "hadithNumber": "226",
+      "chapterId": "4",
+      "bookSlug": "bukhari",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَرْعَرَةَ ، قَالَ حَدَّثَنَا شُعْبَةُ ، عَنْ مَنْصُورٍ ، عَنْ أَبِي وَائِلٍ ، قَالَ كَانَ أَبُو مُوسَى الأَشْعَرِيُّ يُشَدِّدُ فِي الْبَوْلِ وَيَقُولُ إِنَّ بَنِي إِسْرَائِيلَ كَانَ إِذَا أَصَابَ ثَوْبَ أَحَدِهِمْ قَرَضَهُ‏.‏ فَقَالَ حُذَيْفَةُ لَيْتَهُ أَمْسَكَ، أَتَى رَسُولُ اللَّهِ صلى الله عليه وسلم سُبَاطَةَ قَوْمٍ فَبَالَ قَائِمًا‏.‏",
+        "heading": "باب الْبَوْلِ عِنْدَ سُبَاطَةِ قَوْمٍ"
+      },
+      "english": {
+        "hadith": "Abu Musa Al-Ash`ari used to lay great stress on the question of urination and he used to say, \"If anyone from Bani Israel happened to soil his clothes with urine, he used to cut that portion away.\" Hearing that, Hudhaifa said to Abu Wail, \"I wish he (Abu Musa) didn't (lay great stress on that matter).\" Hudhaifa added, \"Allah's Messenger (ﷺ) went to the dumps of some people and urinated while standing.\"",
+        "heading": "Chapter: To urinate near the dumps of some people",
+        "narrator": "Narrated Abu Wail:"
+      },
+      "chapter": {
+        "number": "4",
+        "arabic": "كتاب الوضوء",
+        "english": "Ablutions (Wudu')"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sahih al-Bukhari 226",
+      "inBookRef": "Book 4, Hadith 92",
+      "gradeArabic": ""
+    },
+    {
+      "id": 227,
+      "hadithNumber": "227",
+      "chapterId": "4",
+      "bookSlug": "bukhari",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى ، قَالَ حَدَّثَنَا يَحْيَى ، عَنْ هِشَامٍ ، قَالَ حَدَّثَتْنِي فَاطِمَةُ ، عَنْ أَسْمَاءَ ، قَالَتْ جَاءَتِ امْرَأَةٌ النَّبِيَّ صلى الله عليه وسلم فَقَالَتْ أَرَأَيْتَ إِحْدَانَا تَحِيضُ فِي الثَّوْبِ كَيْفَ تَصْنَعُ قَالَ ‏\"‏ تَحُتُّهُ، ثُمَّ تَقْرُصُهُ بِالْمَاءِ، وَتَنْضَحُهُ وَتُصَلِّي فِيهِ ‏\" ‏‏.‏",
+        "heading": "باب غَسْلِ الدَّمِ"
+      },
+      "english": {
+        "hadith": "A woman came to the Prophet (ﷺ) and said, \"If anyone of us gets menses in her clothes then what should she do?\" He replied, \"She should (take hold of the soiled place), rub it and put it in the water and rub it in order to remove the traces of blood and then pour water over it. Then she can pray in it.\"",
+        "heading": "Chapter: The washing out of blood",
+        "narrator": "Narrated Asma':"
+      },
+      "chapter": {
+        "number": "4",
+        "arabic": "كتاب الوضوء",
+        "english": "Ablutions (Wudu')"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sahih al-Bukhari 227",
+      "inBookRef": "Book 4, Hadith 93",
+      "gradeArabic": ""
+    },
+    {
+      "id": 228,
+      "hadithNumber": "228",
+      "chapterId": "4",
+      "bookSlug": "bukhari",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدٌ ، قَالَ حَدَّثَنَا أَبُو مُعَاوِيَةَ ، حَدَّثَنَا هِشَامُ بْنُ عُرْوَةَ ، عَنْ أَبِيهِ ، عَنْ عَائِشَةَ ، قَالَتْ جَاءَتْ فَاطِمَةُ ابْنَةُ أَبِي حُبَيْشٍ إِلَى النَّبِيِّ صلى الله عليه وسلم فَقَالَتْ يَا رَسُولَ اللَّهِ إِنِّي امْرَأَةٌ أُسْتَحَاضُ فَلاَ أَطْهُرُ، أَفَأَدَعُ الصَّلاَةَ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏\"‏ لاَ، إِنَّمَا ذَلِكِ عِرْقٌ، وَلَيْسَ بِحَيْضٍ، فَإِذَا أَقْبَلَتْ حَيْضَتُكِ فَدَعِي الصَّلاَةَ، وَإِذَا أَدْبَرَتْ فَاغْسِلِي عَنْكِ الدَّمَ ثُمَّ صَلِّي ‏\" ‏‏.‏ قَالَ وَقَالَ أَبِي ‏\"‏ ثُمَّ تَوَضَّئِي لِكُلِّ صَلاَةٍ، حَتَّى يَجِيءَ ذَلِكَ الْوَقْتُ ‏\"‏‏.‏",
+        "heading": "باب غَسْلِ الدَّمِ"
+      },
+      "english": {
+        "hadith": "Fatima bint Abi Hubaish came to the Prophet (ﷺ) and said, \"O Allah's Messenger (ﷺ) I get persistent bleeding from the uterus and do not become clean. Shall I give up my prayers?\" Allah's Messenger (ﷺ) replied, \"No, because it is from a blood vessel and not the menses. So when your real menses begins give up your prayers and when it has finished wash off the blood (take a bath) and offer your prayers.\" Hisham (the sub narrator) narrated that his father had also said, (the Prophet (ﷺ) told her): \"Perform ablution for every prayer till the time of the next period comes.\"",
+        "heading": "Chapter: The washing out of blood",
+        "narrator": "Narrated `Aisha:"
+      },
+      "chapter": {
+        "number": "4",
+        "arabic": "كتاب الوضوء",
+        "english": "Ablutions (Wudu')"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sahih al-Bukhari 228",
+      "inBookRef": "Book 4, Hadith 94",
+      "gradeArabic": ""
+    },
+    {
+      "id": 229,
+      "hadithNumber": "229",
+      "chapterId": "4",
+      "bookSlug": "bukhari",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدَانُ ، قَالَ أَخْبَرَنَا عَبْدُ اللَّهِ ، قَالَ أَخْبَرَنَا عَمْرُو بْنُ مَيْمُونٍ الْجَزَرِيُّ ، عَنْ سُلَيْمَانَ بْنِ يَسَارٍ ، عَنْ عَائِشَةَ ، قَالَتْ كُنْتُ أَغْسِلُ الْجَنَابَةَ مِنْ ثَوْبِ النَّبِيِّ صلى الله عليه وسلم، فَيَخْرُجُ إِلَى الصَّلاَةِ، وَإِنَّ بُقَعَ الْمَاءِ فِي ثَوْبِهِ‏.‏",
+        "heading": "باب غَسْلِ الْمَنِيِّ وَفَرْكِهِ وَغَسْلِ مَا يُصِيبُ مِنَ الْمَرْأَةِ"
+      },
+      "english": {
+        "hadith": "I used to wash the traces of Janaba (semen) from the clothes of the Prophet (ﷺ) and he used to go for prayers while traces of water were still on it (water spots were still visible).",
+        "heading": "Chapter: The washing out of semen with water and rubbing it off (when it is dry) and the washing out of what comes out of women (i.e., discharge)",
+        "narrator": "Narrated `Aisha:"
+      },
+      "chapter": {
+        "number": "4",
+        "arabic": "كتاب الوضوء",
+        "english": "Ablutions (Wudu')"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sahih al-Bukhari 229",
+      "inBookRef": "Book 4, Hadith 95",
+      "gradeArabic": ""
+    },
+    {
+      "id": 230,
+      "hadithNumber": "230",
+      "chapterId": "4",
+      "bookSlug": "bukhari",
+      "arabic": {
+        "hadith": "حَدَّثَنَا قُتَيْبَةُ ، قَالَ حَدَّثَنَا يَزِيدُ ، قَالَ حَدَّثَنَا عَمْرٌو ، عَنْ سُلَيْمَانَ ، قَالَ سَمِعْتُ عَائِشَةَ ، ح وَحَدَّثَنَا مُسَدَّدٌ ، قَالَ حَدَّثَنَا عَبْدُ الْوَاحِدِ ، قَالَ حَدَّثَنَا عَمْرُو بْنُ مَيْمُونٍ ، عَنْ سُلَيْمَانَ بْنِ يَسَارٍ ، قَالَ سَأَلْتُ عَائِشَةَ عَنِ الْمَنِيِّ، يُصِيبُ الثَّوْبَ فَقَالَتْ كُنْتُ أَغْسِلُهُ مِنْ ثَوْبِ رَسُولِ اللَّهِ صلى الله عليه وسلم، فَيَخْرُجُ إِلَى الصَّلاَةِ وَأَثَرُ الْغَسْلِ فِي ثَوْبِهِ بُقَعُ الْمَاءِ‏.‏",
+        "heading": "باب غَسْلِ الْمَنِيِّ وَفَرْكِهِ وَغَسْلِ مَا يُصِيبُ مِنَ الْمَرْأَةِ"
+      },
+      "english": {
+        "hadith": "I asked `Aisha about the clothes soiled with semen. She replied, \"I used to wash it off the clothes of Allah's Messenger (ﷺ) and he would go for the prayer while water spots were still visible. \"",
+        "heading": "Chapter: The washing out of semen with water and rubbing it off (when it is dry) and the washing out of what comes out of women (i.e., discharge)",
+        "narrator": "Narrated Sulaiman bin Yasar:"
+      },
+      "chapter": {
+        "number": "4",
+        "arabic": "كتاب الوضوء",
+        "english": "Ablutions (Wudu')"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sahih al-Bukhari 230",
+      "inBookRef": "Book 4, Hadith 96",
+      "gradeArabic": ""
+    },
+    {
+      "id": 231,
+      "hadithNumber": "231",
+      "chapterId": "4",
+      "bookSlug": "bukhari",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُوسَى ، قَالَ حَدَّثَنَا عَبْدُ الْوَاحِدِ ، قَالَ حَدَّثَنَا عَمْرُو بْنُ مَيْمُونٍ ، قَالَ سَأَلْتُ سُلَيْمَانَ بْنَ يَسَارٍ فِي الثَّوْبِ تُصِيبُهُ الْجَنَابَةُ قَالَ قَالَتْ عَائِشَةُ كُنْتُ أَغْسِلُهُ مِنْ ثَوْبِ رَسُولِ اللَّهِ صلى الله عليه وسلم، ثُمَّ يَخْرُجُ إِلَى الصَّلاَةِ وَأَثَرُ الْغَسْلِ فِيهِ بُقَعُ الْمَاءِ‏.‏",
+        "heading": "باب إِذَا غَسَلَ الْجَنَابَةَ أَوْ غَيْرَهَا فَلَمْ يَذْهَبْ أَثَرُهُ"
+      },
+      "english": {
+        "hadith": "I heard Sulaiman bin Yasar talking about the clothes soiled with semen. He said that `Aisha had said, \"I used to wash it off the clothes of Allah's Messenger (ﷺ) and he would go for the prayers while water spots were still visible on them.",
+        "heading": "Chapter: If the (traces of) Janaba (semen) or other spots are not removed completely on washing",
+        "narrator": "Narrated `Amr bin Maimun:"
+      },
+      "chapter": {
+        "number": "4",
+        "arabic": "كتاب الوضوء",
+        "english": "Ablutions (Wudu')"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sahih al-Bukhari 231",
+      "inBookRef": "Book 4, Hadith 97",
+      "gradeArabic": ""
+    },
+    {
+      "id": 232,
+      "hadithNumber": "232",
+      "chapterId": "4",
+      "bookSlug": "bukhari",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَمْرُو بْنُ خَالِدٍ ، قَالَ حَدَّثَنَا زُهَيْرٌ ، قَالَ حَدَّثَنَا عَمْرُو بْنُ مَيْمُونِ بْنِ مِهْرَانَ ، عَنْ سُلَيْمَانَ بْنِ يَسَارٍ ، عَنْ عَائِشَةَ ، أَنَّهَا كَانَتْ تَغْسِلُ الْمَنِيَّ مِنْ ثَوْبِ النَّبِيِّ صلى الله عليه وسلم، ثُمَّ أَرَاهُ فِيهِ بُقْعَةً أَوْ بُقَعًا‏.‏",
+        "heading": "باب إِذَا غَسَلَ الْجَنَابَةَ أَوْ غَيْرَهَا فَلَمْ يَذْهَبْ أَثَرُهُ"
+      },
+      "english": {
+        "hadith": "I used to wash the semen off the clothes of the Prophet (ﷺ) and even then I used to notice one or more spots on them.",
+        "heading": "Chapter: If the (traces of) Janaba (semen) or other spots are not removed completely on washing",
+        "narrator": "Narrated `Aishah:"
+      },
+      "chapter": {
+        "number": "4",
+        "arabic": "كتاب الوضوء",
+        "english": "Ablutions (Wudu')"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sahih al-Bukhari 232",
+      "inBookRef": "Book 4, Hadith 98",
+      "gradeArabic": ""
+    },
+    {
+      "id": 233,
+      "hadithNumber": "233",
+      "chapterId": "4",
+      "bookSlug": "bukhari",
+      "arabic": {
+        "hadith": "حَدَّثَنَا سُلَيْمَانُ بْنُ حَرْبٍ ، قَالَ حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ ، عَنْ أَيُّوبَ ، عَنْ أَبِي قِلاَبَةَ ، عَنْ أَنَسٍ ، قَالَ قَدِمَ أُنَاسٌ مِنْ عُكْلٍ أَوْ عُرَيْنَةَ، فَاجْتَوَوُا الْمَدِينَةَ، فَأَمَرَهُمُ النَّبِيُّ صلى الله عليه وسلم بِلِقَاحٍ، وَأَنْ يَشْرَبُوا مِنْ أَبْوَالِهَا وَأَلْبَانِهَا، فَانْطَلَقُوا، فَلَمَّا صَحُّوا قَتَلُوا رَاعِيَ النَّبِيِّ صلى الله عليه وسلم وَاسْتَاقُوا النَّعَمَ، فَجَاءَ الْخَبَرُ فِي أَوَّلِ النَّهَارِ، فَبَعَثَ فِي آثَارِهِمْ، فَلَمَّا ارْتَفَعَ النَّهَارُ جِيءَ بِهِمْ، فَأَمَرَ فَقَطَعَ أَيْدِيَهُمْ وَأَرْجُلَهُمْ، وَسُمِرَتْ أَعْيُنُهُمْ، وَأُلْقُوا فِي الْحَرَّةِ يَسْتَسْقُونَ فَلاَ يُسْقَوْنَ‏.‏ قَالَ أَبُو قِلاَبَةَ فَهَؤُلاَءِ سَرَقُوا وَقَتَلُوا وَكَفَرُوا بَعْدَ إِيمَانِهِمْ، وَحَارَبُوا اللَّهَ وَرَسُولَهُ‏.‏",
+        "heading": "باب أَبْوَالِ الإِبِلِ وَالدَّوَابِّ وَالْغَنَمِ وَمَرَابِضِهَا"
+      },
+      "english": {
+        "hadith": "Anas said, \"Some people of `Ukl or `Uraina tribe came to Medina and its climate did not suit them. So the Prophet (ﷺ) ordered them to go to the herd of (Milch) camels and to drink their milk and urine (as a medicine). So they went as directed and after they became healthy, they killed the shepherd of the Prophet and drove away all the camels. The news reached the Prophet (ﷺ) early in the morning and he sent (men) in their pursuit and they were captured and brought at noon. He then ordered to cut their hands and feet (and it was done), and their eyes were branded with heated pieces of iron, They were put in 'Al-Harra' and when they asked for water, no water was given to them.\" Abu Qilaba said, \"Those people committed theft and murder, became infidels after embracing Islam and fought against Allah and His Apostle .\"",
+        "heading": "Chapter: (What is said) about the urine of camels, sheep and other animals and about their folds",
+        "narrator": "Narrated Abu Qilaba:"
+      },
+      "chapter": {
+        "number": "4",
+        "arabic": "كتاب الوضوء",
+        "english": "Ablutions (Wudu')"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sahih al-Bukhari 233",
+      "inBookRef": "Book 4, Hadith 99",
+      "gradeArabic": ""
+    },
+    {
+      "id": 234,
+      "hadithNumber": "234",
+      "chapterId": "4",
+      "bookSlug": "bukhari",
+      "arabic": {
+        "hadith": "حَدَّثَنَا آدَمُ ، قَالَ حَدَّثَنَا شُعْبَةُ ، قَالَ أَخْبَرَنَا أَبُو التَّيَّاحِ، يَزِيدُ بْنُ حُمَيْدٍ عَنْ أَنَسٍ ، قَالَ كَانَ النَّبِيُّ صلى الله عليه وسلم يُصَلِّي قَبْلَ أَنْ يُبْنَى الْمَسْجِدُ فِي مَرَابِضِ الْغَنَمِ‏.‏",
+        "heading": "باب أَبْوَالِ الإِبِلِ وَالدَّوَابِّ وَالْغَنَمِ وَمَرَابِضِهَا"
+      },
+      "english": {
+        "hadith": "Prior to the construction of the mosque, the Prophet (ﷺ) offered the prayers at sheep-folds.",
+        "heading": "Chapter: (What is said) about the urine of camels, sheep and other animals and about their folds",
+        "narrator": "Narrated Anas:"
+      },
+      "chapter": {
+        "number": "4",
+        "arabic": "كتاب الوضوء",
+        "english": "Ablutions (Wudu')"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sahih al-Bukhari 234",
+      "inBookRef": "Book 4, Hadith 100",
+      "gradeArabic": ""
+    },
+    {
+      "id": 235,
+      "hadithNumber": "235",
+      "chapterId": "4",
+      "bookSlug": "bukhari",
+      "arabic": {
+        "hadith": "حَدَّثَنَا إِسْمَاعِيلُ ، قَالَ حَدَّثَنِي مَالِكٌ ، عَنِ ابْنِ شِهَابٍ ، عَنْ عُبَيْدِ اللَّهِ بْنِ عَبْدِ اللَّهِ ، عَنِ ابْنِ عَبَّاسٍ ، عَنْ مَيْمُونَةَ ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم سُئِلَ عَنْ فَأْرَةٍ سَقَطَتْ فِي سَمْنٍ فَقَالَ ‏\"‏ أَلْقُوهَا وَمَا حَوْلَهَا فَاطْرَحُوهُ‏.‏ وَكُلُوا سَمْنَكُمْ ‏\" ‏‏.‏",
+        "heading": "باب مَا يَقَعُ مِنَ النَّجَاسَاتِ فِي السَّمْنِ وَالْمَاءِ"
+      },
+      "english": {
+        "hadith": "Allah's Messenger (ﷺ) was asked regarding ghee (cooking butter) in which a mouse had fallen. He said, \"Take out the mouse and throw away the ghee around it and use the rest.\"",
+        "heading": "Chapter: An-Najasat (impure and filthy things) which fall in cooking butter (ghee - which is obtained by evaporating moisture from butter) and water",
+        "narrator": "Narrated Maimuna:"
+      },
+      "chapter": {
+        "number": "4",
+        "arabic": "كتاب الوضوء",
+        "english": "Ablutions (Wudu')"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sahih al-Bukhari 235",
+      "inBookRef": "Book 4, Hadith 101",
+      "gradeArabic": ""
+    },
+    {
+      "id": 236,
+      "hadithNumber": "236",
+      "chapterId": "4",
+      "bookSlug": "bukhari",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ عَبْدِ اللَّهِ ، قَالَ حَدَّثَنَا مَعْنٌ ، قَالَ حَدَّثَنَا مَالِكٌ ، عَنِ ابْنِ شِهَابٍ ، عَنْ عُبَيْدِ اللَّهِ بْنِ عَبْدِ اللَّهِ بْنِ عُتْبَةَ بْنِ مَسْعُودٍ ، عَنِ ابْنِ عَبَّاسٍ ، عَنْ مَيْمُونَةَ ، أَنَّ النَّبِيَّ صلى الله عليه وسلم سُئِلَ عَنْ فَأْرَةٍ سَقَطَتْ فِي سَمْنٍ فَقَالَ ‏\"‏ خُذُوهَا وَمَا حَوْلَهَا فَاطْرَحُوهُ ‏\" ‏‏.‏ قَالَ مَعْنٌ حَدَّثَنَا مَالِكٌ مَا لاَ أُحْصِيهِ يَقُولُ عَنِ ابْنِ عَبَّاسٍ عَنْ مَيْمُونَةَ ‏.‏",
+        "heading": "باب مَا يَقَعُ مِنَ النَّجَاسَاتِ فِي السَّمْنِ وَالْمَاءِ"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) was asked regarding ghee in which a mouse had fallen. He said, \"Take out the mouse and throw away the ghee around it (and use the rest.)\"",
+        "heading": "Chapter: An-Najasat (impure and filthy things) which fall in cooking butter (ghee - which is obtained by evaporating moisture from butter) and water",
+        "narrator": "Narrated Maimuna:"
+      },
+      "chapter": {
+        "number": "4",
+        "arabic": "كتاب الوضوء",
+        "english": "Ablutions (Wudu')"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sahih al-Bukhari 236",
+      "inBookRef": "Book 4, Hadith 102",
+      "gradeArabic": ""
+    },
+    {
+      "id": 237,
+      "hadithNumber": "237",
+      "chapterId": "4",
+      "bookSlug": "bukhari",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَحْمَدُ بْنُ مُحَمَّدٍ ، قَالَ أَخْبَرَنَا عَبْدُ اللَّهِ ، قَالَ أَخْبَرَنَا مَعْمَرٌ ، عَنْ هَمَّامِ بْنِ مُنَبِّهٍ ، عَنْ أَبِي هُرَيْرَةَ ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏\"‏ كُلُّ كَلْمٍ يُكْلَمُهُ الْمُسْلِمُ فِي سَبِيلِ اللَّهِ يَكُونُ يَوْمَ الْقِيَامَةِ كَهَيْئَتِهَا إِذْ طُعِنَتْ، تَفَجَّرُ دَمًا، اللَّوْنُ لَوْنُ الدَّمِ، وَالْعَرْفُ عَرْفُ الْمِسْكِ ‏\" ‏‏.‏",
+        "heading": "باب مَا يَقَعُ مِنَ النَّجَاسَاتِ فِي السَّمْنِ وَالْمَاءِ"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"A wound which a Muslim receives in Allah's cause will appear on the Day of Resurrection as it was at the time of infliction; blood will be flowing from the wound and its color will be that of the blood but will smell like musk.\"",
+        "heading": "Chapter: An-Najasat (impure and filthy things) which fall in cooking butter (ghee - which is obtained by evaporating moisture from butter) and water",
+        "narrator": "Narrated Abu Huraira:"
+      },
+      "chapter": {
+        "number": "4",
+        "arabic": "كتاب الوضوء",
+        "english": "Ablutions (Wudu')"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sahih al-Bukhari 237",
+      "inBookRef": "Book 4, Hadith 103",
+      "gradeArabic": ""
+    },
+    {
+      "id": 238,
+      "hadithNumber": "238",
+      "chapterId": "4",
+      "bookSlug": "bukhari",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو الْيَمَانِ ، قَالَ أَخْبَرَنَا شُعَيْبٌ ، قَالَ أَخْبَرَنَا أَبُو الزِّنَادِ ، أَنَّ عَبْدَ الرَّحْمَنِ بْنَ هُرْمُزَ الأَعْرَجَ ، حَدَّثَهُ أَنَّهُ، سَمِعَ أَبَا هُرَيْرَةَ ، أَنَّهُ سَمِعَ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ ‏\"‏ نَحْنُ الآخِرُونَ السَّابِقُونَ ‏\" ‏‏.‏",
+        "heading": "باب الْبَوْلِ فِي الْمَاءِ الدَّائِمِ"
+      },
+      "english": {
+        "hadith": "Allah's Messenger (ﷺ) said, \"We (Muslims) are the last (people to come in the world) but (will be) the foremost (on the Day of Resurrection).\"",
+        "heading": "Chapter: Urinating in stagnant water",
+        "narrator": "Narrated Abu Huraira:"
+      },
+      "chapter": {
+        "number": "4",
+        "arabic": "كتاب الوضوء",
+        "english": "Ablutions (Wudu')"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sahih al-Bukhari 238",
+      "inBookRef": "Book 4, Hadith 104",
+      "gradeArabic": ""
+    },
+    {
+      "id": 239,
+      "hadithNumber": "239",
+      "chapterId": "4",
+      "bookSlug": "bukhari",
+      "arabic": {
+        "hadith": "وَبِإِسْنَادِهِ قَالَ ‏\"‏ لاَ يَبُولَنَّ أَحَدُكُمْ فِي الْمَاءِ الدَّائِمِ الَّذِي لاَ يَجْرِي، ثُمَّ يَغْتَسِلُ فِيهِ ‏\" ‏‏.‏",
+        "heading": "باب الْبَوْلِ فِي الْمَاءِ الدَّائِمِ"
+      },
+      "english": {
+        "hadith": "\"You should not pass urine in stagnant water which is not flowing then (you may need to) wash in it.\"",
+        "heading": "Chapter: Urinating in stagnant water",
+        "narrator": "The same narrator said that the Prophet (ﷺ) had said:"
+      },
+      "chapter": {
+        "number": "4",
+        "arabic": "كتاب الوضوء",
+        "english": "Ablutions (Wudu')"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sahih al-Bukhari 239",
+      "inBookRef": "Book 4, Hadith 105",
+      "gradeArabic": ""
+    },
+    {
+      "id": 240,
+      "hadithNumber": "240",
+      "chapterId": "4",
+      "bookSlug": "bukhari",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدَانُ ، قَالَ أَخْبَرَنِي أَبِي ، عَنْ شُعْبَةَ ، عَنْ أَبِي إِسْحَاقَ ، عَنْ عَمْرِو بْنِ مَيْمُونٍ ، عَنْ عَبْدِ اللَّهِ ، قَالَ بَيْنَا رَسُولُ اللَّهِ صلى الله عليه وسلم سَاجِدٌ ح قَالَ وَحَدَّثَنِي أَحْمَدُ بْنُ عُثْمَانَ قَالَ حَدَّثَنَا شُرَيْحُ بْنُ مَسْلَمَةَ قَالَ حَدَّثَنَا إِبْرَاهِيمُ بْنُ يُوسُفَ عَنْ أَبِيهِ عَنْ أَبِي إِسْحَاقَ قَالَ حَدَّثَنِي عَمْرُو بْنُ مَيْمُونٍ أَنَّ عَبْدَ اللَّهِ بْنَ مَسْعُودٍ حَدَّثَهُ أَنَّ النَّبِيَّ صلى الله عليه وسلم كَانَ يُصَلِّي عِنْدَ الْبَيْتِ، وَأَبُو جَهْلٍ وَأَصْحَابٌ لَهُ جُلُوسٌ، إِذْ قَالَ بَعْضُهُمْ لِبَعْضٍ أَيُّكُمْ يَجِيءُ بِسَلَى جَزُورِ بَنِي فُلاَنٍ فَيَضَعُهُ عَلَى ظَهْرِ مُحَمَّدٍ إِذَا سَجَدَ فَانْبَعَثَ أَشْقَى الْقَوْمِ فَجَاءَ بِهِ، فَنَظَرَ حَتَّى إِذَا سَجَدَ النَّبِيُّ صلى الله عليه وسلم وَضَعَهُ عَلَى ظَهْرِهِ بَيْنَ كَتِفَيْهِ وَأَنَا أَنْظُرُ، لاَ أُغَيِّرُ شَيْئًا، لَوْ كَانَ لِي مَنْعَةٌ‏.‏ قَالَ فَجَعَلُوا يَضْحَكُونَ وَيُحِيلُ بَعْضُهُمْ عَلَى بَعْضٍ، وَرَسُولُ اللَّهِ صلى الله عليه وسلم سَاجِدٌ لاَ يَرْفَعُ رَأْسَهُ، حَتَّى جَاءَتْهُ فَاطِمَةُ، فَطَرَحَتْ عَنْ ظَهْرِهِ، فَرَفَعَ رَأْسَهُ ثُمَّ قَالَ ‏\"‏ اللَّهُمَّ عَلَيْكَ بِقُرَيْشٍ ‏\"‏‏.‏ ثَلاَثَ مَرَّاتٍ، فَشَقَّ عَلَيْهِمْ إِذْ دَعَا عَلَيْهِمْ ـ قَالَ وَكَانُوا يُرَوْنَ أَنَّ الدَّعْوَةَ فِي ذَلِكَ الْبَلَدِ مُسْتَجَابَةٌ ـ ثُمَّ سَمَّى ‏\"‏ اللَّهُمَّ عَلَيْكَ بِأَبِي جَهْلٍ، وَعَلَيْكَ بِعُتْبَةَ بْنِ رَبِيعَةَ، وَشَيْبَةَ بْنِ رَبِيعَةَ، وَالْوَلِيدِ بْنِ عُتْبَةَ، وَأُمَيَّةَ بْنِ خَلَفٍ، وَعُقْبَةَ بْنِ أَبِي مُعَيْطٍ ‏\"‏‏.‏ وَعَدَّ السَّابِعَ فَلَمْ يَحْفَظْهُ قَالَ فَوَالَّذِي نَفْسِي بِيَدِهِ، لَقَدْ رَأَيْتُ الَّذِينَ عَدَّ رَسُولُ اللَّهِ صلى الله عليه وسلم صَرْعَى فِي الْقَلِيبِ قَلِيبِ بَدْرٍ‏.‏",
+        "heading": "باب إِذَا أُلْقِيَ عَلَى ظَهْرِ الْمُصَلِّي قَذَرٌ أَوْ جِيفَةٌ لَمْ تَفْسُدْ عَلَيْهِ صَلاَتُهُ"
+      },
+      "english": {
+        "hadith": "While Allah's Messenger (ﷺ) was prostrating (as stated below).\n\nNarrated `Abdullah bin Mas`ud:\n\nOnce the Prophet (ﷺ) was offering prayers at the Ka`ba. Abu Jahl was sitting with some of his companions. One of them said to the others, \"Who amongst you will bring the Abdominal contents (intestines, etc.) of a camel of Bani so and so and put it on the back of Muhammad, when he prostrates?\" The most unfortunate of them got up and brought it. He waited till the Prophet (ﷺ) prostrated and then placed it on his back between his shoulders. I was watching but could not do any thing. I wish I had some people with me to hold out against them. They started laughing and falling on one another. Allah's Messenger (ﷺ) was in prostration and he did not lift his head up till Fatima (Prophet's daughter) came and threw that (camel's Abdominal contents) away from his back. He raised his head and said thrice, \"O Allah! Punish Quraish.\" So it was hard for Abu Jahl and his companions when the Prophet invoked Allah against them as they had a conviction that the prayers and invocations were accepted in this city (Mecca). The Prophet (ﷺ) said, \"O Allah! Punish Abu Jahl, `Utba bin Rabi`a, Shaiba bin Rabi`a, Al-Walid bin `Utba, Umaiya bin Khalaf, and `Uqba bin Al Mu'it [??] (and he mentioned the seventh whose name I cannot recall). By Allah in Whose Hands my life is, I saw the dead bodies of those persons who were counted by Allah's Messenger (ﷺ) in the Qalib (one of the wells) of Badr.",
+        "heading": "Chapter: If a dead body or a polluted thing is put on the back of a person offering Salat (prayer), his Salat will not be annulled (rejected by Allah)",
+        "narrator": "Narrated `Abdullah:"
+      },
+      "chapter": {
+        "number": "4",
+        "arabic": "كتاب الوضوء",
+        "english": "Ablutions (Wudu')"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sahih al-Bukhari 240",
+      "inBookRef": "Book 4, Hadith 106",
+      "gradeArabic": ""
+    },
+    {
+      "id": 241,
+      "hadithNumber": "241",
+      "chapterId": "4",
+      "bookSlug": "bukhari",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ يُوسُفَ ، قَالَ حَدَّثَنَا سُفْيَانُ ، عَنْ حُمَيْدٍ ، عَنْ أَنَسٍ ، قَالَ بَزَقَ النَّبِيُّ صلى الله عليه وسلم فِي ثَوْبِهِ‏.‏ طَوَّلَهُ ابْنُ أَبِي مَرْيَمَ قَالَ أَخْبَرَنَا يَحْيَى بْنُ أَيُّوبَ حَدَّثَنِي حُمَيْدٌ قَالَ سَمِعْتُ أَنَسًا عَنِ النَّبِيِّ صلى الله عليه وسلم ‏.‏",
+        "heading": "باب الْبُزَاقِ وَالْمُخَاطِ وَنَحْوِهِ فِي الثَّوْبِ"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) once spat in his clothes.",
+        "heading": "Chapter: Spitting or blowing out the nose or doing similar action in one's own garment",
+        "narrator": "Narrated Anas:"
+      },
+      "chapter": {
+        "number": "4",
+        "arabic": "كتاب الوضوء",
+        "english": "Ablutions (Wudu')"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sahih al-Bukhari 241",
+      "inBookRef": "Book 4, Hadith 107",
+      "gradeArabic": ""
+    },
+    {
+      "id": 242,
+      "hadithNumber": "242",
+      "chapterId": "4",
+      "bookSlug": "bukhari",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ عَبْدِ اللَّهِ ، قَالَ حَدَّثَنَا سُفْيَانُ ، قَالَ حَدَّثَنَا الزُّهْرِيُّ ، عَنْ أَبِي سَلَمَةَ ، عَنْ عَائِشَةَ ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏\"‏ كُلُّ شَرَابٍ أَسْكَرَ فَهُوَ حَرَامٌ ‏\" ‏‏.‏",
+        "heading": "باب لاَ يَجُوزُ الْوُضُوءُ بِالنَّبِيذِ وَلاَ الْمُسْكِرِ"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"All drinks that produce intoxication are Haram (forbidden to drink).",
+        "heading": "Chapter: It is unlawful to perform ablution with Nabidh (water in which dates or grapes etc, are soaked and is not yet fermented) or with any other intoxicant",
+        "narrator": "Narrated Aisha:"
+      },
+      "chapter": {
+        "number": "4",
+        "arabic": "كتاب الوضوء",
+        "english": "Ablutions (Wudu')"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sahih al-Bukhari 242",
+      "inBookRef": "Book 4, Hadith 108",
+      "gradeArabic": ""
+    },
+    {
+      "id": 243,
+      "hadithNumber": "243",
+      "chapterId": "4",
+      "bookSlug": "bukhari",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدٌ ، قَالَ أَخْبَرَنَا سُفْيَانُ بْنُ عُيَيْنَةَ ، عَنْ أَبِي حَازِمٍ ، سَمِعَ سَهْلَ بْنَ سَعْدٍ السَّاعِدِيَّ ،، وَسَأَلَهُ النَّاسُ، وَمَا بَيْنِي وَبَيْنَهُ أَحَدٌ بِأَىِّ شَىْءٍ دُووِيَ جُرْحُ النَّبِيِّ صلى الله عليه وسلم فَقَالَ مَا بَقِيَ أَحَدٌ أَعْلَمُ بِهِ مِنِّي، كَانَ عَلِيٌّ يَجِيءُ بِتُرْسِهِ فِيهِ مَاءٌ، وَفَاطِمَةُ تَغْسِلُ عَنْ وَجْهِهِ الدَّمَ، فَأُخِذَ حَصِيرٌ فَأُحْرِقَ فَحُشِيَ بِهِ جُرْحُهُ‏.‏",
+        "heading": "باب غَسْلِ الْمَرْأَةِ أَبَاهَا الدَّمَ عَنْ وَجْهِهِ"
+      },
+      "english": {
+        "hadith": "Sahl bin Sa`d As-Sa`idi, was asked by the people, \"With what was the wound of the Prophet (ﷺ) treated? Sahl replied, \"None remains among the people living who knows that better than I. `Ali [??] used to bring water in his shield and Fatima used to wash the blood off his face. Then straw mat was burnt and the wound was filled with it.\"",
+        "heading": "Chapter: Washing blood by a women off her father's face",
+        "narrator": "Narrated Abu Hazim:"
+      },
+      "chapter": {
+        "number": "4",
+        "arabic": "كتاب الوضوء",
+        "english": "Ablutions (Wudu')"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sahih al-Bukhari 243",
+      "inBookRef": "Book 4, Hadith 109",
+      "gradeArabic": ""
+    },
+    {
+      "id": 244,
+      "hadithNumber": "244",
+      "chapterId": "4",
+      "bookSlug": "bukhari",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو النُّعْمَانِ ، قَالَ حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ ، عَنْ غَيْلاَنَ بْنِ جَرِيرٍ ، عَنْ أَبِي بُرْدَةَ ، عَنْ أَبِيهِ ، قَالَ أَتَيْتُ النَّبِيَّ صلى الله عليه وسلم فَوَجَدْتُهُ يَسْتَنُّ بِسِوَاكٍ بِيَدِهِ يَقُولُ ‏\"‏ أُعْ أُعْ ‏\"‏، وَالسِّوَاكُ فِي فِيهِ، كَأَنَّهُ يَتَهَوَّعُ‏.‏",
+        "heading": "باب السِّوَاكِ"
+      },
+      "english": {
+        "hadith": "My father said, \"I came to the Prophet (ﷺ) and saw him carrying a Siwak in his hand and cleansing his teeth, saying, 'U' U',\" as if he was retching while the Siwak was in his mouth.\"",
+        "heading": "Chapter: Siwak (to clean the teeth with Siwak which is a tooth-brush in the form of a pencil from the roots of the Arak tree",
+        "narrator": "Narrated Abu Burda:"
+      },
+      "chapter": {
+        "number": "4",
+        "arabic": "كتاب الوضوء",
+        "english": "Ablutions (Wudu')"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sahih al-Bukhari 244",
+      "inBookRef": "Book 4, Hadith 110",
+      "gradeArabic": ""
+    },
+    {
+      "id": 245,
+      "hadithNumber": "245",
+      "chapterId": "4",
+      "bookSlug": "bukhari",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عُثْمَانُ ، قَالَ حَدَّثَنَا جَرِيرٌ ، عَنْ مَنْصُورٍ ، عَنْ أَبِي وَائِلٍ ، عَنْ حُذَيْفَةَ ، قَالَ كَانَ النَّبِيُّ صلى الله عليه وسلم إِذَا قَامَ مِنَ اللَّيْلِ يَشُوصُ فَاهُ بِالسِّوَاكِ‏.‏",
+        "heading": "باب السِّوَاكِ"
+      },
+      "english": {
+        "hadith": "Whenever the Prophet (ﷺ) got up at night, he used to clean his mouth with Siwak.",
+        "heading": "Chapter: Siwak (to clean the teeth with Siwak which is a tooth-brush in the form of a pencil from the roots of the Arak tree",
+        "narrator": "Narrated Hudhaifa:"
+      },
+      "chapter": {
+        "number": "4",
+        "arabic": "كتاب الوضوء",
+        "english": "Ablutions (Wudu')"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sahih al-Bukhari 245",
+      "inBookRef": "Book 4, Hadith 111",
+      "gradeArabic": ""
+    },
+    {
+      "id": 246,
+      "hadithNumber": "246",
+      "chapterId": "4",
+      "bookSlug": "bukhari",
+      "arabic": {
+        "hadith": "وَقَالَ عَفَّانُ حَدَّثَنَا صَخْرُ بْنُ جُوَيْرِيَةَ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، أَنَّ النَّبِيَّ صلى الله عليه وسلم قَالَ ‏ \"‏ أَرَانِي أَتَسَوَّكُ بِسِوَاكٍ، فَجَاءَنِي رَجُلاَنِ أَحَدُهُمَا أَكْبَرُ مِنَ الآخَرِ، فَنَاوَلْتُ السِّوَاكَ الأَصْغَرَ مِنْهُمَا، فَقِيلَ لِي كَبِّرْ‏.‏ فَدَفَعْتُهُ إِلَى الأَكْبَرِ مِنْهُمَا ‏\" ‏‏.‏ قَالَ أَبُو عَبْدِ اللَّهِ اخْتَصَرَهُ نُعَيْمٌ عَنِ ابْنِ الْمُبَارَكِ عَنْ أُسَامَةَ عَنْ نَافِعٍ عَنِ ابْنِ عُمَرَ‏.‏",
+        "heading": "باب دَفْعِ السِّوَاكِ إِلَى الأَكْبَرِ"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"I dreamt that I was cleaning my teeth with a Siwak and two persons came to me. One of them was older than the other and I gave the Siwak to the younger. I was told that I should give it to the older and so I did.\"",
+        "heading": "Chapter: To give Siwak to the oldest person of the group",
+        "narrator": "Narrated Ibn 'Umar:"
+      },
+      "chapter": {
+        "number": "4",
+        "arabic": "كتاب الوضوء",
+        "english": "Ablutions (Wudu')"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sahih al-Bukhari 246",
+      "inBookRef": "Book 4, Hadith 112",
+      "gradeArabic": ""
+    },
+    {
+      "id": 247,
+      "hadithNumber": "247",
+      "chapterId": "4",
+      "bookSlug": "bukhari",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ مُقَاتِلٍ ، قَالَ أَخْبَرَنَا عَبْدُ اللَّهِ ، قَالَ أَخْبَرَنَا سُفْيَانُ ، عَنْ مَنْصُورٍ ، عَنْ سَعْدِ بْنِ عُبَيْدَةَ ، عَنِ الْبَرَاءِ بْنِ عَازِبٍ ، قَالَ قَالَ النَّبِيُّ صلى الله عليه وسلم ‏\"‏ إِذَا أَتَيْتَ مَضْجَعَكَ فَتَوَضَّأْ وُضُوءَكَ لِلصَّلاَةِ، ثُمَّ اضْطَجِعْ عَلَى شِقِّكَ الأَيْمَنِ، ثُمَّ قُلِ اللَّهُمَّ أَسْلَمْتُ وَجْهِي إِلَيْكَ، وَفَوَّضْتُ أَمْرِي إِلَيْكَ، وَأَلْجَأْتُ ظَهْرِي إِلَيْكَ، رَغْبَةً وَرَهْبَةً إِلَيْكَ، لاَ مَلْجَأَ وَلاَ مَنْجَا مِنْكَ إِلاَّ إِلَيْكَ، اللَّهُمَّ آمَنْتُ بِكِتَابِكَ الَّذِي أَنْزَلْتَ، وَبِنَبِيِّكَ الَّذِي أَرْسَلْتَ‏.‏ فَإِنْ مُتَّ مِنْ لَيْلَتِكَ فَأَنْتَ عَلَى الْفِطْرَةِ، وَاجْعَلْهُنَّ آخِرَ مَا تَتَكَلَّمُ بِهِ ‏\" ‏‏.‏ قَالَ فَرَدَّدْتُهَا عَلَى النَّبِيِّ صلى الله عليه وسلم فَلَمَّا بَلَغْتُ ‏\"‏ اللَّهُمَّ آمَنْتُ بِكِتَابِكَ الَّذِي أَنْزَلْتَ ‏\"‏‏.‏ قُلْتُ وَرَسُولِكَ‏.‏ قَالَ ‏\"‏ لاَ، وَنَبِيِّكَ الَّذِي أَرْسَلْتَ ‏\"‏‏.‏",
+        "heading": "باب فَضْلِ مَنْ بَاتَ عَلَى الْوُضُوءِ"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said to me, \"Whenever you go to bed perform ablution like that for the prayer, lie or your right side and say, \"Allahumma aslamtu wajhi ilaika, wa fauwadtu `Amri ilaika, wa alja'tu Zahri ilaika raghbatan wa rahbatan ilaika. La Malja'a wa la manja minka illa ilaika. Allahumma amantu bikitabika-l-ladhi anzalta wa bina-biyika-l ladhi arsalta\" (O Allah! I surrender to You and entrust all my affairs to You and depend upon You for Your Blessings both with hope and fear of You. There is no fleeing from You, and there is no place of protection and safety except with You O Allah! I believe in Your Book (the Qur'an) which You have revealed and in Your Prophet (Muhammad) whom You have sent). Then if you die on that very night, you will die with faith (i.e. or the religion of Islam). Let the aforesaid words be your last utterance (before sleep).\" I repeated it before the Prophet (ﷺ) and when I reached \"Allahumma amantu bikitabika-l-ladhi anzalta (O Allah I believe in Your Book which You have revealed).\" I said, \"Wa-rasulika (and your Apostle).\" The Prophet (ﷺ) said, \"No, (but say): 'Wanabiyika-l-ladhi arsalta (Your Prophet whom You have sent), instead.\"",
+        "heading": "Chapter: The superiority of a person who sleeps with ablution.",
+        "narrator": "Narrated Al-Bara 'bin `Azib:"
+      },
+      "chapter": {
+        "number": "4",
+        "arabic": "كتاب الوضوء",
+        "english": "Ablutions (Wudu')"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sahih al-Bukhari 247",
+      "inBookRef": "Book 4, Hadith 113",
+      "gradeArabic": ""
+    },
+    {
+      "id": 248,
+      "hadithNumber": "248",
+      "chapterId": "5",
+      "bookSlug": "bukhari",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ ، قَالَ أَخْبَرَنَا مَالِكٌ ، عَنْ هِشَامٍ ، عَنْ أَبِيهِ ، عَنْ عَائِشَةَ ، زَوْجِ النَّبِيِّ صلى الله عليه وسلم أَنَّ النَّبِيَّ صلى الله عليه وسلم كَانَ إِذَا اغْتَسَلَ مِنَ الْجَنَابَةِ بَدَأَ فَغَسَلَ يَدَيْهِ، ثُمَّ يَتَوَضَّأُ كَمَا يَتَوَضَّأُ لِلصَّلاَةِ، ثُمَّ يُدْخِلُ أَصَابِعَهُ فِي الْمَاءِ، فَيُخَلِّلُ بِهَا أُصُولَ شَعَرِهِ ثُمَّ يَصُبُّ عَلَى رَأْسِهِ ثَلاَثَ غُرَفٍ بِيَدَيْهِ، ثُمَّ يُفِيضُ الْمَاءَ عَلَى جِلْدِهِ كُلِّهِ‏.‏",
+        "heading": "باب الْوُضُوءِ قَبْلَ الْغُسْلِ"
+      },
+      "english": {
+        "hadith": "Whenever the Prophet (ﷺ) took a bath after Janaba he started by washing his hands and then performed ablution like that for the prayer. After that he would put his fingers in water and move the roots of his hair with them, and then pour three handfuls of water over his head and then pour water all over his body.",
+        "heading": "Chapter: The performance of ablution before taking a bath",
+        "narrator": "Narrated `Aisha:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب الغسل",
+        "english": "Bathing (Ghusl)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sahih al-Bukhari 248",
+      "inBookRef": "Book 5, Hadith 1",
+      "gradeArabic": ""
+    },
+    {
+      "id": 249,
+      "hadithNumber": "249",
+      "chapterId": "5",
+      "bookSlug": "bukhari",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ يُوسُفَ ، قَالَ حَدَّثَنَا سُفْيَانُ ، عَنِ الأَعْمَشِ ، عَنْ سَالِمِ بْنِ أَبِي الْجَعْدِ ، عَنْ كُرَيْبٍ ، عَنِ ابْنِ عَبَّاسٍ ، عَنْ مَيْمُونَةَ ، زَوْجِ النَّبِيِّ صلى الله عليه وسلم قَالَتْ تَوَضَّأَ رَسُولُ اللَّهِ صلى الله عليه وسلم وُضُوءَهُ لِلصَّلاَةِ غَيْرَ رِجْلَيْهِ، وَغَسَلَ فَرْجَهُ، وَمَا أَصَابَهُ مِنَ الأَذَى، ثُمَّ أَفَاضَ عَلَيْهِ الْمَاءَ، ثُمَّ نَحَّى رِجْلَيْهِ فَغَسَلَهُمَا، هَذِهِ غُسْلُهُ مِنَ الْجَنَابَةِ‏.‏",
+        "heading": "باب الْوُضُوءِ قَبْلَ الْغُسْلِ"
+      },
+      "english": {
+        "hadith": "(the wife of the Prophet) Allah's Messenger (ﷺ) performed ablution like that for the prayer but did not wash his feet. He washed off the discharge from his private parts and then poured water over his body. He withdrew his feet from that place (the place where he took the bath) and then washed them. And that was his way of taking the bath of Janaba.",
+        "heading": "Chapter: The performance of ablution before taking a bath",
+        "narrator": "Narrated Maimuna:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب الغسل",
+        "english": "Bathing (Ghusl)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sahih al-Bukhari 249",
+      "inBookRef": "Book 5, Hadith 2",
+      "gradeArabic": ""
+    },
+    {
+      "id": 250,
+      "hadithNumber": "250",
+      "chapterId": "5",
+      "bookSlug": "bukhari",
+      "arabic": {
+        "hadith": "حَدَّثَنَا آدَمُ بْنُ أَبِي إِيَاسٍ ، قَالَ حَدَّثَنَا ابْنُ أَبِي ذِئْبٍ ، عَنِ الزُّهْرِيِّ ، عَنْ عُرْوَةَ ، عَنْ عَائِشَةَ ، قَالَتْ كُنْتُ أَغْتَسِلُ أَنَا وَالنَّبِيُّ، صلى الله عليه وسلم مِنْ إِنَاءٍ وَاحِدٍ مِنْ قَدَحٍ يُقَالُ لَهُ الْفَرَقُ‏.‏",
+        "heading": "باب غُسْلِ الرَّجُلِ مَعَ امْرَأَتِهِ"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) and I used to take a bath from a single pot called 'Faraq'.",
+        "heading": "Chapter: Taking a bath by a man along with his wife",
+        "narrator": "Narrated `Aisha:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب الغسل",
+        "english": "Bathing (Ghusl)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sahih al-Bukhari 250",
+      "inBookRef": "Book 5, Hadith 3",
+      "gradeArabic": ""
+    }
+  ]
+}
