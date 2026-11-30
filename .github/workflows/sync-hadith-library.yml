@@ -27,9 +27,8 @@ jobs:
         with:
           node-version: 22
 
-      - name: Download missing hadith pages
+      - name: Download next book batch
         env:
-          MAX_PAGES_PER_RUN: 5
           REQUEST_DELAY_MS: 5000
         run: node scripts/sync-hadith.mjs
 
@@ -42,9 +41,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "No new hadith pages to save."
           else
-            git commit -m "Sync hadith library pages"
+            git commit -m "Sync hadith library batch"
             git push origin main
           fi
-
-
-
