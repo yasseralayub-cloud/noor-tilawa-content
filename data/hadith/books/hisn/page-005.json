@@ -1,0 +1,1265 @@
+{
+  "book": {
+    "slug": "hisn",
+    "name": "Hisn al-Muslim",
+    "arabicName": "حصن المسلم",
+    "languagePair": "arabic_english",
+    "hadithCount": 268
+  },
+  "page": 5,
+  "perPage": 50,
+  "total": 268,
+  "totalPages": 6,
+  "hadiths": [
+    {
+      "id": 201,
+      "hadithNumber": "200",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "أَحَبَّـكَ الّذي أَحْبَبْـتَني لَه",
+        "heading": "الدعاء لمن قال إني أحبك في الله"
+      },
+      "english": {
+        "hadith": "Aḥabbaka ‘lladhī aḥbabtanī lah. May He for Whose sake you love me, love you. Reference: Abu Dawud 4/333. Al-Albani graded it good in Sahih Abu Dawud 3/965.",
+        "heading": "Chapter: To one who pronounces his love for you, for Allah’s sake",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 200",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 202,
+      "hadithNumber": "201",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "بارَكَ اللهُ لَكَ في أَهْلِكَ وَمالِك",
+        "heading": "الدعاء لمن عرض عليك ماله"
+      },
+      "english": {
+        "hadith": "Bārakallāhu laka fī ahlika wa mālik. May Allah bless you in your family and your property. Reference: Al-Bukhari, cf. Al-Asqalani, Fathul-BAri 4/88.",
+        "heading": "Chapter: To one who has offered you some of his wealth",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 201",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 203,
+      "hadithNumber": "202",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "بارَكَ اللهُ لَكَ في أَهْلِكَ وَمالِك، إِنَّما جَـزاءُ السَّلَفِ الْحَمْدُ والأَداء",
+        "heading": "الدعاء لمن أقرض عند القضاء"
+      },
+      "english": {
+        "hadith": "Bārakallāhu laka fī ahlika wa mālik, innamā jazā'us-salafi ‘l-ḥamdu wa‘l-adā'. May Allah bless you in your family and your wealth, surely the reward for a loan is praise and returning (what was borrowed). Reference: An-Nasa'i, 'Amalul-Yawm wal-Laylahp. 300, Ibn Majah 2/809. See also Al-Albani, Sahih Ibn Majah2/55.",
+        "heading": "Chapter: To the debtor when his debt is settled",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 202",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 204,
+      "hadithNumber": "203",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "اللّهُـمَّ إِنّـي أَعـوذُبِكَ أَنْ أُشْـرِكَ بِكَ وَأَنا أَعْـلَمْ، وَأَسْتَـغْفِرُكَ لِما لا أَعْـلَم",
+        "heading": "دعاء الخوف من الشرك"
+      },
+      "english": {
+        "hadith": "Allāhumma innī a`ūdhu bika an ushrika bika wa anā a`lam, wa astaghfiruka limā lā a`lam. O Allah, I seek refuge in You lest I associate anything with You knowingly, and I seek Your forgiveness for what I know not. Reference: Ahmad 4/403. See also Al-Albani, Sahihul-Jami' As-Saghir 3/233 and Sahihut-Targhib wat- Tarhib 1/19.",
+        "heading": "Chapter: For fear of shirk",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 203",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 205,
+      "hadithNumber": "204",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "وَفيكَ بارَكَ الله",
+        "heading": "الدعاء لمن قال بارك الله فيك"
+      },
+      "english": {
+        "hadith": "Wafīka bārakallāh. And may Allah bless you. Reference: Ibn As-Sunni, p. 138, (no. 278). See also Ibn Al-Qayyim, Al-Wdbil As-Sayyib, p. 304, with checking by Basheer Muhammad ?Uyoon.",
+        "heading": "Chapter: To someone who says \"May Allah bless you\"",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 204",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 206,
+      "hadithNumber": "205",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "اللّهُـمَّ لا طَيْـرَ إِلاّ طَيْـرُك، وَلا خَـيْرَ إِلاّ خَـيْرُك، وَلا إِلهَ غَيْـرُك",
+        "heading": "دعاء كراهية الطيرة"
+      },
+      "english": {
+        "hadith": "Allāhumma lā ṭayra illā ṭayruk, wa lā khayra illā khayruk, wa lā ilāha ghayruk. O Allah there is no portent other than Your portent, no goodness other than Your goodness, and none worthy of worship other than You. Reference: Ahmad 2/220, Ibn As-Sunni (no. 292). See also Al-Albani, Silsilatul-'Ahadlth As-Sahihah 3/54, (no. 1065). As for bodings of good, these used to please the Prophet (ﷺ) and so when he heard good words from someone, he used to say: \"We have taken from you a good portent from your mouth,\" Abu Dawud, Ahmad. See also Al-Albani, Silsilatul-'Ahadith As-Sahihah 2/363, and it is with Abu Ash-Shaikh Al-Asfahani in 'Akhlaqun-Nabiyy, pg. 270.",
+        "heading": "Chapter: The scorn of ascribing things to evil omens",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 205",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 207,
+      "hadithNumber": "206",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "بِسْـمِ اللهِ وَالْحَمْـدُ لله، ﴿سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ * وَإِنَّا إِلَى رَبِّنَا لَمُنقَلِبُونَ﴾ الحَمْـدُ لله، الحَمْـدُ لله، الحَمْـدُ لله، اللهُ أكْـبَر، اللهُ أكْـبَر، اللهُ أكْـبَر، سُـبْحانَكَ اللّهُـمَّ إِنّي ظَلَـمْتُ نَفْسي فَاغْـفِرْ لي، فَإِنَّهُ لا يَغْفِـرُ الذُّنوبَ إِلاّ أَنْـت",
+        "heading": "دعاء ركوب الدابة أو ما يقوم مقامها"
+      },
+      "english": {
+        "hadith": "Bismillāh, walḥamdulillāh. Subḥāna ‘lladhī sakhkhara lanā hādhā wa mā kunnā lahu muqrinīn. Wa innā ilā Rabbinā lamunqalibūn. Alḥamdulillāh, alḥamdulillāh, alḥamdulillāh, Allāhu Akbar, Allāhu Akbar, Allāhu Akbar, Subḥānaka ‘llāhumma innī ẓalamtu nafsī, faghfir lī, fa innahu lā yaghfirudh-dhunūba illā ant. With the Name of Allah. Praise is to Allah. Glory is to Him Who has provided this for us though we could never have had it by our efforts. Surely, unto our Lord, we are returning. Praise is to Allah. Praise is to Allah. Praise is to Allah. Allah is the Most Great. Allah is the Most Great. Allah is the Most Great. Glory is to You. O Allah, I have wronged my own soul. Forgive me, for surely none forgives sins but You. Reference: Abu Dawud 3/34, At-Tirmidhi 5/501. See also Al-Albani, Sahih At-Tirmidhi3/156.",
+        "heading": "Chapter: When mounting an animal or any means of transport",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 206",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 208,
+      "hadithNumber": "207",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "\"اللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ، ﴿سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ * وَإِنَّا إِلَى رَبِّنَا لَمُنقَلِبُونَ﴾ اللَّهُمَّ إِنّا نَسْأَلُكَ فِي سَفَرِنَا هَذَا البِرَّ وَالتَّقْوَى، وَمِنَ الْعَمَلِ مَا تَرْضَى، اللَّهُمَّ هَوِّنْ عَلَيْنَا سَفَرَنَا هَذَا وَاطْوِ عَنَّا بُعْدَهُ، اللَّهُمَّ أَنْتَ الصَّاحِبُ فِي السَّفَرِ، وَالْخَليفَةُ فِي الْأَهْلِ، اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ وَعْثَاءِ السَّفَرِ، وَكَآبَةِ الْمَنْظَرِ، وَسُوءِ الْمُنْقَلَبِ فِي الْمَالِ وَالْأَهْلِ\"،\nوإذا رَجَعَ قَالَهُنَّ وَزَادَ فِيهِنَّ: \"آيِبُونَ، تائِبُونَ، عَابِدُونَ، لِرَبِّنَا حَامِدُونَ\".",
+        "heading": "دعاء السفر"
+      },
+      "english": {
+        "hadith": "Ā’ibūna, tā'ibūna, `ābidūn, Li Rabbinā ḥāmidūn. Allah is the Most Great. Allah is the Most Great. Allah is the Most Great. Glory is to Him Who has provided this for us though we could never have had it by our efforts. Surely, unto our Lord we are returning. O Allah, we ask You on this our journey for goodness and piety, and for works that are pleasing to You. O Allah, lighten this journey for us and make its distance easy for us. O Allah, You are our Companion on the road and the One in Whose care we leave our family. O Allah, I seek refuge in You from this journey's hardships, and from the wicked sights in store and from finding our family and property in misfortune upon returning. (Upon returning recite the same again adding :) We return repentant to our Lord, worshipping our Lord, and praising our Lord. Reference: Muslim 2/978.",
+        "heading": "Chapter: For travel",
+        "narrator": "Allāhu Akbar, Allāhu Akbar, Allāhu Akbar, Subḥāna ‘l-ladhi sakhkhara lanā hādhā wa mā kunnā lahu muqrinīn. Wa innā ilā Rabbinā lamunqalibūn. Allāhumma innā nas'aluka fī safarinā hādha ‘l-birra wat-taqwā, Wa mina ‘l-`amali mā tarḍā, Allāhumma hawwin `alaynā safaranā hādhā waṭwi `annā bu`dah, Allāhumma antas-sāḥibu fis-safar, wa ‘l-khalīfatu fil-ahl, Allāhumma innī a`ūdhu bika min wa`thā'is-safar, wa ka'ābati ‘l-manẓar, wa sū'il-munqalabi fil-māli wa ‘l-ahl. (Upon returning recite the same again adding):"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 207",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 209,
+      "hadithNumber": "208",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "أللّـهُمَّ رَبَّ السَّـمواتِ السّـبْعِ وَما أَظْلَلَـن، وَرَبَّ الأَراضيـنَ السّـبْعِ وَما أقْلَلْـن، وَرَبَّ الشَّيـاطينِ وَما أَضْلَلْـن، وَرَبَّ الرِّياحِ وَما ذَرَيْـن، أَسْـأَلُـكَ خَيْـرَ هذهِ الْقَـرْيَةِ وَخَيْـرَ أَهْلِـها، وَخَيْـرَ ما فيها، وَأَعـوذُ بِكَ مِنْ شَـرِّها وَشَـرِّ أَهْلِـها، وَشَـرِّ ما فيها",
+        "heading": "دعاء دخول القرية أو البلدة"
+      },
+      "english": {
+        "hadith": "Allāhumma Rabbas-samāwātis-sab`i wa mā aẓlaln, Wa Rabba ‘l-arāḍīnas-sab`i wa mā aqlaln, wa Rabbash-shayāṭīni wa mā aḍlaln, wa Rabbar-riyāḥi wa mā dharayn. As'aluka khayra hādhihi ‘l-qaryah, wa khayra ahlihā, wa khayra māfīhā, wa a`ūdhu bika min sharrihā, wa sharri ahlihā, wa sharri mā fīhā. O Allah, Lord of the seven heavens and all they overshadow, Lord of the seven worlds and all they uphold, Lord of the devils and all they lead astray, Lord of the winds and all they scatter. I ask You for the goodness of this town, and for the goodness of its people, and for the goodness it contains. I seek refuge in You from its evil, from the evil of its people, and from the evil it contains. Reference: Al-Hakim who graded it authentic and Ath-Tfaahabi agreed 2/100, and Ibn As-Sunni (no. 524). Al-Hafidh graded it good in his checking of Al-'Athkdr 5/154. Ibn Baz said in Tuhfatul-'Akhydr p. 37, that An-Nasa'i recorded it with a good chain of narration.",
+        "heading": "Chapter: Upon entering a town or village",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 208",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 210,
+      "hadithNumber": "209",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "لا إلهَ إلاّ اللّه وحدَهُ لا شريكَ لهُ، لهُ المُلْـكُ ولهُ الحَمْـد، يُحْيـي وَيُميـتُ وَهُوَ حَيٌّ لا يَمـوت، بِيَـدِهِ الْخَـيْرُ وَهوَ على كلّ شيءٍ قدير",
+        "heading": "دعاء دخول السوق"
+      },
+      "english": {
+        "hadith": "Lā ilāha illallāh waḥdahu lā sharīka lah, Lahu ‘l-mulku wa lahu ‘l-ḥamd, Yuḥyī wa yumīt, wa huwa ḥayyun lā yamūt, Biyadihi ‘l-khayr, wa huwa `alā kulli shay'in Qadīr. None has the right to be worshipped but Allah alone, Who has no partner. His is the dominion and His is the praise. He brings life and He causes death, and He is living and does not die. In His Hand is all good, and He is Able to do all things. Reference: At-Tirmidhi 5/291, and Al-Hakim 1/538. Al-Albani graded it good in Sahih Ibn Majah 2/21 and Sahih At-Tirmidhi 3/152.",
+        "heading": "Chapter: When entering the market",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 209",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 211,
+      "hadithNumber": "210",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "بِسْـمِ اللهِ",
+        "heading": "الدعاء إذا تعس المركوب"
+      },
+      "english": {
+        "hadith": "Bismillāh. With the Name of Allah. Reference: Abu Dawud 4/296. Al-Albani graded it authentic in Sahih Abu Dawud 3/941.",
+        "heading": "Chapter: When the mounted animal (or mean of transport) stumbles",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 210",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 212,
+      "hadithNumber": "211",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "أَسْتَـوْدِعُكُـمُ اللَّهَ الَّذي لا تَضـيعُ وَدائِعُـه",
+        "heading": "دعاء المسافر للمقيم"
+      },
+      "english": {
+        "hadith": "Astawdi`ukumu ‘llāha ‘l-ladhi lā taḍī`u wadā'i`uh. I place you in the trust of Allah, whose trust is never misplaced. Reference: Ahmad 2/403, Ibn Majah 2/943. See also Al-Albani, Sahih Ibn Majah 2/133.",
+        "heading": "Chapter: Supplication of the traveller for the resident",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 211",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 213,
+      "hadithNumber": "212",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "أَسْتَـوْدِعُ اللَّهَ ديـنَكَ وَأَمانَتَـكَ، وَخَـواتيـمَ عَمَـلِك",
+        "heading": "دعاء المقيم للمسافر"
+      },
+      "english": {
+        "hadith": "Astawdi`ullāha dīnak, wa amānatak, wa khawātīma `amalik. I leave your religion in the care of Allah, as well as your safety, and the last of your deeds. Reference: Ahmad 2/7, At-Tirmidhi 5/499. See also Al-Albani, Sahih At-Tirmidhi 2/155.",
+        "heading": "Chapter: Supplication of the resident for the traveller",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 212",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 214,
+      "hadithNumber": "213",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "زَوَّدَكَ اللَّهُ التقْوى، وَغَفَـرَذَنْـبَكَ، وَيَسَّـرَ لَكَ الخَـيْرَ حَيْـثُما كُنْـت",
+        "heading": "دعاء المقيم للمسافر"
+      },
+      "english": {
+        "hadith": "Zawwadaka ‘llāhut-taqwā, wa ghafara dhanbak, wa yassara laka ‘l-khayra ḥaythu mā kunt. May Allah give you piety as your provision, forgive your sins, and make goodness easy for you wherever you are. Reference: At-Tirmidhi. See Al-Albani, Sahih At-Tirmidhi, 3/155.",
+        "heading": "Chapter: Supplication of the resident for the traveller",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 213",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 215,
+      "hadithNumber": "214",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "قَالَ جَابِرٌ رضي الله عنه: (كُنَّا إِذَا صَعَدْنَا كَبَّرْنَا، وَإِذَا نَزَلْنَا سَبَّحْنَا)",
+        "heading": "التكبير والتسبيح في سير السفر"
+      },
+      "english": {
+        "hadith": "Whenever we went up a hill we would say Allāhu Akbar (Allah is the Most Great) and when we descended we would say Subḥānallāh (Glory is to Allah). Reference: Al-Bukhari, cf. Al-Asqalani, Fathul-Bari 6/135.",
+        "heading": "Chapter: Takbir and Tasbih during travel",
+        "narrator": "-- Jabir (ra), said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 214",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 216,
+      "hadithNumber": "215",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "سَمِـعَ سـامِعٌ بِحَمْـدِ اللهِ وَحُسْـنِ بَلائِـهِ عَلَيْـنا. رَبَّنـا صـاحِبْـنا وَأَفْـضِل عَلَيْـنا عائِذاً باللهِ مِنَ النّـار",
+        "heading": "دعاء المسافر إذا أسحر"
+      },
+      "english": {
+        "hadith": "Sami`a sāmi`un biḥamdillāhi wa ḥusni balā'ihi `alaynā. Rabbanā ṣāḥibnā, wa afḍil `alaynā, `ā'idhan billāhi minan-nār. He Who listens has heard that we praise Allah for the good things He gives us. Our Lord, be with us and bestow Your favor upon us. I seek the protection of Allah from the Fire. Reference: Muslim 4/2086, the meaning of sami`a sāmi`un (who listens has heard) is that 'a witness has witnessed our praise of Allah due to His blessings and favor upon us.' It could also be read samma`a sāmi`un, in which case it means 'one who has heard this statement of mine will convey it to another and he will say it as well.' This is due to the attention given to the Thikr (remembrance of Allah) and supplications made during the early morning hours. The meaning of his saying 'Our Lord, be with us and bestow Your favor upon us' is: 'Our Lord, protect us and guard us. Bless us with Your numerous bounties, and avert from us every evil.' See An-Nawawi, Sharh Sahih Muslim 17/39.",
+        "heading": "Chapter: Prayer of the traveller as dawn approaches",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 215",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 217,
+      "hadithNumber": "216",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "أَعـوذُ بِكَلِـماتِ اللّهِ التّـامّاتِ مِنْ شَـرِّ ما خَلَـق",
+        "heading": "الدعاء إذا نزل منزلا في سفر أو غيره"
+      },
+      "english": {
+        "hadith": "A`ūdhu bikalimāti ‘llāhit-tāmmāti min sharri mā khalaq. I seek refuge in the Perfect Words of Allah from the evil of what He has created. Reference: Muslim 4/2080.",
+        "heading": "Chapter: Stopping or lodging somewhere in travel and otherwise",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 216",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 218,
+      "hadithNumber": "217",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "يُكَبِّرُ عَلَى كُلِّ شَرَفٍ ثَلاَثَ تَكْبِيرَاتٍ ثُمَّ يَقُولُ: لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ، لَهُ الْمُلْكُ، وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، آيِبُونَ، تَائِبُونَ، عَابِدُونَ، لِرَبِّنا حَامِدُونَ، صَدَقَ اللَّهُ وَعْدَهُ، وَنَصَرَ عَبْدَهُ، وَهَزَمَ الْأَحْزابَ وَحْدَهُ",
+        "heading": "ذكر الرجوع من السفر"
+      },
+      "english": {
+        "hadith": "Lā ilāha illallāh waḥdahu lā sharīka lah, lahu ‘l-mulku, walahu ‘l-ḥamd, wa Huwa `alā kulli shay'in Qadīr, ā'ibūna, tā'ibūna,`ābidūn, li Rabbinā ḥāmidūn, sadaqallāhu wa`dah, wa nasara `abdah, wa hazama ‘l-'aḥzāba waḥdah. From every elevated point say Allāhu Akbar (Allah is the Most Great) three times and then recite: None has the right to be worshipped but Allah alone, Who has no partner. His is the dominion and His is the praise, and He is Able to do all things. We return repentant to our Lord, worshipping our Lord, and praising our Lord. He fulfilled His Promise, He aided His slave, and He alone defeated the Confederates. Reference: Bukhari 7/163, Muslim 2/980. The Prophet (ﷺ) used to say this when returning from a campaign or from Hajj.",
+        "heading": "Chapter: While returning from travel",
+        "narrator": "From every elevated point say Allāhu Akbar (three times), and then recite:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 217",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 219,
+      "hadithNumber": "218",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "كَانَ النَّبِيُّ صلى الله عليه وسلم إِذَا أَتَاهُ الْأَمْرُ يَسُرُّهُ قَالَ: (الْحَمْدُ لِلَّهِ الَّذِي بِنِعْمَتِهِ تَتِمُّ الصَّالِحَاتُ) وَإِذَا أَتَاهُ الْأَمْرُ يَكْرَهُهُ قَالَ: (الْحَمْدُ لِلَّهِ عَلَى كُلِّ حَالٍ)",
+        "heading": "ما يقول من أتاه أمر يسره أو يكرهه"
+      },
+      "english": {
+        "hadith": "Alḥamdu lillāhi ‘lladhi bi ni`matihi tatimmuṣ-ṣāliḥāt. And if something happened that displeased him, he used to say: Alḥamdu lillāhi `alā kulli ḥāl. When something happened that pleased him, the Prophet (ﷺ) used to say: Praise is to Allah Who by His blessings all good things are perfected. And if something happened that displeased him, he used to say: Praise is to Allah in all circumstances. Reference: Ibn As-Sunni, 'Amalul-Yawm wal-Laylah, and Al-Hakim who graded it authentic 1/499. See also Al-Albani, Sahihul-Jami' As-Saghir 4/201.",
+        "heading": "Chapter: What to say upon receiving pleasing or displeasing news",
+        "narrator": "When something happened that pleased him, the Prophet (ﷺ) used to say:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 218",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 220,
+      "hadithNumber": "219",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "قَالَ النَّبِيُّ صلى الله عليه وسلم: (مَنْ صَلَّى عَلَيَّ صَلاَةً صَلَّى اللَّهُ عَلَيْهِ بِهَا عَشْراً)",
+        "heading": "فضل الصلاة على النبي ﷺ"
+      },
+      "english": {
+        "hadith": "\"Whoever prays for Allah's blessings upon me once, will be blessed for it by Allah ten times.\" Reference: Muslim 1/288.",
+        "heading": "Chapter: Excellence of sending prayers upon the Prophet (saws)",
+        "narrator": "-- The Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 219",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 221,
+      "hadithNumber": "220",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "وَقَالَ صلى الله عليه وسلم: (لاَ تَجْعَلُوا قَبْرِي عِيداً وَصَلُّوا عَلَيَّ؛ فَإِنَّ صَلاَتَكُم تَبْلُغُنِي حَيْثُ كُنْتُمْ)",
+        "heading": "فضل الصلاة على النبي ﷺ"
+      },
+      "english": {
+        "hadith": "\"Do not make my grave a place of ritual celebration, but pray for Allah's blessings upon me, for your blessings reach me from wherever you are. Reference: Abu Dawud 2/218, Ahmad 2/367. Al-Albani graded it authentic in Sahih Abu Dawud 2/383.",
+        "heading": "Chapter: Excellence of sending prayers upon the Prophet (saws)",
+        "narrator": "-- The Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 220",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 222,
+      "hadithNumber": "221",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "وَقَالَ صلى الله عليه وسلم: (الْبَخِيلُ مَنْ ذُكِرْتُ عِنْدَهُ فَلَمْ يُصَلِّ عَلَيَّ)",
+        "heading": "فضل الصلاة على النبي ﷺ"
+      },
+      "english": {
+        "hadith": "\"The miser is the one in whose presence I am mentioned yet does not pray for Allah's blessings upon me.\" Reference: At-Tirmidhi 5/551 and others. See also Al-Albani, Sahih At-Tirmidhi 3/177 and Sahihul-Jarai' As-Saghir 3/25.",
+        "heading": "Chapter: Excellence of sending prayers upon the Prophet (saws)",
+        "narrator": "-- The Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 221",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 223,
+      "hadithNumber": "222",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "وَقَالَ صلى الله عليه وسلم:(إِنَّ لِلَّهِ مَلاَئِكَةً سَيَّاحِينَ فِي الْأَرْضِ يُبَلِّغُونِي مِنْ أُمَّتِي السَّلاَمَ)",
+        "heading": "فضل الصلاة على النبي ﷺ"
+      },
+      "english": {
+        "hadith": "\"Indeed Allah has angels who roam the earth and they convey to me the greetings (or prayers of peace) of my Ummah (nation).\" Reference: An-Nasa'i, Al-Hakim 2/421. Al-Albani graded it authentic in Sahih An-Nasa'i 1/274.",
+        "heading": "Chapter: Excellence of sending prayers upon the Prophet (saws)",
+        "narrator": "-- The Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 222",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 224,
+      "hadithNumber": "223",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "وَقَالَ صلى الله عليه وسلم: (مَا مِنْ أَحَدٍ يُسَلِّمُ عَلَيَّ إِلاَّ رَدَّ اللَّهُ عَلَيَّ رُوحِيَ حَتَّى أَرُدَّ عَلَيْهِ السَّلاَمَ)",
+        "heading": "فضل الصلاة على النبي ﷺ"
+      },
+      "english": {
+        "hadith": "\"No one sends greetings (or prayers of peace) upon me but Allah returns my soul to me so that I may return his greetings.\" Reference: Abu Dawud (no. 2041). Al-Albani graded it good in Sahih Abu Dawud 1/383.",
+        "heading": "Chapter: Excellence of sending prayers upon the Prophet (saws)",
+        "narrator": "-- The Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 223",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 225,
+      "hadithNumber": "224",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم: (لاَ تَدْخُلُوا الْجَنَّةَ حَتَّى تُؤْمِنُوا، وَلاَ تُؤْمِنُوا حَتَّى تَحَابُّوا، أَوَلاَ أَدُلُّكُم عَلَى شَيْءٍ إِذَا فَعَلْتُمُوهُ تَحَابَبْتُم، أَفْشُوا السَّلاَمَ بَيْنَكُمْ)",
+        "heading": "إفشاء السلام"
+      },
+      "english": {
+        "hadith": "\"You shall not enter Paradise until you believe, and you have not believed until you love one another. Shall I tell you of something you can do to make you love one another? Spread the greetings of Salam (peace) amongst yourselves (i.e. between each other). Reference: Muslim 1/74 and others.",
+        "heading": "Chapter: Excellence of spreading the Islamic greeting",
+        "narrator": "-- The Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 224",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 226,
+      "hadithNumber": "225",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "ثَلاَثٌ مَنْ جَمَعَهُنَّ فَقَدْ جَمَعَ الْإِيمَانَ: الْإِنْصَافُ مِنْ نَفْسِكَ، وَبَذْلُ السَّلاَمِ لِلْعَالَمِ، وَالْإِنْفَاقُ مِنَ الإِقْتَارِ",
+        "heading": "إفشاء السلام"
+      },
+      "english": {
+        "hadith": "to be just, to spread greetings to all people and to spend (charitably) out of the little you have. Reference: Al-Bukhari, cf. Al-Asqalani, Fathul-Bari 1/82 as a statement of the Companion 'Ammar (RA).",
+        "heading": "Chapter: Excellence of spreading the Islamic greeting",
+        "narrator": "Three characteristics, whoever combines them, has completed his faith:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 225",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 227,
+      "hadithNumber": "226",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "وَعَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ رَضِيَ اللَّهُ عَنْهُمَا: أنَّ رَجُلاً سَأَلَ النَّبِيَّ صلى الله عليه وسلم أيُّ الْإِسْلاَمِ خَيْرٌ قَالَ: (تُطْعِمُ الطَّعَامَ، وَتَقْرأُ السَّلاَمَ عَلَى مَنْ عَرَفْتَ وَمَنْ لَمْ تَعْرِفْ)",
+        "heading": "إفشاء السلام"
+      },
+      "english": {
+        "hadith": "A man asked the Prophet (ﷺ), \"What is the best act of Islam?\" He said, \"To feed others and to give greetings of Salam (peace) to those whom you know and to those whom you do not know. \" Reference: Al-Bukhari, cf. Al-Asqalani, Fathul-Bari 1/55, Muslim 1/65.",
+        "heading": "Chapter: Excellence of spreading the Islamic greeting",
+        "narrator": "-- `Abdullah bin `Umar (RA) said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 226",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 228,
+      "hadithNumber": "227",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "إذَا سَلَّمَ عَلَيْكُمْ أَهْلُ الْكِتَابِ فَقُولُوا: وَعَلَيْكُمْ",
+        "heading": "كيف يرد السلام على الكافر إذا سلم"
+      },
+      "english": {
+        "hadith": "Wa `alaykum. If one of the People of the Scripture (i.e. Christians and Jews) greets you saying As-Salaamu `alaykum, then say (to him): And upon you . Reference: Al-Bukhari, cf. Al-Asqalani, Fathul-Bari 11/42, Muslim 4/1705.",
+        "heading": "Chapter: Returning a greeting to a disbeliever",
+        "narrator": "If one of the People of the Scripture (i.e. Christians and Jews) greets you, saying As-Salāmu `alaykum, then say (to him):"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 227",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 229,
+      "hadithNumber": "228",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "إِذَا سَمِعْتُمْ صِيَاحَ الدِّيَكَةِ فَاسْأَلُوا اللَّهَ مِنْ فَضْلِهِ؛ فَإِنَّهَا رَأَتْ مَلَكاً وَإِذَا سَمِعْتُمْ نَهِيقَ الْحِمَارِ فَتَعَوَّذُوا بِاللَّهِ مِنَ الشَّيطَانِ؛ فَإِنَّهُ رَأَى شَيْطَاناً",
+        "heading": "دعاء عند سماع صياح الديك ونهيق الحمار"
+      },
+      "english": {
+        "hadith": "-- When you hear the cock's crow, ask Allah for His favor upon you for surely it has seen an angel. When you hear the bray of a donkey, seek refuge in Allah from Satan, for surely it has seen a devil. Reference: Al-Bukhari, cf. Al-Asqalani, Fathul-Bari 6/350, Muslim 4/2092.",
+        "heading": "Chapter: Upon hearing a rooster crow or the braying of a donkey",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 228",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 230,
+      "hadithNumber": "229",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "إِذَا سَمِعْتُمْ نُبَاحَ الْكِلاَبِ وَنَهِيقَ الْحَمِيرِ بِاللَّيْلِ فَتَعَوَّذُوا بِاللَّهِ مِنْهُنَّ؛ فَإِنَّهُنَّ يَرَيْنَ مَا لاَ تَرَوْنَ",
+        "heading": "دعاء عند سماع نباح الكلاب بالليل"
+      },
+      "english": {
+        "hadith": "When you hear a dog barking or a donkey braying in the night, then seek refuge in Allah from them, for surely they have seen what you see not. Reference: Abu Dawud 4/327, Ahmad 3/306. Al-Albani graded it authentic in Sahih Abu Dawud 3/961.",
+        "heading": "Chapter: Upon hearing the barking of dogs at night",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 229",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 231,
+      "hadithNumber": "230",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "قال صلى الله عليه وسلم: \"اللَّهُم فأيما مؤمن سببته فاجعل ذلك له قربة إليك يوم القيامة\"",
+        "heading": "الدعاء لمن سببته"
+      },
+      "english": {
+        "hadith": "Allāhumma fa'ayyumā mu'minin sababtuhu faj`al dhālika lahu qurbatan ilayka yawma ‘l-qiyāmah. O Allah, whomever of the believers I have abused, give him the reward of a sacrificial slaughter for it on the Day of Resurrection. Reference: Al-Bukhari, cf. Al-Asqalani, Fathul-Bari 11/171, Muslim 4/2007. The wording in Muslim's report is: 'make it a purification for him and a source of mercy.",
+        "heading": "Chapter: For one you have insulted",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 230",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 232,
+      "hadithNumber": "231",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "قال صلى الله عليه وسلم: \"إِذَا كَانَ أَحَدُكُم مَادِحاً صَاحِبَهُ لاَ مَحَالَةَ فَلْيَقُلْ: أَحْسِبُ فُلاَناً وَاللَّهُ حَسِيبُهُ، وَلاَ أُزَكِّي عَلَى اللَّهِ أَحَداً، أَحْسِبُهُ – إِنْ كَانَ يَعْلَمُ ذَاكَ – كَذَا وَكَذَا\"",
+        "heading": "ما يقول المسلم إذا مدح المسلم"
+      },
+      "english": {
+        "hadith": "Aḥsibu fulānan wallāhu ḥasībuh wa lā uzakkī `alallāhi aḥada. If any of you praises his companion then let him say: I consider (such and such a person), and Allah is his Assessor, (meaning: and I cannot claim anyone to be pious before Allah) if you know of this (good character trait in the person) to be such and such (saying what he thinks is praiseworthy in that person). Reference: Muslim 4/2296.",
+        "heading": "Chapter: The etiquette of praising a fellow Muslim",
+        "narrator": "If any of you praises his companion then let him say:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 231",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 233,
+      "hadithNumber": "232",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "اللَّهُمَّ لاَ تُؤَاخِذْنِي بِمَا يَقُولُونَ وَاغْفِرْ لِي مَا لاَ يَعْلَمُونَ [وَاجْعَلْنِي خَيْرًا مِمَّا يَظُّنُّونَ]",
+        "heading": "ما يقول المسلم إذا زكي"
+      },
+      "english": {
+        "hadith": "Allāhumma lā tu'ākhidhnī bimā yaqūlūn, waghfir lī mā lā ya`lamūn [waj`alnī khayran mimmā yaẓunnūn]. O Allah, do not call me to account for what they say and forgive me for what they have no knowledge of [and make me better than they imagine]. Reference: Al-Bukhari, Al-'Adabul-Mufrad no. 761. See Al-Albani, Sahih Al-'Adabul-Mufrad (no. 585). The portion between brackets if from Al-Bayhaqi, Shu'ab Al-Iman 4/228, and comes another account.",
+        "heading": "Chapter: For the one that have been praised",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 232",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 234,
+      "hadithNumber": "233",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ، لَبَّيْكَ لاَ شَرِيكَ لَكَ لَبَّيْكَ، إِنَّ الْحَمْدَ والنِّعْمَة لَكَ والمُلْكُ، لَا شَرِيكَ لَكَ",
+        "heading": "كيف يلبي المحرم في الحج أو العمرة"
+      },
+      "english": {
+        "hadith": "Labbayk-Allāhumma labbayk, labbayka lā sharīka laka labbayk, inna ‘l-ḥamda, wanni`mata, laka wa ‘l-mulk, lā sharīka lak. I am here at Your service, O Allah, I am here at Your service. I am here at Your service, You have no partner, I am here at Your service. Surely the praise, and blessings are Yours, and the dominion. You have no partner. Reference: Al-Bukhari, cf. Al-Asqalani, Fathul-Bari 3/408, Muslim 2/841.",
+        "heading": "Chapter: The Talbiya for the one doing Hajj or 'Umrah",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 233",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 235,
+      "hadithNumber": "234",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "طَافَ النَّبيُّ صلى الله عليه وسلم بِالْبَيْتِ عَلَى بَعِيرٍ كُلَّمَا أَتَى الرُّكْنَ أَشَارَ إِلَيْهِ بِشَيْءٍ عِنْدَهُ وَكَبَّرَ",
+        "heading": "التكبير إذا أتي الركن الأسود"
+      },
+      "english": {
+        "hadith": "Allāhu Akbar (Allah is the Most Great)! Reference: Al-Bukhari, cf. Al-Asqalani, Fathul-Bari 3/476. See also 472. The 'something' that was referred to in this Hadith was a cane.",
+        "heading": "Chapter: The Takbîr passing the black stone",
+        "narrator": "-- The Prophet (ﷺ) performed Tawaf riding a camel. Every time he passed the corner (containing the Black Stone), he would point to it with something that he was holding and say:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 234",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 236,
+      "hadithNumber": "235",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "﴿رَبَّنَا آتِنَا في الدُّنْيَا حسَنَةً وفي الآخِرَةِ حسَنةً وقِنَا عذَابَ النَّارِ﴾",
+        "heading": "الدعاء بين الركن اليماني والحجر الأسود"
+      },
+      "english": {
+        "hadith": "Rabbanā ātinā fid-dunyā ḥasanah wa fi ‘l-ākhirati ḥasanah wa qinā `adhāban-nār. Our Lord, grant us the good things in this world, and the good things in the next life, and save us from the punishment of the Fire. Reference: Abu Dawud 2/179, Ahmad 3/411, Al-Baghawi, Sharhus-Sunnah 7/128. Al-Albani graded it good in Sahih Abu Dawud 1/354. The Ayat is from Surat Al-Baqarah, 2:201.",
+        "heading": "Chapter: Between the Yemeni corner and the black stone",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 235",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 237,
+      "hadithNumber": "236",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "(لَمَّا دَنَا النَّبِيُّ صلى الله عليه وسلم مِنَ الصَّفَا قَرَأَ: ﴿إِنَّ الصَّفَا وَالْمَرْوَةَ مِنْ شَعَآئِرِ اللَّهِ﴾ \"أَبْدَأُ بِمَا بَدَأَ اللَّهُ بِهِ\" فَبَدَأَ بِالصَّفَا فَرَقِيَ عَلَيْهِ حَتَّى رَأَى الْبَيْتَ، فَاسْتَقْبَلَ الْقِبْلَةَ، فَوَحَّدَ اللَّهَ وَكبَّرَهُ وَقَالَ: لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ، أَنْجَزَ وَعْدَهُ، وَنَصَرَ عَبْدَهُ، وَهَزَمَ الْأَحْزَابَ وَحْدَهُ، ثُمَّ دَعَا بَيْنَ ذلكَ. قَالَ مِثْلَ هَذَا ثَلاَثَ مَرَّاتٍ) الْحَدِيثُ.\nوَفِيهِ: (فَفَعَلَ عَلَى الْمَرْوَةِ كَمَا فَعَلَ عَلَى الصَّفَا)",
+        "heading": "دعاء الوقوف على الصفا والمروة"
+      },
+      "english": {
+        "hadith": "Innaṣ-Ṣafā wa ‘l-Marwata min sha`ā'irillāh. Abda'u bimā bada'allāhu bih. He began (his Sa`y) at Mount Safa climbing it, until he could see the House. He then faced the Qiblah repeating the words: Lā ilāha illallāh, Allāhu Akbar Then he said: Lā ilāha 'illallāh waḥdahu lā sharīka lah, Lahu ‘l-mulku wa lahu ‘l-ḥamd wa Huwa `alā kulli shay'in Qadīr, lā 'ilāha illallāhu waḥdahu, anjaza wa`dahu, wa naṣara `abdahu, wa hazama ‘l 'aḥzāba waḥdah. Then he would ask Allah for what he liked, repeating the same three times. He did at Mount Marwah as he did at Mount Safa. Whenever the Prophet (ﷺ) approached Mount Safa, he would recite: Surely Safa and Marwah are among the signs of Allah. I begin by that which Allah began. He began (his Sa'y) at Mount Safa climbing it until he could see the House. He then faced the Qiblah repeating the words: There is none worthy of worship but Allah, and Allah is the Most Great. Then he said: None has the right to be worshipped but Allah alone, Who has no partner, His is the dominion and His is the praise, and He is Able to do all things. None has the right to be worshipped but Allah alone, He fulfilled His Promise, He aided His slave, and He alone defeated Confederates. Then he would ask Allah for what he liked, repeating the same thing like this three times. He did at Mount Marwah as he did at Mount Safa. Reference: Muslim 2/888.",
+        "heading": "Chapter: When at Mount Safa and Mount Marwah",
+        "narrator": "Whenever the Prophet (ﷺ) approached Mount Safa, he would recite:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 236",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 238,
+      "hadithNumber": "237",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "خير الدعاء دعاء يوم عرفة ، وخيرُ ما قلت أنا والنبيُّون من قبلي :\nلا إله إلا الله وحدهُ لا شريك لهُ ، لهُ الملكُ ولهُ الحمدُ وهو على كل شيء قدير.",
+        "heading": "الدعاء يوم عرفة"
+      },
+      "english": {
+        "hadith": "The best invocation is that of the Day of Arafat, and the best that anyone can say is what I and the Prophets before me have said: Lā 'ilāha 'illallāhu waḥdahu lā sharīka lahu, lahul-mulku wa lahul-ḥamdu wa huwa `alā kulli shay'in qadīr. None has the right to be worshipped but Allah Alone, Who has no partner. His is the dominion and His is the praise, and He is Able to do all things. Reference: At-Tirmidhi. Al-Albani graded it good in Sahih At-Tirmidhi 3/184, and also Silsilatul-'Ahadith As-Sahihah 4/6.",
+        "heading": "Chapter: The Day of 'Arafah",
+        "narrator": "The Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 237",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 239,
+      "hadithNumber": "238",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "رَكِبَ صلى الله عليه وسلم الْقَصْوَاءَ حَتَّى أَتَى الْمَشْعَرَ الْحَرَامَ فَاسْتَقْبَلَ الْقِبْلَةَ (فَدَعَاهُ، وَكَبَّرَهُ، وَهَللَّهُ، وَوَحَّدَهُ) فَلَمْ يَزَلْ وَاقِفاً حَتَّى أَسْفَرَ جِدَّاً فَدَفَعَ قَبْلَ أَنْ تَطْلُعَ الشَّمسُ.",
+        "heading": "الذكر عند المشعر الحرام"
+      },
+      "english": {
+        "hadith": "'He (ﷺ) rode Al-Qaswa until he reached Al-MashAAar Al-Haram, he then faced the qiblah, supplicated to Allah, and extoled His greatness and oneness. He stood until the sun shone but left before it rose.' Reference: Muslim 2/891.",
+        "heading": "Chapter: Remembrance at Muzdalifa",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 238",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 240,
+      "hadithNumber": "239",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "يُكَبِّرُ كُلَّمَا رَمَى بِحَصَاةٍ عِنْدَ الْجِمَارِ الثَّلاَثِ، ثُمَّ يَتَقَدَّمُ، ويَقِفُ يَدْعُو مُسْتَقْبِلَ الْقِبلَةِ، رَافِعاً يَدَيْهِ بَعْدَ الْجَمْرَةِ الْأُولَى وَالثَّانِيَةِ. أَمَّا جَمْرَةُ الْعَقَبَةِ فَيَرْمِيهَا وَيُكَبِّرُ عِنْدَ كُلِّ حَصَاةٍ وَيَنْصَرِفُ وَلاَ يَقِفُ عِنْدَهَا",
+        "heading": "التكبير عند رمي الجمار مع كل حصاة"
+      },
+      "english": {
+        "hadith": "-- The Prophet (ﷺ) said Allāhu Akbar (Allah is the Most Great) with each pebble he threw at the three pillars. Then he went forward, stood facing the Qiblah, and raised his hands and called upon Allah. That was after (stoning) the first and second pillars. As for the third, he stoned it and called out Allāhu Akbar with every pebble he threw, but when he was finished he left without standing at it (for supplications). Reference: Al-Bukhari, cf. Al-Asqalani, Fathul-Bari 3/581, 3, 4, and Muslim",
+        "heading": "Chapter: Takbir when throwing each pebble at the Jamarat",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 239",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 241,
+      "hadithNumber": "240",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "سُـبْحانَ الله",
+        "heading": "ما يقول عند التعجب والأمر السار"
+      },
+      "english": {
+        "hadith": "Subḥānallāh! (Glory is to Allah). Reference: Al-Bukhari, cf. Al-Asqalani, Fathul-Bari 1/210, 390, 414 and Muslim 4/1857.",
+        "heading": "Chapter: At times of amazement and that which delights",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 240",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 242,
+      "hadithNumber": "241",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "اللهُ أَكْـبَر",
+        "heading": "ما يقول عند التعجب والأمر السار"
+      },
+      "english": {
+        "hadith": "Allāhu Akbar! (Allah is the Most Great) Reference: Al-Bukhari, cf. Al-Asqalani, Fathul-Bari 8/441. See also Al-Albani, Sahih At-Tirmidhi 2/103, 235, Ahmad 5/218.",
+        "heading": "Chapter: At times of amazement and that which delights",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 241",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 243,
+      "hadithNumber": "242",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "كَانَ النَّبيُّ صلى الله عليه وسلم إِذَا أَتَاهُ أَمْرٌ يَسُرُّهُ أَوْ يُسَرُّ بِهِ خَرَّ سَاجِداً شُكْراً لِلَّهِ تَبَارَكَ وَتَعَالَى",
+        "heading": "ما يفعل من أتاه أمر يسره"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ), upon receiving news which pleased him or which caused pleasure, would prostrate in gratitude to Allah blessed and exalted. Reference: Abu Dawud, Ibn Majah, At-Tirmidhi. See also Al-Albani, Sahih Ibn Majah 1/233, and 'Irwa'ul-Ghalil 2/226.",
+        "heading": "Chapter: Upon receiving pleasant news",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 242",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 244,
+      "hadithNumber": "243",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "ضَعْ يَدَكَ عَلَى الَّذِي تَألَّمَ مِنْ جَسَدِكَ وَقُلْ: \"بِسْمِ اللَّهِ\" ثَلاَثاً، وَقُلْ سَبْعَ مَرَّاتٍ: \"أَعُوذُ بِاللَّهِ وَقُدْرَتِهِ مِنْ شَرِّ مَا أَجِدُ وَأُحَاذِرُ\"",
+        "heading": "ما يفعل ويقول من أحس وجعاً في جسده"
+      },
+      "english": {
+        "hadith": "Bismillāh (three times). Then say seven times: A`ūdhu billāhi wa qudratihi min sharri mā ajidu wa uḥādhir. Put your hand on the place where you feel pain and say: With the Name of Allah (three times). Then say seven times: I seek refuge in Allah and in His Power from the evil of what I find and of what I guard against. Reference: Muslim 4/1728.",
+        "heading": "Chapter: When feeling some pain in the body",
+        "narrator": "Put your hand on the place where you feel pain and say:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 243",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 245,
+      "hadithNumber": "244",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "إِذَا رَأَى أَحَدُكُم مِنْ أَخِيهِ، أَوْ مِنْ نَفْسِهِ، أَوْ مِنْ مَالِهِ مَا يُعْجِبُهُ [فَلْيَدْعُ لَهُ بِالْبَرَكَةِ] فَإِنَّ الْعَيْنَ حَقٌّ",
+        "heading": "ما يقول من خشي أن يصيب شيئاً بعينه"
+      },
+      "english": {
+        "hadith": "If you see something from your brother, yourself or wealth which you find impressing, then invoke blessings for it, for the evil eye is indeed true. Reference: Ahmad 4/447, Ibn Majah, Malik. Al-Albani graded it authentic in Sahihul-Jami' As-Saghir 1/212. Also see Al-Arna'ut's checking of Ibn Al-Qayyim's Zadul-Ma'ad 4/170.",
+        "heading": "Chapter: When in fear of afflicting something with an (evil) eye from oneself",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 244",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 246,
+      "hadithNumber": "245",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "لا إلهَ إلاّ اللّهُ",
+        "heading": "ما يقال عند الفزع"
+      },
+      "english": {
+        "hadith": "Lā ilāha illallāh! There is none worthy of worship but Allah! Reference: Al-Bukhari, cf. Al-Asqalani, Fathul-Bari 6/181, Muslim 4/2208.",
+        "heading": "Chapter: When startled",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 245",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 247,
+      "hadithNumber": "246",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "بِسْمِ اللَّهِ وَاللَّهُ أَكْبَرُ [اللَّهُمَّ مِنْكَ وَلَكَ] اللَّهُمَّ تَقَبَّلْ مِنِّي",
+        "heading": "ما يقول عند الذبح أو النحر"
+      },
+      "english": {
+        "hadith": "Bismillāh wallāhu Akbar [Allāhumma minka wa lak] Allāhumma taqabbal minnī. With the Name of Allah, Allah is the Most Great! [O Allah, from You and to You.] O Allah, accept it from me. Reference: Muslim 3/ 1557, Al-Bayhaqi 9/287.",
+        "heading": "Chapter: When slaughtering or offering a sacrifice",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 246",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 248,
+      "hadithNumber": "247",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "أَعُوذُ بكَلِمَاتِ اللهِ التَّامَّاتِ الَّتِي لَا يُجَاوِزُهُنَّ بَرٌّ ولَا فَاجرٌ مِنْ شّرِّ مَا خَلقَ، وبَرَأَ وذَرَأَ، ومِنْ شَرِّ مَا يَنْزِلُ مِنَ السَّمَاءِ وِمنْ شَرِّ مَا يَعْرُجُ فيهَا، ومِن شَرِّ مَا ذَرَأَ في الأَرْضِ ومِنْ شَرِّ مَا يَخْرُجُ مِنْهَا، وِمنْ شَرِّ فِتَنِ اللَّيْلِ والنَّهارِ، ومِنْ شَرِّ كُلِّ طارِقٍ إِلَّا طَارِقاً يَطْرُقُ بخَيْرٍ يَا رَحْمَنُ",
+        "heading": "ما يقول لرد كيد مردة الشياطين"
+      },
+      "english": {
+        "hadith": "A`ūdhu bikalimāti ‘llāhit-tāmmāti ‘llatī lā yujāwizuhunna barrun wa lā fājirun min sharri mā khalaq, wa bara'a wa dhara', wa min sharri mā yanzilu minas-samā', wa min sharri mā ya`ruju fīhā, wa min sharri mā dhara'a fi ‘l-arḍ, wa min sharri ma yakhruju minhā, wa min sharri fitani ‘llayli wannahār, wa min sharri kulli ṭāriqin illā ṭāriqan yaṭruqu bikhayr yā Rahmān. I seek refuge in the Perfect Words of Allah -which neither the upright nor the corrupt may overcome - from the evil of what He created, of what He made, and of what He scattered, from the evil of what descends from the heavens, and of what rises up to them, from the evil of what He scattered in the earth, and of what emerges from it, from the evil trials of night and day, and from the evil of every night visitor, except the night visitor who comes with good. O Merciful One. Reference: Ahmad 3/419, with an authentic chain of narration, and Ibn As-Sunni (no. 637). Al-Arna'ut, graded its chain authentic in his checking of Al-'Aqidah At-Tahawiyyah p. 133. See also Majma'uz-Zawa'id, 10/127.",
+        "heading": "Chapter: To ward off the plot of the rebellious devils",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 247",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 249,
+      "hadithNumber": "248",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم: \"وَاللَّهِ إِنِّي لأَسْتَغفِرُ اللَّهَ وَأَتُوبُ إِلَيْهِ فِي الْيَوْمِ أَكْثَرَ مِنْ سَبْعِينَ مَرَّةٍ\"",
+        "heading": "الاستغفار والتوبة"
+      },
+      "english": {
+        "hadith": "\"By Allah, I seek the forgiveness of Allah, and repent to Him more than seventy times in a day. Reference: Al-Bukhari, cf. Al-Asqalani, Fathul-Bari 11/101.",
+        "heading": "Chapter: Seeking forgiveness and repentance",
+        "narrator": "-- Allah's Messenger (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 248",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 250,
+      "hadithNumber": "249",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "وَقَالَ صلى الله عليه وسلم: (يَا أَيُّهَا النَّاسُ تُوبُوا إِلَى اللَّهِ فَإِنِّي أَتُوبُ فِي الْيَوْمِ إِلَيْهِ مِائَةَ مَرَّةٍ)",
+        "heading": "الاستغفار والتوبة"
+      },
+      "english": {
+        "hadith": "\"O people, repent to Allah, for I verily repent to Him one hundred times a day. Reference: Muslim 4/2076.",
+        "heading": "Chapter: Seeking forgiveness and repentance",
+        "narrator": "-- Allah's Messenger (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 249",
+      "inBookRef": "",
+      "gradeArabic": ""
+    }
+  ]
+}

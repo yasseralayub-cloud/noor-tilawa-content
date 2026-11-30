@@ -1,0 +1,1265 @@
+{
+  "book": {
+    "slug": "hisn",
+    "name": "Hisn al-Muslim",
+    "arabicName": "حصن المسلم",
+    "languagePair": "arabic_english",
+    "hadithCount": 268
+  },
+  "page": 4,
+  "perPage": 50,
+  "total": 268,
+  "totalPages": 6,
+  "hadiths": [
+    {
+      "id": 151,
+      "hadithNumber": "150",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "أللّهُـمَّ اغْفِـرْ لي وَارْحَمْـني وَأَلْحِقْـني بِالرَّفـيقِ الأّعْلـى",
+        "heading": "دعاء المريض الذي يئس من حياته"
+      },
+      "english": {
+        "hadith": "Allāhumma’ghfir lī warḥamnī wa alḥiqnī bir-rafīqi ‘l-'A`alā. O Allah, forgive me and have mercy upon me, and join me with the highest companions (in Paradise). Reference: Al-Bukhari7/10, Muslim 4/1893.",
+        "heading": "Chapter: When the sick have renounced all hope of life",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 150",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 152,
+      "hadithNumber": "151",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "جعل النبي صلى الله عليه وسلم عند موته يدخل يديه في الماء فيمسح بهما وجههُ ويقول : لا إله إلا الله إن للموت لسكرات",
+        "heading": "دعاء المريض الذي يئس من حياته"
+      },
+      "english": {
+        "hadith": "Lā ilāha illallāh inna li ‘lmawti la’sakarāt. There is none worthy of worship but Allah, surely death has agonies. Reference: Al-Bukhari, cf. Al-Asqalani, Fathul-Bari 8/144. The Hadith also mention him using the Siivak (tooth stick).",
+        "heading": "Chapter: When the sick have renounced all hope of life",
+        "narrator": "As he was dying, the Prophet (ﷺ) dipped his hands in water and wiped his face saying:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 151",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 153,
+      "hadithNumber": "152",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "لا إلهَ إلاّ اللّهُ وَاللّهُ أَكْبَـر، لا إلهَ إلاّ اللّهُ وحْـدَهُ، لا إلهَ إلاّ اللّهُ وحْـدَهُ لا شَريكَ لهُ، لا إلهَ إلاّ اللّهُ لهُ المُلكُ ولهُ الحَمْد، لا إلهَ إلاّ اللّهُ وَلا حَـوْلَ وَلا قُـوَّةَ إِلاّ بِالله",
+        "heading": "دعاء المريض الذي يئس من حياته"
+      },
+      "english": {
+        "hadith": "Lā ilāha illallāh wallāhu Akbar, lā ilāha illallāhu waḥdah, lā ilāha illallāh waḥdahu lā sharīka lah, lā ilāha illallāh lahu ‘l-mulku wa lahu ‘l-ḥamd, lā ilāha illallāh wa lā ḥawla wa lā quwwata illā billāh. There is none worthy of worship but Allah, Allah is the Most Great. None has the right to be worshipped but Allah alone. None has the right to be worshipped but Allah alone, Who has no partner. There is none worthy of worship but Allah, His is the dominion and His is the praise. There is none worthy of worship but Allah, there is no power and no might but by Allah. Reference: At-Tirmidhi and Ibn Majah. See also Al-Albani, Sahih At-Tirmidhi 3/152 and Sahih Ibn Majah 2/317.",
+        "heading": "Chapter: When the sick have renounced all hope of life",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 152",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 154,
+      "hadithNumber": "153",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "من كان آخر كلامه \"لا إله إلا الله\" دخل الجنة",
+        "heading": "تلقين المحتضر لا إله إلا الله"
+      },
+      "english": {
+        "hadith": "\"There is none worthy of worship but Allah\" will enter Paradise. Reference: Abu Dawud 3/190. See also Al-Albani, Sahihul-Jami' As-Saghir 5/432.",
+        "heading": "Chapter: Instruction for the one nearing death",
+        "narrator": "Lā ilāha illallāh Whoever dies with the last words (whose meaning is):"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 153",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 155,
+      "hadithNumber": "154",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "إِنّا للهِ وَإِنَا إِلَـيْهِ راجِعـون ، اللهُـمِّ اْجُـرْني في مُصـيبَتي، وَاخْلُـفْ لي خَيْـراً مِنْـها",
+        "heading": "دعاء من أصيب بمصيبة"
+      },
+      "english": {
+        "hadith": "Innā lillāhi wa innā ilayhi rāji`ūn, Allāhumma-jurni fī muṣībatī wa 'khluf lī khayran minhā. We are from Allah and unto Him we return. O Allah take me out of my plight and bring to me after it something better. Reference: Muslim 2/632.",
+        "heading": "Chapter: For one afflicted by a calamity",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 154",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 156,
+      "hadithNumber": "155",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "اللهُـمِّ اغْفِـرْ لِـفلان (باسـمه) وَارْفَعْ دَرَجَتَـهُ في المَهْـدِييـن ، وَاخْـلُفْـهُ في عَقِـبِهِ في الغابِـرين، وَاغْفِـرْ لَنـا وَلَـهُ يا رَبَّ العـالَمـين، وَافْسَـحْ لَهُ في قَبْـرِهِ وَنَـوِّرْ لَهُ فيه",
+        "heading": "الدعاء عند إغماض الميت"
+      },
+      "english": {
+        "hadith": "Allāhumma’ghfir li (name of the person) warfa` darajatahu fi ‘l-mahdiyyīn, wakhlufhu fī `aqibihi fi ‘l-ghābirīn, wagh’fir-lanā wa lahu yā Rabba ‘l-`ālamīn, wafsaḥ lahu fī qabrihi wa nawwir lahu fīh. O Allah, forgive [name of the person] and elevate his station among those who are guided. Send him along the path of those who came before, and forgive us and him, O Lord of the worlds. Enlarge for him his grave, and shed light upon him in it. Reference: Muslim 2/634.",
+        "heading": "Chapter: When closing the eyes of the deceased",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 155",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 157,
+      "hadithNumber": "156",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "اللهُـمِّ اغْفِـرْ لَهُ وَارْحَمْـه ، وَعافِهِ وَاعْفُ عَنْـه ، وَأَكْـرِمْ نُزُلَـه ، وَوَسِّـعْ مُدْخَـلَه ، وَاغْسِلْـهُ بِالْمـاءِ وَالثَّـلْجِ وَالْبَـرَدْ ، وَنَقِّـهِ مِنَ الْخطـايا كَما نَـقّيْتَ الـثَّوْبَ الأَبْيَـضَ مِنَ الدَّنَـسْ ، وَأَبْـدِلْهُ داراً خَـيْراً مِنْ دارِه ، وَأَهْلاً خَـيْراً مِنْ أَهْلِـه ، وَزَوْجَـاً خَـيْراً مِنْ زَوْجِه ، وَأَدْخِـلْهُ الْجَـنَّة ، وَأَعِـذْهُ مِنْ عَذابِ القَـبْر [وَعَذابِ النّـار]",
+        "heading": "الدعاء للميت في الصلاة عليه"
+      },
+      "english": {
+        "hadith": "Allāhumma’ghfir lahu warḥamh, wa `āfihi, wa`fu `anh, wa akrim nuzulah, wa wassi` mudkhalah, wagh’silhu bi ‘lmā'i wath-thalji walbarad, wa naqqihi mina ‘l-khaṭāyā kamā naqqaytath-thawba ‘l-abyaḍa minad-danas, wa abdilhu dāran khayran min dārih, wa ahlan khayran min ahlih, wa zawjan khayran min zawjih, wa adkhilhu ‘l-jannah, wa a`idhhu min `adhābi ‘l-qabri [wa `adhābin-nār]. O Allah, forgive him and have mercy on him, and give him strength and pardon him. Be generous to him, and cause his entrance to be wide, and wash him with water and snow and hail. Cleanse him of his transgressions as white cloth is cleansed of stains. Give him an abode better than his home, and a family better than his family, and a wife better than his wife. Take him into Paradise, and protect him from the punishment of the grave [and from the punishment of Hell-fire]. Reference: Muslim 2/663.",
+        "heading": "Chapter: For the deceased at the funeral prayer",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 156",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 158,
+      "hadithNumber": "157",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "اللهُـمِّ اغْفِـرْ لِحَيِّـنا وَمَيِّتِـنا، وَشـاهِدِنا وَغائِبِـنا ، وَصَغيـرِنا وَكَبيـرِنا ، وَذَكَـرِنا وَأُنْثـانا . اللهُـمِّ مَنْ أَحْيَيْـتَهُ مِنّا فَأَحْيِـهِ عَلى الإِسْلام ، وَمَنْ تَوَفَّـيْتَهُ مِنّا فَتَوَفَّـهُ عَلى الإِيـمان ، اللهُـمِّ لا تَحْـرِمْنـا أَجْـرَه ، وَلا تُضِـلَّنا بَعْـدَه",
+        "heading": "الدعاء للميت في الصلاة عليه"
+      },
+      "english": {
+        "hadith": "Allāhumma’ghfir liḥayyinā, wa mayyitinā, wa shāhidinā, wa ghā'ibinā, wa ṣaghīrinā wa kabīrinā, wa dhakarinā wa unthānā. Allāhumma man aḥyaytahu minnā fa aḥyihi `ala ‘l-Islām, wa man tawaffaytahu minnā fatawaffahu `alal-īmān, Allāhumma lā taḥrimnā ajrah wa lā tuḍillanā ba`dah. O Allah forgive our living and our dead, those who are with us and those who are absent, our young and our old, our menfolk and our womenfolk. O Allah, whomever you give life from among us give him life in Islam, and whomever you take away from us take him away in Faith. O Allah, do not forbid us their reward and do not send us astray after them. Reference: Ibn Majah 1/480, Ahmad 2/368. See also Al-Albani, Sahih Ibn Majah 1/251.",
+        "heading": "Chapter: For the deceased at the funeral prayer",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 157",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 159,
+      "hadithNumber": "158",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "اللهُـمِّ إِنَّ فُلانَ بْنَ فُلانٍ في ذِمَّـتِك ، وَحَبْـلِ جِـوارِك ، فَقِـهِ مِنْ فِتْـنَةِ الْقَـبْرِ وَعَذابِ النّـار ، وَأَنْتَ أَهْلُ الْوَفـاءِ وَالْـحَقِّ ، فَاغْفِـرْ لَهُ وَارْحَمْـهُ ، إِنَّكَ أَنْتَ الغَـفورُ الـرَّحيم",
+        "heading": "الدعاء للميت في الصلاة عليه"
+      },
+      "english": {
+        "hadith": "Allāhumma inna [name the person] fī dhimmatik, wa ḥabli jiwārik, faqihi min fitnati ‘l-qabri wa `adhābin-nār, wa anta ahlu ‘l-wafā'i wa ‘l-ḥaqq. Faghfir lahu warḥamh innaka anta ‘l-Ghafūrur-Raḥīm. O Allah, surely [name the person] is under Your protection, and in the rope of Your security, so save him from the trial of the grave and from the punishment of the Fire. You fulfill promises and grant rights, so forgive him and have mercy on him. Surely You are Most Forgiving, Most Merciful. Reference: Ibn Majah, Abu Dawud 3/211. See also Al Albani, Sahih Ibn Majah 1/251.",
+        "heading": "Chapter: For the deceased at the funeral prayer",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 158",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 160,
+      "hadithNumber": "159",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "اللهُـمِّ عَبْـدُكَ وَابْنُ أَمَـتِك، احْتـاجَ إِلى رَحْمَـتِك، وَأَنْتَ غَنِـيٌّ عَنْ عَذابِـه، إِنْ كانَ مُحْـسِناً فَزِدْ في حَسَـناتِه، وَإِنْ كانَ مُسـيئاً فَتَـجاوَزْ عَنْـه",
+        "heading": "الدعاء للميت في الصلاة عليه"
+      },
+      "english": {
+        "hadith": "Allāhumma `abduka wabnu 'amatik iḥtāja ilā raḥmatik, wa anta ghaniyyun `an `adhābih, in kāna muḥsinan fazid fī ḥasanātih, wa in kāna musī'an fatajāwaz `anh. O Allah, Your male slave and the child of Your female slave is in need of Your mercy, and You are not in need of his torment. If he was pious then increase his rewards and if he was a transgressor then pardon him. Reference: Al-Hakim 1/359 who graded it authentic and Ath-Thahabi agreed with him. See also Al-Albani, Ahkamul-Jana'iz, p. 125.",
+        "heading": "Chapter: For the deceased at the funeral prayer",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 159",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 161,
+      "hadithNumber": "160",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "\"اللهم أعذه من عذاب القبر \"\nوإن قال: \"اللهم اجعله فرطاً وذخراً لوالديه ، وشفيعاً مجاباً . اللهم ثقل به موازينها وأعظم به أجورهما ، وألحقهُ بصالح المؤمنين ، واجعلهُ في كفالة إبراهيم ، وقه برحمتك عذاب الجحيم ، وأبدله داراً خيراً من داره ، وأهلاً خيراً من أهله ، اللهم اغفر لاسلافنا ، وأفراطنا ، ومن سبقنا بالإيمان \" فحسن",
+        "heading": "الدعاء للفرط في الصلاة عليه"
+      },
+      "english": {
+        "hadith": "] Allāhumma ‘j`alhu faraṭan wa dhukhran liwālidayh, wa shafī`an mujāban. Allāhumma thaqqil bihi mawāzīnahumā wa a`ẓim bihi ujūrahumā, wa alḥiqhu biṣāliḥi ‘l-mu'minīn, waj`alhu fī kafālati Ibrāhīm, wa qihi biraḥmatika `adhāba ‘l-jaḥīm, wa abdilhu dāran khayran min dārih, wa ahlan khayran min ahlih, Allāhumma’ghfir li aslāfinā wa afrāṭinā wa man sabaqanā bil īmān. O Allah, protect him from the torment of the grave. [It is also good to say:] O Allah, make him a precursor, a forerunner and a treasure for his parents and an answered intercessor. O Allah, make him weigh heavily in their scales (of good) and magnify their reward. Make him join the righteous of the believers. Place him in the care of Ibrahim. Save him by Your mercy from the torment of Hell. Give him a home better than his home, and a family better than his family. O Allah, forgive those who have gone (i.e. passed away) before us, our children lost (by death), and those who have preceded us in Faith. Reference: Ibn Qudamah, Al-Mughni 3/416 and Ad-Duroosul-Muhimmah li-Aammatil-'Ummah, pg. 15, by Shaikh 'Abdul-'Aziz bin Baz.",
+        "heading": "Chapter: When the deceased is a child, during the funeral prayer",
+        "narrator": "Allāhumma a`idh’hu min `adhābi ‘l-qabr [or say:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 160",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 162,
+      "hadithNumber": "161",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "اللهُـمِّ اجْعَلْـهُ لَنا فَرَطـاً، وَسَلَـفاً وَأَجْـراً",
+        "heading": "الدعاء للفرط في الصلاة عليه"
+      },
+      "english": {
+        "hadith": "Allāhumma’j`alhu lanā faraṭan, wa salafan, wa ajra. O Allah, make him for us a precursor, a forerunner and a cause of reward. Reference: Al-Hasan (Al-Basri) used to recite Surat Al-Fatihah for a child's funeral and then say this. Al-Bukhari, Kitabul-Jana'iz, p. 65.",
+        "heading": "Chapter: When the deceased is a child, during the funeral prayer",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 161",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 163,
+      "hadithNumber": "162",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "\"إن لله ما أخذ وله ما أعطى . وكل شيء عنده بأجل مُسمى ... فلتصبر ولتحتسب \"\nوإن قال : \"أعظم الله أجرك ، وأحسن عزاءك وغفر لميتك\" فحسن",
+        "heading": "دعاء التعزية"
+      },
+      "english": {
+        "hadith": "] A`ẓamallāhu ajrak, wa 'aḥsana `azā'ak, wa ghafara limayyitik. Surely, Allah takes what is His, and what He gives is His, and to all things He has appointed a time... so have patience and be rewarded.1 May Allah magnify your reward, and make perfect your bereavement, and forgive your departed.2 Reference: 1 Al-Bukhari 2/80, Muslim 2/636. 2An-Nawawi, Kitabul-'Athkar, p. 126.",
+        "heading": "Chapter: Condolence",
+        "narrator": "Inna lillāhi mā akhadh, wa lahu mā a`tā, wa kullu shay'in `indahu bi ajalin musammā . . . faltaṣbir wa ‘l-taḥtasib . [Also good to say:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 162",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 164,
+      "hadithNumber": "163",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "بِسْـمِ اللهِ وَعَلـى سُـنَّةِ رَسـولِ الله",
+        "heading": "دعاء عند إدخال الميت القبر"
+      },
+      "english": {
+        "hadith": "Bismillāh wa `alā sunnati Rasūlillāh. With the Name of Allah, and according to the Sunnah of the Messenger of Allah. Reference: Abu Dawud 3/314 with an authentic chain. Ahmad also recorded it with the wording: With the Name of Allah, and according to the religion of the Messenger of Allah. Its chain is also authentic.",
+        "heading": "Chapter: Placing the deceased in the grave",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 163",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 165,
+      "hadithNumber": "164",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "اللَّهُمَّ اغْفِرْ لَهُ اللَّهُمَّ ثَبِّتْهُ",
+        "heading": "دعاء بعد دفن الميت"
+      },
+      "english": {
+        "hadith": "Allāhumma’ghfir lah Allāhumma thabbit’h. O Allah, forgive him. O Allah, strengthen him. Reference: The Prophet (ﷺ) used to stop after burying the dead and say to the people: \"Ask Allah to forgive your brother and pray for him to be strengthened, for indeed he is now being questioned.\" Abu Dawud 3/315, and Al-Hakim 1/370 who graded it authentic and Ath-Thahabi agreed.",
+        "heading": "Chapter: After burying the deceased",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 164",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 166,
+      "hadithNumber": "165",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "السَّلامُ عَلَـيْكُمْ أَهْلَ الدِّيارِ مِنَ المؤْمِنيـنَ وَالْمُسْلِمين، وَإِنّا إِنْ شاءَ اللهُ بِكُـمْ لاحِقـون، نَسْـاَلُ اللهَ لنـا وَلَكُـمْ العـافِيَة",
+        "heading": "دعاء زيارة القبور"
+      },
+      "english": {
+        "hadith": "Assalāmu `alaykum ahlad-diyāri minal-mu'minīna wa ‘l-muslimīn, wa innā in shā' Allāhu bikum lāḥiqūn nas'alullāha lanā wa lakumul-`āfiyah. Peace be upon you, people of this abode, from among the believers and those who are Muslims, and we, by the Will of Allah, shall be joining you. [May Allah have mercy on the first of us and the last of us] I ask Allah to grant us and you well-being. Reference: Muslim 2/671, Ibn Majah 1/494, the portion brackets is from Muslim 2/671.",
+        "heading": "Chapter: Visiting the graves",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 165",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 167,
+      "hadithNumber": "166",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "اللّهُـمَّ إِنَّـي أَسْـأَلُـكَ خَيْـرَها، وَأَعـوذُ بِكَ مِنْ شَـرِّها",
+        "heading": "دعاء الريح"
+      },
+      "english": {
+        "hadith": "Allāhumma innī as'aluka khayrahā, wa a`ūdhu bika min sharrihā. O Allah, I ask You for the good of it, and seek refuge in You against its evil. Reference: Abu Dawud 4/326, Ibn Majah 2/1228. See also Al-Albani, Sahih Ibn Majah 2/305.",
+        "heading": "Chapter: During a wind storm",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 166",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 168,
+      "hadithNumber": "167",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "اللّهُـمَّ إِنَّـي أَسْـأَلُـكَ خَيْـرَها، وَخَيْـرَ ما فيهـا، وَخَيْـرَ ما اُرْسِلَـتْ بِه، وَأَعـوذُ بِكَ مِنْ شَـرِّها، وَشَـرِّ ما فيهـا، وَشَـرِّ ما اُرْسِلَـتْ بِه",
+        "heading": "دعاء الريح"
+      },
+      "english": {
+        "hadith": "Allāhumma innī as'aluka khayrahā, wa khayra mā fīhā, wa khayra mā ursilat bih, wa a`ūdhu bika min sharrihā, wa sharri mā fīhā, wa sharri mā ursilat bih. O Allah, I ask You for the good of it, for the good of what it contains, and for the good of what is sent with it. I seek refuge in You from the evil of it, from the evil of what it contains, and from the evil that is sent with it. Reference: Muslim 2/616, Al-Bukhari 4/76.",
+        "heading": "Chapter: During a wind storm",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 167",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 169,
+      "hadithNumber": "168",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "سُبْـحانَ الّذي يُسَبِّـحُ الـرَّعْدُ بِحَمْـدِهِ، وَالملائِكـةُ مِنْ خيـفَته",
+        "heading": "دعاء الرعد"
+      },
+      "english": {
+        "hadith": "Subḥāna ‘l-ladhī yusabbiḥur-ra`du bi ḥamdihi wa ‘l-malā'ikatu min khīfatih. Glory is to Him Whom thunder and angels glorify due to fear of Him. Reference: Whenever Abdullah bin Zubair (RA) would hear thunder, he would abandon all conversation and say this supplication. See Al-Muwatta' 2/992. It was graded authentic by Al-Albani as a statement of Abdullah bin Zubayr only.",
+        "heading": "Chapter: Upon hearing thunder",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 168",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 170,
+      "hadithNumber": "169",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "اللّهُمَّ اسْقِـنا غَيْـثاً مُغيـثاً مَريئاً مُريـعاً، نافِعـاً غَيْـرَ ضار، عاجِـلاً غَـيْرَ آجِل",
+        "heading": "من أدعية الاستسقاء"
+      },
+      "english": {
+        "hadith": "Allāhumma ‘asqinā ghaythan mughīthan marī'an murī`a, nāfi`an ghayra ḍārr, `ājilan ghayra ājil. O Allah, shower upon us abundant rain, beneficial not harmful, swiftly and not delayed. Reference: Abu Dawud 1/303. See also Al-Albani SahihAbu Dawud 1/216.",
+        "heading": "Chapter: For rain",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 169",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 171,
+      "hadithNumber": "170",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "اللّهُمَّ أغِثْنـا، اللّهُمَّ أغِثْنـا، اللّهُمَّ أغِثْنـا",
+        "heading": "من أدعية الاستسقاء"
+      },
+      "english": {
+        "hadith": "Allāhumma aghithnā, Allāhumma aghithnā, Allāhumma aghithnā. O Allah, send us rain. O Allah, send us rain. O Allah, send us rain. Reference: Al-Bukhari 1/224, Muslim 2/613.",
+        "heading": "Chapter: For rain",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 170",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 172,
+      "hadithNumber": "171",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "اللّهُمَّ اسْقِ عِبادَكَ وَبَهـائِمَك، وَانْشُـرْ رَحْمَـتَكَ وَأَحْيِي بَلَـدَكَ المَيِّـت",
+        "heading": "من أدعية الاستسقاء"
+      },
+      "english": {
+        "hadith": "Allāhumma’sqi `ibādaka wa bahā'imak, wanshur raḥmatak, wa aḥyi baladaka ‘l-mayyit O Allah, give water to Your slaves, and Your livestock, and spread Your mercy, and revive Your dead land. Reference: Abu Dawud 1/305. Al-Albani graded it good in Sahih Abu Dawud 1/218.",
+        "heading": "Chapter: For rain",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 171",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 173,
+      "hadithNumber": "172",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "اللّهُمَّ صَيِّـباً نافِـعاً",
+        "heading": "الدعاء إذا رأى المطر"
+      },
+      "english": {
+        "hadith": "Allāhumma ṣayyiban nāfi`a. O Allah, (bring) beneficial rain clouds. Reference: Al-Bukhari, cf. Al-Asqalani, Fathul-Bari 2/518.",
+        "heading": "Chapter: When it rains",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 172",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 174,
+      "hadithNumber": "173",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "مُطِـرْنا بِفَضْـلِ اللهِ وَرَحْمَـتِه",
+        "heading": "الذكر بعد نزول المطر"
+      },
+      "english": {
+        "hadith": "Muṭirnā bifaḍlillāhi wa raḥmatih. We have been given rain by the grace and mercy of Allah. Reference: Al-Bukhari 1/205, Muslim 1/83.",
+        "heading": "Chapter: After rainfall",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 173",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 175,
+      "hadithNumber": "174",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "اللّهُمَّ حَوالَيْنا وَلا عَلَيْـنا، اللّهُمَّ عَلى الآكـامِ وَالظِّـراب، وَبُطـونِ الأوْدِية، وَمَنـابِتِ الشَّجـر",
+        "heading": "من أدعية الاستصحاء"
+      },
+      "english": {
+        "hadith": "Allāhumma ḥawālaynā wa lā `alaynā. Allāhumma `ala ‘l-ākāmi waẓ-ẓirāb, wa buṭūni ‘l-awdiyati, wa manābitish-shajar. O Allah, let the rain fall around us and not upon us, O Allah, (let it fall) on the pastures, hills, valleys, and the roots of trees. Reference: Al-Bukhari 1/224, Muslim 1/614",
+        "heading": "Chapter: Asking for clear skies",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 174",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 176,
+      "hadithNumber": "175",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "اللهُ أَكْـبَر، اللّهُمَّ أَهِلَّـهُ عَلَيْـنا بِالأمْـنِ وَالإيمـان، والسَّلامَـةِ والإسْلام، وَالتَّـوْفيـقِ لِما تُحِـبُّ رَبَّنـا وَتَـرْضـى، رَبُّنـا وَرَبُّكَ الله",
+        "heading": "دعاء رؤية الهلال"
+      },
+      "english": {
+        "hadith": "Allāhu Akbar, Allāhumma ahillahu `alayna bi ‘l-amni wa ‘l-īmān, was-salāmati wa ‘l-'Islām, wat-tawfīqi limā tuḥibbu Rabbanā wa tarḍā, Rabbunā wa Rabbukallāh. Allah is the Most Great. O Allah, bring us the new moon with security and Faith, with peace and in Islam, and in harmony with what our Lord loves and what pleases Him. Our Lord and your Lord is Allah. Reference: At-Tirmidhi 5/504, Ad-Darimi 1/336. See also Al-Albani, Sahih At-Tirmidhi 3/157.",
+        "heading": "Chapter: Upon sighting the crescent moon",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 175",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 177,
+      "hadithNumber": "176",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "ذَهَـبَ الظَّمَـأُ، وَابْتَلَّـتِ العُـروق، وَثَبَـتَ الأجْـرُ إِنْ شـاءَ الله",
+        "heading": "الدعاء عند إفطار الصائم"
+      },
+      "english": {
+        "hadith": "Dhahabaẓ-ẓama', wabtallati ‘l-`urūq, wa thabata ‘l-'ajru in shā Allāh. The thirst is gone, the veins are moistened, and the reward is confirmed, if Allah wills. Reference: Abu Dawud 2/306 and others. See also Al- Albani, Sahihul-Jami' As-Saghir 4/209.",
+        "heading": "Chapter: Upon breaking fast",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 176",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 178,
+      "hadithNumber": "177",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "اللّهُـمَّ إِنَّـي أَسْـأَلُـكَ بِرَحْمَـتِكَ الّتي وَسِـعَت كُلَّ شيء، أَنْ تَغْـفِرَ لي",
+        "heading": "الدعاء عند إفطار الصائم"
+      },
+      "english": {
+        "hadith": "Allāhumma innī as'aluka bi raḥmatika ‘l-latī wasi`at kulla shay' an taghfira lī. O Allah, I ask You by Your mercy, which encompasses all things, that You forgive me. Reference: Ibn Majah 1/557 from a supplication of Abdullah bin 'Amr. Al-Hafidh graded it as good in his checking of An-Nawawi's Kitabul-'Athkdr. See Sharhul- Athkar 4/342.",
+        "heading": "Chapter: Upon breaking fast",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 177",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 179,
+      "hadithNumber": "178",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "إِذَا أَكَلَ أَحَدُكُمْ طَعَاماً فَلْيَقُلْ بِسْمِ اللَّهِ، فَإِنْ نَسِيَ فِي أَوَّلِهِ فَلْيَقُلْ بسمِ اللَّهِ فِي أَوَّلِهِ وَآخِرِهِ",
+        "heading": "الدعاء قبل الطعام"
+      },
+      "english": {
+        "hadith": "Bismillāh. And if you forget then when you remember, say: Bismillāhi fī awwalihi wa ākhirih. When anyone of you begins eating, say: With the Name of Allah. And if you forget then, when you remember, say: With the Name of Allah, in the beginning, and in the end. Reference: Abu Dawud 3/347, At-Tirmidhi 4/288. See Al- Albani's Sahih At-Tirmidhi 2/167.",
+        "heading": "Chapter: Before eating",
+        "narrator": "When anyone of you begins eating, say:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 178",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 180,
+      "hadithNumber": "179",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "مَنْ أَطْعَمَهُ اللَّهُ الطَّعَامَ فَلْيَقُلْ: \"اللَّهُمَّ بَارِكْ لَنَا فِيهِ وَأَطْعِمْنَا خَيْراً مِنْهُ\"،\nوَمَنْ سَقَاهُ اللَّهُ لَبَناً فَلْيَقُلْ \"اللَّهُمَّ بَارِكْ لَنَا فِيهِ وَزِدْنَا مِنْهُ\"",
+        "heading": "الدعاء قبل الطعام"
+      },
+      "english": {
+        "hadith": "Allāhumma bārik lanā fīhi, wa aṭ`imnā khayran minh. Whomever Allah has given milk to drink, should say : Allāhumma bārik lanā fīhi, wa zidnā minh. Whomever Allah has given food, should say: O Allah, bless us in it and provide us with better than it. Whomever Allah has given milk to drink, should say : O Allah, bless us in it and give us more of it. Reference: At-Tirmidhi 5/506. See also Al-Albani, Sahih At-Tirmidhi 3/158.",
+        "heading": "Chapter: Before eating",
+        "narrator": "Whomever Allah has given food, should say:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 179",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 181,
+      "hadithNumber": "180",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "الْحَمْـدُ للهِ الَّذي أَطْعَمَنـي هـذا وَرَزَقَنـيهِ مِنْ غَـيْرِ حَوْلٍ مِنِّي وَلا قُوَّة",
+        "heading": "الدعاء عند الفراغ من الطعام"
+      },
+      "english": {
+        "hadith": "Alhamdu lillāhi ‘l-ladhī aṭ`amanī hādhā, wa razaqanīhi min ghayri ḥawlin minnī wa lā quwwah. Praise is to Allah Who has given me this food, and sustained me with it though I was unable to do it and powerless. Reference: At-Tirmidhi, Abu Dawud, and Ibn Majah. See also Al-Albani, Sahih At-Tirmidhi 3/159.",
+        "heading": "Chapter: Upon completing the meal",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 180",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 182,
+      "hadithNumber": "181",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "الْحَمْـدُ للهِ حَمْـداً كَثـيراً طَيِّـباً مُبـارَكاً فيه، غَيْرَ مَكْفِيٍّ وَلا مُوَدَّعٍ وَلا مُسْتَغْـنىً عَنْـهُ رَبَّـنا",
+        "heading": "الدعاء عند الفراغ من الطعام"
+      },
+      "english": {
+        "hadith": "Alhamdu lillāhi ḥamdan kathīran tayyiban mubārakan fīh, ghayra makfiyyin wa lā muwadda`in, wa lā mustaghnan `anhu Rabbanā. All praise is to Allah, praise in abundance, good and blessed. It cannot [be compensated for, nor can it] be left, nor can it be done without, our Lord. Reference: Al-Bukhari 6/214, At-Tirmidhi 5/507.",
+        "heading": "Chapter: Upon completing the meal",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 181",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 183,
+      "hadithNumber": "182",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "اللّهُـمَّ بارِكْ لَهُمْ فيما رَزَقْـتَهُم، وَاغْفِـرْ لَهُـمْ وَارْحَمْهُمْ",
+        "heading": "دعاء الضيف لصاحب الطعام"
+      },
+      "english": {
+        "hadith": "Allāhumma bārik lahum fī mā razaqtahum, wagh’fir lahum warḥamhum. O Allah, bless them in what You have provided for them, and forgive them and have mercy on them. Reference: Muslim 3/1615.",
+        "heading": "Chapter: Of the guest for the host",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 182",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 184,
+      "hadithNumber": "183",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "اللّهُـمَّ أَطْعِمْ مَن أَطْعَمَني، وَاسْقِ مَن سقاني",
+        "heading": "الدعاء إذا أراد الطعام أو الشراب"
+      },
+      "english": {
+        "hadith": "Allāhumma aṭ`im man aṭ`amanī wasqi man saqānī. O Allah, feed the one who has fed me, and give drink to the one who has given me drink. Reference: Muslim 3/126.",
+        "heading": "Chapter: To one who intends to give food or drink",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 183",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 185,
+      "hadithNumber": "184",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "أَفْطَـرَ عِنْدَكُم الصّـائِمونَ وَأَكَلَ طَعامَـكُمُ الأبْـرار، وَصَلَّـتْ عَلَـيْكُمُ الملائِكَـة",
+        "heading": "الدعاء إذا أفطر عند أهل بيت"
+      },
+      "english": {
+        "hadith": "Afṭara `indakumuṣ-ṣā'imūn, wa akala ṭa`āmakumu ‘l-'abrār, wa ṣallat `alaykumu ‘l-malā'ikah. With you, those who are fasting have broken their fast, you have fed those who are righteous, and the angels recite their prayers upon you. Reference: Abu Dawud 3/367, Ibn Majah 1/556, An-Nasa'i, 'Amalul-Yawm wal-Laylah 296-8. Al-Albani graded it authentic in Sahih Abu Dawud 2/730.",
+        "heading": "Chapter: When breaking fast in someone’s home",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 184",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 186,
+      "hadithNumber": "185",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "(إِذَا دُعِيَ أَحَدُكُمْ فَلْيُجِبْ، فَإِنْ كَانَ صَائِماً فَلْيُصَلِّ، وَإِنْ كَانَ مُفْطِراً فَلْيَطْعَمْ) ، وَمَعْنَى فَلْيُصَلِّ أَيْ فَلْيَدْعُ.",
+        "heading": "دعاء الصائم إذا حضر الطعام ولم يفطر"
+      },
+      "english": {
+        "hadith": "-- When you are invited (to eat) then reply to the invitation. If you are fasting then invoke Allah's blessings (on your host), and if you are not fasting then eat. Reference: Muslim 2/1054.",
+        "heading": "Chapter: By one fasting when presented with food and does not break his fast",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 185",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 187,
+      "hadithNumber": "186",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "إِنِّي صَائِمٌ، إِنِّي صَائِمٌ",
+        "heading": "ما يقول الصائم إذا سابه أحد"
+      },
+      "english": {
+        "hadith": "Innī ṣā'im, innī ṣā'im. I am fasting. I am fasting. Reference: Al-Bukhari, cf. Al-Asqalani, Fathul-BAri 4/103, Muslim 2/806.",
+        "heading": "Chapter: When insulted while fasting",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 186",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 188,
+      "hadithNumber": "187",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "اللّهُـمَّ بارِكْ لَنا في ثَمَـرِنا، وَبارِكْ لَنا في مَدينَتِنـا، وَبارِكْ لَنا في صاعِنـا، وَبارِكْ لَنا في مُدِّنا",
+        "heading": "الدعاء عند رؤية باكورة الثمر"
+      },
+      "english": {
+        "hadith": "Allahumma bārik lanā fī thamarinā, wa bārik lanā fī madīnatinā wa bārik lanā fī ṣā`inā, wa bārik lanā fī muddinā. O Allah, bless us in our dates and bless us in our town, bless us in our Sa' and in our Mudd. Reference: Muslim 2/1000 (Sa' and Mudd are both dry measures used for agricultural produce by the Arabs in the Prophet's time. Of the two, the So.' was the larger measure.) (Translator)",
+        "heading": "Chapter: Upon seeing the early or premature fruit",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 187",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 189,
+      "hadithNumber": "188",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "إِذَا عَطَسَ أَحَدُكُم فَلْيَقُلِ (الْحَمْدُ لِلَّهِ)،\nوَلْيَقُلْ لَهُ أَخُوهُ أَوْ صَاحِبُهُ: (يَرْحَمُكَ اللَّهُ)،\nفَإِذَا قَالَ لَهُ: (يَرحَمُكَ اللَّهُ)، فَلْيَقُلْ: (يَهْدِيكُمُ اللَّهُ وَيُصْلِحُ بَالَكُمْ)",
+        "heading": "دعاء العطاس"
+      },
+      "english": {
+        "hadith": "Alḥamdulillāh Your companion should say : Yarḥamukallāh When someone says Yarḥamukallāh to you then you should say: Yahdīkumu ‘llāhu wa yuṣliḥu bālakum. When you sneeze, then say: All praises and thanks are to Allah. Your companion should say: May Allah have mercy upon you. When someone says Yarḥamukallāh to you then you should say: May Allah guide you and set your affairs in order. Reference: Al-Bukhari 7/125.",
+        "heading": "Chapter: Upon sneezing",
+        "narrator": "When you sneeze , then say :"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 188",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 190,
+      "hadithNumber": "189",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "يَهْـديكُـمُ اللهُ وَيُصْـلِحُ بالَـكُم",
+        "heading": "ما يقالُ للكافر إذا عطس فحمد الله"
+      },
+      "english": {
+        "hadith": "Yahdīkumullāhu wa yuṣliḥu bālakum. May Allah guide you and set your affairs in order Reference: At-Tirmidhi 5/82, Ahmad 4/400, Abu Dawud 4/ 308. See also Al-Albani, Sahih At-Tirmidhi 2/354.",
+        "heading": "Chapter: When a disbeliever praises Allah after sneezing",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 189",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 191,
+      "hadithNumber": "190",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "بارَكَ اللّهُ لَك، وَبارَكَ عَلَـيْك، وَجَمَعَ بَيْـنَكُما في خَـيْر",
+        "heading": "الدعاء للمتزوج"
+      },
+      "english": {
+        "hadith": "Bārakallāhu lak, wa bāraka `alayk, wa jama`a baynakumā fī khayr. May Allah bless you, and shower His blessings upon you, and join you together in goodness. Reference: Abu Dawud, Ibn Majah and At-Tirmidhi. See also Al-Albani, Sahih At-Tirmidhi 1/316.",
+        "heading": "Chapter: To the newlywed",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 190",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 192,
+      "hadithNumber": "191",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "إِذَا تَزَوَّجَ أَحَدُكُمُ امْرَأَةً، أَوْ إِذَا اشْتَرَى خَادِماً فَلْيَقُلْ: (اللَّهُمَّ إِنِّي أَسْأَلُكَ خَيْرَهَا، وَخَيْرَ مَا جَبَلْتَهَا عَلَيْهِ، وَأَعُوذُ بِكَ مِنْ شَرِّهَا، وَشَرِّ مَا جَبَلْتَهَا عَلَيْهِ)، وَإِذَا اشْتَرَى بَعِيراً فَلْيَأْخُذْ بِذِرْوَةِ سَنَامِهِ وَلْيَقُلْ مِثْلَ ذَلِكَ.",
+        "heading": "دعاء المتزوج لنفسه ودعاء شراء الدابة"
+      },
+      "english": {
+        "hadith": "Allāhumma innī as'aluka khayrahā wa khayra mā jabaltahā `alayh, wa a`ūdhu bika min sharrihā wa sharri mā jabaltahā `alayh. When any of you marries a woman or purchases a maid-servant then let him say : O Allah, I ask You for the goodness of her, and the goodness upon which You have created her, and I seek refuge in You from the evil of her, and from the evil upon which You have created her. If you purchase a camel then take hold of the top of its hump and say the same. Reference: Abu Dawud 2/248 and Ibn Majah 1/617. See also Al-Albani, Sahih Ibn Majah 1/324.",
+        "heading": "Chapter: On the wedding night or when buying an animal",
+        "narrator": "When any of you marries a woman or purchases a maid-servant then let him say:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 191",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 193,
+      "hadithNumber": "192",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "بِسْمِ الله اللّهُـمَّ جَنِّبْنا الشَّيْـطانَ، وَجَنِّبِ الشَّـيْطانَ ما رَزَقْـتَنا",
+        "heading": "الدعاء قبل إتيان الزوجة"
+      },
+      "english": {
+        "hadith": "Bismillāh. Allāhumma jannibnash-Shayṭān, wa jannibish-Shayṭāna mā razaqtanā. With the Name of Allah. O Allah, keep the Devil away from us, and keep the Devil away from that which You provide for us. Reference: Al-Bukhari 6/141, Muslim 2/1028.",
+        "heading": "Chapter: Before sexual intercourse with the wife",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 192",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 194,
+      "hadithNumber": "193",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "أَعـوذُ بِاللهِ مِنَ الشَّيْـطانِ الرَّجيـم",
+        "heading": "دعاء الغضب"
+      },
+      "english": {
+        "hadith": "A`ūdhu billāhi minash-Shayṭānir-rajīm. I seek refuge in Allah from Satan the outcast. Reference: Al-Bukhari 7/99, Muslim 4/2015.",
+        "heading": "Chapter: When angry",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 193",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 195,
+      "hadithNumber": "194",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "الْحَمْـدُ للهِ الّذي عافاني مِمّا ابْتَـلاكَ بِهِ، وَفَضَّلَـني عَلى كَثيـرٍ مِمَّنْ خَلَـقَ تَفْضـيلا",
+        "heading": "دعاء من رأى مبتلى"
+      },
+      "english": {
+        "hadith": "Alhamdu lillāhi ‘l-ladhī `āfānī mimmab-talāka bihi wa faḍḍalanī `alā kathīrin mimman khalaqa tafḍīlā. Praise is to Allah Who has spared me what He has afflicted you with, and preferred me greatly above much of what He has created. Reference: At-Tirmidhi 5/493,4. See also Al-Albani, Sahih At-Tirmidhi 3/153.",
+        "heading": "Chapter: Upon seeing someone in trial or tribulation",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 194",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 196,
+      "hadithNumber": "195",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "عن ابن عمر قال : كان يعد لرسول الله صلى الله عليه وسلم في المجلس الواحد مائة مرة من قبل أن يقوم \"رب اغفر لي وتب علي إنك أنت التواب الغفور\"",
+        "heading": "ما يقال في المجلس"
+      },
+      "english": {
+        "hadith": "Allah's Messenger (ﷺ) used to repeat in a single sitting: Rabbigh’fir lī wa tub `alayy innaka antat-Tawwābu ‘l-Ghafūr. Ibn Umar (ra) said: Allah's Messenger (ﷺ) used to repeat in a single sitting: My Lord, forgive me, and accept my repentance, You are the Ever-Relenting, the All-Forgiving. Reference: Sahih Ibn Majah 2/321. See also Al-Albani, Sahih At-Tirmidhi 3/153.",
+        "heading": "Chapter: At a sitting or gathering",
+        "narrator": "Ibn Umar (ra) said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 195",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 197,
+      "hadithNumber": "196",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "سُبْحـانَكَ اللّهُـمَّ وَبِحَمدِك، أَشْهَـدُ أَنْ لا إِلهَ إِلاّ أَنْتَ أَسْتَغْفِرُكَ وَأَتوبُ إِلَـيْك",
+        "heading": "كفارة المجلس"
+      },
+      "english": {
+        "hadith": "Subhānaka Allāhumma wa biḥamdik, ash-hadu an lā ilāha illā ant, astaghfiruka wa atību ilayk. Glory is to You, O Allah, and praise is to You. I bear witness that there is none worthy of worship but You. I seek Your forgiveness and repent to You. Reference: Abu Dawud, Ibn Majah, At-Tirmidhi and An-Nasa'i. See also Al-Albani, Sahih At-Tirmidhi 3/ 153. Aishah (RA) said: \"Allah's Messenger (ﷺ) did not sit in a gathering, and did not recite the Qur'an, and did not perform any prayer without concluding by saying ... (then she quoted the above).\" This was reported by An-Nasa'i in 'Amalul-Yawm wal-Laylah (no.308), and Dr. Farooq Hamadah graded it authentic in his checking of the same book, p. 273. See also Ahmad 6/77",
+        "heading": "Chapter: For the expiation of sins, said at the conclusion of a sitting or gathering",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 196",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 198,
+      "hadithNumber": "197",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "وَلَكَ",
+        "heading": "الدعاء لمن قال غفر الله لك"
+      },
+      "english": {
+        "hadith": "Walaka And you. Reference: Ahmad 5/82, and An-Nasa'i in 'Amalul-Yawm wal-Laylah p. 218, with checking by Dr. Farooq Hamadah.",
+        "heading": "Chapter: Returning a supplication of forgiveness",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 197",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 199,
+      "hadithNumber": "198",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "جَزاكَ اللهُ خَـيْراً",
+        "heading": "الدعاء لمن صنع إليك معروفاً"
+      },
+      "english": {
+        "hadith": "Jazākallāhu khayra. May Allah reward you with good. Reference: At-Tirmidhi (no. 2035). See also Al-Albani, Sahih At-Tirmidhi 2/200 and Sahihul-Jami' (no. 6244).",
+        "heading": "Chapter: To one who does you a favour",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 198",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 200,
+      "hadithNumber": "199",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": ".(مَنْ حَفِظَ عَشْرَ آيَاتٍ مِنْ أَوَّلِ سُورَةِ الْكَهْفِ عُصِمَ مِنَ الدَّجَّالِ) ، وَالْاسْتِعَاذَةُ بِاللَّهِ مِنْ فِتْنَتِهِ عَقِبَ التَّشَهُّدِ الْأَخِيرِ مِنْ كُلِّ صَلاَةٍ.",
+        "heading": "الذكر الذي يعصم الله به من الدجال"
+      },
+      "english": {
+        "hadith": "-- Whoever memorizes ten 'Ayat (Verses) from the beginning of Surat Al-Kahf, will be protected from the False Messiah 1 if he recites in every prayer after the final Tashahhud before ending the prayer, seeking the protection of Allah from the trials of the False Messiah. Reference: 1 Muslim 1/555, another version mentions the last ten 'Ayat, Muslim 1/556. 2 See invocations no. 55 and 56 of this book.",
+        "heading": "Chapter: Protection from the Dajjal",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 199",
+      "inBookRef": "",
+      "gradeArabic": ""
+    }
+  ]
+}
