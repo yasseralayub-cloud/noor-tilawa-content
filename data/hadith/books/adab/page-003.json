@@ -1,0 +1,1265 @@
+{
+  "book": {
+    "slug": "adab",
+    "name": "Al-Adab Al-Mufrad",
+    "arabicName": "الأدب المفرد",
+    "languagePair": "arabic_english",
+    "hadithCount": 1326
+  },
+  "page": 3,
+  "perPage": 50,
+  "total": 1326,
+  "totalPages": 27,
+  "hadiths": [
+    {
+      "id": 101,
+      "hadithNumber": "101",
+      "chapterId": "6",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا إِسْمَاعِيلُ بْنُ أَبِي أُوَيْسٍ قَالَ‏:‏ حَدَّثَنِي مَالِكٌ، عَنْ يَحْيَى بْنِ سَعِيدٍ قَالَ‏:‏ أَخْبَرَنِي أَبُو بَكْرِ بْنُ مُحَمَّدٍ، عَنْ عَمْرَةَ، عَنْ عَائِشَةَ رَضِيَ اللَّهُ عَنْهَا، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ‏:‏ مَا زَالَ جِبْرِيلُ صلى الله عليه وسلم يُوصِينِي بِالْجَارِ حَتَّى ظَنَنْتُ أَنَّهُ سَيُوَرِّثُهُ‏.‏",
+        "heading": "بَابُ الْوَصَاةِ بِالْجَارِ"
+      },
+      "english": {
+        "hadith": "'A'isha reported that the Prophet, may Allah bless him and grant him peace, said, \"Jibril, may Allah bless him and grant him peace, kept on recommending that I treat neighbours well until I thought that he would order me to treat them as my heirs.\"",
+        "heading": "Chapter: The recommendation to be kind to neighbours",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الْجَارِ",
+        "english": "Neighbours"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 101",
+      "inBookRef": "Book 6, Hadith 1",
+      "gradeArabic": ""
+    },
+    {
+      "id": 102,
+      "hadithNumber": "102",
+      "chapterId": "6",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا صَدَقَةُ، قَالَ‏:‏ أَخْبَرَنَا ابْنُ عُيَيْنَةَ، عَنْ عَمْرٍو، عَنْ نَافِعِ بْنِ جُبَيْرٍ، عَنْ أَبِي شُرَيْحٍ الْخُزَاعِيِّ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ‏:‏ مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الْآخِرِ فَلْيُحْسِنْ إِلَى جَارِهِ، وَمَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الْآخِرِ فَلْيُكْرِمْ ضَيْفَهُ، وَمَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الْآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ‏.‏",
+        "heading": "بَابُ الْوَصَاةِ بِالْجَارِ"
+      },
+      "english": {
+        "hadith": "Abu Shurayh al-Khuza'i reported that the Prophet, may Allah bless him and grant him peace, said, \"Anyone who believes in Allah and the Last Day should be good to his neighbours. Anyone who believes in Allah and the Last Day should be generous to his guest. Anyone who believes in Allah and the Last Day should be say what is good or be silent.\"",
+        "heading": "Chapter: The recommendation to be kind to neighbours",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الْجَارِ",
+        "english": "Neighbours"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 102",
+      "inBookRef": "Book 6, Hadith 2",
+      "gradeArabic": ""
+    },
+    {
+      "id": 103,
+      "hadithNumber": "103",
+      "chapterId": "6",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَحْمَدُ بْنُ حُمَيْدٍ، قَالَ‏:‏ حَدَّثَنَا مُحَمَّدُ بْنُ فُضَيْلٍ، عَنْ مُحَمَّدِ بْنِ سَعْدٍ قَالَ‏:‏ سَمِعْتُ أَبَا ظَبْيَةَ الْكَلاَعِيَّ قَالَ‏:‏ سَمِعْتُ الْمِقْدَادَ بْنَ الأَسْوَدِ يَقُولُ‏:‏ سَأَلَ رَسُولُ اللهِ صلى الله عليه وسلم أَصْحَابَهُ عَنِ الزِّنَا‏؟‏ قَالُوا‏:‏ حَرَامٌ، حَرَّمَهُ اللَّهُ وَرَسُولُهُ، فَقَالَ‏:‏ لأَنْ يَزْنِيَ الرَّجُلُ بِعَشْرِ نِسْوَةٍ، أَيْسَرُ عَلَيْهِ مِنْ أَنْ يَزْنِيَ بِامْرَأَةِ جَارِهِ، وَسَأَلَهُمْ عَنِ السَّرِقَةِ‏؟‏ قَالُوا‏:‏ حَرَامٌ، حَرَّمَهَا اللَّهُ عَزَّ وَجَلَّ وَرَسُولُهُ، فَقَالَ‏:‏ لأَنْ يَسْرِقَ مِنْ عَشَرَةِ أَهْلِ أَبْيَاتٍ، أَيْسَرُ عَلَيْهِ مِنْ أَنْ يَسْرِقَ مِنْ بَيْتِ جَارِهِ‏.‏",
+        "heading": "بَابُ حَقِّ الْجَارِ"
+      },
+      "english": {
+        "hadith": "Al-Miqdad ibn al-Aswad reported that the Messenger of Allah, may Allah bless him and grant him peace, asked his Companions about fornication and they said, \"It is unlawful. Allah and His Messenger have made it unlawful.\" He said, \"It is less serious for a man to fornicate with ten women than for him to fornicate with his neighbour's wife.\" Then he asked them about stealing. They replied, \"It is unlawful. Allah and His Messenger have made it unlawful.\" He said, \"It is less serious for a man to steal from ten houses than it is for him to steal from his neighbour's house.\"",
+        "heading": "Chapter: The neighbour's due",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الْجَارِ",
+        "english": "Neighbours"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 103",
+      "inBookRef": "Book 6, Hadith 3",
+      "gradeArabic": ""
+    },
+    {
+      "id": 104,
+      "hadithNumber": "104",
+      "chapterId": "6",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ مِنْهَالٍ، قَالَ‏:‏ حَدَّثَنَا يَزِيدُ بْنُ زُرَيْعٍ، قَالَ‏:‏ حَدَّثَنَا عُمَرُ بْنُ مُحَمَّدٍ، عَنْ أَبِيهِ، عَنِ ابْنِ عُمَرَ قَالَ‏:‏ قَالَ رَسُولُ اللهِ صلى الله عليه وسلم‏:‏ مَا زَالَ جِبْرِيلُ يُوصِينِي بِالْجَارِ حَتَّى ظَنَنْتُ أَنَّهُ سَيُوَرِّثُهُ‏.‏",
+        "heading": "بَابُ يَبْدَأُ بِالْجَارِ"
+      },
+      "english": {
+        "hadith": "Ibn 'Umar reported that the Messenger of Allah, may Allah bless him and grant him peace, said, \"Jibril kept on recommending that I treat my neighbours well until I thought that he would order me to treat them as my heirs.\"",
+        "heading": "Chapter: Begin with the neighbour",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الْجَارِ",
+        "english": "Neighbours"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 104",
+      "inBookRef": "Book 6, Hadith 4",
+      "gradeArabic": ""
+    },
+    {
+      "id": 105,
+      "hadithNumber": "105",
+      "chapterId": "6",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ سَلامٍ، قَالَ‏:‏ أَخْبَرَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ دَاوُدَ بْنِ شَابُورَ، وَأَبِي إِسْمَاعِيلَ، عَنْ مُجَاهِدٍ، عَنْ عَبْدِ اللهِ بْنِ عَمْرٍو، أَنَّهُ ذُبِحَتْ لَهُ شَاةٌ، فَجَعَلَ يَقُولُ لِغُلاَمِهِ‏:‏ أَهْدَيْتَ لِجَارِنَا الْيَهُودِيِّ‏؟‏ أَهْدَيْتَ لِجَارِنَا الْيَهُودِيِّ‏؟‏ سَمِعْتُ رَسُولَ اللهِ صلى الله عليه وسلم يَقُولُ‏:‏ مَا زَالَ جِبْرِيلُ يُوصِينِي بِالْجَارِ حَتَّى ظَنَنْتُ أَنَّهُ سَيُوَرِّثُهُ‏.‏",
+        "heading": "بَابُ يَبْدَأُ بِالْجَارِ"
+      },
+      "english": {
+        "hadith": "Mujahid reported that a sheep was slaughtered for 'Abdullah ibn 'Amr. He asked his slave, \"Have you given any to our Jewish neighbour? Have you given any to our Jewish neighbour? I heard the Messenger of Allah, may Allah bless him and grant him peace, say, 'Jibril kept on recommending that I treat my neighbours well until I thought that he would order me to treat them as my heirs.'\"",
+        "heading": "Chapter: Begin with the neighbour",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الْجَارِ",
+        "english": "Neighbours"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 105",
+      "inBookRef": "Book 6, Hadith 5",
+      "gradeArabic": ""
+    },
+    {
+      "id": 106,
+      "hadithNumber": "106",
+      "chapterId": "6",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ سَلامٍ، قَالَ‏:‏ أَخْبَرَنَا عَبْدُ الْوَهَّابِ الثَّقَفِيُّ قَالَ‏:‏ سَمِعْتُ يَحْيَى بْنَ سَعِيدٍ يَقُولُ‏:‏ حَدَّثَنِي أَبُو بَكْرٍ، أَنَّ عَمْرَةَ حَدَّثَتْهُ، أَنَّهَا سَمِعَتْ عَائِشَةَ رَضِيَ اللَّهُ عَنْهَا تَقُولُ‏:‏ سَمِعْتُ رَسُولَ اللهِ صلى الله عليه وسلم يَقُولُ‏:‏ مَا زَالَ جِبْرِيلُ يُوصِينِي بِالْجَارِ حَتَّى ظَنَنْتُ أَنَّهُ لَيُوَرِّثُهُ‏.‏",
+        "heading": "بَابُ يَبْدَأُ بِالْجَارِ"
+      },
+      "english": {
+        "hadith": "Same as 101.",
+        "heading": "Chapter: Begin with the neighbour",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الْجَارِ",
+        "english": "Neighbours"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 106",
+      "inBookRef": "Book 6, Hadith 6",
+      "gradeArabic": ""
+    },
+    {
+      "id": 107,
+      "hadithNumber": "107",
+      "chapterId": "6",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا حَجَّاجُ بْنُ مِنْهَالٍ، قَالَ‏:‏ حَدَّثَنَا شُعْبَةُ قَالَ‏:‏ أَخْبَرَنِي أَبُو عِمْرَانَ قَالَ‏:‏ سَمِعْتُ طَلْحَةَ، عَنْ عَائِشَةَ قَالَتْ‏:‏ قُلْتُ‏:‏ يَا رَسُولَ اللهِ، إِنَّ لِي جَارَيْنِ، فَإِلَى أَيِّهِمَا أُهْدِي‏؟‏ قَالَ‏:‏ إِلَى أَقْرَبِهِمَا مِنْكِ بَابًا‏.‏",
+        "heading": "بَابُ يَهْدِي إِلَى أَقْرَبِهِمْ بَابًا"
+      },
+      "english": {
+        "hadith": "'A'isha said, \"I said, 'Messenger of Allah, I have two neighbours. To whom should I give my gifts?' He replied, 'To the one whose door is nearer to you.'\"",
+        "heading": "Chapter: You give to the neighbour whose door is the nearest to",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الْجَارِ",
+        "english": "Neighbours"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 107",
+      "inBookRef": "Book 6, Hadith 7",
+      "gradeArabic": ""
+    },
+    {
+      "id": 108,
+      "hadithNumber": "108",
+      "chapterId": "6",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، قَالَ‏:‏ حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، قَالَ‏:‏ حَدَّثَنَا شُعْبَةُ، عَنْ أَبِي عِمْرَانَ الْجَوْنِيِّ، عَنْ طَلْحَةَ بْنِ عَبْدِ اللهِ، رَجُلٌ مِنْ بَنِي تَيْمِ بْنِ مُرَّةَ، عَنْ عَائِشَةَ رَضِيَ اللَّهُ عَنْهَا قَالَتْ‏:‏ قُلْتُ‏:‏ يَا رَسُولَ اللهِ، إِنَّ لِي جَارَيْنِ، فَإِلَى أَيِّهِمَا أُهْدِي‏؟‏ قَالَ‏:‏ إِلَى أَقْرَبِهِمَا مِنْكِ بَابًا‏.‏",
+        "heading": "بَابُ يَهْدِي إِلَى أَقْرَبِهِمْ بَابًا"
+      },
+      "english": {
+        "hadith": "same as 108 with a different isnad.",
+        "heading": "Chapter: You give to the neighbour whose door is the nearest to",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الْجَارِ",
+        "english": "Neighbours"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 108",
+      "inBookRef": "Book 6, Hadith 8",
+      "gradeArabic": ""
+    },
+    {
+      "id": 109,
+      "hadithNumber": "109",
+      "chapterId": "6",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا الْحُسَيْنُ بْنُ حُرَيْثٍ، قَالَ‏:‏ حَدَّثَنَا الْفَضْلُ بْنُ مُوسَى، عَنِ الْوَلِيدِ بْنِ دِينَارٍ، عَنِ الْحَسَنِ، أَنَّهُ سُئِلَ عَنِ الْجَارِ، فَقَالَ‏:‏ أَرْبَعِينَ دَارًا أَمَامَهُ، وَأَرْبَعِينَ خَلْفَهُ، وَأَرْبَعِينَ عَنْ يَمِينِهِ، وَأَرْبَعِينَ عَنْ يَسَارِهِ‏.‏",
+        "heading": "بَابُ الاَدْنَى فَالادْنَى مِنَ الْجِيرَانِ"
+      },
+      "english": {
+        "hadith": "Al-Hasan was asked about the neighbour and said, \"The term 'neighbour' includes the forty houses in front a person, the forty houses behind him, the forty houses on his right and the forty houses on his left.\"",
+        "heading": "Chapter: The nearest and then next nearest neighbour",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الْجَارِ",
+        "english": "Neighbours"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 109",
+      "inBookRef": "Book 6, Hadith 9",
+      "gradeArabic": ""
+    },
+    {
+      "id": 110,
+      "hadithNumber": "110",
+      "chapterId": "6",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا بِشْرُ بْنُ مُحَمَّدٍ، قَالَ‏:‏ أَخْبَرَنَا عَبْدُ اللهِ، قَالَ‏:‏ أَخْبَرَنَا عِكْرِمَةُ بْنُ عَمَّارٍ، قَالَ‏:‏ حَدَّثَنَا عَلْقَمَةُ بْنُ بَجَالَةَ بْنِ زَيْدٍ قَالَ‏:‏ سَمِعْتُ أَبَا هُرَيْرَةَ قَالَ‏:‏ وَلاَ يَبْدَأُ بِجَارِهِ الأَقْصَى قَبْلَ الأَدْنَى، وَلَكِنْ يَبْدَأُ بِالأَدْنَى قَبْلَ الأَقْصَى‏.‏",
+        "heading": "بَابُ الاَدْنَى فَالادْنَى مِنَ الْجِيرَانِ"
+      },
+      "english": {
+        "hadith": "Abu Hurayra said, \"Do not begin with your more distant neighbours before the closer ones. Rather begin with your nearest neighbours before the most distant ones.\"",
+        "heading": "Chapter: The nearest and then next nearest neighbour",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الْجَارِ",
+        "english": "Neighbours"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 110",
+      "inBookRef": "Book 6, Hadith 10",
+      "gradeArabic": ""
+    },
+    {
+      "id": 111,
+      "hadithNumber": "111",
+      "chapterId": "6",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مَالِكُ بْنُ إِسْمَاعِيلَ، قَالَ‏:‏ حَدَّثَنَا عَبْدُ السَّلاَمِ، عَنْ لَيْثٍ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ قَالَ‏:‏ لَقَدْ أَتَى عَلَيْنَا زَمَانٌ، أَوْ قَالَ‏:‏ حِينٌ، وَمَا أَحَدٌ أَحَقُّ بِدِينَارِهِ وَدِرْهَمِهِ مِنْ أَخِيهِ الْمُسْلِمِ، ثُمَّ الْآنَ الدِّينَارُ وَالدِّرْهَمُ أَحَبُّ إِلَى أَحَدِنَا مِنْ أَخِيهِ الْمُسْلِمِ، سَمِعْتُ النَّبِيَّ صلى الله عليه وسلم يَقُولُ‏:‏ كَمْ مِنْ جَارٍ مُتَعَلِّقٌ بِجَارِهِ يَوْمَ الْقِيَامَةِ يَقُولُ‏:‏ يَا رَبِّ، هَذَا أَغْلَقَ بَابَهُ دُونِي، فَمَنَعَ مَعْرُوفَهُ‏.‏",
+        "heading": "بَابُ مَنْ أَغْلَقَ الْبَابَ عَلَى الْجَارِ"
+      },
+      "english": {
+        "hadith": "Ibn 'Umar said, \"There was a time when no one was more entitled to a person's money than his Muslim brother. Now people love their dirhams and dinars more than their Muslim brother. I heard the Prophet, may Allah bless him and grant him peace, say, 'How many a neighbour will be brought together with his neighbour on the Day of Rising! He will say, \"Lord, this man closed his door to me and refused to show me common kindness!\"'\"",
+        "heading": "Chapter: The person who shuts his door against his neighbour",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الْجَارِ",
+        "english": "Neighbours"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 111",
+      "inBookRef": "Book 6, Hadith 11",
+      "gradeArabic": ""
+    },
+    {
+      "id": 112,
+      "hadithNumber": "112",
+      "chapterId": "6",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ كَثِيرٍ، قَالَ‏:‏ أَخْبَرَنَا سُفْيَانُ، عَنْ عَبْدِ الْمَلِكِ بْنِ أَبِي بَشِيرٍ، عَنْ عَبْدِ اللهِ بْنِ الْمُسَاوِرِ قَالَ‏:‏ سَمِعْتُ ابْنَ عَبَّاسٍ يُخْبِرُ ابْنَ الزُّبَيْرِ يَقُولُ‏:‏ سَمِعْتُ النَّبِيَّ صلى الله عليه وسلم يَقُولُ‏:‏ لَيْسَ الْمُؤْمِنُ الَّذِي يَشْبَعُ وَجَارُهُ جَائِعٌ‏.‏",
+        "heading": "بَابُ لا يَشْبَعُ دُونَ جَارِهِ"
+      },
+      "english": {
+        "hadith": "Ibn 'Abbas informed Ibn az-Zubayr, \"I heard the Prophet, may Allah bless him and grant him peace, say, 'He is not a believer whose stomach is filled while his neighbor goes hungry.'\"",
+        "heading": "Chapter: A person should not eat his fill without seeing to his",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الْجَارِ",
+        "english": "Neighbours"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 112",
+      "inBookRef": "Book 6, Hadith 12",
+      "gradeArabic": ""
+    },
+    {
+      "id": 113,
+      "hadithNumber": "113",
+      "chapterId": "6",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا بِشْرُ بْنُ مُحَمَّدٍ، قَالَ‏:‏ أَخْبَرَنَا عَبْدُ اللهِ، قَالَ‏:‏ أَخْبَرَنَا شُعْبَةُ، عَنْ أَبِي عِمْرَانَ الْجَوْنِيِّ، عَنْ عَبْدِ اللهِ بْنِ الصَّامِتِ، عَنْ أَبِي ذَرٍّ قَالَ‏:‏ أَوْصَانِي خَلِيلِي صلى الله عليه وسلم بِثَلاَثٍ‏:‏ أَسْمَعُ وَأُطِيعُ وَلَوْ لِعَبْدٍ مُجَدَّعِ الأَطْرَافِ، وَإِذَا صَنَعْتَ مَرَقَةً فَأَكْثِرْ مَاءَهَا، ثُمَّ انْظُرْ أَهْلَ بَيْتٍ مِنْ جِيرَانِكَ، فَأَصِبْهُمْ مِنْهُ بِمَعْرُوفٍ، وَصَلِّ الصَّلاَةَ لِوَقْتِهَا، فَإِنْ وَجَدْتَ الإِمَامَ قَدْ صَلَّى، فَقَدْ أَحْرَزْتَ صَلاَتَكَ، وَإِلاَّ فَهِيَ نَافِلَةٌ‏.‏",
+        "heading": "بَابُ يُكْثِرُ مَاءَ الْمَرَقِ فَيَقْسِمُ فِي الْجِيرَانِ"
+      },
+      "english": {
+        "hadith": "'Hear and obey, even if the ruler is a slave with his limbs amputated. When you cook a stew, put a lot of water in it and then go and see the people of a neighbouring house and give them a reasonable amount of it. Pray the prayers at their proper prayers. Then if you find that the imam has already prayed, you have guarded your prayer (by already having performed it). If not, it is a supererogatory prayer (since you have done it again).\"",
+        "heading": "Chapter: When there is a lot of stew, it is divided between the",
+        "narrator": "It is reported that Abu Dharr said, \"My dear friend, may Allah bless him and grant him peace, enjoined three things on me:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الْجَارِ",
+        "english": "Neighbours"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 113",
+      "inBookRef": "Book 6, Hadith 13",
+      "gradeArabic": ""
+    },
+    {
+      "id": 114,
+      "hadithNumber": "114",
+      "chapterId": "6",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا الْحُمَيْدِيُّ، قَالَ‏:‏ حَدَّثَنَا أَبُو عَبْدِ الصَّمَدِ الْعَمِّيُّ، قَالَ‏:‏ حَدَّثَنَا أَبُو عِمْرَانَ، عَنْ عَبْدِ اللهِ بْنِ الصَّامِتِ، عَنْ أَبِي ذَرٍّ قَالَ‏:‏ قَالَ النَّبِيُّ صلى الله عليه وسلم‏:‏ يَا أَبَا ذَرٍّ، إِذَا طَبَخْتَ مَرَقَةً فَأَكْثِرْ مَاءَ الْمَرَقَةِ، وَتَعَاهَدْ جِيرَانَكَ، أَوِ اقْسِمْ فِي جِيرَانِكَ‏.‏",
+        "heading": "بَابُ يُكْثِرُ مَاءَ الْمَرَقِ فَيَقْسِمُ فِي الْجِيرَانِ"
+      },
+      "english": {
+        "hadith": "Abu Dharr reported that the Prophet, may Allah bless him and grant him peace, said, \"Abu Dharr! If you cook some stew, make a lot of it and fulfil your duty to your neighbours (or divide it among your neighbours).\"",
+        "heading": "Chapter: When there is a lot of stew, it is divided between the",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الْجَارِ",
+        "english": "Neighbours"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 114",
+      "inBookRef": "Book 6, Hadith 14",
+      "gradeArabic": ""
+    },
+    {
+      "id": 115,
+      "hadithNumber": "115",
+      "chapterId": "6",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ اللهِ بْنُ يَزِيدَ، قَالَ‏:‏ حَدَّثَنَا حَيْوَةُ، قَالَ‏:‏ أَخْبَرَنَا شُرَحْبِيلُ بْنُ شَرِيكٍ، أَنَّهُ سَمِعَ أَبَا عَبْدِ الرَّحْمَنِ الْحُبُلِيَّ يُحَدِّثُ، عَنْ عَبْدِ اللهِ بْنِ عَمْرِو بْنِ الْعَاصِ، عَنْ رَسُولِ اللهِ صلى الله عليه وسلم أَنَّهُ قَالَ‏:‏ خَيْرُ الأَصْحَابِ عِنْدَ اللهِ تَعَالَى خَيْرُهُمْ لِصَاحِبِهِ، وَخَيْرُ الْجِيرَانِ عِنْدَ اللهِ تَعَالَى خَيْرُهُمْ لِجَارِهِ‏.‏",
+        "heading": "بَابُ خَيْرِ الْجِيرَانِ"
+      },
+      "english": {
+        "hadith": "'Abdullah ibn 'Amr ibn al-'As reported that the Messenger of Allah, may Allah bless him and grant him peace, said, \"The best of companions in the sight of Allah Almighty is the best of them towards his companion, and the best of neighbours in the sight of Allah is the best of them towards his neighbour.\"",
+        "heading": "Chapter: The best neighbour",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الْجَارِ",
+        "english": "Neighbours"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 115",
+      "inBookRef": "Book 6, Hadith 15",
+      "gradeArabic": ""
+    },
+    {
+      "id": 116,
+      "hadithNumber": "116",
+      "chapterId": "6",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ كَثِيرٍ، قَالَ‏:‏ أَخْبَرَنَا سُفْيَانُ، عَنْ حَبِيبِ بْنِ أَبِي ثَابِتٍ قَالَ‏:‏ حَدَّثَنِي خَمِيلٌ، عَنْ نَافِعِ بْنِ عَبْدِ الْحَارِثِ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ‏:‏ مِنْ سَعَادَةِ الْمَرْءِ الْمُسْلِمِ‏:‏ الْمَسْكَنُ الْوَاسِعُ، وَالْجَارُ الصَّالِحُ، وَالْمَرْكَبُ الْهَنِيءُ‏.‏",
+        "heading": "بَابُ الْجَارِ الصَّالِحِ"
+      },
+      "english": {
+        "hadith": "Nafi' ibn 'Abdu'l-Harith reported that the Prophet, may Allah bless him and grant him peace, said, \"Part of the happiness of the Muslim man includes a spacious dwelling, righteous neighbour and a good mount\"",
+        "heading": "Chapter: The righteous neighbour",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الْجَارِ",
+        "english": "Neighbours"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 116",
+      "inBookRef": "Book 6, Hadith 16",
+      "gradeArabic": ""
+    },
+    {
+      "id": 117,
+      "hadithNumber": "117",
+      "chapterId": "6",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا صَدَقَةُ، قَالَ‏:‏ أَخْبَرَنَا سُلَيْمَانُ هُوَ ابْنُ حَيَّانَ، عَنِ ابْنِ عَجْلاَنَ، عَنْ سَعِيدٍ، عَنْ أَبِي هُرَيْرَةَ قَالَ‏:‏ كَانَ مِنْ دُعَاءِ النَّبِيِّ صلى الله عليه وسلم‏:‏ اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ جَارِ السُّوءِ فِي دَارِ الْمُقَامِ، فَإِنَّ جَارَ الدُّنْيَا يَتَحَوَّلُ‏.‏",
+        "heading": "بَابُ الْجَارِ السُّوءِ"
+      },
+      "english": {
+        "hadith": "Abu Hurayra said, \"Part of the supplication of the Prophet, may Allah bless him and grant him peace, was, \"Oh Allah, I seek refuge with you from an evil neighbour in the Eternal World. A neighbour in this world can be changed.",
+        "heading": "Chapter: The bad neighbour",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الْجَارِ",
+        "english": "Neighbours"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 117",
+      "inBookRef": "Book 6, Hadith 17",
+      "gradeArabic": ""
+    },
+    {
+      "id": 118,
+      "hadithNumber": "118",
+      "chapterId": "6",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مَخْلَدُ بْنُ مَالِكٍ، قَالَ‏:‏ حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ مَغْرَاءَ، قَالَ‏:‏ حَدَّثَنَا بُرَيْدُ بْنُ عَبْدِ اللهِ، عَنْ أَبِي بُرْدَةَ، عَنْ أَبِي مُوسَى‏:‏ قَالَ رَسُولُ اللهِ صلى الله عليه وسلم‏:‏ لاَ تَقُومُ السَّاعَةُ حَتَّى يَقْتُلَ الرَّجُلُ جَارَهُ وَأَخَاهُ وَأَبَاهُ‏.‏",
+        "heading": "بَابُ الْجَارِ السُّوءِ"
+      },
+      "english": {
+        "hadith": "Abu Musa reported that the Messenger of Allah, may Allah bless him and grant him peace, said, \"The Final Hour will not come until a man kills his neighbour, his brother and his father.\"",
+        "heading": "Chapter: The bad neighbour",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الْجَارِ",
+        "english": "Neighbours"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 118",
+      "inBookRef": "Book 6, Hadith 18",
+      "gradeArabic": ""
+    },
+    {
+      "id": 119,
+      "hadithNumber": "119",
+      "chapterId": "6",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُسَدَّدٌ، قَالَ‏:‏ حَدَّثَنَا عَبْدُ الْوَاحِدِ، قَالَ‏:‏ حَدَّثَنَا الأَعْمَشُ، قَالَ‏:‏ حَدَّثَنَا أَبُو يَحْيَى مَوْلَى جَعْدَةَ بْنِ هُبَيْرَةَ قَالَ‏:‏ سَمِعْتُ أَبَا هُرَيْرَةَ يَقُولُ‏:‏ قِيلَ لِلنَّبِيِّ صلى الله عليه وسلم‏:‏ يَا رَسُولَ اللهِ، إِنَّ فُلاَنَةً تَقُومُ اللَّيْلَ وَتَصُومُ النَّهَارَ، وَتَفْعَلُ، وَتَصَّدَّقُ، وَتُؤْذِي جِيرَانَهَا بِلِسَانِهَا‏؟‏ فَقَالَ رَسُولُ اللهِ صلى الله عليه وسلم‏:‏ لاَ خَيْرَ فِيهَا، هِيَ مِنْ أَهْلِ النَّارِ، قَالُوا‏:‏ وَفُلاَنَةٌ تُصَلِّي الْمَكْتُوبَةَ، وَتَصَّدَّقُ بِأَثْوَارٍ، وَلاَ تُؤْذِي أَحَدًا‏؟‏ فَقَالَ رَسُولُ اللهِ صلى الله عليه وسلم‏:‏ هِيَ مِنْ أَهْلِ الْجَنَّةِ‏.‏",
+        "heading": "بَابُ لا يُؤْذِي جَارَهُ"
+      },
+      "english": {
+        "hadith": "Abu Hurayra said, \"The Prophet, may Allah bless him and grant him peace, was asked, 'Messenger of Allah! A certain woman prays in the night, fasts in the day, acts and gives sadaqa, but injures her neighbours with her tongue.' The Messenger of Allah, may Allah bless him and grant him peace, said, 'There is no good in her. She is one of the people of the Fire.' They said, 'Another woman prays the prescribed prayers and gives bits of curd as sadaqa and does not injure anyone.' The Messenger of Allah, may Allah bless him and grant him peace, said, 'She is one of the people of the Garden.'\"",
+        "heading": "Chapter: A person should not injure his neighbour",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الْجَارِ",
+        "english": "Neighbours"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 119",
+      "inBookRef": "Book 6, Hadith 19",
+      "gradeArabic": ""
+    },
+    {
+      "id": 120,
+      "hadithNumber": "120",
+      "chapterId": "6",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ اللهِ بْنُ يَزِيدَ، قَالَ‏:‏ حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ زِيَادٍ قَالَ‏:‏ حَدَّثَنِي عُمَارَةُ بْنُ غُرَابٍ، أَنَّ عَمَّةً لَهُ حَدَّثَتْهُ، أَنَّهَا سَأَلَتْ عَائِشَةَ أُمَّ الْمُؤْمِنِينَ رَضِيَ اللَّهُ عَنْهَا، فَقَالَتْ‏:‏ إِنَّ زَوْجَ إِحْدَانَا يُرِيدُهَا فَتَمْنَعُهُ نَفْسَهَا، إِمَّا أَنْ تَكُونَ غَضَبَى أَوْ لَمْ تَكُنْ نَشِيطَةً، فَهَلْ عَلَيْنَا فِي ذَلِكَ مِنْ حَرَجٍ‏؟‏ قَالَتْ‏:‏ نَعَمْ، إِنَّ مِنْ حَقِّهِ عَلَيْكِ أَنْ لَوْ أَرَادَكِ وَأَنْتِ عَلَى قَتَبٍ لَمْ تَمْنَعِيهِ، قَالَتْ‏:‏ قُلْتُ لَهَا‏:‏ إِحْدَانَا تَحِيضُ، وَلَيْسَ لَهَا وَلِزَوْجِهَا إِلاَّ فِرَاشٌ وَاحِدٌ أَوْ لِحَافٌ وَاحِدٌ، فَكَيْفَ تَصْنَعُ‏؟‏ قَالَتْ‏:‏ لِتَشُدَّ عَلَيْهَا إِزَارَهَا ثُمَّ تَنَامُ مَعَهُ، فَلَهُ مَا فَوْقَ ذَلِكَ، مَعَ أَنِّي سَوْفَ أُخْبِرُكِ مَا صَنَعَ النَّبِيُّ صلى الله عليه وسلم‏:‏ إِنَّهُ كَانَ لَيْلَتِي مِنْهُ، فَطَحَنْتُ شَيْئًا مِنْ شَعِيرٍ، فَجَعَلْتُ لَهُ قُرْصًا، فَدَخَلَ فَرَدَّ الْبَابَ، وَدَخَلَ إِلَى الْمَسْجِدِ، وَكَانَ إِذَا أَرَادَ أَنْ يَنَامَ أَغْلَقَ الْبَابَ، وَأَوْكَأَ الْقِرْبَةَ، وَأَكْفَأَ الْقَدَحَ، وَأطْفَأَ الْمِصْبَاحَ، فَانْتَظَرْتُهُ أَنْ يَنْصَرِفَ فَأُطْعِمُهُ الْقُرْصَ، فَلَمْ يَنْصَرِفْ، حَتَّى غَلَبَنِي النَّوْمُ، وَأَوْجَعَهُ الْبَرْدُ، فَأَتَانِي فَأَقَامَنِي ثُمَّ قَالَ‏:‏ أَدْفِئِينِي أَدْفِئِينِي، فَقُلْتُ لَهُ‏:‏ إِنِّي حَائِضٌ، فَقَالَ‏:‏ وَإِنْ، اكْشِفِي عَنْ فَخِذَيْكِ، فَكَشَفْتُ لَهُ عَنْ فَخِذَيَّ، فَوَضَعَ خَدَّهُ وَرَأْسَهُ عَلَى فَخِذَيَّ حَتَّى دَفِئَ‏.‏ فَأَقْبَلَتْ شَاةٌ لِجَارِنَا دَاجِنَةٌ فَدَخَلَتْ، ثُمَّ عَمَدَتْ إِلَى الْقُرْصِ فَأَخَذَتْهُ، ثُمَّ أَدْبَرَتْ بِهِ‏.‏ قَالَتْ‏:‏ وَقَلِقْتُ عَنْهُ، وَاسْتَيْقَظَ النَّبِيُّ صلى الله عليه وسلم فَبَادَرْتُهَا إِلَى الْبَابِ، فَقَالَ النَّبِيُّ صلى الله عليه وسلم‏:‏ خُذِي مَا أَدْرَكْتِ مِنْ قُرْصِكِ، وَلاَ تُؤْذِي جَارَكِ فِي شَاتِهِ‏.‏",
+        "heading": "بَابُ لا يُؤْذِي جَارَهُ"
+      },
+      "english": {
+        "hadith": "'Umara ibn Ghurab reported that an aunt of his told him that she asked 'A'isha, Umm al-Mu'minin, \"If a woman's husband desires her and she refuses to give herself to him either because she is angry or not eager, is there anything wrong in that?\" \"Yes,\" she replied. \"Part of his right over you is that if he desires you when you are on a saddle, you must not refuse him.\" She said, \"I also asked her, 'If one of us is menstruating and she and her husband only have a single cover, what should she do?' She replied, 'She should wrap her wrapper around her and sleep with him. He can have what is above it. I will tell you what the Prophet, may Allah bless him and grant him peace, did on one of his nights with me. I had cooked some barley and made loaf for him. He came in, stopped at the door, and then went into the mosque. When he wanted to sleep, he closed the door, tied up the waterskin, turned the cup over and put out the light. I waited for him and he ate the loaf. He did not go until I fell asleep. Later he felt the cold and came and got me up. \"Warm me! Warm me!\" he said. I said, \"I am menstruating.\" He said, \"Then uncover your thighs,\" so I uncovered my thighs and he put his cheek and head on my thighs until he was warm. Then a pet sheep belonging to our neighbour came in. I went and took the load away. I disturbed the Prophet, may Allah bless him and grant him peace, and he woke up, so I chased the sheep to the door. The Prophet, may Allah bless him and grant him peace, said, \"Take what you got of your loaf and do not injure your neighbour's sheep.\"'\"",
+        "heading": "Chapter: A person should not injure his neighbour",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الْجَارِ",
+        "english": "Neighbours"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 120",
+      "inBookRef": "Book 6, Hadith 20",
+      "gradeArabic": ""
+    },
+    {
+      "id": 121,
+      "hadithNumber": "121",
+      "chapterId": "6",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا سُلَيْمَانُ بْنُ دَاوُدَ أَبُو الرَّبِيعِ، قَالَ‏:‏ حَدَّثَنَا إِسْمَاعِيلُ بْنُ جَعْفَرٍ، قَالَ‏:‏ حَدَّثَنَا الْعَلاَءُ بْنُ عَبْدِ الرَّحْمَنِ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللهِ صلى الله عليه وسلم قَالَ‏:‏ لاَ يَدْخُلُ الْجَنَّةَ مَنْ لاَ يَأْمَنُ جَارُهُ بَوَائِقَهُ‏.‏",
+        "heading": "بَابُ لا يُؤْذِي جَارَهُ"
+      },
+      "english": {
+        "hadith": "Abu Hurayra reported that the Messenger of Allah, may Allah bless him and grant him peace, said, \"A person whose neighbours are not safe from his evil will not enter the Garden.\"",
+        "heading": "Chapter: A person should not injure his neighbour",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الْجَارِ",
+        "english": "Neighbours"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 121",
+      "inBookRef": "Book 6, Hadith 21",
+      "gradeArabic": ""
+    },
+    {
+      "id": 122,
+      "hadithNumber": "122",
+      "chapterId": "6",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا إِسْمَاعِيلُ بْنُ أَبِي أُوَيْسٍ قَالَ‏:‏ حَدَّثَنِي مَالِكٌ، عَنْ زَيْدِ بْنِ أَسْلَمَ، عَنْ عَمْرِو بْنِ مُعَاذٍ الأَشْهَلِيِّ، عَنْ جَدَّتِهِ، أَنَّهَا قَالَتْ‏:‏ قَالَ لِي رَسُولُ اللهِ صلى الله عليه وسلم‏:‏ يَا نِسَاءَ الْمُؤْمِنَاتِ، لاَ تَحْقِرَنَّ امْرَأَةٌ مِنْكُنَّ لِجَارَتِهَا، وَلَوْ كُرَاعُ شَاةٍ مُحَرَّقٍ‏.‏",
+        "heading": "بَابُ لاَ تَحْقِرَنَّ جَارَةٌ لِجَارَتِهَا وَلَوْ فِرْسِنُ شَاةٍ"
+      },
+      "english": {
+        "hadith": "'Amr ibn Mu'adh al-Ashhali reported that his grandmother said, \"The Messenger of Allah, may Allah bless him and grant him peace, said, 'Believing women! Do not let any of you women disdain her female neighbour's gift, even if it is only a burnt sheep's hoof.'\"",
+        "heading": "Chapter: A woman should not disdain anything which her female neighbour",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الْجَارِ",
+        "english": "Neighbours"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 122",
+      "inBookRef": "Book 6, Hadith 22",
+      "gradeArabic": ""
+    },
+    {
+      "id": 123,
+      "hadithNumber": "123",
+      "chapterId": "6",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا آدَمُ، قَالَ‏:‏ حَدَّثَنَا ابْنُ أَبِي ذِئْبٍ، قَالَ‏:‏ حَدَّثَنَا سَعِيدٌ الْمَقْبُرِيُّ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ‏:‏ قَالَ النَّبِيُّ صلى الله عليه وسلم‏:‏ يَا نِسَاءَ الْمُسْلِمَاتِ، يَا نِسَاءَ الْمُسْلِمَاتِ، لاَ تَحْقِرَنَّ جَارَةٌ لِجَارَتِهَا وَلَوْ فِرْسِنُ شَاةٍ‏.‏",
+        "heading": "بَابُ لاَ تَحْقِرَنَّ جَارَةٌ لِجَارَتِهَا وَلَوْ فِرْسِنُ شَاةٍ"
+      },
+      "english": {
+        "hadith": "Abu Hurayra reported that the Messenger of Allah, may Allah bless him and grant him peace, said, \"Muslim women! Muslim women! A woman should not disdain her female neighbour's gift, even if it is only a sheep's hoof.\"",
+        "heading": "Chapter: A woman should not disdain anything which her female neighbour",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الْجَارِ",
+        "english": "Neighbours"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 123",
+      "inBookRef": "Book 6, Hadith 23",
+      "gradeArabic": ""
+    },
+    {
+      "id": 124,
+      "hadithNumber": "124",
+      "chapterId": "6",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ عَبْدِ اللهِ، قَالَ‏:‏ حَدَّثَنَا صَفْوَانُ بْنُ عِيسَى، قَالَ‏:‏ حَدَّثَنَا مُحَمَّدُ بْنُ عَجْلاَنَ، قَالَ‏:‏ حَدَّثَنَا أَبِي، عَنْ أَبِي هُرَيْرَةَ قَالَ‏:‏ قَالَ رَجُلٌ‏:‏ يَا رَسُولَ اللهِ، إِنَّ لِي جَارًا يُؤْذِينِي، فَقَالَ‏:‏ انْطَلِقْ فَأَخْرِجْ مَتَاعَكَ إِلَى الطَّرِيقِ، فَانْطَلَقَ فَأَخْرِجَ مَتَاعَهُ، فَاجْتَمَعَ النَّاسُ عَلَيْهِ، فَقَالُوا‏:‏ مَا شَأْنُكَ‏؟‏ قَالَ‏:‏ لِي جَارٌ يُؤْذِينِي، فَذَكَرْتُ لِلنَّبِيِّ صلى الله عليه وسلم، فَقَالَ‏:‏ انْطَلِقْ فَأَخْرِجْ مَتَاعَكَ إِلَى الطَّرِيقِ، فَجَعَلُوا يَقُولُونَ‏:‏ اللَّهُمَّ الْعَنْهُ، اللَّهُمَّ أَخْزِهِ‏.‏ فَبَلَغَهُ، فَأَتَاهُ فَقَالَ‏:‏ ارْجِعْ إِلَى مَنْزِلِكَ، فَوَاللَّهِ لاَ أُؤْذِيكَ‏.‏",
+        "heading": "بَابُ شِكَايَةِ الْجَارِ"
+      },
+      "english": {
+        "hadith": "Abu Hurayra said, \"A man said, 'Messenger of Allah, I have a neighbour who does me harm.' He said, 'Go and take your things out into the road.' He took his things out into the road. People gathered around him and asked, 'What's the matter?' He replied, 'A neighbour of mine injures me and I mentioned it to the Messenger of Allah, may Allah bless him and grant him peace. He told me, \"Take your things out into the road.\"' They began to say, 'O Allah, curse him! O Allah, disgrace him!' When the man heard that, he came out to him and said, 'Go back to your home. By Allah, I will not harm you.'\"",
+        "heading": "Chapter: The neighbour's complaint",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الْجَارِ",
+        "english": "Neighbours"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 124",
+      "inBookRef": "Book 6, Hadith 24",
+      "gradeArabic": ""
+    },
+    {
+      "id": 125,
+      "hadithNumber": "125",
+      "chapterId": "6",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ حَكِيمٍ الأَوْدِيُّ، قَالَ‏:‏ حَدَّثَنَا شَرِيكٌ، عَنْ أَبِي عُمَرَ، عَنْ أَبِي جُحَيْفَةَ قَالَ‏:‏ شَكَا رَجُلٌ إِلَى النَّبِيِّ صلى الله عليه وسلم جَارَهُ، فَقَالَ‏:‏ احْمِلْ مَتَاعَكَ فَضَعْهُ عَلَى الطَّرِيقِ، فَمَنْ مَرَّ بِهِ يَلْعَنُهُ، فَجَعَلَ كُلُّ مَنْ مَرَّ بِهِ يَلْعَنُهُ، فَجَاءَ إِلَى النَّبِيِّ صلى الله عليه وسلم فَقَالَ‏:‏ مَا لَقِيتُ مِنَ النَّاسِ‏؟‏ فَقَالَ‏:‏ إِنَّ لَعْنَةَ اللهِ فَوْقَ لَعْنَتِهِمْ، ثُمَّ قَالَ لِلَّذِي شَكَا‏:‏ كُفِيتَ أَوْ نَحْوَهُ‏.‏",
+        "heading": "بَابُ شِكَايَةِ الْجَارِ"
+      },
+      "english": {
+        "hadith": "Abu Juhayfa said, \"A man complained to the Prophet, may Allah bless him and grant him peace, about his neighbour. The Prophet said, 'Take your bags and put them in the road and whoever passes them will curse him.' Everyone who passed him began to curse that neighbour. Then he went to the Prophet, may Allah bless him and grant him peace, and said, 'How many people I met!' He said, 'The curse of Allah is on top of their curse!' Then he told the one who had complained, 'You have enough,' or words to that effect.\"",
+        "heading": "Chapter: The neighbour's complaint",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الْجَارِ",
+        "english": "Neighbours"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 125",
+      "inBookRef": "Book 6, Hadith 25",
+      "gradeArabic": ""
+    },
+    {
+      "id": 126,
+      "hadithNumber": "126",
+      "chapterId": "6",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مَخْلَدُ بْنُ مَالِكٍ، قَالَ‏:‏ حَدَّثَنَا أَبُو زُهَيْرٍ عَبْدُ الرَّحْمَنِ بْنُ مَغْرَاءَ، قَالَ‏:‏ حَدَّثَنَا الْفَضْلُ يَعْنِي ابْنَ مُبَشِّرٍ قَالَ‏:‏ سَمِعْتُ جَابِرًا يَقُولُ‏:‏ جَاءَ رَجُلٌ إِلَى النَّبِيِّ صلى الله عليه وسلم يَسْتَعْدِيهِ عَلَى جَارِهِ، فَبَيْنَا هُوَ قَاعِدٌ بَيْنَ الرُّكْنِ وَالْمَقَامِ إِذْ أَقْبَلَ النَّبِيُّ صلى الله عليه وسلم وَرَآهُ الرَّجُلُ وَهُوَ مُقَاوِمٌ رَجُلاً عَلَيْهِ ثِيَابٌ بَيَاضٌ عِنْدَ الْمَقَامِ حَيْثُ يُصَلُّونَ عَلَى الْجَنَائِزِ، فَأَقْبَلَ النَّبِيُّ صلى الله عليه وسلم فَقَالَ‏:‏ بِأَبِي أَنْتَ وَأُمِّي يَا رَسُولَ اللهِ، مَنِ الرَّجُلُ الَّذِي رَأَيْتُ مَعَكَ مُقَاوِمَكَ عَلَيْهِ ثِيَابٌ بِيضٌ‏؟‏ قَالَ‏:‏ أَقَدْ رَأَيْتَهُ‏؟‏ قَالَ‏:‏ نَعَمْ، قَالَ‏:‏ رَأَيْتَ خَيْرًا كَثِيرًا، ذَاكَ جِبْرِيلُ صلى الله عليه وسلم رَسُولُ رَبِّي، مَا زَالَ يُوصِينِي بِالْجَارِ حَتَّى ظَنَنْتُ أَنَّهُ جَاعِلٌ لَهُ مِيرَاثًا‏.‏",
+        "heading": "بَابُ شِكَايَةِ الْجَارِ"
+      },
+      "english": {
+        "hadith": "Jabir said, \"A man came to the Prophet, may Allah bless him and grant him peace, to complain to him about the enmity of his neighbour. While he was sitting between the Corner and the Maqam, the Prophet, may Allah bless him and grant him peace, approached with a man who was wearing a white garment. They went to the Maqam where they were praying for the dead. He went up to the Prophet, may Allah bless him and grant him peace, and said, 'May my mother and my father be your ransom, Messenger of Allah! Who is this man I see with you wearing the white garment?' 'You saw him?' he asked. 'Yes,' the man replied. He said, 'Then you have seen much good. That was Jibril, may Allah bless him and grant him peace, the Messenger of my Lord. He kept on recommending that I treat my neighbours well until I thought that he would order me to make them my heirs.'\"",
+        "heading": "Chapter: The neighbour's complaint",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الْجَارِ",
+        "english": "Neighbours"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 126",
+      "inBookRef": "Book 6, Hadith 26",
+      "gradeArabic": ""
+    },
+    {
+      "id": 127,
+      "hadithNumber": "127",
+      "chapterId": "6",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عِصَامُ بْنُ خَالِدٍ، قَالَ‏:‏ حَدَّثَنَا أَرْطَاةُ بْنُ الْمُنْذِرِ قَالَ‏:‏ سَمِعْتُ، يَعْنِي أَبَا عَامِرٍ الْحِمْصِيَّ، قَالَ‏:‏ كَانَ ثَوْبَانُ يَقُولُ‏:‏ مَا مِنْ رَجُلَيْنِ يَتَصَارَمَانِ فَوْقَ ثَلاَثَةِ أَيَّامٍ، فَيَهْلِكُ أَحَدُهُمَا، فَمَاتَا وَهُمَا عَلَى ذَلِكَ مِنَ الْمُصَارَمَةِ، إِلاَّ هَلَكَا جَمِيعًا، وَمَا مِنْ جَارٍ يَظْلِمُ جَارَهُ وَيَقْهَرُهُ، حَتَّى يَحْمِلَهُ ذَلِكَ عَلَى أَنْ يَخْرُجَ مِنْ مَنْزِلِهِ، إِلاَّ هَلَكَ‏.‏",
+        "heading": "بَابُ مَنْ آذَى جَارَهُ حَتَّى يَخْرُجَ"
+      },
+      "english": {
+        "hadith": "Thawban said, \"When two men cut each other off for more than three days and one of them dies, then they both die while relations between them are severed and both of them are destroyed. There is no man who wrongs his neighbour to the extent that he forces him until he makes him leave his home who is not destroyed.\"",
+        "heading": "Chapter: Someone who harms his neighbour until he forces him to",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الْجَارِ",
+        "english": "Neighbours"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 127",
+      "inBookRef": "Book 6, Hadith 27",
+      "gradeArabic": ""
+    },
+    {
+      "id": 128,
+      "hadithNumber": "128",
+      "chapterId": "6",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو نُعَيْمٍ، قَالَ‏:‏ حَدَّثَنَا بَشِيرُ بْنُ سُلَيْمَانَ، عَنْ مُجَاهِدٍ قَالَ‏:‏ كُنْتُ عِنْدَ عَبْدِ اللهِ بْنِ عَمْرٍو، وَغُلاَمُهُ يَسْلُخُ شَاةً، فَقَالَ‏:‏ يَا غُلاَمُ، إِذَا فَرَغْتَ فَابْدَأْ بِجَارِنَا الْيَهُودِيِّ، فَقَالَ رَجُلٌ مِنَ الْقَوْمِ‏:‏ الْيَهُودِيُّ أَصْلَحَكَ اللَّهُ‏؟‏ قَالَ‏:‏ إِنِّي سَمِعْتُ النَّبِيَّ صلى الله عليه وسلم يُوصِي بِالْجَارِ، حَتَّى خَشِينَا أَوْ رُئِينَا أَنَّهُ سَيُوَرِّثُهُ‏.‏",
+        "heading": "بَابُ جَارِ الْيَهُودِيِّ"
+      },
+      "english": {
+        "hadith": "Mujahid said, \"I was with 'Abdullah ibn 'Amr while his slave was skinning a sheep. He said, 'Boy! When you finish, start with the Jewish neighbour.' A man there exclaimed, 'Jewish? May Allah correct you!' He replied, 'I heard the Messenger of Allah, may Allah bless him and grant him peace, recommend that we treat our neighbours well until we feared (or we thought) that he would order us to make them our heirs.'\"",
+        "heading": "Chapter: A Jewish neighbour",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الْجَارِ",
+        "english": "Neighbours"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 128",
+      "inBookRef": "Book 6, Hadith 28",
+      "gradeArabic": ""
+    },
+    {
+      "id": 129,
+      "hadithNumber": "129",
+      "chapterId": "7",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ سَلاَمٍ، قَالَ‏:‏ أَخْبَرَنَا عَبْدَةُ، عَنْ عُبَيْدِ اللهِ، عَنْ سَعِيدِ بْنِ أَبِي سَعِيدٍ، عَنْ أَبِي هُرَيْرَةَ قَالَ‏:‏ سُئِلَ رَسُولُ اللهِ صلى الله عليه وسلم‏:‏ أَيُّ النَّاسِ أَكْرَمُ‏؟‏ قَالَ‏:‏ أَكْرَمُهُمْ عِنْدَ اللهِ أَتْقَاهُمْ، قَالُوا‏:‏ لَيْسَ عَنْ هَذَا نَسْأَلُكَ، قَالَ‏:‏ فَأَكْرَمُ النَّاسِ يُوسُفُ نَبِيُّ اللهِ ابْنُ نَبِيِّ اللهِ ابْنِ خَلِيلِ اللهِ، قَالُوا‏:‏ لَيْسَ عَنْ هَذَا نَسْأَلُكَ، قَالَ‏:‏ فَعَنْ مَعَادِنِ الْعَرَبِ تَسْأَلُونِي‏؟‏ قَالُوا‏:‏ نَعَمْ، قَالَ‏:‏ فَخِيَارُكُمْ فِي الْجَاهِلِيَّةِ خِيَارُكُمْ فِي الإِسْلاَمِ إِذَا فَقِهُوا‏.‏",
+        "heading": "بَابُ الْكَرَمِ"
+      },
+      "english": {
+        "hadith": "Abu Hurayra said, \"The Messenger of Allah, may Allah bless him and grant him peace, was asked, 'Which people are the most generous?'' He replied, 'The most generous of them in the sight of Allah are those with the most taqwa.' They said, 'That is not what we are asking about.' He said, 'The most generous of people was Yusuf, the Prophet of Allah, son of the Prophet of Allah, who was the son of the Intimate Friend of Allah (Ibrahim).' They said, 'That is not what we are asking about.' He said, 'Are you asking about those of Arab origin?' 'Yes,' they replied. He said, 'The best of you in the Jahiliyya is the best of you in Islam when you have understanding from Allah).\"",
+        "heading": "Chapter: Generosity",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الْكَرَمِ وَ يَتِيمٌ",
+        "english": "Generosity and Orphans"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 129",
+      "inBookRef": "Book 7, Hadith 1",
+      "gradeArabic": ""
+    },
+    {
+      "id": 130,
+      "hadithNumber": "130",
+      "chapterId": "7",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا الْحُمَيْدِيُّ، قَالَ‏:‏ حَدَّثَنَا سُفْيَانُ، قَالَ‏:‏ حَدَّثَنَا سَالِمُ بْنُ أَبِي حَفْصَةَ، عَنْ مُنْذِرٍ الثَّوْرِيِّ، عَنْ مُحَمَّدِ بْنِ عَلِيِّ بْنِ الْحَنَفِيَّةِ‏:‏ ‏{‏هَلْ جَزَاءُ الإِحْسَانِ إِلاَّ الإِحْسَانُ‏}‏، قَالَ‏:‏ هِيَ مُسَجَّلَةٌ لِلْبَرِّ وَالْفَاجِرِ‏.‏",
+        "heading": "بَابُ الإِحْسَانِ إِلَى الْبَرِّ وَالْفَاجِرِ"
+      },
+      "english": {
+        "hadith": "Mundhir at-Tawri reported what Muhammad ibn 'Ali (ibn al-Hanafiyya) said about, \"Is the repayment of kindness anything except kindness?\" He said, \"It is not denied to either the pious or the deviant.\"",
+        "heading": "Chapter: Kindness to both the pious and the deviant",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الْكَرَمِ وَ يَتِيمٌ",
+        "english": "Generosity and Orphans"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 130",
+      "inBookRef": "Book 7, Hadith 2",
+      "gradeArabic": ""
+    },
+    {
+      "id": 131,
+      "hadithNumber": "131",
+      "chapterId": "7",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا إِسْمَاعِيلُ قَالَ‏:‏ حَدَّثَنِي مَالِكٌ، عَنْ ثَوْرِ بْنِ زَيْدٍ، عَنْ أَبِي الْغَيْثِ، عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ صلى الله عليه وسلم‏:‏ السَّاعِي عَلَى الأَرْمَلَةِ وَالْمَسَاكِينِ كَالْمُجَاهِدِ فِي سَبِيلِ اللهِ، وَكَالَّذِي يَصُومُ النَّهَارَ وَيَقُومُ اللَّيْلَ‏.‏",
+        "heading": "بَابُ فَضْلِ مَنْ يَعُولُ يَتِيمًا"
+      },
+      "english": {
+        "hadith": "Abu Hurayra reported that the Prophet, may Allah bless him and grant him peace, said, \"The person who strives on behalf of the widows and poor is like those who strive in the way of Allah and like those who fast in the day and pray at night.\"",
+        "heading": "Chapter: The excellence of someone who provides for an orphan",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الْكَرَمِ وَ يَتِيمٌ",
+        "english": "Generosity and Orphans"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 131",
+      "inBookRef": "Book 7, Hadith 3",
+      "gradeArabic": ""
+    },
+    {
+      "id": 132,
+      "hadithNumber": "132",
+      "chapterId": "7",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو الْيَمَانِ، قَالَ‏:‏ أَخْبَرَنَا شُعَيْبٌ، عَنِ الزُّهْرِيِّ قَالَ‏:‏ حَدَّثَنِي عَبْدُ اللهِ بْنُ أَبِي بَكْرٍ، أَنَّ عُرْوَةَ بْنَ الزُّبَيْرِ أَخْبَرَهُ، أَنَّ عَائِشَةَ زَوْجَ النَّبِيِّ صلى الله عليه وسلم قَالَتْ‏:‏ جَاءَتْنِي امْرَأَةٌ مَعَهَا ابْنَتَانِ لَهَا، فَسَأَلَتْنِي فَلَمْ تَجِدْ عِنْدِي إِلاَّ تَمْرَةً وَاحِدَةً، فَأَعْطَيْتُهَا، فَقَسَمَتْهَا بَيْنَ ابْنَتَيْهَا، ثُمَّ قَامَتْ فَخَرَجَتْ، فَدَخَلَ النَّبِيُّ صلى الله عليه وسلم فَحَدَّثْتُهُ، فَقَالَ‏:‏ مَنْ يَلِي مِنْ هَذِهِ الْبَنَاتِ شَيْئًا، فَأَحْسَنَ إِلَيْهِنَّ، كُنَّ لَهُ سِتْرًا مِنَ النَّارِ‏.‏",
+        "heading": "بَابُ فَضْلِ مَنْ يَعُولُ يَتِيمًا لَهُ"
+      },
+      "english": {
+        "hadith": "'A'isha said, \"A woman came to me who had two of her daughters with her. She asked me for something, but I could not find anything except for a single date which I gave her. She divided it between her daughters and then got up and left. The Prophet, may Allah bless him and grant him peace, came in and I told him what had happened. He said, 'Whoever looks after these girls in any way and is good to them will have them as a veil from the Fire.'\"",
+        "heading": "Chapter: The excellence of someone who provides for his orphan",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الْكَرَمِ وَ يَتِيمٌ",
+        "english": "Generosity and Orphans"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 132",
+      "inBookRef": "Book 7, Hadith 4",
+      "gradeArabic": ""
+    },
+    {
+      "id": 133,
+      "hadithNumber": "133",
+      "chapterId": "7",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ اللهِ بْنُ مُحَمَّدٍ، قَالَ‏:‏ حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ صَفْوَانَ قَالَ‏:‏ حَدَّثَتْنِي أُنَيْسَةُ، عَنْ أُمِّ سَعِيدٍ بِنْتِ مُرَّةَ الْفِهْرِيِّ، عَنْ أَبِيهَا، عَنِ النَّبِيِّ صلى الله عليه وسلم‏:‏ أَنَا وَكَافِلُ الْيَتِيمِ فِي الْجَنَّةِ كَهَاتَيْنِ، أَوْ كَهَذِهِ مِنْ هَذِهِ‏.‏ شَكَّ سُفْيَانُ فِي الْوُسْطَى وَالَّتِي تَلِي الإِبْهَامَ‏.‏",
+        "heading": "بَابُ فَضْلِ مَنْ يَعُولُ يَتِيمًا مِنْ أَبَوَيْهِ"
+      },
+      "english": {
+        "hadith": "Umm Sa'id bint Murra al-Fihri related from her father that the Prophet, may Allah bless him and grant him peace, said, \"I and the guardian of an orphan will be in the Garden like these two.\" (His two fingers)",
+        "heading": "Chapter: The excellence of someone who provides for an orphan in the company",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الْكَرَمِ وَ يَتِيمٌ",
+        "english": "Generosity and Orphans"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 133",
+      "inBookRef": "Book 7, Hadith 5",
+      "gradeArabic": ""
+    },
+    {
+      "id": 134,
+      "hadithNumber": "134",
+      "chapterId": "7",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَمْرُو بْنُ مُحَمَّدٍ، قَالَ‏:‏ حَدَّثَنَا هُشَيْمٌ، قَالَ‏:‏ أَخْبَرَنَا مَنْصُورٌ، عَنِ الْحَسَنِ، أَنَّ يَتِيمًا كَانَ يَحْضُرُ طَعَامَ ابْنِ عُمَرَ، فَدَعَا بِطَعَامٍ ذَاتَ يَوْمٍ، فَطَلَبَ يَتِيمَهُ فَلَمْ يَجِدْهُ، فَجَاءَ بَعْدَ مَا فَرَغَ ابْنُ عُمَرَ، فَدَعَا لَهُ ابْنُ عُمَرَ بِطَعَامٍ، لَمْ يَكُنْ عِنْدَهُمْ، فَجَاءَه بِسَوِيقٍ وَعَسَلٍ، فَقَالَ‏:‏ دُونَكَ هَذَا، فَوَاللَّهِ مَا غُبِنْتَ يَقُولُ الْحَسَنُ‏:‏ وَابْنُ عُمَرَ وَاللَّهِ مَا غُبِنَ‏.‏",
+        "heading": "بَابُ فَضْلِ مَنْ يَعُولُ يَتِيمًا مِنْ أَبَوَيْهِ"
+      },
+      "english": {
+        "hadith": "Al-Hasan reported that an orphan used to eat with Ibn 'Umar. One day he called for food and looked for this orphan but could not find him. He arrived after Ibn 'Umar had finished. Ibn 'Umar called for more food to be brought to him but they did not have any. So he was brought sawiq and honey. He said, \"Here, have this! By Allah, you have not been cheated!\" Al-Hasan said, \"By Allah, Ibn 'Umar was not cheated!\"",
+        "heading": "Chapter: The excellence of someone who provides for an orphan in the company",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الْكَرَمِ وَ يَتِيمٌ",
+        "english": "Generosity and Orphans"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 134",
+      "inBookRef": "Book 7, Hadith 6",
+      "gradeArabic": ""
+    },
+    {
+      "id": 135,
+      "hadithNumber": "135",
+      "chapterId": "7",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ اللهِ بْنُ عَبْدِ الْوَهَّابِ قَالَ‏:‏ حَدَّثَنِي عَبْدُ الْعَزِيزِ بْنُ أَبِي حَازِمٍ قَالَ‏:‏ حَدَّثَنِي أَبِي قَالَ‏:‏ سَمِعْتُ سَهْلَ بْنَ سَعْدٍ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ‏:‏ أَنَا وَكَافِلُ الْيَتِيمِ فِي الْجَنَّةِ هَكَذَا، وَقَالَ بِإِصْبَعَيْهِ السَّبَّابَةِ وَالْوُسْطَى‏.‏",
+        "heading": "بَابُ فَضْلِ مَنْ يَعُولُ يَتِيمًا مِنْ أَبَوَيْهِ"
+      },
+      "english": {
+        "hadith": "Sahl ibn Sa'd reported that the Prophet, may Allah bless him and grant him peace, said, \"I and the guardian of the orphan will be in the Garden like that,\" indicating his forefinger and middle finger.",
+        "heading": "Chapter: The excellence of someone who provides for an orphan in the company",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الْكَرَمِ وَ يَتِيمٌ",
+        "english": "Generosity and Orphans"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 135",
+      "inBookRef": "Book 7, Hadith 7",
+      "gradeArabic": ""
+    },
+    {
+      "id": 136,
+      "hadithNumber": "136",
+      "chapterId": "7",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُوسَى، قَالَ‏:‏ حَدَّثَنَا الْعَلاَءُ بْنُ خَالِدِ بْنِ وَرْدَانَ، قَالَ‏:‏ حَدَّثَنَا أَبُو بَكْرِ بْنُ حَفْصٍ، أَنَّ عَبْدَ اللهِ كَانَ لاَ يَأْكُلُ طَعَامًا إِلاَّ وَعَلَى خِوَانِهِ يَتِيمٌ‏.‏",
+        "heading": "بَابُ فَضْلِ مَنْ يَعُولُ يَتِيمًا مِنْ أَبَوَيْهِ"
+      },
+      "english": {
+        "hadith": "Abu Bakr ibn Hafs reported that 'Abdullah would not eat unless an orphan was at his table.",
+        "heading": "Chapter: The excellence of someone who provides for an orphan in the company",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الْكَرَمِ وَ يَتِيمٌ",
+        "english": "Generosity and Orphans"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 136",
+      "inBookRef": "Book 7, Hadith 8",
+      "gradeArabic": ""
+    },
+    {
+      "id": 137,
+      "hadithNumber": "137",
+      "chapterId": "7",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ اللهِ بْنُ عُثْمَانَ، قَالَ‏:‏ أَخْبَرَنَا عَبْدُ اللهِ، قَالَ‏:‏ أَخْبَرَنَا سَعِيدُ بْنُ أَبِي أَيُّوبَ، عَنْ يَحْيَى بْنِ أَبِي سُلَيْمَانَ، عَنِ ابْنِ أَبِي عَتَّابٍ، عَنْ أَبِي هُرَيْرَةَ قَالَ‏:‏ قَالَ رَسُولُ اللهِ صلى الله عليه وسلم‏:‏ خَيْرُ بَيْتٍ فِي الْمُسْلِمِينَ بَيْتٌ فِيهِ يَتِيمٌ يُحْسَنُ إِلَيْهِ، وَشَرُّ بَيْتٍ فِي الْمُسْلِمِينَ بَيْتٌ فِيهِ يَتِيمٌ يُسَاءُ إِلَيْهِ، أَنَا وَكَافِلُ الْيَتِيمِ فِي الْجَنَّةِ كَهَاتَيْنِ يُشِيرُ بِإِصْبَعَيْهِ‏.‏",
+        "heading": "بَابُ خَيْرُ بَيْتٍ بَيْتٌ فِيهِ يَتِيمٌ يُحْسَنُ إِلَيْهِ"
+      },
+      "english": {
+        "hadith": "Abu Hurayra reported that the Messenger of Allah, may Allah bless him and grant him peace, said, \"The best house among the Muslims is the house in which orphans are well treated. The worst house among the Muslims is the house in which orphans are ill treated. I and the guardian of the orphan will be in the Garden like that,\" indicating his two fingers.",
+        "heading": "Chapter: The best house is a house in which orphans are well",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الْكَرَمِ وَ يَتِيمٌ",
+        "english": "Generosity and Orphans"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 137",
+      "inBookRef": "Book 7, Hadith 9",
+      "gradeArabic": ""
+    },
+    {
+      "id": 138,
+      "hadithNumber": "138",
+      "chapterId": "7",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَمْرُو بْنُ عَبَّاسٍ، قَالَ‏:‏ حَدَّثَنَا عَبْدُ الرَّحْمَنِ، قَالَ‏:‏ حَدَّثَنَا سُفْيَانُ، عَنْ أَبِي إِسْحَاقَ قَالَ‏:‏ سَمِعْتُ عَبْدَ الرَّحْمَنِ بْنَ أَبْزَى قَالَ‏:‏ قَالَ دَاوُدُ‏:‏ كُنَّ لِلْيَتِيمِ كَالأَبِ الرَّحِيمِ، وَاعْلَمْ أَنَّكَ كَمَا تَزْرَعُ كَذَلِكَ تَحْصُدُ، مَا أَقْبَحَ الْفَقْرَ بَعْدَ الْغِنَى، وَأَكْثَرُ مِنْ ذَلِكَ، أَوْ أَقْبَحُ مِنْ ذَلِكَ، الضَّلاَلَةُ بَعْدَ الْهُدَى، وَإِذَا وَعَدْتَ صَاحِبَكَ فَأَنْجِزْ لَهُ مَا وَعَدْتَهُ، فَإِنْ لاَ تَفْعَلْ يُورِثُ بَيْنَكَ وَبَيْنَهُ عَدَاوَةٌ، وَتَعَوَّذْ بِاللَّهِ مِنْ صَاحِبٍ إِنْ ذَكَرْتَ لَمْ يُعِنْكَ، وَإِنْ نَسِيتَ لَمْ يُذَكِّرْكَ‏.‏",
+        "heading": "بَابُ كُنَّ لِلْيَتِيمِ كَالأَبِ الرَّحِيمِ"
+      },
+      "english": {
+        "hadith": "how ugly is misguidance after guidance! When you make a promise to your friend, fulfil your promise. If you do not, it will bring about enmity between you and him. Seek refuge in Allah from a companion who, when you mention something to him, does not help you and who does not remind you when you forget.\"",
+        "heading": "Chapter: Be like a merciful father to orphans",
+        "narrator": "Dawud said, \"Be like a merciful father towards the orphan. Know that you will reap as you sow. How ugly poverty is after wealth! More than that:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الْكَرَمِ وَ يَتِيمٌ",
+        "english": "Generosity and Orphans"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 138",
+      "inBookRef": "Book 7, Hadith 10",
+      "gradeArabic": ""
+    },
+    {
+      "id": 139,
+      "hadithNumber": "139",
+      "chapterId": "7",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "نَجِيحٍ أَبُو عُمَارَةَ قَالَ‏:‏ سَمِعْتُ الْحَسَنَ يَقُولُ‏:‏ لَقَدْ عَهِدْتُ الْمُسْلِمِينَ، وَإِنَّ الرَّجُلَ مِنْهُمْ لَيُصْبِحُ فَيَقُولُ‏:‏ يَا أَهْلِيَهْ، يَا أَهْلِيَهْ، يَتِيمَكُمْ يَتِيمَكُمْ، يَا أَهْلِيَهْ، يَا أَهْلِيَهْ، مِسْكِينَكُمْ مِسْكِينَكُمْ، يَا أَهْلِيَهْ، يَا أَهْلِيَهْ، جَارَكُمْ جَارَكُمْ، وَأُسْرِعَ بِخِيَارِكُمْ وَأَنْتُمْ كُلَّ يَوْمٍ تَرْذُلُونَ‏.‏ وَسَمِعْتُهُ يَقُولُ‏:‏ وَإِذَا شِئْتَ رَأَيْتَهُ فَاسِقًا يَتَعَمَّقُ بِثَلاَثِينَ أَلْفًا إِلَى النَّارِ مَا لَهُ قَاتَلَهُ اللَّهُ‏؟‏ بَاعَ خَلاَقَهُ مِنَ اللهِ بِثَمَنِ عَنْزٍ، وَإِنْ شِئْتَ رَأَيْتَهُ مُضَيِّعًا مُرْبَدًّا فِي سَبِيلِ الشَّيْطَانِ، لاَ وَاعِظَ لَهُ مِنْ نَفْسِهِ وَلاَ مِنَ النَّاسِ‏.‏",
+        "heading": "بَابُ كُنَّ لِلْيَتِيمِ كَالأَبِ الرَّحِيمِ"
+      },
+      "english": {
+        "hadith": "Al-Hasan said, \"I remember a time among the Muslims when their men would shout (to remind their families), 'O family! O family! (Look after) your orphan! Your orphan! O family! O family! (Look after) your orphan! Your poor person! Your poor person! O family! O family! (Look after) your neighbour! Your neighbour!' Time has been swift in taking the best of you while every day you become baser.\"",
+        "heading": "Chapter: Be like a merciful father to orphans",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الْكَرَمِ وَ يَتِيمٌ",
+        "english": "Generosity and Orphans"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 139",
+      "inBookRef": "Book 7, Hadith 11",
+      "gradeArabic": ""
+    },
+    {
+      "id": 140,
+      "hadithNumber": "140",
+      "chapterId": "7",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُوسَى، قَالَ‏:‏ حَدَّثَنَا سَلاَّمُ بْنُ أَبِي مُطِيعٍ، عَنْ أَسْمَاءَ بْنِ عُبَيْدٍ قَالَ‏:‏ قُلْتُ لِابْنِ سِيرِينَ‏:‏ عِنْدِي يَتِيمٌ، قَالَ‏:‏ اصْنَعْ بِهِ مَا تَصْنَعُ بِوَلَدِكَ، اضْرِبْهُ مَا تَضْرِبُ وَلَدَكَ‏.‏",
+        "heading": "بَابُ كُنَّ لِلْيَتِيمِ كَالأَبِ الرَّحِيمِ"
+      },
+      "english": {
+        "hadith": "Asma' bint 'Ubayd said, \"I said to Ibn Sirin, 'I have an orphan in my care.' He said, 'Treat him as you would treat your own child. Beat him as you would beat your own child.'\"",
+        "heading": "Chapter: Be like a merciful father to orphans",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الْكَرَمِ وَ يَتِيمٌ",
+        "english": "Generosity and Orphans"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 140",
+      "inBookRef": "Book 7, Hadith 12",
+      "gradeArabic": ""
+    },
+    {
+      "id": 141,
+      "hadithNumber": "141",
+      "chapterId": "7",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو عَاصِمٍ، عَنْ نَهَّاسِ بْنِ قَهْمٍ، عَنْ شَدَّادٍ أَبِي عَمَّارٍ، عَنْ عَوْفِ بْنِ مَالِكٍ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ‏:‏ أَنَا وَامْرَأَةٌ سَفْعَاءُ الْخَدَّيْنِ، امْرَأَةٌ آمَتْ مِنْ زَوْجِهَا فَصَبَرْتَ عَلَى وَلَدِهَا، كَهَاتَيْنِ فِي الْجَنَّةِ‏.‏",
+        "heading": "بَابُ فَضْلِ الْمَرْأَةِ إِذَا تَصَبَّرَتْ عَلَى وَلَدِهَا وَلَمْ تَتَزَوَّجْ"
+      },
+      "english": {
+        "hadith": "'Awf ibn Malik reported that the Prophet, may Allah bless him and grant him peace, said, \"I and a woman who is widowed and is patient with her child will be like these two fingers in the Garden.\"",
+        "heading": "Chapter: The excellence of a woman who perseveres with her child and does",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الْكَرَمِ وَ يَتِيمٌ",
+        "english": "Generosity and Orphans"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 141",
+      "inBookRef": "Book 7, Hadith 13",
+      "gradeArabic": ""
+    },
+    {
+      "id": 142,
+      "hadithNumber": "142",
+      "chapterId": "7",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُسْلِمٌ، قَالَ‏:‏ حَدَّثَنَا شُعْبَةُ، عَنْ شُمَيْسَةَ الْعَتَكِيَّةِ قَالَتْ‏:‏ ذُكِرَ أَدَبُ الْيَتِيمِ عِنْدَ عَائِشَةَ رَضِيَ اللَّهُ عَنْهَا، فَقَالَتْ‏:‏ إِنِّي لأَضْرِبُ الْيَتِيمَ حَتَّى يَنْبَسِطَ‏.‏",
+        "heading": "بَابُ أَدَبِ الْيَتِيمِ"
+      },
+      "english": {
+        "hadith": "Shumaysa al-'Atakiyya said, \"The disciplining of orphans was mentioned in the presence of 'A'isha and she said, 'I would beat an orphan until he submits.'\"",
+        "heading": "Chapter: Disciplining an orphan",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الْكَرَمِ وَ يَتِيمٌ",
+        "english": "Generosity and Orphans"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 142",
+      "inBookRef": "Book 7, Hadith 14",
+      "gradeArabic": ""
+    },
+    {
+      "id": 143,
+      "hadithNumber": "143",
+      "chapterId": "8",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا إِسْمَاعِيلُ قَالَ‏:‏ حَدَّثَنِي مَالِكٌ، عَنِ ابْنِ شِهَابٍ، عَنِ ابْنِ الْمُسَيِّبِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللهِ صلى الله عليه وسلم قَالَ‏:‏ لاَ يَمُوتُ لأَحَدٍ مِنَ الْمُسْلِمِينَ ثَلاَثَةٌ مِنَ الْوَلَدِ، فَتَمَسَّهُ النَّارُ، إِلاَّ تَحِلَّةَ الْقَسَمِ‏.‏",
+        "heading": "بَابُ فَضْلِ مَنْ مَاتَ لَهُ الْوَلَدُ"
+      },
+      "english": {
+        "hadith": "Abu Hurayra reported that the Messenger of Allah, may Allah bless him and grant him peace, said, \"No Muslim who has had three of his children die young will enter the Fire, except to expiate an unfulfilled oath.\"",
+        "heading": "Chapter: The excellence of someone whose child has died",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب موت الأولاد",
+        "english": "Children's Death"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 143",
+      "inBookRef": "Book 8, Hadith 1",
+      "gradeArabic": ""
+    },
+    {
+      "id": 144,
+      "hadithNumber": "144",
+      "chapterId": "8",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عُمَرُ بْنُ حَفْصِ بْنِ غِيَاثٍ، قَالَ‏:‏ حَدَّثَنَا أَبِي، عَنْ طَلْقِ بْنِ مُعَاوِيَةَ، عَنْ أَبِي زُرْعَةَ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ امْرَأَةً أَتَتِ النَّبِيَّ صلى الله عليه وسلم بِصَبِيٍّ فَقَالَتِ‏:‏ ادْعُ لَهُ، فَقَدْ دَفَنْتُ ثَلاَثَةً، فَقَالَ‏:‏ احْتَظَرْتِ بِحِظَارٍ شَدِيدٍ مِنَ النَّارِ‏.‏",
+        "heading": "بَابُ فَضْلِ مَنْ مَاتَ لَهُ الْوَلَدُ"
+      },
+      "english": {
+        "hadith": "Abu Hurayra reported that a woman came to the Messenger of Allah, may Allah bless him and grant him peace, with a child. She said, \"Make supplication for him. I have buried three children.\" He said, \"You have built a strong barrier against the Fire.\"",
+        "heading": "Chapter: The excellence of someone whose child has died",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب موت الأولاد",
+        "english": "Children's Death"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 144",
+      "inBookRef": "Book 8, Hadith 2",
+      "gradeArabic": ""
+    },
+    {
+      "id": 145,
+      "hadithNumber": "145",
+      "chapterId": "8",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَيَّاشٌ، قَالَ‏:‏ حَدَّثَنَا عَبْدُ الأَعْلَى، قَالَ‏:‏ حَدَّثَنَا سَعِيدٌ الْجُرَيْرِيُّ، عَنْ خَالِدٍ الْعَبْسِيِّ قَالَ‏:‏ مَاتَ ابْنٌ لِي، فَوَجَدْتُ عَلَيْهِ وَجَدَا شَدِيدًا، فَقُلْتُ‏:‏ يَا أَبَا هُرَيْرَةَ، مَا سَمِعْتَ مِنَ النَّبِيِّ صلى الله عليه وسلم شَيْئًا تُسَخِّي بِهِ أَنْفُسَنَا عَنْ مَوْتَانَا‏؟‏ قَالَ‏:‏ سَمِعْتُ مِنَ النَّبِيِّ صلى الله عليه وسلم يَقُولُ‏:‏ صِغَارُكُمْ دَعَامِيصُ الْجَنَّةِ‏.‏",
+        "heading": "بَابُ فَضْلِ مَنْ مَاتَ لَهُ الْوَلَدُ"
+      },
+      "english": {
+        "hadith": "Khalid al-'Absi said, \"A son of mine died and I felt intense grief over his loss. I said, 'Abu Hurayra, have you heard anything from the Prophet, may Allah bless him and grant him peace, to cheer us regarding our dead?' He replied, 'I heard the Prophet, may Allah bless him and grant him peace, say, \"Your children are roaming freely in the Garden.\"'\"",
+        "heading": "Chapter: The excellence of someone whose child has died",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب موت الأولاد",
+        "english": "Children's Death"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 145",
+      "inBookRef": "Book 8, Hadith 3",
+      "gradeArabic": ""
+    },
+    {
+      "id": 146,
+      "hadithNumber": "146",
+      "chapterId": "8",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَيَّاشٌ، قَالَ‏:‏ حَدَّثَنَا عَبْدُ الأَعْلَى، قَالَ‏:‏ حَدَّثَنَا مُحَمَّدُ بْنُ إِسْحَاقَ قَالَ‏:‏ حَدَّثَنِي مُحَمَّدُ بْنُ إِبْرَاهِيمَ بْنِ الْحَارِثِ، عَنْ مَحْمُودِ بْنِ لَبِيدٍ، عَنْ جَابِرِ بْنِ عَبْدِ اللهِ قَالَ‏:‏ سَمِعْتُ رَسُولَ اللهِ صلى الله عليه وسلم يَقُولُ‏:‏ مَنْ مَاتَ لَهُ ثَلاَثَةٌ مِنَ الْوَلَدِ فَاحْتَسَبَهُمْ دَخَلَ الْجَنَّةَ، قُلْنَا‏:‏ يَا رَسُولَ اللهِ، وَاثْنَانِ‏؟‏ قَالَ‏:‏ وَاثْنَانِ، قُلْتُ لِجَابِرٍ‏:‏ وَاللَّهِ، أَرَى لَوْ قُلْتُمْ وَاحِدٌ لَقَالَ‏.‏ قَالَ‏:‏ وَأَنَا أَظُنُّهُ وَاللَّهِ‏.‏",
+        "heading": "بَابُ فَضْلِ مَنْ مَاتَ لَهُ الْوَلَدُ"
+      },
+      "english": {
+        "hadith": "Jabir ibn 'Abdullah said, \"I heard the Messenger of Allah, may Allah bless him and grant him peace, say, 'If anyone has three of his children die young and resigns them to Allah, he will enter the Garden.' We said, 'Messenger of Allah, what about two?' 'And two,' he said.\" Mahmud ibn Labid said to Jabir, \"By Allah, I think that if you had asked, 'And one?' he would have given a similar answer.\" He said, \"By Allah, I think so too.\"",
+        "heading": "Chapter: The excellence of someone whose child has died",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب موت الأولاد",
+        "english": "Children's Death"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 146",
+      "inBookRef": "Book 8, Hadith 4",
+      "gradeArabic": ""
+    },
+    {
+      "id": 147,
+      "hadithNumber": "147",
+      "chapterId": "8",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ عَبْدِ اللهِ، قَالَ‏:‏ حَدَّثَنَا حَفْصُ بْنُ غِيَاثٍ قَالَ‏:‏ سَمِعْتُ طَلْقَ بْنَ مُعَاوِيَةَ، هُوَ جَدُّهُ، قَالَ‏:‏ سَمِعْتُ أَبَا زُرْعَةَ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ امْرَأَةً أَتَتِ النَّبِيَّ صلى الله عليه وسلم بِصَبِيٍّ فَقَالَتِ‏:‏ ادْعُ اللَّهَ لَهُ، فَقَدْ دَفَنْتُ ثَلاَثَةً، فَقَالَ‏:‏ احْتَظَرْتِ بِحِظَارٍ شَدِيدٍ مِنَ النَّارِ‏.‏",
+        "heading": "بَابُ فَضْلِ مَنْ مَاتَ لَهُ الْوَلَدُ"
+      },
+      "english": {
+        "hadith": "same as 144, different isnad.",
+        "heading": "Chapter: The excellence of someone whose child has died",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب موت الأولاد",
+        "english": "Children's Death"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 147",
+      "inBookRef": "Book 8, Hadith 5",
+      "gradeArabic": ""
+    },
+    {
+      "id": 148,
+      "hadithNumber": "148",
+      "chapterId": "8",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيٌّ، قَالَ‏:‏ حَدَّثَنَا سُفْيَانُ، قَالَ‏:‏ حَدَّثَنَا سُهَيْلُ بْنُ أَبِي صَالِحٍ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ‏:‏ جَاءَتِ امْرَأَةٌ إِلَى رَسُولِ اللهِ صلى الله عليه وسلم فَقَالَتْ‏:‏ يَا رَسُولَ اللهِ، إِنَّا لاَ نَقْدِرُ عَلَيْكَ فِي مَجْلِسِكَ، فَوَاعِدْنَا يَوْمًا نَأْتِكَ فِيهِ، فَقَالَ‏:‏ مَوْعِدُكُنَّ بَيْتُ فُلاَنٍ، فَجَاءَهُنَّ لِذَلِكَ الْوَعْدِ، وَكَانَ فِيمَا حَدَّثَهُنَّ‏:‏ مَا مِنْكُنَّ امْرَأَةٌ يَمُوتُ لَهَا ثَلاَثٌ مِنَ الْوَلَدِ، فَتَحْتَسِبَهُمْ، إِلاَّ دَخَلَتِ الْجَنَّةَ، فَقَالَتِ امْرَأَةٌ‏:‏ أَوِ اثْنَانِ‏؟‏ قَالَ‏:‏ أَوَِ اثْنَانِ كَانَ سُهَيْلٌ يَتَشَدَّدُ فِي الْحَدِيثِ وَيَحْفَظُ، وَلَمْ يَكُنْ أَحَدٌ يَقْدِرُ أَنْ يَكْتُبَ عِنْدَهُ‏.‏",
+        "heading": "بَابُ فَضْلِ مَنْ مَاتَ لَهُ الْوَلَدُ"
+      },
+      "english": {
+        "hadith": "Abu Hurayra reported, \"A woman came to the Messenger of Allah, may Allah bless him and grant him peace, and said, 'Messenger of Allah! We cannot come to sit with you, so set aside a day when we can come.' He said, 'Your appointed place is the house of so-and-so.' He came to the women at that time. Part of what he said to them was, 'There is no woman among you who has three children die, resigning them to Allah, who will not enter the Garden.' A woman said, 'And if it is two?' He replied, 'And if it is two.'\"",
+        "heading": "Chapter: The excellence of someone whose child has died",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب موت الأولاد",
+        "english": "Children's Death"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 148",
+      "inBookRef": "Book 8, Hadith 6",
+      "gradeArabic": ""
+    },
+    {
+      "id": 149,
+      "hadithNumber": "149",
+      "chapterId": "8",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا حَرَمِيُّ بْنُ حَفْصٍ، وَمُوسَى بْنُ إِسْمَاعِيلَ، قَالاَ‏:‏ حَدَّثَنَا عَبْدُ الْوَاحِدِ، قَالَ‏:‏ حَدَّثَنَا عُثْمَانُ بْنُ حَكِيمٍ قَالَ‏:‏ حَدَّثَنِي عَمْرُو بْنُ عَامِرٍ الأَنْصَارِيُّ قَالَ‏:‏ حَدَّثَتْنِي أُمُّ سُلَيْمٍ قَالَتْ‏:‏ كُنْتُ عِنْدَ النَّبِيِّ صلى الله عليه وسلم فَقَالَ‏:‏ يَا أُمَّ سُلَيْمٍ مَا مِنْ مُسْلِمَيْنِ يَمُوتُ لَهُمَا ثَلاَثَةُ أَوْلاَدٍ، إِلاَّ أَدْخَلَهُمَا اللَّهُ الْجَنَّةَ بِفَضْلِ رَحْمَتِهِ إِيَّاهُمْ، قُلْتُ‏:‏ وَاثْنَانِ‏؟‏ قَالَ‏:‏ وَاثْنَانِ‏.‏",
+        "heading": "بَابُ فَضْلِ مَنْ مَاتَ لَهُ الْوَلَدُ"
+      },
+      "english": {
+        "hadith": "Umm Salim said, \"While I was with the Prophet, may Allah bless him and grant him peace, he said, 'Umm Salim! There is no Muslim couple who have three of their children die without Allah admitting them to the Garden by virtue of His mercy to them.' I said, 'And if there are two?' He said, 'And if there are two.'\"",
+        "heading": "Chapter: The excellence of someone whose child has died",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب موت الأولاد",
+        "english": "Children's Death"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 149",
+      "inBookRef": "Book 8, Hadith 7",
+      "gradeArabic": ""
+    },
+    {
+      "id": 150,
+      "hadithNumber": "150",
+      "chapterId": "8",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيٌّ، قَالَ‏:‏ حَدَّثَنَا مُعْتَمِرٌ قَالَ‏:‏ قَرَأْتُ عَلَى الْفُضَيْلِ‏:‏ عَنْ أَبِي حَرِيزٍ، أَنَّ الْحَسَنَ حَدَّثَهُ بِوَاسِطَ، أَنَّ صَعْصَعَةَ بْنَ مُعَاوِيَةَ حَدَّثَهُ، أَنَّهُ لَقِيَ أَبَا ذَرٍّ مُتَوَشِّحًا قِرْبَةً، قَالَ‏:‏ مَا لَكَ مِنَ الْوَلَدِ يَا أَبَا ذَرٍّ قَالَ‏:‏ أَلاَ أُحَدِّثُكَ‏؟‏ قُلْتُ‏:‏ بَلَى، قَالَ‏:‏ سَمِعْتُ رَسُولَ اللهِ صلى الله عليه وسلم يَقُولُ‏:‏ مَا مِنْ مُسْلِمٍ يَمُوتُ لَهُ ثَلاَثَةٌ مِنَ الْوَلَدِ لَمْ يَبْلُغُوا الْحِنْثَ، إِلاَّ أَدْخَلَهُ اللَّهُ الْجَنَّةَ بِفَضْلِ رَحْمَتِهِ إِيَّاهُمْ، وَمَا مِنْ رَجُلٍ أَعْتَقَ مُسْلِمًا إِلاَّ جَعَلَ اللَّهُ عَزَّ وَجَلَّ كُلَّ عُضْوٍ مِنْهُ، فِكَاكَهُ لِكُلِّ عُضْوٍ مِنْهُ‏.‏",
+        "heading": "بَابُ فَضْلِ مَنْ مَاتَ لَهُ الْوَلَدُ"
+      },
+      "english": {
+        "hadith": "Al-Hasan reported that Sa'sa'a ibn Mu'awiya told him that he met Abu Dharr finding him alone without any relatives and asked, \"Don't you have any children, Abu Dharr?\" He said, \"I heard the Messenger of Allah, may Allah bless him and grant him peace, say, 'There is no Muslim who has three of his children die before they reach puberty without Allah admitting him to the Garden by virtue of His mercy to them. There is no man who frees a Muslim with Allah Almighty making each of the limbs of the one who is freed a ransom for each of the emancipator's limbs.'\"",
+        "heading": "Chapter: The excellence of someone whose child has died",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب موت الأولاد",
+        "english": "Children's Death"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 150",
+      "inBookRef": "Book 8, Hadith 8",
+      "gradeArabic": ""
+    }
+  ]
+}

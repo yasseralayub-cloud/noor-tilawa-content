@@ -1,0 +1,1265 @@
+{
+  "book": {
+    "slug": "ibnmajah",
+    "name": "Sunan Ibn Majah",
+    "arabicName": "سنن ابن ماجه",
+    "languagePair": "arabic_english",
+    "hadithCount": 4345
+  },
+  "page": 60,
+  "perPage": 50,
+  "total": 4345,
+  "totalPages": 87,
+  "hadiths": [
+    {
+      "id": 48365,
+      "hadithNumber": "2949",
+      "chapterId": "25",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، ح وَحَدَّثَنَا هَدِيَّةُ بْنُ عَبْدِ الْوَهَّابِ، حَدَّثَنَا الْفَضْلُ بْنُ مُوسَى، قَالاَ حَدَّثَنَا مَعْرُوفُ بْنُ خَرَّبُوذَ الْمَكِّيُّ، قَالَ سَمِعْتُ أَبَا الطُّفَيْلِ، عَامِرَ بْنَ وَاثِلَةَ قَالَ رَأَيْتُ النَّبِيَّ ـ صلى الله عليه وسلم ـ يَطُوفُ بِالْبَيْتِ عَلَى رَاحِلَتِهِ يَسْتَلِمُ الرُّكْنَ بِمِحْجَنِهِ وَيُقَبِّلُ الْمِحْجَنَ ‏.‏",
+        "heading": "باب مَنِ اسْتَلَمَ الرُّكْنَ بِمِحْجَنِهِ"
+      },
+      "english": {
+        "hadith": "“I heard Abu Tufail, ‘Amir bin Wathilah, say: ‘I saw the Prophet (ﷺ) performing Tawaf on his camel, touching the corner with his staff and kissing the staff.’”",
+        "heading": "Chapter: One who touches the corner with a staff",
+        "narrator": "Ma’ruf bin Kharrabudh Al-Makki narrated:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب المناسك",
+        "english": "Chapters on Hajj Rituals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2949",
+      "inBookRef": "Book 25, Hadith 68",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27304,
+      "hadithNumber": "2950",
+      "chapterId": "25",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ نُمَيْرٍ، حَدَّثَنَا أَحْمَدُ بْنُ بَشِيرٍ، ح وَحَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا مُحَمَّدُ بْنُ عُبَيْدٍ، قَالاَ حَدَّثَنَا عُبَيْدُ اللَّهِ بْنُ عُمَرَ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ كَانَ إِذَا طَافَ بِالْبَيْتِ الطَّوَافَ الأَوَّلَ رَمَلَ ثَلاَثَةً وَمَشَى أَرْبَعَةً مِنَ الْحَجَرِ إِلَى الْحَجَرِ وَكَانَ ابْنُ عُمَرَ يَفْعَلُهُ ‏.‏",
+        "heading": "باب الرَّمَلِ حَوْلَ الْبَيْتِ"
+      },
+      "english": {
+        "hadith": "It was narrated from Nafi’, from Ibn ‘Umar that when the Messenger of Allah (ﷺ) performed Tawaf around the House for the first time, he walked briskly with short steps in the first three circuits, and walked normally in the last four, starting and ending at the Hijr.* And Ibn ‘Umar used to do that.",
+        "heading": "Chapter: Walking quickly when going around the House",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب المناسك",
+        "english": "Chapters on Hajj Rituals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2950",
+      "inBookRef": "Book 25, Hadith 69",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27305,
+      "hadithNumber": "2951",
+      "chapterId": "25",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا أَبُو الْحُسَيْنِ الْعُكْلِيُّ، عَنْ مَالِكِ بْنِ أَنَسٍ، عَنْ جَعْفَرِ بْنِ مُحَمَّدٍ، عَنْ أَبِيهِ، عَنْ جَابِرٍ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ رَمَلَ مِنَ الْحَجَرِ إِلَى الْحَجَرِ ثَلاَثًا وَمَشَى أَرْبَعًا ‏.‏",
+        "heading": "باب الرَّمَلِ حَوْلَ الْبَيْتِ"
+      },
+      "english": {
+        "hadith": "It was narrated from Jabir that the Prophet (ﷺ) walked briskly (Ramala), from the Hijr to the Hijr, three times, then he walked normally for four.",
+        "heading": "Chapter: Walking quickly when going around the House",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب المناسك",
+        "english": "Chapters on Hajj Rituals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2951",
+      "inBookRef": "Book 25, Hadith 70",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27306,
+      "hadithNumber": "2952",
+      "chapterId": "25",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا جَعْفَرُ بْنُ عَوْنٍ، عَنْ هِشَامِ بْنِ سَعْدٍ، عَنْ زَيْدِ بْنِ أَسْلَمَ، عَنْ أَبِيهِ، قَالَ سَمِعْتُ عُمَرَ، يَقُولُ فِيمَ الرَّمَلاَنُ الآنَ وَقَدْ أَطَّأَ اللَّهُ الإِسْلاَمَ وَنَفَى الْكُفْرَ وَأَهْلَهُ وَايْمُ اللَّهِ مَا نَدَعُ شَيْئًا كُنَّا نَفْعَلُهُ عَلَى عَهْدِ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ ‏.‏",
+        "heading": "باب الرَّمَلِ حَوْلَ الْبَيْتِ"
+      },
+      "english": {
+        "hadith": "“I heard ‘Umar say: ‘Why do they perform Ramal now, when Allah has established Islam and done away with disbelief and its people? By Allah,* we will not give up something that we used to do at the time of the Messenger of Allah (ﷺ).’”",
+        "heading": "Chapter: Walking quickly when going around the House",
+        "narrator": "It was narrated from Zaid bin Aslam that his father said:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب المناسك",
+        "english": "Chapters on Hajj Rituals"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2952",
+      "inBookRef": "Book 25, Hadith 71",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48366,
+      "hadithNumber": "2953",
+      "chapterId": "25",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا عَبْدُ الرَّزَّاقِ، أَنْبَأَنَا مَعْمَرٌ، عَنِ ابْنِ خُثَيْمٍ، عَنْ أَبِي الطُّفَيْلِ، عَنِ ابْنِ عَبَّاسٍ، قَالَ قَالَ النَّبِيُّ ـ صلى الله عليه وسلم ـ لأَصْحَابِهِ حِينَ أَرَادُوا دُخُولَ مَكَّةَ فِي عُمْرَتِهِ بَعْدَ الْحُدَيْبِيَةِ ‏ \"‏ إِنَّ قَوْمَكُمْ غَدًا سَيَرَوْنَكُمْ فَلَيَرَوُنَّكُمْ جُلْدًا ‏\"‏ ‏.‏ فَلَمَّا دَخَلُوا الْمَسْجِدَ اسْتَلَمُوا الرُّكْنَ وَرَمَلُوا وَالنَّبِيُّ ـ صلى الله عليه وسلم ـ مَعَهُمْ حَتَّى إِذَا بَلَغُوا الرُّكْنَ الْيَمَانِيَّ مَشَوْا إِلَى الرُّكْنِ الأَسْوَدِ ثُمَّ رَمَلُوا حَتَّى بَلَغُوا الرُّكْنَ الْيَمَانِيَّ ثُمَّ مَشَوْا إِلَى الرُّكْنِ الأَسْوَدِ فَفَعَلَ ذَلِكَ ثَلاَثَ مَرَّاتٍ ثُمَّ مَشَى الأَرْبَعَ ‏.‏",
+        "heading": "باب الرَّمَلِ حَوْلَ الْبَيْتِ"
+      },
+      "english": {
+        "hadith": "“During his ‘Umrah after Hudaibiyah – when they wanted to enter Makkah – the Prophet (ﷺ) said to his Companions: ‘Your people will see you tomorrow, so let them see you looking strong.’ When they entered the mosque, they touched the corner and started to walk briskly, and the Prophet (ﷺ) was with them. When they reached the Yemenite Corner, they walked normally to the Black Corner (the corner where the Black Stone is), then they walked briskly until they reached the Yemenite Corner, then they walked normally to the Black Corner. They did that three times, then they walked normally for four circuits.”",
+        "heading": "Chapter: Walking quickly when going around the House",
+        "narrator": "It was narrated that Ibn ‘Abbas said:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب المناسك",
+        "english": "Chapters on Hajj Rituals"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2953",
+      "inBookRef": "Book 25, Hadith 72",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48367,
+      "hadithNumber": "2954",
+      "chapterId": "25",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا مُحَمَّدُ بْنُ يُوسُفَ، وَقَبِيصَةُ، قَالاَ حَدَّثَنَا سُفْيَانُ، عَنِ ابْنِ جُرَيْجٍ، عَنْ عَبْدِ الْحَمِيدِ، عَنِ ابْنِ يَعْلَى بْنِ أُمَيَّةَ، عَنْ أَبِيهِ، يَعْلَى أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ طَافَ مُضْطَبِعًا ‏.‏ قَالَ قَبِيصَةُ وَعَلَيْهِ بُرْدٌ ‏.‏",
+        "heading": "باب الاِضْطِبَاعِ"
+      },
+      "english": {
+        "hadith": "“The Prophet (ﷺ) performed Tawaf while doing Idtiba’.”* (In his narration, one of the narrators) Qabisah said: “While wearing a Yemenite cloth.”",
+        "heading": "Chapter: The Ibtida’",
+        "narrator": "It was narrated from Ibn Ya’la bin Umayyah that his father Ya’la said:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب المناسك",
+        "english": "Chapters on Hajj Rituals"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2954",
+      "inBookRef": "Book 25, Hadith 73",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48368,
+      "hadithNumber": "2955",
+      "chapterId": "25",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عُبَيْدُ اللَّهِ بْنُ مُوسَى، حَدَّثَنَا شَيْبَانُ، عَنْ أَشْعَثَ بْنِ أَبِي الشَّعْثَاءِ، عَنِ الأَسْوَدِ بْنِ يَزِيدَ، عَنْ عَائِشَةَ، قَالَتْ سَأَلْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ عَنِ الْحِجْرِ ‏.‏ فَقَالَ ‏ \"‏ هُوَ مِنَ الْبَيْتِ ‏\"‏ ‏.‏ قُلْتُ مَا مَنَعَهُمْ أَنْ يُدْخِلُوهُ فِيهِ قَالَ ‏\"‏ عَجَزَتْ بِهِمُ النَّفَقَةُ ‏\"‏ ‏.‏ قُلْتُ فَمَا شَأْنُ بَابِهِ مُرْتَفِعًا لاَ يُصْعَدُ إِلَيْهِ إِلاَّ بِسُلَّمٍ قَالَ ‏\"‏ ذَلِكَ فِعْلُ قَوْمِكِ لِيُدْخِلُوهُ مَنْ شَاءُوا وَيَمْنَعُوهُ مَنْ شَاءُوا وَلَوْلاَ أَنَّ قَوْمَكِ حَدِيثُ عَهْدٍ بِكُفْرٍ مَخَافَةَ أَنْ تَنْفِرَ قُلُوبُهُمْ لَنَظَرْتُ هَلْ أُغَيِّرُهُ فَأُدْخِلَ فِيهِ مَا انْتَقَصَ مِنْهُ وَجَعَلْتُ بَابَهُ بِالأَرْضِ ‏\"‏ ‏.‏",
+        "heading": "باب الطَّوَافِ بِالْحِجْرِ"
+      },
+      "english": {
+        "hadith": "“I asked the Messenger of Allah (ﷺ) about the Hijr, and he said: ‘It is part of the House.’ I said: ‘What kept them from incorporating it into it?’ He said: ‘They ran out of funds.’ I said: ‘Why is its door so high up that it can only be reached with a ladder?’* He said: ‘That is what your people did so that they could let in whoever they wanted and keep out whoever they wanted. Were it not that your people have so recently left disbelief behind, and I am afraid that it would bother them, I would have changed it, incorporating what they left out and I would put its door at ground level.”",
+        "heading": "Chapter: The Tawaf around the Hijr",
+        "narrator": "It was narrated that ‘Aishah said:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب المناسك",
+        "english": "Chapters on Hajj Rituals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2955",
+      "inBookRef": "Book 25, Hadith 74",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48369,
+      "hadithNumber": "2956",
+      "chapterId": "25",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا مُحَمَّدُ بْنُ الْفُضَيْلِ، عَنِ الْعَلاَءِ بْنِ الْمُسَيَّبِ، عَنْ عَطَاءٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ، قَالَ سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ مَنْ طَافَ بِالْبَيْتِ وَصَلَّى رَكْعَتَيْنِ كَانَ كَعِتْقِ رَقَبَةٍ ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ الطَّوَافِ"
+      },
+      "english": {
+        "hadith": "“I heard the Messenger of Allah (ﷺ) say: ‘Whoever performs Tawaf around the House and prays two Rak’ah, it is as if he freed a slave.’”",
+        "heading": "Chapter: The virtue of Tawaf",
+        "narrator": "It was narrated that ‘Abdullah bin ‘Umar said:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب المناسك",
+        "english": "Chapters on Hajj Rituals"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2956",
+      "inBookRef": "Book 25, Hadith 75",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48370,
+      "hadithNumber": "2957",
+      "chapterId": "25",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا إِسْمَاعِيلُ بْنُ عَيَّاشٍ، حَدَّثَنَا حُمَيْدُ بْنُ أَبِي سَوِيَّةَ، قَالَ سَمِعْتُ ابْنَ هِشَامٍ، يَسْأَلُ عَطَاءَ بْنَ أَبِي رَبَاحٍ عَنِ الرُّكْنِ الْيَمَانِيِّ، وَهُوَ يَطُوفُ بِالْبَيْتِ فَقَالَ عَطَاءٌ حَدَّثَنِي أَبُو هُرَيْرَةَ أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ وُكِلَ بِهِ سَبْعُونَ مَلَكًا فَمَنْ قَالَ اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي الدُّنْيَا وَالآخِرَةِ رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ - قَالُوا آمِينَ ‏\"‏ ‏.‏ فَلَمَّا بَلَغَ الرُّكْنَ الأَسْوَدَ قَالَ يَا أَبَا مُحَمَّدٍ مَا بَلَغَكَ فِي هَذَا الرُّكْنِ الأَسْوَدِ فَقَالَ عَطَاءٌ حَدَّثَنِي أَبُو هُرَيْرَةَ أَنَّهُ سَمِعَ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ مَنْ فَاوَضَهُ فَإِنَّمَا يُفَاوِضُ يَدَ الرَّحْمَنِ ‏\"‏ ‏.‏ قَالَ لَهُ ابْنُ هِشَامٍ يَا أَبَا مُحَمَّدٍ فَالطَّوَافُ قَالَ عَطَاءٌ حَدَّثَنِي أَبُو هُرَيْرَةَ أَنَّهُ سَمِعَ النَّبِيَّ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ مَنْ طَافَ بِالْبَيْتِ سَبْعًا وَلاَ يَتَكَلَّمُ إِلاَّ بِسُبْحَانَ اللَّهِ وَالْحَمْدُ لِلَّهِ وَلاَ إِلَهَ إِلاَّ اللَّهُ وَاللَّهُ أَكْبَرُ وَلاَ حَوْلَ وَلاَقُوَّةَ إِلاَّ بِاللَّهِ مُحِيَتْ عَنْهُ عَشْرُ سِيِّئَاتٍ وَكُتِبَتْ لَهُ عَشْرُ حَسَنَاتٍ وَرُفِعَ لَهُ بِهَا عَشْرُ دَرَجَاتٍ وَمَنْ طَافَ فَتَكَلَّمَ وَهُوَ فِي تِلْكَ الْحَالِ خَاضَ فِي الرَّحْمَةِ بِرِجْلَيْهِ كَخَائِضِ الْمَاءِ بِرِجْلَيْهِ ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ الطَّوَافِ"
+      },
+      "english": {
+        "hadith": "I heard Ibn Hisham asking ‘Ata’ bin Abu Rabah about the Yemenite Corner, when he was performing Tawaf around the House. ‘Ata’ said: Abu Hurairah told me that the Prophet (ﷺ) said: “Seventy angels have been appointed over it. Whoever says: Allahumma inni as’alukal-‘afwa wal-‘afiyah fid-dunya wal-akhirah; Rabbana atina fid-dunya hasanah, wa fil-akhirati hasanah, wa qina ‘adhaban-Nar (O Allah, I ask You for pardon and well-being in this world and in the Hereafter. Our Lord, give us good in this world and good in the Hereafter and protect us from the torment of the Fire), they say: Amin.” When he reached the Black Corner (where the Black Stone is), he said: O Abu Muhammad! What have you heard about this Black Corner? ‘Ata’ said: Abu Hurairah told me that he heard the Messenger of Allah (ﷺ) say: “Whoever faces it is facing the Hand of the Most Merciful.’” Ibn Hisham said to him: O Abu Muhammad, what about Tawaf? ‘Ata’ said: Abu Hurairah told me that he heard the Prophet (ﷺ) say: “Whoever performs Tawaf around the House seven times and does not say anything except: Subhan Allah wal-hamdu lillah, wa la ilaha illallah wa Allahu Akbar, wa la hawla wa la quwwata illa billah (Glory is to Allah, praise is to Allah, none has the right to be worshipping but Allah, and there is no power nor strength except with Allah), ten bad deeds will be erased from him, ten merits will be recorded for him, and he will be raised ten degrees in status. Whoever performs Tawaf and talks when he is in that situation, is wading in mercy like one who wades in water.”",
+        "heading": "Chapter: The virtue of Tawaf",
+        "narrator": "Humaid bin Abu Sawiyyah said:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب المناسك",
+        "english": "Chapters on Hajj Rituals"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2957",
+      "inBookRef": "Book 25, Hadith 76",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48371,
+      "hadithNumber": "2958",
+      "chapterId": "25",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَبُو أُسَامَةَ، عَنِ ابْنِ جُرَيْجٍ، عَنْ كَثِيرِ بْنِ كَثِيرِ بْنِ الْمُطَّلِبِ بْنِ أَبِي وَدَاعَةَ السَّهْمِيِّ، عَنْ أَبِيهِ، عَنِ الْمُطَّلِبِ، قَالَ رَأَيْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ إِذَا فَرَغَ مِنْ سَبْعِهِ جَاءَ حَتَّى يُحَاذِيَ بِالرُّكْنِ فَصَلَّى رَكْعَتَيْنِ فى حَاشِيَةِ الْمَطَافِ وَلَيْسَ بَيْنَهُ وَبَيْنَ الطُّوَّافِ أَحَدٌ ‏.‏ قَالَ ابْنُ مَاجَهْ هَذَا بِمَكَّةَ خَاصَّةً ‏.‏",
+        "heading": "باب الرَّكْعَتَيْنِ بَعْدَ الطَّوَافِ"
+      },
+      "english": {
+        "hadith": "“When he finished seven (circuits of Tawaf), I saw the Messenger of Allah (ﷺ) come until he was parallel with the Corner, then he prayed two Rak’ah at the edge of the Mataf (area for Tawaf), and there was nothing between him and the people who were performing Tawaf.”",
+        "heading": "Chapter: Two Rak`ah after Tawaf",
+        "narrator": "It was narrated that Muttalib said:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب المناسك",
+        "english": "Chapters on Hajj Rituals"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2958",
+      "inBookRef": "Book 25, Hadith 77",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48372,
+      "hadithNumber": "2959",
+      "chapterId": "25",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، وَعَمْرُو بْنُ عَبْدِ اللَّهِ، قَالاَ حَدَّثَنَا وَكِيعٌ، عَنْ مُحَمَّدِ بْنِ ثَابِتٍ الْعَبْدِيِّ، عَنْ عَمْرِو بْنِ دِينَارٍ، عَنِ ابْنِ عُمَرَ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَدِمَ فَطَافَ بِالْبَيْتِ سَبْعًا ثُمَّ صَلَّى رَكْعَتَيْنِ - قَالَ وَكِيعٌ يَعْنِي عِنْدَ الْمَقَامِ - ثُمَّ خَرَجَ إِلَى الصَّفَا ‏.‏",
+        "heading": "باب الرَّكْعَتَيْنِ بَعْدَ الطَّوَافِ"
+      },
+      "english": {
+        "hadith": "“Meaning, at the Maqam,* then he went out to Safa.”",
+        "heading": "Chapter: Two Rak`ah after Tawaf",
+        "narrator": "It was narrated from Ibn ‘Umar that the Messenger of Allah (ﷺ) came and performed Tawaf around the House seven times, then he prayed two Rak’ahs. Waki’ said:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب المناسك",
+        "english": "Chapters on Hajj Rituals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2959",
+      "inBookRef": "Book 25, Hadith 78",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48373,
+      "hadithNumber": "2960",
+      "chapterId": "25",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا الْعَبَّاسُ بْنُ عُثْمَانَ الدِّمَشْقِيُّ، حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ، عَنْ مَالِكِ بْنِ أَنَسٍ، عَنْ جَعْفَرِ بْنِ مُحَمَّدٍ، عَنْ أَبِيهِ، عَنْ جَابِرٍ، أَنَّهُ قَالَ لَمَّا فَرَغَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ مِنْ طَوَافِ الْبَيْتِ أَتَى مَقَامَ إِبْرَاهِيمَ فَقَالَ عُمَرُ يَا رَسُولَ اللَّهِ هَذَا مَقَامُ أَبِينَا إِبْرَاهِيمَ الَّذِي قَالَ اللَّهُ سُبْحَانَهُ ‏‏{وَاتَّخِذُوا مِنْ مَقَامِ إِبْرَاهِيمَ مُصَلًّى}‏ ‏.‏ قَالَ الْوَلِيدُ فَقُلْتُ لِمَالِكٍ هَكَذَا قَرَأَهَا ‏‏{وَاتَّخِذُوا مِنْ مَقَامِ إِبْرَاهِيمَ مُصَلًّى}‏ قَالَ نَعَمْ ‏.‏",
+        "heading": "باب الرَّكْعَتَيْنِ بَعْدَ الطَّوَافِ"
+      },
+      "english": {
+        "hadith": "“When Allah’s Messenger (ﷺ) finished circumambulating the House, he came to Maqam Ibrahim. ‘Umar said: ‘O Messenger of Allah, this is the Maqam of our father Ibrahim, about which Allah says, “And take you (people) the Maqam (place) of Ibrahim as a place of prayer.’” [2:125]",
+        "heading": "Chapter: Two Rak`ah after Tawaf",
+        "narrator": "It was narrated that Jabir said:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب المناسك",
+        "english": "Chapters on Hajj Rituals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2960",
+      "inBookRef": "Book 25, Hadith 79",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48374,
+      "hadithNumber": "2961",
+      "chapterId": "25",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا مُعَلَّى بْنُ مَنْصُورٍ، ح وَحَدَّثَنَا إِسْحَاقُ بْنُ مَنْصُورٍ، وَأَحْمَدُ بْنُ سِنَانٍ، قَالاَ حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ مَهْدِيٍّ، قَالاَ حَدَّثَنَا مَالِكُ بْنُ أَنَسٍ، عَنْ مُحَمَّدِ بْنِ عَبْدِ الرَّحْمَنِ بْنِ نَوْفَلٍ، عَنْ عُرْوَةَ، عَنْ زَيْنَبَ، عَنْ أُمِّ سَلَمَةَ، أَنَّهَا مَرِضَتْ فَأَمَرَهَا رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ أَنْ تَطُوفَ مِنْ وَرَاءِ النَّاسِ وَهِيَ رَاكِبَةٌ ‏.‏ قَالَتْ فَرَأَيْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يُصَلِّي إِلَى الْبَيْتِ وَهُوَ يَقْرَأُ ‏‏{وَالطُّورِ * وَكِتَابٍ مَسْطُورٍ}‏ ‏.‏ قَالَ ابْنُ مَاجَهْ هَذَا حَدِيثُ أَبِي بَكْرٍ ‏.‏",
+        "heading": "باب الْمَرِيضِ يَطُوفُ رَاكِبًا"
+      },
+      "english": {
+        "hadith": "“I saw the Messenger of Allah (ﷺ) praying facing the House, and reciting: “By the Tur (Mount), And by the Book Inscribed.’” [52:1-2]",
+        "heading": "Chapter: A sick person performing Tawaf while riding",
+        "narrator": "It was narrated from Umm Salamah that she fell sick, so the Messenger of Allah (ﷺ) told her to perform Tawaf from behind the people, riding. She said:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب المناسك",
+        "english": "Chapters on Hajj Rituals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2961",
+      "inBookRef": "Book 25, Hadith 80",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27316,
+      "hadithNumber": "2962",
+      "chapterId": "25",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا عَبْدُ الرَّزَّاقِ، قَالَ سَمِعْتُ الْمُثَنَّى بْنَ الصَّبَّاحِ، يَقُولُ حَدَّثَنِي عَمْرُو بْنُ شُعَيْبٍ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، قَالَ طُفْتُ مَعَ عَبْدِ اللَّهِ بْنِ عَمْرٍو فَلَمَّا فَرَغْنَا مِنَ السَّبْعِ رَكَعْنَا فِي دُبُرِ الْكَعْبَةِ فَقُلْتُ أَلاَ نَتَعَوَّذُ بِاللَّهِ مِنَ النَّارِ ‏.‏ قَالَ أَعُوذُ بِاللَّهِ مِنَ النَّارِ ‏.‏ قَالَ ثُمَّ مَضَى فَاسْتَلَمَ الرُّكْنَ ثُمَّ قَامَ بَيْنَ الْحَجَرِ وَالْبَابِ فَأَلْصَقَ صَدْرَهُ وَيَدَيْهِ وَخَدَّهُ إِلَيْهِ ثُمَّ قَالَ هَكَذَا رَأَيْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَفْعَلُ ‏.‏",
+        "heading": "باب الْمُلْتَزَمِ"
+      },
+      "english": {
+        "hadith": "“I performed Tawaf with ‘Abdullah bin ‘Amr, and when we had finished seven (circuits), we prayed two Rak’ah at the back of the Ka’bah. I said: ‘Why do you not seek refuge with Allah from the Fire?’ He said: ‘I seek refuge with Allah from the fire.’ Then he went and touched the Corner, then he stood between the (Black) Stone and the door (of the Ka’bah) and clung with his chest, hands and cheek against it. Then he said: ‘I saw the Messenger of Allah (ﷺ) do this.’”",
+        "heading": "Chapter: The Multazam",
+        "narrator": "‘Amr bin Shu’aib narrated from his father that his grandfather said:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب المناسك",
+        "english": "Chapters on Hajj Rituals"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2962",
+      "inBookRef": "Book 25, Hadith 81",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48375,
+      "hadithNumber": "2963",
+      "chapterId": "25",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَعَلِيُّ بْنُ مُحَمَّدٍ، قَالاَ حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ الْقَاسِمِ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ، قَالَتْ خَرَجْنَا مَعَ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ لاَ نَرَى إِلاَّ الْحَجَّ فَلَمَّا كُنَّا بِسَرِفَ أَوْ قَرِيبًا مِنْ سَرِفَ حِضْتُ فَدَخَلَ عَلَىَّ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ وَأَنَا أَبْكِي فَقَالَ مَالَكِ أَنَفِسْتِ ‏\"‏ ‏.‏ قُلْتُ نَعَمْ ‏.‏ قَالَ ‏\"‏ إِنَّ هَذَا أَمْرٌ كَتَبَهُ اللَّهُ عَلَى بَنَاتِ آدَمَ فَاقْضِي الْمَنَاسِكَ كُلَّهَا غَيْرَ أَنْ لاَ تَطُوفِي بِالْبَيْتِ ‏\"‏ ‏.‏ قَالَتْ وَضَحَّى رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ عَنْ نِسَائِهِ بِالْبَقَرِ ‏.‏",
+        "heading": "باب الْحَائِضُ تَقْضِي الْمَنَاسِكَ إِلاَّ الطَّوَافَ"
+      },
+      "english": {
+        "hadith": "“We went out with the Messenger of Allah (ﷺ), intending only to perform Hajj. When we were in Sarif or close to Sarif, my menses came. The Messenger of Allah (ﷺ) entered upon me when I was weeping. He said: ‘What is the matter with you? Have your menses come?’ I said: ‘Yes.’ He said: ‘This is something that Allah has decreed for the daughters of Adam. Do all the rites, but do not circumambulate the House.’” She said: “And the Messenger of Allah (ﷺ) sacrificed a cow on behalf of his wives.”",
+        "heading": "Chapter: Menstruating women should perform all the rites (of Hajj) apart from Tawaf",
+        "narrator": "It was narrated that ‘Aishah said:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب المناسك",
+        "english": "Chapters on Hajj Rituals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2963",
+      "inBookRef": "Book 25, Hadith 82",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27318,
+      "hadithNumber": "2964",
+      "chapterId": "25",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، وَأَبُو مُصْعَبٍ قَالاَ حَدَّثَنَا مَالِكُ بْنُ أَنَسٍ، حَدَّثَنِي عَبْدُ الرَّحْمَنِ بْنُ الْقَاسِمِ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ أَفْرَدَ الْحَجَّ ‏.‏",
+        "heading": "باب الإِفْرَادِ بِالْحَجِّ"
+      },
+      "english": {
+        "hadith": "It was narrated from ‘Aishah that the Messenger of Allah (ﷺ) performed Hajj Ifrad.*",
+        "heading": "Chapter: Ifrad (entering Ihram for Hajj only)",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب المناسك",
+        "english": "Chapters on Hajj Rituals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2964",
+      "inBookRef": "Book 25, Hadith 83",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27319,
+      "hadithNumber": "2965",
+      "chapterId": "25",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو مُصْعَبٍ، حَدَّثَنَا مَالِكُ بْنُ أَنَسٍ، عَنْ أَبِي الأَسْوَدِ، مُحَمَّدِ بْنِ عَبْدِ الرَّحْمَنِ بْنِ نَوْفَلٍ - وَكَانَ يَتِيمًا فِي حِجْرِ عُرْوَةَ بْنِ الزُّبَيْرِ - عَنْ عُرْوَةَ بْنِ الزُّبَيْرِ، عَنْ عَائِشَةَ أُمِّ الْمُؤْمِنِينَ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ أَفْرَدَ الْحَجَّ ‏.‏",
+        "heading": "باب الإِفْرَادِ بِالْحَجِّ"
+      },
+      "english": {
+        "hadith": "It was narrated from ‘Aishah the Mother of the Believers that the Messenger of Allah (ﷺ) performed Hajj Ifrad.",
+        "heading": "Chapter: Ifrad (entering Ihram for Hajj only)",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب المناسك",
+        "english": "Chapters on Hajj Rituals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2965",
+      "inBookRef": "Book 25, Hadith 84",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27320,
+      "hadithNumber": "2966",
+      "chapterId": "25",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا عَبْدُ الْعَزِيزِ الدَّرَاوَرْدِيُّ، وَحَاتِمُ بْنُ إِسْمَاعِيلَ، عَنْ جَعْفَرِ بْنِ مُحَمَّدٍ، عَنْ أَبِيهِ، عَنْ جَابِرٍ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ أَفْرَدَ الْحَجَّ ‏.‏",
+        "heading": "باب الإِفْرَادِ بِالْحَجِّ"
+      },
+      "english": {
+        "hadith": "It was narrated from Jabir that the Messenger of Allah (ﷺ) performed Hajj Ifrad (Single Hajj).",
+        "heading": "Chapter: Ifrad (entering Ihram for Hajj only)",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب المناسك",
+        "english": "Chapters on Hajj Rituals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2966",
+      "inBookRef": "Book 25, Hadith 85",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27321,
+      "hadithNumber": "2967",
+      "chapterId": "25",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا الْقَاسِمُ بْنُ عَبْدِ اللَّهِ الْعُمَرِيُّ، عَنْ مُحَمَّدِ بْنِ الْمُنْكَدِرِ، عَنْ جَابِرٍ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ وَأَبَا بَكْرٍ وَعُمَرَ وَعُثْمَانَ أَفْرَدُوا الْحَجَّ ‏.‏",
+        "heading": "باب الإِفْرَادِ بِالْحَجِّ"
+      },
+      "english": {
+        "hadith": "It was narrated from Jabir that the Messenger of Allah (ﷺ), Abu Bakr, ‘Umar and ‘Uthman performed Hajj Ifrad (Single Hajj).",
+        "heading": "Chapter: Ifrad (entering Ihram for Hajj only)",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب المناسك",
+        "english": "Chapters on Hajj Rituals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2967",
+      "inBookRef": "Book 25, Hadith 86",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48376,
+      "hadithNumber": "2968",
+      "chapterId": "25",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا نَصْرُ بْنُ عَلِيٍّ الْجَهْضَمِيُّ، حَدَّثَنَا عَبْدُ الأَعْلَى بْنُ عَبْدِ الأَعْلَى، حَدَّثَنَا يَحْيَى بْنُ أَبِي إِسْحَاقَ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ خَرَجْنَا مَعَ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ إِلَى مَكَّةَ فَسَمِعْتُهُ يَقُولُ ‏ \"‏ لَبَّيْكَ عُمْرَةً وَحَجَّةً ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ قَرَنَ الْحَجَّ وَالْعُمْرَةَ"
+      },
+      "english": {
+        "hadith": "“We went out with the Messenger of Allah (ﷺ) to Makkah, and I heard him say: ‘Labbaika ‘Umratan wa hajjatan [Here I am (O Allah), for ‘Umrah and Hajj].’”",
+        "heading": "Chapter: One who performs Hajj and `Umrah together (Qiran)",
+        "narrator": "It was narrated that Anas bin Malik said:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب المناسك",
+        "english": "Chapters on Hajj Rituals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2968",
+      "inBookRef": "Book 25, Hadith 87",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48377,
+      "hadithNumber": "2969",
+      "chapterId": "25",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا نَصْرُ بْنُ عَلِيٍّ، حَدَّثَنَا عَبْدُ الْوَهَّابِ، حَدَّثَنَا حُمَيْدٌ، عَنْ أَنَسٍ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ لَبَّيْكَ بِعُمْرَةٍ وَحَجَّةٍ ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ قَرَنَ الْحَجَّ وَالْعُمْرَةَ"
+      },
+      "english": {
+        "hadith": "“Labbaika bi-‘Umratin wa hajjatin [Here I am (O Allah), for ‘Umrah and Hajj].”",
+        "heading": "Chapter: One who performs Hajj and `Umrah together (Qiran)",
+        "narrator": "It was narrated from Anas that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب المناسك",
+        "english": "Chapters on Hajj Rituals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2969",
+      "inBookRef": "Book 25, Hadith 88",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48378,
+      "hadithNumber": "2970",
+      "chapterId": "25",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَهِشَامُ بْنُ عَمَّارٍ، قَالاَ حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ عَبْدَةَ بْنِ أَبِي لُبَابَةَ، قَالَ سَمِعْتُ أَبَا وَائِلٍ، شَقِيقَ بْنَ سَلَمَةَ يَقُولُ سَمِعْتُ الصُّبَىَّ بْنَ مَعْبَدٍ، يَقُولُ كُنْتُ رَجُلاً نَصْرَانِيًّا فَأَسْلَمْتُ فَأَهْلَلْتُ بِالْحَجِّ وَالْعُمْرَةِ فَسَمِعَنِي سَلْمَانُ بْنُ رَبِيعَةَ وَزَيْدُ بْنُ صُوحَانَ وَأَنَا أُهِلُّ بِهِمَا جَمِيعًا بِالْقَادِسِيَّةِ فَقَالاَ لَهَذَا أَضَلُّ مِنْ بَعِيرِهِ فَكَأَنَّمَا حَمَلاَ عَلَىَّ جَبَلاً بِكَلِمَتِهِمَا فَقَدِمْتُ عَلَى عُمَرَ بْنِ الْخَطَّابِ فَذَكَرْتُ ذَلِكَ لَهُ فَأَقْبَلَ عَلَيْهِمَا فَلاَمَهُمَا ثُمَّ أَقْبَلَ عَلَىَّ فَقَالَ هُدِيتَ لِسُنَّةِ النَّبِيِّ ـ صلى الله عليه وسلم ـ هُدِيتَ لِسُنَّةِ النَّبِيِّ ـ صلى الله عليه وسلم ـ ‏.‏ قَالَ هِشَامٌ فِي حَدِيثِهِ قَالَ شَقِيقٌ: فَكَثِيرًا مَا ذَهَبْتُ أَنَا وَمَسْرُوقٌ نَسْأَلُهُ عَنْهُ ‏.‏\nحَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، وَأَبُو مُعَاوِيَةَ وَخَالِي يَعْلَى قَالُوا حَدَّثَنَا الأَعْمَشُ، عَنْ شَقِيقٍ، عَنِ الصُّبَىِّ بْنِ مَعْبَدٍ، قَالَ كُنْتُ حَدِيثَ عَهْدٍ بِنَصْرَانِيَّةٍ فَأَسْلَمْتُ فَلَمْ آلُ أَنْ أَجْتَهِدَ، فَأَهْلَلْتُ بِالْحَجِّ وَالْعُمْرَةِ ‏.‏ فَذَكَرَ نَحْوَهُ ‏.‏",
+        "heading": "باب مَنْ قَرَنَ الْحَجَّ وَالْعُمْرَةَ"
+      },
+      "english": {
+        "hadith": "“I heard Abu Wa’il, Shaqiq bin Salamah, say: ‘I heard Subai bin Ma’bad say: “I was a Christian man, then I became Muslim and I entered Ihram for Hajj and ‘Umrah. Salman bin Rabi’ah and Zaid bin Suhan heard me when I was entering Ihram for them both together at Qadisiyyah. They said: ‘This man is more lost than his camel!’ It was as if they had heaped a mountain on me with their words. I went to ‘Umar bin Khattab and told him about that. He turned to them and reproached them, then he turned to me and said: ‘You have been guided to the Sunnah of the Prophet (ﷺ), you have been guided to the Sunnah of the Prophet (ﷺ).’”\nAnother chain reports a similar narration.",
+        "heading": "Chapter: One who performs Hajj and `Umrah together (Qiran)",
+        "narrator": "It was narrated that ‘Abdah bin Abu Lubabah said:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب المناسك",
+        "english": "Chapters on Hajj Rituals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2970",
+      "inBookRef": "Book 25, Hadith 89",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48379,
+      "hadithNumber": "2971",
+      "chapterId": "25",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، حَدَّثَنَا حَجَّاجٌ، عَنِ الْحَسَنِ بْنِ سَعْدٍ، عَنِ ابْنِ عَبَّاسٍ، قَالَ أَخْبَرَنِي أَبُو طَلْحَةَ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَرَنَ الْحَجَّ وَالْعُمْرَةَ ‏.‏",
+        "heading": "باب مَنْ قَرَنَ الْحَجَّ وَالْعُمْرَةَ"
+      },
+      "english": {
+        "hadith": "“Abu Talhah told me that the Messenger of Allah (ﷺ) performed Hajj and ‘Umrah together (Qiran).”",
+        "heading": "Chapter: One who performs Hajj and `Umrah together (Qiran)",
+        "narrator": "It was narrated that Ibn ‘Abbas said:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب المناسك",
+        "english": "Chapters on Hajj Rituals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2971",
+      "inBookRef": "Book 25, Hadith 90",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27326,
+      "hadithNumber": "2972",
+      "chapterId": "25",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ نُمَيْرٍ، حَدَّثَنَا يَحْيَى بْنُ يَعْلَى بْنِ حَارِثٍ الْمُحَارِبِيُّ، حَدَّثَنَا أَبِي، عَنْ غَيْلاَنَ بْنِ جَامِعٍ، عَنْ لَيْثٍ، عَنْ عَطَاءٍ، وَطَاوُسٍ، وَمُجَاهِدٍ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، وَابْنِ، عُمَرَ وَابْنِ عَبَّاسٍ أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ لَمْ يَطُفْ هُوَ وَأَصْحَابُهُ لِعُمْرَتِهِمْ وَحَجَّتِهِمْ حِينَ قَدِمُوا إِلاَّ طَوَافًا وَاحِدًا ‏.‏",
+        "heading": "باب طَوَافِ الْقَارِنِ"
+      },
+      "english": {
+        "hadith": "It was narrated from Jabir bin ‘Abdullah, Ibn ‘Umar and Ibn ‘Abbas that when the Messenger of Allah (ﷺ) and his Companions came (to Makkah) to perform their Hajj and ‘Umrah, they only performed Tawaf once.",
+        "heading": "Chapter: Tawaf for one performing Qiran",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب المناسك",
+        "english": "Chapters on Hajj Rituals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2972",
+      "inBookRef": "Book 25, Hadith 91",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27327,
+      "hadithNumber": "2973",
+      "chapterId": "25",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هَنَّادُ بْنُ السَّرِيِّ، حَدَّثَنَا عَبْثَرُ بْنُ الْقَاسِمِ، عَنْ أَشْعَثَ، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرٍ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ طَافَ لِلْحَجِّ وَالْعُمْرَةِ طَوَافًا وَاحِدًا ‏.‏",
+        "heading": "باب طَوَافِ الْقَارِنِ"
+      },
+      "english": {
+        "hadith": "It was narrated from Jabir that the Prophet (ﷺ) performed one Tawaf for Hajj and ‘Umrah.",
+        "heading": "Chapter: Tawaf for one performing Qiran",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب المناسك",
+        "english": "Chapters on Hajj Rituals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2973",
+      "inBookRef": "Book 25, Hadith 92",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48380,
+      "hadithNumber": "2974",
+      "chapterId": "25",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا مُسْلِمُ بْنُ خَالِدٍ الزَّنْجِيُّ، حَدَّثَنَا عُبَيْدُ اللَّهِ بْنُ عُمَرَ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، أَنَّهُ قَدِمَ قَارِنًا فَطَافَ بِالْبَيْتِ سَبْعًا وَسَعَى بَيْنَ الصَّفَا وَالْمَرْوَةِ ثُمَّ قَالَ هَكَذَا فَعَلَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏.‏",
+        "heading": "باب طَوَافِ الْقَارِنِ"
+      },
+      "english": {
+        "hadith": "“This is what the Messenger of Allah (ﷺ) did.”",
+        "heading": "Chapter: Tawaf for one performing Qiran",
+        "narrator": "It was narrated from Ibn ‘Umar that he came (to Makkah) to perform Hajj and ‘Umrah together (Qiran). He circumambulated the House seven times, and performed Sa’y between Safa and Marwah, then he said:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب المناسك",
+        "english": "Chapters on Hajj Rituals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2974",
+      "inBookRef": "Book 25, Hadith 93",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48381,
+      "hadithNumber": "2975",
+      "chapterId": "25",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحْرِزُ بْنُ سَلَمَةَ، حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ مُحَمَّدٍ، عَنْ عُبَيْدِ اللَّهِ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ مَنْ أَحْرَمَ بِالْحَجِّ وَالْعُمْرَةِ كَفَى لَهُمَا طَوَافٌ وَاحِدٌ وَلَمْ يَحِلَّ حَتَّى يَقْضِيَ حَجَّهُ وَيَحِلَّ مِنْهُمَا جَمِيعًا ‏\"‏ ‏.‏",
+        "heading": "باب طَوَافِ الْقَارِنِ"
+      },
+      "english": {
+        "hadith": "“Whoever enters Ihram for Hajj and ‘Umrah, one Tawaf is sufficient for both, and he should not exit Ihram until he has completed his Hajj, when he should exit Ihram for both.”",
+        "heading": "Chapter: Tawaf for one performing Qiran",
+        "narrator": "It was narrated from Ibn ‘Umar that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب المناسك",
+        "english": "Chapters on Hajj Rituals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2975",
+      "inBookRef": "Book 25, Hadith 94",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48382,
+      "hadithNumber": "2976",
+      "chapterId": "25",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا مُحَمَّدُ بْنُ مُصْعَبٍ، ح وَحَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ إِبْرَاهِيمَ الدِّمَشْقِيُّ، - يَعْنِي دُحَيْمًا - حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ، قَالاَ حَدَّثَنَا الأَوْزَاعِيُّ، حَدَّثَنِي يَحْيَى بْنُ أَبِي كَثِيرٍ، حَدَّثَنِي عِكْرِمَةُ، قَالَ حَدَّثَنَا ابْنُ عَبَّاسٍ، قَالَ حَدَّثَنِي عُمَرُ بْنُ الْخَطَّابِ، قَالَ سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ وَهُوَ بِالْعَقِيقِ ‏ \"‏ أَتَانِي آتٍ مِنْ رَبِّي فَقَالَ صَلِّ فِي هَذَا الْوَادِي الْمُبَارَكِ وَقُلْ عُمْرَةٌ فِي حَجَّةٍ ‏\" ‏ ‏.‏ وَاللَّفْظُ لِدُحَيْمٍ ‏.‏",
+        "heading": "باب التَّمَتُّعِ بِالْعُمْرَةِ إِلَى الْحَجِّ"
+      },
+      "english": {
+        "hadith": "I heard the Messenger of Allah (ﷺ) say, when he was in ‘Aqiq: “Someone came to me from my Lord and said: ‘Pray in this blessed valley and say: (I intend to do) ‘Umrah in Hajj.’”",
+        "heading": "Chapter: At-Tamattu` for `Umrah and Hajj",
+        "narrator": "‘Umar bin Khattab said:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب المناسك",
+        "english": "Chapters on Hajj Rituals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2976",
+      "inBookRef": "Book 25, Hadith 95",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48383,
+      "hadithNumber": "2977",
+      "chapterId": "25",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَعَلِيُّ بْنُ مُحَمَّدٍ، قَالاَ حَدَّثَنَا وَكِيعٌ، عَنْ مِسْعَرٍ، عَنْ عَبْدِ الْمَلِكَ بْنِ مَيْسَرَةَ، عَنْ طَاوُسٍ، عَنْ سُرَاقَةَ بْنِ جُعْشُمٍ، قَالَ قَامَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ خَطِيبًا فِي هَذَا الْوَادِي فَقَالَ ‏ \"‏ أَلاَ إِنَّ الْعُمْرَةَ قَدْ دَخَلَتْ فِي الْحَجِّ إِلَى يَوْمِ الْقِيَامَةِ ‏\"‏ ‏.‏",
+        "heading": "باب التَّمَتُّعِ بِالْعُمْرَةِ إِلَى الْحَجِّ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) stood up to deliver a speech in this valley, and said: ‘Lo! ‘Umrah has been included in Hajj until the Day of Resurrection.”",
+        "heading": "Chapter: At-Tamattu` for `Umrah and Hajj",
+        "narrator": "It was narrated that Suraqah bin Ju’shum said:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب المناسك",
+        "english": "Chapters on Hajj Rituals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2977",
+      "inBookRef": "Book 25, Hadith 96",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48384,
+      "hadithNumber": "2978",
+      "chapterId": "25",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا أَبُو أُسَامَةَ، عَنِ الْجُرَيْرِيِّ، عَنْ أَبِي الْعَلاَءِ، يَزِيدَ بْنِ الشِّخِّيرِ عَنْ أَخِيهِ، مُطَرِّفِ بْنِ عَبْدِ اللَّهِ بْنِ الشِّخِّيرِ قَالَ قَالَ لِي عِمْرَانُ بْنُ الْحُصَيْنِ إِنِّي أُحَدِّثُكَ حَدِيثًا لَعَلَّ اللَّهَ أَنْ يَنْفَعَكَ بِهِ بَعْدَ الْيَوْمِ اعْلَمْ أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَدْ أَعْمَرَ طَائِفَةً مِنْ أَهْلِهِ فِي الْعَشْرِ مِنْ ذِي الْحِجَّةِ وَلَمْ يَنْهَ عَنْهُ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ وَلَمْ يَنْزِلْ نَسْخُهُ قَالَ فِي ذَلِكَ بَعْدُ رَجُلٌ بِرَأْيِهِ مَا شَاءَ أَنْ يَقُولَ ‏.‏",
+        "heading": "باب التَّمَتُّعِ بِالْعُمْرَةِ إِلَى الْحَجِّ"
+      },
+      "english": {
+        "hadith": "“Imran bin Husain said to me: ‘I will tell you a Hadith, that Allah may benefit you thereby after this day. Know that Allah’s Messenger (ﷺ) had a group from his family perform ‘Umrah during the ten (days) of Dhul-Hijjah, and the Messenger of Allah (ﷺ) did not forbid that, and no abrogation of that was revealed, and it does not matter what anyone else suggests.’”",
+        "heading": "Chapter: At-Tamattu` for `Umrah and Hajj",
+        "narrator": "It was narrated that Mutarrif bin ‘Abdullah bin Shikhkhir said:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب المناسك",
+        "english": "Chapters on Hajj Rituals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2978",
+      "inBookRef": "Book 25, Hadith 97",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27333,
+      "hadithNumber": "2979",
+      "chapterId": "25",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَمُحَمَّدُ بْنُ بَشَّارٍ، قَالاَ حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، ح وَحَدَّثَنَا نَصْرُ بْنُ عَلِيٍّ الْجَهْضَمِيُّ، حَدَّثَنِي أَبِي قَالاَ، حَدَّثَنَا شُعْبَةُ، عَنِ الْحَكَمِ، عَنْ عُمَارَةَ بْنِ عُمَيْرٍ، عَنْ إِبْرَاهِيمَ بْنِ أَبِي مُوسَى، عَنْ أَبِي مُوسَى الأَشْعَرِيِّ، أَنَّهُ كَانَ يُفْتِي بِالْمُتْعَةِ فَقَالَ لَهُ رَجُلٌ رُوَيْدَكَ بَعْضَ فُتْيَاكَ فَإِنَّكَ لاَ تَدْرِي مَا أَحْدَثَ أَمِيرُ الْمُؤْمِنِينَ فِي النُّسُكِ بَعْدَكَ ‏.‏ حَتَّى لَقِيتُهُ بَعْدُ فَسَأَلْتُهُ فَقَالَ عُمَرُ قَدْ عَلِمْتُ أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ فَعَلَهُ وَأَصْحَابُهُ وَلَكِنِّي كَرِهْتُ أَنْ يَظَلُّوا بِهِنَّ مُعْرِسِينَ تَحْتَ الأَرَاكِ ثُمَّ يَرُوحُونَ بِالْحَجِّ تَقْطُرُ رُءُوسُهُمْ ‏.‏",
+        "heading": "باب التَّمَتُّعِ بِالْعُمْرَةِ إِلَى الْحَجِّ"
+      },
+      "english": {
+        "hadith": "“Abu Musa Al-Ash’ari used to issue rulings concerning Tamattu’. Then a man said to him: ‘Withhold some of your rulings, for you do not know what the Commander of the Believers has introduced into the rites after you.’ (Abu Musa said:) ‘Then when I met him later on, I asked him.’ ‘Umar said: ‘I know that the Messenger of Allah (ﷺ) and his Companions did it, but I did not like that people should lie with their wives in the shade of the Arak trees and then go out for Hajj with their heads dripping,’ (i.e. due to the bath after sexual relations).”",
+        "heading": "Chapter: At-Tamattu` for `Umrah and Hajj",
+        "narrator": "It was narrated from Ibrahim bin Abu Musa:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب المناسك",
+        "english": "Chapters on Hajj Rituals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2979",
+      "inBookRef": "Book 25, Hadith 98",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48385,
+      "hadithNumber": "2980",
+      "chapterId": "25",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ إِبْرَاهِيمَ الدِّمَشْقِيُّ، حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ، حَدَّثَنَا الأَوْزَاعِيُّ، عَنْ عَطَاءٍ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، قَالَ أَهْلَلْنَا مَعَ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ بِالْحَجِّ خَالِصًا لاَ نَخْلِطُهُ بِعُمْرَةٍ فَقَدِمْنَا مَكَّةَ لأَرْبَعِ لَيَالٍ خَلَوْنَ مِنْ ذِي الْحِجَّةِ فَلَمَّا طُفْنَا بِالْبَيْتِ وَسَعَيْنَا بَيْنَ الصَّفَا وَالْمَرْوَةِ أَمَرَنَا رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ أَنْ نَجْعَلَهَا عُمْرَةً وَأَنْ نَحِلَّ إِلَى النِّسَاءِ ‏.‏ فَقُلْنَا مَا بَيْنَنَا لَيْسَ بَيْنَنَا وَبَيْنَ عَرَفَةَ إِلاَّ خَمْسٌ فَنَخْرُجُ إِلَيْهَا وَمَذَاكِيرُنَا تَقْطُرُ مَنِيًّا فَقَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِنِّي لأَبَرُّكُمْ وَأَصْدَقُكُمْ وَلَوْلاَ الْهَدْىُ لأَحْلَلْتُ ‏\"‏ ‏.‏ فَقَالَ سُرَاقَةُ بْنُ مَالِكٍ أَمُتْعَتُنَا هَذِهِ لِعَامِنَا هَذَا أَمْ لأَبَدٍ فَقَالَ ‏\"‏ لاَ بَلْ لأَبَدِ الأَبَدِ ‏\"‏ ‏.‏",
+        "heading": "باب فَسْخِ الْحَجِّ"
+      },
+      "english": {
+        "hadith": "“We began our Talbiyah for Hajj only with Allah’s Messenger (ﷺ), and we did not mix it with ‘Umrah. We arrived in Makkah when four nights of Dhul-Hijjah had passed, and when we had performed Tawaf around the Ka’bah and Sa’y between Safa and Marwah, the Messenger of Allah (ﷺ) commanded us to make it ‘Umrah, and to come out of Ihram and have relations with our wives. We said: ‘There are only five (days) until ‘Arafah. Will we g out to it with our male organs dripping with semen?’ The Messenger of Allah (ﷺ) said: ‘I am the most righteous and truthful among you, and were it not for the sacrificial animal, I would have exited Ihram.’ Suraqah bin Malik said: ‘Is this Tamattu’ for this year only or forever?’ He said: ‘No, it is forever and ever.’”",
+        "heading": "Chapter: Canceling Hajj",
+        "narrator": "It was narrated that Jabir bin ‘Abdullah said:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب المناسك",
+        "english": "Chapters on Hajj Rituals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2980",
+      "inBookRef": "Book 25, Hadith 99",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48386,
+      "hadithNumber": "2981",
+      "chapterId": "25",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا يَزِيدُ بْنُ هَارُونَ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ عَمْرَةَ، عَنْ عَائِشَةَ، قَالَتْ خَرَجْنَا مَعَ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ لِخَمْسٍ بَقِينَ مِنْ ذِي الْقَعْدَةِ لاَ نُرَى إِلاَّ الْحَجَّ حَتَّى إِذَا قَدِمْنَا وَدَنَوْنَا أَمَرَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ مَنْ لَمْ يَكُنْ مَعَهُ هَدْىٌ أَنْ يَحِلَّ فَحَلَّ النَّاسُ كُلُّهُمْ إِلاَّ مَنْ كَانَ مَعَهُ هَدْىٌ فَلَمَّا كَانَ يَوْمُ النَّحْرِ دُخِلَ عَلَيْنَا بِلَحْمِ بَقَرٍ فَقِيلَ ذَبَحَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ عَنْ أَزْوَاجِهِ ‏.‏",
+        "heading": "باب فَسْخِ الْحَجِّ"
+      },
+      "english": {
+        "hadith": "“We went out with the Messenger of Allah (ﷺ) when there were five nights left of Dhul-Qa’dah, intending only to perform Hajj. When we came close, the Messenger of Allah (ﷺ) ordered that whoever did not have a sacrificial animal, then he should exit the Ihram. So all the people exited Ihram, except those who had the sacrificial animal. When the Day of Sacrifice i.e., the 10th of Dhul-Hijjah) came, some beef was brought to us, and it was said: ‘The Messenger of Allah (ﷺ) has offered a sacrifice on behalf of his wives.’”",
+        "heading": "Chapter: Canceling Hajj",
+        "narrator": "It was narrated that ‘Aishah said:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب المناسك",
+        "english": "Chapters on Hajj Rituals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2981",
+      "inBookRef": "Book 25, Hadith 100",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48387,
+      "hadithNumber": "2982",
+      "chapterId": "25",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الصَّبَّاحِ، حَدَّثَنَا أَبُو بَكْرِ بْنُ عَيَّاشٍ، عَنْ أَبِي إِسْحَاقَ، عَنِ الْبَرَاءِ بْنِ عَازِبٍ، قَالَ خَرَجَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ وَأَصْحَابُهُ فَأَحْرَمْنَا بِالْحَجِّ فَلَمَّا قَدِمْنَا مَكَّةَ قَالَ ‏ \"‏ اجْعَلُوا حَجَّكُمْ عُمْرَةً ‏\"‏ ‏.‏ فَقَالَ النَّاسُ يَا رَسُولَ اللَّهِ قَدْ أَحْرَمْنَا بِالْحَجِّ فَكَيْفَ نَجْعَلُهَا عُمْرَةً قَالَ ‏\"‏ انْظُرُوا مَا آمُرُكُمْ بِهِ فَافْعَلُوا ‏\"‏ ‏.‏ فَرَدُّوا عَلَيْهِ الْقَوْلَ فَغَضِبَ فَانْطَلَقَ حَتَّى دَخَلَ عَلَى عَائِشَةَ غَضْبَانَ فَرَأَتِ الْغَضَبَ فِي وَجْهِهِ فَقَالَتْ مَنْ أَغْضَبَكَ أَغْضَبَهُ اللَّهُ قَالَ ‏\"‏ وَمَالِي لاَ أَغْضَبُ وَأَنَا آمُرُ أَمْرًا فَلاَ أُتْبَعُ ‏\"‏ ‏.‏",
+        "heading": "باب فَسْخِ الْحَجِّ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) and his Companions came out to us and we entered Ihram for Hajj. When we came to Makkah, he said: ‘Make your Hajj (to) ‘Umrah.’ The people said: ‘O Messenger of Allah, we have entered Ihram for Hajj, how can we make it ‘Umrah?’ He said: ‘Look at what I command you to do, and do it.’ They repeated their question and he got angry and went away. Then he entered upon ‘Aishah angry and she saw anger in his face, and said: ‘Who has made you angry? May Allah vex him!’ He said: ‘Why should I not get angry, when I give a command and it is not obeyed?’”",
+        "heading": "Chapter: Canceling Hajj",
+        "narrator": "It was narrated that Bara’ bin ‘Azib said:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب المناسك",
+        "english": "Chapters on Hajj Rituals"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2982",
+      "inBookRef": "Book 25, Hadith 101",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48388,
+      "hadithNumber": "2983",
+      "chapterId": "25",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا بَكْرُ بْنُ خَلَفٍ أَبُو بِشْرٍ، حَدَّثَنَا أَبُو عَاصِمٍ، أَنْبَأَنَا ابْنُ جُرَيْجٍ، أَخْبَرَنِي مَنْصُورُ بْنُ عَبْدِ الرَّحْمَنِ، عَنْ أُمِّهِ، صَفِيَّةَ عَنْ أَسْمَاءَ بِنْتِ أَبِي بَكْرٍ، قَالَتْ خَرَجْنَا مَعَ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ مُحْرِمِينَ فَقَالَ النَّبِيُّ ـ صلى الله عليه وسلم ـ ‏ \"‏ مَنْ كَانَ مَعَهُ هَدْىٌ فَلْيُقِمْ عَلَى إِحْرَامِهِ وَمَنْ لَمْ يَكُنْ مَعَهُ هَدْىٌ فَلْيَحْلِلْ ‏\"‏ ‏.‏ قَالَتْ وَلَمْ يَكُنْ مَعِي هَدْىٌ فَأَحْلَلْتُ وَكَانَ مَعَ الزُّبَيْرِ هَدْىٌ فَلَمْ يَحِلَّ فَلَبِسْتُ ثِيَابِي وَجِئْتُ إِلَى الزُّبَيْرِ فَقَالَ قُومِي عَنِّي ‏.‏ فَقُلْتُ أَتَخْشَى أَنْ أَثِبَ عَلَيْكَ ‏.‏",
+        "heading": "باب فَسْخِ الْحَجِّ"
+      },
+      "english": {
+        "hadith": "“We went out with the Messenger of Allah (ﷺ) in Ihram. The Prophet (ﷺ) said: ‘Whoever has a sacrificial animal with him, let him remain in Ihram. Whoever does not have a sacrificial animal with him, let him exit Ihram.’ She said: ‘I did not have a sacrificial animal with me, so I exited Ihram, but Zubair had a sacrificial animal with him, so he did not exit Ihram. So I put on my regular clothes and came to Zubair, and he said: ‘Go away from me.’ I said: ‘Are you afraid I am going to jump on you?!’”",
+        "heading": "Chapter: Canceling Hajj",
+        "narrator": "It was narrated that Asma’ bint Abi Bakr said:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب المناسك",
+        "english": "Chapters on Hajj Rituals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2983",
+      "inBookRef": "Book 25, Hadith 102",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48389,
+      "hadithNumber": "2984",
+      "chapterId": "25",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو مُصْعَبٍ، حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ مُحَمَّدٍ الدَّرَاوَرْدِيُّ، عَنْ رَبِيعَةَ بْنِ أَبِي عَبْدِ الرَّحْمَنِ، عَنِ الْحَارِثِ بْنِ بِلاَلِ بْنِ الْحَارِثِ، عَنْ أَبِيهِ، قَالَ قُلْتُ يَا رَسُولَ اللَّهِ أَرَأَيْتَ فَسْخَ الْحَجِّ فِي الْعُمْرَةِ لَنَا خَاصَّةً أَمْ لِلنَّاسِ عَامَّةً فَقَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏\"‏ بَلْ لَنَا خَاصَّةً ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ قَالَ كَانَ فَسْخُ الْحَجِّ لَهُمْ خَاصَّةً"
+      },
+      "english": {
+        "hadith": "“I said: ‘O Messenger of Allah, do you think that this cancellation of Hajj and it being replaced with ‘Umrah is only for us, or for all people?’ The Messenger of Allah (ﷺ) said: ‘No, it is only for us.’”",
+        "heading": "Chapter: Whoever said that the Hajj was canceled only for them",
+        "narrator": "It was narrated from Harith bin Bilal bin Harith, that his father said:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب المناسك",
+        "english": "Chapters on Hajj Rituals"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2984",
+      "inBookRef": "Book 25, Hadith 103",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48390,
+      "hadithNumber": "2985",
+      "chapterId": "25",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، عَنِ الأَعْمَشِ، عَنْ إِبْرَاهِيمَ التَّيْمِيِّ، عَنْ أَبِيهِ، عَنْ أَبِي ذَرٍّ، قَالَ كَانَتِ الْمُتْعَةُ فِي الْحَجِّ لأَصْحَابِ مُحَمَّدٍ ـ صلى الله عليه وسلم ـ خَاصَّةً ‏.‏",
+        "heading": "باب مَنْ قَالَ كَانَ فَسْخُ الْحَجِّ لَهُمْ خَاصَّةً"
+      },
+      "english": {
+        "hadith": "“Tamattu’ in Hajj was for the Companions of Muhammad (ﷺ) specifically.”",
+        "heading": "Chapter: Whoever said that the Hajj was canceled only for them",
+        "narrator": "It was narrated that Abu Dharr said:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب المناسك",
+        "english": "Chapters on Hajj Rituals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2985",
+      "inBookRef": "Book 25, Hadith 104",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48391,
+      "hadithNumber": "2986",
+      "chapterId": "25",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَبُو أُسَامَةَ، عَنْ هِشَامِ بْنِ عُرْوَةَ، قَالَ أَخْبَرَنِي أَبِي قَالَ، قُلْتُ لِعَائِشَةَ مَا أَرَى عَلَىَّ جُنَاحًا أَنْ لاَ أَطَّوَّفَ بَيْنَ الصَّفَا وَالْمَرْوَةِ ‏.‏ قَالَتْ إِنَّ اللَّهَ يَقُولُ ‏‏{إِنَّ الصَّفَا وَالْمَرْوَةَ مِنْ شَعَائِرِ اللَّهِ فَمَنْ حَجَّ الْبَيْتَ أَوِ اعْتَمَرَ فَلاَ جُنَاحَ عَلَيْهِ أَنْ يَطَّوَّفَ بِهِمَا}‏ وَلَوْ كَانَ كَمَا تَقُولُ لَكَانَ فَلاَ جُنَاحَ عَلَيْهِ أَنْ لاَ يَطَّوَّفَ بِهِمَا ‏.‏ إِنَّمَا أُنْزِلَ هَذَا فِي نَاسٍ مِنَ الأَنْصَارِ كَانُوا إِذَا أَهَلُّوا أَهَلُّوا لِمَنَاةَ فَلاَ يَحِلُّ لَهُمْ أَنْ يَطَّوَّفُوا بَيْنَ الصَّفَا وَالْمَرْوَةِ فَلَمَّا قَدِمُوا مَعَ النَّبِيِّ ـ صلى الله عليه وسلم ـ فِي الْحَجِّ ذَكَرُوا ذَلِكَ لَهُ فَأَنْزَلَهَا اللَّهُ فَلَعَمْرِي مَا أَتَمَّ اللَّهُ عَزَّ وَجَلَّ حَجَّ مَنْ لَمْ يَطُفْ بَيْنَ الصَّفَا وَالْمَرْوَةِ ‏.‏",
+        "heading": "باب السَّعْىِ بَيْنَ الصَّفَا وَالْمَرْوَةِ"
+      },
+      "english": {
+        "hadith": "“My father told me: ‘I said to ‘Aishah: “I do not think there is any sin on me if I do not perform Tawaf* between Safa and Marwah.” She said: “Allah says: ‘Verily, Safa and Marwah are of the Symbols of Allah. So it is not a sin on him who performs Hajj or ‘Umrah of the House to perform Tawaf between them.’” [2:158] If the matter were as you say, then it would have said, ‘it is not a sin on him to not perform the Sa’y between them.’ Rather this was revealed concerning some people among the Ansar who previously, when they stated the Talbiyah, they used to recite it for Manat, and it was not lawful for them to perform Sa’y between Safa and Marwah. When they arrived with the Prophet (ﷺ) for Hajj, they mentioned that to him, and Allah revealed this Verse. By Allah, Allah will not accept the Hajj as complete if one who does not perform Sa’y between Safa and Marwah.’”",
+        "heading": "Chapter: Sa`y between Safa and Marwah",
+        "narrator": "It was narrated that Hisham bin ‘Urwah said:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب المناسك",
+        "english": "Chapters on Hajj Rituals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2986",
+      "inBookRef": "Book 25, Hadith 105",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48392,
+      "hadithNumber": "2987",
+      "chapterId": "25",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَعَلِيُّ بْنُ مُحَمَّدٍ، قَالاَ حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا هِشَامٌ الدَّسْتَوَائِيُّ، عَنْ بُدَيْلِ بْنِ مَيْسَرَةَ، عَنْ صَفِيَّةَ بِنْتِ شَيْبَةَ، عَنْ أُمِّ وَلَدِ، شَيْبَةَ قَالَتْ رَأَيْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَسْعَى بَيْنَ الصَّفَا وَالْمَرْوَةِ وَهُوَ يَقُولُ ‏ \"‏ لاَ يُقْطَعُ الأَبْطَحُ إِلاَّ شَدًّا ‏\"‏ ‏.‏",
+        "heading": "باب السَّعْىِ بَيْنَ الصَّفَا وَالْمَرْوَةِ"
+      },
+      "english": {
+        "hadith": "“I saw the Messenger of Allah (ﷺ) performing Sa’y between Safa and Marwah saying: ‘The valley should not be crossed except quickly.’”",
+        "heading": "Chapter: Sa`y between Safa and Marwah",
+        "narrator": "It was narratd that an Umm Walad* of Shaibah said:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب المناسك",
+        "english": "Chapters on Hajj Rituals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2987",
+      "inBookRef": "Book 25, Hadith 106",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48393,
+      "hadithNumber": "2988",
+      "chapterId": "25",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، وَعَمْرُو بْنُ عَبْدِ اللَّهِ، قَالاَ حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا أَبِي، عَنْ عَطَاءِ بْنِ السَّائِبِ، عَنْ كَثِيرِ بْنِ جُمْهَانَ، عَنِ ابْنِ عُمَرَ، قَالَ إِنْ أَسْعَ بَيْنَ الصَّفَا وَالْمَرْوَةِ فَقَدْ رَأَيْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَسْعَى وَإِنْ أَمْشِ فَقَدْ رَأَيْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَمْشِي وَأَنَا شَيْخٌ كَبِيرٌ ‏.‏",
+        "heading": "باب السَّعْىِ بَيْنَ الصَّفَا وَالْمَرْوَةِ"
+      },
+      "english": {
+        "hadith": "“If I go quickly between Safa and Marwah, that is because I saw the Messenger of Allah (ﷺ) going quickly, and if I walk that is because I saw the Messenger of Allah (ﷺ) walking, even though I am an old man.”",
+        "heading": "Chapter: Sa`y between Safa and Marwah",
+        "narrator": "It was narrated that Ibn ‘Umar said:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب المناسك",
+        "english": "Chapters on Hajj Rituals"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2988",
+      "inBookRef": "Book 25, Hadith 107",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48394,
+      "hadithNumber": "2989",
+      "chapterId": "25",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا الْحَسَنُ بْنُ يَحْيَى الْخُشَنِيُّ، حَدَّثَنَا عُمَرُ بْنُ قَيْسٍ، أَخْبَرَنِي طَلْحَةُ بْنُ يَحْيَى، عَنْ عَمِّهِ، إِسْحَاقَ بْنِ طَلْحَةَ عَنْ طَلْحَةَ بْنِ عُبَيْدِ اللَّهِ، أَنَّهُ سَمِعَ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ الْحَجُّ جِهَادٌ وَالْعُمْرَةُ تَطَوُّعٌ ‏\"‏ ‏.‏",
+        "heading": "باب الْعُمْرَةِ"
+      },
+      "english": {
+        "hadith": "“Hajj is Jihad and ‘Umrah is voluntary.”",
+        "heading": "Chapter: `Umrah",
+        "narrator": "It was narrated from Talhah bin ‘Ubaidullah that he heard the Messenger of Allah (ﷺ) say:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب المناسك",
+        "english": "Chapters on Hajj Rituals"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2989",
+      "inBookRef": "Book 25, Hadith 108",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48395,
+      "hadithNumber": "2990",
+      "chapterId": "25",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ نُمَيْرٍ، حَدَّثَنَا يَعْلَى، حَدَّثَنَا إِسْمَاعِيلُ، سَمِعْتُ عَبْدَ اللَّهِ بْنَ أَبِي أَوْفَى، يَقُولُ كُنَّا مَعَ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ حِينَ اعْتَمَرَ فَطَافَ وَطُفْنَا مَعَهُ وَصَلَّى وَصَلَّيْنَا مَعَهُ وَكُنَّا نَسْتُرُهُ مِنْ أَهْلِ مَكَّةَ لاَ يُصِيبُهُ أَحَدٌ بِشَىْءٍ ‏.‏",
+        "heading": "باب الْعُمْرَةِ"
+      },
+      "english": {
+        "hadith": "“I heard ‘Abdullah bin Abu Awfa say: ‘We were with the Messenger of Allah (ﷺ) when he performed ‘Umrah. He performed Tawaf (around the Ka’bah) and we performed Tawaf with him. He prayed and we prayed with him, and we were shielding him from the people of Makkah lest anyone harm him.’”",
+        "heading": "Chapter: `Umrah",
+        "narrator": "Isma’il narrated:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب المناسك",
+        "english": "Chapters on Hajj Rituals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2990",
+      "inBookRef": "Book 25, Hadith 109",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48396,
+      "hadithNumber": "2991",
+      "chapterId": "25",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَعَلِيُّ بْنُ مُحَمَّدٍ، قَالاَ حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا سُفْيَانُ، عَنْ بَيَانٍ، وَجَابِرٍ، عَنِ الشَّعْبِيِّ، عَنْ وَهْبِ بْنِ خَنْبَشٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ عُمْرَةٌ فِي رَمَضَانَ تَعْدِلُ حِجَّةً ‏\"‏ ‏.‏",
+        "heading": "باب الْعُمْرَةِ فِي رَمَضَانَ"
+      },
+      "english": {
+        "hadith": "“ ‘Umrah during Ramadan is equivalent to Hajj (i.e. in reward).”",
+        "heading": "Chapter: `Umrah during Ramadan",
+        "narrator": "It was narrated from Wahb bin Khanbash that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب المناسك",
+        "english": "Chapters on Hajj Rituals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2991",
+      "inBookRef": "Book 25, Hadith 110",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48397,
+      "hadithNumber": "2992",
+      "chapterId": "25",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الصَّبَّاحِ، حَدَّثَنَا سُفْيَانُ، ح وَحَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، وَعَمْرُو بْنُ عَبْدِ اللَّهِ، قَالاَ حَدَّثَنَا وَكِيعٌ، جَمِيعًا عَنْ دَاوُدَ بْنِ يَزِيدَ الزَّعَافِرِيِّ، عَنِ الشَّعْبِيِّ، عَنْ هَرِمِ بْنِ خَنْبَشٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ عُمْرَةٌ فِي رَمَضَانَ تَعْدِلُ حِجَّةً ‏\"‏ ‏.‏",
+        "heading": "باب الْعُمْرَةِ فِي رَمَضَانَ"
+      },
+      "english": {
+        "hadith": "‘ ‘Umrah during Ramadan is equivalent to Hajj (i.e., in reward).’”",
+        "heading": "Chapter: `Umrah during Ramadan",
+        "narrator": "It was narrated from Harim bin Khanbash that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب المناسك",
+        "english": "Chapters on Hajj Rituals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2992",
+      "inBookRef": "Book 25, Hadith 111",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48398,
+      "hadithNumber": "2993",
+      "chapterId": "25",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا جُبَارَةُ بْنُ الْمُغَلِّسِ، حَدَّثَنَا إِبْرَاهِيمُ بْنُ عُثْمَانَ، عَنْ أَبِي إِسْحَاقَ، عَنِ الأَسْوَدِ بْنِ يَزِيدَ، عَنْ أَبِي مَعْقِلٍ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ عُمْرَةٌ فِي رَمَضَانَ تَعْدِلُ حِجَّةً ‏\"‏ ‏.‏",
+        "heading": "باب الْعُمْرَةِ فِي رَمَضَانَ"
+      },
+      "english": {
+        "hadith": "“ ‘Umrah during Ramadan is equivalent to Hajj.”",
+        "heading": "Chapter: `Umrah during Ramadan",
+        "narrator": "It was narrated from Abu Ma’qil that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب المناسك",
+        "english": "Chapters on Hajj Rituals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2993",
+      "inBookRef": "Book 25, Hadith 112",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48399,
+      "hadithNumber": "2994",
+      "chapterId": "25",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، عَنْ حَجَّاجٍ، عَنْ عَطَاءٍ، عَنِ ابْنِ عَبَّاسٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ عُمْرَةٌ فِي رَمَضَانَ تَعْدِلُ حِجَّةً ‏\"‏ ‏.‏",
+        "heading": "باب الْعُمْرَةِ فِي رَمَضَانَ"
+      },
+      "english": {
+        "hadith": "“Umrah during Ramadan is equivalent to Hajj.”",
+        "heading": "Chapter: `Umrah during Ramadan",
+        "narrator": "It was narrated from Ibn ‘Abbas that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب المناسك",
+        "english": "Chapters on Hajj Rituals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2994",
+      "inBookRef": "Book 25, Hadith 113",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48400,
+      "hadithNumber": "2995",
+      "chapterId": "25",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَحْمَدُ بْنُ عَبْدِ الْمَلِكِ بْنِ وَاقِدٍ، حَدَّثَنَا عُبَيْدُ اللَّهِ بْنُ عَمْرٍو، عَنْ عَبْدِ الْكَرِيمِ، عَنْ عَطَاءٍ، عَنْ جَابِرٍ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ عُمْرَةٌ فِي رَمَضَانَ تَعْدِلُ حِجَّةً ‏\"‏ ‏.‏",
+        "heading": "باب الْعُمْرَةِ فِي رَمَضَانَ"
+      },
+      "english": {
+        "hadith": "“ ‘Umrah during Ramadan is equivalent to Hajj.”",
+        "heading": "Chapter: `Umrah during Ramadan",
+        "narrator": "It was narrated from Jabir that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب المناسك",
+        "english": "Chapters on Hajj Rituals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2995",
+      "inBookRef": "Book 25, Hadith 114",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27350,
+      "hadithNumber": "2996",
+      "chapterId": "25",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عُثْمَانُ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا يَحْيَى بْنُ زَكَرِيَّا بْنِ أَبِي زَائِدَةَ، عَنِ ابْنِ أَبِي لَيْلَى، عَنْ عَطَاءٍ، عَنِ ابْنِ عَبَّاسٍ، قَالَ لَمْ يَعْتَمِرْ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ إِلاَّ فِي ذِي الْقَعْدَةِ ‏.‏",
+        "heading": "باب الْعُمْرَةِ فِي ذِي الْقَعْدَةِ"
+      },
+      "english": {
+        "hadith": "It was narrated from Ibn ‘Abbas that the Messenger of Allah (ﷺ) did not perform any ‘Umrah except in Dhul-Qa’dah.”",
+        "heading": "Chapter: `Umrah during Dhul-Qa`dah",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب المناسك",
+        "english": "Chapters on Hajj Rituals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2996",
+      "inBookRef": "Book 25, Hadith 115",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48401,
+      "hadithNumber": "2997",
+      "chapterId": "25",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ نُمَيْرٍ، عَنِ الأَعْمَشِ، عَنْ مُجَاهِدٍ، عَنْ عَائِشَةَ، قَالَتْ لَمْ يَعْتَمِرْ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ عُمْرَةً إِلاَّ فِي ذِي الْقَعْدَةِ ‏.‏",
+        "heading": "باب الْعُمْرَةِ فِي ذِي الْقَعْدَةِ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) did not perform any ‘Umrah except in Dhul-Qa’dah.”",
+        "heading": "Chapter: `Umrah during Dhul-Qa`dah",
+        "narrator": "It was narrated that ‘Aishah said:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب المناسك",
+        "english": "Chapters on Hajj Rituals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2997",
+      "inBookRef": "Book 25, Hadith 116",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48402,
+      "hadithNumber": "2998",
+      "chapterId": "25",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا يَحْيَى بْنُ آدَمَ، عَنْ أَبِي بَكْرِ بْنِ عَيَّاشٍ، عَنِ الأَعْمَشِ، عَنْ حَبِيبٍ، - يَعْنِي ابْنَ أَبِي ثَابِتٍ - عَنْ عُرْوَةَ، قَالَ سُئِلَ ابْنُ عُمَرَ فِي أَىِّ شَهْرٍ اعْتَمَرَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ فِي رَجَبٍ ‏.‏ فَقَالَتْ عَائِشَةُ مَا اعْتَمَرَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ فِي رَجَبٍ قَطُّ وَمَا اعْتَمَرَ إِلاَّ وَهُوَ مَعَهُ - تَعْنِي ابْنَ عُمَرَ ‏.‏",
+        "heading": "باب الْعُمْرَةِ فِي رَجَبٍ"
+      },
+      "english": {
+        "hadith": "“Ibn ‘Umar was asked: ‘In which month did the Messenger of Allah (ﷺ) perform ‘Umrah?’ He said: ‘In Rajab.’ But ‘Aishah said: “The Messenger of Allah (ﷺ) never performed ‘Umrah during Rajab, and he never performed ‘Umrah, but he (meaning Ibn ‘Umar) was with him.”",
+        "heading": "Chapter: `Umrah during Rajab",
+        "narrator": "It was narrated that ‘Urwah said:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب المناسك",
+        "english": "Chapters on Hajj Rituals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2998",
+      "inBookRef": "Book 25, Hadith 117",
+      "gradeArabic": ""
+    }
+  ]
+}

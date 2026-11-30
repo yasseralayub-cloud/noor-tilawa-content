@@ -1,0 +1,1265 @@
+{
+  "book": {
+    "slug": "ibnmajah",
+    "name": "Sunan Ibn Majah",
+    "arabicName": "سنن ابن ماجه",
+    "languagePair": "arabic_english",
+    "hadithCount": 4345
+  },
+  "page": 57,
+  "perPage": 50,
+  "total": 4345,
+  "totalPages": 87,
+  "hadiths": [
+    {
+      "id": 48299,
+      "hadithNumber": "2799",
+      "chapterId": "24",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا إِسْمَاعِيلُ بْنُ عَيَّاشٍ، حَدَّثَنِي بَحِيرُ بْنُ سَعْدٍ، عَنْ خَالِدِ بْنِ مَعْدَانَ، عَنِ الْمِقْدَامِ بْنِ مَعْدِيكَرِبَ، عَنْ رَسُولِ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ لِلشَّهِيدِ عِنْدَ اللَّهِ سِتُّ خِصَالٍ يُغْفَرُ لَهُ فِي أَوَّلِ دَفْعَةٍ مِنْ دَمِهِ وَيُرَى مَقْعَدَهُ مِنَ الْجَنَّةِ وَيُجَارُ مِنْ عَذَابِ الْقَبْرِ وَيَأْمَنُ مِنَ الْفَزَعِ الأَكْبَرِ وَيُحَلَّى حُلَّةَ الإِيمَانِ وَيُزَوَّجُ مِنَ الْحُورِ الْعِينِ وَيُشَفَّعُ فِي سَبْعِينَ إِنْسَانًا مِنْ أَقَارِبِهِ ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ الشَّهَادَةِ فِي سَبِيلِ اللَّهِ"
+      },
+      "english": {
+        "hadith": "“The martyr has six things (in store) with Allah: He is forgiven from the first drop of his blood that is shed; he is shown his place in Paradise; he is spared the torment of the grave; he is kept safe from the Great Fright; he is adorned with a garment of faith; he is married to (wives) from among the wide-eyed houris; and he is permitted to intercede for seventy of his relatives.”",
+        "heading": "Chapter: The virtue of martyrdom in the cause of Allah",
+        "narrator": "It was narrated from Miqdam bin Ma’dikarib that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "24",
+        "arabic": "كتاب الجهاد",
+        "english": "The Chapters on Jihad"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2799",
+      "inBookRef": "Book 24, Hadith 47",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48300,
+      "hadithNumber": "2800",
+      "chapterId": "24",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا إِبْرَاهِيمُ بْنُ الْمُنْذِرِ الْحَرَامِيُّ، حَدَّثَنَا مُوسَى بْنُ إِبْرَاهِيمَ الْحَرَامِيُّ الأَنْصَارِيُّ، سَمِعْتُ طَلْحَةَ بْنَ خِرَاشٍ، سَمِعْتُ جَابِرَ بْنَ عَبْدِ اللَّهِ، يَقُولُ لَمَّا قُتِلَ عَبْدُ اللَّهِ بْنُ عَمْرِو بْنِ حَرَامٍ يَوْمَ أُحُدٍ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏\"‏ يَا جَابِرُ أَلاَ أُخْبِرُكَ مَا قَالَ اللَّهُ عَزَّ وَجَلَّ لأَبِيكَ ‏\"‏ ‏.‏ قُلْتُ بَلَى ‏.‏ قَالَ ‏ \"‏ مَا كَلَّمَ اللَّهُ أَحَدًا إِلاَّ مِنْ وَرَاءِ حِجَابٍ وَكَلَّمَ أَبَاكَ كِفَاحًا ‏.‏ فَقَالَ يَا عَبْدِي تَمَنَّ عَلَىَّ أُعْطِكَ ‏.‏ قَالَ يَا رَبِّ تُحْيِينِي فَأُقْتَلُ فِيكَ ثَانِيَةً ‏.‏ قَالَ إِنَّهُ سَبَقَ مِنِّي أَنَّهُمْ إِلَيْهَا لاَ يُرْجَعُونَ ‏.‏ قَالَ يَا رَبِّ فَأَبْلِغْ مَنْ وَرَائِي ‏.‏ فَأَنْزَلَ اللَّهُ عَزَّ وَجَلَّ هَذِهِ الآيَةَ ‏‏{وَلاَ تَحْسَبَنَّ الَّذِينَ قُتِلُوا فِي سَبِيلِ اللَّهِ أَمْوَاتًا‏}‏ ‏\"‏ ‏.‏ الآيَةَ كُلَّهَا ‏.‏",
+        "heading": "باب فَضْلِ الشَّهَادَةِ فِي سَبِيلِ اللَّهِ"
+      },
+      "english": {
+        "hadith": "“When ‘Abdullah bin ‘Amr bin Haram was killed, on the Day of Uhud, the Messenger of Allah (ﷺ) said: ‘O Jabir, shall I not tell you what Allah said to your father?’ I said: ‘Yes.’ He said: ‘Allah does not speak to anyone except from behind a screen, but He spoke to your father face to face and said: “O My slave, ask Me and I shall give you.” He said: “O my Lord, bring me back to life so that I may be killed for Your sake a second time.” He said: “I have already decreed that they will not return (to the world after death).” He said: “O Lord, convey (the good news about my state) to those whom I have left behind.” So Allah revealed this Verse: ‘Think not of those as dead who are killed in the way of Allah.’”[3:169]",
+        "heading": "Chapter: The virtue of martyrdom in the cause of Allah",
+        "narrator": "It was narrated from Jabir bin ‘Abdullah:"
+      },
+      "chapter": {
+        "number": "24",
+        "arabic": "كتاب الجهاد",
+        "english": "The Chapters on Jihad"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2800",
+      "inBookRef": "Book 24, Hadith 48",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48301,
+      "hadithNumber": "2801",
+      "chapterId": "24",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، حَدَّثَنَا الأَعْمَشُ، عَنْ عَبْدِ اللَّهِ بْنِ مُرَّةَ، عَنْ مَسْرُوقٍ، عَنْ عَبْدِ اللَّهِ، فِي قَوْلِهِ ‏‏{وَلاَ تَحْسَبَنَّ الَّذِينَ قُتِلُوا فِي سَبِيلِ اللَّهِ أَمْوَاتًا بَلْ أَحْيَاءٌ عِنْدَ رَبِّهِمْ يُرْزَقُونَ‏}‏ قَالَ أَمَا إِنَّا سَأَلْنَا عَنْ ذَلِكَ فَقَالَ ‏ \"‏ أَرْوَاحُهُمْ كَطَيْرٍ خُضْرٍ تَسْرَحُ فِي الْجَنَّةِ فِي أَيِّهَا شَاءَتْ ثُمَّ تَأْوِي إِلَى قَنَادِيلَ مُعَلَّقَةٍ بِالْعَرْشِ فَبَيْنَمَا هُمْ كَذَلِكَ إِذِ اطَّلَعَ عَلَيْهِمْ رَبُّكَ اطِّلاَعَةً فَيَقُولُ سَلُونِي مَا شِئْتُمْ ‏.‏ قَالُوا رَبَّنَا وَمَاذَا نَسْأَلُكَ وَنَحْنُ نَسْرَحُ فِي الْجَنَّةِ فِي أَيِّهَا شِئْنَا فَلَمَّا رَأَوْا أَنَّهُمْ لاَ يُتْرَكُونَ مِنْ أَنْ يَسْأَلُوا قَالُوا نَسْأَلُكَ أَنْ تَرُدَّ أَرْوَاحَنَا فِي أَجْسَادِنَا إِلَى الدُّنْيَا حَتَّى نُقْتَلَ فِي سَبِيلِكَ ‏.‏ فَلَمَّا رَأَى أَنَّهُمْ لاَ يَسْأَلُونَ إِلاَّ ذَلِكَ تُرِكُوا ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ الشَّهَادَةِ فِي سَبِيلِ اللَّهِ"
+      },
+      "english": {
+        "hadith": "“Think not of those as dead who are killed in the way of Allah. Nay, they are alive, with their Lord, and they have provision,”[3:169] that he said: “We asked about that, and (the Prophet (ﷺ)) said: ‘Their souls are like green birds that fly wherever they wish in Paradise, then they come back to lamps suspended from the Throne. While they were like that, your Lord looked at them and said, “Ask me for whatever you want.” They said: “O Lord, what should we ask You for when we can fly wherever we wish in Paradise?” When they saw that they would not be left alone until they had asked for something, they said: “We ask You to return our souls to our bodies in the world so that we may fight for Your sake (again).” When He saw that they would not ask for anything but that, they were left alone.’”",
+        "heading": "Chapter: The virtue of martyrdom in the cause of Allah",
+        "narrator": "It was narrated from ‘Abdullah concerning the Verse:"
+      },
+      "chapter": {
+        "number": "24",
+        "arabic": "كتاب الجهاد",
+        "english": "The Chapters on Jihad"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2801",
+      "inBookRef": "Book 24, Hadith 49",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48302,
+      "hadithNumber": "2802",
+      "chapterId": "24",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، وَأَحْمَدُ بْنُ إِبْرَاهِيمَ الدَّوْرَقِيُّ، وَبِشْرُ بْنُ آدَمَ، قَالُوا حَدَّثَنَا صَفْوَانُ بْنُ عِيسَى، أَنْبَأَنَا مُحَمَّدُ بْنُ عَجْلاَنَ، عَنِ الْقَعْقَاعِ بْنِ حَكِيمٍ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ مَا يَجِدُ الشَّهِيدُ مَسَّ الْقَتْلِ إِلاَّ كَمَا يَجِدُ أَحَدُكُمْ مَسَّ الْقَرْصَةِ ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ الشَّهَادَةِ فِي سَبِيلِ اللَّهِ"
+      },
+      "english": {
+        "hadith": "“The martyr does not feel anything more when he is killed than one of you feels if he is pinched (by a bug).”",
+        "heading": "Chapter: The virtue of martyrdom in the cause of Allah",
+        "narrator": "It was narrated from Abu Hurairah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "24",
+        "arabic": "كتاب الجهاد",
+        "english": "The Chapters on Jihad"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2802",
+      "inBookRef": "Book 24, Hadith 50",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48303,
+      "hadithNumber": "2803",
+      "chapterId": "24",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا وَكِيعٌ، عَنْ أَبِي الْعُمَيْسِ، عَنْ عَبْدِ اللَّهِ بْنِ عَبْدِ اللَّهِ بْنِ جَابِرِ بْنِ عَتِيكٍ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، أَنَّهُ مَرِضَ فَأَتَاهُ النَّبِيُّ صلى الله عليه وسلم يَعُودُهُ فَقَالَ قَائِلٌ مِنْ أَهْلِهِ إِنْ كُنَّا لَنَرْجُو أَنْ تَكُونَ وَفَاتُهُ قَتْلَ شَهَادَةٍ فِي سَبِيلِ اللَّهِ ‏.‏ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ إِنَّ شُهَدَاءَ أُمَّتِي إِذًا لَقَلِيلٌ الْقَتْلُ فِي سَبِيلِ اللَّهِ شَهَادَةٌ وَالْمَطْعُونُ شَهَادَةٌ وَالْمَرْأَةُ تَمُوتُ بِجُمْعٍ شَهَادَةٌ - يَعْنِي الْحَامِلَ - وَالْغَرِقُ وَالْحَرِقُ وَالْمَجْنُوبُ - يَعْنِي ذَاتَ الْجَنْبِ - شَهَادَةٌ ‏\"‏ ‏.‏",
+        "heading": "باب مَا يُرْجَى فِيهِ الشَّهَادَةُ"
+      },
+      "english": {
+        "hadith": "“We hoped that when he died it would be as a martyr in the cause of Allah.” The Messenger of Allah (ﷺ) said: “In that case the martyrs of my nation would be few. Being killed in the cause of Allah is martyrdom; dying of the plague is martyrdom; when a pregnant woman dies in childbirth that is martyrdom; and dying of drowning, or burning, or of pleurisy, is martyrdom.”",
+        "heading": "Chapter: When martyrdom is hoped for",
+        "narrator": "It was narrated from ‘Abdullah bin ‘Abdullah bin Jabir bin ‘Atik, from his father, that his grandfather fell sick and the Prophet (ﷺ) came to visit him. One of his family members said:"
+      },
+      "chapter": {
+        "number": "24",
+        "arabic": "كتاب الجهاد",
+        "english": "The Chapters on Jihad"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2803",
+      "inBookRef": "Book 24, Hadith 51",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27158,
+      "hadithNumber": "2804",
+      "chapterId": "24",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ الْمَلِكِ بْنِ أَبِي الشَّوَارِبِ، حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ الْمُخْتَارِ، حَدَّثَنَا سُهَيْلٌ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ صلى الله عليه وسلم أَنَّهُ قَالَ ‏\"‏ مَا تَقُولُونَ فِي الشَّهِيدِ فِيكُمْ ‏\"‏ ‏.‏ قَالُوا الْقَتْلُ فِي سَبِيلِ اللَّهِ ‏.‏ قَالَ ‏ \"‏ إِنَّ شُهَدَاءَ أُمَّتِي إِذًا لَقَلِيلٌ مَنْ قُتِلَ فِي سَبِيلِ اللَّهِ فَهُوَ شَهِيدٌ وَمَنْ مَاتَ فِي سَبِيلِ اللَّهِ فَهُوَ شَهِيدٌ وَالْمَبْطُونُ شَهِيدٌ وَالْمَطْعُونُ شَهِيدٌ ‏\" ‏ ‏.‏\nقَالَ سُهَيْلٌ وَأَخْبَرَنِي عُبَيْدُ اللَّهِ بْنُ مِقْسَمٍ، عَنْ أَبِي صَالِحٍ، وَزَادَ، فِيهِ ‏\"‏ وَالْغَرِقُ شَهِيدٌ ‏\"‏ ‏.‏",
+        "heading": "باب مَا يُرْجَى فِيهِ الشَّهَادَةُ"
+      },
+      "english": {
+        "hadith": "“What do you say among yourselves about the martyr?” They said: “The one who is killed in the cause of Allah.” He said: “In that case the martyrs among my nation would be few. Whoever is killed in the cause of Allah is a martyr; whoever dies in the cause of Allah is a martyr; whoever dies of a stomach disease is a martyr; and whoever dies of the plague is a martyr.”\nAnother chain narrates with the addition of \"and the drowned is a martyr.\"",
+        "heading": "Chapter: When martyrdom is hoped for",
+        "narrator": "It was narrated from Abu Hurairah that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "24",
+        "arabic": "كتاب الجهاد",
+        "english": "The Chapters on Jihad"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2804",
+      "inBookRef": "Book 24, Hadith 52",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27159,
+      "hadithNumber": "2805",
+      "chapterId": "24",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، وَسُوَيْدُ بْنُ سَعِيدٍ، قَالاَ حَدَّثَنَا مَالِكُ بْنُ أَنَسٍ، حَدَّثَنِي الزُّهْرِيُّ، عَنْ أَنَسِ بْنِ مَالِكٍ، أَنَّ النَّبِيَّ صلى الله عليه وسلم دَخَلَ مَكَّةَ يَوْمَ الْفَتْحِ وَعَلَى رَأْسِهِ الْمِغْفَرُ ‏.‏",
+        "heading": "باب السِّلاَحِ"
+      },
+      "english": {
+        "hadith": "It was narrated from Anas bin Malik that the Prophet (ﷺ) entered Makkah on the day of the Conquest, with a helmet on his head.",
+        "heading": "Chapter: Weapons",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "24",
+        "arabic": "كتاب الجهاد",
+        "english": "The Chapters on Jihad"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2805",
+      "inBookRef": "Book 24, Hadith 53",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27160,
+      "hadithNumber": "2806",
+      "chapterId": "24",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ يَزِيدَ بْنِ خُصَيْفَةَ، عَنِ السَّائِبِ بْنِ يَزِيدَ، إِنْ شَاءَ اللَّهُ تَعَالَى ‏.‏ أَنَّ النَّبِيَّ صلى الله عليه وسلم يَوْمَ أُحُدٍ أَخَذَ دِرْعَيْنِ كَأَنَّهُ ظَاهَرَ بَيْنَهُمَا ‏.‏",
+        "heading": "باب السِّلاَحِ"
+      },
+      "english": {
+        "hadith": "It was narrated from Sa’ib bin Yazid, if Allah wills, that the Prophet (ﷺ) wore two coats of mail on the Day of Uhud, one over the other.",
+        "heading": "Chapter: Weapons",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "24",
+        "arabic": "كتاب الجهاد",
+        "english": "The Chapters on Jihad"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2806",
+      "inBookRef": "Book 24, Hadith 54",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27161,
+      "hadithNumber": "2807",
+      "chapterId": "24",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ إِبْرَاهِيمَ الدِّمَشْقِيُّ، حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ، حَدَّثَنَا الأَوْزَاعِيُّ، حَدَّثَنِي سُلَيْمَانُ بْنُ حَبِيبٍ، قَالَ دَخَلْنَا عَلَى أَبِي أُمَامَةَ فَرَأَى فِي سُيُوفِنَا شَيْئًا مِنْ حِلْيَةِ فِضَّةٍ فَغَضِبَ وَقَالَ لَقَدْ فَتَحَ الْفُتُوحَ قَوْمٌ مَا كَانَ حِلْيَةُ سُيُوفِهِمْ مِنَ الذَّهَبِ وَالْفِضَّةِ وَلَكِنِ الآنُكُ وَالْحَدِيدُ وَالْعَلاَبِيُّ ‏.‏ قَالَ أَبُو الْحَسَنِ الْقَطَّانُ الْعَلاَبِيُّ الْعَصَبُ ‏.‏",
+        "heading": "باب السِّلاَحِ"
+      },
+      "english": {
+        "hadith": "“We entered upon Abu Umamah and he saw some silver ornaments on our swords. He got angry and said: ‘People conquered lands and their swords were not adorned with gold and silver, but with lead and iron and ‘Alabi.’”",
+        "heading": "Chapter: Weapons",
+        "narrator": "Sulaiman bin Habib said:"
+      },
+      "chapter": {
+        "number": "24",
+        "arabic": "كتاب الجهاد",
+        "english": "The Chapters on Jihad"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2807",
+      "inBookRef": "Book 24, Hadith 55",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27162,
+      "hadithNumber": "2808",
+      "chapterId": "24",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا ابْنُ الصَّلْتِ، عَنِ ابْنِ أَبِي الزِّنَادِ، عَنْ أَبِيهِ، عَنْ عُبَيْدِ اللَّهِ بْنِ عَبْدِ اللَّهِ، عَنِ ابْنِ عَبَّاسٍ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم تَنَفَّلَ سَيْفَهُ ذَا الْفِقَارِ يَوْمَ بَدْرٍ ‏.‏",
+        "heading": "باب السِّلاَحِ"
+      },
+      "english": {
+        "hadith": "It was narrated from Ibn ‘Abbas that the Messenger of Allah (ﷺ) acquired his sword Dhulfiqar, from the spoils of war on the Day of badr.",
+        "heading": "Chapter: Weapons",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "24",
+        "arabic": "كتاب الجهاد",
+        "english": "The Chapters on Jihad"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2808",
+      "inBookRef": "Book 24, Hadith 56",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27163,
+      "hadithNumber": "2809",
+      "chapterId": "24",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ إِسْمَاعِيلَ بْنِ سَمُرَةَ، أَنْبَأَنَا وَكِيعٌ، عَنْ سُفْيَانَ، عَنْ أَبِي إِسْحَاقَ، عَنْ أَبِي الْخَلِيلِ، عَنْ عَلِيِّ بْنِ أَبِي طَالِبٍ، قَالَ كَانَ الْمُغِيرَةُ بْنُ شُعْبَةَ إِذَا غَزَا مَعَ النَّبِيِّ صلى الله عليه وسلم حَمَلَ مَعَهُ رُمْحًا فَإِذَا رَجَعَ طَرَحَ رُمْحَهُ حَتَّى يُحْمَلَ لَهُ ‏.‏ فَقَالَ لَهُ عَلِيٌّ لأَذْكُرَنَّ ذَلِكَ لِرَسُولِ اللَّهِ صلى الله عليه وسلم ‏.‏ فَقَالَ ‏\"‏ لاَ تَفْعَلْ فَإِنَّكَ إِنْ فَعَلْتَ لَمْ تُرْفَعْ ضَالَّةٌ ‏\"‏ ‏.‏",
+        "heading": "باب السِّلاَحِ"
+      },
+      "english": {
+        "hadith": "“When Mughirah bin Shu’bah fought alongside the Prophet (ﷺ) he would carry a spear, and when he would come back he would throw his spear down so that someone would pick it up and give it back to him.” ‘Ali said to him: “I will tell the Messenger of Allah (ﷺ) about that.” He (the Prophet (ﷺ)) said: “Do not do that, for it you do that it will not be picked up as a lost item to be returned.”",
+        "heading": "Chapter: Weapons",
+        "narrator": "It was narrated that ‘Ali bin Abi Talib said:"
+      },
+      "chapter": {
+        "number": "24",
+        "arabic": "كتاب الجهاد",
+        "english": "The Chapters on Jihad"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2809",
+      "inBookRef": "Book 24, Hadith 57",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48304,
+      "hadithNumber": "2810",
+      "chapterId": "24",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ إِسْمَاعِيلَ بْنِ سَمُرَةَ، أَنْبَأَنَا عُبَيْدُ اللَّهِ بْنُ مُوسَى، عَنْ أَشْعَثَ بْنِ سَعِيدٍ، عَنْ عَبْدِ اللَّهِ بْنِ بُسْرٍ، عَنْ أَبِي رَاشِدٍ، عَنْ عَلِيٍّ، قَالَ كَانَتْ بِيَدِ رَسُولِ اللَّهِ صلى الله عليه وسلم قَوْسٌ عَرَبِيَّةٌ فَرَأَى رَجُلاً بِيَدِهِ قَوْسٌ فَارِسِيَّةٌ فَقَالَ ‏ \"‏ مَا هَذِهِ أَلْقِهَا وَعَلَيْكُمْ بِهَذِهِ وَأَشْبَاهِهَا وَرِمَاحِ الْقَنَا فَإِنَّهُمَا يَزِيدُ اللَّهُ بِهِمَا فِي الدِّينِ وَيُمَكِّنُ لَكُمْ فِي الْبِلاَدِ ‏\"‏ ‏.‏",
+        "heading": "باب السِّلاَحِ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) had an Arabian bow in his hand, and he saw a man who had a Persian bow in his hand. He said: ‘What is this? Throw it away. You should use this and others like it, and Qana* spears. Perhaps Allah will support His religion thereby and enable you to conquer lands.’”",
+        "heading": "Chapter: Weapons",
+        "narrator": "It was narrated that ‘Ali said:"
+      },
+      "chapter": {
+        "number": "24",
+        "arabic": "كتاب الجهاد",
+        "english": "The Chapters on Jihad"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2810",
+      "inBookRef": "Book 24, Hadith 58",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27165,
+      "hadithNumber": "2811",
+      "chapterId": "24",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا يَزِيدُ بْنُ هَارُونَ، أَنْبَأَنَا هِشَامٌ الدَّسْتَوَائِيُّ، عَنْ يَحْيَى بْنِ أَبِي كَثِيرٍ، عَنْ أَبِي سَلاَّمٍ، عَنْ عَبْدِ اللَّهِ بْنِ الأَزْرَقِ، عَنْ عُقْبَةَ بْنِ عَامِرٍ الْجُهَنِيِّ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏ \"‏ إِنَّ اللَّهَ لَيُدْخِلُ بِالسَّهْمِ الْوَاحِدِ الثَّلاَثَةَ الْجَنَّةَ صَانِعَهُ يَحْتَسِبُ فِي صَنْعَتِهِ الْخَيْرَ وَالرَّامِيَ بِهِ وَالْمُمِدَّ بِهِ ‏\"‏ ‏.‏ وَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ ارْمُوا وَارْكَبُوا وَأَنْ تَرْمُوا أَحَبُّ إِلَىَّ مِنْ أَنْ تَرْكَبُوا وَكُلُّ مَا يَلْهُو بِهِ الْمَرْءُ الْمُسْلِمُ بَاطِلٌ إِلاَّ رَمْيَهُ بِقَوْسِهِ وَتَأْدِيبَهُ فَرَسَهُ وَمُلاَعَبَتَهُ امْرَأَتَهُ فَإِنَّهُنَّ مِنَ الْحَقِّ ‏\"‏ ‏.‏",
+        "heading": "باب الرَّمْىِ فِي سَبِيلِ اللَّهِ"
+      },
+      "english": {
+        "hadith": "“Allah will admit three people to Paradise by virtue of one arrow: The one who makes it, seeking reward by making it well; the one who shoots it; and the one who hands it to him.” And the Messenger of Allah (ﷺ) said: “Shoot and ride, and if you shoot that is dearer to me than if you ride. All things that a Muslim man does for entertainment are in vain except for shooting arrows, training his horse and playing with his wife, for these are things that bring reward.”",
+        "heading": "Chapter: Shooting arrows in the cause of Allah",
+        "narrator": "It was narrated from ‘Uqbah bin ‘Amir Al-Juhani that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "24",
+        "arabic": "كتاب الجهاد",
+        "english": "The Chapters on Jihad"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2811",
+      "inBookRef": "Book 24, Hadith 59",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48305,
+      "hadithNumber": "2812",
+      "chapterId": "24",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا يُونُسُ بْنُ عَبْدِ الأَعْلَى، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ وَهْبٍ، أَخْبَرَنِي عَمْرُو بْنُ الْحَارِثِ، عَنْ سُلَيْمَانَ بْنِ عَبْدِ الرَّحْمَنِ، عَنِ الْقَاسِمِ بْنِ عَبْدِ الرَّحْمَنِ، عَنْ عَمْرِو بْنِ عَبَسَةَ، قَالَ سَمِعْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ ‏ \"‏ مَنْ رَمَى الْعَدُوَّ بِسَهْمٍ فَبَلَغَ سَهْمُهُ الْعَدُوَّ أَصَابَ أَوْ أَخْطَأَ فَيَعْدِلُ رَقَبَةً ‏\"‏ ‏.‏",
+        "heading": "باب الرَّمْىِ فِي سَبِيلِ اللَّهِ"
+      },
+      "english": {
+        "hadith": "“I heard the Messenger of Allah (ﷺ) say: ‘Whoever shoots an arrow at the enemy and his arrow reaches the enemy, whether it hits him or not, that is equivalent to him freeing a slave.’”",
+        "heading": "Chapter: Shooting arrows in the cause of Allah",
+        "narrator": "It was narrated that ‘Amr bin ‘Abasah said:"
+      },
+      "chapter": {
+        "number": "24",
+        "arabic": "كتاب الجهاد",
+        "english": "The Chapters on Jihad"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2812",
+      "inBookRef": "Book 24, Hadith 60",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27167,
+      "hadithNumber": "2813",
+      "chapterId": "24",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا يُونُسُ بْنُ عَبْدِ الأَعْلَى، أَنْبَأَنَا عَبْدُ اللَّهِ بْنُ وَهْبٍ، أَخْبَرَنِي عَمْرُو بْنُ الْحَارِثِ، عَنْ أَبِي عَلِيٍّ الْهَمْدَانِيِّ، أَنَّهُ سَمِعَ عُقْبَةَ بْنَ عَامِرٍ الْجُهَنِيَّ، يَقُولُ سَمِعْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقْرَأُ عَلَى الْمِنْبَرِ ‏\"‏ ‏‏{وَأَعِدُّوا لَهُمْ مَا اسْتَطَعْتُمْ مِنْ قُوَّةٍ}‏ أَلاَ وَإِنَّ الْقُوَّةَ الرَّمْىُ ‏\"‏ ثَلاَثَ مَرَّاتٍ ‏.‏",
+        "heading": "باب الرَّمْىِ فِي سَبِيلِ اللَّهِ"
+      },
+      "english": {
+        "hadith": "“I heard the Messenger of Allah (ﷺ) reciting on the pulpit: ‘And make ready against them all you can of power.’[8:60] (And saying that) three times – ‘Power means shooting.”",
+        "heading": "Chapter: Shooting arrows in the cause of Allah",
+        "narrator": "It was narrated that ‘Uqbah bin ‘Amir Al-Juhani said:"
+      },
+      "chapter": {
+        "number": "24",
+        "arabic": "كتاب الجهاد",
+        "english": "The Chapters on Jihad"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2813",
+      "inBookRef": "Book 24, Hadith 61",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48306,
+      "hadithNumber": "2814",
+      "chapterId": "24",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا حَرْمَلَةُ بْنُ يَحْيَى الْمِصْرِيُّ، أَنْبَأَنَا عَبْدُ اللَّهِ بْنُ وَهْبٍ، أَخْبَرَنِي ابْنُ لَهِيعَةَ، عَنْ عُثْمَانَ بْنِ نُعَيْمٍ الرُّعَيْنِيِّ، عَنِ الْمُغِيرَةِ بْنِ نَهِيكٍ، أَنَّهُ سَمِعَ عُقْبَةَ بْنَ عَامِرٍ الْجُهَنِيَّ، يَقُولُ سَمِعْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ ‏ \"‏ مَنْ تَعَلَّمَ الرَّمْىَ ثُمَّ تَرَكَهُ فَقَدْ عَصَانِي ‏\"‏ ‏.‏",
+        "heading": "باب الرَّمْىِ فِي سَبِيلِ اللَّهِ"
+      },
+      "english": {
+        "hadith": "“I heard the Messenger of Allah (ﷺ) say: ‘Whoever learns how to shoot (arrows) then abandons it, has disobeyed me.’”",
+        "heading": "Chapter: Shooting arrows in the cause of Allah",
+        "narrator": "It was narrated that ‘Uqbah bin ‘Amir Al-Juhani said:"
+      },
+      "chapter": {
+        "number": "24",
+        "arabic": "كتاب الجهاد",
+        "english": "The Chapters on Jihad"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2814",
+      "inBookRef": "Book 24, Hadith 62",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27169,
+      "hadithNumber": "2815",
+      "chapterId": "24",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا عَبْدُ الرَّزَّاقِ، أَنْبَأَنَا سُفْيَانُ، عَنِ الأَعْمَشِ، عَنْ زِيَادِ بْنِ الْحُصَيْنِ، عَنْ أَبِي الْعَالِيَةِ، عَنِ ابْنِ عَبَّاسٍ، قَالَ مَرَّ النَّبِيُّ صلى الله عليه وسلم بِنَفَرٍ يَرْمُونَ فَقَالَ ‏ \"‏ رَمْيًا بَنِي إِسْمَاعِيلَ فَإِنَّ أَبَاكُمْ كَانَ رَامِيًا ‏\"‏ ‏.‏",
+        "heading": "باب الرَّمْىِ فِي سَبِيلِ اللَّهِ"
+      },
+      "english": {
+        "hadith": "“The Prophet (ﷺ) passed by some people who were shooting (arrows) and said: ‘Shoot, Banu Isma’il, for your father was an archer.’”",
+        "heading": "Chapter: Shooting arrows in the cause of Allah",
+        "narrator": "It was narrated that Ibn ‘Abbas said:"
+      },
+      "chapter": {
+        "number": "24",
+        "arabic": "كتاب الجهاد",
+        "english": "The Chapters on Jihad"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2815",
+      "inBookRef": "Book 24, Hadith 63",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27170,
+      "hadithNumber": "2816",
+      "chapterId": "24",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَبُو بَكْرِ بْنُ عَيَّاشٍ، عَنْ عَاصِمٍ، عَنِ الْحَارِثِ بْنِ حَسَّانَ، قَالَ قَدِمْتُ الْمَدِينَةَ فَرَأَيْتُ النَّبِيَّ صلى الله عليه وسلم قَائِمًا عَلَى الْمِنْبَرِ وَبِلاَلٌ قَائِمٌ بَيْنَ يَدَيْهِ مُتَقَلِّدٌ سَيْفًا وَإِذَا رَايَةٌ سَوْدَاءُ فَقُلْتُ مَنْ هَذَا قَالُوا هَذَا عَمْرُو بْنُ الْعَاصِ قَدِمَ مِنْ غَزَاةٍ ‏.‏",
+        "heading": "باب الرَّايَاتِ وَالأَلْوِيَةِ"
+      },
+      "english": {
+        "hadith": "“I came to Al-Madinah and saw the Prophet (ﷺ) standing on the pulpit, and Bilal standing in front of him, with his sword by his side, and (I saw) a black flag. I said: ‘Who is this?’ He said: ‘This is ‘Amr bin ‘As, who has just come back from a campaign.’”",
+        "heading": "Chapter: Flags and standards",
+        "narrator": "It was narrated that Harith bin Hassan said:"
+      },
+      "chapter": {
+        "number": "24",
+        "arabic": "كتاب الجهاد",
+        "english": "The Chapters on Jihad"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2816",
+      "inBookRef": "Book 24, Hadith 64",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27171,
+      "hadithNumber": "2817",
+      "chapterId": "24",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا الْحَسَنُ بْنُ عَلِيٍّ الْخَلاَّلُ، وَعَبْدَةُ بْنُ عَبْدِ اللَّهِ، قَالَ حَدَّثَنَا يَحْيَى بْنُ آدَمَ، حَدَّثَنَا شَرِيكٌ، عَنْ عَمَّارٍ الدُّهْنِيِّ، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ ، أَنَّ النَّبِيَّ صلى الله عليه وسلم دَخَلَ مَكَّةَ يَوْمَ الْفَتْحِ وَلِوَاؤُهُ أَبْيَضُ ‏.‏",
+        "heading": "باب الرَّايَاتِ وَالأَلْوِيَةِ"
+      },
+      "english": {
+        "hadith": "It was narrated from Jabir bin ‘Abdullah that the Prophet (ﷺ) entered Makkah on the Day of the Conquest, and his standard was white.",
+        "heading": "Chapter: Flags and standards",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "24",
+        "arabic": "كتاب الجهاد",
+        "english": "The Chapters on Jihad"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2817",
+      "inBookRef": "Book 24, Hadith 65",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27172,
+      "hadithNumber": "2818",
+      "chapterId": "24",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ إِسْحَاقَ الْوَاسِطِيُّ النَّاقِدُ، حَدَّثَنَا يَحْيَى بْنُ إِسْحَاقَ، عَنْ يَزِيدَ بْنِ حَيَّانَ، سَمِعْتُ أَبَا مِجْلَزٍ، يُحَدِّثُ عَنِ ابْنِ عَبَّاسٍ، أَنَّ رَايَةَ، رَسُولِ اللَّهِ صلى الله عليه وسلم كَانَتْ سَوْدَاءَ وَلِوَاؤُهُ أَبْيَضُ ‏.‏",
+        "heading": "باب الرَّايَاتِ وَالأَلْوِيَةِ"
+      },
+      "english": {
+        "hadith": "It was narrated from Ibn ‘Abbas that the flag of the Messenger of Allah (ﷺ) was black, and his standard was white.",
+        "heading": "Chapter: Flags and standards",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "24",
+        "arabic": "كتاب الجهاد",
+        "english": "The Chapters on Jihad"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2818",
+      "inBookRef": "Book 24, Hadith 66",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27173,
+      "hadithNumber": "2819",
+      "chapterId": "24",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَبْدُ الرَّحِيمِ بْنُ سُلَيْمَانَ، عَنْ حَجَّاجٍ، عَنْ أَبِي عُمَرَ، - مَوْلَى أَسْمَاءَ - عَنْ أَسْمَاءَ بِنْتِ أَبِي بَكْرٍ، أَنَّهَا أَخْرَجَتْ جُبَّةً مُزَرَّرَةً بِالدِّيبَاجِ فَقَالَتْ كَانَ النَّبِيُّ صلى الله عليه وسلم يَلْبَسُ هَذِهِ إِذَا لَقِيَ الْعَدُوَّ ‏.‏",
+        "heading": "باب لُبْسِ الْحَرِيرِ وَالدِّيبَاجِ فِي الْحَرْبِ"
+      },
+      "english": {
+        "hadith": "“The Prophet (ﷺ) used to wear this when he met the enemy.”",
+        "heading": "Chapter: Wearing silk and brocade in war",
+        "narrator": "It was narrated from Abu ‘Umar, the freed slave of Asma’, from Asma’ bint Abi Bakr, that she brought out a cloak edged with brocade and said:"
+      },
+      "chapter": {
+        "number": "24",
+        "arabic": "كتاب الجهاد",
+        "english": "The Chapters on Jihad"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2819",
+      "inBookRef": "Book 24, Hadith 67",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27174,
+      "hadithNumber": "2820",
+      "chapterId": "24",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا حَفْصُ بْنُ غِيَاثٍ، عَنْ عَاصِمٍ الأَحْوَلِ، عَنْ أَبِي عُثْمَانَ، عَنْ عُمَرَ، أَنَّهُ كَانَ يَنْهَى عَنِ الْحَرِيرِ، وَالدِّيبَاجِ، إِلاَّ مَا كَانَ هَكَذَا ثُمَّ أَشَارَ بِإِصْبَعِهِ ثُمَّ الثَّانِيَةِ ثُمَّ الثَّالِثَةِ ثُمَّ الرَّابِعَةِ وَقَالَ كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم يَنْهَانَا عَنْهُ ‏.‏",
+        "heading": "باب لُبْسِ الْحَرِيرِ وَالدِّيبَاجِ فِي الْحَرْبِ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) used to forbid that to us.”",
+        "heading": "Chapter: Wearing silk and brocade in war",
+        "narrator": "It was narrated from ‘Umar that he used to forbid silk and brocade except that which was like that, then he gestured with his finger, then his second finger, then his third, then his fourth,* and said:"
+      },
+      "chapter": {
+        "number": "24",
+        "arabic": "كتاب الجهاد",
+        "english": "The Chapters on Jihad"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2820",
+      "inBookRef": "Book 24, Hadith 68",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27175,
+      "hadithNumber": "2821",
+      "chapterId": "24",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَبُو أُسَامَةَ، عَنْ مُسَاوِرٍ، حَدَّثَنِي جَعْفَرُ بْنُ عَمْرِو بْنِ حُرَيْثٍ، عَنْ أَبِيهِ، قَالَ كَأَنِّي أَنْظُرُ إِلَى رَسُولِ اللَّهِ صلى الله عليه وسلم وَعَلَيْهِ عِمَامَةٌ سَوْدَاءُ قَدْ أَرْخَى طَرَفَيْهَا بَيْنَ كَتِفَيْهِ ‏.‏",
+        "heading": "باب لُبْسِ الْعَمَائِمِ فِي الْحَرْبِ"
+      },
+      "english": {
+        "hadith": "“It is as if I can see the Messenger of Allah (ﷺ), wearing a black turban, with its two ends hanging between his shoulders.”",
+        "heading": "Chapter: Wearing turbans during war",
+        "narrator": "Ja’far bin ‘Amr bin Huraith narrated that his father said:"
+      },
+      "chapter": {
+        "number": "24",
+        "arabic": "كتاب الجهاد",
+        "english": "The Chapters on Jihad"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2821",
+      "inBookRef": "Book 24, Hadith 69",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27176,
+      "hadithNumber": "2822",
+      "chapterId": "24",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا حَمَّادُ بْنُ سَلَمَةَ، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرٍ، أَنَّ النَّبِيَّ صلى الله عليه وسلم دَخَلَ مَكَّةَ وَعَلَيْهِ عِمَامَةٌ سَوْدَاءُ ‏.‏",
+        "heading": "باب لُبْسِ الْعَمَائِمِ فِي الْحَرْبِ"
+      },
+      "english": {
+        "hadith": "It was narrated from Jabir that the Prophet (ﷺ) entered Makkah wearing a black turban.",
+        "heading": "Chapter: Wearing turbans during war",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "24",
+        "arabic": "كتاب الجهاد",
+        "english": "The Chapters on Jihad"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2822",
+      "inBookRef": "Book 24, Hadith 70",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48307,
+      "hadithNumber": "2823",
+      "chapterId": "24",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عُبَيْدُ اللَّهِ بْنُ عَبْدِ الْكَرِيمِ، حَدَّثَنَا سُنَيْدُ بْنُ دَاوُدَ، عَنْ خَالِدِ بْنِ حَيَّانَ الرَّقِّيِّ، أَنْبَأَنَا عَلِيُّ بْنُ عُرْوَةَ الْبَارِقِيُّ، حَدَّثَنَا يُونُسُ بْنُ يَزِيدَ، عَنْ أَبِي الزِّنَادِ، عَنْ خَارِجَةَ بْنِ زَيْدٍ، قَالَ رَأَيْتُ رَجُلاً سَأَلَ أَبِي عَنِ الرَّجُلِ، يَغْزُو فَيَشْتَرِي وَيَبِيعُ وَيَتَّجِرُ فِي غَزْوِهِ فَقَالَ لَهُ أَبِي كُنَّا مَعَ رَسُولِ اللَّهِ صلى الله عليه وسلم بِتَبُوكَ نَشْتَرِي وَنَبِيعُ وَهُوَ يَرَانَا وَلاَ يَنْهَانَا ‏.‏",
+        "heading": "باب الشِّرَاءِ وَالْبَيْعِ فِي الْغَزْوِ"
+      },
+      "english": {
+        "hadith": "“I saw a man asking my father about a man who goes out to fight and buys and sells and trades during his campaign. My father said to him: ‘We were with the Messenger of Allah (ﷺ) in Tabuk, and we bought and sold, and he saw us and did not forbid us (to do that).’”",
+        "heading": "Chapter: Buying and selling during military expeditions",
+        "narrator": "It was narrated that Kharijah bin Zaid said:"
+      },
+      "chapter": {
+        "number": "24",
+        "arabic": "كتاب الجهاد",
+        "english": "The Chapters on Jihad"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2823",
+      "inBookRef": "Book 24, Hadith 71",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48308,
+      "hadithNumber": "2824",
+      "chapterId": "24",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا جَعْفَرُ بْنُ مُسَافِرٍ، حَدَّثَنَا أَبُو الأَسْوَدِ، حَدَّثَنَا ابْنُ لَهِيعَةَ، عَنْ زَبَّانَ بْنِ فَائِدٍ، عَنْ سَهْلِ بْنِ مُعَاذِ بْنِ أَنَسٍ، عَنْ أَبِيهِ، عَنْ رَسُولِ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ لأَنْ أُشَيِّعَ مُجَاهِدًا فِي سَبِيلِ اللَّهِ فَأَكُفَّهُ عَلَى رَحْلِهِ غَدْوَةً أَوْ رَوْحَةً أَحَبُّ إِلَىَّ مِنَ الدُّنْيَا وَمَا فِيهَا ‏\"‏ ‏.‏",
+        "heading": "باب تَشْيِيعِ الْغُزَاةِ وَوَدَاعِهِمْ"
+      },
+      "english": {
+        "hadith": "“For me to hive a good send-off to a warrior who is going to fight in the cause of Allah, and to guard his goods when he goes out in the morning or evening, is dearer to me than this world and everything in it.”",
+        "heading": "Chapter: Bidding farewell to the warriors and giving them a good send-off",
+        "narrator": "It was narrated from Sahl bin Mu’adh bin Anas, from his father, that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "24",
+        "arabic": "كتاب الجهاد",
+        "english": "The Chapters on Jihad"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2824",
+      "inBookRef": "Book 24, Hadith 72",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27179,
+      "hadithNumber": "2825",
+      "chapterId": "24",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ، حَدَّثَنَا ابْنُ لَهِيعَةَ، عَنِ الْحَسَنِ بْنِ ثَوْبَانَ، عَنْ مُوسَى بْنِ وَرْدَانَ، عَنْ أَبِي هُرَيْرَةَ، قَالَ وَدَّعَنِي رَسُولُ اللَّهِ صلى الله عليه وسلم فَقَالَ ‏ \"‏ أَسْتَوْدِعُكَ اللَّهَ الَّذِي لاَ تَضِيعُ وَدَائِعُهُ ‏\"‏ ‏.‏",
+        "heading": "باب تَشْيِيعِ الْغُزَاةِ وَوَدَاعِهِمْ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) gave me a send-off and said: ‘I command you to Allah’s keeping, Whose trust is never lost.’”",
+        "heading": "Chapter: Bidding farewell to the warriors and giving them a good send-off",
+        "narrator": "It was narrated that Abu Hurairah said:"
+      },
+      "chapter": {
+        "number": "24",
+        "arabic": "كتاب الجهاد",
+        "english": "The Chapters on Jihad"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2825",
+      "inBookRef": "Book 24, Hadith 73",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48309,
+      "hadithNumber": "2826",
+      "chapterId": "24",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبَّادُ بْنُ الْوَلِيدِ، حَدَّثَنَا حَبَّانُ بْنُ هِلاَلٍ، حَدَّثَنَا أَبُو مِحْصَنٍ، عَنِ ابْنِ أَبِي لَيْلَى، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، قَالَ كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم إِذَا أَشْخَصَ السَّرَايَا يَقُولُ لِلشَّاخِصِ ‏ \"‏ أَسْتَوْدِعُ اللَّهَ دِينَكَ وَأَمَانَتَكَ وَخَوَاتِيمَ عَمَلِكَ ‏\"‏ ‏.‏",
+        "heading": "باب تَشْيِيعِ الْغُزَاةِ وَوَدَاعِهِمْ"
+      },
+      "english": {
+        "hadith": "“When the Messenger of Allah (ﷺ) would dispatch troops, he would say to the leader: ‘I commend to Allah’s keeping your religious commitment, your dignity and the end of your deeds.’”",
+        "heading": "Chapter: Bidding farewell to the warriors and giving them a good send-off",
+        "narrator": "It was narrated that Ibn ‘Umar said:"
+      },
+      "chapter": {
+        "number": "24",
+        "arabic": "كتاب الجهاد",
+        "english": "The Chapters on Jihad"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2826",
+      "inBookRef": "Book 24, Hadith 74",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48310,
+      "hadithNumber": "2827",
+      "chapterId": "24",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا عَبْدُ الْمَلِكِ بْنُ مُحَمَّدٍ الصَّنْعَانِيُّ، حَدَّثَنَا أَبُو سَلَمَةَ الْعَامِلِيُّ، عَنِ ابْنِ شِهَابٍ، عَنْ أَنَسِ بْنِ مَالِكٍ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ لأَكْثَمَ بْنِ الْجَوْنِ الْخُزَاعِيِّ ‏\"‏ يَا أَكْثَمُ اغْزُ مَعَ غَيْرِ قَوْمِكَ يَحْسُنْ خُلُقُكَ وَتَكْرُمْ عَلَى رُفَقَائِكَ يَا أَكْثَمُ خَيْرُ الرُّفَقَاءِ أَرْبَعَةٌ وَخَيْرُ السَّرَايَا أَرْبَعُمِائَةٍ وَخَيْرُ الْجُيُوشِ أَرْبَعَةُ آلاَفٍ وَلَنْ يُغْلَبَ اثْنَا عَشَرَ أَلْفًا مِنْ قِلَّةٍ ‏\"‏ ‏.‏",
+        "heading": "باب السَّرَايَا"
+      },
+      "english": {
+        "hadith": "“O Aktham! Fight alongside people other than your own, it will improve your attitude and make you generous to your companions. O Aktham, the best number of companions is four, the best number of troops on an expedition is four hundred, the best number of an army is four thousand, and twelve thousand will never be overpowered because of their small number.”",
+        "heading": "Chapter: Expeditions",
+        "narrator": "It was narrated from Anas bin Malik that the Messenger of Allah (ﷺ) said to Aktham bin Al-Jawn Al-Khuza’i:"
+      },
+      "chapter": {
+        "number": "24",
+        "arabic": "كتاب الجهاد",
+        "english": "The Chapters on Jihad"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2827",
+      "inBookRef": "Book 24, Hadith 75",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27182,
+      "hadithNumber": "2828",
+      "chapterId": "24",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا أَبُو عَامِرٍ، حَدَّثَنَا سُفْيَانُ، عَنْ أَبِي إِسْحَاقَ، عَنِ الْبَرَاءِ بْنِ عَازِبٍ، قَالَ كُنَّا نَتَحَدَّثُ أَنَّ أَصْحَابَ، رَسُولِ اللَّهِ صلى الله عليه وسلم كَانُوا يَوْمَ بَدْرٍ ثَلاَثَمِائَةٍ وَبِضْعَةَ عَشَرَ عَلَى عِدَّةِ أَصْحَابِ طَالُوتَ مَنْ جَازَ مَعَهُ النَّهَرَ وَمَا جَازَ مَعَهُ إِلاَّ مُؤْمِنٌ ‏.‏",
+        "heading": "باب السَّرَايَا"
+      },
+      "english": {
+        "hadith": "“We were talking about how, on the Day of Badr, the Companions of the Messenger of Allah (ﷺ) numbered three hundred ten and something, the same number as the Companions of (Talut) who crossed the river with him, and no one crossed the river with him but a believer.”",
+        "heading": "Chapter: Expeditions",
+        "narrator": "It was narrated that Bara’ bin ‘Azib said:"
+      },
+      "chapter": {
+        "number": "24",
+        "arabic": "كتاب الجهاد",
+        "english": "The Chapters on Jihad"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2828",
+      "inBookRef": "Book 24, Hadith 76",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27183,
+      "hadithNumber": "2829",
+      "chapterId": "24",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا زَيْدُ بْنُ الْحُبَابِ، عَنِ ابْنِ لَهِيعَةَ، أَخْبَرَنِي يَزِيدُ بْنُ أَبِي حَبِيبٍ، عَنْ لَهِيعَةَ بْنِ عُقْبَةَ، قَالَ سَمِعْتُ أَبَا الْوَرْدِ، صَاحِبَ النَّبِيِّ صلى الله عليه وسلم يَقُولُ إِيَّاكُمْ وَالسَّرِيَّةَ الَّتِي إِنْ لَقِيَتْ فَرَّتْ وَإِنْ غَنِمَتْ غَلَّتْ ‏.‏",
+        "heading": "باب السَّرَايَا"
+      },
+      "english": {
+        "hadith": "“I heard Abul-Ward, the Companion of the Messenger of Allah (ﷺ), say: ‘Beware of the troop which, when it meets (the enemy) it flees, and when it takes spoils of war, it steals from it.’”",
+        "heading": "Chapter: Expeditions",
+        "narrator": "It was narrated that Lahi’ah bin ‘Uqbah said:"
+      },
+      "chapter": {
+        "number": "24",
+        "arabic": "كتاب الجهاد",
+        "english": "The Chapters on Jihad"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2829",
+      "inBookRef": "Book 24, Hadith 77",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27184,
+      "hadithNumber": "2830",
+      "chapterId": "24",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَعَلِيُّ بْنُ مُحَمَّدٍ، قَالاَ حَدَّثَنَا وَكِيعٌ، عَنْ سُفْيَانَ، عَنْ سِمَاكِ بْنِ حَرْبٍ، عَنْ قَبِيصَةَ بْنِ هُلْبٍ، عَنْ أَبِيهِ، قَالَ سَأَلْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم عَنْ طَعَامِ النَّصَارَى فَقَالَ ‏ \"‏ لاَ يَخْتَلِجَنَّ فِي صَدْرِكَ طَعَامٌ ضَارَعْتَ فِيهِ نَصْرَانِيَّةً ‏\"‏ ‏.‏",
+        "heading": "باب الأَكْلِ فِي قُدُورِ الْمُشْرِكِينَ"
+      },
+      "english": {
+        "hadith": "“I asked the Messenger of Allah (ﷺ) about the food of the Christians and he said: ‘Do not have any doubt about food, (thereby) following the way of the Christians in that.’”",
+        "heading": "Chapter: Eating from the vessels of the polytheists",
+        "narrator": "It was narrated from Qabisah bin Hulb that his father said:"
+      },
+      "chapter": {
+        "number": "24",
+        "arabic": "كتاب الجهاد",
+        "english": "The Chapters on Jihad"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2830",
+      "inBookRef": "Book 24, Hadith 78",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27185,
+      "hadithNumber": "2831",
+      "chapterId": "24",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا أَبُو أُسَامَةَ، حَدَّثَنِي أَبُو فَرْوَةَ، يَزِيدُ بْنُ سِنَانٍ حَدَّثَنِي عُرْوَةُ بْنُ، رُوَيْمٍ اللَّخْمِيُّ، عَنْ أَبِي ثَعْلَبَةَ الْخُشَنِيِّ، - قَالَ وَلَقِيَهُ وَكَلَّمَهُ - قَالَ أَتَيْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم فَسَأَلْتُهُ فَقُلْتُ يَا رَسُولَ اللَّهِ قُدُورُ الْمُشْرِكِينَ نَطْبُخُ فِيهَا قَالَ ‏ \"‏ لاَ تَطْبُخُوا فِيهَا ‏\"‏ ‏.‏ قُلْتُ فَإِنِ احْتَجْنَا إِلَيْهَا فَلَمْ نَجِدْ مِنْهَا بُدًّا قَالَ ‏\"‏ فَارْحَضُوهَا رَحْضًا حَسَنًا ثُمَّ اطْبُخُوا وَكُلُوا ‏\"‏ ‏.‏",
+        "heading": "باب الأَكْلِ فِي قُدُورِ الْمُشْرِكِينَ"
+      },
+      "english": {
+        "hadith": "“I came to the Messenger of Allah (ﷺ) and asked him: ‘O Messenger of Allah! Can we cook in the vessels of the idolaters?’ He said: ‘Do not cook in them.’ I said: ‘What if we need them and cannot find anything else?’ He said: ‘Wash them well, then cook and eat.’”",
+        "heading": "Chapter: Eating from the vessels of the polytheists",
+        "narrator": "‘Urwah bin Ruwaim Al-Lakhmi narrated that Abu Tha’labah Al-Khushani – whom he said he met and spoke with – said:"
+      },
+      "chapter": {
+        "number": "24",
+        "arabic": "كتاب الجهاد",
+        "english": "The Chapters on Jihad"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2831",
+      "inBookRef": "Book 24, Hadith 79",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27186,
+      "hadithNumber": "2832",
+      "chapterId": "24",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَعَلِيُّ بْنُ مُحَمَّدٍ، قَالاَ حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا مَالِكُ بْنُ أَنَسٍ، عَنْ عَبْدِ اللَّهِ بْنِ يَزِيدَ، عَنْ نِيَارٍ، عَنْ عُرْوَةَ بْنِ الزُّبَيْرِ، عَنْ عَائِشَةَ، قَالَتْ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ إِنَّا لاَ نَسْتَعِينُ بِمُشْرِكٍ ‏\" ‏ ‏.‏ قَالَ عَلِيٌّ فِي حَدِيثِهِ عَبْدُ اللَّهِ بْنُ يَزِيدَ أَوْ زَيْدٍ ‏.‏",
+        "heading": "باب الاِسْتِعَانَةِ بِالْمُشْرِكِينَ"
+      },
+      "english": {
+        "hadith": "‘We do not seek the help of the polytheist.”",
+        "heading": "Chapter: Seeking the help of the polytheists",
+        "narrator": "It was narrated from ‘Aishah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "24",
+        "arabic": "كتاب الجهاد",
+        "english": "The Chapters on Jihad"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2832",
+      "inBookRef": "Book 24, Hadith 80",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27187,
+      "hadithNumber": "2833",
+      "chapterId": "24",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ نُمَيْرٍ، حَدَّثَنَا يُونُسُ بْنُ بُكَيْرٍ، عَنْ مُحَمَّدِ بْنِ إِسْحَاقَ، عَنْ يَزِيدَ بْنِ رُومَانَ، عَنْ عُرْوَةَ، عَنْ عَائِشَةَ، أَنَّ النَّبِيَّ صلى الله عليه وسلم قَالَ ‏ \"‏ الْحَرْبُ خُدْعَةٌ ‏\"‏ ‏.‏",
+        "heading": "باب الْخَدِيعَةِ فِي الْحَرْبِ"
+      },
+      "english": {
+        "hadith": "“War is deceit.”",
+        "heading": "Chapter: Deceit in war",
+        "narrator": "It was narrated from ‘Aishah that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "24",
+        "arabic": "كتاب الجهاد",
+        "english": "The Chapters on Jihad"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2833",
+      "inBookRef": "Book 24, Hadith 81",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27188,
+      "hadithNumber": "2834",
+      "chapterId": "24",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ نُمَيْرٍ، حَدَّثَنَا يُونُسُ بْنُ بُكَيْرٍ، عَنْ مَطَرِ بْنِ مَيْمُونٍ، عَنْ عِكْرِمَةَ، عَنِ ابْنِ عَبَّاسٍ، أَنَّ النَّبِيَّ صلى الله عليه وسلم قَالَ ‏ \"‏ الْحَرْبُ خُدْعَةٌ ‏\"‏ ‏.‏",
+        "heading": "باب الْخَدِيعَةِ فِي الْحَرْبِ"
+      },
+      "english": {
+        "hadith": "“War is deceit.”",
+        "heading": "Chapter: Deceit in war",
+        "narrator": "It was narrated from Ibn ‘Abbas that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "24",
+        "arabic": "كتاب الجهاد",
+        "english": "The Chapters on Jihad"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2834",
+      "inBookRef": "Book 24, Hadith 82",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27189,
+      "hadithNumber": "2835",
+      "chapterId": "24",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا يَحْيَى بْنُ حَكِيمٍ، وَحَفْصُ بْنُ عَمْرٍو، قَالاَ حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ مَهْدِيٍّ، ح وَحَدَّثَنَا مُحَمَّدُ بْنُ إِسْمَاعِيلَ، أَنْبَأَنَا وَكِيعٌ، قَالاَ حَدَّثَنَا سُفْيَانُ، عَنْ أَبِي هَاشِمٍ الرُّمَّانِيِّ، - قَالَ أَبُو عَبْدِ اللَّهِ هُوَ يَحْيَى بْنُ الأَسْوَدِ - عَنْ أَبِي مِجْلَزٍ، عَنْ قَيْسِ بْنِ عُبَادٍ، قَالَ سَمِعْتُ أَبَا ذَرٍّ، يُقْسِمُ لَنَزَلَتْ هَذِهِ الآيَاتُ فِي هَؤُلاَءِ الرَّهْطِ السِّتَّةِ يَوْمَ بَدْرٍ ‏‏{‏هَذَانِ خَصْمَانِ اخْتَصَمُوا فِي رَبِّهِمْ‏}‏ إِلَى قَوْلِهِ‏:‏ ‏‏{‏ إِنَّ اللَّهَ يَفْعَلُ مَا يُرِيدُ‏}‏ فِي حَمْزَةَ بْنِ عَبْدِ الْمُطَّلِبِ وَعَلِيِّ بْنِ أَبِي طَالِبٍ وَعُبَيْدَةَ بْنِ الْحَارِثِ وَعُتْبَةَ بْنِ رَبِيعَةَ وَشَيْبَةَ بْنِ رَبِيعَةَ وَالْوَلِيدِ بْنِ عُتْبَةَ اخْتَصَمُوا فِي الْحُجَجِ يَوْمَ بَدْرٍ ‏.‏",
+        "heading": "باب الْمُبَارَزَةِ وَالسَّلَبِ"
+      },
+      "english": {
+        "hadith": "“I heard Abu Dharr swearing that these verses were revealed concerning those six people on the Day of Badr: ‘These two opponents (believers and disbelievers) dispute with each other about their Lord.”[22:19] to the words “Verily, Allah does what he wills.’[22:14] (that is) Hamzah bin ‘Abdul-Muttalib, ‘Ali bin Abi Talib, ‘Ubaidah bin Al-Harith, ‘Utbah bin Rabi’ah, Shaibah bin Rabi’ah and Al-Walid bin ‘Utbah. They argued with one another on the Day of Badr.”",
+        "heading": "Chapter: Single combat and plundering",
+        "narrator": "It was narrated that Qais bin ‘Ubaid said:"
+      },
+      "chapter": {
+        "number": "24",
+        "arabic": "كتاب الجهاد",
+        "english": "The Chapters on Jihad"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2835",
+      "inBookRef": "Book 24, Hadith 83",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27190,
+      "hadithNumber": "2836",
+      "chapterId": "24",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا أَبُو الْعُمَيْسِ، وَعِكْرِمَةُ بْنُ عَمَّارٍ، عَنْ إِيَاسِ بْنِ سَلَمَةَ بْنِ الأَكْوَعِ، عَنْ أَبِيهِ، قَالَ بَارَزْتُ رَجُلاً فَقَتَلْتُهُ فَنَفَّلَنِي رَسُولُ اللَّهِ صلى الله عليه وسلم سَلَبَهُ ‏.‏",
+        "heading": "باب الْمُبَارَزَةِ وَالسَّلَبِ"
+      },
+      "english": {
+        "hadith": "“I fought a man and killed him, and the Messenger of Allah (ﷺ) awarded me his spoils.”",
+        "heading": "Chapter: Single combat and plundering",
+        "narrator": "It was narrated from Iyas bin Salamah bin Akwa’ that his father said:"
+      },
+      "chapter": {
+        "number": "24",
+        "arabic": "كتاب الجهاد",
+        "english": "The Chapters on Jihad"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2836",
+      "inBookRef": "Book 24, Hadith 84",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27191,
+      "hadithNumber": "2837",
+      "chapterId": "24",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الصَّبَّاحِ، أَنْبَأَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ عُمَرَ بْنِ كَثِيرِ بْنِ أَفْلَحَ، عَنْ أَبِي مُحَمَّدٍ، مَوْلَى أَبِي قَتَادَةَ عَنْ أَبِي قَتَادَةَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم نَفَّلَهُ سَلَبَ قَتِيلٍ قَتَلَهُ يَوْمَ حُنَيْنٍ ‏.‏",
+        "heading": "باب الْمُبَارَزَةِ وَالسَّلَبِ"
+      },
+      "english": {
+        "hadith": "It was narrated from Abu Muhammad, the freed slave of Abu Qatadah (from Abu Qatadah) that the Messenger of Allah (ﷺ) awarded him the spoils of a man whom he killed on the Day of Hunain.",
+        "heading": "Chapter: Single combat and plundering",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "24",
+        "arabic": "كتاب الجهاد",
+        "english": "The Chapters on Jihad"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2837",
+      "inBookRef": "Book 24, Hadith 85",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27192,
+      "hadithNumber": "2838",
+      "chapterId": "24",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، حَدَّثَنَا أَبُو مَالِكٍ الأَشْجَعِيُّ، عَنْ نُعَيْمِ بْنِ أَبِي هِنْدٍ، عَنِ ابْنِ سَمُرَةَ بْنِ جُنْدُبٍ، عَنْ أَبِيهِ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ مَنْ قَتَلَ فَلَهُ السَّلَبُ ‏\"‏ ‏.‏",
+        "heading": "باب الْمُبَارَزَةِ وَالسَّلَبِ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) said: ‘Whoever kills, the spoils are his.’”",
+        "heading": "Chapter: Single combat and plundering",
+        "narrator": "It was narrated from the son of Samurah bin Jundub that his father said:"
+      },
+      "chapter": {
+        "number": "24",
+        "arabic": "كتاب الجهاد",
+        "english": "The Chapters on Jihad"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2838",
+      "inBookRef": "Book 24, Hadith 86",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27193,
+      "hadithNumber": "2839",
+      "chapterId": "24",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنِ الزُّهْرِيِّ، عَنْ عُبَيْدِ اللَّهِ بْنِ عَبْدِ اللَّهِ، عَنِ ابْنِ عَبَّاسٍ، قَالَ حَدَّثَنَا الصَّعْبُ بْنُ جَثَّامَةَ، قَالَ سُئِلَ النَّبِيُّ صلى الله عليه وسلم عَنْ أَهْلِ الدَّارِ مِنَ الْمُشْرِكِينَ يُبَيَّتُونَ فَيُصَابُ النِّسَاءُ وَالصِّبْيَانُ قَالَ ‏\"‏ هُمْ مِنْهُمْ ‏\"‏ ‏.‏",
+        "heading": "باب الْغَارَةِ وَالْبَيَاتِ وَقَتْلِ النِّسَاءِ وَالصِّبْيَانِ"
+      },
+      "english": {
+        "hadith": "“Sa’b bin Jaththamah said: ‘The Prophet (ﷺ) was asked about the polytheists who are attacked at night, and their women and children are killed.’ He said: ‘They are from among them.’”",
+        "heading": "Chapter: Making a sudden raid at night and the killing of women and children",
+        "narrator": "It was narrated that Ibn ‘Abbas said:"
+      },
+      "chapter": {
+        "number": "24",
+        "arabic": "كتاب الجهاد",
+        "english": "The Chapters on Jihad"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2839",
+      "inBookRef": "Book 24, Hadith 87",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27194,
+      "hadithNumber": "2840",
+      "chapterId": "24",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ إِسْمَاعِيلَ، أَنْبَأَنَا وَكِيعٌ، عَنْ عِكْرِمَةَ بْنِ عَمَّارٍ، عَنْ إِيَاسِ بْنِ سَلَمَةَ بْنِ الأَكْوَعِ، عَنْ أَبِيهِ، قَالَ غَزَوْنَا مَعَ أَبِي بَكْرٍ هَوَازِنَ عَلَى عَهْدِ النَّبِيِّ صلى الله عليه وسلم فَأَتَيْنَا مَاءً لِبَنِي فَزَارَةَ فَعَرَّسْنَا حَتَّى إِذَا كَانَ عِنْدَ الصُّبْحُ شَنَنَّاهَا عَلَيْهِمْ غَارَةً فَأَتَيْنَا أَهْلَ مَاءٍ فَبَيَّتْنَاهُمْ فَقَتَلْنَاهُمْ تِسْعَةً أَوْ سَبْعَةَ أَبْيَاتٍ ‏.‏",
+        "heading": "باب الْغَارَةِ وَالْبَيَاتِ وَقَتْلِ النِّسَاءِ وَالصِّبْيَانِ"
+      },
+      "english": {
+        "hadith": "“We attacked Hawazin, with Abu Bakr, during the time of the Prophet (ﷺ), and we arrived at an oasis belonging to Bani Fazarah during the last part of the night. We attacked at dawn, raiding the people of the oasis, and killed them, nine or seven households.”",
+        "heading": "Chapter: Making a sudden raid at night and the killing of women and children",
+        "narrator": "It was narrated from Iyas bin Salamah bin Awka’, that his father said:"
+      },
+      "chapter": {
+        "number": "24",
+        "arabic": "كتاب الجهاد",
+        "english": "The Chapters on Jihad"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2840",
+      "inBookRef": "Book 24, Hadith 88",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27195,
+      "hadithNumber": "2841",
+      "chapterId": "24",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا يَحْيَى بْنُ حَكِيمٍ، حَدَّثَنَا عُثْمَانُ بْنُ عُمَرَ، أَنْبَأَنَا مَالِكُ بْنُ أَنَسٍ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، أَنَّ النَّبِيَّ صلى الله عليه وسلم رَأَى امْرَأَةً مَقْتُولَةً فِي بَعْضِ الطَّرِيقِ فَنَهَى عَنْ قَتْلِ النِّسَاءِ وَالصِّبْيَانِ ‏.‏",
+        "heading": "باب الْغَارَةِ وَالْبَيَاتِ وَقَتْلِ النِّسَاءِ وَالصِّبْيَانِ"
+      },
+      "english": {
+        "hadith": "It was narrated from Ibn ‘Umar that the Prophet (ﷺ) saw a woman who had been killed on the road, and he forbade killing women and children.",
+        "heading": "Chapter: Making a sudden raid at night and the killing of women and children",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "24",
+        "arabic": "كتاب الجهاد",
+        "english": "The Chapters on Jihad"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2841",
+      "inBookRef": "Book 24, Hadith 89",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27196,
+      "hadithNumber": "2842",
+      "chapterId": "24",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا وَكِيعٌ، عَنْ سُفْيَانَ، عَنْ أَبِي الزِّنَادِ، عَنِ الْمُرَقَّعِ بْنِ عَبْدِ اللَّهِ بْنِ صَيْفِيٍّ، عَنْ حَنْظَلَةَ الْكَاتِبِ، قَالَ غَزَوْنَا مَعَ رَسُولِ اللَّهِ صلى الله عليه وسلم فَمَرَرْنَا عَلَى امْرَأَةٍ مَقْتُولَةٍ قَدِ اجْتَمَعَ عَلَيْهَا النَّاسُ فَأَفْرَجُوا لَهُ فَقَالَ ‏(‏مَا كَانَتْ هَذِهِ تُقَاتِلُ فِيمَنْ يُقَاتِلُ‏)‏ ‏.‏ ثُمَّ قَالَ لِرَجُلٍ ‏(‏انْطَلِقْ إِلَى خَالِدِ بْنِ الْوَلِيدِ فَقُلْ لَهُ إِنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم يَأْمُرُكَ يَقُولُ لاَ تَقْتُلَنَّ ذُرِّيَّةً وَلاَ عَسِيفًا‏)‏‏.‏\nحَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا الْمُغِيرَةُ بْنُ عَبْدِ الرَّحْمَنِ، عَنْ أَبِي الزِّنَادِ، عَنِ الْمُرَقَّعِ، عَنْ جَدِّهِ، رَبَاحِ بْنِ الرَّبِيعِ عَنِ النَّبِيِّ صلى الله عليه وسلم نَحْوَهُ.‏ قَالَ أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ يُخْطِئُ الثَّوْرِيُّ فِيهِ.‏",
+        "heading": "باب الْغَارَةِ وَالْبَيَاتِ وَقَتْلِ النِّسَاءِ وَالصِّبْيَانِ"
+      },
+      "english": {
+        "hadith": "“We went out to fight alongside the Messenger of Allah (ﷺ), and we passed by a slain woman whom the people had gathered around. They parted (to let the Prophet (ﷺ) through) and he said: ‘This (woman) was not one of those who were fighting.’ Then he said to a man: ‘Go to Khalid bin Walid and tell him that the Messenger of Allah (ﷺ) commands you: “Do not kill any children or women, or any (farm) laborer.’”\nAnother chain reports a similar hadith.",
+        "heading": "Chapter: Making a sudden raid at night and the killing of women and children",
+        "narrator": "It was narrated that Hanzalah Al-Katib said:"
+      },
+      "chapter": {
+        "number": "24",
+        "arabic": "كتاب الجهاد",
+        "english": "The Chapters on Jihad"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2842",
+      "inBookRef": "Book 24, Hadith 90",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27197,
+      "hadithNumber": "2843",
+      "chapterId": "24",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ إِسْمَاعِيلَ بْنِ سَمُرَةَ، حَدَّثَنَا وَكِيعٌ، عَنْ صَالِحِ بْنِ أَبِي الأَخْضَرِ، عَنِ الزُّهْرِيِّ، عَنْ عُرْوَةَ بْنِ الزُّبَيْرِ، عَنْ أُسَامَةَ بْنِ زَيْدٍ، قَالَ بَعَثَنِي رَسُولُ اللَّهِ صلى الله عليه وسلم إِلَى قَرْيَةٍ يُقَالُ لَهَا أُبْنَى فَقَالَ ‏\"‏ ائْتِ أُبْنَى صَبَاحًا ثُمَّ حَرِّقْ ‏\"‏ ‏.‏",
+        "heading": "باب التَّحْرِيقِ بِأَرْضِ الْعَدُوِّ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) sent me to a village called Ubna, and said: “Go to Ubna in the morning and burn it.’”",
+        "heading": "Chapter: Burning the lands of the enemy",
+        "narrator": "It was narrated that Usamah bin Said said:"
+      },
+      "chapter": {
+        "number": "24",
+        "arabic": "كتاب الجهاد",
+        "english": "The Chapters on Jihad"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2843",
+      "inBookRef": "Book 24, Hadith 91",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48311,
+      "hadithNumber": "2844",
+      "chapterId": "24",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ رُمْحٍ، أَنْبَأَنَا اللَّيْثُ بْنُ سَعْدٍ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم حَرَّقَ نَخْلَ بَنِي النَّضِيرِ وَقَطَعَ ‏.‏ وَهِيَ الْبُوَيْرَةُ فَأَنْزَلَ اللَّهُ عَزَّ وَجَلَّ ‏‏{مَا قَطَعْتُمْ مِنْ لِينَةٍ أَوْ تَرَكْتُمُوهَا قَائِمَةً }‏ الآيَةَ ‏.‏",
+        "heading": "باب التَّحْرِيقِ بِأَرْضِ الْعَدُوِّ"
+      },
+      "english": {
+        "hadith": "“What you (O Muslims) cut down of the palm trees (of the enemy), or you left them standing...” [59:5]",
+        "heading": "Chapter: Burning the lands of the enemy",
+        "narrator": "It was narrated from Ibn ‘Umar that the Messenger of Allah (ﷺ) burned the palm trees of Banu Nadir, and cut down Buwairah (the name of their garden). Then Allah revealed the words:"
+      },
+      "chapter": {
+        "number": "24",
+        "arabic": "كتاب الجهاد",
+        "english": "The Chapters on Jihad"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2844",
+      "inBookRef": "Book 24, Hadith 92",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48312,
+      "hadithNumber": "2845",
+      "chapterId": "24",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ سَعِيدٍ، حَدَّثَنَا عُقْبَةُ بْنُ خَالِدٍ، عَنْ عُبَيْدِ اللَّهِ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، أَنَّ النَّبِيَّ صلى الله عليه وسلم حَرَّقَ نَخْلَ بَنِي النَّضِيرِ وَقَطَعَ ‏.‏ وَفِيهِ يَقُولُ شَاعِرُهُمْ فَهَانَ عَلَى سَرَاةِ بَنِي لُؤَىٍّ حَرِيقٌ بِالْبُوَيْرَةِ مُسْتَطِيرُ",
+        "heading": "باب التَّحْرِيقِ بِأَرْضِ الْعَدُوِّ"
+      },
+      "english": {
+        "hadith": "“It is easy for the elite of Banu Luai –\nTo burn Al-Buwairah in a Frightening manner.”",
+        "heading": "Chapter: Burning the lands of the enemy",
+        "narrator": "It was narrated from Ibn ‘Umar that the Prophet (ﷺ) burned the palm trees of Banu Nadir and cut them down. Concerning that, their poet said:"
+      },
+      "chapter": {
+        "number": "24",
+        "arabic": "كتاب الجهاد",
+        "english": "The Chapters on Jihad"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2845",
+      "inBookRef": "Book 24, Hadith 93",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27200,
+      "hadithNumber": "2846",
+      "chapterId": "24",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، وَمُحَمَّدُ بْنُ إِسْمَاعِيلَ، قَالاَ حَدَّثَنَا وَكِيعٌ، عَنْ عِكْرِمَةَ بْنِ عَمَّارٍ، عَنْ إِيَاسِ بْنِ سَلَمَةَ بْنِ الأَكْوَعِ، عَنْ أَبِيهِ، قَالَ غَزَوْنَا مَعَ أَبِي بَكْرٍ هَوَازِنَ عَلَى عَهْدِ رَسُولِ اللَّهِ صلى الله عليه وسلم فَنَفَّلَنِي جَارِيَةً مِنْ بَنِي فَزَارَةَ مِنْ أَجْمَلِ الْعَرَبِ عَلَيْهَا قِشْعٌ لَهَا فَمَا كَشَفْتُ لَهَا عَنْ ثَوْبٍ حَتَّى أَتَيْتُ الْمَدِينَةَ فَلَقِيَنِي النَّبِيُّ صلى الله عليه وسلم فِي السُّوقِ فَقَالَ ‏ \"‏ لِلَّهِ أَبُوكَ هَبْهَا لِي ‏\"‏ ‏.‏ فَوَهَبْتُهَا لَهُ فَبَعَثَ بِهَا فَفَادَى بِهَا أُسَارَى مِنْ أُسَارَى الْمُسْلِمِينَ كَانُوا بِمَكَّةَ ‏.‏",
+        "heading": "باب فِدَاءِ الأُسَارَى"
+      },
+      "english": {
+        "hadith": "“We attacked, Hawazin at the time of the Messenger of Allah (ﷺ) with Aby Bakr. He awarded me a slave girl from Banu Fazarah, among the most beautiful of the Arabs, who was wearing an animal skin of hers. I did not divest her of her clothing until I reached Al-Madinah. Then the Prophet (ﷺ) met me in the marketplace, and said: ‘By Alla, give her to me.’ So I gave her to him, and he sent her as a ransom for some of the Muslim prisoners who were in Makkah.”",
+        "heading": "Chapter: Ransoming prisoners",
+        "narrator": "It was narrated from Ayas bin Salamah bin Akwa’ that his father said:"
+      },
+      "chapter": {
+        "number": "24",
+        "arabic": "كتاب الجهاد",
+        "english": "The Chapters on Jihad"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2846",
+      "inBookRef": "Book 24, Hadith 94",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27201,
+      "hadithNumber": "2847",
+      "chapterId": "24",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ نُمَيْرٍ، عَنْ عُبَيْدِ اللَّهِ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، قَالَ ذَهَبَتْ فَرَسٌ لَهُ فَأَخَذَهَا الْعَدُوُّ فَظَهَرَ عَلَيْهِمُ الْمُسْلِمُونَ فَرُدَّ عَلَيْهِ فِي زَمَنِ رَسُولِ اللَّهِ صلى الله عليه وسلم ‏.‏ قَالَ وَأَبَقَ عَبْدٌ لَهُ فَلَحِقَ بِالرُّومِ فَظَهَرَ عَلَيْهِمُ الْمُسْلِمُونَ فَرَدَّهُ عَلَيْهِ خَالِدُ بْنُ الْوَلِيدِ بَعْدَ وَفَاةِ رَسُولِ اللَّهِ صلى الله عليه وسلم ‏.‏",
+        "heading": "باب مَا أَحْرَزَ الْعَدُوُّ ثُمَّ ظَهَرَ عَلَيْهِ الْمُسْلِمُونَ"
+      },
+      "english": {
+        "hadith": "“And a slave of his absconded and joined up with the Romans, then the Muslims defeated them, and Khalid bin Walid returned him to me, after the death of the Messenger of Allah (ﷺ).”",
+        "heading": "Chapter: What the enemy captures then the Muslims defeat them",
+        "narrator": "It was narrated that Ibn ‘Umar said that a horse of his went out and the enemy captured it. Then the Muslims defeated them and it was returned to him. (That was) during the time of the Messenger of Allah (ﷺ). He said:"
+      },
+      "chapter": {
+        "number": "24",
+        "arabic": "كتاب الجهاد",
+        "english": "The Chapters on Jihad"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2847",
+      "inBookRef": "Book 24, Hadith 95",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27202,
+      "hadithNumber": "2848",
+      "chapterId": "24",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ رُمْحٍ، أَنْبَأَنَا اللَّيْثُ بْنُ سَعْدٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ يَحْيَى بْنِ حَبَّانَ، عَنْ أَبِي عَمْرَةَ، عَنْ زَيْدِ بْنِ خَالِدٍ الْجُهَنِيِّ، قَالَ تُوُفِّيَ رَجُلٌ مِنْ أَشْجَعَ بِخَيْبَرَ فَقَالَ النَّبِيُّ صلى الله عليه وسلم ‏ \"‏ صَلُّوا عَلَى صَاحِبِكُمْ ‏\"‏ ‏.‏ فَأَنْكَرَ النَّاسُ ذَلِكَ وَتَغَيَّرَتْ لَهُ وُجُوهُهُمْ فَلَمَّا رَأَى ذَلِكَ قَالَ ‏\"‏ إِنَّ صَاحِبَكُمْ غَلَّ فِي سَبِيلِ اللَّهِ ‏\" ‏ ‏.‏ قَالَ زَيْدٌ فَالْتَمَسُوا فِي مَتَاعِهِ فَإِذَا خَرَزَاتٌ مِنْ خَرَزِ يَهُودَ مَا تُسَاوِي دِرْهَمَيْنِ ‏.‏",
+        "heading": "باب الْغُلُولِ"
+      },
+      "english": {
+        "hadith": "“A man from (the tribe of) Ashja’ died in Khaibar, and the Prophet (ﷺ) said: ‘Offer the funeral prayer for your companion.’ The people found that strange.* When he saw that, he said: ‘Your companion stole from the spoils of war (when fighting) in the cause of Allah.’”",
+        "heading": "Chapter: Stealing from the spoils of war",
+        "narrator": "It was narrated that Zaid bin Khalid Al-Juhani said:"
+      },
+      "chapter": {
+        "number": "24",
+        "arabic": "كتاب الجهاد",
+        "english": "The Chapters on Jihad"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2848",
+      "inBookRef": "Book 24, Hadith 96",
+      "gradeArabic": ""
+    }
+  ]
+}

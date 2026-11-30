@@ -1,0 +1,1265 @@
+{
+  "book": {
+    "slug": "ibnmajah",
+    "name": "Sunan Ibn Majah",
+    "arabicName": "سنن ابن ماجه",
+    "languagePair": "arabic_english",
+    "hadithCount": 4345
+  },
+  "page": 5,
+  "perPage": 50,
+  "total": 4345,
+  "totalPages": 87,
+  "hadiths": [
+    {
+      "id": 46344,
+      "hadithNumber": "201",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ رَجَاءٍ، حَدَّثَنَا إِسْرَائِيلُ، عَنْ عُثْمَانَ، - يَعْنِي ابْنَ الْمُغِيرَةِ الثَّقَفِيَّ - عَنْ سَالِمِ بْنِ أَبِي الْجَعْدِ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، قَالَ كَانَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ يَعْرِضُ نَفْسَهُ عَلَى النَّاسِ فِي الْمَوْسِمِ فَيَقُولُ ‏ \"‏ أَلاَ رَجَلٌ يَحْمِلُنِي إِلَى قَوْمِهِ فَإِنَّ قُرَيْشًا قَدْ مَنَعُونِي أَنْ أُبَلِّغَ كَلاَمَ رَبِّي ‏\"‏ ‏.‏",
+        "heading": "باب فِيمَا أَنْكَرَتِ الْجَهْمِيَّةُ"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah used to appear before the people during the Hajj season and say: 'Is there any man who can take me to his people, for the Quraish have prevented me from conveying the speech (i.e. the Message) of my Lord.'\"",
+        "heading": "Chapter: Concerning what the Jahmiyyah denied (i.e., seeing Allah in the Hereafter, etc.)",
+        "narrator": "It was narrated that Jabir bin 'Abdullah said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 201",
+      "inBookRef": "Introduction, Hadith 201",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46345,
+      "hadithNumber": "202",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا الْوَزِيرُ بْنُ صَبِيحٍ، حَدَّثَنَا يُونُسُ بْنُ حَلْبَسٍ، عَنْ أُمِّ الدَّرْدَاءِ، عَنْ أَبِي الدَّرْدَاءِ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ فِي قَوْلِهِ تَعَالَى ‏‏{كُلَّ يَوْمٍ هُوَ فِي شَأْنٍ}‏ ‏.‏ قَالَ ‏ \"‏ مِنْ شَأْنِهِ أَنْ يَغْفِرَ ذَنْبًا وَيُفَرِّجَ كَرْبًا وَيَرْفَعَ قَوْمًا وَيَخْفِضَ آخَرِينَ ‏\"‏ ‏.‏",
+        "heading": "باب فِيمَا أَنْكَرَتِ الْجَهْمِيَّةُ"
+      },
+      "english": {
+        "hadith": "The Prophet said concerning the Verse: \"Every day He is (engaged) in some affair.\" \"His affairs include forgiving sins, relieving distress, raising some people and bringing others low.\"",
+        "heading": "Chapter: Concerning what the Jahmiyyah denied (i.e., seeing Allah in the Hereafter, etc.)",
+        "narrator": "It was narrated from Abu Darda' that:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 202",
+      "inBookRef": "Introduction, Hadith 202",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46346,
+      "hadithNumber": "203",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ الْمَلِكِ بْنِ أَبِي الشَّوَارِبِ، حَدَّثَنَا أَبُو عَوَانَةَ، حَدَّثَنَا عَبْدُ الْمَلِكِ بْنُ عُمَيْرٍ، عَنِ الْمُنْذِرِ بْنِ جَرِيرٍ، عَنْ أَبِيهِ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ مَنْ سَنَّ سُنَّةً حَسَنَةً فَعُمِلَ بِهَا كَانَ لَهُ أَجْرُهَا وَمِثْلُ أَجْرِ مَنْ عَمِلَ بِهَا لاَ يَنْقُصُ مِنْ أُجُورِهِمْ شَيْئًا وَمَنْ سَنَّ سُنَّةً سَيِّئَةً فَعُمِلَ بِهَا كَانَ عَلَيْهِ وِزْرُهَا وَوِزْرُ مَنْ عَمِلَ بِهَا مِنْ بَعْدِهِ لاَ يَنْقُصُ مِنْ أَوْزَارِهِمْ شَيْئًا ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ سَنَّ سُنَّةً حَسَنَةً أَوْ سَيِّئَةً"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah said: 'Whoever introduces a good practice that is followed, he will receive its reward and a reward equivalent to that of those who follow it, without that detracting from their reward in their slightest. And whoever introduces a bad practice that is followed, he will receive its sin and a burden of sin equivalent to that of those who follow it, without that detracting from their burden in the slightest.'\"",
+        "heading": "Chapter: One who introduces a good or evil practice",
+        "narrator": "It was narrated from Mundhir bin Jarir that his father said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 203",
+      "inBookRef": "Introduction, Hadith 203",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46347,
+      "hadithNumber": "204",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ الْوَارِثِ بْنُ عَبْدِ الصَّمَدِ بْنِ عَبْدِ الْوَارِثِ، حَدَّثَنِي أَبِي، حَدَّثَنِي أَبِي، عَنْ أَيُّوبَ، عَنْ مُحَمَّدِ بْنِ سِيرِينَ، عَنْ أَبِي هُرَيْرَةَ، قَالَ جَاءَ رَجُلٌ إِلَى النَّبِيِّ ـ صلى الله عليه وسلم ـ فَحَثَّ عَلَيْهِ فَقَالَ رَجُلٌ عِنْدِي كَذَا وَكَذَا ‏.‏ قَالَ فَمَا بَقِيَ فِي الْمَجْلِسِ رَجُلٌ إِلاَّ تَصَدَّقَ عَلَيْهِ بِمَا قَلَّ أَوْ كَثُرَ فَقَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ مَنِ اسْتَنَّ خَيْرًا فَاسْتُنَّ بِهِ كَانَ لَهُ أَجْرُهُ كَامِلاً وَمِنْ أُجُورِ مَنِ اسْتَنَّ بِهِ وَلاَ يَنْقُصُ مِنْ أُجُورِهِمْ شَيْئًا وَمَنِ اسْتَنَّ سُنَّةً سَيِّئَةً فَاسْتُنَّ بِهِ فَعَلَيْهِ وِزْرُهُ كَامِلاً وَمِنْ أَوْزَارِ الَّذِينَ اسْتَنَّ بِهِ وَلاَ يَنْقُصُ مِنْ أَوْزَارِهِمْ شَيْئًا ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ سَنَّ سُنَّةً حَسَنَةً أَوْ سَيِّئَةً"
+      },
+      "english": {
+        "hadith": "\"A man came to the Prophet, who encouraged the people to give charity to him. A man said: 'I have such and such,' and there was no one left in that gathering who did not give him something in charity, to a greater or lesser extent. The Messenger of Allah said: 'Whoever initiates a good practice that is followed, he will receive a perfect reward for that, and a reward equivalent to that of those who follow it, without that detracting from their reward in the slightest. And whoever introduces a bad practice that is followed, he will receive the complete burden of sin for that, and a burden of sin equivalent to that of those who follow it without that detracting from their burden in the slightest.'\"",
+        "heading": "Chapter: One who introduces a good or evil practice",
+        "narrator": "It was narrated that Abu Hurairah said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 204",
+      "inBookRef": "Introduction, Hadith 204",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46348,
+      "hadithNumber": "205",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عِيسَى بْنُ حَمَّادٍ الْمِصْرِيُّ، أَنْبَأَنَا اللَّيْثُ بْنُ سَعْدٍ، عَنْ يَزِيدَ بْنِ أَبِي حَبِيبٍ، عَنْ سَعْدِ بْنِ سِنَانٍ، عَنْ أَنَسِ بْنِ مَالِكٍ، عَنْ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ أَنَّهُ قَالَ ‏ \"‏ أَيُّمَا دَاعٍ دَعَا إِلَى ضَلاَلَةٍ فَاتُّبِعَ فَإِنَّ لَهُ مِثْلَ أَوْزَارِ مَنِ اتَّبَعَهُ وَلاَ يَنْقُصُ مِنْ أَوْزَارِهِمْ شَيْئًا وَأَيُّمَا دَاعٍ دَعَا إِلَى هُدًى فَاتُّبِعَ فَإِنَّ لَهُ مِثْلَ أُجُورِ مَنِ اتَّبَعَهُ وَلاَ يَنْقُصُ مِنْ أُجُورِهِمْ شَيْئًا ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ سَنَّ سُنَّةً حَسَنَةً أَوْ سَيِّئَةً"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah said: \"Every caller who invites people to misguidance and is followed, will have a burden of sin equal to that of those who follow him, without that detracting from their burden in the slightest. And every caller who invites people to true guidance and is followed, will have a reward equal to that of those who follow him, without that detracting from their reward in the slightest.'\"",
+        "heading": "Chapter: One who introduces a good or evil practice",
+        "narrator": "It was narrated from Anas bin Malik that:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 205",
+      "inBookRef": "Introduction, Hadith 205",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46349,
+      "hadithNumber": "206",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو مَرْوَانَ، مُحَمَّدُ بْنُ عُثْمَانَ الْعُثْمَانِيُّ حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ أَبِي حَازِمٍ، عَنِ الْعَلاَءِ بْنِ عَبْدِ الرَّحْمَنِ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ مَنْ دَعَا إِلَى هُدًى كَانَ لَهُ مِنَ الأَجْرِ مِثْلُ أُجُورِ مَنِ اتَّبَعَهُ لاَ يَنْقُصُ ذَلِكَ مِنْ أُجُورِهِمْ شَيْئًا وَمَنْ دَعَا إِلَى ضَلاَلَةٍ فَعَلَيْهِ مِنَ الإِثْمِ مِثْلُ آثَامِ مَنِ اتَّبَعَهُ لاَ يَنْقُصُ ذَلِكَ مِنْ آثَامِهِمْ شَيْئًا ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ سَنَّ سُنَّةً حَسَنَةً أَوْ سَيِّئَةً"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah said: \"Whoever calls people to true guidance, will have a reward equal to that of those who follow him, without that detracting from their reward in the slightest. And whoever calls people to misguidance, will have a (burden of) sin equal to that of those who follow him, without that detracting from their sins in the slightest.'\"",
+        "heading": "Chapter: One who introduces a good or evil practice",
+        "narrator": "It was narrated from Abu Hurairah that:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 206",
+      "inBookRef": "Introduction, Hadith 206",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46350,
+      "hadithNumber": "207",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا أَبُو نُعَيْمٍ، حَدَّثَنَا أَبُو إِسْرَائِيلَ، عَنِ الْحَكَمِ، عَنْ أَبِي جُحَيْفَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ مَنْ سَنَّ سُنَّةً حَسَنَةً فَعُمِلَ بِهَا بَعْدَهُ كَانَ لَهُ أَجْرُهَا وَمِثْلُ أُجُورِهِمْ مِنْ غَيْرِ أَنْ يَنْقُصَ مِنْ أُجُورِهِمْ شَيْئًا وَمَنْ سَنَّ سُنَّةً سَيِّئَةً فَعُمِلَ بِهَا بَعْدَهُ كَانَ عَلَيْهِ وِزْرُهُ وَمِثْلُ أَوْزَارِهِمْ مِنْ غَيْرِ أَنْ يَنْقُصَ مِنْ أَوْزَارِهِمْ شَيْئًا ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ سَنَّ سُنَّةً حَسَنَةً أَوْ سَيِّئَةً"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah said: 'Whoever introduces a good practice that is followed after him, will have a reward for that and the equivalent of their reward, without that detracting from their reward in the slightest. Whoever introduces an evil practice that is followed after him, will bear the burden of sin for that and the equivalent of their burden of sin, without that detracting from their burden in the slightest.'\"",
+        "heading": "Chapter: One who introduces a good or evil practice",
+        "narrator": "It was narrated that Abu Juhaifah said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 207",
+      "inBookRef": "Introduction, Hadith 207",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46351,
+      "hadithNumber": "208",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، عَنْ لَيْثٍ، عَنْ بَشِيرِ بْنِ نَهِيكٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ مَا مِنْ دَاعٍ يَدْعُو إِلَى شَىْءٍ إِلاَّ وُقِفَ يَوْمَ الْقِيَامَةِ لاَزِمًا لِدَعْوَتِهِ مَا دَعَا إِلَيْهِ وَإِنْ دَعَا رَجُلٌ رَجُلاً ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ سَنَّ سُنَّةً حَسَنَةً أَوْ سَيِّئَةً"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah said: 'There is no caller who invites people to a thing but on the Day of Resurrection he will be made to stand next to that to which he called others, even if he only called one another person.'\"",
+        "heading": "Chapter: One who introduces a good or evil practice",
+        "narrator": "It was narrated that Abu Hurairah said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 208",
+      "inBookRef": "Introduction, Hadith 208",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46352,
+      "hadithNumber": "209",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا زَيْدُ بْنُ الْحُبَابِ، حَدَّثَنَا كَثِيرُ بْنُ عَبْدِ اللَّهِ بْنِ عَمْرِو بْنِ عَوْفٍ الْمُزَنِيُّ، حَدَّثَنِي أَبِي، عَنْ جَدِّي، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ مَنْ أَحْيَا سُنَّةً مِنْ سُنَّتِي فَعَمِلَ بِهَا النَّاسُ كَانَ لَهُ مِثْلُ أَجْرِ مَنْ عَمِلَ بِهَا لاَ يَنْقُصُ مِنْ أُجُورِهِمْ شَيْئًا وَمَنِ ابْتَدَعَ بِدْعَةً فَعُمِلَ بِهَا كَانَ عَلَيْهِ أَوْزَارُ مَنْ عَمِلَ بِهَا لاَ يَنْقُصُ مِنْ أَوْزَارِ مَنْ عَمِلَ بِهَا شَيْئًا ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ أَحْيَا سُنَّةً قَدْ أُمِيتَتْ"
+      },
+      "english": {
+        "hadith": "\"My father told me narrating from my grandfather, that the Messenger of Allah said: 'Whoever revives a Sunnah of mine, which people then act upon, will have a reward equivalent to that of those who act upon it, without that detracting from their reward in the slightest. And whoever introduces an innovation (Bid'ah) that is acted upon, will have a burden of sins equivalent to that of those who act upon it, withot that detracting from the burden of those who act upon it in the slightest.'\"",
+        "heading": "Chapter: One who revives a Sunnah that had died out",
+        "narrator": "Kathir bin 'Abdullah bin 'Amr bin 'Awf Al-Muzani said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 209",
+      "inBookRef": "Introduction, Hadith 209",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46353,
+      "hadithNumber": "210",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا إِسْمَاعِيلُ بْنُ أَبِي أُوَيْسٍ، حَدَّثَنِي كَثِيرُ بْنُ عَبْدِ اللَّهِ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، قَالَ سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ مَنْ أَحْيَا سُنَّةً مِنْ سُنَّتِي قَدْ أُمِيتَتْ بَعْدِي فَإِنَّ لَهُ مِنَ الأَجْرِ مِثْلَ أَجْرِ مَنْ عَمِلَ بِهَا مِنَ النَّاسِ لاَ يَنْقُصُ مِنْ أُجُورِ النَّاسِ شَيْئًا وَمَنِ ابْتَدَعَ بِدْعَةً لاَ يَرْضَاهَا اللَّهُ وَرَسُولُهُ فَإِنَّ عَلَيْهِ مِثْلَ إِثْمِ مَنْ عَمِلَ بِهَا مِنَ النَّاسِ لاَ يَنْقُصُ مِنْ آثَامِ النَّاسِ شَيْئًا ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ أَحْيَا سُنَّةً قَدْ أُمِيتَتْ"
+      },
+      "english": {
+        "hadith": "\"I heard the Messenger of Allah say: 'Whoever revives a Sunnah of mine that dies out after I am gone, he will have a reward equivalent to that of those among the people who act upon it, without that detracting from their reward in the slightest. Whoever introduces an innovation (Bid'ah) with which Allah and his Messenger are not pleased, he will have a (burden of) sin equivalent to that of those among the people who act upon it, without that detracting from their sins in the slightest.'\"",
+        "heading": "Chapter: One who revives a Sunnah that had died out",
+        "narrator": "Kathir bin 'Abdullah narrated from his father, that his grandfather said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 210",
+      "inBookRef": "Introduction, Hadith 210",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46354,
+      "hadithNumber": "211",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ الْقَطَّانُ، حَدَّثَنَا شُعْبَةُ، وَسُفْيَانُ، عَنْ عَلْقَمَةَ بْنِ مَرْثَدٍ، عَنْ سَعْدِ بْنِ عُبَيْدَةَ، عَنْ أَبِي عَبْدِ الرَّحْمَنِ السُّلَمِيِّ، عَنْ عُثْمَانَ بْنِ عَفَّانَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ شُعْبَةُ ‏\"‏ خَيْرُكُمْ ‏\"‏ ‏.‏ وَقَالَ سُفْيَانُ ‏\"‏ أَفْضَلُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah said: (According to one of the narrators) Shu'bah (he) said: 'The best of you' (and according to) Sufyan (he) said: \"The most excellent of you is the one who learns the Qur'an and teaches it.\"",
+        "heading": "Chapter: The virtue of one who learns the Qur'an and teaches it",
+        "narrator": "It was narrated that 'Uthman bin 'Affan said that:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 211",
+      "inBookRef": "Introduction, Hadith 211",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46355,
+      "hadithNumber": "212",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا سُفْيَانُ، عَنْ عَلْقَمَةَ بْنِ مَرْثَدٍ، عَنْ أَبِي عَبْدِ الرَّحْمَنِ السُّلَمِيِّ، عَنْ عُثْمَانَ بْنِ عَفَّانَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ أَفْضَلُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah said: 'The most excellent of you is the one who learns the Qur'an and teaches it.'\"",
+        "heading": "Chapter: The virtue of one who learns the Qur'an and teaches it",
+        "narrator": "It was narrated that 'Uthmaan bin 'Affan said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 212",
+      "inBookRef": "Introduction, Hadith 212",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46356,
+      "hadithNumber": "213",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَزْهَرُ بْنُ مَرْوَانَ، حَدَّثَنَا الْحَارِثُ بْنُ نَبْهَانَ، حَدَّثَنَا عَاصِمُ بْنُ بَهْدَلَةَ، عَنْ مُصْعَبِ بْنِ سَعْدٍ، عَنْ أَبِيهِ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ خِيَارُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ ‏\" ‏ ‏.‏ قَالَ وَأَخَذَ بِيَدِي فَأَقْعَدَنِي مَقْعَدِي هَذَا أُقْرِئُ ‏.‏",
+        "heading": "باب فَضْلِ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah said: 'The best of you is the one who learns the Qur'an and teaches it.' \" 'Then he (Mus'ab) took me (the narrator) by the hand and made me sit here, and I started to teach Qur'an.'\"",
+        "heading": "Chapter: The virtue of one who learns the Qur'an and teaches it",
+        "narrator": "Mus'ab bin Sa'd narrated that his father said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 213",
+      "inBookRef": "Introduction, Hadith 213",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46357,
+      "hadithNumber": "214",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، وَمُحَمَّدُ بْنُ الْمُثَنَّى، قَالاَ حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، عَنْ شُعْبَةَ، عَنْ قَتَادَةَ، عَنْ أَنَسِ بْنِ مَالِكٍ، عَنْ أَبِي مُوسَى الأَشْعَرِيِّ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ مَثَلُ الْمُؤْمِنِ الَّذِي يَقْرَأُ الْقُرْآنَ كَمَثَلِ الأُتْرُجَّةِ طَعْمُهَا طَيِّبٌ وَرِيحُهَا طَيِّبٌ وَمَثَلُ الْمُؤْمِنِ الَّذِي لاَ يَقْرَأُ الْقُرْآنَ كَمَثَلِ التَّمْرَةِ طَعْمُهَا طَيِّبٌ وَلاَ رِيحَ لَهَا وَمَثَلُ الْمُنَافِقِ الَّذِي يَقْرَأُ الْقُرْآنَ كَمَثَلِ الرَّيْحَانَةِ رِيحُهَا طَيِّبٌ وَطَعْمُهَا مُرٌّ وَمَثَلُ الْمُنَافِقِ الَّذِي لاَ يَقْرَأُ الْقُرْآنَ كَمَثَلِ الْحَنْظَلَةِ طَعْمُهَا مُرٌّ وَلاَ رِيحَ لَهَا ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ"
+      },
+      "english": {
+        "hadith": "The Prophet said: \"The likeness of the believer who recites the Qur'an is that of a citron, the taste and smell of which are good. The likeness of a believer who does not read the Qur'an is that of a date, the taste of which is good but it has no smell. The likeness of a hypocrite who reads the Qur'an is that of a sweet basil, the smell of which is good but its taste is bitter. And the likeness of a hypocrite who does not read the Qur'an is that of a colocynth (bitter apple), the taste of which is bitter and it has no smell.'\"",
+        "heading": "Chapter: The virtue of one who learns the Qur'an and teaches it",
+        "narrator": "It was narrated from Abu Musa Al-Ash'ari that:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 214",
+      "inBookRef": "Introduction, Hadith 214",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46358,
+      "hadithNumber": "215",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا بَكْرُ بْنُ خَلَفٍ أَبُو بِشْرٍ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ مَهْدِيٍّ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ بُدَيْلٍ، عَنْ أَبِيهِ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِنَّ لِلَّهِ أَهْلِينَ مِنَ النَّاسِ ‏\"‏ ‏.‏ قَالُوا يَا رَسُولَ اللَّهِ مَنْ هُمْ قَالَ ‏\"‏ هُمْ أَهْلُ الْقُرْآنِ أَهْلُ اللَّهِ وَخَاصَّتُهُ ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah said: 'Allah has His own people among mankind.' They said: 'O Messenger of Allah, who are they?' He said: 'The people of the Qur'an, the people of Allah and those who are closest to Him.'\"",
+        "heading": "Chapter: The virtue of one who learns the Qur'an and teaches it",
+        "narrator": "It was narrated that Anas bin Malik said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 215",
+      "inBookRef": "Introduction, Hadith 215",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46359,
+      "hadithNumber": "216",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَمْرُو بْنُ عُثْمَانَ بْنِ سَعِيدِ بْنِ كَثِيرِ بْنِ دِينَارٍ الْحِمْصِيُّ، حَدَّثَنَا مُحَمَّدُ بْنُ حَرْبٍ، عَنْ أَبِي عُمَرَ، عَنْ كَثِيرِ بْنِ زَاذَانَ، عَنْ عَاصِمِ بْنِ ضَمْرَةَ، عَنْ عَلِيِّ بْنِ أَبِي طَالِبٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ مَنْ قَرَأَ الْقُرْآنَ وَحَفِظَهُ أَدْخَلَهُ اللَّهُ الْجَنَّةَ وَشَفَّعَهُ فِي عَشَرَةٍ مِنْ أَهْلِ بَيْتِهِ كُلُّهُمْ قَدِ اسْتَوْجَبُوا النَّارَ ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah said: 'Whoever reads the Qur'an and memorizes it, Allah will admit him to Paradise and allow him to intercede for ten of his family members who all deserved to enter Hell.'\"",
+        "heading": "Chapter: The virtue of one who learns the Qur'an and teaches it",
+        "narrator": "It was narrated that 'Ali bin Abu Talib said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 216",
+      "inBookRef": "Introduction, Hadith 216",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46360,
+      "hadithNumber": "217",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَمْرُو بْنُ عَبْدِ اللَّهِ الأَوْدِيُّ، حَدَّثَنَا أَبُو أُسَامَةَ، عَنْ عَبْدِ الْحَمِيدِ بْنِ جَعْفَرٍ، عَنِ الْمَقْبُرِيِّ، عَنْ عَطَاءٍ، مَوْلَى أَبِي أَحْمَدَ عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ تَعَلَّمُوا الْقُرْآنَ وَاقْرَءُوهُ وَارْقُدُوا فَإِنَّ مَثَلَ الْقُرْآنِ وَمَنْ تَعَلَّمَهُ فَقَامَ بِهِ كَمَثَلِ جِرَابٍ مَحْشُوٍّ مِسْكًا يَفُوحُ رِيحُهُ كُلَّ مَكَانٍ وَمَثَلُ مَنْ تَعَلَّمَهُ فَرَقَدَ وَهُوَ فِي جَوْفِهِ كَمَثَلِ جِرَابٍ أُوكِيَ عَلَى مِسْكٍ ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah said: 'Learn the Qur'an, recite it and go to bed, for the likeness of the Qur'an and the one who learns it and acts upon it is that of a sack filled with musk, which spreads its fragrance everywhere. And the likeness of one who learns it then goes to bed with it in his heart is that of a sack that is tied up from which no fragrance comes out.'\"",
+        "heading": "Chapter: The virtue of one who learns the Qur'an and teaches it",
+        "narrator": "It was narrated that Abu Hurairah said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 217",
+      "inBookRef": "Introduction, Hadith 217",
+      "gradeArabic": ""
+    },
+    {
+      "id": 24572,
+      "hadithNumber": "218",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو مَرْوَانَ، مُحَمَّدُ بْنُ عُثْمَانَ الْعُثْمَانِيُّ حَدَّثَنَا إِبْرَاهِيمُ بْنُ سَعْدٍ، عَنِ ابْنِ شِهَابٍ، عَنْ عَامِرِ بْنِ وَاثِلَةَ أَبِي الطُّفَيْلِ، أَنَّ نَافِعَ بْنَ عَبْدِ الْحَارِثِ، لَقِيَ عُمَرَ بْنَ الْخَطَّابِ بِعُسْفَانَ - وَكَانَ عُمَرُ اسْتَعْمَلَهُ عَلَى مَكَّةَ - فَقَالَ عُمَرُ مَنِ اسْتَخْلَفْتَ عَلَى أَهْلِ الْوَادِي قَالَ اسْتَخْلَفْتُ عَلَيْهِمُ ابْنَ أَبْزَى ‏.‏ قَالَ وَمَنِ ابْنُ أَبْزَى قَالَ رَجُلٌ مِنْ مَوَالِينَا ‏.‏ قَالَ عُمَرُ فَاسْتَخْلَفْتَ عَلَيْهِمْ مَوْلًى قَالَ إِنَّهُ قَارِئٌ لِكِتَابِ اللَّهِ تَعَالَى عَالِمٌ بِالْفَرَائِضِ قَاضٍ ‏.‏ قَالَ عُمَرُ أَمَا إِنَّ نَبِيَّكُمْ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ إِنَّ اللَّهَ يَرْفَعُ بِهَذَا الْكِتَابِ أَقْوَامًا وَيَضَعُ بِهِ آخَرِينَ ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ"
+      },
+      "english": {
+        "hadith": "'Umar asked: \"Whom have you appointed as your deputy over the people of the valley?\" He said: \"I have appointed Ibn Abza over them.\" 'Umar said: \"Who is Ibn Abza?\" Nafi' said: \"One of our freed slaves.\" 'Umar said: \"Have you appointed a freed slave over them?\" Nafi' said: \"He has great knowledge of the Book of Allah, is well versed in the rules of inheritance (Fara'id) and is a (good) judge.\" 'Umar said: \"Did not your prophet say: 'Allah raises some people (in status) because of this book and brings others low because of it?'\"",
+        "heading": "Chapter: The virtue of one who learns the Qur'an and teaches it",
+        "narrator": "It was narrated that Nafi' bin 'Abdul-Harith met 'Umar bin Khattab in 'Usfan, when 'Umar had appointed him as his governer in Makkah.:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 218",
+      "inBookRef": "Introduction, Hadith 218",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46361,
+      "hadithNumber": "219",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا الْعَبَّاسُ بْنُ عَبْدِ اللَّهِ الْوَاسِطِيُّ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ غَالِبٍ الْعَبَّادَانِيُّ، عَنْ عَبْدِ اللَّهِ بْنِ زِيَادٍ الْبَحْرَانِيِّ، عَنْ عَلِيِّ بْنِ زَيْدٍ، عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، عَنْ أَبِي ذَرٍّ، قَالَ قَالَ لِي رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ يَا أَبَا ذَرٍّ لأَنْ تَغْدُوَ فَتَعَلَّمَ آيَةً مِنْ كِتَابِ اللَّهِ خَيْرٌ لَكَ مِنْ أَنْ تُصَلِّيَ مِائَةَ رَكْعَةٍ وَلأَنْ تَغْدُوَ فَتَعَلَّمَ بَابًا مِنَ الْعِلْمِ عُمِلَ بِهِ أَوْ لَمْ يُعْمَلْ خَيْرٌ لَكَ مِنْ أَنْ تُصَلِّيَ أَلْفَ رَكْعَةٍ ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah said to me: 'O Abu Dharr! For you to come out in the morning and learn one Verse from the Book of Allah is better for you than praying one hundred Rak'ah, and for you to come out and learn a matter of knowledge, whether it is acted upon or not, is better for you than praying one thousand Rak'ah.'\"",
+        "heading": "Chapter: The virtue of one who learns the Qur'an and teaches it",
+        "narrator": "It was narrated that Abu Dharr said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 219",
+      "inBookRef": "Introduction, Hadith 219",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46362,
+      "hadithNumber": "220",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا بَكْرُ بْنُ خَلَفٍ أَبُو بِشْرٍ، حَدَّثَنَا عَبْدُ الأَعْلَى، عَنْ مَعْمَرٍ، عَنِ الزُّهْرِيِّ، عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ مَنْ يُرِدِ اللَّهُ بِهِ خَيْرًا يُفَقِّهْهُ فِي الدِّينِ ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ الْعُلَمَاءِ وَالْحَثِّ عَلَى طَلَبِ الْعِلْمِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah said: 'When Allah wills good for a person, He causes him to understand the religion.'\"",
+        "heading": "Chapter: The virtue of the scholars, and encouragement to seek knowledge",
+        "narrator": "It was narrated that Abu Hurairah said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 220",
+      "inBookRef": "Introduction, Hadith 220",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46363,
+      "hadithNumber": "221",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ، حَدَّثَنَا مَرْوَانُ بْنُ جَنَاحٍ، عَنْ يُونُسَ بْنِ مَيْسَرَةَ بْنِ حَلْبَسٍ، أَنَّهُ حَدَّثَهُ قَالَ سَمِعْتُ مُعَاوِيَةَ بْنَ أَبِي سُفْيَانَ، يُحَدِّثُ عَنْ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ أَنَّهُ قَالَ ‏ \"‏ الْخَيْرُ عَادَةٌ وَالشَّرُّ لَجَاجَةٌ وَمَنْ يُرِدِ اللَّهُ بِهِ خَيْرًا يُفَقِّهْهُ فِي الدِّينِ ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ الْعُلَمَاءِ وَالْحَثِّ عَلَى طَلَبِ الْعِلْمِ"
+      },
+      "english": {
+        "hadith": "\"I heard Mu'awiyah bin Abu Sufyan narrating that the Messenger of Allah said: \"Goodness is a (natural) habit while evil is a stubbornness (constant prodding from Satan). When Allah wills good for a person, He causes him to understand the religion.'\"",
+        "heading": "Chapter: The virtue of the scholars, and encouragement to seek knowledge",
+        "narrator": "It was narrated that Yunus bin Maisarah bin Halbas said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 221",
+      "inBookRef": "Introduction, Hadith 221",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46364,
+      "hadithNumber": "222",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ، حَدَّثَنَا رَوْحُ بْنُ جَنَاحٍ أَبُو سَعْدٍ، عَنْ مُجَاهِدٍ، عَنِ ابْنِ عَبَّاسٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ فَقِيهٌ وَاحِدٌ أَشَدُّ عَلَى الشَّيْطَانِ مِنْ أَلْفِ عَابِدٍ ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ الْعُلَمَاءِ وَالْحَثِّ عَلَى طَلَبِ الْعِلْمِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah said: 'One Faqih (knowledgeable man) is more formidable against the Shaitan than one thousand devoted worshippers.'\"",
+        "heading": "Chapter: The virtue of the scholars, and encouragement to seek knowledge",
+        "narrator": "It was narrated that Ibn 'Abbas said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 222",
+      "inBookRef": "Introduction, Hadith 222",
+      "gradeArabic": ""
+    },
+    {
+      "id": 24577,
+      "hadithNumber": "223",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا نَصْرُ بْنُ عَلِيٍّ الْجَهْضَمِيُّ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ دَاوُدَ، عَنْ عَاصِمِ بْنِ رَجَاءِ بْنِ حَيْوَةَ، عَنْ دَاوُدَ بْنِ جَمِيلٍ، عَنْ كَثِيرِ بْنِ قَيْسٍ، قَالَ كُنْتُ جَالِسًا عِنْدَ أَبِي الدَّرْدَاءِ فِي مَسْجِدِ دِمَشْقَ فَأَتَاهُ رَجُلٌ فَقَالَ يَا أَبَا الدَّرْدَاءِ أَتَيْتُكَ مِنَ الْمَدِينَةِ مَدِينَةِ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ لِحَدِيثٍ بَلَغَنِي أَنَّكَ تُحَدِّثُ بِهِ عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ ‏.‏ قَالَ فَمَا جَاءَ بِكَ تِجَارَةٌ قَالَ لاَ ‏.‏ قَالَ وَلاَ جَاءَ بِكَ غَيْرُهُ قَالَ لاَ ‏.‏ قَالَ فَإِنِّي سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ مَنْ سَلَكَ طَرِيقًا يَلْتَمِسُ فِيهِ عِلْمًا سَهَّلَ اللَّهُ لَهُ طَرِيقًا إِلَى الْجَنَّةِ وَإِنَّ الْمَلاَئِكَةَ لَتَضَعُ أَجْنِحَتَهَا رِضًا لِطَالِبِ الْعِلْمِ وَإِنَّ طَالِبَ الْعِلْمِ يَسْتَغْفِرُ لَهُ مَنْ فِي السَّمَاءِ وَالأَرْضِ حَتَّى الْحِيتَانِ فِي الْمَاءِ وَإِنَّ فَضْلَ الْعَالِمِ عَلَى الْعَابِدِ كَفَضْلِ الْقَمَرِ عَلَى سَائِرِ الْكَوَاكِبِ إِنَّ الْعُلَمَاءَ هُمْ وَرَثَةُ الأَنْبِيَاءِ إِنَّ الأَنْبِيَاءَ لَمْ يُوَرِّثُوا دِينَارًا وَلاَ دِرْهَمًا إِنَّمَا وَرَّثُوا الْعِلْمَ فَمَنْ أَخَذَهُ أَخَذَ بِحَظٍّ وَافِرٍ ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ الْعُلَمَاءِ وَالْحَثِّ عَلَى طَلَبِ الْعِلْمِ"
+      },
+      "english": {
+        "hadith": "\"I was sitting with Abu Darda' in the mosque of Damascus when a man came to him and said: 'O Abu Darda', I have come to you from Al-Madinah, the city of the Messenger of Allah, for a Hadith which I have heard that you narrate from the Prophet.' He said: 'Did you not come for trade?' He said: 'No.' He said: 'Did you not come for anything else?' He said: 'No.' He said: 'I heard the Messenger of Allah say: \"Whoever follows a path in the pursuit of knowledge, Allah will make easy for him a path to Paradise. The angels lower their wings in approval of the seeker of knowledge, and everyone in the heavens and on earth prays for forgiveness for the seeker of knowledge, even the fish in the sea. The superiority of the scholar over the worshipper is like the superiority of the moon above all other heavenly bodies. The scholars are the heirs of the Prophets, for the Prophets did not leave behind a Dinar or Dirham, rather they left behind knowledge, so whoever takes it has taken a great share.'\"",
+        "heading": "Chapter: The virtue of the scholars, and encouragement to seek knowledge",
+        "narrator": "It was narrated that Kathir bin Qais said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 223",
+      "inBookRef": "Introduction, Hadith 223",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46365,
+      "hadithNumber": "224",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا حَفْصُ بْنُ سُلَيْمَانَ، حَدَّثَنَا كَثِيرُ بْنُ شِنْظِيرٍ، عَنْ مُحَمَّدِ بْنِ سِيرِينَ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ طَلَبُ الْعِلْمِ فَرِيضَةٌ عَلَى كُلِّ مُسْلِمٍ وَوَاضِعُ الْعِلْمِ عِنْدَ غَيْرِ أَهْلِهِ كَمُقَلِّدِ الْخَنَازِيرِ الْجَوْهَرَ وَاللُّؤْلُؤَ وَالذَّهَبَ ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ الْعُلَمَاءِ وَالْحَثِّ عَلَى طَلَبِ الْعِلْمِ"
+      },
+      "english": {
+        "hadith": "\"Seeking knowledge is a duty upon every Muslim, and he who imparts knowledge to those who do not deserve it, is like one who puts a necklace of jewels, pearls and gold around the neck of swines.\"\nNote:\n\"Seeking knowledge is a duty upon every Muslim\" is authentic through many sources, but the remaining text is not acceptable.",
+        "heading": "Chapter: The virtue of the scholars, and encouragement to seek knowledge",
+        "narrator": "It was narrated from Anas bin Malik that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Chain is Da'if Jaddan (very weak) (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 224",
+      "inBookRef": "Introduction, Hadith 224",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46366,
+      "hadithNumber": "225",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَعَلِيُّ بْنُ مُحَمَّدٍ، قَالاَ حَدَّثَنَا أَبُو مُعَاوِيَةَ، عَنِ الأَعْمَشِ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ مَنْ نَفَّسَ عَنْ مُؤْمِنٍ كُرْبَةً مِنْ كُرَبِ الدُّنْيَا نَفَّسَ اللَّهُ عَنْهُ كُرْبَةً مِنْ كُرَبِ يَوْمِ الْقِيَامَةِ وَمَنْ سَتَرَ مُسْلِمًا سَتَرَهُ اللَّهُ فِي الدُّنْيَا وَالآخِرَةِ وَمَنْ يَسَّرَ عَلَى مُعْسِرٍ يَسَّرَ اللَّهُ عَلَيْهِ فِي الدُّنْيَا وَالآخِرَةِ وَاللَّهُ فِي عَوْنِ الْعَبْدِ مَا كَانَ الْعَبْدُ فِي عَوْنِ أَخِيهِ وَمَنْ سَلَكَ طَرِيقًا يَلْتَمِسُ فِيهِ عِلْمًا سَهَّلَ اللَّهُ لَهُ بِهِ طَرِيقًا إِلَى الْجَنَّةِ وَمَا اجْتَمَعَ قَوْمٌ فِي بَيْتٍ مِنْ بُيُوتِ اللَّهِ يَتْلُونَ كِتَابَ اللَّهِ وَيَتَدَارَسُونَهُ بَيْنَهُمْ إِلاَّ حَفَّتْهُمُ الْمَلاَئِكَةُ وَنَزَلَتْ عَلَيْهِمُ السَّكِينَةُ وَغَشِيَتْهُمُ الرَّحْمَةُ وَذَكَرَهُمُ اللَّهُ فِيمَنْ عِنْدَهُ وَمَنْ أَبْطَأَ بِهِ عَمَلُهُ لَمْ يُسْرِعْ بِهِ نَسَبُهُ ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ الْعُلَمَاءِ وَالْحَثِّ عَلَى طَلَبِ الْعِلْمِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah said: 'Whoever relieves a Muslim of some worldly distress, Allah will relieve him of some of the distress of the Day of Resurrection, and whoever conceals (the faults of) a Muslim, Allah will conceal him (his faults) in this world and the Day of Resurrection. And whoever relives the burden from a destitute person, Allah will relieve him in this world and the next. Allah will help His slave so long as His slave helps his brother. Whoever follows a path in pursuit of knowledge, Allah will make easy fro him a path to paradise. No people gather in one of the houses of Allah, reciting the Book of Allah and teaching it to one another, but the angels will surround them, tranquility will descend upon them, mercy will envelop them and Allah will mention them to those who are with Him. And whoever is hindered because of his bad deeds, his lineage will be of no avail to him.'\"",
+        "heading": "Chapter: The virtue of the scholars, and encouragement to seek knowledge",
+        "narrator": "It was narrated that Abu Hurairah said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 225",
+      "inBookRef": "Introduction, Hadith 225",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46367,
+      "hadithNumber": "226",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا عَبْدُ الرَّزَّاقِ، أَنْبَأَنَا مَعْمَرٌ، عَنْ عَاصِمِ بْنِ أَبِي النَّجُودِ، عَنْ زِرِّ بْنِ حُبَيْشٍ، قَالَ أَتَيْتُ صَفْوَانَ بْنَ عَسَّالٍ الْمُرَادِيَّ فَقَالَ مَا جَاءَ بِكَ قُلْتُ أُنْبِطُ الْعِلْمَ ‏.‏ قَالَ فَإِنِّي سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ مَا مِنْ خَارِجٍ خَرَجَ مِنْ بَيْتِهِ فِي طَلَبِ الْعِلْمِ إِلاَّ وَضَعَتْ لَهُ الْمَلاَئِكَةُ أَجْنِحَتَهَا رِضًا بِمَا يَصْنَعُ ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ الْعُلَمَاءِ وَالْحَثِّ عَلَى طَلَبِ الْعِلْمِ"
+      },
+      "english": {
+        "hadith": "\"I went to Safwan bin 'Assal Al-Muradi and he said: 'What brought you here?' I said: 'I am seeking knowledge.' He said: 'I heard the Messenger of Allah say: \"There is no one who goes out of his house in order to seek knowledge, but the angels lower their wings in approval of his action.'\"",
+        "heading": "Chapter: The virtue of the scholars, and encouragement to seek knowledge",
+        "narrator": "It was narrated that Zirr bin Hubaish said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 226",
+      "inBookRef": "Introduction, Hadith 226",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46368,
+      "hadithNumber": "227",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا حَاتِمُ بْنُ إِسْمَاعِيلَ، عَنْ حُمَيْدِ بْنِ صَخْرٍ، عَنِ الْمَقْبُرِيِّ، عَنْ أَبِي هُرَيْرَةَ، قَالَ سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ مَنْ جَاءَ مَسْجِدِي هَذَا لَمْ يَأْتِهِ إِلاَّ لِخَيْرٍ يَتَعَلَّمُهُ أَوْ يُعَلِّمُهُ فَهُوَ بِمَنْزِلَةِ الْمُجَاهِدِ فِي سَبِيلِ اللَّهِ وَمَنْ جَاءَ لِغَيْرِ ذَلِكَ فَهُوَ بِمَنْزِلَةِ الرَّجُلِ يَنْظُرُ إِلَى مَتَاعِ غَيْرِهِ ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ الْعُلَمَاءِ وَالْحَثِّ عَلَى طَلَبِ الْعِلْمِ"
+      },
+      "english": {
+        "hadith": "\"I heard the Messenger of Allah say: 'Whoever comes to this mosque of mine, and only comes for a good purpose, such as to learn or to teach, his status is like that of one who fights in Jihad in the cause of Allah. Whoever comes for any other purpose, his status is that of a man who is keeping an eye on other people's property.'\"",
+        "heading": "Chapter: The virtue of the scholars, and encouragement to seek knowledge",
+        "narrator": "It was narrated that Abu Hurairah said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 227",
+      "inBookRef": "Introduction, Hadith 227",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46369,
+      "hadithNumber": "228",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا صَدَقَةُ بْنُ خَالِدٍ، حَدَّثَنَا عُثْمَانُ بْنُ أَبِي عَاتِكَةَ، عَنْ عَلِيِّ بْنِ يَزِيدَ، عَنِ الْقَاسِمِ، عَنْ أَبِي أُمَامَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ عَلَيْكُمْ بِهَذَا الْعِلْمِ قَبْلَ أَنْ يُقْبَضَ وَقَبْضُهُ أَنْ يُرْفَعَ ‏\"‏ ‏.‏ وَجَمَعَ بَيْنَ إِصْبَعَيْهِ الْوُسْطَى وَالَّتِي تَلِي الإِبْهَامَ هَكَذَا ثُمَّ قَالَ ‏\"‏ الْعَالِمُ وَالْمُتَعَلِّمُ شَرِيكَانِ فِي الأَجْرِ وَلاَ خَيْرَ فِي سَائِرِ النَّاسِ ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ الْعُلَمَاءِ وَالْحَثِّ عَلَى طَلَبِ الْعِلْمِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah said: 'You must acquire this knowledge before it is taken away, and its taking away means that it will be lifted up.' He joined his middle finger and the one that next to the thumb like this, and said: 'The scholar and the seeker of knowledge will share the reward, and there is no good in the rest of the people.'\"",
+        "heading": "Chapter: The virtue of the scholars, and encouragement to seek knowledge",
+        "narrator": "It was narrated that Abu Umamah said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 228",
+      "inBookRef": "Introduction, Hadith 228",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46370,
+      "hadithNumber": "229",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا بِشْرُ بْنُ هِلاَلٍ الصَّوَّافُ، حَدَّثَنَا دَاوُدُ بْنُ الزِّبْرِقَانِ، عَنْ بَكْرِ بْنِ خُنَيْسٍ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ زِيَادٍ، عَنْ عَبْدِ اللَّهِ بْنِ يَزِيدَ، عَنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو، قَالَ خَرَجَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ذَاتَ يَوْمٍ مِنْ بَعْضِ حُجَرِهِ فَدَخَلَ الْمَسْجِدَ فَإِذَا هُوَ بِحَلْقَتَيْنِ إِحْدَاهُمَا يَقْرَءُونَ الْقُرْآنَ وَيَدْعُونَ اللَّهَ وَالأُخْرَى يَتَعَلَّمُونَ وَيُعَلِّمُونَ فَقَالَ النَّبِيُّ ـ صلى الله عليه وسلم ـ ‏ \"‏ كُلٌّ عَلَى خَيْرٍ هَؤُلاَءِ يَقْرَءُونَ الْقُرْآنَ وَيَدْعُونَ اللَّهَ فَإِنْ شَاءَ أَعْطَاهُمْ وَإِنْ شَاءَ مَنَعَهُمْ وَهَؤُلاَءِ يَتَعَلَّمُونَ وَيُعَلِّمُونَ وَإِنَّمَا بُعِثْتُ مُعَلِّمًا ‏\"‏ ‏.‏ فَجَلَسَ مَعَهُمْ ‏.‏",
+        "heading": "باب فَضْلِ الْعُلَمَاءِ وَالْحَثِّ عَلَى طَلَبِ الْعِلْمِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah came out of one of his apartments one day and entered the mosque, where he saw two circles, one reciting Qur'an and supplicating to Allah, and the other learning and teaching. The Prophet said: 'Both of them are good. These people are reciting the Qur'an and supplicating to Allah, and if He wills He will give them, and if He wills He will withhold from them. And these people are learning and teaching. Verily I have been sent as a teacher.' Then he sat down with them.\"",
+        "heading": "Chapter: The virtue of the scholars, and encouragement to seek knowledge",
+        "narrator": "It was narrated that 'Abdullah bin 'Amr said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 229",
+      "inBookRef": "Introduction, Hadith 229",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46371,
+      "hadithNumber": "230",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ نُمَيْرٍ، وَعَلِيُّ بْنُ مُحَمَّدٍ، قَالاَ حَدَّثَنَا مُحَمَّدُ بْنُ فُضَيْلٍ، حَدَّثَنَا لَيْثُ بْنُ أَبِي سُلَيْمٍ، عَنْ يَحْيَى بْنِ عَبَّادٍ أَبِي هُبَيْرَةَ الأَنْصَارِيِّ، عَنْ أَبِيهِ، عَنْ زَيْدِ بْنِ ثَابِتٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ نَضَّرَ اللَّهُ امْرَأً سَمِعَ مَقَالَتِي فَبَلَّغَهَا فَرُبَّ حَامِلِ فِقْهٍ غَيْرِ فَقِيهٍ وَرُبَّ حَامِلِ فِقْهٍ إِلَى مَنْ هُوَ أَفْقَهُ مِنْهُ ‏\" ‏ ‏.‏ زَادَ فِيهِ عَلِيُّ بْنُ مُحَمَّدٍ ‏\"‏ ثَلاَثٌ لاَ يُغِلُّ عَلَيْهِنَّ قَلْبُ امْرِئٍ مُسْلِمٍ إِخْلاَصُ الْعَمَلِ لِلَّهِ وَالنُّصْحُ لأَئِمَّةِ الْمُسْلِمِينَ وَلُزُومُ جَمَاعَتِهِمْ ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ بَلَّغَ عِلْمًا"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah said: \"May Allah cause his face to shine, the man who hears what I say and conveys it (to others). There are those who have knowledge but no understanding, and there may be those who convey knowledge to those who have more understanding of it than they do.' \" (One of the narrators) 'Ali bin Muhammed added to it: \"There are three things because of which hatred does not enter the heart of a Muslim: Sincerity in doing an action for the sake of Allah; being sincere towards the rulers of the Muslims; and adhering to the Jama'ah (main body of the Muslims.\"",
+        "heading": "Chapter: He who conveys knowledge",
+        "narrator": "It was narrated from Zaid bin Thabit that:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 230",
+      "inBookRef": "Introduction, Hadith 230",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46372,
+      "hadithNumber": "231",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ نُمَيْرٍ، حَدَّثَنَا أَبِي، عَنْ مُحَمَّدِ بْنِ إِسْحَاقَ، عَنْ عَبْدِ السَّلاَمِ، عَنِ الزُّهْرِيِّ، عَنْ مُحَمَّدِ بْنِ جُبَيْرِ بْنِ مُطْعِمٍ، عَنْ أَبِيهِ، قَالَ قَامَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ بِالْخَيْفِ مِنْ مِنًى فَقَالَ ‏ \"‏ نَضَّرَ اللَّهُ امْرَأً سَمِعَ مَقَالَتِي فَبَلَّغَهَا فَرُبَّ حَامِلِ فِقْهٍ غَيْرِ فَقِيهٍ وَرُبَّ حَامِلِ فِقْهٍ إِلَى مَنْ هُوَ أَفْقَهُ مِنْهُ ‏\" ‏ ‏.‏ حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا خَالِي، يَعْلَى ح وَحَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا سَعِيدُ بْنُ يَحْيَى، قَالاَ حَدَّثَنَا مُحَمَّدُ بْنُ إِسْحَاقَ، عَنِ الزُّهْرِيِّ، عَنْ مُحَمَّدِ بْنِ جُبَيْرِ بْنِ مُطْعِمٍ، عَنْ أَبِيهِ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ بِنَحْوِهِ ‏.‏",
+        "heading": "باب مَنْ بَلَّغَ عِلْمًا"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah stood up at Khaif in Mina and said: 'May Allah cause his face to shine, the man who hears what I say and conveys it (to others). There are those who have knowledge but no understanding, and there may be those who convey knowledge to those who have more understanding of it than they do.'\" (Hasan)Other chains with similar wording.",
+        "heading": "Chapter: He who conveys knowledge",
+        "narrator": "Muhammed bin Jubair bin Mut'im narrated that his father said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 231",
+      "inBookRef": "Introduction, Hadith 231",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46373,
+      "hadithNumber": "232",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، وَمُحَمَّدُ بْنُ الْوَلِيدِ، قَالاَ حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، حَدَّثَنَا شُعْبَةُ، عَنْ سِمَاكٍ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ عَبْدِ اللَّهِ، عَنْ أَبِيهِ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ نَضَّرَ اللَّهُ امْرَأً سَمِعَ مِنَّا حَدِيثًا فَبَلَّغَهُ فَرُبَّ مُبَلَّغٍ أَحْفَظُ مِنْ سَامِعٍ ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ بَلَّغَ عِلْمًا"
+      },
+      "english": {
+        "hadith": "The Prophet said: \"May Allah cause his face to shine, the man who hears a Hadith from us and conveys it, for perhaps the one to whom it is conveyed may remember it better than the one who (first) hears it.\"",
+        "heading": "Chapter: He who conveys knowledge",
+        "narrator": "'Abdur-Rahman bin 'Abdullah narrated from his father that:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 232",
+      "inBookRef": "Introduction, Hadith 232",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46374,
+      "hadithNumber": "233",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ الْقَطَّانُ، - أَمْلاَهُ عَلَيْنَا - حَدَّثَنَا قُرَّةُ بْنُ خَالِدٍ، حَدَّثَنَا مُحَمَّدُ بْنُ سِيرِينَ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ أَبِي بَكْرَةَ، عَنْ أَبِيهِ، وَعَنْ رَجُلٍ، آخَرَ هُوَ أَفْضَلُ فِي نَفْسِي مِنْ عَبْدِ الرَّحْمَنِ عَنْ أَبِي بَكْرَةَ قَالَ خَطَبَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ يَوْمَ النَّحْرِ فَقَالَ ‏ \"‏ لِيُبَلِّغِ الشَّاهِدُ الْغَائِبَ فَإِنَّهُ رُبَّ مُبَلَّغٍ يُبَلَّغُهُ أَوْعَى لَهُ مِنْ سَامِعٍ ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ بَلَّغَ عِلْمًا"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah delivered a religious speech on the Day of Sacrifice and said: 'Let those who are present convey to those who are absent. For perhaps the one to whom it is conveyed will understand it better than the one who (first) hears it.'\"",
+        "heading": "Chapter: He who conveys knowledge",
+        "narrator": "It was narrated that Abu Bakrah said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 233",
+      "inBookRef": "Introduction, Hadith 233",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46375,
+      "hadithNumber": "234",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَبُو أُسَامَةَ، ح وَحَدَّثَنَا إِسْحَاقُ بْنُ مَنْصُورٍ، أَنْبَأَنَا النَّضْرُ بْنُ شُمَيْلٍ، عَنْ بَهْزِ بْنِ حَكِيمٍ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، مُعَاوِيَةَ الْقُشَيْرِيِّ قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ أَلاَ لِيُبَلِّغِ الشَّاهِدُ الْغَائِبَ ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ بَلَّغَ عِلْمًا"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah said: 'Let the one who is present convey to the one who is absent.'\"",
+        "heading": "Chapter: He who conveys knowledge",
+        "narrator": "Bahz bin Hakim narrated from his father that his grandfather Mu'awiyah Al-Qushairi said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 234",
+      "inBookRef": "Introduction, Hadith 234",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46376,
+      "hadithNumber": "235",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَحْمَدُ بْنُ عَبْدَةَ، أَنْبَأَنَا عَبْدُ الْعَزِيزِ بْنُ مُحَمَّدٍ الدَّرَاوَرْدِيُّ، حَدَّثَنِي قُدَامَةُ بْنُ مُوسَى، عَنْ مُحَمَّدِ بْنِ الْحُصَيْنِ التَّمِيمِيِّ، عَنْ أَبِي عَلْقَمَةَ، مَوْلَى ابْنِ عَبَّاسٍ عَنْ يَسَارٍ، مَوْلَى ابْنِ عُمَرَ عَنِ ابْنِ عُمَرَ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ لِيُبَلِّغْ شَاهِدُكُمْ غَائِبَكُمْ ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ بَلَّغَ عِلْمًا"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah said: \"Let those of you who are present convey it to those of you who are absent.\"",
+        "heading": "Chapter: He who conveys knowledge",
+        "narrator": "It was narrated from Ibn 'Umar that:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 235",
+      "inBookRef": "Introduction, Hadith 235",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46377,
+      "hadithNumber": "236",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ إِبْرَاهِيمَ الدِّمَشْقِيُّ، حَدَّثَنَا مُبَشِّرُ بْنُ إِسْمَاعِيلَ الْحَلَبِيُّ، عَنْ مُعَانِ بْنِ رِفَاعَةَ، عَنْ عَبْدِ الْوَهَّابِ بْنِ بُخْتٍ الْمَكِّيِّ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ نَضَّرَ اللَّهُ عَبْدًا سَمِعَ مَقَالَتِي فَوَعَاهَا ثُمَّ بَلَّغَهَا عَنِّي فَرُبَّ حَامِلِ فِقْهٍ غَيْرِ فَقِيهٍ وَرُبَّ حَامِلِ فِقْهٍ إِلَى مَنْ هُوَ أَفْقَهُ مِنْهُ ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ بَلَّغَ عِلْمًا"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah said: 'May Allah cause to flourish a slave (of His) who hears my words and understands them, then he conveys them from me. There are those who have knowledge but no understanding, and there may be those who convey knowledge to those who may have more understanding of it than they do.'\"",
+        "heading": "Chapter: He who conveys knowledge",
+        "narrator": "It was narrated that Anas bin Malik said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 236",
+      "inBookRef": "Introduction, Hadith 236",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46378,
+      "hadithNumber": "237",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا الْحُسَيْنُ بْنُ الْحَسَنِ الْمَرْوَزِيُّ، أَنْبَأَنَا مُحَمَّدُ بْنُ أَبِي عَدِيٍّ، حَدَّثَنَا مُحَمَّدُ بْنُ أَبِي حُمَيْدٍ، حَدَّثَنَا حَفْصُ بْنُ عُبَيْدِ اللَّهِ بْنِ أَنَسٍ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِنَّ مِنَ النَّاسِ مَفَاتِيحَ لِلْخَيْرِ مَغَالِيقَ لِلشَّرِّ وَإِنَّ مِنَ النَّاسِ مَفَاتِيحَ لِلشَّرِّ مَغَالِيقَ لِلْخَيْرِ فَطُوبَى لِمَنْ جَعَلَ اللَّهُ مَفَاتِيحَ الْخَيْرِ عَلَى يَدَيْهِ وَوَيْلٌ لِمَنْ جَعَلَ اللَّهُ مَفَاتِيحَ الشَّرِّ عَلَى يَدَيْهِ ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ كَانَ مِفْتَاحًا لِلْخَيْرِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah said: 'Some people open the door to good and close the door to evil, and some people open the door to evil and close the door to good. Glad tidings to those in whose hands Allah places they keys to good, and woe to those in whose hands Allah places the keys to evil.'\"",
+        "heading": "Chapter: One who opens the door to good",
+        "narrator": "It was narrated that Anas bin Malik said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 237",
+      "inBookRef": "Introduction, Hadith 237",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46379,
+      "hadithNumber": "238",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هَارُونُ بْنُ سَعِيدٍ الأَيْلِيُّ أَبُو جَعْفَرٍ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ وَهْبٍ، أَخْبَرَنِي عَبْدُ الرَّحْمَنِ بْنُ زَيْدِ بْنِ أَسْلَمَ، عَنْ أَبِي حَازِمٍ، عَنْ سَهْلِ بْنِ سَعْدٍ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ إِنَّ هَذَا الْخَيْرَ خَزَائِنُ وَلِتِلْكَ الْخَزَائِنِ مَفَاتِيحُ فَطُوبَى لِعَبْدٍ جَعَلَهُ اللَّهُ مِفْتَاحًا لِلْخَيْرِ مِغْلاَقًا لِلشَّرِّ وَوَيْلٌ لِعَبْدٍ جَعَلَهُ اللَّهُ مِفْتَاحًا لِلشَّرِّ مِغْلاَقًا لِلْخَيْرِ ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ كَانَ مِفْتَاحًا لِلْخَيْرِ"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah said: \"This goodness contains many treasures, and for those there are keys. So glad tidings to the one whom Allah makes a key to good and a lock for evil, and woe to the one whom Allah makes a key to evil and a lock to good.\"",
+        "heading": "Chapter: One who opens the door to good",
+        "narrator": "It was narrated from Sahl bin Sa'd that:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 238",
+      "inBookRef": "Introduction, Hadith 238",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46380,
+      "hadithNumber": "239",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا حَفْصُ بْنُ عُمَرَ، عَنْ عُثْمَانَ بْنِ عَطَاءٍ، عَنْ أَبِيهِ، عَنْ أَبِي الدَّرْدَاءِ، قَالَ سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ إِنَّهُ لَيَسْتَغْفِرُ لِلْعَالِمِ مَنْ فِي السَّمَوَاتِ وَمَنْ فِي الأَرْضِ حَتَّى الْحِيتَانِ فِي الْبَحْرِ ‏\"‏ ‏.‏",
+        "heading": "باب ثَوْابِ مُعَلِّمِ النَّاسِ الْخَيْرَ"
+      },
+      "english": {
+        "hadith": "\"I heard the Messenger of Allah say: 'Everyone in the universe, in the heavens and on earth, prays for forgiveness for the scholar, even the fish in the sea.\"",
+        "heading": "Chapter: The reward of the one teaching the people the good",
+        "narrator": "It was narrated that Abu Dharr said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 239",
+      "inBookRef": "Introduction, Hadith 239",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46381,
+      "hadithNumber": "240",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَحْمَدُ بْنُ عِيسَى الْمِصْرِيُّ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ وَهْبٍ، عَنْ يَحْيَى بْنِ أَيُّوبَ، عَنْ سَهْلِ بْنِ مُعَاذِ بْنِ أَنَسٍ، عَنْ أَبِيهِ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ مَنْ عَلَّمَ عِلْمًا فَلَهُ أَجْرُ مَنْ عَمِلَ بِهِ لاَ يَنْقُصُ مِنْ أَجْرِ الْعَامِلِ ‏\"‏ ‏.‏",
+        "heading": "باب ثَوْابِ مُعَلِّمِ النَّاسِ الْخَيْرَ"
+      },
+      "english": {
+        "hadith": "The Prophet said: \"Whoever teaches some knowledge will have the reward of the one who acts upon it, without that detracting from his reward in the slightest.\"",
+        "heading": "Chapter: The reward of the one teaching the people the good",
+        "narrator": "Sahl bin Mu'adh bin Anas narrated from his father that:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 240",
+      "inBookRef": "Introduction, Hadith 240",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46382,
+      "hadithNumber": "241",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا إِسْمَاعِيلُ بْنُ أَبِي كَرِيمَةَ الْحَرَّانِيُّ، حَدَّثَنَا مُحَمَّدُ بْنُ سَلَمَةَ، عَنْ أَبِي عَبْدِ الرَّحِيمِ، حَدَّثَنِي زَيْدُ بْنُ أَبِي أُنَيْسَةَ، عَنْ زَيْدِ بْنِ أَسْلَمَ، عَنْ عَبْدِ اللَّهِ بْنِ أَبِي قَتَادَةَ، عَنْ أَبِيهِ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ خَيْرُ مَا يُخَلِّفُ الرَّجُلُ مِنْ بَعْدِهِ ثَلاَثٌ وَلَدٌ صَالِحٌ يَدْعُو لَهُ وَصَدَقَةٌ تَجْرِي يَبْلُغُهُ أَجْرُهَا وَعِلْمٌ يُعْمَلُ بِهِ مِنْ بَعْدِهِ ‏\" ‏ ‏. ‏ قَالَ أَبُو الْحَسَنِ وَحَدَّثَنَا أَبُو حَاتِمٍ، حَدَّثَنَا مُحَمَّدُ بْنُ يَزِيدَ بْنِ سِنَانٍ الرَّهَاوِيُّ، حَدَّثَنَا يَزِيدُ بْنُ سِنَانٍ، - يَعْنِي أَبَاهُ - حَدَّثَنِي زَيْدُ بْنُ أَبِي أُنَيْسَةَ، عَنْ فُلَيْحِ بْنِ سُلَيْمَانَ، عَنْ زَيْدِ بْنِ أَسْلَمَ، عَنْ عَبْدِ اللَّهِ بْنِ أَبِي قَتَادَةَ، عَنْ أَبِيهِ، سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ فَذَكَرَ نَحْوَهُ ‏.‏",
+        "heading": "باب ثَوْابِ مُعَلِّمِ النَّاسِ الْخَيْرَ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah said: 'The best things that a man can leave behind are three: A righteous son who will pray for him, ongoing charity whose reward will reach him, and knowledge which is acted upon after his death.'\" (Hasan) Another chain with similar wording.",
+        "heading": "Chapter: The reward of the one teaching the people the good",
+        "narrator": "'Abdullah bin Abu Qatadah narrated that his father said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 241",
+      "inBookRef": "Introduction, Hadith 241",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46383,
+      "hadithNumber": "242",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا مُحَمَّدُ بْنُ وَهْبِ بْنِ عَطِيَّةَ، حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ، حَدَّثَنَا مَرْزُوقُ بْنُ أَبِي الْهُذَيْلِ، حَدَّثَنِي الزُّهْرِيُّ، حَدَّثَنِي أَبُو عَبْدِ اللَّهِ الأَغَرُّ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِنَّ مِمَّا يَلْحَقُ الْمُؤْمِنَ مِنْ عَمَلِهِ وَحَسَنَاتِهِ بَعْدَ مَوْتِهِ عِلْمًا عَلَّمَهُ وَنَشَرَهُ وَوَلَدًا صَالِحًا تَرَكَهُ وَمُصْحَفًا وَرَّثَهُ أَوْ مَسْجِدًا بَنَاهُ أَوْ بَيْتًا لاِبْنِ السَّبِيلِ بَنَاهُ أَوْ نَهْرًا أَجْرَاهُ أَوْ صَدَقَةً أَخْرَجَهَا مِنْ مَالِهِ فِي صِحَّتِهِ وَحَيَاتِهِ يَلْحَقُهُ مِنْ بَعْدِ مَوْتِهِ ‏\"‏ ‏.‏",
+        "heading": "باب ثَوْابِ مُعَلِّمِ النَّاسِ الْخَيْرَ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah said: 'The rewards of the good deeds that will reach a believer after his death are: Knowledge which he taught and spread; a righteous son whom he leaves behind; a copy of the Qur'an that he leaves as a legacy; a mosque that he built; a house that he built for wayfarers; a canal that he dug; or charity that he gave during his lifetime when he was in good health. These deeds will reach him after his death.'\"",
+        "heading": "Chapter: The reward of the one teaching the people the good",
+        "narrator": "It was narrated that Abu Hurairah said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 242",
+      "inBookRef": "Introduction, Hadith 242",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46384,
+      "hadithNumber": "243",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا يَعْقُوبُ بْنُ حُمَيْدِ بْنِ كَاسِبٍ الْمَدَنِيُّ، حَدَّثَنِي إِسْحَاقُ بْنُ إِبْرَاهِيمَ، عَنْ صَفْوَانَ بْنِ سُلَيْمٍ، عَنْ عُبَيْدِ اللَّهِ بْنِ طَلْحَةَ، عَنِ الْحَسَنِ الْبَصْرِيِّ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ أَفْضَلُ الصَّدَقَةِ أَنْ يَتَعَلَّمَ الْمَرْءُ الْمُسْلِمُ عِلْمًا ثُمَّ يُعَلِّمَهُ أَخَاهُ الْمُسْلِمَ ‏\"‏ ‏.‏",
+        "heading": "باب ثَوْابِ مُعَلِّمِ النَّاسِ الْخَيْرَ"
+      },
+      "english": {
+        "hadith": "The Prophet said: \"The best of charity is when a Muslim man gains knowledge, then he teaches it to his Muslim brother.\"",
+        "heading": "Chapter: The reward of the one teaching the people the good",
+        "narrator": "It was narrated from Abu Hurairah that:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 243",
+      "inBookRef": "Introduction, Hadith 243",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46385,
+      "hadithNumber": "244",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا سُوَيْدُ بْنُ عَمْرٍو، عَنْ حَمَّادِ بْنِ سَلَمَةَ، عَنْ ثَابِتٍ، عَنْ شُعَيْبِ بْنِ عَبْدِ اللَّهِ بْنِ عَمْرٍو، عَنْ أَبِيهِ، قَالَ مَا رُئِيَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ يَأْكُلُ مُتَّكِئًا قَطُّ وَلاَ يَطَأُ عَقِبَيْهِ رَجُلاَنِ ‏.‏\nقَالَ أَبُو الْحَسَنِ وَحَدَّثَنَا خَازِمُ بْنُ يَحْيَى، حَدَّثَنَا إِبْرَاهِيمُ بْنُ الْحَجَّاجِ السَّامِيُّ، حَدَّثَنَا حَمَّادُ بْنُ سَلَمَةَ، قَالَ أَبُو الْحَسَنِ وَحَدَّثَنَا إِبْرَاهِيمُ بْنُ نَصْرٍ الْهَمْدَانِيُّ، صَاحِبُ الْقَفِيزِ حَدَّثَنَا مُوسَى بْنُ إِسْمَاعِيلَ، حَدَّثَنَا حَمَّادُ بْنُ سَلَمَةَ، ‏.‏",
+        "heading": "باب مَنْ كَرِهَ أَنْ يُوطَأَ عَقِبَاهُ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah was never seen eating while reclining or making two men walk behind him.\" (Sahih) Other chains with the same meanings.",
+        "heading": "Chapter: He who dislikes having people walk behind him",
+        "narrator": "It was narrated from Shu'aib bin 'Abdullah bin 'Amr that his father said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 244",
+      "inBookRef": "Introduction, Hadith 244",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46386,
+      "hadithNumber": "245",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا أَبُو الْمُغِيرَةِ، حَدَّثَنَا مُعَانُ بْنُ رِفَاعَةَ، حَدَّثَنِي عَلِيُّ بْنُ يَزِيدَ، قَالَ سَمِعْتُ الْقَاسِمَ بْنَ عَبْدِ الرَّحْمَنِ، يُحَدِّثُ عَنْ أَبِي أُمَامَةَ، قَالَ مَرَّ النَّبِيُّ ـ صلى الله عليه وسلم ـ فِي يَوْمٍ شَدِيدِ الْحَرِّ نَحْوَ بَقِيعِ الْغَرْقَدِ وَكَانَ النَّاسُ يَمْشُونَ خَلْفَهُ فَلَمَّا سَمِعَ صَوْتَ النِّعَالِ وَقَرَ ذَلِكَ فِي نَفْسِهِ فَجَلَسَ حَتَّى قَدَّمَهُمْ أَمَامَهُ لِئَلاَّ يَقَعَ فِي نَفْسِهِ شَىْءٌ مِنَ الْكِبْرِ ‏.‏",
+        "heading": "باب مَنْ كَرِهَ أَنْ يُوطَأَ عَقِبَاهُ"
+      },
+      "english": {
+        "hadith": "\"The Prophet walked on a very hot day towards Baqi' Al-Gharqad (graveyard of Al-Madinah), and the people were walking behind him. When he heard the sound of their shoes, it affected his soul so he sat down until he made them go ahead of him, lest that make him feel too proud.\"",
+        "heading": "Chapter: He who dislikes having people walk behind him",
+        "narrator": "It was narrated that Abu Umamah said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 245",
+      "inBookRef": "Introduction, Hadith 245",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46387,
+      "hadithNumber": "246",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، عَنْ سُفْيَانَ، عَنِ الأَسْوَدِ بْنِ قَيْسٍ، عَنْ نُبَيْحٍ الْعَنَزِيِّ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، قَالَ كَانَ النَّبِيُّ ـ صلى الله عليه وسلم ـ إِذَا مَشَى مَشَى أَصْحَابُهُ أَمَامَهُ وَتَرَكُوا ظَهْرَهُ لِلْمَلاَئِكَةِ ‏.‏",
+        "heading": "باب مَنْ كَرِهَ أَنْ يُوطَأَ عَقِبَاهُ"
+      },
+      "english": {
+        "hadith": "\"When the Prophet walked, his Companions would walk in front of him, and he would leave his back for the angels.\"",
+        "heading": "Chapter: He who dislikes having people walk behind him",
+        "narrator": "It was narrarted that Jabir bin 'Abdullah said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 246",
+      "inBookRef": "Introduction, Hadith 246",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46388,
+      "hadithNumber": "247",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الْحَارِثِ بْنِ رَاشِدٍ الْمِصْرِيُّ، حَدَّثَنَا الْحَكَمُ بْنُ عَبْدَةَ، عَنْ أَبِي هَارُونَ الْعَبْدِيِّ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، عَنْ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ سَيَأْتِيكُمْ أَقْوَامٌ يَطْلُبُونَ الْعِلْمَ فَإِذَا رَأَيْتُمُوهُمْ فَقُولُوا لَهُمْ مَرْحَبًا مَرْحَبًا بِوَصِيَّةِ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ وَاقْنُوهُمْ ‏\" ‏ ‏.‏ قُلْتُ لِلْحَكَمِ مَا اقْنُوهُمْ قَالَ عَلِّمُوهُمْ ‏.‏",
+        "heading": "باب الْوَصَاةِ بِطَلَبَةِ الْعِلْمِ"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah said: \"People will come to you seeking knowledge. When you see them say to them, 'Welcome, welcome,' in obedience to the injunctions of the Messenger of Allah and instruct them in knowledge.\"(One of the narrators said) \"I said to Al-Hakam: 'What is 'Iqnuhum?' He said: 'Instruct them.'\"",
+        "heading": "Chapter: The directive regarding seekers of knowledge",
+        "narrator": "Abu Sa'eed Al-Khudri narrated that:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 247",
+      "inBookRef": "Introduction, Hadith 247",
+      "gradeArabic": ""
+    },
+    {
+      "id": 24602,
+      "hadithNumber": "248",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ عَامِرِ بْنِ زُرَارَةَ، حَدَّثَنَا الْمُعَلَّى بْنُ هِلاَلٍ، عَنْ إِسْمَاعِيلَ، قَالَ دَخَلْنَا عَلَى الْحَسَنِ نَعُودُهُ حَتَّى مَلأْنَا الْبَيْتَ فَقَبَضَ رِجْلَيْهِ ثُمَّ قَالَ دَخَلْنَا عَلَى أَبِي هُرَيْرَةَ نَعُودُهُ حَتَّى مَلأْنَا الْبَيْتَ فَقَبَضَ رِجْلَيْهِ ثُمَّ قَالَ دَخَلْنَا عَلَى رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ حَتَّى مَلأْنَا الْبَيْتَ وَهُوَ مُضْطَجِعٌ لِجَنْبِهِ فَلَمَّا رَآنَا قَبَضَ رِجْلَيْهِ ثُمَّ قَالَ ‏ \"‏ إِنَّهُ سَيَأْتِيكُمْ أَقْوَامٌ مِنْ بَعْدِي يَطْلُبُونَ الْعِلْمَ فَرَحِّبُوا بِهِمْ وَحَيُّوهُمْ وَعَلِّمُوهُمْ ‏\"‏ ‏.‏ قَالَ فَأَدْرَكْنَا وَاللَّهِ أَقْوَامًا مَا رَحَّبُوا بِنَا وَلاَ حَيَّوْنَا وَلاَ عَلَّمُونَا إِلاَّ بَعْدَ أَنْ كُنَّا نَذْهَبُ إِلَيْهِمْ فَيَجْفُونَا ‏.‏",
+        "heading": "باب الْوَصَاةِ بِطَلَبَةِ الْعِلْمِ"
+      },
+      "english": {
+        "hadith": "\"We entered upon Hasan to inquire after him until we filled the house. He tucked up his legs, the he (hasan) said: 'We entered upon Abu Hurairah to inquire after him until we filled the house. He (Abu Hurairah) tucked up his legs and said: \"We entered upon the Messenger of Allah until we filled the house. He was lying on his side, but when he saw us he tucked up his legs then he said: 'After I am gone, there will come to you people seeking knowledge. Welcome them, greet them and teach them.'\" (Maudu')A narrator said: By Allah! We came across some people who did not welcome us, greet us, nor teach us unil we used to go to them, then they treated us rudely.",
+        "heading": "Chapter: The directive regarding seekers of knowledge",
+        "narrator": "It was narrated that Isma'il said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 248",
+      "inBookRef": "Introduction, Hadith 248",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46389,
+      "hadithNumber": "249",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا عَمْرُو بْنُ مُحَمَّدٍ الْعَنْقَزِيُّ، أَنْبَأَنَا سُفْيَانُ، عَنْ أَبِي هَارُونَ الْعَبْدِيِّ، قَالَ كُنَّا إِذَا أَتَيْنَا أَبَا سَعِيدٍ الْخُدْرِيَّ قَالَ مَرْحَبًا بِوَصِيَّةِ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ ‏.‏ إِنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ لَنَا ‏ \"‏ إِنَّ النَّاسَ لَكُمْ تَبَعٌ وَإِنَّهُمْ سَيَأْتُونَكُمْ مِنْ أَقْطَارِ الأَرْضِ يَتَفَقَّهُونَ فِي الدِّينِ فَإِذَا جَاءُوكُمْ فَاسْتَوْصُوا بِهِمْ خَيْرًا ‏\"‏ ‏.‏",
+        "heading": "باب الْوَصَاةِ بِطَلَبَةِ الْعِلْمِ"
+      },
+      "english": {
+        "hadith": "\"When we came to Abu Sa'eed Al-Khudri, he would say: 'Welcome, in accordance with the injunction of the Messenger of Allah, for the Messenger of Allah said to us: \"The people will follow you; they will come to you from all parts of the earth seeking to understand the religion. So when they come to you, take care of them.\"",
+        "heading": "Chapter: The directive regarding seekers of knowledge",
+        "narrator": "It was narrated that Abu Harun Al-'Abdi said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 249",
+      "inBookRef": "Introduction, Hadith 249",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46390,
+      "hadithNumber": "250",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَبُو خَالِدٍ الأَحْمَرُ، عَنِ ابْنِ عَجْلاَنَ، عَنْ سَعِيدِ بْنِ أَبِي سَعِيدٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ كَانَ مِنْ دُعَاءِ النَّبِيِّ ـ صلى الله عليه وسلم ـ ‏\"‏ اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عِلْمٍ لاَ يَنْفَعُ وَمِنْ دُعَاءٍ لاَ يُسْمَعُ وَمَنْ قَلْبٍ لاَ يَخْشَعُ وَمِنْ نَفْسٍ لاَ تَشْبَعُ ‏\"‏ ‏.‏",
+        "heading": "باب الاِنْتِفَاعِ بِالْعِلْمِ وَالْعَمَلِ بِهِ"
+      },
+      "english": {
+        "hadith": "\"One of the supplications that the Prophet used to say was: 'Allahumma, inni a'udhu bika min 'ilmin la yanfa'u, wa mindu'a'in la yusma'u, wa min qalbin la yakhsha'u, wa min nafsin la tashba'u [O Allah, I seek refuge with You from knowledge that is of no benefit, from a supplication that is not heard, from a heart that does not fear (You) and from a soul that is not satisfied].'\"",
+        "heading": "Chapter: Gaining benefit from knowledge and acting in accordance with it",
+        "narrator": "It was narrated that Abu Hurairah said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 250",
+      "inBookRef": "Introduction, Hadith 250",
+      "gradeArabic": ""
+    }
+  ]
+}

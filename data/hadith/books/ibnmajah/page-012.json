@@ -1,0 +1,1265 @@
+{
+  "book": {
+    "slug": "ibnmajah",
+    "name": "Sunan Ibn Majah",
+    "arabicName": "سنن ابن ماجه",
+    "languagePair": "arabic_english",
+    "hadithCount": 4345
+  },
+  "page": 12,
+  "perPage": 50,
+  "total": 4345,
+  "totalPages": 87,
+  "hadiths": [
+    {
+      "id": 46667,
+      "hadithNumber": "551",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الْمُصَفَّى الْحِمْصِيُّ، قَالَ حَدَّثَنَا بَقِيَّةُ، عَنْ جَرِيرِ بْنِ يَزِيدَ، قَالَ حَدَّثَنِي مُنْذِرٌ، حَدَّثَنِي مُحَمَّدُ بْنُ الْمُنْكَدِرِ، عَنْ جَابِرٍ، قَالَ مَرَّ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ بِرَجُلٍ يَتَوَضَّأُ وَيَغْسِلُ خُفَّيْهِ فَقَالَ بِيَدِهِ كَأَنَّهُ دَفَعَهُ ‏\"‏ إِنَّمَا أُمِرْتَ بِالْمَسْحِ ‏\"‏ ‏.‏ وَقَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ بِيَدِهِ هَكَذَا مِنْ أَطْرَافِ الأَصَابِعِ إِلَى أَصْلِ السَّاقِ وَخَطَّطَ بِالأَصَابِعِ ‏.‏",
+        "heading": "باب فِي مَسْحِ أَعْلَى الْخُفِّ وَأَسْفَلِهِ ‏"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah passed by a man who was performing ablution and washing his leather socks. He gestures with his hand, (and said): 'Rather I have been commanded to wipe them.' The Messenger of Allah gestured with his hand like this, from the tips of the toes to the base of the shin, tracing lines with his fingers.\"",
+        "heading": "Chapter: Wiping the top and the bottom of the leather socks",
+        "narrator": "It was narrated that Jabir said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 551",
+      "inBookRef": "Book 1, Hadith 285",
+      "gradeArabic": ""
+    },
+    {
+      "id": 24906,
+      "hadithNumber": "552",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، حَدَّثَنَا شُعْبَةُ، عَنِ الْحَكَمِ، قَالَ سَمِعْتُ الْقَاسِمَ بْنَ مُخَيْمِرَةَ، عَنْ شُرَيْحِ بْنِ هَانِئٍ، قَالَ سَأَلْتُ عَائِشَةَ عَنِ الْمَسْحِ، عَلَى الْخُفَّيْنِ فَقَالَتِ ائْتِ عَلِيًّا فَسَلْهُ فَإِنَّهُ أَعْلَمُ بِذَلِكَ مِنِّي ‏.‏ فَأَتَيْتُ عَلِيًّا فَسَأَلْتُهُ عَنِ الْمَسْحِ فَقَالَ كَانَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ يَأْمُرُنَا أَنْ نَمْسَحَ لِلْمُقِيمِ يَوْمًا وَلَيْلَةً وَلِلْمُسَافِرِ ثَلاَثَةَ أَيَّامٍ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي التَّوْقِيتِ فِي الْمَسْحِ لِلْمُقِيمِ وَالْمُسَافِرِ ‏"
+      },
+      "english": {
+        "hadith": "\"I asked 'Aishah about wiping over the leather socks and she said: 'Go to 'Ali and ask him, for he knows more about that than I do.' So I went to 'Ali and asked him about wiping. He said: 'The Messenger of Allah used to tell us that the resident could wipe for one day and one night, and the traveler could do so for three days.'\"",
+        "heading": "Chapter: What was narrated concerning the period of wiping for residents and travelers",
+        "narrator": "It was narrated that Shuraih bin Hani' said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 552",
+      "inBookRef": "Book 1, Hadith 286",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46668,
+      "hadithNumber": "553",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا سُفْيَانُ، عَنْ أَبِيهِ، عَنْ إِبْرَاهِيمَ التَّيْمِيِّ، عَنْ عَمْرِو بْنِ مَيْمُونٍ، عَنْ خُزَيْمَةَ بْنِ ثَابِتٍ، قَالَ جَعَلَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ لِلْمُسَافِرِ ثَلاَثًا وَلَوْ مَضَى السَّائِلُ عَلَى مَسْأَلَتِهِ لَجَعَلَهَا خَمْسًا ‏.‏",
+        "heading": "باب مَا جَاءَ فِي التَّوْقِيتِ فِي الْمَسْحِ لِلْمُقِيمِ وَالْمُسَافِرِ ‏"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah set a time limit for the traveler of three days, and if the questioner had persisted in asking, he would have made it five (days).\"",
+        "heading": "Chapter: What was narrated concerning the period of wiping for residents and travelers",
+        "narrator": "It was narrated that Khuzaimah bin Thabit said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 553",
+      "inBookRef": "Book 1, Hadith 287",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46669,
+      "hadithNumber": "554",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، حَدَّثَنَا شُعْبَةُ، عَنْ سَلَمَةَ بْنِ كُهَيْلٍ، قَالَ سَمِعْتُ إِبْرَاهِيمَ التَّيْمِيَّ، يُحَدِّثُ عَنِ الْحَارِثِ بْنِ سُوَيْدٍ، عَنْ عَمْرِو بْنِ مَيْمُونٍ، عَنْ خُزَيْمَةَ بْنِ ثَابِتٍ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ ثَلاَثَةُ أَيَّامٍ - أَحْسِبُهُ قَالَ - وَلَيَالِيهِنَّ لِلْمُسَافِرِ فِي الْمَسْحِ عَلَى الْخُفَّيْنِ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي التَّوْقِيتِ فِي الْمَسْحِ لِلْمُقِيمِ وَالْمُسَافِرِ ‏"
+      },
+      "english": {
+        "hadith": "The Prophet said: \"Three days.\" I think he said, \"And three nights during which the traveler may wipe over his leather socks.\"",
+        "heading": "Chapter: What was narrated concerning the period of wiping for residents and travelers",
+        "narrator": "It was narrated from Khuzaimah bin Thabit that:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 554",
+      "inBookRef": "Book 1, Hadith 288",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46670,
+      "hadithNumber": "555",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَأَبُو كُرَيْبٍ قَالَ حَدَّثَنَا زَيْدُ بْنُ الْحُبَابِ، قَالَ حَدَّثَنَا عُمَرُ بْنُ عَبْدِ اللَّهِ بْنِ أَبِي خَثْعَمٍ الثُّمَالِيُّ، قَالَ حَدَّثَنَا يَحْيَى بْنُ أَبِي كَثِيرٍ، عَنْ أَبِي سَلَمَةَ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالُوا يَا رَسُولَ اللَّهِ مَا الطُّهُورُ عَلَى الْخُفَّيْنِ قَالَ ‏ \"‏ لِلْمُسَافِرِ ثَلاَثَةُ أَيَّامٍ وَلَيَالِيهِنَّ وَلِلْمُقِيمِ يَوْمٌ وَلَيْلَةٌ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي التَّوْقِيتِ فِي الْمَسْحِ لِلْمُقِيمِ وَالْمُسَافِرِ ‏"
+      },
+      "english": {
+        "hadith": "\"They said: 'O Messenger of Allah! What about the purification of the leather socks?' He said: 'For the traveler it is three days and nights, and for the resident it is one day and one night.'\"",
+        "heading": "Chapter: What was narrated concerning the period of wiping for residents and travelers",
+        "narrator": "It was narrated that Abu Hurairah said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 555",
+      "inBookRef": "Book 1, Hadith 289",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46671,
+      "hadithNumber": "556",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، وَبِشْرُ بْنُ هِلاَلٍ الصَّوَّافُ، قَالاَ حَدَّثَنَا عَبْدُ الْوَهَّابِ بْنُ عَبْدِ الْمَجِيدِ، قَالَ حَدَّثَنَا الْمُهَاجِرُ أَبُو مَخْلَدٍ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ أَبِي بَكْرَةَ، عَنْ أَبِيهِ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ أَنَّهُ رَخَّصَ لِلْمُسَافِرِ إِذَا تَوَضَّأَ وَلَبِسَ خُفَّيْهِ ثُمَّ أَحْدَثَ وُضُوءًا أَنْ يَمْسَحَ ثَلاَثَةَ أَيَّامٍ وَلَيَالِيَهُنَّ وَلِلْمُقِيمِ يَوْمًا وَلَيْلَةً ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي التَّوْقِيتِ فِي الْمَسْحِ لِلْمُقِيمِ وَالْمُسَافِرِ ‏"
+      },
+      "english": {
+        "hadith": "The Prophet granted a concession to travelers: \"If a traveler performed ablution and put on leather socks, then he performed a fresh ablution, he could wipe over the leather socks for three days and nights; the resident could do so for one day and one night.\"",
+        "heading": "Chapter: What was narrated concerning the period of wiping for residents and travelers",
+        "narrator": "It was narrated from 'Abdur-Rahman bin Abu Bakrah, from his father, that:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 556",
+      "inBookRef": "Book 1, Hadith 290",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46672,
+      "hadithNumber": "557",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا حَرْمَلَةُ بْنُ يَحْيَى، وَعَمْرُو بْنُ سَوَّادٍ الْمِصْرِيَّانِ، قَالاَ حَدَّثَنَا عَبْدُ اللَّهِ بْنُ وَهْبٍ، أَنْبَأَنَا يَحْيَى بْنُ أَيُّوبَ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ رَزِينٍ، عَنْ مُحَمَّدِ بْنِ يَزِيدَ بْنِ أَبِي زِيَادٍ، عَنْ أَيُّوبَ بْنِ قَطَنٍ، عَنْ عُبَادَةَ بْنِ نُسَىٍّ، عَنْ أُبَىِّ بْنِ عِمَارَةَ، - وَكَانَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ قَدْ صَلَّى فِي بَيْتِهِ الْقِبْلَتَيْنِ كِلْتَيْهِمَا - أَنَّهُ قَالَ لِرَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ أَمْسَحُ عَلَى الْخُفَّيْنِ قَالَ ‏ \"‏ نَعَمْ ‏\"‏ ‏.‏ قَالَ يَوْمًا قَالَ ‏\"‏ وَيَوْمَيْنِ ‏\"‏ ‏.‏ قَالَ وَثَلاَثًا حَتَّى بَلَغَ سَبْعًا قَالَ لَهُ ‏\"‏ وَمَا بَدَا لَكَ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْمَسْحِ بِغَيْرِ تَوْقِيتٍ ‏"
+      },
+      "english": {
+        "hadith": "He said to the Messenger of Allah: \"Can I wipe over my leather socks?\" He said: \"Yes.\" He said: \"For one day?\" He said: \"For two days?\" He said: \"For three?\" And so on, until the number reached seven. He (the Prophet) said: \"For as long as you see fit.\"",
+        "heading": "Chapter: Concerning wiping over the leather socks with no time limit",
+        "narrator": "It was narrated from Ubayy bin 'Imarah, in whose house the Messenger of Allah performed prayer facing both prayer direction, that :"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 557",
+      "inBookRef": "Book 1, Hadith 291",
+      "gradeArabic": ""
+    },
+    {
+      "id": 24912,
+      "hadithNumber": "558",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَحْمَدُ بْنُ يُوسُفَ السُّلَمِيُّ، حَدَّثَنَا أَبُو عَاصِمٍ، حَدَّثَنَا حَيْوَةُ بْنُ شُرَيْحٍ، عَنْ يَزِيدَ بْنِ أَبِي حَبِيبٍ، عَنِ الْحَكَمِ بْنِ عَبْدِ اللَّهِ الْبَلَوِيِّ، عَنْ عَلِيِّ بْنِ رَبَاحٍ اللَّخْمِيِّ، عَنْ عُقْبَةَ بْنِ عَامِرٍ الْجُهَنِيِّ، أَنَّهُ قَدِمَ عَلَى عُمَرَ بْنِ الْخَطَّابِ مِنْ مِصْرَ فَقَالَ مُنْذُ كَمْ لَمْ تَنْزِعْ خُفَّيْكَ قَالَ مِنَ الْجُمُعَةِ إِلَى الْجُمُعَةِ ‏.‏ قَالَ أَصَبْتَ السُّنَّةَ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْمَسْحِ بِغَيْرِ تَوْقِيتٍ ‏"
+      },
+      "english": {
+        "hadith": "He came to 'Umar bin Khattab from Egypt. 'Umar said: \"How long has it been since you have taken off your leather socks?\" He said: \"From one Friday to the next.\" He said: \"You have acted in accordance with the Sunnah.\"",
+        "heading": "Chapter: Concerning wiping over the leather socks with no time limit",
+        "narrator": "It was narrated from 'Uqbah bin 'Amir Al-Juhani that:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 558",
+      "inBookRef": "Book 1, Hadith 292",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46673,
+      "hadithNumber": "559",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا سُفْيَانُ، عَنْ أَبِي قَيْسٍ الأَوْدِيِّ، عَنِ الْهُزَيْلِ بْنِ شُرَحْبِيلَ، عَنِ الْمُغِيرَةِ بْنِ شُعْبَةَ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ تَوَضَّأَ وَمَسَحَ عَلَى الْجَوْرَبَيْنِ وَالنَّعْلَيْنِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْمَسْحِ عَلَى الْجَوْرَبَيْنِ وَالنَّعْلَيْنِ ‏"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah performed ablution and wiped over his socks and his sandals.",
+        "heading": "Chapter: Concerning wiping over the socks and the sandals",
+        "narrator": "It was narrated from Mughirah bin Shu'bah that:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 559",
+      "inBookRef": "Book 1, Hadith 293",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46674,
+      "hadithNumber": "560",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا مُعَلَّى بْنُ مَنْصُورٍ، وَبِشْرُ بْنُ آدَمَ، قَالاَ حَدَّثَنَا عِيسَى بْنُ يُونُسَ، عَنْ عِيسَى بْنِ سِنَانٍ، عَنِ الضَّحَّاكِ بْنِ عَبْدِ الرَّحْمَنِ بْنِ عَرْزَبٍ، عَنْ أَبِي مُوسَى الأَشْعَرِيِّ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ تَوَضَّأَ وَمَسَحَ عَلَى الْجَوْرَبَيْنِ وَالنَّعْلَيْنِ ‏.‏ قَالَ الْمُعَلَّى فِي حَدِيثِهِ لاَ أَعْلَمُهُ إِلاَّ قَالَ وَالنَّعْلَيْنِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْمَسْحِ عَلَى الْجَوْرَبَيْنِ وَالنَّعْلَيْنِ ‏"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah performed ablution and wiped over his socks and his sandals.",
+        "heading": "Chapter: Concerning wiping over the socks and the sandals",
+        "narrator": "It was narrated from Abu Musa Al-Ash'ari that:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 560",
+      "inBookRef": "Book 1, Hadith 294",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46675,
+      "hadithNumber": "561",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا عِيسَى بْنُ يُونُسَ، عَنِ الأَعْمَشِ، عَنِ الْحَكَمِ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ أَبِي لَيْلَى، عَنْ كَعْبِ بْنِ عُجْرَةَ، عَنْ بِلاَلٍ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ مَسَحَ عَلَى الْخُفَّيْنِ وَالْخِمَارِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْمَسْحِ عَلَى الْعِمَامَةِ ‏"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah wiped over his leather socks and his head cover (i.e., over the Imamah).",
+        "heading": "Chapter: What was narrated concerning wiping over the turban",
+        "narrator": "It was narrated from Bilal that:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 561",
+      "inBookRef": "Book 1, Hadith 295",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46676,
+      "hadithNumber": "562",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا دُحَيْمٌ، حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ، حَدَّثَنَا الأَوْزَاعِيُّ، ح وَحَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا مُحَمَّدُ بْنُ مُصْعَبٍ، حَدَّثَنَا الأَوْزَاعِيُّ، حَدَّثَنَا يَحْيَى بْنُ أَبِي كَثِيرٍ، حَدَّثَنَا أَبُو سَلَمَةَ، عَنْ جَعْفَرِ بْنِ عَمْرٍو، عَنْ أَبِيهِ، قَالَ رَأَيْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَمْسَحُ عَلَى الْخُفَّيْنِ وَالْعِمَامَةِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْمَسْحِ عَلَى الْعِمَامَةِ ‏"
+      },
+      "english": {
+        "hadith": "\"I saw the Messenger of Allah wiping over his leather socks and turban.\"",
+        "heading": "Chapter: What was narrated concerning wiping over the turban",
+        "narrator": "It was narrated from Ja'far bin 'Amr that his father said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 562",
+      "inBookRef": "Book 1, Hadith 296",
+      "gradeArabic": ""
+    },
+    {
+      "id": 24917,
+      "hadithNumber": "563",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا يُونُسُ بْنُ مُحَمَّدٍ، عَنْ دَاوُدَ بْنِ أَبِي الْفُرَاتِ، عَنْ مُحَمَّدِ بْنِ زَيْدٍ، عَنْ أَبِي شُرَيْحٍ، عَنْ أَبِي مُسْلِمٍ، مَوْلَى زَيْدِ بْنِ صُوحَانَ قَالَ كُنْتُ مَعَ سَلْمَانَ فَرَأَى رَجُلاً يَنْزِعُ خُفَّيْهِ لِلْوُضُوءِ فَقَالَ لَهُ سَلْمَانُ امْسَحْ عَلَى خُفَّيْكَ وَعَلَى خِمَارِكَ وَبِنَاصِيَتِكَ فَإِنِّي رَأَيْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَمْسَحُ عَلَى الْخُفَّيْنِ وَالْخِمَارِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْمَسْحِ عَلَى الْعِمَامَةِ ‏"
+      },
+      "english": {
+        "hadith": "\"I was with Salman, and he saw a man removing his leather socks for ablution. Salman said to him\" 'Wipe over your leather socks and your head cover, and your forehead, for I saw the Messenger of Allah wiping over his leather socks and head cover.'\"",
+        "heading": "Chapter: What was narrated concerning wiping over the turban",
+        "narrator": "It was narrated that Abu Muslim, the freed slave of Zaid bin Suhan, said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 563",
+      "inBookRef": "Book 1, Hadith 297",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46677,
+      "hadithNumber": "564",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو طَاهِرٍ، أَحْمَدُ بْنُ عَمْرِو بْنِ السَّرْحِ حَدَّثَنَا عَبْدُ اللَّهِ بْنُ وَهْبٍ، حَدَّثَنَا مُعَاوِيَةُ بْنُ صَالِحٍ، عَنْ عَبْدِ الْعَزِيزِ بْنِ مُسْلِمٍ، عَنْ أَبِي مَعْقِلٍ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ رَأَيْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ تَوَضَّأَ وَعَلَيْهِ عِمَامَةٌ قِطْرِيَّةٌ فَأَدْخَلَ يَدَهُ مِنْ تَحْتِ الْعِمَامَةِ فَمَسَحَ مُقَدَّمَ رَأْسِهِ وَلَمْ يَنْقُضِ الْعِمَامَةَ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْمَسْحِ عَلَى الْعِمَامَةِ ‏"
+      },
+      "english": {
+        "hadith": "\"I saw the Messenger of Allah performing ablution, wearing a Qatari turban. He put his hand beneath the turban and wiped the front part of his head, and he did not take the turban off.\"",
+        "heading": "Chapter: What was narrated concerning wiping over the turban",
+        "narrator": "It was narrated that Anas bin Malik said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 564",
+      "inBookRef": "Book 1, Hadith 298",
+      "gradeArabic": ""
+    },
+    {
+      "id": 24919,
+      "hadithNumber": "565",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ رُمْحٍ، حَدَّثَنَا اللَّيْثُ بْنُ سَعْدٍ، عَنِ ابْنِ شِهَابٍ، عَنْ عُبَيْدِ اللَّهِ بْنِ عَبْدِ اللَّهِ، عَنْ عَمَّارِ بْنِ يَاسِرٍ، أَنَّهُ قَالَ سَقَطَ عِقْدُ عَائِشَةَ فَتَخَلَّفَتْ لاِلْتِمَاسِهِ فَانْطَلَقَ أَبُو بَكْرٍ إِلَى عَائِشَةَ فَتَغَيَّظَ عَلَيْهَا فِي حَبْسِهَا النَّاسَ فَأَنْزَلَ اللَّهُ عَزَّ وَجَلَّ الرُّخْصَةَ فِي التَّيَمُّمِ ‏.‏ قَالَ فَمَسَحْنَا يَوْمَئِذٍ إِلَى الْمَنَاكِبِ ‏.‏ قَالَ فَانْطَلَقَ أَبُو بَكْرٍ إِلَى عَائِشَةَ فَقَالَ مَا عَلِمْتُ إِنَّكِ لَمُبَارَكَةٌ ‏.‏",
+        "heading": "باب مَا جَاءَ في السبب (فِي التَّيَمُّمِ) ‏"
+      },
+      "english": {
+        "hadith": "\"Aishah dropped a necklace and stayed behind to look for it. Abu Bakr went to 'Aishah and got angry with her for keeping the people waiting. Then Allah revealed the concession allowing dry ablution, so we wiped our arms up to the shoulders. Abu Bakr went to 'Aishah and said: 'I did not know that you are blessed.'\"",
+        "heading": "Chapter: What was narrated concerning the cause (of dry ablution)",
+        "narrator": "It was narrated that 'Ammar bin Yasir said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 565",
+      "inBookRef": "Book 1, Hadith 299",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46678,
+      "hadithNumber": "566",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ أَبِي عُمَرَ الْعَدَنِيُّ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ عَمْرٍو، عَنِ الزُّهْرِيِّ، عَنْ عُبَيْدِ اللَّهِ بْنِ عَبْدِ اللَّهِ، عَنْ أَبِيهِ، عَنْ عَمَّارِ بْنِ يَاسِرٍ، قَالَ تَيَمَّمْنَا مَعَ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ إِلَى الْمَنَاكِبِ ‏.‏",
+        "heading": "باب مَا جَاءَ في السبب (فِي التَّيَمُّمِ) ‏"
+      },
+      "english": {
+        "hadith": "\"We did dry ablution with the Messenger of Allah, (wiping our arms) up to our shoulders.\"",
+        "heading": "Chapter: What was narrated concerning the cause (of dry ablution)",
+        "narrator": "It was narrated that 'Ammar [bin Yasir] said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 566",
+      "inBookRef": "Book 1, Hadith 300",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46679,
+      "hadithNumber": "567",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا يَعْقُوبُ بْنُ حُمَيْدِ بْنِ كَاسِبٍ، حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ أَبِي حَازِمٍ، ح وَحَدَّثَنَا أَبُو إِسْحَاقَ الْهَرَوِيُّ، حَدَّثَنَا إِسْمَاعِيلُ بْنُ جَعْفَرٍ، جَمِيعًا عَنِ الْعَلاَءِ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ جُعِلَتْ لِيَ الأَرْضُ مَسْجِدًا وَطَهُورًا ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ في السبب (فِي التَّيَمُّمِ) ‏"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah said: \"the earth has been made for me a place of worship and a means of purification.\"",
+        "heading": "Chapter: What was narrated concerning the cause (of dry ablution)",
+        "narrator": "It was narrated from Abu Hurairah that:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 567",
+      "inBookRef": "Book 1, Hadith 301",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46680,
+      "hadithNumber": "568",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَبُو أُسَامَةَ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ، أَنَّهَا اسْتَعَارَتْ مِنْ أَسْمَاءَ قِلاَدَةً فَهَلَكَتْ فَأَرْسَلَ النَّبِيُّ ـ صلى الله عليه وسلم ـ أُنَاسًا فِي طَلَبِهَا فَأَدْرَكَتْهُمُ الصَّلاَةُ فَصَلَّوْا بِغَيْرِ وُضُوءٍ فَلَمَّا أَتَوُا النَّبِيَّ ـ صلى الله عليه وسلم ـ شَكَوْا ذَلِكَ إِلَيْهِ فَنَزَلَتْ آيَةُ التَّيَمُّمِ فَقَالَ أُسَيْدُ بْنُ حُضَيْرٍ جَزَاكِ اللَّهُ خَيْرًا فَوَاللَّهِ مَا نَزَلَ بِكِ أَمْرٌ قَطُّ إِلاَّ جَعَلَ اللَّهُ لَكِ مِنْهُ مَخْرَجًا وَجَعَلَ لِلْمُسْلِمِينَ فِيهِ بَرَكَةً ‏.‏",
+        "heading": "باب مَا جَاءَ في السبب (فِي التَّيَمُّمِ) ‏"
+      },
+      "english": {
+        "hadith": "She borrowed a necklace from Asma', and she lost it. The Prophet sent some people to look for it, and the time for prayer came so they prayed without ablution. When they came to the Prophet they complained to him about that, then the Verse of dry ablution was revealed. Usaid bin Hudair said: \"May Allah reward you with good, for by Allah, nothing ever happens to you but Allah grants you a way out and blesses the Muslims thereby.\"",
+        "heading": "Chapter: What was narrated concerning the cause (of dry ablution)",
+        "narrator": "It was narrated from 'Aishah that:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 568",
+      "inBookRef": "Book 1, Hadith 302",
+      "gradeArabic": ""
+    },
+    {
+      "id": 24923,
+      "hadithNumber": "569",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، حَدَّثَنَا شُعْبَةُ، عَنِ الْحَكَمِ، عَنْ ذَرٍّ، عَنْ سَعِيدِ بْنِ عَبْدِ الرَّحْمَنِ بْنِ أَبْزَى، عَنْ أَبِيهِ، أَنَّ رَجُلاً، أَتَى عُمَرَ بْنَ الْخَطَّابِ فَقَالَ إِنِّي أَجْنَبْتُ فَلَمْ أَجِدِ الْمَاءَ ‏.‏ فَقَالَ عُمَرُ لاَ تُصَلِّ ‏.‏ فَقَالَ عَمَّارُ بْنُ يَاسِرٍ أَمَا تَذْكُرُ يَا أَمِيرَ الْمُؤْمِنِينَ إِذْ أَنَا وَأَنْتَ فِي سَرِيَّةٍ فَأَجْنَبْنَا فَلَمْ نَجِدِ الْمَاءَ فَأَمَّا أَنْتَ فَلَمْ تُصَلِّ وَأَمَّا أَنَا فَتَمَعَّكْتُ فِي التُّرَابِ فَصَلَّيْتُ فَلَمَّا أَتَيْتُ النَّبِيَّ ـ صلى الله عليه وسلم ـ فَذَكَرْتُ ذَلِكَ لَهُ ‏.‏ فَقَالَ ‏\"‏ إِنَّمَا كَانَ يَكْفِيكَ ‏\"‏ ‏.‏ وَضَرَبَ النَّبِيُّ ـ صلى الله عليه وسلم ـ بِيَدَيْهِ إِلَى الأَرْضِ ثُمَّ نَفَخَ فِيهِمَا وَمَسَحَ بِهِمَا وَجْهَهُ وَكَفَّيْهِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي التَّيَمُّمِ ضَرْبَةً وَاحِدَةً ‏"
+      },
+      "english": {
+        "hadith": "A man came to 'Umar bin khattab and said: \"I became impure following sexual emission and cannot find any water.\" 'Umar said to him: \"Do not pray.\" But 'Ammar bin Yasir said: \"Do you not remember, O Commander of the Believers, when you and I were on a military expedition and we became sexually impure and could not find water? As for you, you did not pray, but I rolled in the dust and then prayed. When I came to the Prophet and told him what had happened, he said: 'It would have been enough for you (to do this).' (Then demonstrating) the Prophet struck the ground with his hands, then blew on hem, and wiped his face and palms with them.\"",
+        "heading": "Chapter: What was narrated of dry ablution with one strike",
+        "narrator": "It was narrated from Sa'eed bin 'Abdur-Rahman bin Abza from his father, that:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 569",
+      "inBookRef": "Book 1, Hadith 303",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46681,
+      "hadithNumber": "570",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عُثْمَانُ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا حُمَيْدُ بْنُ عَبْدِ الرَّحْمَنِ، عَنِ ابْنِ أَبِي لَيْلَى، عَنِ الْحَكَمِ، وَسَلَمَةَ بْنِ كُهَيْلٍ، أَنَّهُمَا سَأَلاَ عَبْدَ اللَّهِ بْنَ أَبِي أَوْفَى عَنِ التَّيَمُّمِ، فَقَالَ أَمَرَ النَّبِيُّ ـ صلى الله عليه وسلم ـ عَمَّارًا أَنْ يَفْعَلَ هَكَذَا وَضَرَبَ بِيَدَيْهِ إِلَى الأَرْضِ ثُمَّ نَفَضَهُمَا وَمَسَحَ عَلَى وَجْهِهِ ‏.‏ قَالَ الْحَكَمُ وَيَدَيْهِ ‏.‏ وَقَالَ سَلَمَةُ وَمِرْفَقَيْهِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي التَّيَمُّمِ ضَرْبَةً وَاحِدَةً ‏"
+      },
+      "english": {
+        "hadith": "They asked 'Abdullah bin Abi Awfa about dry ablution. He said: \"The Prophet commanded 'Ammar to do like this;' and he struck the ground with his palms, shook the dust off and wiped his face. (Da'if)Hakam said, \"and his hands,\" Salamah said, \"and his elbows.\"",
+        "heading": "Chapter: What was narrated of dry ablution with one strike",
+        "narrator": "It was narrated from Hakam and Salamah in Kuhail that:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 570",
+      "inBookRef": "Book 1, Hadith 304",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46682,
+      "hadithNumber": "571",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو الطَّاهِرِ، أَحْمَدُ بْنُ عَمْرِو بْنِ السَّرْحِ الْمِصْرِيُّ حَدَّثَنَا عَبْدُ اللَّهِ بْنُ وَهْبٍ، أَنْبَأَنَا يُونُسُ بْنُ يَزِيدَ، عَنِ ابْنِ شِهَابٍ، عَنْ عُبَيْدِ اللَّهِ بْنِ عَبْدِ اللَّهِ، عَنْ عَمَّارِ بْنِ يَاسِرٍ ، حِينَ تَيَمَّمُوا مَعَ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ فَأَمَرَ الْمُسْلِمِينَ فَضَرَبُوا بِأَكُفِّهِمُ التُّرَابَ وَلَمْ يَقْبِضُوا مِنَ التُّرَابِ شَيْئًا فَمَسَحُوا بِوُجُوهِهِمْ مَسْحَةً وَاحِدَةً ثُمَّ عَادُوا فَضَرَبُوا بِأَكُفِّهِمُ الصَّعِيدَ مَرَّةً أُخْرَى فَمَسَحُوا بِأَيْدِيهِمْ ‏.‏",
+        "heading": "باب فِي التَّيَمُّمِ ضَرْبَتَيْنِ ‏"
+      },
+      "english": {
+        "hadith": "When they did dry ablution with the Messenger of Allah, he commanded the Muslims to strike the dust with the palms of their hands, and they did not pick up any dust. Then they wiped their faces once, then they struck the dust with their palms once again and wiped their hands.",
+        "heading": "Chapter: Regarding dry ablution with two strikes",
+        "narrator": "It was narrated from 'Ammar bin Yasir that:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 571",
+      "inBookRef": "Book 1, Hadith 305",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46683,
+      "hadithNumber": "572",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا عَبْدُ الْحَمِيدِ بْنُ حَبِيبِ بْنِ أَبِي الْعِشْرِينَ، حَدَّثَنَا الأَوْزَاعِيُّ، عَنْ عَطَاءِ بْنِ أَبِي رَبَاحٍ، قَالَ سَمِعْتُ ابْنَ عَبَّاسٍ، يُخْبِرُ أَنَّ رَجُلاً، أَصَابَهُ جُرْحٌ فِي رَأْسِهِ عَلَى عَهْدِ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ ثُمَّ أَصَابَهُ احْتِلاَمٌ فَأُمِرَ بِالاِغْتِسَالِ فَاغْتَسَلَ فَكُزَّ فَمَاتَ فَبَلَغَ ذَلِكَ النَّبِيَّ ـ صلى الله عليه وسلم ـ فَقَالَ ‏\"‏ قَتَلُوهُ قَتَلَهُمُ اللَّهُ أَفَلَمْ يَكُنْ شِفَاءَ الْعِيِّ السُّؤَالُ ‏\"‏ ‏.‏ قَالَ عَطَاءٌ وَبَلَغَنَا أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ قَالَ ‏\"‏ لَوْ غَسَلَ جَسَدَهُ وَتَرَكَ رَأْسَهُ حَيْثُ أَصَابَهُ الْجِرَاحُ ‏\"‏ ‏.‏",
+        "heading": "باب فِي الْمَجْرُوحِ تُصِيبُهُ الْجَنَابَةُ فَيَخَافُ عَلَى نَفْسِهِ إِنِ اغْتَسَلَ ‏"
+      },
+      "english": {
+        "hadith": "\"I heard Ibn 'Abbas saying that a man was injured in the head at the time of the Messenger of Allah, then he had a wet dream. He was told to have a bath, so he took the bath, became rigid and stiff, and died. News of that reached the Messenger of Allah and he said: 'They have killed him, may Allah kill them! Is not the cure for a lack of knowledge to ask questions?'\"'Ata' said: \"We heard that the Messenger of Allah said: 'If only he had washed his body and left his head alone where the wound was.'\"",
+        "heading": "Chapter: An injured man who becomes sexually impure and fears for his life if he bathes",
+        "narrator": "It was narrated that 'Ata' bin Abu Rabah said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 572",
+      "inBookRef": "Book 1, Hadith 306",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46684,
+      "hadithNumber": "573",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَعَلِيُّ بْنُ مُحَمَّدٍ، قَالاَ حَدَّثَنَا وَكِيعٌ، عَنِ الأَعْمَشِ، عَنْ سَالِمِ بْنِ أَبِي الْجَعْدِ، عَنْ كُرَيْبٍ، مَوْلَى ابْنِ عَبَّاسٍ حَدَّثَنَا ابْنُ عَبَّاسٍ، عَنْ خَالَتِهِ، مَيْمُونَةَ قَالَتْ وَضَعْتُ لِلنَّبِيِّ ـ صلى الله عليه وسلم ـ غُسْلاً فَاغْتَسَلَ مِنَ الْجَنَابَةِ فَأَكْفَأَ الإِنَاءَ بِشِمَالِهِ عَلَى يَمِينِهِ فَغَسَلَ كَفَّيْهِ ثَلاَثًا ثُمَّ أَفَاضَ عَلَى فَرْجِهِ ثُمَّ دَلَكَ يَدَهُ فِي الأَرْضِ ثُمَّ مَضْمَضَ وَاسْتَنْشَقَ وَغَسَلَ وَجْهَهُ ثَلاَثًا وَذِرَاعَيْهِ ثَلاَثًا ثُمَّ أَفَاضَ الْمَاءَ عَلَى سَائِرِ جَسَدِهِ ثُمَّ تَنَحَّى فَغَسَلَ رِجْلَيْهِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْغُسْلِ مِنَ الْجَنَابَةِ ‏"
+      },
+      "english": {
+        "hadith": "\"I put out some water for the Prophet to take a bath, and he bathe to cleanse himself from impurity following sexual activity. He tilted the vessel with his left hand, pouring water into his right, and washed his hands three times. Then he pourd water over his private parts, then he rubbed his hands on the ground. Then he rinsed his mouth and nose, and washed his face three times, and his forearms three times. Then he poured water over the rest of his body, then he moved aside and washed his feet.\"",
+        "heading": "Chapter: What was narrated about bathing due to sexually impurity",
+        "narrator": "Ibn 'Abbas narrated that his maternal aunt Maimunah said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 573",
+      "inBookRef": "Book 1, Hadith 307",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46685,
+      "hadithNumber": "574",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ الْمَلِكِ بْنِ أَبِي الشَّوَارِبِ، حَدَّثَنَا عَبْدُ الْوَاحِدِ بْنُ زِيَادٍ، حَدَّثَنَا صَدَقَةُ بْنُ سَعِيدٍ الْحَنَفِيُّ، حَدَّثَنَا جُمَيْعُ بْنُ عُمَيْرٍ التَّيْمِيُّ، قَالَ انْطَلَقْتُ مَعَ عَمَّتِي وَخَالَتِي فَدَخَلْنَا عَلَى عَائِشَةَ فَسَأَلْنَاهَا كَيْفَ كَانَ يَصْنَعُ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ عِنْدَ غُسْلِهِ مِنَ الْجَنَابَةِ قَالَتْ كَانَ يُفِيضُ عَلَى كَفَّيْهِ ثَلاَثَ مَرَّاتٍ ثُمَّ يُدْخِلُهَا فِي الإِنَاءِ ثُمَّ يَغْسِلُ رَأْسَهُ ثَلاَثَ مَرَّاتٍ ثُمَّ يُفِيضُ عَلَى جَسَدِهِ ثُمَّ يَقُومُ إِلَى الصَّلاَةِ وَأَمَّا نَحْنُ فَإِنَّا نَغْسِلُ رُءُوسَنَا خَمْسَ مِرَارٍ مِنْ أَجْلِ الضَّفْرِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْغُسْلِ مِنَ الْجَنَابَةِ ‏"
+      },
+      "english": {
+        "hadith": "\"I went out with my paternal aunt and maternal aunt and we entered upon 'Aishah. We asked her: 'What did the Messenger of Allah do when he had the bath to cleanse himself from sexual impurity?' She said: 'He used to pour water on his hand three times, then he would put them in the vessel and wash his face three times, then he would pour water over his body, then he would get up and perform prayer. As for us, we would wash our heads five times because of our braided hair.'\"",
+        "heading": "Chapter: What was narrated about bathing due to sexually impurity",
+        "narrator": "Jumai' bin 'Umair At-Taimi said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 574",
+      "inBookRef": "Book 1, Hadith 308",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46686,
+      "hadithNumber": "575",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَبُو الأَحْوَصِ، عَنْ أَبِي إِسْحَاقَ، عَنْ سُلَيْمَانَ بْنِ صُرَدٍ، عَنْ جُبَيْرِ بْنِ مُطْعِمٍ، قَالَ تَمَارَوْا فِي الْغُسْلِ مِنَ الْجَنَابَةِ عِنْدَ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ فَقَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ أَمَّا أَنَا فَأُفِيضُ عَلَى رَأْسِي ثَلاَثَ أَكُفٍّ ‏\"‏ ‏.‏",
+        "heading": "باب فِي الْغُسْلِ مِنَ الْجَنَابَةِ ‏"
+      },
+      "english": {
+        "hadith": "\"(The Companions) disputed in the presence of the Messenger of Allah about having a bath to cleanse oneself from sexual impurity. The Messenger of Allah said: 'As for me, I pour three handfuls of water on my head.'\"",
+        "heading": "Chapter: Bathing due to sexual impurity",
+        "narrator": "It was narrated that Jubair bin Mut'im said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 575",
+      "inBookRef": "Book 1, Hadith 309",
+      "gradeArabic": ""
+    },
+    {
+      "id": 24930,
+      "hadithNumber": "576",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَعَلِيُّ بْنُ مُحَمَّدٍ، قَالاَ حَدَّثَنَا وَكِيعٌ، ح وَحَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا ابْنُ فُضَيْلٍ، جَمِيعًا عَنْ فُضَيْلِ بْنِ مَرْزُوقٍ، عَنْ عَطِيَّةَ، عَنْ أَبِي سَعِيدٍ، أَنَّ رَجُلاً، سَأَلَهُ عَنِ الْغُسْلِ، مِنَ الْجَنَابَةِ فَقَالَ ثَلاَثًا ‏.‏ فَقَالَ الرَّجُلُ إِنَّ شَعْرِي كَثِيرٌ ‏.‏ فَقَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ كَانَ أَكْثَرَ شَعْرًا مِنْكَ وَأَطْيَبَ ‏.‏",
+        "heading": "باب فِي الْغُسْلِ مِنَ الْجَنَابَةِ ‏"
+      },
+      "english": {
+        "hadith": "A man asked him about having a bath to cleanse oneself from sexual impurity. He said to pour water three times. The man said: \"But I have a lot of hair.\" He said: \"The Messenger of Allah had more hair than you and he was cleaner.\"",
+        "heading": "Chapter: Bathing due to sexual impurity",
+        "narrator": "It was narrated from Abu Sa'eed that:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 576",
+      "inBookRef": "Book 1, Hadith 310",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46687,
+      "hadithNumber": "577",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، قَالَ حَدَّثَنَا حَفْصُ بْنُ غِيَاثٍ، عَنْ جَعْفَرِ بْنِ مُحَمَّدٍ، عَنْ أَبِيهِ، عَنْ جَابِرٍ، قَالَ قُلْتُ يَا رَسُولَ اللَّهِ أَنَا فِي، أَرْضٍ بَارِدَةٍ فَكَيْفَ الْغُسْلُ مِنَ الْجَنَابَةِ فَقَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏\"‏ أَمَّا أَنَا فَأَحْثُو عَلَى رَأْسِي ثَلاَثًا ‏\"‏ ‏.‏",
+        "heading": "باب فِي الْغُسْلِ مِنَ الْجَنَابَةِ ‏"
+      },
+      "english": {
+        "hadith": "\"I said: 'O Messenger of Allah! I live in a cold land, so how should I have a bath to cleanse myself from sexual impurity?' He said: 'As for me, I pour three handfuls of water over my head.'\"",
+        "heading": "Chapter: Bathing due to sexual impurity",
+        "narrator": "It was narrated that Jabir said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 577",
+      "inBookRef": "Book 1, Hadith 311",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46688,
+      "hadithNumber": "578",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَبُو خَالِدٍ الأَحْمَرُ، عَنِ ابْنِ عَجْلاَنَ، عَنْ سَعِيدِ بْنِ أَبِي سَعِيدٍ، عَنْ أَبِي هُرَيْرَةَ، سَأَلَهُ رَجُلٌ كَمْ أُفِيضُ عَلَى رَأْسِي وَأَنَا جُنُبٌ قَالَ كَانَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ يَحْثُو عَلَى رَأْسِهِ ثَلاَثَ حَثَيَاتٍ ‏.‏ قَالَ الرَّجُلُ إِنَّ شَعْرِي طَوِيلٌ ‏.‏ قَالَ كَانَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ أَكْثَرَ شَعَرًا مِنْكَ وَأَطْيَبَ ‏.‏",
+        "heading": "باب فِي الْغُسْلِ مِنَ الْجَنَابَةِ ‏"
+      },
+      "english": {
+        "hadith": "A man asked him: \"How much water should I pour over my head when I m sexually impure?\" He said: \"the messenger of Allah used to pour three handfuls of water over his head.\" The man said: \"My hair is long.\" He said: \"The Messenger of Allah had more hair than you and he was cleaner.\"",
+        "heading": "Chapter: Bathing due to sexual impurity",
+        "narrator": "It was narrated from Abu Hurairah that :"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 578",
+      "inBookRef": "Book 1, Hadith 312",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46689,
+      "hadithNumber": "579",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَعَبْدُ اللَّهِ بْنُ عَامِرِ بْنِ زُرَارَةَ، وَإِسْمَاعِيلُ بْنُ مُوسَى السُّدِّيُّ، قَالُوا حَدَّثَنَا شَرِيكٌ، عَنْ أَبِي إِسْحَاقَ، عَنِ الأَسْوَدِ، عَنْ عَائِشَةَ، قَالَتْ كَانَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ لاَ يَتَوَضَّأُ بَعْدَ الْغُسْلِ مِنَ الْجَنَابَةِ ‏.‏",
+        "heading": "باب فِي الْوُضُوءِ بَعْدَ الْغُسْلِ ‏"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah would not perform ablution after the bath to cleanse himself from sexual impurity.\"",
+        "heading": "Chapter: Ablution after bathing",
+        "narrator": "It was narrated that 'Aishah said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 579",
+      "inBookRef": "Book 1, Hadith 313",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46690,
+      "hadithNumber": "580",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا شَرِيكٌ، عَنْ حُرَيْثٍ، عَنِ الشَّعْبِيِّ، عَنْ مَسْرُوقٍ، عَنْ عَائِشَةَ، قَالَتْ كَانَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ يَغْتَسِلُ مِنَ الْجَنَابَةِ ثُمَّ يَسْتَدْفِئُ بِي قَبْلَ أَنْ أَغْتَسِلَ ‏.‏",
+        "heading": "باب فِي الْجُنُبِ يَسْتَدْفِئُ بِامْرَأَتِهِ قَبْلَ أَنْ تَغْتَسِلَ ‏"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah used to have a bath to cleanse himself from sexual impurity, then he would warm himself with me before I had the bath.\"",
+        "heading": "Chapter: The sexually impure person warming himself with his wife before she bathes",
+        "narrator": "It was narrated that 'Aishah said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 580",
+      "inBookRef": "Book 1, Hadith 314",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46691,
+      "hadithNumber": "581",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الصَّبَّاحِ، حَدَّثَنَا أَبُو بَكْرِ بْنُ عَيَّاشٍ، عَنِ الأَعْمَشِ، عَنْ أَبِي إِسْحَاقَ، عَنِ الأَسْوَدِ، عَنْ عَائِشَةَ، قَالَتْ كَانَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ يُجْنِبُ ثُمَّ يَنَامُ وَلاَ يَمَسُّ مَاءً حَتَّى يَقُومَ بَعْدَ ذَلِكَ فَيَغْتَسِلَ ‏.‏",
+        "heading": "باب فِي الْجُنُبِ يَنَامُ كَهَيْئَتِهِ لاَ يَمَسُّ مَاءً ‏"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah would become sexually impure and then sleep without water until he got up later on and taken a bath.\"",
+        "heading": "Chapter: The sexually impure person sleeping as he is without touching water",
+        "narrator": "It was narrated that 'Aishah said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 581",
+      "inBookRef": "Book 1, Hadith 315",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46692,
+      "hadithNumber": "582",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَبُو الأَحْوَصِ، عَنْ أَبِي إِسْحَاقَ، عَنِ الأَسْوَدِ، عَنْ عَائِشَةَ، قَالَتْ إِنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ إِنْ كَانَتْ لَهُ إِلَى أَهْلِهِ حَاجَةٌ قَضَاهَا ثُمَّ يَنَامُ كَهَيْئَتِهِ لاَ يَمَسُّ مَاءً ‏.‏",
+        "heading": "باب فِي الْجُنُبِ يَنَامُ كَهَيْئَتِهِ لاَ يَمَسُّ مَاءً ‏"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah, if he needed any of his wives, would satisfy his needs then he would sleep as he was, without touching water.\"",
+        "heading": "Chapter: The sexually impure person sleeping as he is without touching water",
+        "narrator": "It was narrated that 'Aishah said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 582",
+      "inBookRef": "Book 1, Hadith 316",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46693,
+      "hadithNumber": "583",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا سُفْيَانُ، عَنْ أَبِي إِسْحَاقَ، عَنِ الأَسْوَدِ، عَنْ عَائِشَةَ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ كَانَ يُجْنِبُ ثُمَّ يَنَامُ كَهَيْئَتِهِ لاَ يَمَسُّ مَاءً ‏.‏ قَالَ سُفْيَانُ فَذَكَرْتُ الْحَدِيثَ يَوْمًا فَقَالَ لِي إِسْمَاعِيلُ يَا فَتًى يُشَدُّ هَذَا الْحَدِيثُ بِشَىْءٍ ‏.‏",
+        "heading": "باب فِي الْجُنُبِ يَنَامُ كَهَيْئَتِهِ لاَ يَمَسُّ مَاءً ‏"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah would become sexually impure then sleep as he was, without touching water. (Da'if)Sufyan said: \"I mentioned this Hadith one day, and Isma'il said to me: 'O young man, you should support this Hadith with something else.'\"",
+        "heading": "Chapter: The sexually impure person sleeping as he is without touching water",
+        "narrator": "It was narrated from 'Aishah that:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 583",
+      "inBookRef": "Book 1, Hadith 317",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46694,
+      "hadithNumber": "584",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ رُمْحٍ الْمِصْرِيُّ، أَنْبَأَنَا اللَّيْثُ بْنُ سَعْدٍ، عَنِ الزُّهْرِيِّ، عَنْ أَبِي سَلَمَةَ، عَنْ عَائِشَةَ، قَالَتْ كَانَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ إِذَا أَرَادَ أَنْ يَنَامَ وَهُوَ جُنُبٌ تَوَضَّأَ وُضُوءَهُ لِلصَّلاَةِ ‏.‏",
+        "heading": "باب مَنْ قَالَ لاَ يَنَامُ الْجُنُبُ حَتَّى يَتَوَضَّأَ وُضُوءَهُ لِلصَّلاَةِ ‏"
+      },
+      "english": {
+        "hadith": "\"When the Messenger of Allah wanted to sleep and he was sexually impure, he would perform ablution as for prayer.\"",
+        "heading": "Chapter: Those who say that the sexually impure should not sleep until he performs ablution like his ablution for prayer",
+        "narrator": "It was narrated that 'Aishah said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 584",
+      "inBookRef": "Book 1, Hadith 318",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46695,
+      "hadithNumber": "585",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا نَصْرُ بْنُ عَلِيٍّ الْجَهْضَمِيُّ، حَدَّثَنَا عَبْدُ الأَعْلَى، حَدَّثَنَا عُبَيْدُ اللَّهِ بْنُ عُمَرَ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، أَنَّ عُمَرَ بْنَ الْخَطَّابِ، قَالَ لِرَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ أَيَرْقُدُ أَحَدُنَا وَهُوَ جُنُبٌ قَالَ ‏\"‏ نَعَمْ إِذَا تَوَضَّأَ ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ قَالَ لاَ يَنَامُ الْجُنُبُ حَتَّى يَتَوَضَّأَ وُضُوءَهُ لِلصَّلاَةِ ‏"
+      },
+      "english": {
+        "hadith": "'Umar bin Khattab said to the Messenger of Allah: \"can anyone of us sleep if he is sexually impure?\" He said: \"Yes, if he performs ablution.\"",
+        "heading": "Chapter: Those who say that the sexually impure should not sleep until he performs ablution like his ablution for prayer",
+        "narrator": "It was narrated from Ibn 'Umar that :"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 585",
+      "inBookRef": "Book 1, Hadith 319",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46696,
+      "hadithNumber": "586",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو مَرْوَانَ الْعُثْمَانِيُّ، مُحَمَّدُ بْنُ عُثْمَانَ حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ مُحَمَّدٍ، عَنْ يَزِيدَ بْنِ عَبْدِ اللَّهِ بْنِ الْهَادِ، عَنْ عَبْدِ اللَّهِ بْنِ خَبَّابٍ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، أَنَّهُ كَانَ تُصِيبُهُ الْجَنَابَةُ بِاللَّيْلِ فَيُرِيدُ أَنْ يَنَامَ فَأَمَرَهُ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ أَنْ يَتَوَضَّأَ ثُمَّ يَنَامَ ‏.‏",
+        "heading": "باب مَنْ قَالَ لاَ يَنَامُ الْجُنُبُ حَتَّى يَتَوَضَّأَ وُضُوءَهُ لِلصَّلاَةِ ‏"
+      },
+      "english": {
+        "hadith": "He used to become sexually impure at night, then he would want to sleep. The Messenger of Allah told him to perform ablution and then go to sleep.",
+        "heading": "Chapter: Those who say that the sexually impure should not sleep until he performs ablution like his ablution for prayer",
+        "narrator": "It was narrated from Abu Sa'eed Khudri that:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 586",
+      "inBookRef": "Book 1, Hadith 320",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46697,
+      "hadithNumber": "587",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ الْمَلِكِ بْنِ أَبِي الشَّوَارِبِ، حَدَّثَنَا عَبْدُ الْوَاحِدِ بْنُ زِيَادٍ، حَدَّثَنَا عَاصِمٌ الأَحْوَلُ، عَنْ أَبِي الْمُتَوَكِّلِ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِذَا أَتَى أَحَدُكُمْ أَهْلَهُ ثُمَّ أَرَادَ أَنْ يَعُودَ فَلْيَتَوَضَّأْ ‏\"‏ ‏.‏",
+        "heading": "باب فِي الْجُنُبِ إِذَا أَرَادَ الْعَوْدَ تَوَضَّأَ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah said: 'If anyone of you has intercourse with his wife, then he wants to do it again, let him perform ablution.'\"",
+        "heading": "Chapter: When a person who is sexually impure wants to have intercourse again, he should perform ablution",
+        "narrator": "It was narrated that Abu Sa'eed said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 587",
+      "inBookRef": "Book 1, Hadith 321",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46698,
+      "hadithNumber": "588",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى أَبُو مُوسَى، حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ مَهْدِيٍّ، وَأَبُو أَحْمَدَ عَنْ سُفْيَانَ، عَنْ مَعْمَرٍ، عَنْ قَتَادَةَ، عَنْ أَنَسٍ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ كَانَ يَطُوفُ عَلَى نِسَائِهِ فِي غُسْلٍ وَاحِدٍ ‏.‏",
+        "heading": "باب مَا جَاءَ فِيمَنْ يَغْتَسِلُ مِنْ جَمِيعِ نِسَائِهِ غُسْلاً وَاحِدًا"
+      },
+      "english": {
+        "hadith": "The Prophet used to go round to all his wives with one bath.",
+        "heading": "Chapter: One who has one bath after being intimate with all his wives",
+        "narrator": "It was narrated from Anas that:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 588",
+      "inBookRef": "Book 1, Hadith 322",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46699,
+      "hadithNumber": "589",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، عَنْ صَالِحِ بْنِ أَبِي الأَخْضَرِ، عَنِ الزُّهْرِيِّ، عَنْ أَنَسٍ، قَالَ وَضَعْتُ لِرَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ غُسْلاً فَاغْتَسَلَ مِنْ جَمِيعِ نِسَائِهِ فِي لَيْلَةٍ ‏.‏",
+        "heading": "باب مَا جَاءَ فِيمَنْ يَغْتَسِلُ مِنْ جَمِيعِ نِسَائِهِ غُسْلاً وَاحِدًا"
+      },
+      "english": {
+        "hadith": "\"I put out water for the Messenger of Allah for a bath, and he had a bath after going to all of his wives in one night.\"",
+        "heading": "Chapter: One who has one bath after being intimate with all his wives",
+        "narrator": "It was narrated that Anas said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 589",
+      "inBookRef": "Book 1, Hadith 323",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46700,
+      "hadithNumber": "590",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا إِسْحَاقُ بْنُ مَنْصُورٍ، أَنْبَأَنَا عَبْدُ الصَّمَدِ، حَدَّثَنَا حَمَّادٌ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ أَبِي رَافِعٍ، عَنْ عَمَّتِهِ، سَلْمَى عَنْ أَبِي رَافِعٍ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ طَافَ عَلَى نِسَائِهِ فِي لَيْلَةٍ وَكَانَ يَغْتَسِلُ عِنْدَ كُلِّ وَاحِدَةٍ مِنْهُنَّ فَقِيلَ لَهُ يَا رَسُولَ اللَّهِ أَلاَ تَجْعَلُهُ غُسْلاً وَاحِدًا فَقَالَ ‏\"‏ هُوَ أَزْكَى وَأَطْيَبُ وَأَطْهَرُ ‏\"‏ ‏.‏",
+        "heading": "باب فِيمَنْ يَغْتَسِلُ عِنْدَ كُلِّ وَاحِدَةٍ غُسْلاً"
+      },
+      "english": {
+        "hadith": "The Prophet went around to all of his wives in one night, and he had a bath after each one of them. It was said to him: \"O Messenger of Allah, why not make it one bath?\" He said: \"This is purer, better and cleaner.\"",
+        "heading": "Chapter: Concerning one who has a bath after intimacy with each (of his wives)",
+        "narrator": "It was narrated from Abu Rafi' that:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 590",
+      "inBookRef": "Book 1, Hadith 324",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46701,
+      "hadithNumber": "591",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا ابْنُ عُلَيَّةَ، وَغُنْدَرٌ، وَوَكِيعٌ، عَنْ شُعْبَةَ، عَنِ الْحَكَمِ، عَنْ إِبْرَاهِيمَ، عَنِ الأَسْوَدِ، عَنْ عَائِشَةَ، قَالَتْ كَانَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ إِذَا أَرَادَ أَنْ يَأْكُلَ وَهُوَ جُنُبٌ تَوَضَّأَ ‏.‏",
+        "heading": "باب فِي الْجُنُبِ يَأْكُلُ وَيَشْرَبُ"
+      },
+      "english": {
+        "hadith": "\"If the Messenger of Allah wanted to eat when he was sexually impure, he would perform ablution.\"",
+        "heading": "Chapter: Concerning eating and drinking of one who is sexually impure",
+        "narrator": "It was narrated that 'Aishah said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 591",
+      "inBookRef": "Book 1, Hadith 325",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46702,
+      "hadithNumber": "592",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عُمَرَ بْنِ هَيَّاجٍ، حَدَّثَنَا إِسْمَاعِيلُ بْنُ صُبَيْحٍ، حَدَّثَنَا أَبُو أُوَيْسٍ، عَنْ شُرَحْبِيلَ بْنِ سَعْدٍ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، قَالَ سُئِلَ النَّبِيُّ ـ صلى الله عليه وسلم ـ عَنِ الْجُنُبِ هَلْ يَنَامُ أَوْ يَأْكُلُ أَوْ يَشْرَبُ قَالَ ‏\"‏ نَعَمْ إِذَا تَوَضَّأَ وُضُوءَهُ لِلصَّلاَةِ ‏\"‏ ‏.‏",
+        "heading": "باب فِي الْجُنُبِ يَأْكُلُ وَيَشْرَبُ"
+      },
+      "english": {
+        "hadith": "\"The Prophet was asked about whether a person who is sexually impure can sleep, or eat, or drink. He said: 'yes, if he does ablution as for the prayer.'\"",
+        "heading": "Chapter: Concerning eating and drinking of one who is sexually impure",
+        "narrator": "It was narrated that Jabir bin 'Abdullah said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 592",
+      "inBookRef": "Book 1, Hadith 326",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46703,
+      "hadithNumber": "593",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ الْمُبَارَكِ، عَنْ يُونُسَ، عَنِ الزُّهْرِيِّ، عَنْ أَبِي سَلَمَةَ، عَنْ عَائِشَةَ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ كَانَ إِذَا أَرَادَ أَنْ يَأْكُلَ وَهُوَ جُنُبٌ غَسَلَ يَدَيْهِ ‏.‏",
+        "heading": "باب مَنْ قَالَ يُجْزِئُهُ غَسْلُ يَدَيْهِ"
+      },
+      "english": {
+        "hadith": "If the Prophet wanted to eat when he was sexually impure, he would wash his hands.",
+        "heading": "Chapter: Concerning one who says that washing the hands is sufficient",
+        "narrator": "It was narrated from 'Aishah that:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 593",
+      "inBookRef": "Book 1, Hadith 327",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46704,
+      "hadithNumber": "594",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، حَدَّثَنَا شُعْبَةُ، عَنْ عَمْرِو بْنِ مُرَّةَ، عَنْ عَبْدِ اللَّهِ بْنِ سَلِمَةَ، قَالَ دَخَلْتُ عَلَى عَلِيِّ بْنِ أَبِي طَالِبٍ فَقَالَ كَانَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ يَأْتِي الْخَلاَءَ فَيَقْضِي الْحَاجَةَ ثُمَّ يَخْرُجُ فَيَأْكُلُ مَعَنَا الْخُبْزَ وَاللَّحْمَ وَيَقْرَأُ الْقُرْآنَ وَلاَ يَحْجُبُهُ - وَرُبَّمَا قَالَ وَلاَ يَحْجُزُهُ - عَنِ الْقُرْآنِ شَىْءٌ إِلاَّ الْجَنَابَةُ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي قِرَاءَةِ الْقُرْآنِ عَلَى غَيْرِ طَهَارَةٍ"
+      },
+      "english": {
+        "hadith": "\"I entered upon 'Ali bin Abu Talib and he said: 'The Messenger of Allah used to go to the lavatory and relieve himself, then come out, and he would eat bread and meat with us and recite Qur'an, nothing stopped him' or perhaps he said: 'prevented him from doing so except sexual impurity.'\"",
+        "heading": "Chapter: What was narrated concerning reciting Qur’an when one is not in a state of purity",
+        "narrator": "It was narrated that 'Abdullah bin Salamah said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 594",
+      "inBookRef": "Book 1, Hadith 328",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46705,
+      "hadithNumber": "595",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا إِسْمَاعِيلُ بْنُ عَيَّاشٍ، حَدَّثَنَا مُوسَى بْنُ عُقْبَةَ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ لاَ يَقْرَأُ الْقُرْآنَ الْجُنُبُ وَلاَ الْحَائِضُ ‏\" ‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي قِرَاءَةِ الْقُرْآنِ عَلَى غَيْرِ طَهَارَةٍ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah said: 'No one who is sexually impure and no woman who is menstruating should recite Qur'an.'\"",
+        "heading": "Chapter: What was narrated concerning reciting Qur’an when one is not in a state of purity",
+        "narrator": "It was narrated that Ibn 'Umar said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 595",
+      "inBookRef": "Book 1, Hadith 329",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46706,
+      "hadithNumber": "596",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "قَالَ أَبُو الْحَسَنِ وَحَدَّثَنَا أَبُو حَاتِمٍ، حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا إِسْمَاعِيلُ بْنُ عَيَّاشٍ، حَدَّثَنَا مُوسَى بْنُ عُقْبَةَ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏\"‏ لاَ يَقْرَأُ الْجُنُبُ وَالْحَائِضُ شَيْئًا مِنَ الْقُرْآنِ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي قِرَاءَةِ الْقُرْآنِ عَلَى غَيْرِ طَهَارَةٍ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah said: 'No one who is sexually impure and no woman who is menstruating should recite anything of the Qur'an.'\"",
+        "heading": "Chapter: What was narrated concerning reciting Qur’an when one is not in a state of purity",
+        "narrator": "It was narrated that Ibn 'Umar said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 596",
+      "inBookRef": "Book 1, Hadith 330",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46707,
+      "hadithNumber": "597",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا نَصْرُ بْنُ عَلِيٍّ الْجَهْضَمِيُّ، حَدَّثَنَا الْحَارِثُ بْنُ وَجِيهٍ، حَدَّثَنَا مَالِكُ بْنُ دِينَارٍ، عَنْ مُحَمَّدِ بْنِ سِيرِينَ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِنَّ تَحْتَ كُلِّ شَعَرَةٍ جَنَابَةً فَاغْسِلُوا الشَّعَرَ وَأَنْقُوا الْبَشَرَةَ ‏\"‏ ‏.‏",
+        "heading": "باب تَحْتَ كُلِّ شَعَرَةٍ جَنَابَةٌ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah said: 'Under every hair there is the state of sexual impurity, so wash the hair and cleanse the skin.'\"",
+        "heading": "Chapter: Under every hair there is a state of sexual impurity",
+        "narrator": "It was narrated that Abu Hurairah said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 597",
+      "inBookRef": "Book 1, Hadith 331",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46708,
+      "hadithNumber": "598",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا يَحْيَى بْنُ حَمْزَةَ، حَدَّثَنِي عُتْبَةُ بْنُ أَبِي حَكِيمٍ، حَدَّثَنِي طَلْحَةُ بْنُ نَافِعٍ، حَدَّثَنِي أَبُو أَيُّوبَ الأَنْصَارِيُّ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ الصَّلَوَاتُ الْخَمْسُ وَالْجُمُعَةُ إِلَى الْجُمُعَةِ وَأَدَاءُ الأَمَانَةِ كَفَّارَةٌ لِمَا بَيْنَهَا ‏\"‏ ‏.‏ قُلْتُ وَمَا أَدَاءُ الأَمَانَةِ قَالَ ‏\"‏ غُسْلُ الْجَنَابَةِ فَإِنَّ تَحْتَ كُلِّ شَعَرَةٍ جَنَابَةً ‏\"‏ ‏.‏",
+        "heading": "باب تَحْتَ كُلِّ شَعَرَةٍ جَنَابَةٌ"
+      },
+      "english": {
+        "hadith": "The Prophet said: \"The five daily prayers, from one Friday to the next, and fulfilling the trust are all expiation for whatever (sins) come between them.\" I said: \"What is fulfilling the trust?\" He said: Having a bath to cleanse oneself from sexual impurity, for under every hair there is the state of sexual impurity.\"",
+        "heading": "Chapter: Under every hair there is a state of sexual impurity",
+        "narrator": "Abu Ayyub Al-Ansari narrated that:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 598",
+      "inBookRef": "Book 1, Hadith 332",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46709,
+      "hadithNumber": "599",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا الأَسْوَدُ بْنُ عَامِرٍ، حَدَّثَنَا حَمَّادُ بْنُ سَلَمَةَ، عَنْ عَطَاءِ بْنِ السَّائِبِ، عَنْ زَاذَانَ، عَنْ عَلِيِّ بْنِ أَبِي طَالِبٍ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ مَنْ تَرَكَ مَوْضِعَ شَعَرَةٍ مِنْ جَسَدِهِ مِنْ جَنَابَةٍ لَمْ يَغْسِلْهَا فُعِلَ بِهِ كَذَا وَكَذَا مِنَ النَّارِ ‏\" ‏ ‏.‏ قَالَ عَلِيٌّ فَمِنْ ثَمَّ عَادَيْتُ شَعَرِي ‏.‏ وَكَانَ يَجُزُّهُ ‏.‏",
+        "heading": "باب تَحْتَ كُلِّ شَعَرَةٍ جَنَابَةٌ"
+      },
+      "english": {
+        "hadith": "The Prophet said: \"Whoever leaves an area the size of a hair on his body and does not cleanse it from sexual impurity, such and such will be done to him in the Fire.\" 'Ali said: \"Because of that I am hostile towards my hair,\" and he used to shave his head.",
+        "heading": "Chapter: Under every hair there is a state of sexual impurity",
+        "narrator": "It was narrated from 'Ali bin Abu Talib that:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 599",
+      "inBookRef": "Book 1, Hadith 333",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46710,
+      "hadithNumber": "600",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَعَلِيُّ بْنُ مُحَمَّدٍ، قَالاَ حَدَّثَنَا وَكِيعٌ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، عَنْ زَيْنَبَ بِنْتِ أُمِّ سَلَمَةَ، عَنْ أُمِّهَا أُمِّ سَلَمَةَ، قَالَتْ جَاءَتْ أُمُّ سُلَيْمٍ إِلَى النَّبِيِّ ـ صلى الله عليه وسلم ـ فَسَأَلَتْهُ عَنِ الْمَرْأَةِ تَرَى فِي مَنَامِهَا مَا يَرَى الرَّجُلُ قَالَ ‏\"‏ نَعَمْ إِذَا رَأَتِ الْمَاءَ فَلْتَغْتَسِلْ ‏\"‏ ‏.‏ فَقُلْتُ فَضَحْتِ النِّسَاءَ وَهَلْ تَحْتَلِمُ الْمَرْأَةُ قَالَ النَّبِيُّ ـ صلى الله عليه وسلم ـ ‏\"‏ تَرِبَتْ يَمِينُكِ فَبِمَ يُشْبِهُهَا وَلَدُهَا إِذًا ‏\"‏ ‏.‏",
+        "heading": "باب فِي الْمَرْأَةِ تَرَى فِي مَنَامِهَا مَا يَرَى الرَّجُلُ"
+      },
+      "english": {
+        "hadith": "Her mother Umm Salamah said: \"Umm Sulaim came to the Prophet and asked him about a woman who sees in her dream something like a man sees. He said: 'Yes, if she sees water (discharge), let her take a bath.' I said: 'You have embarrassed the women. Do women experience wet dreams?' The Prophet said: 'May your hands be rubbed with dust, how else does her child resemble her?'\"",
+        "heading": "Chapter: The woman sees in her dream what men see",
+        "narrator": "It was narrated from Zainab, the daughter of Umm Salamah, that :"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 600",
+      "inBookRef": "Book 1, Hadith 334",
+      "gradeArabic": ""
+    }
+  ]
+}

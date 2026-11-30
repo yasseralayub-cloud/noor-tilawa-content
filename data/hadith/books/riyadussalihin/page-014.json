@@ -1,0 +1,1265 @@
+{
+  "book": {
+    "slug": "riyadussalihin",
+    "name": "Riyad as-Salihin",
+    "arabicName": "رياض الصالحين",
+    "languagePair": "arabic_english",
+    "hadithCount": 1896
+  },
+  "page": 14,
+  "perPage": 50,
+  "total": 1896,
+  "totalPages": 38,
+  "hadiths": [
+    {
+      "id": 651,
+      "hadithNumber": "651",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أنس رضي الله عنه أن النبى صلى الله عليه وسلم رأى نخامة في القبلة، فشق ذلك عليه حتى رؤى في وجهه، فقام فحكه بيده فقال‏:‏ “إن أحدكم إذا قام في صلاته فإنه يناجى ربه، وإن ربه بينه وبين القبلة، فلا يبزقن أحدكم في القبلة، ولكن عن يساره، أو تحت قدمه” ثم أخذ طرف ردائه فبصق فيه، ثم رد بعضه على بعض فقال‏:‏ “أو يفعل هكذا” ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب الغضب إذا انتهكت حرمات الشرع والانتصار لدين الله تعالى"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) noticed spittle in the mosque in the direction of the Qiblah. The signs of disgust were perceived on his face. Then, he stood up and scraped it away with his own hand and said, \"When you stand in Salat, you hold communion with your Rubb and He is between you and the Qiblah. Let no one therefore cast out his spittle in that direction, but only to his left or under his foot.\" Then he caught hold a corner of his sheet, spat into it and folded it up and said, \"Or he should do like this.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Indignation against the Transgression of Divine Laws",
+        "narrator": "Anas (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 651",
+      "inBookRef": "Introduction, Hadith 651",
+      "gradeArabic": ""
+    },
+    {
+      "id": 652,
+      "hadithNumber": "652",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن عمر رضي الله عنهما قال‏:‏ سمعت رسول الله صلى الله عليه وسلم يقول‏:‏ “كلكم راع، وكلكم مسئول عن رعيته‏:‏ الإمام راع ومسؤول عن رعيته، والرجل راع في أهله ومسؤول عن رعيته، والمرأة راعية في بيت زوجها ومسؤولة عن رعيتها، والخادم راع في مال سيده ومسؤول عن رعيته وكلكم راع ومسؤول عن رعيته” ‏(‏‏(‏متفق عليه‏)‏‏)‏",
+        "heading": "- باب أمر ولاة الأمور بالرفق برعاياهم ونصيحتهم والشفقة والنهى عن غشهم والتشديد عليهم وإهمال مصالحهم والغفلة عنهم وعن حوائجهم"
+      },
+      "english": {
+        "hadith": "I heard Messenger of Allah (ﷺ) saying, \"All of you are guardians and are responsible for your wards. The ruler is a guardian and responsible for his subjects; the man is a guardian and responsible for his family; the woman is a guardian and is responsible for her husbands house and his offspring; and so all of you are guardians and are responsible for your wards.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Obligation of Rulers to show Kindness to their Subjects",
+        "narrator": "Ibn 'Umar (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 652",
+      "inBookRef": "Introduction, Hadith 652",
+      "gradeArabic": ""
+    },
+    {
+      "id": 653,
+      "hadithNumber": "653",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبى يعلى معقل بن يسار رضي الله عنه قال‏:‏ سمعت رسول الله صلى الله عليه وسلم‏:‏ يقول‏:‏ “ما من عبد يستر عليه الله رعية، يموت يوم يموت وهو غاش لرعيته، إلا حرم الله عليه الجنة” ‏(‏‏(‏متفق عليه‏)‏‏)‏\n‏(‏‏(‏وفي رواية‏:‏ ‏\"‏فلم يحطها بنصحه لم يجد رائحة الجنة‏\"‏‏)‏‏)‏\nوفي رواية لمسلم‏:‏ ‏\"‏ما من أمير يلى أمور المسلمين، ثم لا يجهد لهم وينصح لهم، إلا لم يدخل معهم الجنة‏\"‏‏.‏",
+        "heading": "- باب أمر ولاة الأمور بالرفق برعاياهم ونصيحتهم والشفقة والنهى عن غشهم والتشديد عليهم وإهمال مصالحهم والغفلة عنهم وعن حوائجهم"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"Any slave whom Allah makes him in charge of subjects and he dies while he is not sincere to them, Allah will make Jannah unlawful for him.\"\n[Al-Bukhari and Muslim].\nAnother narration is: Allah's Messenger (ﷺ) said, \"He who does not look after his subjects with goodwill and sincerity, will be deprived of the fragrance of Jannah.\"\nA narration in Muslim is: Messenger of Allah (ﷺ) said, \"A ruler who, having control over the affairs of the Muslims, does not strive diligently for their betterment and does not serve them sincerely, will not enter Jannah with them.\"",
+        "heading": "Chapter: Obligation of Rulers to show Kindness to their Subjects",
+        "narrator": "Abu Ya'la Ma'qil bin Yasar (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 653",
+      "inBookRef": "Introduction, Hadith 653",
+      "gradeArabic": ""
+    },
+    {
+      "id": 654,
+      "hadithNumber": "654",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عائشة رضي الله عنها قالت‏:‏ سمعت رسول الله صلى الله عليه وسلم يقول في بيتى هذا‏:‏ “اللهم من ولى من أمر أمتى شيئاً فشق عليهم، فاشقق عليه ومن ولى من أمر أمتى شيئاً، فرفق بهم، فارفق به” ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب أمر ولاة الأمور بالرفق برعاياهم ونصيحتهم والشفقة والنهى عن غشهم والتشديد عليهم وإهمال مصالحهم والغفلة عنهم وعن حوائجهم"
+      },
+      "english": {
+        "hadith": "I heard the the Messenger of Allah (ﷺ) supplicating in my house: \"O Allah! Treat harshly those who rule over my Ummah with harshness, and treat gently those who rule over my Ummah with gentleness.\"\n[Muslim].",
+        "heading": "Chapter: Obligation of Rulers to show Kindness to their Subjects",
+        "narrator": "'Aishah (May Allah be pleased with her) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 654",
+      "inBookRef": "Introduction, Hadith 654",
+      "gradeArabic": ""
+    },
+    {
+      "id": 655,
+      "hadithNumber": "655",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبى هريرة رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ ‏ \"‏كانت بنو إسرائيل تسوسهم الأنبياء، كلما هلك نبى خلفه نبى، وإنه لا نبى بعدى وسيكون بعدى خلفاء فيكثرون” قالوا‏:‏ يا رسول الله فما تأمرنا‏؟‏ قال‏:‏ ‏\"‏أوفوا ببيعة الأول فالأول، ثم أعطوهم حقهم، واسألوا الله الذى لكم ، فإن الله سائلهم عما استرعاهم” ‏(‏‏(‏متفق عليه‏)‏‏)‏",
+        "heading": "- باب أمر ولاة الأمور بالرفق برعاياهم ونصيحتهم والشفقة والنهى عن غشهم والتشديد عليهم وإهمال مصالحهم والغفلة عنهم وعن حوائجهم"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"The Banu Isra'il were ruled by the Prophets. When one Prophet died, another succeeded him. There will be no Prophet after me. Caliphs will come after me, and they will be many.\" The Companions said: \"O Messenger of Allah, what do you command us to do?\" He said, \"Fulfill the pledge of allegiance to which is sworn first (then swear allegiance to the others). Concede to them their due rights and ask Allah that which is due to you. Allah will call them to account in respect of the subjects whom He had entrusted to them.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Obligation of Rulers to show Kindness to their Subjects",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 655",
+      "inBookRef": "Introduction, Hadith 655",
+      "gradeArabic": ""
+    },
+    {
+      "id": 656,
+      "hadithNumber": "656",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عائذ بن عمرو رضي الله عنه أنه دخل على عبيد الله بن زياد، فقال له‏:‏ أى بنى، إنى سمعت رسول الله صلى الله عليه وسلم يقول‏:‏ “إن شر الرعاء الحطمة” فإياك أن تكون منهم‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏",
+        "heading": "- باب أمر ولاة الأمور بالرفق برعاياهم ونصيحتهم والشفقة والنهى عن غشهم والتشديد عليهم وإهمال مصالحهم والغفلة عنهم وعن حوائجهم"
+      },
+      "english": {
+        "hadith": "I visited 'Ubaidullah bin Ziyad and said to him: \"Dear son, I heard Messenger of Allah (ﷺ) saying, 'The worst of rulers are those who treat their subjects harshly. Beware, lest you should be one of them.\"'\n[Al-Bukhari].",
+        "heading": "Chapter: Obligation of Rulers to show Kindness to their Subjects",
+        "narrator": "'Aidh bin 'Amr (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 656",
+      "inBookRef": "Introduction, Hadith 656",
+      "gradeArabic": ""
+    },
+    {
+      "id": 657,
+      "hadithNumber": "657",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبى مريم الأزدى رضي الله عنه أنه قال لمعاوية رضي الله عنه سمعت رسول الله صلى الله عليه وسلم يقول‏:‏ “من ولاه الله شيئاً من أمور المسلمين، فاحتجب دون حاجتهم وخلتهم وفقرهم، احتجب الله دون حاجته وخلته وفقره يوم القيامة” فجعل معاوية رجلا على حوائج الناس‏.‏ ‏(‏‏(‏رواه أبو داود والترمذي‏)‏‏)‏‏.‏",
+        "heading": "- باب أمر ولاة الأمور بالرفق برعاياهم ونصيحتهم والشفقة والنهى عن غشهم والتشديد عليهم وإهمال مصالحهم والغفلة عنهم وعن حوائجهم"
+      },
+      "english": {
+        "hadith": "I said to Mu'awiyah (bin Abu Sufyan) (May Allah be pleased with them): I heard Messenger of Allah (ﷺ) saying, \"If Allah invests to someone the affairs of the Muslims and he (i.e., the ruler) ignores their rights, denies their access to him and neglects their needs, Allah will not answer his prayer or realize his hopes and will act towards him with indifference on the Day of Resurrection.\" So Mu'awiyah appointed a person to keep a vigil on the necessities of the people and to fulfill them.\n[Abu Dawud and At- Tirmidhi].",
+        "heading": "Chapter: Obligation of Rulers to show Kindness to their Subjects",
+        "narrator": "Abu Maryam Al-Azdi (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 657",
+      "inBookRef": "Introduction, Hadith 657",
+      "gradeArabic": ""
+    },
+    {
+      "id": 658,
+      "hadithNumber": "658",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبى هريرة رضي الله عنه، عن النبى صلى الله عليه وسلم قال‏:‏ “سبعة يظلهم الله في ظله يوم لا ظل إلا ظله‏:‏ إمام عادل، وشاب نشأ في عبادة الله تعالى، ورجل قلبه معلق بالمساجد، ورجلان تحابا في الله اجتمعا عليه وتفرقا عليه، ورجل دعته امرأة ذات منصب وجمال، فقال‏:‏ إنى أخاف الله، ورجل تصدق بصدقة فأخفاها حتى لا تعلم شماله ما تنفق يمينه، ورجل ذكر الله خالياً ففاضت عيناه” ‏(‏‏(‏متفق عليه‏)‏‏)‏",
+        "heading": "- باب الوالى العادل"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"Seven are (the persons) whom Allah will give protection with His Shade* on the Day when there will be no shade except His Shade (i.e., on the Day of Resurrection), and they are: A just ruler; a youth who grew up with the worship of Allah; a person whose heart is attached to the mosque; two persons who love and meet each other and depart from each other for the sake of Allah; a man whom a beautiful and high ranking woman seduces (for illicit relation), but he (rejects this offer by saying): 'I fear Allah'; a person who gives a charity and conceals it (to such an extent) that the left hand might not know what the right has given; and a person who remembers Allah in solitude and his eyes well up.\"\n[Al-Bukhari and Muslim].\n* The Shade of Allah to which this Hadith refers to is the shade of His Throne.",
+        "heading": "Chapter: The Just Ruler",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 658",
+      "inBookRef": "Introduction, Hadith 658",
+      "gradeArabic": ""
+    },
+    {
+      "id": 659,
+      "hadithNumber": "659",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عبد الله بن عمرو بن العاص رضي الله عنهما قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ ‏ \"‏إن المقسطين عند الله على منابر من نور‏:‏ الذين يعدلون في حمكهم وأهليهم وما ولوا‏\"‏ ‏(‏‏(‏رواه مسلم ‏)‏‏)‏‏.‏",
+        "heading": "- باب الوالى العادل"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"The just will be seated upon pulpits of light.\" Those who are fair with regards to their judgement and their family and those who are under them.\"\n[Muslim].",
+        "heading": "Chapter: The Just Ruler",
+        "narrator": "'Abdullah bin 'Amr bin Al-'as (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 659",
+      "inBookRef": "Introduction, Hadith 659",
+      "gradeArabic": ""
+    },
+    {
+      "id": 660,
+      "hadithNumber": "660",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عوف بن مالك رضي الله عنه قال‏:‏ سمعت رسول الله صلى الله عليه وسلم يقول‏:‏ “خياركم أئمتكم الذين تحبونهم ويحبونكم، وتصلون عليهم ويصلون عليكم، وشرار أئمتكم الذين تبغضونهم ويبغضونكم، وتلعنونهم ويلعنونهم‏!‏” قال‏:‏ قلنا يا رسول الله، أفلا ننابذه‏؟‏ قال‏:‏ لا، ما أقاموا فيكم الصلاة، لا ما أقاموا فيكم الصلاة” ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب الوالى العادل"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"The best of your rulers are those whom you love and who love you, and those who supplicate Allah in your favour and you supplicate Allah in their favour. The worst of your rulers are those whom you hate and who hate you; and whom you curse and who curse you.\" It was asked (by those who were present): \"Should not we oppose them?\" He said, \"No, as long as they establish Salat; as long as they establish Salat in your midst.\"\n[Muslim].",
+        "heading": "Chapter: The Just Ruler",
+        "narrator": "'Auf bin Malik (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 660",
+      "inBookRef": "Introduction, Hadith 660",
+      "gradeArabic": ""
+    },
+    {
+      "id": 661,
+      "hadithNumber": "661",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عياض بن حمار رضي الله عنه قال‏:‏ سمعت رسول الله صلى الله عليه وسلم يقول‏:‏ “أهل الجنة ثلاثة‏:‏ ذو سلطان مقسط موفق، ورجل رحيم رفيق القلب لكل ذي قربى ومسلم، وعفيف متعفف ذو عيال”‏.‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب الوالى العادل"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"The people of Jannah will be of three kinds: A just successful ruler, a man who shows mercy to his relatives, and a pious believer who has a large family and refrains from begging.\"\n[Muslim].",
+        "heading": "Chapter: The Just Ruler",
+        "narrator": "'Iyad bin Himar (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 661",
+      "inBookRef": "Introduction, Hadith 661",
+      "gradeArabic": ""
+    },
+    {
+      "id": 662,
+      "hadithNumber": "662",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن عمر رضي الله عنهما عن النبى صلى الله عليه وسلم قال‏:‏ “على المرء المسلم السمع والطاعة فيما أحب وكره، إلا أن يؤمر بمعصية، فإذا أمر بمعصية فلا سمع ولا طاعة” ‏(‏‏(‏متفق عليه‏)‏‏)‏",
+        "heading": "- باب وجوب طاعة ولاة الأمر في غير معصية وتحريم طاعتهم في المعصية"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"It is obligatory upon a Muslim to listen (to the ruler) and obey whether he likes it or not, except when he is ordered to do a sinful thing; in such case, there is no obligation to listen or to obey.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Obligation of Obedience to the Ruler in what is Lawful and Prohibition of Obeying them in what is Unlawful",
+        "narrator": "Ibn 'Umar (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 662",
+      "inBookRef": "Introduction, Hadith 662",
+      "gradeArabic": ""
+    },
+    {
+      "id": 663,
+      "hadithNumber": "663",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه قال‏:‏ كنا إذا بايعنا رسول الله صلى الله عليه وسلم على السمع والطاعة يقول لنا‏:‏ “فيما استطعتم” ‏(‏‏(‏متفق عليه‏)‏‏)‏",
+        "heading": "- باب وجوب طاعة ولاة الأمر في غير معصية وتحريم طاعتهم في المعصية"
+      },
+      "english": {
+        "hadith": "Whenever we took a pledge of allegiance to Messenger of Allah (ﷺ) to hear and obey, he (ﷺ) would say to us, \"As far as you are capable of.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Obligation of Obedience to the Ruler in what is Lawful and Prohibition of Obeying them in what is Unlawful",
+        "narrator": "Ibn 'Umar (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 663",
+      "inBookRef": "Introduction, Hadith 663",
+      "gradeArabic": ""
+    },
+    {
+      "id": 664,
+      "hadithNumber": "664",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه قال‏:‏ سمعت رسول الله صلى الله عليه وسلم يقول “من خلع يداً من طاعة لقي الله يوم القيامة ولا حجة له، ومن مات وليس في عنقه بيعة مات ميتة جاهلية” ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏\nوفي رواية له‏:‏ “ومن مات وهو مفارق للجماعة، فإنه يموت ميتة جاهلية” ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏\nوفي رواية له‏:‏ “ومن مات وهو مفارق للجماعة، فإنه يموت ميتة جاهلية”‏.‏",
+        "heading": "- باب وجوب طاعة ولاة الأمر في غير معصية وتحريم طاعتهم في المعصية"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"One who withdraws his hand from obedience (to the Amir) will find no argument (in his defense) when he stands before Allah on the Day of Resurrection; and one who dies without having sworn allegiance will die the death of one belonging to the Days of Ignorance.\"\n[Muslim].\nAnother narration is: The Messenger of Allah (ﷺ) said, \"He who dies having defected from obedience (to the Amir) and discards his association with the main body of the (Muslim) community, dies the death of one belonging to the Days of Jahiliyyah.\"",
+        "heading": "Chapter: Obligation of Obedience to the Ruler in what is Lawful and Prohibition of Obeying them in what is Unlawful",
+        "narrator": "Ibn 'Umar (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 664",
+      "inBookRef": "Introduction, Hadith 664",
+      "gradeArabic": ""
+    },
+    {
+      "id": 665,
+      "hadithNumber": "665",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أنس رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم “اسمعوا وأطيعوا، وإن استعمل عليكم عبد حبشي، كأن رأسه زبيبة” ‏(‏‏(‏رواه البخارى‏)‏‏)‏‏.‏",
+        "heading": "- باب وجوب طاعة ولاة الأمر في غير معصية وتحريم طاعتهم في المعصية"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Hear and obey even if an Abyssinian slave whose head is like a raisin is placed in authority over you.\"\n[Al- Bukhari].",
+        "heading": "Chapter: Obligation of Obedience to the Ruler in what is Lawful and Prohibition of Obeying them in what is Unlawful",
+        "narrator": "Anas (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 665",
+      "inBookRef": "Introduction, Hadith 665",
+      "gradeArabic": ""
+    },
+    {
+      "id": 666,
+      "hadithNumber": "666",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبى هريرة رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم “عليك السمع والطاعة في عسرك ويسرك ومنشطك، ومكرهك وأثرة عليك” ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب وجوب طاعة ولاة الأمر في غير معصية وتحريم طاعتهم في المعصية"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"It is obligatory upon you to listen and obey the orders of the ruler in prosperity and adversity, whether you are willing or unwilling, or when someone is given undue preference to you.\"\n[Muslim].",
+        "heading": "Chapter: Obligation of Obedience to the Ruler in what is Lawful and Prohibition of Obeying them in what is Unlawful",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 666",
+      "inBookRef": "Introduction, Hadith 666",
+      "gradeArabic": ""
+    },
+    {
+      "id": 667,
+      "hadithNumber": "667",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عبد الله بن عمرو رضي الله عنهما قال‏:‏ كنا مع رسول الله صلى الله عليه وسلم في سفر، فنزلنا منزلاً، فمنا من يصلح خباءه، ومنا من ينتضل، ومنا من هو في جشره، إذ نادى منادي رسول الله صلى الله عليه وسلم الصلاة جامعة‏.‏ فاجتمعنا إلى رسول الله صلى الله عليه وسلم فقال‏:‏ “إنه لم يكن نبي قبلي إلا كان حقاً عليه أن يدل أمته على خير ما يعلمه لهم، وينذرهم شر ما يعلمه لهم، وإن أمتكم هذه جعل عاقبتها في أولها، وسيصيب آخرها بلاء وأمور تنكرونها، وتجئ فتن يرقق بعضها بعضاً، وتجئ الفتنة فيقول المؤمن ‏:‏ هذه مهلكتي، ثم تنكشف؛ وتجئ الفتنة فيقول المؤمن‏:‏ هذه هذه، فمن أحب أن يزحزح عن النار، ويدخل الجنة، فلتأته منيته وهو يؤمن بالله واليوم الأخر، وليأت إلى الناس الذى يحب أن يؤتى إليه‏.‏\nومن بايع إماماً فأعطاه صفقة يده، وثمرة قلبه، فليطعه إن استطاع، فإن جاء آخر ينازعه، فاضربوا عنق الآخر” ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏‏.‏\nقوله‏:‏ “ينتضل” أى ‏:‏ يسابق بالرمي بالنبل والنشاب‏.‏ “والجشر” بفتح الجيم والشين المعجمة وبالراء‏:‏ وهى الدواب التى ترعى وتبيت مكانها‏.‏ وقوله‏:‏ “يرقق بعضها بعضاً” أى‏:‏ يصير بعضها بعضا رقيقاً، أى ‏:‏خفيفاً لعظم ما بعده، فالثانى يرقق الأول‏.‏ وقيل‏:‏ معناه، يشوق بعضها إلى بعض بتحسينها وتسويليها، وقيل‏:‏ يشبه بعضها بعضاً‏.‏",
+        "heading": "- باب وجوب طاعة ولاة الأمر في غير معصية وتحريم طاعتهم في المعصية"
+      },
+      "english": {
+        "hadith": "We accompanied Messenger of Allah (ﷺ) on a journey. We halted at a place to take a rest. Some of us began to set right their tents, others began to graze their animals while others were engaged in competing with one another in archery when an announcer of Messenger of Allah (ﷺ) announced that people should gather for Salat. We gathered around the Messenger of Allah and he ((ﷺ)) addressed us, saying, \"Every Prophet before me was under obligation to guide his followers to what he knew was good for them and to warn the evil thing which he knew. As for this Ummah, it will have sound state and in its early stage of existence; but the last phase of its existence, will be faced with trials and with things you do not recognize. There will be tremendous trials, one after the other, and to each the believer will say, 'That is it'. Whenever a trial arrives the believer will say: 'This is going to bring about my destruction.' When this passes, another calamity will approach and he will say: 'This surely is going to be my end.' Whosoever wishes to be removed from the Fire (Hell) and admitted to Jannah should die with faith in Allah and the Last Day; and he should treat others as he wishes to be treated. He who swears allegiance to an Imam, he should give him the pledge in ratification and the sincerity of his heart. He should obey him to the best of his capacity. If another man comes forward as a claimant (when one has already been installed), behead the second.\"\n[Muslim].",
+        "heading": "Chapter: Obligation of Obedience to the Ruler in what is Lawful and Prohibition of Obeying them in what is Unlawful",
+        "narrator": "'Abdullah bin 'Amr (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 667",
+      "inBookRef": "Introduction, Hadith 667",
+      "gradeArabic": ""
+    },
+    {
+      "id": 668,
+      "hadithNumber": "668",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبى هنيدة وائل بن حجر رضي الله عنه قال‏:‏ سأل سلمة بن يزيد الجعفي رسول الله صلى الله عليه وسلم ، فقال‏:‏ يا نبي الله، أرأيت إن قامت علينا امراء يسألونا حقهم، ويمنعونا حقنا، فما تأمرنا‏؟‏ فأعرض عنه، ثم سأله، فقال رسول الله صلى الله عليه وسلم “اسمعوا وأطيعو؛ فإنما عليهما حملوا، وعليكم ماحملتم” ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب وجوب طاعة ولاة الأمر في غير معصية وتحريم طاعتهم في المعصية"
+      },
+      "english": {
+        "hadith": "Salamah bin Yazid Al-Ju'f (May Allah be pleased with him) asked Messenger of Allah (ﷺ): \"O Prophet of Allah! Tell us, what you command us to do if there arises over us rulers who demand of us what is due to them and refuse us what is due to us.\" Messenger of Allah (ﷺ) turned away from him, but he repeated the same question. Thereupon Messenger of Allah (ﷺ) said, \"Listen to them and obey them. They are responsible for their obligations and you are accountable for yours.\"\n[Muslim].",
+        "heading": "Chapter: Obligation of Obedience to the Ruler in what is Lawful and Prohibition of Obeying them in what is Unlawful",
+        "narrator": "Wa'il bin Hujr (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 668",
+      "inBookRef": "Introduction, Hadith 668",
+      "gradeArabic": ""
+    },
+    {
+      "id": 669,
+      "hadithNumber": "669",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عبد الله بن مسعود رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ “إنها ستكون بعدى أثرة، وأمور تنكرونها‏!‏” قالوا‏:‏ يا رسول الله، كيف تأمر من أدرك منا ذلك‏؟‏ قال‏:‏ “تؤدون الحق الذى عليكم، وتسألون الله الذى لكم” ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب وجوب طاعة ولاة الأمر في غير معصية وتحريم طاعتهم في المعصية"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"There will be discrimination after my death and there will be other matters that you will disapprove.\" He was asked: \"O Messenger of Allah! What do you command us to do when we are encountered with such happenings?\" He answered, \"Give what is due from you and supplicate to Allah for your rights.\"\n[Al- Bukhari and Muslim].",
+        "heading": "Chapter: Obligation of Obedience to the Ruler in what is Lawful and Prohibition of Obeying them in what is Unlawful",
+        "narrator": "'Abdullah bin Mas'ud (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 669",
+      "inBookRef": "Introduction, Hadith 669",
+      "gradeArabic": ""
+    },
+    {
+      "id": 670,
+      "hadithNumber": "670",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ “من أطاعني فقد أطاع الله، ومن عصاني فقد عصى الله، ومن يطع الأمير فقد أطاعني، ومن يعص الأمير فقد عصاني” ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب وجوب طاعة ولاة الأمر في غير معصية وتحريم طاعتهم في المعصية"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"Whosoever obeys me, obeys Allah; and he who disobeys me, disobeys Allah; and whosoever obeys the Amir (leader), in fact, obeys me; and he who disobeys the Amir, in fact, disobeys me.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Obligation of Obedience to the Ruler in what is Lawful and Prohibition of Obeying them in what is Unlawful",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 670",
+      "inBookRef": "Introduction, Hadith 670",
+      "gradeArabic": ""
+    },
+    {
+      "id": 671,
+      "hadithNumber": "671",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن عباس رضي الله عنهما أن رسول الله صلى الله عليه وسلم قال‏:‏ “من كره من أميره شيئاً فليصبر، فإنه من خرج من السلطان شبراً مات ميتة جاهلية” ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب وجوب طاعة ولاة الأمر في غير معصية وتحريم طاعتهم في المعصية"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"If a person notices in his ruler what he dislikes, he should show patience because he who departs from the (Muslim) community a cubit, dies like those who died in the Days of Ignorance.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Obligation of Obedience to the Ruler in what is Lawful and Prohibition of Obeying them in what is Unlawful",
+        "narrator": "Ibn 'Abbas (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 671",
+      "inBookRef": "Introduction, Hadith 671",
+      "gradeArabic": ""
+    },
+    {
+      "id": 672,
+      "hadithNumber": "672",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبى بكرة رضي الله عنه قال‏:‏ سمعت رسول الله صلى الله عليه وسلم يقول‏:‏ “من أهان السلطان أهانه الله” ‏(‏‏(‏رواه الترمذي وقال‏:‏ حديث حسن‏)‏‏)‏‏.‏\nوفي الباب أحاديث كثيرة في الصحيح ، وقد سبق بعضها في أبواب‏.‏",
+        "heading": "- باب وجوب طاعة ولاة الأمر في غير معصية وتحريم طاعتهم في المعصية"
+      },
+      "english": {
+        "hadith": "I heard Messenger of Allah (ﷺ) saying, \"He who insults the rulers Allah will insult him.\"\n[At-Tirmidhi, who classified it as Hadith Hasan].",
+        "heading": "Chapter: Obligation of Obedience to the Ruler in what is Lawful and Prohibition of Obeying them in what is Unlawful",
+        "narrator": "Abu Bakrah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 672",
+      "inBookRef": "Introduction, Hadith 672",
+      "gradeArabic": ""
+    },
+    {
+      "id": 673,
+      "hadithNumber": "673",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبى سعيد عبد الرحمن بن سمرة رضي الله عنه ، قال‏:‏ قال رسول الله صلى الله عليه وسلم ، ‏\"‏يا عبد الرحمن بن سمرة‏:‏ لا تسأل الإمارة، فإنك إن أعطيتها عن غير مسألة أعنت عليها، وإن أعطيتها عن مسألةٍ وكلت إليها، وإذا حلفت على يمين ، فرأيت غيرها خيراً منها، فأت الذى هو خير ، وكفر عن يمينك” ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب النهى عن سؤال الإمارة واختيار ترك الولايات إذا لم يتعين عليه أو تدع حاجة اليه"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said to me, \"Do not ask for position of authority. If you are granted this position without asking for it, you will be helped (by Allah) in discharging its responsibilities; but if you are given it as a result of your request, you will be left alone as its captive. If you take an oath to do something and then find a better alternative, you should adopt the latter and expiate for your oath.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Undesirability of Aspiring for Office",
+        "narrator": "'Abdur-Rahman bin Samurah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 673",
+      "inBookRef": "Introduction, Hadith 673",
+      "gradeArabic": ""
+    },
+    {
+      "id": 674,
+      "hadithNumber": "674",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبى ذر رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ “ يا أبا ذر إني أراك ضعيفاً، وإنى أحبُّ لك ما أحب لنفسي، لا تأمرن على اثنين ولا تولين مال يتيم” ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب النهى عن سؤال الإمارة واختيار ترك الولايات إذا لم يتعين عليه أو تدع حاجة اليه"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said to me, \"O Abu Dharr, I see that you are weak and I like for you what I like for myself. Do not rule over (even) two persons, and do not manage an orphan's property.\"\n[Muslim].",
+        "heading": "Chapter: Undesirability of Aspiring for Office",
+        "narrator": "Abu Dharr (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 674",
+      "inBookRef": "Introduction, Hadith 674",
+      "gradeArabic": ""
+    },
+    {
+      "id": 675,
+      "hadithNumber": "675",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه قال‏:‏ قلت يا رسول الله ألا تستعملني‏؟‏ فضرب بيده على منكبي ثم قال‏:‏ “يا أبا ذر إنك ضعيف، وإنها أمانة، وإنها يوم القيامة خزي وندامة، إلا من أخذها بحقها، وأدى الذى عليه فيها” ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب النهى عن سؤال الإمارة واختيار ترك الولايات إذا لم يتعين عليه أو تدع حاجة اليه"
+      },
+      "english": {
+        "hadith": "I said to Messenger of Allah (ﷺ): \"Why do you not appoint me to an (official) position?\" He (ﷺ) patted me on the shoulder with his hand and said, \"O Abu Dharr, you are a weak man and it is a trust and it will be a cause of disgrace and remorse on the Day of Resurrection except for the one who takes it up with a full sense of responsibility and fulfills what is entrusted to him (discharges its obligations efficiently).\"\n[Muslim].",
+        "heading": "Chapter: Undesirability of Aspiring for Office",
+        "narrator": "Abu Dharr (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 675",
+      "inBookRef": "Introduction, Hadith 675",
+      "gradeArabic": ""
+    },
+    {
+      "id": 676,
+      "hadithNumber": "676",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبى هريرة رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ “إنكم ستحرصون على الإمارة، وستكون ندامة يوم القيامة” ‏(‏‏(‏رواه البخارى‏)‏‏)‏‏.‏",
+        "heading": "- باب النهى عن سؤال الإمارة واختيار ترك الولايات إذا لم يتعين عليه أو تدع حاجة اليه"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"You will covet for getting a position of authority, but remember that it will be a cause of humiliation and remorse on the Day of Resurrection.\"\n[Al- Bukhari]",
+        "heading": "Chapter: Undesirability of Aspiring for Office",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 676",
+      "inBookRef": "Introduction, Hadith 676",
+      "gradeArabic": ""
+    },
+    {
+      "id": 677,
+      "hadithNumber": "677",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "-عن أبي سعيد وأبي هريرة رضي الله عنهما أن رسول الله صلى الله عليه وسلم قال ‏:‏ “ما بعث الله من نبي، ولا استخلف من خليفة إلا كانت له بطانتان بطانة تأمره بالمعروف وتحضه عليه، وبطانة تأمره بالشر وتحضه عليه، والمعصوم من عصم الله” ‏(‏‏(‏رواه البخارى‏)‏‏)‏‏.‏",
+        "heading": "- باب حث السلطان والقاضي وغيرهما من ولاة الأمور على اتخاذ وزير صالح وتحذيرهم من قرناء السوء والقبول منهم"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"Allah neither raised up any Prophet nor did He authorize any person with ruling power but for whom there were two types of entourage: one enjoins upon him to do good and incites him to carry it out, and the other enjoins evil and goads him; and the protected (from the bad entourage) is the one whom Allah protects.\"\n[Al-Bukhari].",
+        "heading": "Chapter: Appointment of Pious Governors, Advisors and Judges",
+        "narrator": "Abu Sa'id and Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 677",
+      "inBookRef": "Introduction, Hadith 677",
+      "gradeArabic": ""
+    },
+    {
+      "id": 678,
+      "hadithNumber": "678",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عائشة رضي الله عنها قالت‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ “إذا أراد الله بالأمير خيراً، جعل له وزير صدق، إن نسي ذكره، وإن ذكر أعانه، وإذا أراد به غير ذلك جعل له وزير سوء، إن نسي لم يذكره، وإذ ذكر لم يعنه” ‏(‏‏(‏رواه أبو داود بإسناد جيد على شرط مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب حث السلطان والقاضي وغيرهما من ولاة الأمور على اتخاذ وزير صالح وتحذيرهم من قرناء السوء والقبول منهم"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"When Allah desires good for a ruler, He appoints for him a sincere adviser who will remind him if he forgets and helps him if he remembers. When Allah wishes for him the contrary, He appoints for him a bad adviser who will not remind him if he forgets, nor will he help him if he remembers.\"\n[Abu-Dawud].",
+        "heading": "Chapter: Appointment of Pious Governors, Advisors and Judges",
+        "narrator": "'Aishah (May Allah be pleased with her) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 678",
+      "inBookRef": "Introduction, Hadith 678",
+      "gradeArabic": ""
+    },
+    {
+      "id": 679,
+      "hadithNumber": "679",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "-عن أبى موسى الأشعري رضي الله عنه قال‏:‏ دخلت على النبى صلى الله عليه وسلم أنا ورجلان من بني عمي، فقال أحدهما‏:‏ يا رسول الله أمرنا على بعض ما ولاك الله، عز وجل، وقال الآخر مثل ذلك، فقال‏:‏ “إنا والله لا نولى هذا العمل أحدا سأله، أو أحدا حرص عليه” ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "-باب النهى عن تولية الإمارة والقضاء وغيرهما من الولايات لمن سألها أو حرص عليها فعرض بها"
+      },
+      "english": {
+        "hadith": "I called on the Prophet (ﷺ) with two of my cousins. One of them said to him: \"O Messenger of Allah (ﷺ), appoint me governor of some land over which Allah has given you authority.\" The other also requested for something of the same nature. Messenger of Allah (ﷺ) said, \"By Allah we do not appoint someone to this post who seeks it or someone who contends for it.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Prohibition on Appointing an Aspirant Person to Public",
+        "narrator": "Abu Musa Ash'ari (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 679",
+      "inBookRef": "Introduction, Hadith 679",
+      "gradeArabic": ""
+    },
+    {
+      "id": 680,
+      "hadithNumber": "680",
+      "chapterId": "1",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن عمر رضي الله عنهما أن رسول الله صلى الله عليه وسلم مر على رجل من الأنصار وهو يعظ أخاه في الحياء، فقال رسول الله صلى الله عليه وسلم‏:‏ \"دعه فإن الحياء من الإيمان\" ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "-باب الحياء وفضله والحث على التخلق به"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) passed by a man of the Ansar who was admonishing his brother regarding shyness. Messenger of Allah (ﷺ) said, \"Leave him alone, for modesty is a part of Iman.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Exaltation of Modesty",
+        "narrator": "Ibn 'Umar (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الأدب",
+        "english": "The Book of Good Manners"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 680",
+      "inBookRef": "Book 1, Hadith 1",
+      "gradeArabic": ""
+    },
+    {
+      "id": 681,
+      "hadithNumber": "681",
+      "chapterId": "1",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عمران بن حصين، رضي الله عنهما، قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ “ الحياء لا يأتى إلا بخير” ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏\nوفي رواية لمسلم” ‏ \"‏الحياءه خير كله”أوقال‏:‏ “الحياء كله خير‏\"‏‏.‏",
+        "heading": "-باب الحياء وفضله والحث على التخلق به"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"Shyness does not bring anything except good.\"\n[Al-Bukhari and Muslim].\nIn a narration of Muslim: Messenger of Allah (ﷺ) said, \"All of shyness is good.\"",
+        "heading": "Chapter: Exaltation of Modesty",
+        "narrator": "'Imran bin Husain (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الأدب",
+        "english": "The Book of Good Manners"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 681",
+      "inBookRef": "Book 1, Hadith 2",
+      "gradeArabic": ""
+    },
+    {
+      "id": 682,
+      "hadithNumber": "682",
+      "chapterId": "1",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "-وعن أبى هريرة رضي الله عنه، أن رسول الله صلى الله عليه وسلم قال‏:‏ “الإيمان بضع وسبعون، أو بضع وستون شعبة، فأفضلها قول لا إله إلا الله، وأدناها إماطة الأذى عن الطريق، والحياء شعبة من الإيمان” ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "-باب الحياء وفضله والحث على التخلق به"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"Iman has sixty odd or seventy odd branches. The uppermost of all these is the Testimony of Faith: 'La ilaha illallah' (there is no true god except Allah) while the least of them is the removal of harmful object from the road. And shyness is a branch of Iman.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Exaltation of Modesty",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الأدب",
+        "english": "The Book of Good Manners"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 682",
+      "inBookRef": "Book 1, Hadith 3",
+      "gradeArabic": ""
+    },
+    {
+      "id": 683,
+      "hadithNumber": "683",
+      "chapterId": "1",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي سعيد الخدري رضي الله عنه، قال‏:‏ كان رسول الله صلى الله عليه وسلم أشد حياء من العذراء في خدرها، فإذا رأى شيئياً يكرهه عرفناه في وجهه‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "-باب الحياء وفضله والحث على التخلق به"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) was even shier than a virgin behind her veil. When he saw something which he disliked, we could perceive it on his face.\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Exaltation of Modesty",
+        "narrator": "Abu Sa'id Al-Khudri (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الأدب",
+        "english": "The Book of Good Manners"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 683",
+      "inBookRef": "Book 1, Hadith 4",
+      "gradeArabic": ""
+    },
+    {
+      "id": 684,
+      "hadithNumber": "684",
+      "chapterId": "1",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن أبى سعيد الخدرى رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ ‏ \"‏إن من شر الناس عند الله منزلة يوم القيامة الرجل يفضي إلى المرأة وتفضي إليه ثم ينشر سرها‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "-باب حفظ السر"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"The most evil of the people to Allah on the Day of Resurrection will be the man who consorts with his wife and then publicizes her secret.\"\n[Muslim].",
+        "heading": "Chapter: Secrecy of Private Matters (Guarding Secrets)",
+        "narrator": "Abu Sa'id Al-Khudri (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الأدب",
+        "english": "The Book of Good Manners"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 684",
+      "inBookRef": "Book 1, Hadith 5",
+      "gradeArabic": ""
+    },
+    {
+      "id": 685,
+      "hadithNumber": "685",
+      "chapterId": "1",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عبد الله بن عمر رضي الله عنهما أن عمر رضي الله عنه حين تأيمت بنته حفصة قال‏:‏ لقيت عثمان بن عفان رضي الله عنه ، فعرضت عليه حفصة فقلت‏:‏ إن شئت أنكحتك حفصة بنت عمر‏؟‏ قال‏:‏ سأنظر في أمري‏.‏ فلبثت ليالي، ثم لقيني فقال ‎‏:‏ قد بدا لي أن لا أتزوج يومي هذا‏.‏ فلقيت أبا بكر الصديق رضي الله عنه، فلم يرجع إلى شيئاً‏!‏ فكنت عليه أوجد مني على عثمان، فلبثت ليالي، ثم خطبها النبي صلى الله عليه وسلم، فأنكحتها إياه‏.‏ فلقيني أبو بكر فقال‏:‏ لعلك وجدت حين عرضت على حفصة فلم أرجع إليك شيئاً‏؟‏ فقلت‏:‏ نعم‏.‏ قال‏:‏ فإنه لم يمنعني أن أرجع إليك فيما عرضت على إلا أني كنت علمت أن النبي صلى الله عليه وسلم ذكرها، فلم أكن لأفشي سر رسول الله صلى الله عليه وسلم، ولوتركها النبى صلى الله عليه وسلم لقبلتها ‏.‏ ‏(‏‏(‏رواه البخارى‏)‏‏)‏‏.‏",
+        "heading": "-باب حفظ السر"
+      },
+      "english": {
+        "hadith": "My father 'Umar (May Allah be pleased with him) said: When (his daughter) Hafsah (May Allah be pleased with her) became a widow, I met 'Uthman bin 'Affan (May Allah be pleased with him) and offered Hafsah for marriage to him. 'Uthman said: \"I shall think over the matter.\" I waited for a few days and then 'Uthman met me and said: \"It occurred to me that I should not marry at present.\" Then I met Abu Bakr (May Allah be pleased with him) and said to him: \"If you are willing, I shall marry my daughter Hafsah to you.\" Abu Bakr (May Allah be pleased with him) remained silent and did not utter any word to me in reply. I grew more angry with him than with 'Uthman. I had waited for only a few days when Messenger of Allah (ﷺ) asked for her hand in marriage and I married her to him. Thereafter, I met Abu Bakr (May Allah be pleased with him) who said, \"Perhaps you were angry with me when you offered Hafsah to me and I said nothing in reply.\" I said, \"Yes, that is so.\" He said, \"Nothing stopped me to respond to your offer except that I knew that Messenger of Allah (ﷺ) had mentioned her and I could not disclose the secret of Messenger of Allah (ﷺ). Had Messenger of Allah (ﷺ) left her, I would have accepted her.\"\n[Al-Bukhari].",
+        "heading": "Chapter: Secrecy of Private Matters (Guarding Secrets)",
+        "narrator": "'Abdullah bin 'Umar (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الأدب",
+        "english": "The Book of Good Manners"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 685",
+      "inBookRef": "Book 1, Hadith 6",
+      "gradeArabic": ""
+    },
+    {
+      "id": 686,
+      "hadithNumber": "686",
+      "chapterId": "1",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عائشة رضي الله عنها قالت‏:‏ كن أزواج النبى صلى الله عليه وسلم عنده، فأقبلت فاطمة رضي الله عنها تمشى، ما تخطئ من مشية رسول الله صلى الله عليه وسلم شيئاً، فلما رآها رحب بها وقال‏:‏ “مرحباً بابنتى” ثم أجلسها عن يمينه أو عن شماله، ثم سارها فبكت بكاء شديداً، فلما رأى جزعها سارها الثانية فضحكت، فقلت لها‏:‏ خصك رسول الله صلى الله عليه وسلم من بين نسائه بالسرار، ثم أنت تبكين ‏!‏ فلما قام رسول الله صلى الله عليه وسلم سألتها‏:‏ ما قال لك رسول الله صلى الله عليه وسلم ‏؟‏ قالت‏:‏ ما كنت لأفشي على رسول الله صلى الله عليه وسلم سره‏.‏ فلما توفي رسول الله صلى الله عليه وسلم قلت‏:‏ عزمت عليك بما لي عليك من الحق، لما حدثتني ما قال لك رسول الله صلى الله عليه وسلم‏؟‏ فقالت‏:‏ أما الآن فنعم، أما حين سارني في المرة الأولى فأخبرني “أن جبريل كان يعارضه القرآن في كل سنة مرة أو مرتين، وأنه عارضه الآن مرتين، وإني لا أرى الأجل إلا قد اقترب، فاتقى الله واصبرى، فغنه نعم السلف أنا لك” فبكيت بكائى الذى رأيت‏.‏ فلما رأى جزعى سارنى الثانية، فقال‏:‏ ‏ \"‏يا فاطمة أما ترضين أن تكونى سيدة نساء المؤمنين، أو سيدة نساء هذه الأمة” فضحكت ضحكى الذى رأيت‏\"‏‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏(‏‏(‏وهذا لفظ مسلم‏)‏‏)‏‏.‏",
+        "heading": "-باب حفظ السر"
+      },
+      "english": {
+        "hadith": "On one occasion all the wives of the Prophet (ﷺ) were with him when his daughter, Fatimah (May Allah be pleased with her) who walked after the style of her father, came there. He (ﷺ) welcomed her saying, \"Welcome, O my daughter\", and made her sit on his right side, or on his left side and then whispered something to her at which she wept bitterly. When he perceived her grief, he talked secretly to her again and she smiled (with happiness). I said to her: \"Messenger of Allah (ﷺ chose you from amongst all his wives to speak secretly to you and yet you cried.\" When he left, I asked her, \"What did Messenger of Allah (ﷺ) say to you?\" She said, \"I will not divulge the secret of Messenger of Allah (ﷺ).\" When Messenger of Allah (ﷺ) passed away, I said to her: \"I adjure you by the right I have in respect of you to tell me what Messenger of Allah (ﷺ) had told you.\" She said: \"Now (when Messenger of Allah (ﷺ) has died), I will tell you. When he whispered to me the first time, he told me, 'Jibril (Gabriel) used to listen to my recitation of the Qur'an and then recite it back to me once or twice a year, and this time he has done it twice; and so I perceive that my death is approaching. Then be mindful of your duty to Allah and be patient and steadfast, for I shall be an excellent predecessor for you.' On this I wept as you saw. When he perceived my distress he talked to me secretly the second time and said, 'O Fatimah, are you not pleased that you will be the chief among the believing women or of this Ummah?' This made me smile as you saw.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Secrecy of Private Matters (Guarding Secrets)",
+        "narrator": "'Aishah (May Allah be pleased with her) reported:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الأدب",
+        "english": "The Book of Good Manners"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 686",
+      "inBookRef": "Book 1, Hadith 7",
+      "gradeArabic": ""
+    },
+    {
+      "id": 687,
+      "hadithNumber": "687",
+      "chapterId": "1",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ثابت عن أنس، رضي الله عنه قال‏:‏ أتى على رسول الله صلى الله عليه وسلم وأنا ألعب مع الغلمان، فسلم علينا، فبعثنى في حاجةٍ، فأبطأت على أمي‏.‏ فلما جئت قالت‏:‏ ما حبسك‏؟‏ فقلت‏:‏ بعثنى رسول الله صلى الله عليه وسلم لحاجة، قالت‏:‏ ما حاجته‏؟‏ قلت‏:‏ إنها سر‏.‏قالت‏:‏ لا تخبرن بسر رسول الله صلى الله عليه وسلم أحداً‏.‏ قال أنس‏:‏ والله لو حدثت به أحداً لحدثتك به يا ثابت‏.‏ ‏(‏‏(‏رواه مسلم، وروى البخارى بعضه مختصراً‏)‏‏)‏‏.‏",
+        "heading": "-باب حفظ السر"
+      },
+      "english": {
+        "hadith": "Anas (May Allah be pleased with him) said: Messenger of Allah (ﷺ) came to me while I was playing with the boys. He greeted us and sent me on an errand. This delayed my return to my mother. When I came to her, she asked, \"What detained you?\" I said; \"Messenger of Allah (ﷺ) sent me on an errand.\" She asked, \"What was it?\" I said, \"It is a secret.\" My mother said; \"Do not disclose to anyone the secret of Messenger of Allah (ﷺ).\" Anas (May Allah be pleased with him) said to Thabit (May Allah be pleased with him): By Allah, were I to tell it to anyone I would have told you.\n[Muslim].",
+        "heading": "Chapter: Secrecy of Private Matters (Guarding Secrets)",
+        "narrator": "Thabit (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الأدب",
+        "english": "The Book of Good Manners"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 687",
+      "inBookRef": "Book 1, Hadith 8",
+      "gradeArabic": ""
+    },
+    {
+      "id": 688,
+      "hadithNumber": "688",
+      "chapterId": "1",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه ، أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏\"‏آية المنافق ثلاث‏:‏ إذا حدث كذب، وإذا وعد أخلف، وإذا اؤتمن خان‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏\nزاد في ‏(‏‏(‏رواية لمسلم‏)‏‏)‏‏:‏ ‏\"‏وإن صام وصلى وزعم أنه مسلم‏\"‏‏.‏",
+        "heading": "-باب الوفاء بالعهد وإنجاز الوعد"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"Three are the signs of a hypocrite: When he speaks, he lies; when he makes a promise, he breaks it; and when he is trusted, he betrays his trust.\"\n[Al-Bukhari and Muslim].\nAnother narration adds the words: \"Even if he observes Saum (fasts), performs Salat (prayer) and claims to be a Muslim.\"",
+        "heading": "Chapter: Fulfillment of Promises",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الأدب",
+        "english": "The Book of Good Manners"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 688",
+      "inBookRef": "Book 1, Hadith 9",
+      "gradeArabic": ""
+    },
+    {
+      "id": 689,
+      "hadithNumber": "689",
+      "chapterId": "1",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عبد الله بن عمرو بن العاص رضي الله عنهما، أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏أربع من كن فيه كان منافقا خالصاً‏.‏ ومن كانت فيه خصلة منهن كانت فيه خصلة من النفاق حتى يدعها ‏:‏ إذا اؤتمن خان ، وإذا حدث كذب، وإذا عاهد غدر، وإذا خاصم فجر‏\"‏‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "-باب الوفاء بالعهد وإنجاز الوعد"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Four are the qualities which, when found in a person, make him a sheer hypocrite, and one who possesses one of them, possesses one characteristic of hypocrisy until he abandons it. These are: When he is entrusted with something, he betrays trust; when he speaks, he lies; when he promises, he acts treacherously; and when he argues, he behaves in a very imprudent, insulting manner.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Fulfillment of Promises",
+        "narrator": "'Abdullah bin 'Amr bin Al-'as (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الأدب",
+        "english": "The Book of Good Manners"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 689",
+      "inBookRef": "Book 1, Hadith 10",
+      "gradeArabic": ""
+    },
+    {
+      "id": 690,
+      "hadithNumber": "690",
+      "chapterId": "1",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن جابر رضي الله عنه قال‏:‏ قال لي النبى صلى الله عليه وسلم‏:‏ ‏ \"‏لو قد جاء مال البحرين أعطيتك هكذا وهكذا وهكذا‏\"‏ فلم يجئ مال البحرين حتى قبض النبى صلى الله عليه وسلم، فلما جاء مال البحرين أمر أبو بكر رضي الله عنه فنادي‏:‏ من كان له عند رسول صلى الله عليه وسلم عدة أو دين فليأتنا‏.‏ فأتيته وقلت له‏:‏ إن النبى صلى الله عليه وسلم قال لى كذا وكذا، فحثى لى حثية، فعددتها، فإذا هى خمسمائة، فقال لى‏:‏ خذ مثلها‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "-باب الوفاء بالعهد وإنجاز الوعد"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said to me, \"When the revenues of Bahrain will arrive, I shall give you such and such and such.\" He passed away before the revenues were received. When they arrive during the caliphate of Abu Bakr (May Allah be pleased with him), he ordered to be announced: \"Anyone whom Messenger of Allah (ﷺ) promised or owed anything, should come to him.\" I went to him and said: \"Messenger of Allah (ﷺ) had said to me such and such.\" He took a double handful out of the money and gave it to me. I counted it and found that it was five hundred dirham. Then Abu Bakr (May Allah be pleased with him) said to me: \"Take twice as much more of that amount.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Fulfillment of Promises",
+        "narrator": "Jabir (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الأدب",
+        "english": "The Book of Good Manners"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 690",
+      "inBookRef": "Book 1, Hadith 11",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49611,
+      "hadithNumber": "691",
+      "chapterId": "1",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عبد الله بن عمرو بن العاص رضي الله عنهما قال‏:‏ قال لي رسول الله صلى الله عليه وسلم‏:‏ يا عبد الله ، لا تكن مثل فلان، كان يقوم الليل فترك قيام الليل ‏!‏‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب المحافظة على ما اعتاده من الخير"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said to me, \"O 'Abdullah! Do not be like so-and-so; he used to get up at night for optional prayer but abandoned it later.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Safeguarding and Perpetuating Good Habits",
+        "narrator": "'Abdullah bin 'Amr bin Al-'as (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الأدب",
+        "english": "The Book of Good Manners"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 691",
+      "inBookRef": "Book 1, Hadith 12",
+      "gradeArabic": ""
+    },
+    {
+      "id": 692,
+      "hadithNumber": "692",
+      "chapterId": "1",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن عدي بن حاتم رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏ \"‏اتقوا النار ولو بشق تمرة فمن لم يجد فبكلمة طيبة‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب استحباب طيبب الكلام وطلاقته الوجه عند اللقاء"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"Guard yourselves against the Fire (of Hell) even if it be only with half a date-fruit (given in charity); and if you cannot afford even that, you should at least say a good word.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Excellence of Meeting with a Smiling Countenance and Politeness in Speech",
+        "narrator": "'Adi bin Hatim (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الأدب",
+        "english": "The Book of Good Manners"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 692",
+      "inBookRef": "Book 1, Hadith 13",
+      "gradeArabic": ""
+    },
+    {
+      "id": 693,
+      "hadithNumber": "693",
+      "chapterId": "1",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة أن النبي صلى الله عليه وسلم قال‏:‏ ‏ \"‏والكلمة الطيبة صدقة‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ وهو بعض حديث تقدم بطوله‏.‏",
+        "heading": "- باب استحباب طيبب الكلام وطلاقته الوجه عند اللقاء"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"It is also charity to utter a good word.\"\n[Al- Bukhari and Muslim].\nIt is part of a narration that has preceded in its entirety.",
+        "heading": "Chapter: Excellence of Meeting with a Smiling Countenance and Politeness in Speech",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الأدب",
+        "english": "The Book of Good Manners"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 693",
+      "inBookRef": "Book 1, Hadith 14",
+      "gradeArabic": ""
+    },
+    {
+      "id": 694,
+      "hadithNumber": "694",
+      "chapterId": "1",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي ذر رضي الله عنه قال‏:‏ قال لي رسول الله صلى الله عليه وسلم ‏:‏ ‏ \"‏لا تحقرن من المعروف شيئاً، ولو أن تلقى أخاك بوجه طلق‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب استحباب طيبب الكلام وطلاقته الوجه عند اللقاء"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"Do not disdain a good deed, (no matter how small it may seem) even if it is your meeting with your (Muslim) brother with a cheerful face.\"\n[Muslim].",
+        "heading": "Chapter: Excellence of Meeting with a Smiling Countenance and Politeness in Speech",
+        "narrator": "Abu Dharr (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الأدب",
+        "english": "The Book of Good Manners"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 694",
+      "inBookRef": "Book 1, Hadith 15",
+      "gradeArabic": ""
+    },
+    {
+      "id": 695,
+      "hadithNumber": "695",
+      "chapterId": "1",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن أنس رضي الله عنه أن النبى صلى الله عليه وسلم كان إذا تكلم بكلمة أعادها ثلاثاً حتى تفهم عنه، وإذا أتى على قومٍ فسلم عليهم سلم عليهم ثلاثاً‏.‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب استحباب بيان الكلام وإيضاحه للمخاطب وتكريره ليفهم إذا لم يفهم إلا بذلك"
+      },
+      "english": {
+        "hadith": "Whenever the Prophet (ﷺ) said something, he would repeat his words thrice so that the meanings would be understood fully; and whenever he came upon a group of people, he would greet them, and he would repeat salutation thrice.\n[Al-Bukhari].",
+        "heading": "Chapter: Clarity of Discourse",
+        "narrator": "Anas (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الأدب",
+        "english": "The Book of Good Manners"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 695",
+      "inBookRef": "Book 1, Hadith 16",
+      "gradeArabic": ""
+    },
+    {
+      "id": 696,
+      "hadithNumber": "696",
+      "chapterId": "1",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عائشة رضي الله عنها قالت‏:‏ كان كلام رسول الله صلى الله عليه وسلم كلاماً فصلاً يفهمه كل من يسمعه‏.‏ ‏(‏‏(‏رواه أبو داود‏)‏‏)‏‏.‏",
+        "heading": "- باب استحباب بيان الكلام وإيضاحه للمخاطب وتكريره ليفهم إذا لم يفهم إلا بذلك"
+      },
+      "english": {
+        "hadith": "the speech of Messenger of Allah (ﷺ) was so clear that all those who listened to it would understand it.\n[Abu Dawud].",
+        "heading": "Chapter: Clarity of Discourse",
+        "narrator": "'Aishah (May Allah be pleased with her) reported:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الأدب",
+        "english": "The Book of Good Manners"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 696",
+      "inBookRef": "Book 1, Hadith 17",
+      "gradeArabic": ""
+    },
+    {
+      "id": 697,
+      "hadithNumber": "697",
+      "chapterId": "1",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن جرير بن عبد الله رضي الله عنه قال‏:‏ قال لي رسول الله صلى الله عليه وسلم في حجة الوداع‏:‏ ‏\"‏استنصت الناس‏\"‏ ثم قال‏:‏ لا ترجعوا بعدي كفاراً يضرب بعضكم رقاب بعض‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب إصغاء الجليس لحديث جليسه الذى ليس بحرام واستنصات العالم والواعظ حاضري مجلسه"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) asked me on the occasion of the Farewell Pilgrimage to tell the people to keep silent, then he (ﷺ) said, \"Do not revert to disbelief after me, chopping the heads of one another.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Listening Attentively",
+        "narrator": "Jarir bin 'Abdullah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الأدب",
+        "english": "The Book of Good Manners"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 697",
+      "inBookRef": "Book 1, Hadith 18",
+      "gradeArabic": ""
+    },
+    {
+      "id": 698,
+      "hadithNumber": "698",
+      "chapterId": "1",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن أبى وائل شقيق بن سلمة قال‏:‏ كان ابن مسعود رضي الله عنه يذكرنا في كل خميس، فقال له رجل‏:‏ يا أبا عبد الرحمن، لوددت أنك ذكرتنا كل يوم، فقال‏:‏ أما إنه يمنعني من ذلك أني أكره أن أملكم وإني أتخولكم بالموعظة، كما كان رسول الله صلى الله عليه وسلم يتخولنا بها مخافة السآمة علينا‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب الوعظ والأقتصاد فيه"
+      },
+      "english": {
+        "hadith": "Ibn Mas'ud (May Allah be pleased with him) used to preach to us once every Thursday. A man said to him: \"O Abu 'Abdur-Rahman, we love your talk and we wish that you preach us every day.\" He said: \"There is nothing to prevent me from doing so, but I don't lest I bore you. I follow the same method in preaching to you that Messenger of Allah (ﷺ) adopted in preaching to us for fear of boredom.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Brevity in Preaching",
+        "narrator": "Shaqiq bin Salamah reported:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الأدب",
+        "english": "The Book of Good Manners"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 698",
+      "inBookRef": "Book 1, Hadith 19",
+      "gradeArabic": ""
+    },
+    {
+      "id": 699,
+      "hadithNumber": "699",
+      "chapterId": "1",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبى اليقظان عمار بن ياسر رضي الله عنهما قال‏:‏ سمعت رسول الله صلى الله عليه وسلم يقول‏:‏ ‏ \"‏إن طول صلاة الرجل، وقصر خطبته، مئنة من فقهه، فأطيلوا الصلاة، وأقصروا الخطبة‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب الوعظ والأقتصاد فيه"
+      },
+      "english": {
+        "hadith": "I heard Messenger of Allah (ﷺ) saying, \"Prolonging Salat (prayer) and shortening the Khutbah (religious talk) indicate the religious knowledge of the person. Make your Salat long and your sermon short.\"\n[Muslim].",
+        "heading": "Chapter: Brevity in Preaching",
+        "narrator": "'Ammar bin Yasir (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الأدب",
+        "english": "The Book of Good Manners"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 699",
+      "inBookRef": "Book 1, Hadith 20",
+      "gradeArabic": ""
+    },
+    {
+      "id": 700,
+      "hadithNumber": "700",
+      "chapterId": "1",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن معاوية بن الحكم السلمي رضي الله عنه قال‏:‏ ‏\"‏بينا أنا أصلي مع رسول الله صلى الله عليه وسلم ، إذا عطس رجل من القوم فقلت‏:‏ يرحمك الله، فرماني القوم بأبصارهم ‏!‏ فقلت‏:‏ واثكل أمياه ‏!‏ ما شأنكم تنظرون إلى‏؟‏ فجعلوا يضربون بأيديهم على أفخاذهم ‏!‏ فلما رأيتهم يصمتونني لكنى سكت‏.‏ فلما صلى رسول الله صلى الله عليه وسلم، فبأبي هو وأمي، ما رأيت معلما قبله ولا بعده أحسن تعليماً منه، فوالله ما كهرني ولا ضربني ولا شتمني، قال‏:‏ ‏\"‏إن هذه الصلاة لا يصلح فيها شئ من كلام الناس، إنما هى التسبيح والتكبير، وقراءة القرآن‏\"‏ أو كما قال رسول الله صلى الله عليه وسلم قلت‏:‏ يا رسول الله، إنى حديث عهد بجاهلية، وقد جاء الله بالإسلام، وإن منا رجالً يأتون الكهان‏؟‏ قال‏:‏ ‏\"‏فلا تأتهم، قلت‏:‏ ومنا رجال يتطيرون‏؟‏ قال‏:‏ ذاك شئ يجدونه في صدورهم، فلا يصدهم‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب الوعظ والأقتصاد فيه"
+      },
+      "english": {
+        "hadith": "While I was in Salat with Messenger of Allah (ﷺ), a man in the congregation sneezed and I responded with: 'Yarhamuk-Allah (Allah have mercy on you).' The people stared at me with disapproving looks. So I said: \"May my mother lose me. Why are you staring at me?\" Thereupon, they began to strike their thighs with their hands. When I saw them urging to me to remain silent, I became angry but restrained myself. When Messenger of Allah (ﷺ) concluded his Salat. I have never before seen an instructor who gave better instruction than he, may my father and mother be sacrificed for him. He neither remonstrated me, nor beat me, nor abused me. He simply said,\"It is not permissible to talk during Salat because it consists of glorifying Allah, declaring His Greatness as well as recitation of the Qur'an,\" or he said words to that effect.\" I said: \"O Allah's Messenger, I have but recently accepted Islam, and Allah has favoured us with Islam. There are still some people among us who go to consult soothsayers.\" He said, \"Do not consult them.\" Then I said: \"There are some of us who are guided by omens.\" He said, \"These things which come to their minds. They should not be influenced by them.\"\n(Muslim).",
+        "heading": "Chapter: Brevity in Preaching",
+        "narrator": "Mu'awiyah bin Al-Hakam As-Sulami (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الأدب",
+        "english": "The Book of Good Manners"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 700",
+      "inBookRef": "Book 1, Hadith 21",
+      "gradeArabic": ""
+    }
+  ]
+}

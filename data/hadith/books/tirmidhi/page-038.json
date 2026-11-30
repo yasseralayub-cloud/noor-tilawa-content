@@ -1,0 +1,1265 @@
+{
+  "book": {
+    "slug": "tirmidhi",
+    "name": "Jami` at-Tirmidhi",
+    "arabicName": "جامع الترمذي",
+    "languagePair": "arabic_english",
+    "hadithCount": 4053
+  },
+  "page": 38,
+  "perPage": 50,
+  "total": 4053,
+  "totalPages": 82,
+  "hadiths": [
+    {
+      "id": 16915,
+      "hadithNumber": "1791",
+      "chapterId": "25",
+      "bookSlug": "tirmidhi",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَحْمَدُ بْنُ مَنِيعٍ، حَدَّثَنَا إِسْمَاعِيلُ بْنُ إِبْرَاهِيمَ، أَخْبَرَنَا ابْنُ جُرَيْجٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُبَيْدِ بْنِ عُمَيْرٍ، عَنِ ابْنِ أَبِي عَمَّارٍ، قَالَ قُلْتُ لِجَابِرٍ الضَّبُعُ صَيْدٌ هِيَ قَالَ نَعَمْ ‏.‏ قَالَ قُلْتُ آكُلُهَا قَالَ نَعَمْ ‏.‏ قَالَ قُلْتُ لَهُ أَقَالَهُ رَسُولُ اللَّهِ صلى الله عليه وسلم قَالَ نَعَمْ ‏.‏ قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ ‏.‏ وَقَدْ ذَهَبَ بَعْضُ أَهْلِ الْعِلْمِ إِلَى هَذَا وَلَمْ يَرَوْا بِأَكْلِ الضَّبُعِ بَأْسًا وَهُوَ قَوْلُ أَحْمَدَ وَإِسْحَاقَ ‏.‏ وَرُوِيَ عَنِ النَّبِيِّ صلى الله عليه وسلم حَدِيثٌ فِي كَرَاهِيَةِ أَكْلِ الضَّبُعِ وَلَيْسَ إِسْنَادُهُ بِالْقَوِيِّ وَقَدْ كَرِهَ بَعْضُ أَهْلِ الْعِلْمِ أَكْلَ الضَّبُعِ وَهُوَ قَوْلُ ابْنِ الْمُبَارَكِ ‏.‏ قَالَ يَحْيَى الْقَطَّانُ وَرَوَى جَرِيرُ بْنُ حَازِمٍ هَذَا الْحَدِيثَ عَنْ عَبْدِ اللَّهِ بْنِ عُبَيْدِ بْنِ عُمَيْرٍ عَنِ ابْنِ أَبِي عَمَّارٍ عَنْ جَابِرٍ عَنْ عُمَرَ قَوْلَهُ ‏.‏ وَحَدِيثُ ابْنِ جُرَيْجٍ أَصَحُّ ‏.‏ وَابْنُ أَبِي عَمَّارٍ هُوَ عَبْدُ الرَّحْمَنِ بْنُ عَبْدِ اللَّهِ بْنِ أَبِي عَمَّارٍ الْمَكِّيُّ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي أَكْلِ الضَّبُعِ ‏‏"
+      },
+      "english": {
+        "hadith": "\"I asked Jabir: 'Is badger kind of game animal?' He said: 'Yes.'\" He said: \"I said: 'Should I eat it?' He said: 'Yes.'\" He said: 'I said: 'Did the Messenger of Allah (ﷺ) say that ?' He said: 'Yes.'\"\n[Abu 'Eisa said:] This Hadith is Hasan Sahih.\nSome of the people of knowledge followed this. They did not see any harm eating badger. This is the view of Ahmad and Ishaq. A Hadith has been related from the Prophet (ﷺ) indicating disapproval of eating badger but its chain is not strong. Some of the people of knowledge disliked eating badger. This is the view of Ibn Al-Mubarak. Yahya bin Al-Qattan said: \"Jarir bin Hazm reported this Hadith from 'Abdullah bin 'Ubaid bin 'Umair, from Ibn Abi 'Ammar, from Jabir, from 'Umar, as his saying. And the narration of Ibn Juraij (a narrator in the chain of this Hadith) is more correct. And Ibn Abi 'Ammar is 'Abdur-Rahman bin 'Abdullah bin Abi 'Ammar Al-Makki.",
+        "heading": "Chapter: What Has Been Related About Eating Badger",
+        "narrator": "Narrated Ibn Abi 'Ammar:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب الأطعمة عن رسول الله صلى الله عليه وسلم",
+        "english": "The Book on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Jami` at-Tirmidhi 1791",
+      "inBookRef": "Book 25, Hadith 4",
+      "gradeArabic": ""
+    },
+    {
+      "id": 16916,
+      "hadithNumber": "1792",
+      "chapterId": "25",
+      "bookSlug": "tirmidhi",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هَنَّادٌ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، عَنْ إِسْمَاعِيلَ بْنِ مُسْلِمٍ، عَنْ عَبْدِ الْكَرِيمِ بْنِ أَبِي الْمُخَارِقِ أَبِي أُمَيَّةَ، عَنْ حِبَّانَ بْنِ جَزْءٍ، عَنْ أَخِيهِ، خُزَيْمَةَ بْنِ جَزْءٍ قَالَ سَأَلْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم عَنْ أَكْلِ الضَّبُعِ فَقَالَ ‏\"‏ أَوَيَأْكُلُ الضَّبُعَ أَحَدٌ ‏\"‏ ‏.‏ وَسَأَلْتُهُ عَنْ أَكْلِ الذِّئْبِ فَقَالَ ‏ \"‏ أَوَيَأْكُلُ الذِّئْبَ أَحَدٌ فِيهِ خَيْرٌ ‏\"‏ ‏.‏ قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ لَيْسَ إِسْنَادُهُ بِالْقَوِيِّ لاَ نَعْرِفُهُ إِلاَّ مِنْ حَدِيثِ إِسْمَاعِيلَ بْنِ مُسْلِمٍ عَنْ عَبْدِ الْكَرِيمِ أَبِي أُمَيَّةَ ‏.‏ وَقَدْ تَكَلَّمَ بَعْضُ أَهْلِ الْحَدِيثِ فِي إِسْمَاعِيلَ وَعَبْدِ الْكَرِيمِ أَبِي أُمَيَّةَ وَهُوَ عَبْدُ الْكَرِيمِ بْنُ قَيْسِ بْنِ أَبِي الْمُخَارِقِ وَعَبْدُ الْكَرِيمِ بْنُ مَالِكٍ الْجَزَرِيُّ ثِقَةٌ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي أَكْلِ الضَّبُعِ ‏‏"
+      },
+      "english": {
+        "hadith": "\"I asked the Messenger of Allah (ﷺ) about eating badger. He said: 'Does anyone eat badger?' So I asked him about eating wolf' He said: 'Does anyone who has any good in him eat wolf?'\"\n[Abu 'Eisa said:] The chain for this Hadith is not strong. We do not know of it except as a narration of Isma'il bin Muslim from 'Abdul-Karim Abi Umayyah. Some of the people of Hadith have criticized Isma'il and 'Abdul Karim Abi Umayyah. And he is 'Abdul-Karim bin Qais, who is Ibn Abi Al-Mukhariq. While 'Abdul-Karim bin Malik Al-Jazari is trustworthy.",
+        "heading": "Chapter: What Has Been Related About Eating Badger",
+        "narrator": "Narrated Khuzaimah bin Jaz':"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب الأطعمة عن رسول الله صلى الله عليه وسلم",
+        "english": "The Book on Food"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Jami` at-Tirmidhi 1792",
+      "inBookRef": "Book 25, Hadith 5",
+      "gradeArabic": ""
+    },
+    {
+      "id": 44034,
+      "hadithNumber": "1793",
+      "chapterId": "25",
+      "bookSlug": "tirmidhi",
+      "arabic": {
+        "hadith": "حَدَّثَنَا قُتَيْبَةُ، وَنَصْرُ بْنُ عَلِيٍّ، قَالاَ حَدَّثَنَا سُفْيَانُ، عَنْ عَمْرِو بْنِ دِينَارٍ، عَنْ جَابِرٍ، قَالَ أَطْعَمَنَا رَسُولُ اللَّهِ صلى الله عليه وسلم لُحُومَ الْخَيْلِ وَنَهَانَا عَنْ لُحُومِ الْحُمُرِ ‏.‏ قَالَ وَفِي الْبَابِ عَنْ أَسْمَاءَ بِنْتِ أَبِي بَكْرٍ ‏.‏ قَالَ أَبُو عِيسَى وَهَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ وَهَكَذَا رَوَى غَيْرُ وَاحِدٍ عَنْ عَمْرِو بْنِ دِينَارٍ عَنْ جَابِرٍ ‏.‏ وَرَوَاهُ حَمَّادُ بْنُ زَيْدٍ عَنْ عَمْرِو بْنِ دِينَارٍ عَنْ مُحَمَّدِ بْنِ عَلِيٍّ عَنْ جَابِرٍ وَرِوَايَةُ ابْنِ عُيَيْنَةَ أَصَحُّ ‏.‏ قَالَ وَسَمِعْتُ مُحَمَّدًا يَقُولُ سُفْيَانُ بْنُ عُيَيْنَةَ أَحْفَظُ مِنْ حَمَّادِ بْنِ زَيْدٍ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي أَكْلِ لُحُومِ الْخَيْلِ ‏‏"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah (ﷺ) allowed us to eat horse meat, and he forbade us from eating donkey meat.\"\nHe said: There is something on this from Asma' bin Abi Bakr. Abu 'Eisa said: This Hadith is Hasan Sahih. This is how it was reported by more than one narrator, from 'Amr bin Dinar from Jabir. Hammad bin Zaid reported it from 'Amr bin Dinar from Muhammad bin 'Ali, from Jabir. The narration of Ibn 'Uyainah (no. 1793) is more correct. He said: I heard Muhammad saying: \"Sufyan bin 'Uyainah is better at memorizing than Hammad bin Zaid.\"",
+        "heading": "Chapter: What Has Been Related About Eating Horse Meat",
+        "narrator": "Narrated Jabir:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب الأطعمة عن رسول الله صلى الله عليه وسلم",
+        "english": "The Book on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Jami` at-Tirmidhi 1793",
+      "inBookRef": "Book 25, Hadith 6",
+      "gradeArabic": ""
+    },
+    {
+      "id": 44035,
+      "hadithNumber": "1794",
+      "chapterId": "25",
+      "bookSlug": "tirmidhi",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا عَبْدُ الْوَهَّابِ الثَّقَفِيُّ، عَنْ يَحْيَى بْنِ سَعِيدٍ الأَنْصَارِيِّ، عَنْ مَالِكِ بْنِ أَنَسٍ، عَنِ الزُّهْرِيِّ، ح وَحَدَّثَنَا ابْنُ أَبِي عُمَرَ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنِ الزُّهْرِيِّ، عَنْ عَبْدِ اللَّهِ، وَالْحَسَنِ، ابْنَىْ مُحَمَّدِ بْنِ عَلِيٍّ عَنْ أَبِيهِمَا، عَنْ عَلِيٍّ، قَالَ نَهَى رَسُولُ اللَّهِ صلى الله عليه وسلم عَنْ مُتْعَةِ النِّسَاءِ زَمَنَ خَيْبَرَ وَعَنْ لُحُومِ الْحُمُرِ الأَهْلِيَّةِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي لُحُومِ الْحُمُرِ الأَهْلِيَّةِ ‏‏"
+      },
+      "english": {
+        "hadith": "Fromt their father, that 'Ali said: \"During the time of Khaibar, the Messenger of Allah (ﷺ) prohibited Mut'ah with women and eating the meat of domesticated donkeys.",
+        "heading": "Chapter: What Has Been Related About The Meat Of Domesticated Donkey",
+        "narrator": "Narrated 'Abdullah and Al-Hasan, the sons of Muhammad bin 'Ali:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب الأطعمة عن رسول الله صلى الله عليه وسلم",
+        "english": "The Book on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Jami` at-Tirmidhi 1794",
+      "inBookRef": "Book 25, Hadith 7",
+      "gradeArabic": ""
+    },
+    {
+      "id": 44036,
+      "hadithNumber": "1794b",
+      "chapterId": "25",
+      "bookSlug": "tirmidhi",
+      "arabic": {
+        "hadith": "حَدَّثَنَا سَعِيدُ بْنُ عَبْدِ الرَّحْمَنِ الْمَخْزُومِيُّ، حَدَّثَنَا سُفْيَانُ، عَنِ الزُّهْرِيِّ، عَنْ عَبْدِ اللَّهِ، وَالْحَسَنِ، هُمَا ابْنَا مُحَمَّدِ ابْنِ الْحَنَفِيَّةِ فَذَكَرَ نَحْوَهُ ‏.‏ وَعَبْدُ اللَّهِ بْنُ مُحَمَّدٍ يُكْنَى أَبَا هَاشِمٍ قَالَ الزُّهْرِيُّ وَكَانَ أَرْضَاهُمَا الْحَسَنُ بْنُ مُحَمَّدٍ ‏.‏ وَقَالَ غَيْرُ سَعِيدِ بْنِ عَبْدِ الرَّحْمَنِ عَنِ ابْنِ عُيَيْنَةَ، وَكَانَ، أَرْضَاهُمَا عَبْدُ اللَّهِ بْنُ مُحَمَّدٍ ‏.‏ قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي لُحُومِ الْحُمُرِ الأَهْلِيَّةِ ‏‏"
+      },
+      "english": {
+        "hadith": "\"Al-Hasan bin Muhammad was the more acceptable of the two.\" And he mentioned similarly. Others besides Sa'eed bin 'Abdur-Rahman narrated from Ibn 'Uyainah: \"Abd 'Abdullah bin Muhammad was the more acceptable of the two.\"\n[Abu 'Eisa said:] This Hadith is Hasan Sahih.",
+        "heading": "Chapter: What Has Been Related About The Meat Of Domesticated Donkey",
+        "narrator": "Another chain and 'Abdullah bin Muhammad's Kunyah is Abu Hisham. Az-Zuhri said:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب الأطعمة عن رسول الله صلى الله عليه وسلم",
+        "english": "The Book on Food"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Jami` at-Tirmidhi 1794 b",
+      "inBookRef": "Book 25, Hadith 8",
+      "gradeArabic": ""
+    },
+    {
+      "id": 16919,
+      "hadithNumber": "1795",
+      "chapterId": "25",
+      "bookSlug": "tirmidhi",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا حُسَيْنُ بْنُ عَلِيٍّ الْجُعْفِيُّ، عَنْ زَائِدَةَ، عَنْ مُحَمَّدِ بْنِ عَمْرٍو، عَنْ أَبِي سَلَمَةَ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم حَرَّمَ يَوْمَ خَيْبَرَ كُلَّ ذِي نَابٍ مِنَ السِّبَاعِ وَالْمُجَثَّمَةَ وَالْحِمَارَ الإِنْسِيَّ ‏.‏ قَالَ وَفِي الْبَابِ عَنْ عَلِيٍّ وَجَابِرٍ وَالْبَرَاءِ وَابْنِ أَبِي أَوْفَى وَأَنَسٍ وَالْعِرْبَاضِ بْنِ سَارِيَةَ وَأَبِي ثَعْلَبَةَ وَابْنِ عُمَرَ وَأَبِي سَعِيدٍ ‏.‏ قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ ‏.‏ وَرَوَى عَبْدُ الْعَزِيزِ بْنُ مُحَمَّدٍ وَغَيْرُهُ عَنْ مُحَمَّدِ بْنِ عَمْرٍو هَذَا الْحَدِيثَ وَإِنَّمَا ذَكَرُوا حَرْفًا وَاحِدًا نَهَى رَسُولُ اللَّهِ صلى الله عليه وسلم عَنْ كُلِّ ذِي نَابٍ مِنَ السِّبَاعِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي لُحُومِ الْحُمُرِ الأَهْلِيَّةِ ‏‏"
+      },
+      "english": {
+        "hadith": "\"On the day of Khaibar, the Messenger of Allah (ﷺ) prohibited every predator possessing canines, and the Mujath-thamah, and the domestic donkey.\"\nHe said: There are narrations on this topic from 'Ali, Jabir, Al-Bara', Ibn Abi Awfa, Anas, Al-'Irbad bin Sariyah, Abu Tha'labah, Ibn 'Umar and Abu Sa'eed.\n[Abu 'Eisa said:] This Hadith is Hasan Sahih.\n'Abdul-'Aziz bin Muhammad and others reported this Hadith from Muhammad bin 'Amr, and they only mentioned one phrase: \"The Messenger of Allah (ﷺ) prohibited every predator possessing canines.\"",
+        "heading": "Chapter: What Has Been Related About The Meat Of Domesticated Donkey",
+        "narrator": "Narrated Abu Hurairah:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب الأطعمة عن رسول الله صلى الله عليه وسلم",
+        "english": "The Book on Food"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Jami` at-Tirmidhi 1795",
+      "inBookRef": "Book 25, Hadith 9",
+      "gradeArabic": ""
+    },
+    {
+      "id": 16920,
+      "hadithNumber": "1796",
+      "chapterId": "25",
+      "bookSlug": "tirmidhi",
+      "arabic": {
+        "hadith": "حَدَّثَنَا زَيْدُ بْنُ أَخْزَمَ الطَّائِيُّ، حَدَّثَنَا سَلْمُ بْنُ قُتَيْبَةَ، حَدَّثَنَا شُعْبَةُ، عَنْ أَيُّوبَ، عَنْ أَبِي قِلاَبَةَ، عَنْ أَبِي ثَعْلَبَةَ، قَالَ سُئِلَ رَسُولُ اللَّهِ صلى الله عليه وسلم عَنْ قُدُورِ الْمَجُوسِ فَقَالَ ‏ \"‏ أَنْقُوهَا غَسْلاً وَاطْبُخُوا فِيهَا ‏\"‏ ‏.‏ وَنَهَى عَنْ كُلِّ سَبُعٍ ذِي نَابٍ ‏.‏ قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ مَشْهُورٌ مِنْ حَدِيثِ أَبِي ثَعْلَبَةَ وَرُوِيَ عَنْهُ مِنْ غَيْرِ هَذَا الْوَجْهِ ‏.‏ وَأَبُو ثَعْلَبَةَ اسْمُهُ جُرْثُومٌ وَيُقَالُ جُرْهُمٌ وَيُقَالُ نَاشِبٌ ‏.‏ وَقَدْ ذُكِرَ هَذَا الْحَدِيثُ عَنْ أَبِي قِلاَبَةَ عَنْ أَبِي أَسْمَاءَ الرَّحَبِيِّ عَنْ أَبِي ثَعْلَبَةَ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الأَكْلِ فِي آنِيَةِ الْكُفَّارِ ‏‏"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah (ﷺ) was asked about the pots of Zorastrians. He said: 'Clean them by washing them, and then cook in them.\" And he prohibited every predator possessing canines.\"\nThis is a well known Hadith of Abu Tha'labah, and it has been reported from him through routes other than this. And Abu Tha'labah's name is Jurthum, and they say: Jurhum, and they say: Nashib. This Hadith has also been mentioned by Abu Qilabah from Abu 'Asma Ar-Rahbi, from Abu Tha'labah.",
+        "heading": "Chapter: What Has Been Related About Eating From Utensils Of The Disbelievers",
+        "narrator": "Narrated Abu Tha'labah Al-Khushani:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب الأطعمة عن رسول الله صلى الله عليه وسلم",
+        "english": "The Book on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Jami` at-Tirmidhi 1796",
+      "inBookRef": "Book 25, Hadith 10",
+      "gradeArabic": ""
+    },
+    {
+      "id": 16921,
+      "hadithNumber": "1797",
+      "chapterId": "25",
+      "bookSlug": "tirmidhi",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ عِيسَى بْنِ يَزِيدَ الْبَغْدَادِيُّ، حَدَّثَنَا عُبَيْدُ اللَّهِ بْنُ مُحَمَّدٍ الْعَيْشِيُّ، حَدَّثَنَا حَمَّادُ بْنُ سَلَمَةَ، عَنْ أَيُّوبَ، وَقَتَادَةَ، عَنْ أَبِي قِلاَبَةَ، عَنْ أَبِي أَسْمَاءَ الرَّحَبِيِّ، عَنْ أَبِي ثَعْلَبَةَ الْخُشَنِيِّ، أَنَّهُ قَالَ يَا رَسُولَ اللَّهِ إِنَّا بِأَرْضِ أَهْلِ الْكِتَابِ فَنَطْبُخُ فِي قُدُورِهِمْ وَنَشْرَبُ فِي آنِيَتِهِمْ ‏.‏ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ إِنْ لَمْ تَجِدُوا غَيْرَهَا فَارْحَضُوهَا بِالْمَاءِ ‏\"‏ ‏.‏ ثُمَّ قَالَ يَا رَسُولَ اللَّهِ إِنَّا بِأَرْضِ صَيْدٍ فَكَيْفَ نَصْنَعُ قَالَ ‏\"‏ إِذَا أَرْسَلْتَ كَلْبَكَ الْمُكَلَّبَ وَذَكَرْتَ اسْمَ اللَّهِ فَقَتَلَ فَكُلْ وَإِنْ كَانَ غَيْرَ مُكَلَّبٍ فَذُكِّيَ فَكُلْ وَإِذَا رَمَيْتَ بِسَهْمِكَ وَذَكَرْتَ اسْمَ اللَّهِ فَقَتَلَ فَكُلْ ‏\" ‏ ‏.‏ قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الأَكْلِ فِي آنِيَةِ الْكُفَّارِ ‏‏"
+      },
+      "english": {
+        "hadith": "That he said: \"O Messenger of Allah! We live in a land of the People of Book and we cook in their containers, and drink in their vessels.\" The Messenger of Allah (ﷺ) said: \"If you do not find other than them, then rinse them with water.\"\nThe he said: \"O Messenger of Allah! We live in a land of game, so what should we do ?\" He said: \"When you send your trained dog, and you mentioned the Name of Allah, and he kills it, then eat it. And when you shoot it with your bow, and it is killed, then eat it.'\"\n[Abu 'Eisa said:] This Hadith is Hasan Sahih.",
+        "heading": "Chapter: What Has Been Related About Eating From Utensils Of The Disbelievers",
+        "narrator": "Narrated Abu Tha'labah Al-Khushani:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب الأطعمة عن رسول الله صلى الله عليه وسلم",
+        "english": "The Book on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Jami` at-Tirmidhi 1797",
+      "inBookRef": "Book 25, Hadith 11",
+      "gradeArabic": ""
+    },
+    {
+      "id": 16922,
+      "hadithNumber": "1798",
+      "chapterId": "25",
+      "bookSlug": "tirmidhi",
+      "arabic": {
+        "hadith": "حَدَّثَنَا سَعِيدُ بْنُ عَبْدِ الرَّحْمَنِ الْمَخْزُومِيُّ، وَأَبُو عَمَّارٍ قَالاَ حَدَّثَنَا سُفْيَانُ، عَنِ الزُّهْرِيِّ، عَنْ عُبَيْدِ اللَّهِ، عَنِ ابْنِ عَبَّاسٍ، عَنْ مَيْمُونَةَ، أَنَّ فَأْرَةً، وَقَعَتْ، فِي سَمْنٍ فَمَاتَتْ فَسُئِلَ عَنْهَا النَّبِيُّ صلى الله عليه وسلم فَقَالَ ‏ \"‏ أَلْقُوهَا وَمَا حَوْلَهَا وَكُلُوهُ ‏\" ‏ ‏.‏ قَالَ وَفِي الْبَابِ عَنْ أَبِي هُرَيْرَةَ ‏.‏ قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ ‏.‏ وَقَدْ رُوِيَ هَذَا الْحَدِيثُ عَنِ الزُّهْرِيِّ عَنْ عُبَيْدِ اللَّهِ عَنِ ابْنِ عَبَّاسٍ أَنَّ النَّبِيَّ صلى الله عليه وسلم سُئِلَ وَلَمْ يَذْكُرُوا فِيهِ عَنْ مَيْمُونَةَ وَحَدِيثُ ابْنِ عَبَّاسٍ عَنْ مَيْمُونَةَ أَصَحُّ ‏.‏ وَرَوَى مَعْمَرٌ عَنِ الزُّهْرِيِّ عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ عَنْ أَبِي هُرَيْرَةَ عَنِ النَّبِيِّ صلى الله عليه وسلم نَحْوَهُ وَهُوَ حَدِيثٌ غَيْرُ مَحْفُوظٍ ‏.‏ قَالَ وَسَمِعْتُ مُحَمَّدَ بْنَ إِسْمَاعِيلَ يَقُولُ وَحَدِيثُ مَعْمَرٍ عَنِ الزُّهْرِيِّ عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ عَنْ أَبِي هُرَيْرَةَ عَنِ النَّبِيِّ صلى الله عليه وسلم وَذَكَرَ فِيهِ أَنَّهُ سُئِلَ عَنْهُ فَقَالَ ‏\"‏ إِذَا كَانَ جَامِدًا فَأَلْقُوهَا وَمَا حَوْلَهَا وَإِنْ كَانَ مَائِعًا فَلاَ تَقْرَبُوهُ ‏\"‏ ‏.‏ فَقَالَ هَذَا خَطَأٌ أَخْطَأَ فِيهِ مَعْمَرٌ ‏.‏ قَالَ وَالصَّحِيحُ حَدِيثُ الزُّهْرِيِّ عَنْ عُبَيْدِ اللَّهِ عَنِ ابْنِ عَبَّاسٍ عَنْ مَيْمُونَةَ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْفَأْرَةِ تَمُوتُ فِي السَّمْنِ ‏‏"
+      },
+      "english": {
+        "hadith": "From Maimunah that a mouse fell in some cooking fat and died. So the Prophet (ﷺ) was asked about that and he said: \"Remove it (the mouse) and what was around it and then eat it (the fat).\"\nHe said: There are something on this topic from Abu Hurairah.\n[Abu 'Eisa said:] This Hadith is Hasan Sahih. This Hadith has been related from Az-Zuhri, from 'Ubaidullah, from Ibn 'Abbas, saying: \"The Prophet (ﷺ) as asked\" and they did not mention Maimunah in it. The narration of Ibn 'Abbas from Maimunah is more correct. Ma'mar reported similar from Az-Zuhri, from Sa'eed bin Al-Musayyab, from Abu Hurairah, from the Prophet (ﷺ). But this hadith is not preserved. He said: I heard Muhammad bin Isma'il saying: \"The Hadith of Ma'mar from Az-Zuhri, from Sa'eed bin al-Musayyab, from Abu Hurairah, from the Prophet (ﷺ)\" - and he mentioned in it: 'That he was asked about it, so he said: \"When it (the coking fat) is solid then remove it (the mouse) and what was around it. And when it is liquid then do not use it.'\" This is a mistake. Ma'mar made a mistake with it. And he said: What is correct is the narration of Az-Zuhri from 'Ubaidullah, from Ibn 'Abbas, and Maimunah.",
+        "heading": "Chapter: What Has Been Related About The Mouse That Dies In Cooking Fat",
+        "narrator": "Narrated Ibn 'Abbas:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب الأطعمة عن رسول الله صلى الله عليه وسلم",
+        "english": "The Book on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Jami` at-Tirmidhi 1798",
+      "inBookRef": "Book 25, Hadith 12",
+      "gradeArabic": ""
+    },
+    {
+      "id": 16923,
+      "hadithNumber": "1799",
+      "chapterId": "25",
+      "bookSlug": "tirmidhi",
+      "arabic": {
+        "hadith": "حَدَّثَنَا إِسْحَاقُ بْنُ مَنْصُورٍ، أَخْبَرَنَا عَبْدُ اللَّهِ بْنُ نُمَيْرٍ، حَدَّثَنَا عُبَيْدُ اللَّهِ بْنُ عُمَرَ، عَنِ ابْنِ شِهَابٍ، عَنْ أَبِي بَكْرِ بْنِ عُبَيْدِ اللَّهِ بْنِ عَبْدِ اللَّهِ بْنِ عُمَرَ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ، أَنَّ النَّبِيَّ صلى الله عليه وسلم قَالَ ‏ \"‏ لاَ يَأْكُلْ أَحَدُكُمْ بِشِمَالِهِ وَلاَ يَشْرَبْ بِشِمَالِهِ فَإِنَّ الشَّيْطَانَ يَأْكُلُ بِشِمَالِهِ وَيَشْرَبُ بِشِمَالِهِ ‏\" ‏ ‏.‏ قَالَ وَفِي الْبَابِ عَنْ جَابِرٍ وَعُمَرَ بْنِ أَبِي سَلَمَةَ وَسَلَمَةَ بْنِ الأَكْوَعِ وَأَنَسِ بْنِ مَالِكٍ وَحَفْصَةَ ‏.‏ قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ ‏.‏ وَهَكَذَا رَوَى مَالِكٌ وَابْنُ عُيَيْنَةَ عَنِ الزُّهْرِيِّ عَنْ أَبِي بَكْرِ بْنِ عُبَيْدِ اللَّهِ عَنِ ابْنِ عُمَرَ ‏.‏ وَرَوَى مَعْمَرٌ وَعُقَيْلٌ عَنِ الزُّهْرِيِّ عَنْ سَالِمٍ عَنِ ابْنِ عُمَرَ وَرِوَايَةُ مَالِكٍ وَابْنِ عُيَيْنَةَ أَصَحُّ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي النَّهْىِ عَنِ الأَكْلِ، وَالشُّرْبِ، بِالشِّمَالِ ‏‏"
+      },
+      "english": {
+        "hadith": "That the Prophet (ﷺ) said: \"Let none of you wat with his left hand nor drink with his left hand, for indeed Ash-Shaitan eats with his left hand and drinks with his left hand.\"\nHe said: There are narrations on this topic from Jabir, 'Umar bin Abi Salamah, Salamah bin Al-Akwa', Anas bin Malik, and Hafsah.\n[Abu 'Eisa said:] This Hadith is Hasan Sahih. This is how Malik and Ibn 'Uyainah reported it from Az-Zuhri, from Abu Bakr bin 'Ubaidullah, from Ibn 'Umar. Ma'mar and 'Uqail reported it from Az-Zuhri, from Salim, from Ibn 'Umar. And the narration of Malik and Ibn 'Uyainah is more correct.",
+        "heading": "Chapter: What Has Been Related About The Prohibition Of Eating And Drinking With The Left Hand",
+        "narrator": "Narrated 'Abdullah bin 'Umar:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب الأطعمة عن رسول الله صلى الله عليه وسلم",
+        "english": "The Book on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Jami` at-Tirmidhi 1799",
+      "inBookRef": "Book 25, Hadith 13",
+      "gradeArabic": ""
+    },
+    {
+      "id": 16924,
+      "hadithNumber": "1800",
+      "chapterId": "25",
+      "bookSlug": "tirmidhi",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ عَبْدِ الرَّحْمَنِ، قَالَ حَدَّثَنَا جَعْفَرُ بْنُ عَوْنٍ، عَنْ سَعِيدِ بْنِ أَبِي عَرُوبَةَ، عَنْ مَعْمَرٍ، عَنِ الزُّهْرِيِّ، عَنْ سَالِمٍ، عَنْ أَبِيهِ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ إِذَا أَكَلَ أَحَدُكُمْ فَلْيَأْكُلْ بِيَمِينِهِ وَلْيَشْرَبْ بِيَمِينِهِ فَإِنَّ الشَّيْطَانَ يَأْكُلُ بِشِمَالِهِ وَيَشْرَبُ بِشِمَالِهِ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي النَّهْىِ عَنِ الأَكْلِ، وَالشُّرْبِ، بِالشِّمَالِ ‏‏"
+      },
+      "english": {
+        "hadith": "From Salim, from his father, that the Messenger of Allah (ﷺ) said: \"When one of you eats, then let him eat with his right hand, and let him drink with his right hand, for indeed Ash-Shaitan eats with his left hand, and he drinks with his left hand.\"",
+        "heading": "Chapter: What Has Been Related About The Prohibition Of Eating And Drinking With The Left Hand",
+        "narrator": "Narrated Az-Zuhri:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب الأطعمة عن رسول الله صلى الله عليه وسلم",
+        "english": "The Book on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Jami` at-Tirmidhi 1800",
+      "inBookRef": "Book 25, Hadith 14",
+      "gradeArabic": ""
+    },
+    {
+      "id": 16925,
+      "hadithNumber": "1801",
+      "chapterId": "25",
+      "bookSlug": "tirmidhi",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ الْمَلِكِ بْنِ أَبِي الشَّوَارِبِ، حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ الْمُخْتَارِ، عَنْ سُهَيْلِ بْنِ أَبِي صَالِحٍ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ إِذَا أَكَلَ أَحَدُكُمْ فَلْيَلْعَقْ أَصَابِعَهُ فَإِنَّهُ لاَ يَدْرِي فِي أَيَّتِهِنَّ الْبَرَكَةُ ‏\" ‏ ‏.‏ قَالَ وَفِي الْبَابِ عَنْ جَابِرٍ ‏.‏ وَكَعْبِ بْنِ مَالِكٍ وَأَنَسٍ ‏.‏ قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ لاَ نَعْرِفُهُ إِلاَّ مِنْ هَذَا الْوَجْهِ مِنْ حَدِيثِ سُهَيْلٍ ‏.‏ وَسَأَلْتُ مُحَمَّدًا عَنْ هَذَا الْحَدِيثِ فَقَالَ هَذَا حَدِيثُ عَبْدِ الْعَزِيزِ مِنَ الْمُخْتَلِفِ لاَ يُعْرَفُ إِلاَّ مِنْ حَدِيثِهِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي لَعْقِ الأَصَابِعِ بَعْدَ الأَكْلِ"
+      },
+      "english": {
+        "hadith": "That Messenger of Allah (ﷺ) said: \"When one of you eats, then let him lick his fingers, for indeed he does not know in which of them is the blessing.\"\nHe said: There are narrations on this topic from Jabir, Ka'b bin Malik, and Anas.\n[Abu 'Eisa said:] This Hadith is Hasan Gharib, we do not know of it except from this route, as a narration of Suhail. I asked Muhammad about this Hadith, so he said: \"This is among the diverse narrations of 'Abdul-'Aziz, we do not know of it except from his narration.\"",
+        "heading": "Chapter: What Has Been Related About Licking The Fingers (After The Meal)",
+        "narrator": "Narrated Abu Hurairah:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب الأطعمة عن رسول الله صلى الله عليه وسلم",
+        "english": "The Book on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Jami` at-Tirmidhi 1801",
+      "inBookRef": "Book 25, Hadith 15",
+      "gradeArabic": ""
+    },
+    {
+      "id": 16926,
+      "hadithNumber": "1802",
+      "chapterId": "25",
+      "bookSlug": "tirmidhi",
+      "arabic": {
+        "hadith": "حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا ابْنُ لَهِيعَةَ، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرٍ، أَنَّ النَّبِيَّ صلى الله عليه وسلم قَالَ ‏ \"‏ إِذَا أَكَلَ أَحَدُكُمْ طَعَامًا فَسَقَطَتْ لُقْمَةٌ فَلْيُمِطْ مَا رَابَهُ مِنْهَا ثُمَّ لْيَطْعَمْهَا وَلاَ يَدَعْهَا لِلشَّيْطَانِ ‏\" ‏ ‏.‏ قَالَ وَفِي الْبَابِ عَنْ أَنَسٍ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي اللُّقْمَةِ تَسْقُطُ"
+      },
+      "english": {
+        "hadith": "That the Prophet (ﷺ) said: \"When one of you eats food, and he drops a pieces of it, then let him remove anything suspicious from it and eat it. Do not leave it for Ash-Shaitan.\"\nHe said: There is something about this from Anas.",
+        "heading": "Chapter: What Has Been Related About The Fallen Morsel",
+        "narrator": "Narrated Jabir:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب الأطعمة عن رسول الله صلى الله عليه وسلم",
+        "english": "The Book on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Jami` at-Tirmidhi 1802",
+      "inBookRef": "Book 25, Hadith 16",
+      "gradeArabic": ""
+    },
+    {
+      "id": 44037,
+      "hadithNumber": "1803",
+      "chapterId": "25",
+      "bookSlug": "tirmidhi",
+      "arabic": {
+        "hadith": "حَدَّثَنَا الْحَسَنُ بْنُ عَلِيٍّ الْخَلاَّلُ، حَدَّثَنَا عَفَّانُ بْنُ مُسْلِمٍ، حَدَّثَنَا حَمَّادُ بْنُ سَلَمَةَ، حَدَّثَنَا ثَابِتٌ، عَنْ أَنَسٍ، أَنَّ النَّبِيَّ صلى الله عليه وسلم كَانَ إِذَا مَا أَكَلَ طَعَامًا لَعِقَ أَصَابِعَهُ الثَّلاَثَ وَقَالَ ‏\"‏ إِذَا مَا وَقَعَتْ لُقْمَةُ أَحَدِكُمْ فَلْيُمِطْ عَنْهَا الأَذَى وَلْيَأْكُلْهَا وَلاَ يَدَعْهَا لِلشَّيْطَانِ ‏\"‏ ‏.‏ وَأَمَرَنَا أَنْ نَسْلُتَ الصَّحْفَةَ وَقَالَ ‏\"‏ إِنَّكُمْ لاَ تَدْرُونَ فِي أَىِّ طَعَامِكُمُ الْبَرَكَةُ ‏\" ‏ ‏.‏ قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي اللُّقْمَةِ تَسْقُطُ"
+      },
+      "english": {
+        "hadith": "\"When the Prophet (ﷺ) ate, he would lick his three fingers, and he said: 'If one of you drops a piece (of food) then let him remove any harm (dirt) from it and eat it, and do not leave it for Ash-Shaitan.' And he would order us to finish (clean) the dish. And he said: 'Indeed you do not know in which part of your food is the blessing.'\n[Abu 'Eisa said:] This Hadith is Hasan Gharib Sahih.",
+        "heading": "Chapter: What Has Been Related About The Fallen Morsel",
+        "narrator": "Narrated Anas:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب الأطعمة عن رسول الله صلى الله عليه وسلم",
+        "english": "The Book on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Jami` at-Tirmidhi 1803",
+      "inBookRef": "Book 25, Hadith 17",
+      "gradeArabic": ""
+    },
+    {
+      "id": 16928,
+      "hadithNumber": "1804",
+      "chapterId": "25",
+      "bookSlug": "tirmidhi",
+      "arabic": {
+        "hadith": "حَدَّثَنَا نَصْرُ بْنُ عَلِيٍّ الْجَهْضَمِيُّ، أَخْبَرَنَا أَبُو الْيَمَانِ الْمُعَلَّى بْنُ رَاشِدٍ، قَالَ حَدَّثَتْنِي جَدَّتِي أُمُّ عَاصِمٍ، وَكَانَتْ أُمَّ وَلَدٍ، لِسِنَانِ بْنِ سَلَمَةَ قَالَتْ دَخَلَ عَلَيْنَا نُبَيْشَةُ الْخَيْرِ وَنَحْنُ نَأْكُلُ فِي قَصْعَةٍ فَحَدَّثَنَا أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ مَنْ أَكَلَ فِي قَصْعَةٍ ثُمَّ لَحِسَهَا اسْتَغْفَرَتْ لَهُ الْقَصْعَةُ ‏\" ‏ ‏.‏ قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ غَرِيبٌ لاَ نَعْرِفُهُ إِلاَّ مِنْ حَدِيثِ الْمُعَلَّى بْنِ رَاشِدٍ ‏.‏ وَقَدْ رَوَى يَزِيدُ بْنُ هَارُونَ وَغَيْرُ وَاحِدٍ مِنَ الأَئِمَّةِ عَنِ الْمُعَلَّى بْنِ رَاشِدٍ هَذَا الْحَدِيثَ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي اللُّقْمَةِ تَسْقُطُ"
+      },
+      "english": {
+        "hadith": "\"My grandmother, Umm 'Asim narrated to me - and she was the slave woman of Sinan bin Salamah - she said: 'Nubaishah Al-Khair entered upon us while we were eating from a large bowl. He narrated to us that the Messenger of Allah (ﷺ) said: \"Whoever eats from A Qas'ah, then licks it, the Qas'ah will seek forgiveness for him.\"\n[Abu 'Eisa said:] This Hadith is Gharib, we do not know of it except through the narration of Al-Mu'alla bin Rashid. And Yazid bin Harun and others among the A'immah reported this Hadith from Al-Mu'alla bin Rashid.",
+        "heading": "Chapter: What Has Been Related About The Fallen Morsel",
+        "narrator": "Narrated Al-Mu'alla bin Rashid:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب الأطعمة عن رسول الله صلى الله عليه وسلم",
+        "english": "The Book on Food"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Jami` at-Tirmidhi 1804",
+      "inBookRef": "Book 25, Hadith 18",
+      "gradeArabic": ""
+    },
+    {
+      "id": 44038,
+      "hadithNumber": "1805",
+      "chapterId": "25",
+      "bookSlug": "tirmidhi",
+      "arabic": {
+        "hadith": "حَدَّثَنَا قُتَيْبَةُ أَبُو رَجَاءٍ، حَدَّثَنَا جَرِيرٌ، عَنْ عَطَاءِ بْنِ السَّائِبِ، عَنْ سَعِيدِ بْنِ جُبَيْرٍ، عَنِ ابْنِ عَبَّاسٍ، أَنَّ النَّبِيَّ صلى الله عليه وسلم قَالَ ‏ \"‏ إِنَّ الْبَرَكَةَ تَنْزِلُ وَسَطَ الطَّعَامِ فَكُلُوا مِنْ حَافَتَيْهِ وَلاَ تَأْكُلُوا مِنْ وَسَطِهِ ‏\" ‏ ‏.‏ قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ إِنَّمَا يُعْرَفُ مِنْ حَدِيثِ عَطَاءِ بْنِ السَّائِبِ ‏.‏ وَقَدْ رَوَاهُ شُعْبَةُ وَالثَّوْرِيُّ عَنْ عَطَاءِ بْنِ السَّائِبِ ‏.‏ وَفِي الْبَابِ عَنِ ابْنِ عُمَرَ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي كَرَاهِيَةِ الأَكْلِ مِنْ وَسَطِ الطَّعَامِ"
+      },
+      "english": {
+        "hadith": "That the Prophet (ﷺ) said: \"Indeed the blessing descends to the middle of the food, so eat from its edges, and do not eat from its middle.\"\n[Abu 'Eisa said:] This Hadith is Hasan Sahih. It is only known through the narration of 'Ata' bin As-Sa'ib. Shu'bah and Ath-Thawri reported from 'Ata' bin As-Sa'ib.\nThere is something about this topic from Ibn 'Umar.",
+        "heading": "Chapter: What Has Been Related About It Being Disliked To Eat From The Middle Of The Food",
+        "narrator": "Narrated Ibn 'Abbas:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب الأطعمة عن رسول الله صلى الله عليه وسلم",
+        "english": "The Book on Food"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Jami` at-Tirmidhi 1805",
+      "inBookRef": "Book 25, Hadith 19",
+      "gradeArabic": ""
+    },
+    {
+      "id": 44039,
+      "hadithNumber": "1806",
+      "chapterId": "25",
+      "bookSlug": "tirmidhi",
+      "arabic": {
+        "hadith": "حَدَّثَنَا إِسْحَاقُ بْنُ مَنْصُورٍ، أَخْبَرَنَا يَحْيَى بْنُ سَعِيدٍ الْقَطَّانُ، عَنِ ابْنِ جُرَيْجٍ، حَدَّثَنَا عَطَاءٌ، عَنْ جَابِرٍ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏\"‏ مَنْ أَكَلَ مِنْ هَذِهِ - قَالَ أَوَّلَ مَرَّةٍ الثُّومِ ثُمَّ قَالَ الثُّومِ وَالْبَصَلِ وَالْكُرَّاثِ فَلاَ يَقْرَبْنَا فِي مَسَاجِدِنَا ‏\" ‏ ‏.‏ قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ ‏.‏ قَالَ وَفِي الْبَابِ عَنْ عُمَرَ وَأَبِي أَيُّوبَ وَأَبِي هُرَيْرَةَ وَأَبِي سَعِيدٍ وَجَابِرِ بْنِ سَمُرَةَ وَقُرَّةَ بْنِ إِيَاسٍ الْمُزَنِيِّ وَابْنِ عُمَرَ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي كَرَاهِيَةِ أَكْلِ الثُّومِ وَالْبَصَلِ"
+      },
+      "english": {
+        "hadith": "That the Messenger of Allah (ﷺ) said: \"Whoever eats from these - the first time, he said garlic, then he said - garlic, onion, and leek, then let him not approach our Masjid.\"\n[Abu 'Eisa said:] This Hadith is Hasan Sahih.\nHe said: There are narrations on this topic from 'Umar, Abu Ayyub, Abu Hurairah, Abu Sa'eed, Jabir bin Samurah, Qurrah [bin Iyas Al-Muzani] and Ibn 'Umar.",
+        "heading": "Chapter: What Has Been Related About It Being Disliked To Eat Garlic And Onion",
+        "narrator": "Narrated Jabir:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب الأطعمة عن رسول الله صلى الله عليه وسلم",
+        "english": "The Book on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Jami` at-Tirmidhi 1806",
+      "inBookRef": "Book 25, Hadith 20",
+      "gradeArabic": ""
+    },
+    {
+      "id": 44040,
+      "hadithNumber": "1807",
+      "chapterId": "25",
+      "bookSlug": "tirmidhi",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مَحْمُودُ بْنُ غَيْلاَنَ، حَدَّثَنَا أَبُو دَاوُدَ، أَنْبَأَنَا شُعْبَةُ، عَنْ سِمَاكِ بْنِ حَرْبٍ، سَمِعَ جَابِرَ بْنَ سَمُرَةَ، يَقُولُ نَزَلَ رَسُولُ اللَّهِ صلى الله عليه وسلم عَلَى أَبِي أَيُّوبَ وَكَانَ إِذَا أَكَلَ طَعَامًا بَعَثَ إِلَيْهِ بِفَضْلِهِ فَبَعَثَ إِلَيْهِ يَوْمًا بِطَعَامٍ وَلَمْ يَأْكُلْ مِنْهُ النَّبِيُّ صلى الله عليه وسلم فَلَمَّا أَتَى أَبُو أَيُّوبَ النَّبِيَّ صلى الله عليه وسلم فَذَكَرَ ذَلِكَ لَهُ فَقَالَ ‏\"‏ فِيهِ ثُومٌ ‏\"‏ ‏.‏ فَقَالَ يَا رَسُولَ اللَّهِ أَحَرَامٌ هُوَ قَالَ ‏\"‏ لاَ وَلَكِنِّي أَكْرَهُهُ مِنْ أَجْلِ رِيحِهِ ‏\" ‏ ‏.‏ قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي كَرَاهِيَةِ أَكْلِ الثُّومِ وَالْبَصَلِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah (ﷺ) was staying with Abu Ayyub. When he ate some food, he would send what was left to him. So one day he sent him some food but the Prophet (ﷺ) did not eat from it. So Abu Ayyub went to the Prophet (ﷺ) and mentioned that to him. The Prophet (ﷺ) said: 'It contained garlic.' So he said: 'O Messenger of Allah! Is it unlawful?' He said: 'No, I dislike it because of its odor.'\"\nHe said: This Hadith is Hasan Sahih.",
+        "heading": "Chapter: What Has Been Related About It Being Disliked To Eat Garlic And Onion",
+        "narrator": "Narrated Jabir bin Samurah:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب الأطعمة عن رسول الله صلى الله عليه وسلم",
+        "english": "The Book on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Jami` at-Tirmidhi 1807",
+      "inBookRef": "Book 25, Hadith 21",
+      "gradeArabic": ""
+    },
+    {
+      "id": 16932,
+      "hadithNumber": "1808",
+      "chapterId": "25",
+      "bookSlug": "tirmidhi",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ مَدُّويَهْ، حَدَّثَنَا مُسَدَّدٌ، حَدَّثَنَا الْجَرَّاحُ بْنُ مَلِيحٍ، وَالِدُ، وَكِيعٍ، عَنْ أَبِي إِسْحَاقَ، عَنْ شَرِيكِ بْنِ حَنْبَلٍ، عَنْ عَلِيٍّ، أَنَّهُ قَالَ نُهِيَ عَنْ أَكْلِ الثُّومِ، إِلاَّ مَطْبُوخًا ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الرُّخْصَةِ فِي الثُّومِ مَطْبُوخًا"
+      },
+      "english": {
+        "hadith": "That 'Ali said: \"Eating garlic was prohibited except when cooked.\"",
+        "heading": "Chapter: What Has Been Related About The Permission To Eat Cooked Garlic",
+        "narrator": "Narrated Sharik bin Hanbal:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب الأطعمة عن رسول الله صلى الله عليه وسلم",
+        "english": "The Book on Food"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Jami` at-Tirmidhi 1808",
+      "inBookRef": "Book 25, Hadith 22",
+      "gradeArabic": ""
+    },
+    {
+      "id": 16933,
+      "hadithNumber": "1809",
+      "chapterId": "25",
+      "bookSlug": "tirmidhi",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هَنَّادٌ، حَدَّثَنَا وَكِيعٌ، عَنْ أَبِيهِ، عَنْ أَبِي إِسْحَاقَ، عَنْ شَرِيكِ بْنِ حَنْبَلٍ، عَنْ عَلِيٍّ، قَالَ لاَ يَصْلُحُ أَكْلُ الثُّومِ إِلاَّ مَطْبُوخًا ‏.‏ قَالَ أَبُو عِيسَى هَذَا الْحَدِيثُ لَيْسَ إِسْنَادُهُ بِذَلِكَ الْقَوِيِّ وَقَدْ رُوِيَ هَذَا عَنْ عَلِيٍّ قَوْلَهُ وَرُوِيَ عَنْ شَرِيكِ بْنِ حَنْبَلٍ عَنِ النَّبِيِّ صلى الله عليه وسلم مُرْسَلاً ‏.‏ قَالَ مُحَمَّدٌ الْجَرَّاحُ بْنُ مَلِيحٍ صَدُوقٌ وَالْجَرَّاحُ بْنُ الضَّحَّاكِ مُقَارِبُ الْحَدِيثِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الرُّخْصَةِ فِي الثُّومِ مَطْبُوخًا"
+      },
+      "english": {
+        "hadith": "That 'Ali said: \"Eating garlic is no good, except when cooked.\"\n[Abu 'Eisa said:] This chain of this Hadith is not strong. It has been reported as a saying of 'Ali and it has been reported from Sharik bin Hanbal from the Prophet (ﷺ) in Mursal form. Muhammad said: \"Al-Jarrah bin Malih (one of the narratos) is truthful, and Al-Jarrah bin Ad-Dahhak is Muqarib (average) in Hadith.",
+        "heading": "Chapter: What Has Been Related About The Permission To Eat Cooked Garlic",
+        "narrator": "Narrated Sharik bin Hanbal:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب الأطعمة عن رسول الله صلى الله عليه وسلم",
+        "english": "The Book on Food"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Jami` at-Tirmidhi 1809",
+      "inBookRef": "Book 25, Hadith 23",
+      "gradeArabic": ""
+    },
+    {
+      "id": 16934,
+      "hadithNumber": "1810",
+      "chapterId": "25",
+      "bookSlug": "tirmidhi",
+      "arabic": {
+        "hadith": "حَدَّثَنَا الْحَسَنُ بْنُ الصَّبَّاحِ الْبَزَّارُ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ عُبَيْدِ اللَّهِ بْنِ أَبِي يَزِيدَ، عَنْ أَبِيهِ، أَنَّ أُمَّ أَيُّوبَ، أَخْبَرَتْهُ أَنَّ النَّبِيَّ صلى الله عليه وسلم نَزَلَ عَلَيْهِمْ فَتَكَلَّفُوا لَهُ طَعَامًا فِيهِ مِنْ بَعْضِ هَذِهِ الْبُقُولِ فَكَرِهَ أَكْلَهُ فَقَالَ لأَصْحَابِهِ ‏ \"‏ كُلُوهُ فَإِنِّي لَسْتُ كَأَحَدِكُمْ إِنِّي أَخَافُ أَنْ أُوذِيَ صَاحِبِي ‏\" ‏ ‏.‏ قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ غَرِيبٌ ‏.‏ وَأُمُّ أَيُّوبَ هِيَ امْرَأَةُ أَبِي أَيُّوبَ الأَنْصَارِيِّ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الرُّخْصَةِ فِي الثُّومِ مَطْبُوخًا"
+      },
+      "english": {
+        "hadith": "From his father that Umm Ayyub informed him that the Prophet (ﷺ) had stayed with them, and they prepared some food for him containing some of these vegetables. But he disliked eating it, so he said to his Companions: \"Eat it, for I am not like you are, I fear that I will offend my companion.\"\n[Abu 'Eisa said:] This Hadith is Hasan Sahih Gharib. Umm Ayyub is the wife of Abu Ayyub Al-Ansari.",
+        "heading": "Chapter: What Has Been Related About The Permission To Eat Cooked Garlic",
+        "narrator": "Narrated 'Ubaidullah bin Abi Burdah:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب الأطعمة عن رسول الله صلى الله عليه وسلم",
+        "english": "The Book on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Jami` at-Tirmidhi 1810",
+      "inBookRef": "Book 25, Hadith 24",
+      "gradeArabic": ""
+    },
+    {
+      "id": 16935,
+      "hadithNumber": "1811",
+      "chapterId": "25",
+      "bookSlug": "tirmidhi",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ حُمَيْدٍ، حَدَّثَنَا زَيْدُ بْنُ الْحُبَابِ، عَنْ أَبِي خَلْدَةَ، عَنْ أَبِي الْعَالِيَةِ، قَالَ الثُّومُ مِنْ طَيِّبَاتِ الرِّزْقِ ‏.‏ وَأَبُو خَلْدَةَ اسْمُهُ خَالِدُ بْنُ دِينَارٍ وَهُوَ ثِقَةٌ عِنْدَ أَهْلِ الْحَدِيثِ وَقَدْ أَدْرَكَ أَنَسَ بْنَ مَالِكٍ وَسَمِعَ مِنْهُ وَأَبُو الْعَالِيَةِ اسْمُهُ رُفَيْعٌ هُوَ الرِّيَاحِيُّ قَالَ عَبْدُ الرَّحْمَنِ بْنُ مَهْدِيٍّ كَانَ أَبُو خَلْدَةَ خِيَارًا مُسْلِمًا ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الرُّخْصَةِ فِي الثُّومِ مَطْبُوخًا"
+      },
+      "english": {
+        "hadith": "That Abu Al-'Aliyah said: \"garlic is among the good provisions.\" Abu Khaldah's name is Khalid bin Dinar, and he is trustworthy according to the people of Hadith. He saw Anas bin Malik and heard narrations from him. Abu Al-'Aliyah's name is Rufai' and he is Ar-Riyahi. 'Abdur-Rahman bin Mahdi said: \"Abu Khaldah was preferable, reliable.\"",
+        "heading": "Chapter: What Has Been Related About The Permission To Eat Cooked Garlic",
+        "narrator": "Narrated Abu Khaldah:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب الأطعمة عن رسول الله صلى الله عليه وسلم",
+        "english": "The Book on Food"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Jami` at-Tirmidhi 1811",
+      "inBookRef": "Book 25, Hadith 25",
+      "gradeArabic": ""
+    },
+    {
+      "id": 16936,
+      "hadithNumber": "1812",
+      "chapterId": "25",
+      "bookSlug": "tirmidhi",
+      "arabic": {
+        "hadith": "حَدَّثَنَا قُتَيْبَةُ، عَنْ مَالِكِ بْنِ أَنَسٍ، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرٍ، قَالَ قَالَ النَّبِيُّ صلى الله عليه وسلم ‏ \"‏ أَغْلِقُوا الْبَابَ وَأَوْكِئُوا السِّقَاءَ وَأَكْفِئُوا الإِنَاءَ أَوْ خَمِّرُوا الإِنَاءَ وَأَطْفِئُوا الْمِصْبَاحَ فَإِنَّ الشَّيْطَانَ لاَ يَفْتَحُ غُلُقًا وَلاَ يَحِلُّ وِكَاءً وَلاَ يَكْشِفُ آنِيَةً وَإِنَّ الْفُوَيْسِقَةَ تُضْرِمُ عَلَى النَّاسِ بَيْتَهُمْ ‏\" ‏ ‏.‏ قَالَ وَفِي الْبَابِ عَنِ ابْنِ عُمَرَ وَأَبِي هُرَيْرَةَ وَابْنِ عَبَّاسٍ ‏.‏ قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ وَقَدْ رُوِيَ مِنْ غَيْرِ وَجْهٍ عَنْ جَابِرٍ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي تَخْمِيرِ الإِنَاءِ وَإِطْفَاءِ السِّرَاجِ وَالنَّارِ عِنْدَ الْمَنَامِ"
+      },
+      "english": {
+        "hadith": "That the Prophet (ﷺ) said: \"Close the door, tie the water-skin, turn over the vessel, or cover the vessel, and extinguish the torch. Indeed Ash-Shaitan does not open what is closed, nor undo what is fastened, nor uncover a vessel, but the small vermin may cause a fire in people's houses.\"\nHe said: There are narrations on this topic from Ibn 'Umar, Abu Hurairah, and Ibn 'Abbas.\n[Abu 'Eisa said:] This Hadith is Hasan Sahih, and it has been reported through other routes from Jabir.",
+        "heading": "Chapter: What Has Been Related About Covering The Vessels, And Extinguishing The Torches And Fires Prior To Sleeping",
+        "narrator": "Narrated Jabir:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب الأطعمة عن رسول الله صلى الله عليه وسلم",
+        "english": "The Book on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Jami` at-Tirmidhi 1812",
+      "inBookRef": "Book 25, Hadith 26",
+      "gradeArabic": ""
+    },
+    {
+      "id": 16937,
+      "hadithNumber": "1813",
+      "chapterId": "25",
+      "bookSlug": "tirmidhi",
+      "arabic": {
+        "hadith": "حَدَّثَنَا ابْنُ أَبِي عُمَرَ، وَغَيْرُ، وَاحِدٍ، قَالُوا حَدَّثَنَا سُفْيَانُ، عَنِ الزُّهْرِيِّ، عَنْ سَالِمٍ، عَنْ أَبِيهِ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ لاَ تَتْرُكُوا النَّارَ فِي بُيُوتِكُمْ حِينَ تَنَامُونَ ‏\" ‏ ‏.‏ قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي تَخْمِيرِ الإِنَاءِ وَإِطْفَاءِ السِّرَاجِ وَالنَّارِ عِنْدَ الْمَنَامِ"
+      },
+      "english": {
+        "hadith": "From his father, that the Messenger of Allah (ﷺ) said: \"Do not leave the fire (burning) in your houses when you sleep.\"\n[Abu 'Eisa said:] This Hadith is Hasan Sahih.",
+        "heading": "Chapter: What Has Been Related About Covering The Vessels, And Extinguishing The Torches And Fires Prior To Sleeping",
+        "narrator": "Narrated Salim:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب الأطعمة عن رسول الله صلى الله عليه وسلم",
+        "english": "The Book on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Jami` at-Tirmidhi 1813",
+      "inBookRef": "Book 25, Hadith 27",
+      "gradeArabic": ""
+    },
+    {
+      "id": 16938,
+      "hadithNumber": "1814",
+      "chapterId": "25",
+      "bookSlug": "tirmidhi",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مَحْمُودُ بْنُ غَيْلاَنَ، حَدَّثَنَا أَبُو أَحْمَدَ الزُّبَيْرِيُّ، وَعُبَيْدُ اللَّهِ، عَنِ الثَّوْرِيِّ، عَنْ جَبَلَةَ بْنِ سُحَيْمٍ، عَنِ ابْنِ عُمَرَ، قَالَ نَهَى رَسُولُ اللَّهِ صلى الله عليه وسلم أَنْ يَقْرِنَ بَيْنَ التَّمْرَتَيْنِ حَتَّى يَسْتَأْذِنَ صَاحِبَهُ ‏.‏ قَالَ وَفِي الْبَابِ عَنْ سَعْدٍ مَوْلَى أَبِي بَكْرٍ ‏.‏ قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي كَرَاهِيَةِ الْقِرَانِ بَيْنَ التَّمْرَتَيْنِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah (ﷺ) prohibited taking two dates at a time until seeking permission from one's companion.\"\nHe said: There is something on this topic from Sa'd the freed slave of Abu Bakr.\n[Abu 'Eisa said:] This Hadith is Hasan Sahih.",
+        "heading": "Chapter: What Has Been Related About It Being Disliked To Take Two Dates At Once",
+        "narrator": "Narrated Ibn 'Umar:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب الأطعمة عن رسول الله صلى الله عليه وسلم",
+        "english": "The Book on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Jami` at-Tirmidhi 1814",
+      "inBookRef": "Book 25, Hadith 28",
+      "gradeArabic": ""
+    },
+    {
+      "id": 16939,
+      "hadithNumber": "1815",
+      "chapterId": "25",
+      "bookSlug": "tirmidhi",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ سَهْلِ بْنِ عَسْكَرٍ الْبَغْدَادِيُّ، وَعَبْدُ اللَّهِ بْنُ عَبْدِ الرَّحْمَنِ، قَالاَ حَدَّثَنَا يَحْيَى بْنُ حَسَّانَ، حَدَّثَنَا سُلَيْمَانُ بْنُ بِلاَلٍ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏ \"‏ بَيْتٌ لاَ تَمْرَ فِيهِ جِيَاعٌ أَهْلُهُ ‏\" ‏ ‏.‏ قَالَ وَفِي الْبَابِ عَنْ سَلْمَى امْرَأَةِ أَبِي رَافِعٍ ‏.‏ قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ لاَ نَعْرِفُهُ مِنْ حَدِيثِ هِشَامِ بْنِ عُرْوَةَ إِلاَّ مِنْ هَذَا الْوَجْهِ ‏.‏ قَالَ وَسَأَلْتُ الْبُخَارِيَّ عَنْ هَذَا الْحَدِيثِ فَقَالَ لاَ أَعْلَمُ أَحَدًا رَوَاهُ غَيْرَ يَحْيَى بْنِ حَسَّانَ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي اسْتِحْبَابِ التَّمْرِ"
+      },
+      "english": {
+        "hadith": "That the Prophet (ﷺ) said: \"A house without dates, its inhabitants will be hungry.\"\nHe said: There are narrations on this topic from Salma the wife of Abu Rafi'.\n[Abu 'Eisa said:] This Hadith is Hasan Gharib from this route. We do not know of it to be a narration of Hisham bin 'Urwah except through this route. He said: I asked Al-Bukhari about this Hadith and he said: \"I do not know of anyone who reported it other than Yahya bin Hassan.\"",
+        "heading": "Chapter: What Has Been Related About Recommending Dates",
+        "narrator": "Narrated 'Aishah:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب الأطعمة عن رسول الله صلى الله عليه وسلم",
+        "english": "The Book on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Jami` at-Tirmidhi 1815",
+      "inBookRef": "Book 25, Hadith 29",
+      "gradeArabic": ""
+    },
+    {
+      "id": 16940,
+      "hadithNumber": "1816",
+      "chapterId": "25",
+      "bookSlug": "tirmidhi",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هَنَّادٌ، وَمَحْمُودُ بْنُ غَيْلاَنَ، قَالاَ حَدَّثَنَا أَبُو أُسَامَةَ، عَنْ زَكَرِيَّا بْنِ أَبِي زَائِدَةَ، عَنْ سَعِيدِ بْنِ أَبِي بُرْدَةَ، عَنْ أَنَسِ بْنِ مَالِكٍ، أَنَّ النَّبِيَّ صلى الله عليه وسلم قَالَ ‏\"‏ إِنَّ اللَّهَ لَيَرْضَى عَنِ الْعَبْدِ أَنْ يَأْكُلَ الأَكْلَةَ أَوْ يَشْرَبَ الشَّرْبَةَ فَيَحْمَدَهُ عَلَيْهَا ‏\" ‏ ‏.‏ قَالَ وَفِي الْبَابِ عَنْ عُقْبَةَ بْنِ عَامِرٍ وَأَبِي سَعِيدٍ وَعَائِشَةَ وَأَبِي أَيُّوبَ وَأَبِي هُرَيْرَةَ ‏.‏ قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ ‏.‏ وَقَدْ رَوَاهُ غَيْرُ وَاحِدٍ عَنْ زَكَرِيَّا بْنِ أَبِي زَائِدَةَ نَحْوَهُ وَلاَ نَعْرِفُهُ إِلاَّ مِنْ حَدِيثِ زَكَرِيَّا بْنِ أَبِي زَائِدَةَ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْحَمْدِ عَلَى الطَّعَامِ إِذَا فُرِغَ مِنْهُ"
+      },
+      "english": {
+        "hadith": "That the Prophet (ﷺ) said: \"Indeed Allah is pleased with the slave who, upon eating his food or drinking his drink, he praises Him for it.\"\nHe said: There are narrations on this topic from 'Uqbah bin 'Amir, Abu Sa'eed, 'Aishah, Abu Ayyub, and Abu Hurairah.\n[Abu 'Eisa said:] This Hadith is Hasan. More than one narrator has reported it from Zakariyya bin Abi Za'idah similarly, and we do not know of it except through the narration of Zakariyya bin Abi Za'idah.",
+        "heading": "Chapter: What Has Been Related About Praising Allah For The Food When One Is Finished Eating From It",
+        "narrator": "Narrated Anas bin Malik:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب الأطعمة عن رسول الله صلى الله عليه وسلم",
+        "english": "The Book on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Jami` at-Tirmidhi 1816",
+      "inBookRef": "Book 25, Hadith 30",
+      "gradeArabic": ""
+    },
+    {
+      "id": 16941,
+      "hadithNumber": "1817",
+      "chapterId": "25",
+      "bookSlug": "tirmidhi",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَحْمَدُ بْنُ سَعِيدٍ الأَشْقَرُ، وَإِبْرَاهِيمُ بْنُ يَعْقُوبَ، قَالاَ حَدَّثَنَا يُونُسُ بْنُ مُحَمَّدٍ، حَدَّثَنَا الْمُفَضَّلُ بْنُ فَضَالَةَ، عَنْ حَبِيبِ بْنِ الشَّهِيدِ، عَنْ مُحَمَّدِ بْنِ الْمُنْكَدِرِ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم أَخَذَ بِيَدِ مَجْذُومٍ فَأَدْخَلَهُ مَعَهُ فِي الْقَصْعَةِ ثُمَّ قَالَ ‏ \"‏ كُلْ بِسْمِ اللَّهِ ثِقَةً بِاللَّهِ وَتَوَكُّلاً عَلَيْهِ ‏\" ‏ ‏.‏ قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ غَرِيبٌ لاَ نَعْرِفُهُ إِلاَّ مِنْ حَدِيثِ يُونُسَ بْنِ مُحَمَّدٍ عَنِ الْمُفَضَّلِ بْنِ فَضَالَةَ ‏.‏ وَالْمُفَضَّلُ بْنُ فَضَالَةَ هَذَا شَيْخٌ بَصْرِيٌّ وَالْمُفَضَّلُ بْنُ فَضَالَةَ شَيْخٌ آخَرُ مِصْرِيٌّ أَوْثَقُ مِنْ هَذَا وَأَشْهَرُ ‏.‏ وَقَدْ رَوَى شُعْبَةُ هَذَا الْحَدِيثَ عَنْ حَبِيبِ بْنِ الشَّهِيدِ عَنِ ابْنِ بُرَيْدَةَ أَنَّ ابْنَ عُمَرَ أَخَذَ بِيَدِ مَجْذُومٍ وَحَدِيثُ شُعْبَةَ أَثْبَتُ عِنْدِي وَأَصَحُّ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الأَكْلِ مَعَ الْمَجْذُومِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah (ﷺ) took the hand of a leper and put it in the Qas'ah. Then he said: 'Eat in Allah's Name, trusting in Allah and relying upon Him.'\"\n[Abu 'Eisa said:] This is a Gharib Hadith, we do not know of it except through the report of Yunus bin Muhammad, from Al-Mufaddal bin Fadalah, a Shaikh from Al-Basrah. There is another Shaikh from Al-Basrah named Al-Mufaddal bin Fadalah, who is more reliable han this one and more popular. Shu'bah reported this Hadith from Habib bin Ash-Shahid, from Ibn Buraidah: \"That Ibn 'Umar took the hand of a leper\" and the narration of Shu'bah is more appropriate to me and more correct.",
+        "heading": "Chapter: What Has Been Related About Eating With A Leper",
+        "narrator": "Narrated Jabir bin ‘Abdullah :"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب الأطعمة عن رسول الله صلى الله عليه وسلم",
+        "english": "The Book on Food"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Jami` at-Tirmidhi 1817",
+      "inBookRef": "Book 25, Hadith 31",
+      "gradeArabic": ""
+    },
+    {
+      "id": 16942,
+      "hadithNumber": "1818",
+      "chapterId": "25",
+      "bookSlug": "tirmidhi",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، حَدَّثَنَا عُبَيْدُ اللَّهِ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏ \"‏ الْكَافِرُ يَأْكُلُ فِي سَبْعَةِ أَمْعَاءٍ وَالْمُؤْمِنُ يَأْكُلُ فِي مِعًى وَاحِدٍ ‏\" ‏ ‏.‏ قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ ‏.‏ قَالَ وَفِي الْبَابِ عَنْ أَبِي هُرَيْرَةَ وَأَبِي سَعِيدٍ وَأَبِي بَصْرَةَ الْغِفَارِيِّ وَأَبِي مُوسَى وَجَهْجَاهٍ الْغِفَارِيِّ وَمَيْمُونَةَ وَعَبْدِ اللَّهِ بْنِ عَمْرٍو ‏.‏",
+        "heading": "باب مَا جَاءَ أَنَّ الْمُؤْمِنَ يَأْكُلُ فِي مِعًى وَاحِدٍ وَالْكَافِرَ يَأْكُلُ فِي سَبْعَةِ أَمْعَاءٍ ‏.‏"
+      },
+      "english": {
+        "hadith": "That the Prophet (ﷺ) said: \"The disbeliever eats with seven intestines and the believer eats with one intestine.\"\n[Abu 'Eisa said:] This Hadith is Hasan Sahih.\nHe said: There are narrations on this topic from Abu Hurairah, Abu Sa'eed, Abu Basrah Al-Ghifari, Abu Musa, Jahjah Al-Ghifari, Maimunah, and 'Abdullah bin 'Amr.",
+        "heading": "Chapter: What Has Been Related About: The Believer Eats With One Intestine [And The Disbeliever Eats With Seven Intestines]",
+        "narrator": "Narrated Ibn 'Umar:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب الأطعمة عن رسول الله صلى الله عليه وسلم",
+        "english": "The Book on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Jami` at-Tirmidhi 1818",
+      "inBookRef": "Book 25, Hadith 32",
+      "gradeArabic": ""
+    },
+    {
+      "id": 16943,
+      "hadithNumber": "1819",
+      "chapterId": "25",
+      "bookSlug": "tirmidhi",
+      "arabic": {
+        "hadith": "حَدَّثَنَا إِسْحَاقُ بْنُ مُوسَى الأَنْصَارِيُّ، حَدَّثَنَا مَعْنٌ، حَدَّثَنَا مَالِكٌ، عَنْ سُهَيْلِ بْنِ أَبِي صَالِحٍ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم ضَافَهُ ضَيْفٌ كَافِرٌ فَأَمَرَ لَهُ رَسُولُ اللَّهِ صلى الله عليه وسلم بِشَاةٍ فَحُلِبَتْ فَشَرِبَ ثُمَّ أُخْرَى فَشَرِبَهُ ثُمَّ أُخْرَى فَشَرِبَهُ حَتَّى شَرِبَ حِلاَبَ سَبْعِ شِيَاهٍ ثُمَّ أَصْبَحَ مِنَ الْغَدِ فَأَسْلَمَ فَأَمَرَ لَهُ رَسُولُ اللَّهِ صلى الله عليه وسلم بِشَاةٍ فَحُلِبَتْ فَشَرِبَ حِلاَبَهَا ثُمَّ أَمَرَ لَهُ بِأُخْرَى فَلَمْ يَسْتَتِمَّهَا فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ الْمُؤْمِنُ يَشْرَبُ فِي مِعًى وَاحِدٍ وَالْكَافِرُ يَشْرَبُ فِي سَبْعَةِ أَمْعَاءٍ ‏\" ‏ ‏.‏ قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ غَرِيبٌ مِنْ حَدِيثِ سُهَيْلٍ ‏.‏",
+        "heading": "باب مَا جَاءَ أَنَّ الْمُؤْمِنَ يَأْكُلُ فِي مِعًى وَاحِدٍ وَالْكَافِرَ يَأْكُلُ فِي سَبْعَةِ أَمْعَاءٍ ‏.‏"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah (ﷺ) had a disbeliever as a guest. So the Messenger of Allah (ﷺ) ordered that a sheep be milked so he could drink. Then another was milked so he could drink, then another, so he drank until he had drank the milk of seven sheep. The he awoke the next morning and accepted Islam. The Messenger of Allah (ﷺ) ordered that a sheep be milked so he could drink its milk, then he ordered for another but he could not finish it. So the Messenger of Allah (ﷺ) said: 'The believer drinks with one intestine and the disbeliever drinks with seven.'\"\n[Abu 'Eisa said:] This Hadith is Sahih Hasan Gharib as a narration of Suhail.",
+        "heading": "Chapter: What Has Been Related About: The Believer Eats With One Intestine [And The Disbeliever Eats With Seven Intestines]",
+        "narrator": "Narrated Abu Hurairah:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب الأطعمة عن رسول الله صلى الله عليه وسلم",
+        "english": "The Book on Food"
+      },
+      "grading": "1819 (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Jami` at-Tirmidhi 1819",
+      "inBookRef": "Book 25, Hadith 33",
+      "gradeArabic": ""
+    },
+    {
+      "id": 16944,
+      "hadithNumber": "1820",
+      "chapterId": "25",
+      "bookSlug": "tirmidhi",
+      "arabic": {
+        "hadith": "حَدَّثَنَا الأَنْصَارِيُّ، حَدَّثَنَا مَعْنٌ، حَدَّثَنَا مَالِكٌ، ح وَحَدَّثَنَا قُتَيْبَةُ، عَنْ مَالِكٍ، عَنْ أَبِي الزِّنَادِ، عَنِ الأَعْرَجِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ طَعَامُ الاِثْنَيْنِ كَافِي الثَّلاَثَةِ وَطَعَامُ الثَّلاَثَةِ كَافِي الأَرْبَعَةِ ‏\" ‏ ‏.‏ قَالَ وَفِي الْبَابِ عَنْ جَابِرٍ وَابْنِ عُمَرَ ‏.‏ قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي طَعَامِ الْوَاحِدِ يَكْفِي الاِثْنَيْنِ"
+      },
+      "english": {
+        "hadith": "That the Messenger of Allah (ﷺ) said: \"The food of two is sufficient for three, and the food of three is sufficient for four.\"\nHe said: There are narrations on this topic from Jabir, and Ibn 'Umar.\n[Abu 'Eisa said:] This Hadith is Hasan Sahih.",
+        "heading": "Chapter: What Has Been Related About: Food For One is Sufficient For Two",
+        "narrator": "Narrated Abu Hurairah:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب الأطعمة عن رسول الله صلى الله عليه وسلم",
+        "english": "The Book on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Jami` at-Tirmidhi 1820",
+      "inBookRef": "Book 25, Hadith 34",
+      "gradeArabic": ""
+    },
+    {
+      "id": 44041,
+      "hadithNumber": "1820b",
+      "chapterId": "25",
+      "bookSlug": "tirmidhi",
+      "arabic": {
+        "hadith": "وَرَوَى جَابِرٌ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏ \"‏ طَعَامُ الْوَاحِدِ يَكْفِي الاِثْنَيْنِ وَطَعَامُ الاِثْنَيْنِ يَكْفِي الأَرْبَعَةَ وَطَعَامُ الأَرْبَعَةِ يَكْفِي الثَّمَانِيَةَ ‏\" ‏ ‏.‏ حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ مَهْدِيٍّ عَنْ سُفْيَانَ عَنِ الأَعْمَشِ عَنْ أَبِي سُفْيَانَ عَنْ جَابِرٍ عَنِ النَّبِيِّ صلى الله عليه وسلم بِهَذَا ‏.‏",
+        "heading": "باب مَا جَاءَ فِي طَعَامِ الْوَاحِدِ يَكْفِي الاِثْنَيْنِ"
+      },
+      "english": {
+        "hadith": "\"The food of one is sufficient for two, and the food of two is sufficient for four, and the food of four is sufficient for eight.\"\nAnother chain from Jabir that the Prophet (ﷺ) said similarly.",
+        "heading": "Chapter: What Has Been Related About: Food For One is Sufficient For Two",
+        "narrator": "It has been reported from Jabir bin 'Abdullah and Ibn 'Umar that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب الأطعمة عن رسول الله صلى الله عليه وسلم",
+        "english": "The Book on Food"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Jami` at-Tirmidhi 1820 b",
+      "inBookRef": "Book 25, Hadith 35",
+      "gradeArabic": ""
+    },
+    {
+      "id": 44042,
+      "hadithNumber": "1821",
+      "chapterId": "25",
+      "bookSlug": "tirmidhi",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَحْمَدُ بْنُ مَنِيعٍ، حَدَّثَنَا سُفْيَانُ، عَنْ أَبِي يَعْفُورٍ الْعَبْدِيِّ، عَنْ عَبْدِ اللَّهِ بْنِ أَبِي أَوْفَى، أَنَّهُ سُئِلَ عَنِ الْجَرَادِ، فَقَالَ غَزَوْتُ مَعَ النَّبِيِّ صلى الله عليه وسلم سِتَّ غَزَوَاتٍ نَأْكُلُ الْجَرَادَ ‏.‏ قَالَ أَبُو عِيسَى هَكَذَا رَوَى سُفْيَانُ بْنُ عُيَيْنَةَ عَنْ أَبِي يَعْفُورٍ هَذَا الْحَدِيثَ وَقَالَ سِتَّ غَزَوَاتٍ وَرَوَى سُفْيَانُ الثَّوْرِيُّ وَغَيْرُ وَاحِدٍ هَذَا الْحَدِيثَ عَنْ أَبِي يَعْفُورٍ فَقَالَ سَبْعَ غَزَوَاتٍ ‏. قَالَ وَفِي الْبَابِ عَنِ ابْنِ عُمَرَ وَجَابِرٍ ‏.‏ قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ ‏.‏ وَأَبُو يَعْفُورٍ اسْمُهُ وَاقِدٌ وَيُقَالُ وَقْدَانُ أَيْضًا وَأَبُو يَعْفُورٍ الآخَرُ اسْمُهُ عَبْدُ الرَّحْمَنِ بْنُ عُبَيْدِ بْنِ نِسْطَاسَ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي أَكْلِ الْجَرَادِ"
+      },
+      "english": {
+        "hadith": "That 'Abdullah bin Abi Awfa was asked about locust. He said: \"I participated in six military expeditions with the Messenger of Allah (saws, (and) we ate locust.\"\n[Abu 'Eisa said:] This is how Sufyan bin 'Uyainah reported this Hadith from Abu Ya'fur. He said: \"Six military expeditions,\" while Sufyan Ath-Thawri reported this Hadith from Abu Ya'fur, and he said: \"Seven military expeditions.\"\nHe said: There are narrations on this topic from Ibn 'Umar and Jabir.\nHe said: This Hadith is Hasan Sahih. Abu Yu'fur's name is Waqid. They also call him Waqdan. There is another Abu Ya'fur whose name is 'Adbur-Rahman bin 'Ubaid bin Nistas.",
+        "heading": "Chapter: What Has Been Related About Eating Locust",
+        "narrator": "Narrated Abu Ya'fur Al-'Abdi:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب الأطعمة عن رسول الله صلى الله عليه وسلم",
+        "english": "The Book on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Jami` at-Tirmidhi 1821",
+      "inBookRef": "Book 25, Hadith 36",
+      "gradeArabic": ""
+    },
+    {
+      "id": 44043,
+      "hadithNumber": "1822",
+      "chapterId": "25",
+      "bookSlug": "tirmidhi",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مَحْمُودُ بْنُ غَيْلاَنَ، حَدَّثَنَا أَبُو أَحْمَدَ، وَالْمُؤَمَّلُ، قَالاَ حَدَّثَنَا سُفْيَانُ، عَنْ أَبِي يَعْفُورٍ، عَنِ ابْنِ أَبِي أَوْفَى، قَالَ غَزَوْنَا مَعَ رَسُولِ اللَّهِ صلى الله عليه وسلم سَبْعَ غَزَوَاتٍ نَأْكُلُ الْجَرَادَ ‏.‏ قَالَ أَبُو عِيسَى وَرَوَى شُعْبَةُ، هَذَا الْحَدِيثَ عَنْ أَبِي يَعْفُورٍ، عَنِ ابْنِ أَبِي أَوْفَى، قَالَ غَزَوْتُ مَعَ رَسُولِ اللَّهِ صلى الله عليه وسلم غَزَوَاتٍ نَأْكُلُ الْجَرَادَ ‏.‏ حَدَّثَنَا بِذَلِكَ مُحَمَّدُ بْنُ بَشَّارٍ حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ حَدَّثَنَا شُعْبَةُ بِهَذَا ‏.‏",
+        "heading": "باب مَا جَاءَ فِي أَكْلِ الْجَرَادِ"
+      },
+      "english": {
+        "hadith": "That Ibn Abi Awfa said: \"We participated in seven military expeditions with the Messenger of Allah (ﷺ), (and) we ate locust.\"\n[Abu 'Eisa said:] Shu'bah reported this Hadith from Abu Ya'fur, from Ibn Awfa and said: \"We participated in military expeditions with the Messenger of Allah (ﷺ) (and) we ate locust.\"\nThis was narrated to us by Muhammad bin Bash-shar (who said): \"Muhammad bin Ja'far narrated to us from Shu'bah.\"",
+        "heading": "Chapter: What Has Been Related About Eating Locust",
+        "narrator": "Narrated Abu Ya'fur:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب الأطعمة عن رسول الله صلى الله عليه وسلم",
+        "english": "The Book on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Jami` at-Tirmidhi 1822",
+      "inBookRef": "Book 25, Hadith 37",
+      "gradeArabic": ""
+    },
+    {
+      "id": 16947,
+      "hadithNumber": "1823",
+      "chapterId": "25",
+      "bookSlug": "tirmidhi",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مَحْمُودُ بْنُ غَيْلاَنَ، حَدَّثَنَا أَبُو النَّضْرِ، هَاشِمُ بْنُ الْقَاسِمِ قَالَ حَدَّثَنَا زِيَادُ بْنُ عَبْدِ اللَّهِ بْنِ عُلاَثَةَ، عَنْ مُوسَى بْنِ مُحَمَّدِ بْنِ إِبْرَاهِيمَ التَّيْمِيِّ، عَنْ أَبِيهِ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، وَأَنَسِ بْنِ مَالِكٍ، قَالاَ كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم إِذَا دَعَا عَلَى الْجَرَادِ قَالَ ‏ \"‏ اللَّهُمَّ أَهْلِكِ الْجَرَادَ اقْتُلْ كِبَارَهُ وَأَهْلِكْ صِغَارَهُ وَأَفْسِدْ بَيْضَهُ وَاقْطَعْ دَابِرَهُ وَخُذْ بِأَفْوَاهِهِمْ عَنْ مَعَاشِنَا وَأَرْزَاقِنَا إِنَّكَ سَمِيعُ الدُّعَاءِ ‏\"‏ ‏.‏ قَالَ فَقَالَ رَجُلٌ يَا رَسُولَ اللَّهِ كَيْفَ تَدْعُو عَلَى جُنْدٍ مِنْ أَجْنَادِ اللَّهِ بِقَطْعِ دَابِرِهِ قَالَ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏\"‏ إِنَّهَا نَثْرَةُ حُوتٍ فِي الْبَحْرِ ‏\" ‏ ‏.‏ قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ غَرِيبٌ لاَ نَعْرِفُهُ إِلاَّ مِنْ هَذَا الْوَجْهِ ‏.‏ وَمُوسَى بْنُ مُحَمَّدِ بْنِ إِبْرَاهِيمَ التَّيْمِيُّ قَدْ تُكُلِّمَ فِيهِ وَهُوَ كَثِيرُ الْغَرَائِبِ وَالْمَنَاكِيرِ وَأَبُوهُ مُحَمَّدُ بْنُ إِبْرَاهِيمَ ثِقَةٌ وَهُوَ مَدَنِيٌّ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الدُّعَاءِ عَلَى الْجَرَادِ"
+      },
+      "english": {
+        "hadith": "From Jabir bin 'Abdullah and Anas bin Malik who said: \"When the Messenger of Allah (ﷺ) supplicated against locusts he would say: 'O Allah! Destroy the locusts, kill the large among him, and destroy the small, spoil his core, and cut off his rear. Take their mouths from our livelihood and our sustenance. Verily, You indeed listen to the supplication!' So a man said: 'O Messenger of Allah! How is it that you supplicate against one of the Allah's armies that He cut off their rear?'\" He said: \"So the Messenger of Allah (ﷺ) said: 'They are bit scattered from a fish in the ocean.'\"\n[Abu 'Eisa said:] This Hadith is Gharib. We do not know of it except from this route. And Musa bin Muhammad bin Ibrahim At-Taimi has been criticized. He narrates many Gharib and Munkar narrations. His father Muhammad bin Ibrahim is trustworthy, and he is from Al-Madinah.",
+        "heading": "Chapter: What Has Been Related About Supplicating Against Locusts",
+        "narrator": "Narrated At-Taimi:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب الأطعمة عن رسول الله صلى الله عليه وسلم",
+        "english": "The Book on Food"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Jami` at-Tirmidhi 1823",
+      "inBookRef": "Book 25, Hadith 38",
+      "gradeArabic": ""
+    },
+    {
+      "id": 16948,
+      "hadithNumber": "1824",
+      "chapterId": "25",
+      "bookSlug": "tirmidhi",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هَنَّادٌ، حَدَّثَنَا عَبْدَةُ، عَنْ مُحَمَّدِ بْنِ إِسْحَاقَ، عَنِ ابْنِ أَبِي نَجِيحٍ، عَنْ مُجَاهِدٍ، عَنِ ابْنِ عُمَرَ، قَالَ نَهَى رَسُولُ اللَّهِ صلى الله عليه وسلم عَنْ أَكْلِ الْجَلاَّلَةِ وَأَلْبَانِهَا ‏.‏ قَالَ وَفِي الْبَابِ عَنْ عَبْدِ اللَّهِ بْنِ عَبَّاسٍ ‏.‏ قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ ‏.‏ وَرَوَى الثَّوْرِيُّ عَنِ ابْنِ أَبِي نَجِيحٍ عَنْ مُجَاهِدٍ عَنِ النَّبِيِّ صلى الله عليه وسلم مُرْسَلاً ‏.‏",
+        "heading": "باب مَا جَاءَ فِي أَكْلِ لُحُومِ الْجَلاَّلَةِ وَأَلْبَانِهَا"
+      },
+      "english": {
+        "hadith": "\"The Prophet (ﷺ) prohibited eating the Jallalah and milking it.\"\nHe said: There is something on this topic from 'Abdullah bin 'Abbas.\n[Abu 'Eisa said:] This Hadith is Hasan Gharib.\nAth-Thawri reported it from Ibn Abi Najih, from Mujahid, from the Prophet (ﷺ) in Mursal form.",
+        "heading": "Chapter: What Has Been Related About Consuming The Flesh Of The Jallalah And Milking It",
+        "narrator": "Narrated Ibn 'Umar:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب الأطعمة عن رسول الله صلى الله عليه وسلم",
+        "english": "The Book on Food"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Jami` at-Tirmidhi 1824",
+      "inBookRef": "Book 25, Hadith 39",
+      "gradeArabic": ""
+    },
+    {
+      "id": 44044,
+      "hadithNumber": "1825",
+      "chapterId": "25",
+      "bookSlug": "tirmidhi",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا مُعَاذُ بْنُ هِشَامٍ، حَدَّثَنِي أَبِي، عَنْ قَتَادَةَ، عَنْ عِكْرِمَةَ، عَنِ ابْنِ عَبَّاسٍ، أَنَّ النَّبِيَّ صلى الله عليه وسلم نَهَى عَنِ الْمُجَثَّمَةِ وَلَبَنِ الْجَلاَّلَةِ وَعَنِ الشُّرْبِ مِنْ فِي السِّقَاءِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي أَكْلِ لُحُومِ الْجَلاَّلَةِ وَأَلْبَانِهَا"
+      },
+      "english": {
+        "hadith": "\"The Prophet (ﷺ) prohibited the Mujath-thamah, the milk of the Jallalah, and drinking from the sprout of the water-skin.\"",
+        "heading": "Chapter: What Has Been Related About Consuming The Flesh Of The Jallalah And Milking It",
+        "narrator": "Narrated Ibn 'Abbas:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب الأطعمة عن رسول الله صلى الله عليه وسلم",
+        "english": "The Book on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Jami` at-Tirmidhi 1825",
+      "inBookRef": "Book 25, Hadith 40",
+      "gradeArabic": ""
+    },
+    {
+      "id": 44045,
+      "hadithNumber": "1825b",
+      "chapterId": "25",
+      "bookSlug": "tirmidhi",
+      "arabic": {
+        "hadith": "قَالَ مُحَمَّدُ بْنُ بَشَّارٍ وَحَدَّثَنَا ابْنُ أَبِي عَدِيٍّ، عَنْ سَعِيدِ بْنِ أَبِي عَرُوبَةَ، عَنْ قَتَادَةَ، عَنْ عِكْرِمَةَ، عَنِ ابْنِ عَبَّاسٍ، عَنِ النَّبِيِّ صلى الله عليه وسلم نَحْوَهُ ‏.‏ قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ ‏.‏ وَفِي الْبَابِ عَنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو ‏.‏",
+        "heading": "باب مَا جَاءَ فِي أَكْلِ لُحُومِ الْجَلاَّلَةِ وَأَلْبَانِهَا"
+      },
+      "english": {
+        "hadith": "] This Hadith is Hasan Sahih.\nThere is something about this from 'Abdullah bin 'Amr.",
+        "heading": "Chapter: What Has Been Related About Consuming The Flesh Of The Jallalah And Milking It",
+        "narrator": "Another chain from Ibn 'Abbas, from the Prophet (ﷺ), with similar meaning. [Abu 'Eisa said:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب الأطعمة عن رسول الله صلى الله عليه وسلم",
+        "english": "The Book on Food"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Jami` at-Tirmidhi 1825 b",
+      "inBookRef": "Book 25, Hadith 41",
+      "gradeArabic": ""
+    },
+    {
+      "id": 44046,
+      "hadithNumber": "1826",
+      "chapterId": "25",
+      "bookSlug": "tirmidhi",
+      "arabic": {
+        "hadith": "حَدَّثَنَا زَيْدُ بْنُ أَخْزَمَ الطَّائِيُّ، حَدَّثَنَا أَبُو قُتَيْبَةَ، عَنْ أَبِي الْعَوَّامِ، عَنْ قَتَادَةَ، عَنْ زَهْدَمٍ الْجَرْمِيِّ، قَالَ دَخَلْتُ عَلَى أَبِي مُوسَى وَهُوَ يَأْكُلُ دَجَاجًا فَقَالَ ادْنُ فَكُلْ فَإِنِّي رَأَيْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم يَأْكُلُهُ ‏.‏ قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ ‏.‏ وَقَدْ رُوِيَ هَذَا الْحَدِيثُ مِنْ غَيْرِ وَجْهٍ عَنْ زَهْدَمٍ وَلاَ نَعْرِفُهُ إِلاَّ مِنْ حَدِيثِ زَهْدَمٍ ‏.‏ وَأَبُو الْعَوَّامِ هُوَ عِمْرَانُ الْقَطَّانُ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي أَكْلِ الدَّجَاجِ"
+      },
+      "english": {
+        "hadith": "\"I entered upon Abu Musa while he was eating chicken, and he said: 'Sit and eat, for indeed I saw the Messenger of Allah (ﷺ) eating it.'\"\n[Abu 'Eisa said:] This Hadith is Hasan. This Hadith has been reported through other routes from Zahdam, and we do not know of it except as the narration of Zahdam. (One of the narrators) Abu Al-'Awwam is 'Imran Al-Qattan.",
+        "heading": "Chapter: What Has Been Related About Eating Chicken",
+        "narrator": "Narrated Zahdam Al-Jarmi:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب الأطعمة عن رسول الله صلى الله عليه وسلم",
+        "english": "The Book on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Jami` at-Tirmidhi 1826",
+      "inBookRef": "Book 25, Hadith 42",
+      "gradeArabic": ""
+    },
+    {
+      "id": 16951,
+      "hadithNumber": "1827",
+      "chapterId": "25",
+      "bookSlug": "tirmidhi",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هَنَّادٌ، حَدَّثَنَا وَكِيعٌ، عَنْ سُفْيَانَ، عَنْ أَيُّوبَ، عَنْ أَبِي قِلاَبَةَ، عَنْ زَهْدَمٍ، عَنْ أَبِي مُوسَى، قَالَ رَأَيْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم يَأْكُلُ لَحْمَ دَجَاجٍ ‏.‏ قَالَ وَفِي الْحَدِيثِ كَلاَمٌ أَكْثَرُ مِنْ هَذَا ‏.‏ وَهَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ ‏.‏ وَقَدْ رَوَى أَيُّوبُ السَّخْتِيَانِيُّ هَذَا الْحَدِيثَ أَيْضًا عَنِ الْقَاسِمِ التَّمِيمِيِّ وَعَنْ أَبِي قِلاَبَةَ عَنْ زَهْدَمٍ (الْجَرْمِيِّ) ‏.‏",
+        "heading": "باب مَا جَاءَ فِي أَكْلِ الدَّجَاجِ"
+      },
+      "english": {
+        "hadith": "From Abu Musa who said: \"I saw the Messenger of Allah (ﷺ) eating chicken meat.\"\nHe said: The Hadith has more statements that this. And this Hadith is Hasan Sahih. Ayyub As-Sakhtiyani also reported this Hadith from Al-Qasim At-Tamimi, and, from Abu Qilabah, from Zahdam Al-Jarmi.",
+        "heading": "Chapter: What Has Been Related About Eating Chicken",
+        "narrator": "Narrated Zahdam:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب الأطعمة عن رسول الله صلى الله عليه وسلم",
+        "english": "The Book on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Jami` at-Tirmidhi 1827",
+      "inBookRef": "Book 25, Hadith 43",
+      "gradeArabic": ""
+    },
+    {
+      "id": 44047,
+      "hadithNumber": "1828",
+      "chapterId": "25",
+      "bookSlug": "tirmidhi",
+      "arabic": {
+        "hadith": "حَدَّثَنَا الْفَضْلُ بْنُ سَهْلٍ الأَعْرَجُ الْبَغْدَادِيُّ، حَدَّثَنَا إِبْرَاهِيمُ بْنُ عَبْدِ الرَّحْمَنِ بْنِ مَهْدِيٍّ، عَنْ إِبْرَاهِيمَ بْنِ عُمَرَ بْنِ سَفِينَةَ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، قَالَ أَكَلْتُ مَعَ رَسُولِ اللَّهِ صلى الله عليه وسلم لَحْمَ حُبَارَى ‏.‏ قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ غَرِيبٌ لاَ نَعْرِفُهُ إِلاَّ مِنْ هَذَا الْوَجْهِ ‏.‏ وَإِبْرَاهِيمُ بْنُ عُمَرَ بْنِ سَفِينَةَ رَوَى عَنْهُ ابْنُ أَبِي فُدَيْكٍ وَيُقَالُ بُرَيْهُ بْنُ عُمَرَ بْنِ سَفِينَةَ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي أَكْلِ الْحُبَارَى"
+      },
+      "english": {
+        "hadith": "From his father, from his grandfather that he said: \"I ate bustard meat with the Messenger of Allah (ﷺ).\"\n[Abu 'Eisa said:] This Hadith is Gharib, we do not know of it except from this route. Ibn Abi Fudaik reported from Ibrahim bin 'Umar bin Safinah and he has been called Buraih bin 'Umar bin Safinah.",
+        "heading": "Chapter: What Has Been Related About Eating Bustard",
+        "narrator": "Narrated Ibrahim bin 'Umar bin Safinah:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب الأطعمة عن رسول الله صلى الله عليه وسلم",
+        "english": "The Book on Food"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Jami` at-Tirmidhi 1828",
+      "inBookRef": "Book 25, Hadith 44",
+      "gradeArabic": ""
+    },
+    {
+      "id": 16953,
+      "hadithNumber": "1829",
+      "chapterId": "25",
+      "bookSlug": "tirmidhi",
+      "arabic": {
+        "hadith": "حَدَّثَنَا الْحَسَنُ بْنُ مُحَمَّدٍ الزَّعْفَرَانِيُّ، حَدَّثَنَا حَجَّاجُ بْنُ مُحَمَّدٍ، قَالَ قَالَ ابْنُ جُرَيْجٍ أَخْبَرَنِي مُحَمَّدُ بْنُ يُوسُفَ، أَنَّ عَطَاءَ بْنَ يَسَارٍ، أَخْبَرَهُ أَنَّ أُمَّ سَلَمَةَ أَخْبَرَتْهُ أَنَّهَا ، قَرَّبَتْ إِلَى رَسُولِ اللَّهِ صلى الله عليه وسلم جَنْبًا مَشْوِيًّا فَأَكَلَ مِنْهُ ثُمَّ قَامَ إِلَى الصَّلاَةِ وَمَا تَوَضَّأَ ‏.‏ قَالَ وَفِي الْبَابِ عَنْ عَبْدِ اللَّهِ بْنِ الْحَارِثِ وَالْمُغِيرَةِ وَأَبِي رَافِعٍ ‏.‏ قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ غَرِيبٌ مِنْ هَذَا الْوَجْهِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي أَكْلِ الشِّوَاءِ"
+      },
+      "english": {
+        "hadith": "That she brought a side of roasted meat to the Messenger of Allah (ﷺ), so he ate it from it and stood for Salat, and did not perform Wudu'\nHe said: There are narrations on this topic from 'Abdullah bin Al-Harith, Al-Mughirah, and Abu Rafi'\n[Abu 'Eisa said:] This Hadith is Hasan Sahih Gharib from this route.",
+        "heading": "Chapter: What Has Been Related About Eating Roasted Meat",
+        "narrator": "Narrated Umm Salamah:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب الأطعمة عن رسول الله صلى الله عليه وسلم",
+        "english": "The Book on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Jami` at-Tirmidhi 1829",
+      "inBookRef": "Book 25, Hadith 45",
+      "gradeArabic": ""
+    },
+    {
+      "id": 16954,
+      "hadithNumber": "1830",
+      "chapterId": "25",
+      "bookSlug": "tirmidhi",
+      "arabic": {
+        "hadith": "حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا شَرِيكٌ، عَنْ عَلِيِّ بْنِ الأَقْمَرِ، عَنْ أَبِي جُحَيْفَةَ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏\"‏ أَمَّا أَنَا فَلاَ آكُلُ مُتَّكِئًا ‏\" ‏ ‏.‏ قَالَ وَفِي الْبَابِ عَنْ عَلِيٍّ وَعَبْدِ اللَّهِ بْنِ عَمْرٍو وَعَبْدِ اللَّهِ بْنِ عَبَّاسٍ ‏.‏ قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ لاَ نَعْرِفُهُ إِلاَّ مِنْ حَدِيثِ عَلِيِّ بْنِ الأَقْمَرِ ‏.‏ وَرَوَى زَكَرِيَّا بْنُ أَبِي زَائِدَةَ وَسُفْيَانُ الثَّوْرِيُّ وَغَيْرُ وَاحِدٍ عَنْ عَلِيِّ بْنِ الأَقْمَرِ هَذَا الْحَدِيثَ وَرَوَى شُعْبَةُ عَنْ سُفْيَانَ الثَّوْرِيِّ هَذَا الْحَدِيثَ عَنْ عَلِيِّ بْنِ الأَقْمَرِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي كَرَاهِيَةِ الأَكْلِ مُتَّكِئًا"
+      },
+      "english": {
+        "hadith": "That the Messenger of Allah (ﷺ) said: \"As for me, I do not eat while reclining.\"\nHe said: There are narrations on this topic from 'Ali, 'Abdullah bin 'Amr, and 'Abdullah bin Al-'Abbas.\n[Abu 'Eisa said:] This Hadith is Hasan Sahih, we do not know of it except as a narration of 'Ali bin Al-Aqmar. Zakariyya bin Abi Za'idah, Sufyan bin Sa'eed, and other reported this Hadith from 'Ali bin Al-Aqmar. And Shu'bah reported this Hadith from Sufyan Ath-Thawri from 'Ali bin Al-Aqmar.",
+        "heading": "Chapter: What Has Been Related About It Being Disliked To Eat While Reclining",
+        "narrator": "Narrated Abu Juhaidah:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب الأطعمة عن رسول الله صلى الله عليه وسلم",
+        "english": "The Book on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Jami` at-Tirmidhi 1830",
+      "inBookRef": "Book 25, Hadith 46",
+      "gradeArabic": ""
+    },
+    {
+      "id": 16955,
+      "hadithNumber": "1831",
+      "chapterId": "25",
+      "bookSlug": "tirmidhi",
+      "arabic": {
+        "hadith": "حَدَّثَنَا سَلَمَةُ بْنُ شَبِيبٍ، وَمَحْمُودُ بْنُ غَيْلاَنَ، وَأَحْمَدُ بْنُ إِبْرَاهِيمَ الدَّوْرَقِيُّ، قَالُوا حَدَّثَنَا أَبُو أُسَامَةَ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ، قَالَتْ كَانَ النَّبِيُّ صلى الله عليه وسلم يُحِبُّ الْحَلْوَاءَ وَالْعَسَلَ ‏.‏ هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ غَرِيبٌ ‏.‏ وَقَدْ رَوَاهُ عَلِيُّ بْنُ مُسْهِرٍ عَنْ هِشَامِ بْنِ عُرْوَةَ وَفِي الْحَدِيثِ كَلاَمٌ أَكْثَرُ مِنْ هَذَا ‏.‏",
+        "heading": "باب مَا جَاءَ فِي حُبِّ النَّبِيِّ صلى الله عليه وسلم الْحَلْوَاءَ وَالْعَسَلَ"
+      },
+      "english": {
+        "hadith": "\"The Prophet (ﷺ) liked sweets and honey.\"\nThis Hadith is Hasan Sahih Gharib. 'Ali bin Mus-hir reported it from Hisham bin 'Urwah, and there is more stated in the Hadith than this.",
+        "heading": "Chapter: What Has Ben Related About: The Prophet (saws) LIked Sweets And Honey",
+        "narrator": "Narrated 'Aishah:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب الأطعمة عن رسول الله صلى الله عليه وسلم",
+        "english": "The Book on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Jami` at-Tirmidhi 1831",
+      "inBookRef": "Book 25, Hadith 47",
+      "gradeArabic": ""
+    },
+    {
+      "id": 16956,
+      "hadithNumber": "1832",
+      "chapterId": "25",
+      "bookSlug": "tirmidhi",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عُمَرَ بْنِ عَلِيٍّ الْمُقَدَّمِيُّ، حَدَّثَنَا مُسْلِمُ بْنُ إِبْرَاهِيمَ، حَدَّثَنَا مُحَمَّدُ بْنُ فَضَاءٍ، حَدَّثَنِي أَبِي، عَنْ عَلْقَمَةَ بْنِ عَبْدِ اللَّهِ الْمُزَنِيِّ، عَنْ أَبِيهِ، قَالَ قَالَ النَّبِيُّ صلى الله عليه وسلم ‏\"‏ إِذَا اشْتَرَى أَحَدُكُمْ لَحْمًا فَلْيُكْثِرْ مَرَقَتَهُ فَإِنْ لَمْ يَجِدْ لَحْمًا أَصَابَ مَرَقَةً وَهُوَ أَحَدُ اللَّحْمَيْنِ ‏\" ‏ ‏.‏ وَفِي الْبَابِ عَنْ أَبِي ذَرٍّ ‏.‏ قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ غَرِيبٌ لاَ نَعْرِفُهُ إِلاَّ مِنْ هَذَا الْوَجْهِ مِنْ حَدِيثِ مُحَمَّدِ بْنِ فَضَاءٍ ‏.‏ وَمُحَمَّدُ بْنُ فَضَاءٍ هُوَ الْمُعَبِّرُ وَقَدْ تَكَلَّمَ فِيهِ سُلَيْمَانُ بْنُ حَرْبٍ وَعَلْقَمَةُ بْنُ عَبْدِ اللَّهِ هُوَ أَخُو بَكْرِ بْنِ عَبْدِ اللَّهِ الْمُزَنِيِّ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي إِكْثَارِ مَاءِ الْمَرَقَةِ"
+      },
+      "english": {
+        "hadith": "From his father, who said that the Prophet (ﷺ) said: \"When one of you buys meat, then let him increase its broth. For, if he does not find any meat you'll have broth; and it is one of the two meats.\"\nAnd there are narrations on this topic from Abu Dharr.\n[Abu 'Eisa said:] This Hadith is Gharib, we do not know of it except through this route, as a narration of Muhammad bin Fada', who is Muhammad bin Fada' Al-Mu'abbar, and he has been criticized by Sulaiman bin Harb. 'Alqamah bin 'Abdullah is the brother of Bakr bin 'Abdullah Al-Muzani.",
+        "heading": "Chapter: What Has Been Related About Increasing (The Water In) The Broth",
+        "narrator": "Narrated 'Alqamah bin Al-Muzani:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب الأطعمة عن رسول الله صلى الله عليه وسلم",
+        "english": "The Book on Food"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Jami` at-Tirmidhi 1832",
+      "inBookRef": "Book 25, Hadith 48",
+      "gradeArabic": ""
+    },
+    {
+      "id": 16957,
+      "hadithNumber": "1833",
+      "chapterId": "25",
+      "bookSlug": "tirmidhi",
+      "arabic": {
+        "hadith": "حَدَّثَنَا الْحُسَيْنُ بْنُ عَلِيِّ بْنِ الأَسْوَدِ الْبَغْدَادِيُّ، حَدَّثَنَا عَمْرُو بْنُ مُحَمَّدٍ الْعَنْقَزِيُّ، حَدَّثَنَا إِسْرَائِيلُ، عَنْ صَالِحِ بْنِ رُسْتُمَ أَبِي عَامِرٍ الْخَزَّازِ، عَنْ أَبِي عِمْرَانَ الْجَوْنِيِّ، عَنْ عَبْدِ اللَّهِ بْنِ الصَّامِتِ، عَنْ أَبِي ذَرٍّ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ لاَ يَحْقِرَنَّ أَحَدُكُمْ شَيْئًا مِنَ الْمَعْرُوفِ وَإِنْ لَمْ يَجِدْ فَلْيَلْقَ أَخَاهُ بِوَجْهٍ طَلِيقٍ وَإِنِ اشْتَرَيْتَ لَحْمًا أَوْ طَبَخْتَ قِدْرًا فَأَكْثِرْ مَرَقَتَهُ وَاغْرِفْ لِجَارِكَ مِنْهُ ‏\" ‏ ‏.‏ قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ وَقَدْ رَوَاهُ شُعْبَةُ عَنْ أَبِي عِمْرَانَ الْجَوْنِيِّ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي إِكْثَارِ مَاءِ الْمَرَقَةِ"
+      },
+      "english": {
+        "hadith": "That the Messenger of Allah (ﷺ) said: \"Let one of you not consider any good to be insignificant. If he has nothing, then let him meet his brother with a smiling face. If you buy some meat or cook something in a pot, then increase its broth, and serve some of it to your neighbor.\"\n[Abu 'Eisa said:] This Hadith is Hasan Sahih. Shu'bah reported it from Abu 'Imran Al-Jawni.",
+        "heading": "Chapter: What Has Been Related About Increasing (The Water In) The Broth",
+        "narrator": "Narrated Abu Dharr:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب الأطعمة عن رسول الله صلى الله عليه وسلم",
+        "english": "The Book on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Jami` at-Tirmidhi 1833",
+      "inBookRef": "Book 25, Hadith 49",
+      "gradeArabic": ""
+    },
+    {
+      "id": 16958,
+      "hadithNumber": "1834",
+      "chapterId": "25",
+      "bookSlug": "tirmidhi",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، حَدَّثَنَا شُعْبَةُ، عَنْ عَمْرِو بْنِ مُرَّةَ، عَنْ مُرَّةَ الْهَمْدَانِيِّ، عَنْ أَبِي مُوسَى، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏ \"‏ كَمُلَ مِنَ الرِّجَالِ كَثِيرٌ وَلَمْ يَكْمُلْ مِنَ النِّسَاءِ إِلاَّ مَرْيَمُ ابْنَةُ عِمْرَانَ وَآسِيَةُ امْرَأَةُ فِرْعَوْنَ وَفَضْلُ عَائِشَةَ عَلَى النِّسَاءِ كَفَضْلِ الثَّرِيدِ عَلَى سَائِرِ الطَّعَامِ ‏\" ‏ ‏.‏ قَالَ وَفِي الْبَابِ عَنْ عَائِشَةَ وَأَنَسٍ ‏.‏ قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي فَضْلِ الثَّرِيدِ"
+      },
+      "english": {
+        "hadith": "That the Prophet (ﷺ) said: \"Many a man achieved perfection, but no woman achieved perfection except for Mariam the daughter of 'Imran, and Asiyah the wife of Fir'awn. And the superiority of 'Aishah over other women is like the superiority of Tharid over other foods.\"\nHe said: There is something on this topic from 'Aishah and Anas.\n[Abu 'Eisa said:] This Hadith is Hasan Sahih.",
+        "heading": "Chapter: What Has Been Related About The Virtue Of Tharid",
+        "narrator": "Narrated Abu Musa:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب الأطعمة عن رسول الله صلى الله عليه وسلم",
+        "english": "The Book on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Jami` at-Tirmidhi 1834",
+      "inBookRef": "Book 25, Hadith 50",
+      "gradeArabic": ""
+    },
+    {
+      "id": 16959,
+      "hadithNumber": "1835",
+      "chapterId": "25",
+      "bookSlug": "tirmidhi",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَحْمَدُ بْنُ مَنِيعٍ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ عَبْدِ الْكَرِيمِ أَبِي أُمَيَّةَ، عَنْ عَبْدِ اللَّهِ بْنِ الْحَارِثِ، قَالَ زَوَّجَنِي أَبِي فَدَعَا أُنَاسًا فِيهِمْ صَفْوَانُ بْنُ أُمَيَّةَ فَقَالَ إِنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ انْهَسُوا اللَّحْمَ نَهْسًا فَإِنَّهُ أَهْنَأُ وَأَمْرَأُ ‏\" ‏ ‏.‏ قَالَ وَفِي الْبَابِ عَنْ عَائِشَةَ وَأَبِي هُرَيْرَةَ ‏.‏ قَالَ أَبُو عِيسَى وَهَذَا حَدِيثٌ حَسَنٌ لاَ نَعْرِفُهُ إِلاَّ مِنْ حَدِيثِ عَبْدِ الْكَرِيمِ ‏.‏ وَقَدْ تَكَلَّمَ بَعْضُ أَهْلِ الْعِلْمِ فِي عَبْدِ الْكَرِيمِ الْمُعَلِّمِ مِنْهُمْ أَيُّوبُ السَّخْتِيَانِيُّ مِنْ قِبَلِ حِفْظِهِ ‏.‏",
+        "heading": "باب مَا جَاءَ أَنَّهُ قَالَ ‏\"‏ انْهَسُوا اللَّحْمَ نَهْسًا ‏\"‏"
+      },
+      "english": {
+        "hadith": "\"My father had me married so he invited people, and Safwan bin Umayyah was among them. So he said: 'Indeed the Messenger of Allah (ﷺ) said: 'Bite the meat (with your teeth) for indeed it is more enjoyable and more wholesome.\nHe said: There are narration on this topic from 'Aishah and Abu Hurairah.\n[Abu 'Eisa said:] We do not know of this Hadith except through the narration of 'Abdul-Karim. Some of the people of knowledge have criticized 'Abdul-Karim Al-Mu'allim because of his memory, Ayyub As-Sakhtiyani was among them.",
+        "heading": "Chapter: That He Said: Tear The Meat With Your Teeth",
+        "narrator": "Narrated 'Abdullah bin Al-Harith:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب الأطعمة عن رسول الله صلى الله عليه وسلم",
+        "english": "The Book on Food"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Jami` at-Tirmidhi 1835",
+      "inBookRef": "Book 25, Hadith 51",
+      "gradeArabic": ""
+    },
+    {
+      "id": 16960,
+      "hadithNumber": "1836",
+      "chapterId": "25",
+      "bookSlug": "tirmidhi",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مَحْمُودُ بْنُ غَيْلاَنَ، حَدَّثَنَا عَبْدُ الرَّزَّاقِ، أَخْبَرَنَا مَعْمَرٌ، عَنِ الزُّهْرِيِّ، عَنْ جَعْفَرِ بْنِ عَمْرِو بْنِ أُمَيَّةَ الضَّمْرِيِّ، عَنْ أَبِيهِ، أَنَّهُ رَأَى النَّبِيَّ صلى الله عليه وسلم احْتَزَّ مِنْ كَتِفِ شَاةٍ فَأَكَلَ مِنْهَا ثُمَّ مَضَى إِلَى الصَّلاَةِ وَلَمْ يَتَوَضَّأْ ‏.‏ قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ ‏.‏ وَفِي الْبَابِ عَنِ الْمُغِيرَةِ بْنِ شُعْبَةَ ‏.‏",
+        "heading": "باب مَا جَاءَ عَنِ النَّبِيِّ صلى الله عليه وسلم مِنَ الرُّخْصَةِ فِي قَطْعِ اللَّحْمِ بِالسِّكِّينِ"
+      },
+      "english": {
+        "hadith": "From his father who said that he saw the Prophet (ﷺ) making incisions (with a knife) into a piece of a lamb shoulder which he ate from, then he went to perform Salat without performing Wudu'.\n[Abu 'Eisa said:] This Hadith is Hasan Sahih and there is something on this topic from Al-Mughirah bin Shu'bah.",
+        "heading": "Chapter: What Has Been Related From The Prophet (saws) Permitting One To Cut Meat With A Knife",
+        "narrator": "Narrated Ja'far bin 'Amr bin Umayyah Ad-Damri:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب الأطعمة عن رسول الله صلى الله عليه وسلم",
+        "english": "The Book on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Jami` at-Tirmidhi 1836",
+      "inBookRef": "Book 25, Hadith 52",
+      "gradeArabic": ""
+    },
+    {
+      "id": 44048,
+      "hadithNumber": "1837",
+      "chapterId": "25",
+      "bookSlug": "tirmidhi",
+      "arabic": {
+        "hadith": "حَدَّثَنَا وَاصِلُ بْنُ عَبْدِ الأَعْلَى، حَدَّثَنَا مُحَمَّدُ بْنُ فُضَيْلٍ، عَنْ أَبِي حَيَّانَ التَّيْمِيِّ، عَنْ أَبِي زُرْعَةَ بْنِ عَمْرِو بْنِ جَرِيرٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ أُتِيَ النَّبِيُّ صلى الله عليه وسلم بِلَحْمٍ فَرُفِعَ إِلَيْهِ الذِّرَاعُ وَكَانَتْ تُعْجِبُهُ فَنَهَسَ مِنْهَا ‏.‏ قَالَ وَفِي الْبَابِ عَنِ ابْنِ مَسْعُودٍ وَعَائِشَةَ وَعَبْدِ اللَّهِ بْنِ جَعْفَرٍ وَأَبِي عُبَيْدَةَ ‏.‏ قَالَ أَبُو عِيسَى هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ ‏.‏ وَأَبُو حَيَّانَ اسْمُهُ يَحْيَى بْنُ سَعِيدِ بْنِ حَيَّانَ وَأَبُو زُرْعَةَ بْنُ عَمْرِو بْنِ جَرِيرٍ اسْمُهُ هَرِمٌ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي أَىِّ اللَّحْمِ كَانَ أَحَبَّ إِلَى رَسُولِ اللَّهِ صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "\"Some meat was brought to the Prophet (ﷺ) and a foreleg was presented to him, and he used to like it, so he bit from it.\"\nHe said: There are narrations on this topic from Ibn Mas'ud, 'Aishah, 'Abdullah bin Ja'far, and Abu 'Ubaidah.\n[Abu 'Eisa said:] This Hadith is Hasan Sahih. Abu Hayyan's (a narrator in the chain) name is Yahya bin Sa'eed bin Hayyan At-Taimi. Abu Zur'ah bin 'Amr bin Jarir's name is Harim.",
+        "heading": "Chapter: What Has Been Related About Which Meat The Messenger Of Allah (saws) Used To Like Most",
+        "narrator": "Narrated Abu Hurairah:"
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب الأطعمة عن رسول الله صلى الله عليه وسلم",
+        "english": "The Book on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Jami` at-Tirmidhi 1837",
+      "inBookRef": "Book 25, Hadith 53",
+      "gradeArabic": ""
+    }
+  ]
+}

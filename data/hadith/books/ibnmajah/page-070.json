@@ -1,0 +1,1265 @@
+{
+  "book": {
+    "slug": "ibnmajah",
+    "name": "Sunan Ibn Majah",
+    "arabicName": "سنن ابن ماجه",
+    "languagePair": "arabic_english",
+    "hadithCount": 4345
+  },
+  "page": 70,
+  "perPage": 50,
+  "total": 4345,
+  "totalPages": 87,
+  "hadiths": [
+    {
+      "id": 27803,
+      "hadithNumber": "3449",
+      "chapterId": "31",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عُبَيْدُ اللَّهِ، أَنْبَأَنَا إِسْرَائِيلُ، عَنْ مَنْصُورٍ، عَنْ خَالِدِ بْنِ سَعْدٍ، قَالَ خَرَجْنَا وَمَعَنَا غَالِبُ بْنُ أَبْجَرَ فَمَرِضَ فِي الطَّرِيقِ فَقَدِمْنَا الْمَدِينَةَ وَهُوَ مَرِيضٌ فَعَادَهُ ابْنُ أَبِي عَتِيقٍ وَقَالَ لَنَا عَلَيْكُمْ بِهَذِهِ الْحَبَّةِ السَّوْدَاءِ فَخُذُوا مِنْهَا خَمْسًا أَوْ سَبْعًا فَاسْحَقُوهَا ثُمَّ اقْطُرُوهَا فِي أَنْفِهِ بِقَطَرَاتِ زَيْتٍ فِي هَذَا الْجَانِبِ وَفِي هَذَا الْجَانِبِ فَإِنَّ عَائِشَةَ حَدَّثَتْهُمْ أَنَّهَا سَمِعَتْ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ إِنَّ هَذِهِ الْحَبَّةَ السَّوْدَاءَ شِفَاءٌ مِنْ كُلِّ دَاءٍ إِلاَّ أَنْ يَكُونَ السَّامُ ‏\"‏ ‏.‏ قُلْتُ وَمَا السَّامُ قَالَ ‏\"‏ الْمَوْتُ ‏\"‏ ‏.‏",
+        "heading": "باب الْحَبَّةِ السَّوْدَاءِ"
+      },
+      "english": {
+        "hadith": "“We went out and with us was Ghalib bin Abjar. He fell sick along the way, and when we came to Al-Madinah he was sick. Ibn Abu ‘Atiq came to visit him and said to us: ‘You should use this black seed. Take five or seven (seeds) and grind them to a powder, then drop them into his nose with drops of olive oil, on this side and on this side. For ‘Aishah narrated to them that she heard the Messenger of Allah (ﷺ) say: “This black seed is a healing for every disease, except the Sam.” I said: “What is the Sam?” He said: “Death.”",
+        "heading": "Chapter: Black seed (Nigella Sativa)",
+        "narrator": "It was narrated that Khalid bin Sa’d said:"
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الطب",
+        "english": "Chapters on Medicine"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3449",
+      "inBookRef": "Book 31, Hadith 14",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48781,
+      "hadithNumber": "3450",
+      "chapterId": "31",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مَحْمُودُ بْنُ خِدَاشٍ، حَدَّثَنَا سَعِيدُ بْنُ زَكَرِيَّاءَ الْقُرَشِيُّ، حَدَّثَنَا الزُّبَيْرُ بْنُ سَعِيدٍ الْهَاشِمِيُّ، عَنْ عَبْدِ الْحَمِيدِ بْنِ سَالِمٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ مَنْ لَعِقَ الْعَسَلَ ثَلاَثَ غَدَوَاتٍ كُلَّ شَهْرٍ لَمْ يُصِبْهُ عَظِيمٌ مِنَ الْبَلاَءِ ‏\"‏ ‏.‏",
+        "heading": "باب الْعَسَلِ"
+      },
+      "english": {
+        "hadith": "“Whoever eats honey three mornings each month, will not suffer any serious calamity.”",
+        "heading": "Chapter: Honey",
+        "narrator": "It was narrated from Abu Hurairah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الطب",
+        "english": "Chapters on Medicine"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3450",
+      "inBookRef": "Book 31, Hadith 15",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48782,
+      "hadithNumber": "3451",
+      "chapterId": "31",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بِشْرٍ، بَكْرُ بْنُ خَلَفٍ حَدَّثَنَا عُمَرُ بْنُ سَهْلٍ، حَدَّثَنَا أَبُو حَمْزَةَ الْعَطَّارُ، عَنِ الْحَسَنِ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، قَالَ أُهْدِيَ لِلنَّبِيِّ ـ صلى الله عليه وسلم ـ عَسَلٌ فَقَسَمَ بَيْنَنَا لُعْقَةً لُعْقَةً فَأَخَذْتُ لُعْقَتِي ثُمَّ قُلْتُ يَا رَسُولَ اللَّهِ أَزْدَادُ أُخْرَى قَالَ ‏\"‏ نَعَمْ ‏\"‏ ‏.‏",
+        "heading": "باب الْعَسَلِ"
+      },
+      "english": {
+        "hadith": "“Some honey was given as a gift to the Prophet (ﷺ), and he shared among us spoonful by spoonful. I took my spoonful then I said: ‘O Messenger of Allah, can I have another?’ He said: ‘Yes.’”",
+        "heading": "Chapter: Honey",
+        "narrator": "It was narrated that Jabir bin ‘Abdullah said:"
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الطب",
+        "english": "Chapters on Medicine"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3451",
+      "inBookRef": "Book 31, Hadith 16",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48783,
+      "hadithNumber": "3452",
+      "chapterId": "31",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ سَلَمَةَ، حَدَّثَنَا زَيْدُ بْنُ الْحُبَابِ، حَدَّثَنَا سُفْيَانُ، عَنْ أَبِي إِسْحَاقَ، عَنْ أَبِي الأَحْوَصِ، عَنْ عَبْدِ اللَّهِ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ عَلَيْكُمْ بِالشِّفَاءَيْنِ الْعَسَلِ وَالْقُرْآنِ ‏\"‏ ‏.‏",
+        "heading": "باب الْعَسَلِ"
+      },
+      "english": {
+        "hadith": "“You should take the two that bring healing: Honey and the Qur’an.”",
+        "heading": "Chapter: Honey",
+        "narrator": "It was narrated from ‘Abdullah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الطب",
+        "english": "Chapters on Medicine"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3452",
+      "inBookRef": "Book 31, Hadith 17",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48784,
+      "hadithNumber": "3453",
+      "chapterId": "31",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ نُمَيْرٍ، حَدَّثَنَا أَسْبَاطُ بْنُ مُحَمَّدٍ، حَدَّثَنَا الأَعْمَشُ، عَنْ جَعْفَرِ بْنِ إِيَاسٍ، عَنْ شَهْرِ بْنِ حَوْشَبٍ، عَنْ أَبِي سَعِيدٍ، وَجَابِرٍ، قَالاَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ الْكَمْأَةُ مِنَ الْمَنِّ وَمَاؤُهَا شِفَاءٌ لِلْعَيْنِ وَالْعَجْوَةُ مِنَ الْجَنَّةِ وَهِي شِفَاءٌ مِنَ الْجَنَّةَ ‏\" ‏ ‏.‏\nحَدَّثَنَا عَلِيُّ بْنُ مَيْمُونٍ، وَمُحَمَّدُ بْنُ عَبْدِ اللَّهِ الرَّقِّيَّانِ، قَالاَ حَدَّثَنَا سَعِيدُ بْنُ مَسْلَمَةَ بْنِ هِشَامٍ، عَنِ الأَعْمَشِ، عَنْ جَعْفَرِ بْنِ إِيَاسٍ، عَنْ أَبِي نَضْرَةَ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ مِثْلَهُ ‏.‏",
+        "heading": "باب الْكَمْأَةِ وَالْعَجْوَةِ"
+      },
+      "english": {
+        "hadith": "“Truffles are a type of manna, and their water is a healing for eye (diseases). And the `Ajwah* are from Paradise, and they are healing for possession.”** Another chain from Abu Sa`eed from the Prophet (ﷺ) with similar wording.",
+        "heading": "Chapter: Truffles and `Ajwah",
+        "narrator": "It was narrated from Abu Sa`eed and Jabir that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الطب",
+        "english": "Chapters on Medicine"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3453",
+      "inBookRef": "Book 31, Hadith 18",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48785,
+      "hadithNumber": "3454",
+      "chapterId": "31",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الصَّبَّاحِ، أَنْبَأَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ عَبْدِ الْمَلِكِ بْنِ عُمَيْرٍ، سَمِعَ عَمْرَو بْنَ حُرَيْثٍ، يَقُولُ سَمِعْتُ سَعِيدَ بْنَ زَيْدِ بْنِ عَمْرِو بْنِ نُفَيْلٍ، يُحَدِّثُ عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ أَنَّ ‏\"‏ الْكَمْأَةُ مِنَ الْمَنِّ الَّذِي أَنْزَلَ اللَّهُ عَلَى بَنِي إِسْرَائِيلَ وَمَاؤُهَا شِفَاءٌ لِلْعَيْنِ ‏\"‏ ‏.‏",
+        "heading": "باب الْكَمْأَةِ وَالْعَجْوَةِ"
+      },
+      "english": {
+        "hadith": "“I heard Sa’eed bin Zaid bin ‘Amr bin Nufail narrating from the Prophet (ﷺ) that: ‘Truffles are a type of manna that Allah sent down to the Children of Israel, and their water is a healing for eye (diseases).’”",
+        "heading": "Chapter: Truffles and `Ajwah",
+        "narrator": "‘Amr bin Huraith said:"
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الطب",
+        "english": "Chapters on Medicine"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3454",
+      "inBookRef": "Book 31, Hadith 19",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48786,
+      "hadithNumber": "3455",
+      "chapterId": "31",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا أَبُو عَبْدِ الصَّمَدِ، حَدَّثَنَا مَطَرٌ الْوَرَّاقُ، عَنْ شَهْرِ بْنِ حَوْشَبٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ كُنَّا نَتَحَدَّثُ عِنْدَ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ فَذَكَرْنَا الْكَمْأَةَ فَقَالُوا هِيَ جُدَرِيُّ الأَرْضِ ‏.‏ فَنُمِيَ الْحَدِيثُ إِلَى رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ فَقَالَ ‏ \"‏ الْكَمْأَةُ مِنَ الْمَنِّ وَالْعَجْوَةُ مِنَ الْجَنَّةِ وَهِيَ شِفَاءٌ مِنَ السَّمِّ ‏\"‏ ‏.‏",
+        "heading": "باب الْكَمْأَةِ وَالْعَجْوَةِ"
+      },
+      "english": {
+        "hadith": "“We used to narrate from the Messenger of Allah (ﷺ) and mention truffles, and they said: ‘(It is) the smallpox of the earth.’ When the Messenger of Allah (ﷺ) was told of what they were saying: he said: ‘Truffles are a type of manna, and the Ajwah are from Paradise, and they are a healing from poison.’”",
+        "heading": "Chapter: Truffles and `Ajwah",
+        "narrator": "It was narrated that Abu Hurairah said:"
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الطب",
+        "english": "Chapters on Medicine"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3455",
+      "inBookRef": "Book 31, Hadith 20",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48787,
+      "hadithNumber": "3456",
+      "chapterId": "31",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ مَهْدِيٍّ، حَدَّثَنَا الْمُشْمَعِلُّ بْنُ إِيَاسٍ الْمُزَنِيُّ، حَدَّثَنِي عَمْرُو بْنُ سُلَيْمٍ، قَالَ سَمِعْتُ رَافِعَ بْنَ عَمْرٍو الْمُزَنِيَّ، قَالَ سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ الْعَجْوَةُ وَالصَّخْرَةُ مِنَ الْجَنَّةِ ‏\" ‏ ‏.‏ قَالَ عَبْدُ الرَّحْمَنِ حَفِظْتُ الصَّخْرَةَ مِنْ فِيهِ ‏.‏",
+        "heading": "باب الْكَمْأَةِ وَالْعَجْوَةِ"
+      },
+      "english": {
+        "hadith": "“I heard the Messenger of Allah (ﷺ) say: “Ajwah and the rock* are from Paradise.’”",
+        "heading": "Chapter: Truffles and `Ajwah",
+        "narrator": "Rafi’ bin ‘Amr Al-Muzani said:"
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الطب",
+        "english": "Chapters on Medicine"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3456",
+      "inBookRef": "Book 31, Hadith 21",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48788,
+      "hadithNumber": "3457",
+      "chapterId": "31",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا إِبْرَاهِيمُ بْنُ مُحَمَّدِ بْنِ يُوسُفَ بْنِ سَرْجٍ الْفِرْيَابِيُّ، حَدَّثَنَا عَمْرُو بْنُ بَكْرٍ السَّكْسَكِيُّ، حَدَّثَنَا إِبْرَاهِيمُ بْنُ أَبِي عَبْلَةَ، قَالَ سَمِعْتُ أَبَا أُبَىٍّ ابْنَ أُمِّ حَرَامٍ، وَكَانَ، قَدْ صَلَّى مَعَ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ الْقِبْلَتَيْنِ يَقُولُ سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ عَلَيْكُمْ بِالسَّنَى وَالسَّنُّوتِ فَإِنَّ فِيهِمَا شِفَاءً مِنْ كُلِّ دَاءٍ إِلاَّ السَّامَ ‏.‏ قِيلَ يَا رَسُولَ اللَّهِ وَمَا السَّامُ قَالَ ‏\"‏ الْمَوْتُ ‏\" ‏ ‏.‏ قَالَ عَمْرٌو قَالَ ابْنُ أَبِي عَبْلَةَ السَّنُّوتُ الشِّبِتُّ ‏.‏ وَقَالَ آخَرُونَ بَلْ هُوَ الْعَسَلُ الَّذِي يَكُونُ فِي زِقَاقِ السَّمْنِ وَهُوَ قَوْلُ الشَّاعِرِ هُمُ السَّمْنُ بِالسَّنُّوتِ لاَ أَلْسَ فِيهِمُ وَهُمْ يَمْنَعُونَ جَارَهُمْ أَنْ يُقَرَّدَا",
+        "heading": "باب السَّنَا وَالسَّنُّوتِ"
+      },
+      "english": {
+        "hadith": "“I heard Abu Ubayy bin Umm Haram, who had prayed with the Messenger of Allah (ﷺ) facing both the Qiblah, saying: ‘I heard the Messenger of Allah (ﷺ) say: “You should use senna and the Sannut, for in them there is healing for every disease, except the Sam.” It was said: “O Messenger of Allah, what is the Sam?” He said: “Death.” (One of the narrators) ‘Amr said: “Ibn Abu ‘Ablah said: the ‘Sannut is dill.” Others said: “Rather, it is honey that is kept in a skin (i.e., receptacle) used for ghee.”*",
+        "heading": "Chapter: Senna and the fennel",
+        "narrator": "Ibrahim bin Abu ‘Ablah said:"
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الطب",
+        "english": "Chapters on Medicine"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3457",
+      "inBookRef": "Book 31, Hadith 22",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48789,
+      "hadithNumber": "3458",
+      "chapterId": "31",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا جَعْفَرُ بْنُ مُسَافِرٍ، حَدَّثَنَا السَّرِيُّ بْنُ مِسْكِينٍ، حَدَّثَنَا ذُؤَادُ بْنُ عُلْبَةَ، عَنْ لَيْثٍ، عَنْ مُجَاهِدٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ هَجَّرَ النَّبِيُّ ـ صلى الله عليه وسلم ـ فَهَجَّرْتُ فَصَلَّيْتُ ثُمَّ جَلَسْتُ فَالْتَفَتَ إِلَىَّ النَّبِيُّ ـ صلى الله عليه وسلم ـ فَقَالَ ‏\"‏ اشِكَمَتْ دَرْدْ ‏\"‏ ‏.‏ قُلْتُ نَعَمْ يَا رَسُولَ اللَّهِ ‏.‏ قَالَ ‏ \"‏ قُمْ فَصَلِّ فَإِنَّ فِي الصَّلاَةِ شِفَاءً ‏\" ‏ ‏.‏\nقَالَ أَبُو الْحَسَنِ الْقَطَّانُ حَدَّثَنَا إِبْرَاهِيمُ بْنُ نَصْرٍ، حَدَّثَنَا أَبُو سَلَمَةَ، حَدَّثَنَا ذُؤَادُ بْنُ عُلْبَةَ، فَذَكَرَ نَحْوَهُ وَقَالَ فِيهِ اشِكَمَتْ دَرْدْ ‏.‏ يَعْنِي تَشْتَكِي بَطْنَكَ بِالْفَارِسِيَّةِ ‏.‏ قَالَ أَبُو عَبْدِ اللَّهِ حَدَّثَ بِهِ رَجُلٌ لأَهْلِهِ فَاسْتَعْدَوْا عَلَيْهِ ‏.‏",
+        "heading": "باب الصَّلاَةُ شِفَاءٌ"
+      },
+      "english": {
+        "hadith": "“The Prophet (ﷺ) set out in the early morning and I did likewise. I prayed, then I sat. The Prophet (ﷺ) turned to me and said: ‘Do you have a stomach problem?’* I said: ‘Yes, O Messenger of Allah.’ He said: ‘Get up and pray, for in prayer there is healing.’” Another chain with similar wording. Abu `Abdullah said: A man narrated it to his people, then they were stirred up against him.",
+        "heading": "Chapter: The prayer is a cure",
+        "narrator": "It was narrated that Abu Hurairah said:"
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الطب",
+        "english": "Chapters on Medicine"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3458",
+      "inBookRef": "Book 31, Hadith 23",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48790,
+      "hadithNumber": "3459",
+      "chapterId": "31",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا وَكِيعٌ، عَنْ يُونُسَ بْنِ أَبِي إِسْحَاقَ، عَنْ مُجَاهِدٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ نَهَى رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ عَنِ الدَّوَاءِ الْخَبِيثِ ‏.‏ يَعْنِي السُّمَّ ‏.‏",
+        "heading": "باب النَّهْىِ عَنِ الدَّوَاءِ الْخَبِيثِ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) forbade treating illness with foul things (Khabith), meaning poison.”*",
+        "heading": "Chapter: Prohibition of treating illness with foul things",
+        "narrator": "It was narrated that Abu Hurairah said:"
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الطب",
+        "english": "Chapters on Medicine"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3459",
+      "inBookRef": "Book 31, Hadith 24",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48791,
+      "hadithNumber": "3460",
+      "chapterId": "31",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا وَكِيعٌ، عَنِ الأَعْمَشِ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ مَنْ شَرِبَ سُمًّا فَقَتَلَ نَفْسَهُ فَهُوَ يَتَحَسَّاهُ فِي نَارِ جَهَنَّمَ خَالِدًا مُخَلَّدًا فِيهَا أَبَدًا ‏\"‏ ‏.‏",
+        "heading": "باب النَّهْىِ عَنِ الدَّوَاءِ الْخَبِيثِ"
+      },
+      "english": {
+        "hadith": "“Whoever drinks poison and kills himself, will be sipping it in the fire of Hell forever and ever.’”",
+        "heading": "Chapter: Prohibition of treating illness with foul things",
+        "narrator": "It was narrated from Abu Hurairah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الطب",
+        "english": "Chapters on Medicine"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3460",
+      "inBookRef": "Book 31, Hadith 25",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48792,
+      "hadithNumber": "3461",
+      "chapterId": "31",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَبُو أُسَامَةَ، عَنْ عَبْدِ الْحَمِيدِ بْنِ جَعْفَرٍ، عَنْ زُرْعَةَ بْنِ عَبْدِ الرَّحْمَنِ، عَنْ مَوْلًى، لِمَعْمَرٍ التَّيْمِيِّ عَنْ مَعْمَرٍ التَّيْمِيِّ، عَنْ أَسْمَاءَ بِنْتِ عُمَيْسٍ، قَالَتْ قَالَ لِي رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏\"‏ بِمَاذَا كُنْتِ تَسْتَمْشِينَ ‏\"‏ ‏.‏ قُلْتُ بِالشُّبْرُمِ قَالَ ‏\"‏ حَارٌّ جَارٌّ ‏\"‏ ‏.‏ ثُمَّ اسْتَمْشَيْتُ بِالسَّنَى ‏.‏ فَقَالَ ‏ \"‏ لَوْ كَانَ شَىْءٌ يَشْفِي مِنَ الْمَوْتِ كَانَ السَّنَى وَالسَّنَى شِفَاءٌ مِنَ الْمَوْتِ ‏\"‏ ‏.‏",
+        "heading": "باب دَوَاءِ الْمَشْىِ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) said to me: ‘What do you use as a laxative?’ I said: ‘The Shubrum (spurge – Euphorb).’ He said: (It is) hot and powerful.’ Then I used senna as a laxative and he said: ‘If anything were to cure death, it would be senna. Senna is a cure for death.’”",
+        "heading": "Chapter: Laxatives",
+        "narrator": "It was narrated that Asma’ bint ‘Umais said:"
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الطب",
+        "english": "Chapters on Medicine"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3461",
+      "inBookRef": "Book 31, Hadith 26",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48793,
+      "hadithNumber": "3462",
+      "chapterId": "31",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَمُحَمَّدُ بْنُ الصَّبَّاحِ، قَالاَ حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنِ الزُّهْرِيِّ، عَنْ عُبَيْدِ اللَّهِ بْنِ عَبْدِ اللَّهِ، عَنْ أُمِّ قَيْسٍ بِنْتِ مِحْصَنٍ، قَالَتْ دَخَلْتُ بِابْنٍ لِي عَلَى النَّبِيِّ ـ صلى الله عليه وسلم ـ وَقَدْ أَعْلَقْتُ عَلَيْهِ مِنَ الْعُذْرَةِ فَقَالَ ‏ \"‏ عَلاَمَ تَدْغَرْنَ أَوْلاَدَكُنَّ بِهَذَا الْعِلاَقِ عَلَيْكُمْ بِهَذَا الْعُودِ الْهِنْدِيِّ فَإِنَّ فِيهِ سَبْعَةَ أَشْفِيَةٍ يُسْعَطُ بِهِ مِنَ الْعُذْرَةِ وَيُلَدُّ بِهِ مِنْ ذَاتِ الْجَنْبِ ‏\" ‏ ‏.‏\nحَدَّثَنَا أَحْمَدُ بْنُ عَمْرِو بْنِ السَّرْحِ الْمِصْرِيُّ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ وَهْبٍ، أَنْبَأَنَا يُونُسُ، عَنِ ابْنِ شِهَابٍ، عَنْ عُبَيْدِ اللَّهِ، عَنْ أُمِّ قَيْسٍ بِنْتِ مِحْصَنٍ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ بِنَحْوِهِ ‏.‏ قَالَ يُونُسُ أَعْلَقْتُ يَعْنِي غَمَزْتُ ‏.‏",
+        "heading": "باب دَوَاءِ الْعُذْرَةِ وَالنَّهْىِ عَنِ الْغَمْزِ"
+      },
+      "english": {
+        "hadith": "“I brought a son of mine to the Prophet (ﷺ), and I had pressed on an area of his throat due to tonsillitis. He said: ‘Why do you poke your children with this pressing?’ You should use this aloeswood, for in it there are seven cures. It should be inhaled for pustules in the throat, and given in the side of the mouth for pleurisy.” (Another chain) from Umm Qais bint Mihsan, from the Prophet (ﷺ) with similar wording.",
+        "heading": "Chapter: Treating tonsillitis and the prohibition of using pressure",
+        "narrator": "It was narrated that Umm Qais bint Mihsan said:"
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الطب",
+        "english": "Chapters on Medicine"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3462",
+      "inBookRef": "Book 31, Hadith 27",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48794,
+      "hadithNumber": "3463",
+      "chapterId": "31",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، وَرَاشِدُ بْنُ سَعِيدٍ الرَّمْلِيُّ، قَالاَ حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ، حَدَّثَنَا هِشَامُ بْنُ حَسَّانَ، حَدَّثَنَا أَنَسُ بْنُ سِيرِينَ، أَنَّهُ سَمِعَ أَنَسَ بْنَ مَالِكٍ، يَقُولُ سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ شِفَاءُ عِرْقِ النَّسَا أَلْيَةُ شَاةٍ أَعْرَابِيَّةٍ تُذَابُ ثُمَّ تُجَزَّأُ ثَلاَثَةَ أَجْزَاءٍ ثُمَّ يُشْرَبُ عَلَى الرِّيقِ فِي كُلِّ يَوْمٍ جُزْءٌ ‏\"‏ ‏.‏",
+        "heading": "باب دَوَاءِ عِرْقِ النَّسَا"
+      },
+      "english": {
+        "hadith": "“I heard the Messenger of Allah (ﷺ) saying: ‘The cure for sciatica is the fat from the tail of a Bedouin sheep (or wild sheep), which should be melted and divided into three parts, one part to be taken each day on an empty stomach.’”",
+        "heading": "Chapter: Treatment for sciatica",
+        "narrator": "Anas bin Malik said:"
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الطب",
+        "english": "Chapters on Medicine"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3463",
+      "inBookRef": "Book 31, Hadith 28",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48795,
+      "hadithNumber": "3464",
+      "chapterId": "31",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، وَمُحَمَّدُ بْنُ الصَّبَّاحِ، قَالاَ حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ أَبِي حَازِمٍ، عَنْ أَبِيهِ، عَنْ سَهْلِ بْنِ سَعْدٍ السَّاعِدِيِّ، قَالَ جُرِحَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ يَوْمَ أُحُدٍ وَكُسِرَتْ رَبَاعِيَتُهُ وَهُشِمَتِ الْبَيْضَةُ عَلَى رَأْسِهِ فَكَانَتْ فَاطِمَةُ تَغْسِلُ الدَّمَ عَنْهُ وَعَلِيٌّ يَسْكُبُ عَلَيْهِ الْمَاءَ بِالْمِجَنِّ فَلَمَّا رَأَتْ فَاطِمَةُ أَنَّ الْمَاءَ لاَ يَزِيدُ الدَّمَ إِلاَّ كَثْرَةً أَخَذَتْ قِطْعَةَ حَصِيرٍ فَأَحْرَقَتْهَا حَتَّى إِذَا صَارَ رَمَادًا أَلْزَمَتْهُ الْجُرْحَ فَاسْتَمْسَكَ الدَّمُ ‏.‏",
+        "heading": "باب دَوَاءِ الْجِرَاحَةِ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) was wounded on the Day of Uhud. His molar was broken and his helmet was crushed on his head. Fatimah was washing the blood from him and ‘Ali was pouring water on him from a shield. When Fatimah realized that the water was only making the bleeding worse, she took a piece of a mat and burnt it, and when it had turned to ashes, she applied it to the wound to stop the bleeding.",
+        "heading": "Chapter: Treatment for wounds",
+        "narrator": "It was narrated that Sahl bin Sa’d As-Sa’idi said:"
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الطب",
+        "english": "Chapters on Medicine"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3464",
+      "inBookRef": "Book 31, Hadith 29",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48796,
+      "hadithNumber": "3465",
+      "chapterId": "31",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ إِبْرَاهِيمَ، حَدَّثَنَا ابْنُ أَبِي فُدَيْكٍ، عَنْ عَبْدِ الْمُهَيْمِنِ بْنِ عَبَّاسِ بْنِ سَهْلِ بْنِ سَعْدٍ السَّاعِدِيِّ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، قَالَ إِنِّي لأَعْرِفُ يَوْمَ أُحُدٍ مَنْ جَرَحَ وَجْهَ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ وَمَنْ كَانَ يُرْقِئُ الْكَلْمَ مِنْ وَجْهِ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ وَيُدَاوِيهِ وَمَنْ يَحْمِلُ الْمَاءَ فِي الْمِجَنِّ وَبِمَا دُووِيَ بِهِ الْكَلْمُ حَتَّى رَقَأَ ‏.‏ قَالَ أَمَّا مَنْ كَانَ يَحْمِلُ الْمَاءَ فِي الْمِجَنِّ فَعَلِيٌّ وَأَمَّا مَنْ كَانَ يُدَاوِي الْكَلْمَ فَفَاطِمَةُ أَحْرَقَتْ لَهُ حِينَ لَمْ يَرْقَأْ قِطْعَةَ حَصِيرٍ خَلَقٍ فَوَضَعَتْ رَمَادَهُ عَلَيْهِ فَرَقَأَ الْكَلْمُ ‏.‏",
+        "heading": "باب دَوَاءِ الْجِرَاحَةِ"
+      },
+      "english": {
+        "hadith": "“On the Day of Uhud, I recognized the one who wounded the face of the Messenger of Allah (ﷺ), the one who was washing the blood from the face of the Messenger of Allah (ﷺ) and treating him, and the one who was bringing the water in a shield, and with what the wound was treated until the bleeding stopped. The one who was carrying the water in the shield was ‘Ali. The one who was treating the wound was Fatimah. When the bleeding would not stop, she burned a piece of a worn out mat and applied the ashes to it (the wound), then the bleeding stopped.",
+        "heading": "Chapter: Treatment for wounds",
+        "narrator": "It was narrated from ‘Abdul-Muhaimin bin ‘Abbas bin Sahl bin Sa’d As- Sa’idi, from his father, that his grandfather said:"
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الطب",
+        "english": "Chapters on Medicine"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3465",
+      "inBookRef": "Book 31, Hadith 30",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48797,
+      "hadithNumber": "3466",
+      "chapterId": "31",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، وَرَاشِدُ بْنُ سَعِيدٍ الرَّمْلِيُّ، قَالاَ حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ، حَدَّثَنَا ابْنُ جُرَيْجٍ، عَنْ عَمْرِو بْنِ شُعَيْبٍ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ مَنْ تَطَبَّبَ وَلَمْ يُعْلَمْ مِنْهُ طِبٌّ قَبْلَ ذَلِكَ فَهُوَ ضَامِنٌ ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ تَطَبَّبَ وَلَمْ يُعْلَمْ مِنْهُ طِبٌّ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) said: ‘Whoever gives medical treatment, with no prior knowledge of medicine, is responsible (for any harm done).’”",
+        "heading": "Chapter: One who gives medical treatment but does not know medicine",
+        "narrator": "It was narrated from ‘Amr bin Shu’aib, from his father, that his grandfather said:"
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الطب",
+        "english": "Chapters on Medicine"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3466",
+      "inBookRef": "Book 31, Hadith 31",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48798,
+      "hadithNumber": "3467",
+      "chapterId": "31",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ عَبْدِ الْوَهَّابِ، حَدَّثَنَا يَعْقُوبُ بْنُ إِسْحَاقَ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ مَيْمُونٍ، حَدَّثَنِي أَبِي، عَنْ زَيْدِ بْنِ أَرْقَمَ، قَالَ نَعَتَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ مِنْ ذَاتِ الْجَنْبِ وَرْسًا وَقُسْطًا وَزَيْتًا يُلَدُّ بِهِ ‏.‏",
+        "heading": "باب دَوَاءِ ذَاتِ الْجَنْبِ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) prescribed Wars (memecyclon tinctorium), Indian aloeswood and olive oil for pleurisy, to be administered through the side of the mouth.”",
+        "heading": "Chapter: Remedy for pleurisy",
+        "narrator": "It was narrated that Zaid bin Arqam said:"
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الطب",
+        "english": "Chapters on Medicine"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3467",
+      "inBookRef": "Book 31, Hadith 32",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48799,
+      "hadithNumber": "3468",
+      "chapterId": "31",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو طَاهِرٍ، أَحْمَدُ بْنُ عَمْرِو بْنِ السَّرْحِ الْمِصْرِيُّ حَدَّثَنَا عَبْدُ اللَّهِ بْنُ وَهْبٍ، أَنْبَأَنَا يُونُسُ، وَابْنُ، سَمْعَانَ عَنِ ابْنِ شِهَابٍ، عَنْ عُبَيْدِ اللَّهِ بْنِ عَبْدِ اللَّهِ بْنِ عُتْبَةَ، عَنْ أُمِّ قَيْسٍ بِنْتِ مِحْصَنٍ، قَالَتْ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ عَلَيْكُمْ بِالْعُودِ الْهِنْدِيِّ - يَعْنِي بِهِ الْكُسْتَ - فَإِنَّ فِيهِ سَبْعَةَ أَشْفِيَةٍ مِنْهَا ذَاتُ الْجَنْبِ ‏\" ‏ ‏.‏ قَالَ ابْنُ سَمْعَانَ فِي الْحَدِيثِ ‏\"‏ فَإِنَّ فِيهِ شِفَاءً مِنْ سَبْعَةِ أَدْوَاءٍ مِنْهَا ذَاتُ الْجَنْبِ ‏\"‏ ‏.‏",
+        "heading": "باب دَوَاءِ ذَاتِ الْجَنْبِ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) said: ‘You should use Indian aloeswood for it contains seven cures, including (a cure for) pleurisy.’”",
+        "heading": "Chapter: Remedy for pleurisy",
+        "narrator": "Umm Qais bint Mihsan said:"
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الطب",
+        "english": "Chapters on Medicine"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3468",
+      "inBookRef": "Book 31, Hadith 33",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48800,
+      "hadithNumber": "3469",
+      "chapterId": "31",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا وَكِيعٌ، عَنْ مُوسَى بْنِ عُبَيْدَةَ، عَنْ عَلْقَمَةَ بْنِ مَرْثَدٍ، عَنْ حَفْصِ بْنِ عُبَيْدِ اللَّهِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ ذُكِرَتِ الْحُمَّى عِنْدَ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ فَسَبَّهَا رَجُلٌ فَقَالَ النَّبِيُّ ـ صلى الله عليه وسلم ـ ‏ \"‏ لاَ تَسُبَّهَا فَإِنَّهَا تَنْفِي الذُّنُوبَ كَمَا تَنْفِي النَّارُ خَبَثَ الْحَدِيدِ ‏\"‏ ‏.‏",
+        "heading": "باب الْحُمَّى"
+      },
+      "english": {
+        "hadith": "“Mention of fever was made in the presence of the Messenger of Allah (ﷺ), and a man cursed it. The Prophet (ﷺ) said: ‘Do not curse it, for it erases sin as fire removes filth from iron.’”",
+        "heading": "Chapter: Fever",
+        "narrator": "It was narrated that Abu Hurairah said:"
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الطب",
+        "english": "Chapters on Medicine"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3469",
+      "inBookRef": "Book 31, Hadith 34",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48801,
+      "hadithNumber": "3470",
+      "chapterId": "31",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَبُو أُسَامَةَ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ يَزِيدَ، عَنْ إِسْمَاعِيلَ بْنِ عُبَيْدِ اللَّهِ، عَنْ أَبِي صَالِحٍ الأَشْعَرِيِّ، عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ أَنَّهُ عَادَ مَرِيضًا وَمَعَهُ أَبُو هُرَيْرَةَ مِنْ وَعْكٍ كَانَ بِهِ فَقَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ أَبْشِرْ فَإِنَّ اللَّهَ يَقُولُ هِيَ نَارِي أُسَلِّطُهَا عَلَى عَبْدِيَ الْمُؤْمِنِ فِي الدُّنْيَا لِتَكُونَ حَظَّهُ مِنَ النَّارِ فِي الآخِرَةِ ‏\"‏ ‏.‏",
+        "heading": "باب الْحُمَّى"
+      },
+      "english": {
+        "hadith": "“Be of good cheer, for Allah says: ‘It is My fire which I have causes to overwhelm My believing slave in this world, to be his share of the Fire in the Hereafter.”",
+        "heading": "Chapter: Fever",
+        "narrator": "It was narrated from Abu Hurairah that the Prophet (ﷺ) visited a sick person, due to an illness that he was suffering from and Abu Hurairah was with him. The Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الطب",
+        "english": "Chapters on Medicine"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3470",
+      "inBookRef": "Book 31, Hadith 35",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48802,
+      "hadithNumber": "3471",
+      "chapterId": "31",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ نُمَيْرٍ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ إِنَّ الْحُمَّى مِنْ فَيْحِ جَهَنَّمَ فَابْرُدُوهَا بِالْمَاءِ ‏\"‏ ‏.‏",
+        "heading": "باب الْحُمَّى مِنْ فَيْحِ جَهَنَّمَ فَابْرُدُوهَا بِالْمَاءِ"
+      },
+      "english": {
+        "hadith": "“Fever is from the heat of the Hell-fire, so cool it down with water.”",
+        "heading": "Chapter: Fever is from the heat of the Hell-Fire so cool it down with water",
+        "narrator": "It was narrated from ‘Aishah that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الطب",
+        "english": "Chapters on Medicine"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3471",
+      "inBookRef": "Book 31, Hadith 36",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48803,
+      "hadithNumber": "3472",
+      "chapterId": "31",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ نُمَيْرٍ، عَنْ عُبَيْدِ اللَّهِ بْنِ عُمَرَ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ أَنَّهُ قَالَ ‏ \"‏ إِنَّ شِدَّةَ الْحُمَّى مِنْ فَيْحِ جَهَنَّمَ فَابْرُدُوهَا بِالْمَاءِ ‏\"‏ ‏.‏",
+        "heading": "باب الْحُمَّى مِنْ فَيْحِ جَهَنَّمَ فَابْرُدُوهَا بِالْمَاءِ"
+      },
+      "english": {
+        "hadith": "“Intense fever is from the heat of Hell-fire, so cool it down with water.”",
+        "heading": "Chapter: Fever is from the heat of the Hell-Fire so cool it down with water",
+        "narrator": "It was narrated from Ibn ‘Umar that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الطب",
+        "english": "Chapters on Medicine"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3472",
+      "inBookRef": "Book 31, Hadith 37",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48804,
+      "hadithNumber": "3473",
+      "chapterId": "31",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ نُمَيْرٍ، حَدَّثَنَا مُصْعَبُ بْنُ الْمِقْدَامِ، حَدَّثَنَا إِسْرَائِيلُ، عَنْ سَعِيدِ بْنِ مَسْرُوقٍ، عَنْ عَبَايَةَ بْنِ رِفَاعَةَ، عَنْ رَافِعِ بْنِ خَدِيجٍ، قَالَ سَمِعْتُ النَّبِيَّ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ الْحُمَّى مِنْ فَيْحِ جَهَنَّمَ فَابْرُدُوهَا بِالْمَاءِ ‏\"‏ ‏.‏ فَدَخَلَ عَلَى ابْنٍ لِعَمَّارٍ فَقَالَ ‏\"‏ اكْشِفِ الْبَاسْ رَبَّ النَّاسْ إِلَهَ النَّاسْ ‏\"‏ ‏.‏",
+        "heading": "باب الْحُمَّى مِنْ فَيْحِ جَهَنَّمَ فَابْرُدُوهَا بِالْمَاءِ"
+      },
+      "english": {
+        "hadith": "“I heard the Prophet (ﷺ) say: ‘Fever is from the heat of the Hell-fire, so cool it down with water.’ He entered upon a son of ‘Ammar and said: ‘Take away the harm, O Lord of mankind, O God of mankind.’”",
+        "heading": "Chapter: Fever is from the heat of the Hell-Fire so cool it down with water",
+        "narrator": "It was narrated that Rafi’ bin Khadij said:"
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الطب",
+        "english": "Chapters on Medicine"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3473",
+      "inBookRef": "Book 31, Hadith 38",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48805,
+      "hadithNumber": "3474",
+      "chapterId": "31",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَبْدَةُ بْنُ سُلَيْمَانَ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ فَاطِمَةَ بِنْتِ الْمُنْذِرِ، عَنْ أَسْمَاءَ بِنْتِ أَبِي بَكْرٍ، أَنَّهَا كَانَتْ تُؤْتَى بِالْمَرْأَةِ الْمَوْعُوكَةِ فَتَدْعُو بِالْمَاءِ فَتَصُبُّهُ فِي جَيْبِهَا وَتَقُولُ إِنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ ابْرُدُوهَا بِالْمَاءِ ‏\"‏ ‏.‏ وَقَالَ ‏\"‏ إِنَّهَا مِنْ فَيْحِ جَهَنَّمَ ‏\"‏ ‏.‏",
+        "heading": "باب الْحُمَّى مِنْ فَيْحِ جَهَنَّمَ فَابْرُدُوهَا بِالْمَاءِ"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said: “Cool it down with water,” and he said: “It is from the heat of Hell-fire.”",
+        "heading": "Chapter: Fever is from the heat of the Hell-Fire so cool it down with water",
+        "narrator": "It was narrated from Asma’ bint Abu Bakr that a woman suffering from fever would be brought to her, and she would call for water and pour it onto the neck of her garment. She said:"
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الطب",
+        "english": "Chapters on Medicine"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3474",
+      "inBookRef": "Book 31, Hadith 39",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48806,
+      "hadithNumber": "3475",
+      "chapterId": "31",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو سَلَمَةَ، يَحْيَى بْنُ خَلَفٍ حَدَّثَنَا عَبْدُ الأَعْلَى، عَنْ سَعِيدٍ، عَنْ قَتَادَةَ، عَنِ الْحَسَنِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ الْحُمَّى كِيرٌ مِنْ كِيرِ جَهَنَّمَ فَنَحُّوهَا عَنْكُمْ بِالْمَاءِ الْبَارِدِ ‏\"‏ ‏.‏",
+        "heading": "باب الْحُمَّى مِنْ فَيْحِ جَهَنَّمَ فَابْرُدُوهَا بِالْمَاءِ"
+      },
+      "english": {
+        "hadith": "“Fever is one of the bellows of Hell, so avert it from yourselves with cold water.”",
+        "heading": "Chapter: Fever is from the heat of the Hell-Fire so cool it down with water",
+        "narrator": "It was narrated from Abu Hurairah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الطب",
+        "english": "Chapters on Medicine"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3475",
+      "inBookRef": "Book 31, Hadith 40",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48807,
+      "hadithNumber": "3476",
+      "chapterId": "31",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَسْوَدُ بْنُ عَامِرٍ، حَدَّثَنَا حَمَّادُ بْنُ سَلَمَةَ، عَنْ مُحَمَّدِ بْنِ عَمْرٍو، عَنْ أَبِي سَلَمَةَ، عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ إِنْ كَانَ فِي شَىْءٍ مِمَّا تَدَاوَوْنَ بِهِ خَيْرٌ فَالْحِجَامَةُ ‏\"‏ ‏.‏",
+        "heading": "باب الْحِجَامَةِ"
+      },
+      "english": {
+        "hadith": "“If there is any good in any of the remedies you use, it is in cupping.”",
+        "heading": "Chapter: Cupping",
+        "narrator": "It was narrated from Abu Hurairah that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الطب",
+        "english": "Chapters on Medicine"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3476",
+      "inBookRef": "Book 31, Hadith 41",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48808,
+      "hadithNumber": "3477",
+      "chapterId": "31",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا نَصْرُ بْنُ عَلِيٍّ الْجَهْضَمِيُّ، حَدَّثَنَا زِيَادُ بْنُ الرَّبِيعِ، حَدَّثَنَا عَبَّادُ بْنُ مَنْصُورٍ، عَنْ عِكْرِمَةَ، عَنِ ابْنِ عَبَّاسٍ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ مَا مَرَرْتُ لَيْلَةَ أُسْرِيَ بِي بِمَلإٍ مِنَ الْمَلاَئِكَةِ إِلاَّ كُلُّهُمْ يَقُولُ لِي عَلَيْكَ يَا مُحَمَّدُ بِالْحِجَامَةِ ‏\"‏ ‏.‏",
+        "heading": "باب الْحِجَامَةِ"
+      },
+      "english": {
+        "hadith": "“On the night on which I was taken on the Night Journey (Isra’), I did not pass by any group of angels but all of them said to me: ‘O Muhammad, you should use cupping.’”",
+        "heading": "Chapter: Cupping",
+        "narrator": "It was narrated from Ibn ‘Abbas that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الطب",
+        "english": "Chapters on Medicine"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3477",
+      "inBookRef": "Book 31, Hadith 42",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48809,
+      "hadithNumber": "3478",
+      "chapterId": "31",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بِشْرٍ، بَكْرُ بْنُ خَلَفٍ حَدَّثَنَا عَبْدُ الأَعْلَى، حَدَّثَنَا عَبَّادُ بْنُ مَنْصُورٍ، عَنْ عِكْرِمَةَ، عَنِ ابْنِ عَبَّاسٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ نِعْمَ الْعَبْدُ الْحَجَّامُ يَذْهَبُ بِالدَّمِ وَيُخِفُّ الصُّلْبَ وَيَجْلُو الْبَصَرَ ‏\"‏ ‏.‏",
+        "heading": "باب الْحِجَامَةِ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) said: ‘What a good slave is the cupper. He takes away the blood, reduces pressure on the spine, and improves the eyesight.’”",
+        "heading": "Chapter: Cupping",
+        "narrator": "It was narrated that Ibn ‘Abbas said:"
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الطب",
+        "english": "Chapters on Medicine"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3478",
+      "inBookRef": "Book 31, Hadith 43",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48810,
+      "hadithNumber": "3479",
+      "chapterId": "31",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا جُبَارَةُ بْنُ الْمُغَلِّسِ، حَدَّثَنَا كَثِيرُ بْنُ سُلَيْمٍ، سَمِعْتُ أَنَسَ بْنَ مَالِكٍ، يَقُولُ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ مَا مَرَرْتُ لَيْلَةَ أُسْرِيَ بِي بِمَلإٍ إِلاَّ قَالُوا يَا مُحَمَّدُ مُرْ أُمَّتَكَ بِالْحِجَامَةِ ‏\"‏ ‏.‏",
+        "heading": "باب الْحِجَامَةِ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) said: ‘On the night on which I was taken on the Night Journey (Isra’), I did not pass by any group (of angels) but they said to me: “O Muhammad, tell your nation to use cupping.”",
+        "heading": "Chapter: Cupping",
+        "narrator": "Anas bin Malik said:"
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الطب",
+        "english": "Chapters on Medicine"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3479",
+      "inBookRef": "Book 31, Hadith 44",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27834,
+      "hadithNumber": "3480",
+      "chapterId": "31",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ رُمْحٍ الْمِصْرِيُّ، أَنْبَأَنَا اللَّيْثُ بْنُ سَعْدٍ، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرٍ، أَنَّ أُمَّ سَلَمَةَ، زَوْجَ النَّبِيِّ ـ صلى الله عليه وسلم ـ اسْتَأْذَنَتْ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ فِي الْحِجَامَةِ فَأَمَرَ النَّبِيُّ ـ صلى الله عليه وسلم ـ أَبَا طَيْبَةَ أَنْ يَحْجُمَهَا ‏.‏ وَقَالَ حَسِبْتُ أَنَّهُ كَانَ أَخَاهَا مِنَ الرَّضَاعَةِ أَوْ غُلاَمًا لَمْ يَحْتَلِمْ ‏.‏",
+        "heading": "باب الْحِجَامَةِ"
+      },
+      "english": {
+        "hadith": "It was narrated from Jabir that Umm Salamah, the wife of the Prophet (ﷺ), asked the Messenger of Allah (ﷺ) for permission to be cupped, and the Prophet (ﷺ) told Abu Taibah to cup her.",
+        "heading": "Chapter: Cupping",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الطب",
+        "english": "Chapters on Medicine"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3480",
+      "inBookRef": "Book 31, Hadith 45",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48811,
+      "hadithNumber": "3481",
+      "chapterId": "31",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا خَالِدُ بْنُ مَخْلَدٍ، حَدَّثَنَا سُلَيْمَانُ بْنُ بِلاَلٍ، حَدَّثَنِي عَلْقَمَةُ بْنُ أَبِي عَلْقَمَةَ، قَالَ سَمِعْتُ عَبْدَ الرَّحْمَنِ الأَعْرَجَ، قَالَ سَمِعْتُ عَبْدَ اللَّهِ ابْنَ بُحَيْنَةَ، يَقُولُ احْتَجَمَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ بِلَحْىِ جَمَلٍ وَهُوَ مُحْرِمٌ وَسْطَ رَأْسِهِ ‏.‏",
+        "heading": "باب مَوْضِعِ الْحِجَامَةِ"
+      },
+      "english": {
+        "hadith": "“I heard ‘Abdullah bin Buhainah say: ‘The Messenger of Allah (ﷺ) was cupped in Lahyi Jamal,* in the middle of his head, while he was a Muhrim.”",
+        "heading": "Chapter: The site of cupping",
+        "narrator": "‘Abdur-Rahman Al-A’raj said:"
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الطب",
+        "english": "Chapters on Medicine"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3481",
+      "inBookRef": "Book 31, Hadith 46",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48812,
+      "hadithNumber": "3482",
+      "chapterId": "31",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا سُوَيْدُ بْنُ سَعِيدٍ، حَدَّثَنَا عَلِيُّ بْنُ مُسْهِرٍ، عَنْ سَعْدٍ الإِسْكَافِ، عَنِ الأَصْبَغِ بْنِ نُبَاتَةَ، عَنْ عَلِيٍّ، قَالَ نَزَلَ جِبْرِيلُ عَلَى النَّبِيِّ ـ صلى الله عليه وسلم ـ بِحِجَامَةِ الأَخْدَعَيْنِ وَالْكَاهِلِ ‏.‏",
+        "heading": "باب مَوْضِعِ الْحِجَامَةِ"
+      },
+      "english": {
+        "hadith": "“Jibra’il came down to the Prophet (ﷺ) with (the recommendation of) cupping in the two veins at the side of the neck and the base of the neck.”",
+        "heading": "Chapter: The site of cupping",
+        "narrator": "It was narrated that ‘Ali said:"
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الطب",
+        "english": "Chapters on Medicine"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3482",
+      "inBookRef": "Book 31, Hadith 47",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27837,
+      "hadithNumber": "3483",
+      "chapterId": "31",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ أَبِي الْخَصِيبِ، حَدَّثَنَا وَكِيعٌ، عَنْ جَرِيرِ بْنِ حَازِمٍ، عَنْ قَتَادَةَ، عَنْ أَنَسٍ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ احْتَجَمَ فِي الأَخْدَعَيْنِ وَعَلَى الْكَاهِلِ ‏.‏",
+        "heading": "باب مَوْضِعِ الْحِجَامَةِ"
+      },
+      "english": {
+        "hadith": "It was narrated from Anas that the Prophet (ﷺ) was cupped in the two veins at theside of the neck and the base of the neck.",
+        "heading": "Chapter: The site of cupping",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الطب",
+        "english": "Chapters on Medicine"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3483",
+      "inBookRef": "Book 31, Hadith 48",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48813,
+      "hadithNumber": "3484",
+      "chapterId": "31",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الْمُصَفَّى الْحِمْصِيُّ، حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ، حَدَّثَنَا ابْنُ ثَوْبَانَ، عَنْ أَبِيهِ، عَنْ أَبِي كَبْشَةَ الأَنْمَارِيِّ، أَنَّهُ حَدَّثَهُ أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ كَانَ يَحْتَجِمُ عَلَى هَامَتِهِ وَبَيْنَ كَتِفَيْهِ وَيَقُولُ ‏ \"‏ مَنْ أَهْرَاقَ مِنْهُ هَذِهِ الدِّمَاءَ فَلاَ يَضُرُّهُ أَنْ لاَ يَتَدَاوَى بِشَىْءٍ لِشَىْءٍ ‏\"‏ ‏.‏",
+        "heading": "باب مَوْضِعِ الْحِجَامَةِ"
+      },
+      "english": {
+        "hadith": "“Whoever lets blood from these places, it does not matter if he does not seek treatment for anything else.”",
+        "heading": "Chapter: The site of cupping",
+        "narrator": "It was narrated from Abu Kabshah Al-Anmari that the Prophet (ﷺ) used to be cupped on his head and between his shoulders, and he said:"
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الطب",
+        "english": "Chapters on Medicine"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3484",
+      "inBookRef": "Book 31, Hadith 49",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48814,
+      "hadithNumber": "3485",
+      "chapterId": "31",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ طَرِيفٍ، حَدَّثَنَا وَكِيعٌ، عَنِ الأَعْمَشِ، عَنْ أَبِي سُفْيَانَ، عَنْ جَابِرٍ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ سَقَطَ مِنْ فَرَسِهِ عَلَى جِذْعٍ فَانْفَكَّتْ قَدَمُهُ ‏.‏ قَالَ وَكِيعٌ يَعْنِي أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ احْتَجَمَ عَلَيْهَا مِنْ وَثْءٍ ‏.‏",
+        "heading": "باب مَوْضِعِ الْحِجَامَةِ"
+      },
+      "english": {
+        "hadith": "“Meaning that the Prophet (ﷺ) was cupped because of that for bruising.”",
+        "heading": "Chapter: The site of cupping",
+        "narrator": "It was narrated from Jabir that the Prophet (ﷺ) fell from his horse onto the truck of a palm tree and dislocated his foot. (One of the narrators) Waki’ said:"
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الطب",
+        "english": "Chapters on Medicine"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3485",
+      "inBookRef": "Book 31, Hadith 50",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48815,
+      "hadithNumber": "3486",
+      "chapterId": "31",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا سُوَيْدُ بْنُ سَعِيدٍ، حَدَّثَنَا عُثْمَانُ بْنُ مَطَرٍ، عَنْ زَكَرِيَّا بْنِ مَيْسَرَةَ، عَنِ النَّهَّاسِ بْنِ قَهْمٍ، عَنْ أَنَسِ بْنِ مَالِكٍ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ مَنْ أَرَادَ الْحِجَامَةَ فَلْيَتَحَرَّ سَبْعَةَ عَشَرَ أَوْ تِسْعَةَ عَشَرَ أَوْ إِحْدَى وَعِشْرِينَ وَلاَ يَتَبَيَّغْ بِأَحَدِكُمُ الدَّمُ فَيَقْتُلَهُ ‏\"‏ ‏.‏",
+        "heading": "باب فِي أَىِّ الأَيَّامِ يَحْتَجِمُ"
+      },
+      "english": {
+        "hadith": "“Whoever wants to be cupped, let him seek out the seventeenth, nineteenth or twenty-first (of the month); and let none of you allow his blood to rage so that it kills him.”",
+        "heading": "Chapter: On which days should cupping be done",
+        "narrator": "It was narrated from Anas bin Malik that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الطب",
+        "english": "Chapters on Medicine"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3486",
+      "inBookRef": "Book 31, Hadith 51",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27841,
+      "hadithNumber": "3487",
+      "chapterId": "31",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا سُوَيْدُ بْنُ سَعِيدٍ، حَدَّثَنَا عُثْمَانُ بْنُ مَطَرٍ، عَنِ الْحَسَنِ بْنِ أَبِي جَعْفَرٍ، عَنْ مُحَمَّدِ بْنِ جُحَادَةَ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، قَالَ يَا نَافِعُ قَدْ تَبَيَّغَ بِيَ الدَّمُ فَالْتَمِسْ لِي حَجَّامًا وَاجْعَلْهُ رَفِيقًا إِنِ اسْتَطَعْتَ وَلاَ تَجْعَلْهُ شَيْخًا كَبِيرًا وَلاَ صَبِيًّا صَغِيرًا فَإِنِّي سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ الْحِجَامَةُ عَلَى الرِّيقِ أَمْثَلُ وَفِيهِ شِفَاءٌ وَبَرَكَةٌ وَتَزِيدُ فِي الْعَقْلِ وَفِي الْحِفْظِ فَاحْتَجِمُوا عَلَى بَرَكَةِ اللَّهِ يَوْمَ الْخَمِيسِ وَاجْتَنِبُوا الْحِجَامَةَ يَوْمَ الأَرْبِعَاءِ وَالْجُمُعَةِ وَالسَّبْتِ وَيَوْمَ الأَحَدِ تَحَرِّيًا وَاحْتَجِمُوا يَوْمَ الاِثْنَيْنِ وَالثُّلاَثَاءِ فَإِنَّهُ الْيَوْمُ الَّذِي عَافَى اللَّهُ فِيهِ أَيُّوبَ مِنَ الْبَلاَءِ وَضَرَبَهُ بِالْبَلاَءِ يَوْمَ الأَرْبِعَاءِ فَإِنَّهُ لاَ يَبْدُو جُذَامٌ وَلاَ بَرَصٌ إِلاَّ يَوْمَ الأَرْبِعَاءِ أَوْ لَيْلَةَ الأَرْبِعَاءِ ‏\"‏ ‏.‏",
+        "heading": "باب فِي أَىِّ الأَيَّامِ يَحْتَجِمُ"
+      },
+      "english": {
+        "hadith": "“O Nafi’! The blood is boiling in me, find me a cupper, but let it be someone gentle if you can, not an old man or a young boy. For I heard the Messenger of Allah (ﷺ) say: ‘Cupping on an empty stomach is better, and in it there is healing and blessing, and it increases one’s intellect and memory. So have yourselves cupped for the blessing of Allah on Thursdays, and avoid cupping on Wednesdays, Fridays, Saturdays and Sundays. Have yourselves cupped on Mondays and Tuesdays, for that is the day on which Allah relieved Ayyub of Calamity, and He inflicted calamity upon him on a Wednesday, and leprosy and leucoderma only appear on Wednesdays, or on the night of Wednesday.”",
+        "heading": "Chapter: On which days should cupping be done",
+        "narrator": "It was narrated that Ibn ‘Umar said:"
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الطب",
+        "english": "Chapters on Medicine"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3487",
+      "inBookRef": "Book 31, Hadith 52",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48816,
+      "hadithNumber": "3488",
+      "chapterId": "31",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الْمُصَفَّى الْحِمْصِيُّ، حَدَّثَنَا عُثْمَانُ بْنُ عَبْدِ الرَّحْمَنِ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ عِصْمَةَ، عَنْ سَعِيدِ بْنِ مَيْمُونٍ، عَنْ نَافِعٍ، قَالَ قَالَ ابْنُ عُمَرَ يَا نَافِعُ تَبَيَّغَ بِيَ الدَّمُ فَأْتِنِي بِحَجَّامٍ وَاجْعَلْهُ شَابًّا وَلاَ تَجْعَلْهُ شَيْخًا وَلاَ صَبِيًّا ‏.‏ قَالَ وَقَالَ ابْنُ عُمَرَ سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ الْحِجَامَةُ عَلَى الرِّيقِ أَمْثَلُ وَهِيَ تَزِيدُ فِي الْعَقْلِ وَتَزِيدُ فِي الْحِفْظِ وَتَزِيدُ الْحَافِظَ حِفْظًا فَمَنْ كَانَ مُحْتَجِمًا فَيَوْمَ الْخَمِيسِ عَلَى اسْمِ اللَّهِ وَاجْتَنِبُوا الْحِجَامَةَ يَوْمَ الْجُمُعَةِ وَيَوْمَ السَّبْتِ وَيَوْمَ الأَحَدِ وَاحْتَجِمُوا يَوْمَ الاِثْنَيْنِ وَالثُّلاَثَاءِ وَاجْتَنِبُوا الْحِجَامَةَ يَوْمَ الأَرْبِعَاءِ فَإِنَّهُ الْيَوْمُ الَّذِي أُصِيبَ فِيهِ أَيُّوبُ بِالْبَلاَءِ وَمَا يَبْدُو جُذَامٌ وَلاَ بَرَصٌ إِلاَّ فِي يَوْمِ الأَرْبِعَاءِ أَوْ لَيْلَةِ الأَرْبِعَاءِ ‏\"‏ ‏.‏",
+        "heading": "باب فِي أَىِّ الأَيَّامِ يَحْتَجِمُ"
+      },
+      "english": {
+        "hadith": "“Ibn ‘Umar said: ‘O Nafi’! The blood is boiling in me. Bring me a cupper and let him be a young man, not an old man or a boy.’ Ibn ‘Umar said: ‘I heard the Messenger of Allah (ﷺ) say: “Cupping on an empty stomach is better, and it increases one’s intellect and memory. And it increases the memory of one who has a good memory so whoever wants to be cupped, (let him do it) on a Thursday, in the Name of Allah. Avoid cupping on Fridays, Saturdays and Sundays. Have yourselves cupped on Mondays and Tuesdays, and avoid cupping on Wednesdays, for that is the day on which the calamity befell Ayyub, and leprosy and leucoderma only appear on Wednesday or the night of Wednesday.”",
+        "heading": "Chapter: On which days should cupping be done",
+        "narrator": "It was narrated that Nafi’ said:"
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الطب",
+        "english": "Chapters on Medicine"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3488",
+      "inBookRef": "Book 31, Hadith 53",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48817,
+      "hadithNumber": "3489",
+      "chapterId": "31",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا إِسْمَاعِيلُ ابْنُ عُلَيَّةَ، عَنْ لَيْثٍ، عَنْ مُجَاهِدٍ، عَنْ عَقَّارِ بْنِ الْمُغِيرَةِ، عَنْ أَبِيهِ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ مَنِ اكْتَوَى أَوِ اسْتَرْقَى فَقَدْ بَرِئَ مِنَ التَّوَكُّلِ ‏\"‏ ‏.‏",
+        "heading": "باب الْكَىِّ"
+      },
+      "english": {
+        "hadith": "“Whoever seeks treatment by cauterization, or with Ruqyah, then he had absolved himself of reliance upon Allah.”",
+        "heading": "Chapter: Cauterization",
+        "narrator": "It was narrated from ‘Aqqar bin Al-Mughirah from his father that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الطب",
+        "english": "Chapters on Medicine"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3489",
+      "inBookRef": "Book 31, Hadith 54",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48818,
+      "hadithNumber": "3490",
+      "chapterId": "31",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَمْرُو بْنُ رَافِعٍ، حَدَّثَنَا هُشَيْمٌ، عَنْ مَنْصُورٍ، وَيُونُسَ، عَنِ الْحَسَنِ، عَنْ عِمْرَانَ بْنِ الْحُصَيْنِ، قَالَ نَهَى رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ عَنِ الْكَىِّ فَاكْتَوَيْتُ فَمَا أَفْلَحْتُ وَلاَ أَنْجَحْتُ ‏.‏",
+        "heading": "باب الْكَىِّ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) forbade cauterization. I had myself cauterized and I have not prospered or succeeded.”",
+        "heading": "Chapter: Cauterization",
+        "narrator": "It was narrated that ‘Imran bin Husain said:"
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الطب",
+        "english": "Chapters on Medicine"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3490",
+      "inBookRef": "Book 31, Hadith 55",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48819,
+      "hadithNumber": "3491",
+      "chapterId": "31",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَحْمَدُ بْنُ مَنِيعٍ، حَدَّثَنَا مَرْوَانُ بْنُ شُجَاعٍ، حَدَّثَنَا سَالِمٌ الأَفْطَسُ، عَنْ سَعِيدِ بْنِ جُبَيْرٍ، عَنِ ابْنِ عَبَّاسٍ، قَالَ ‏ \"‏ الشِّفَاءُ فِي ثَلاَثٍ شَرْبَةِ عَسَلٍ وَشَرْطَةِ مِحْجَمٍ وَكَيَّةٍ بِنَارٍ وَأَنْهَى أُمَّتِي عَنِ الْكَىِّ ‏\"‏ ‏.‏ رَفَعَهُ ‏.‏",
+        "heading": "باب الْكَىِّ"
+      },
+      "english": {
+        "hadith": "“Healing is in three things: A drink of honey, the glass of the cupper, and cauterizing with fire, but I forbid my nation to use cauterization.” And he attributed it to the Prophet (ﷺ).",
+        "heading": "Chapter: Cauterization",
+        "narrator": "It was narrated that Ibn ‘Abbas said:"
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الطب",
+        "english": "Chapters on Medicine"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3491",
+      "inBookRef": "Book 31, Hadith 56",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27846,
+      "hadithNumber": "3492",
+      "chapterId": "31",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَمُحَمَّدُ بْنُ بَشَّارٍ، قَالاَ حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، غُنْدَرٌ حَدَّثَنَا شُعْبَةُ، ح وَحَدَّثَنَا أَحْمَدُ بْنُ سَعِيدٍ الدَّارِمِيُّ، حَدَّثَنَا النَّضْرُ بْنُ شُمَيْلٍ، حَدَّثَنَا شُعْبَةُ، حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ الرَّحْمَنِ بْنِ سَعْدِ بْنِ زُرَارَةَ الأَنْصَارِيُّ، قَالَ سَمِعْتُ عَمِّي، يَحْيَى - وَمَا أَدْرَكْتُ رَجُلاً مِنَّا بِهِ شَبِيهًا يُحَدِّثُ النَّاسَ أَنَّ سَعْدَ بْنَ زُرَارَةَ - وَهُوَ جَدُّ مُحَمَّدٍ مِنْ قِبَلِ أُمِّهِ أَنَّهُ أَخَذَهُ وَجَعٌ فِي حَلْقِهِ يُقَالُ لَهُ الذُّبْحَةُ فَقَالَ النَّبِيُّ ـ صلى الله عليه وسلم ـ ‏ \"‏ لأُبْلِغَنَّ أَوْ لأُبْلِيَنَّ فِي أَبِي أُمَامَةَ عُذْرًا ‏\"‏ ‏.‏ فَكَوَاهُ بِيَدِهِ فَمَاتَ فَقَالَ النَّبِيُّ ـ صلى الله عليه وسلم ـ ‏\"‏ مِيتَةَ سُوءٍ لِلْيَهُودِ يَقُولُونَ أَفَلاَ دَفَعَ عَنْ صَاحِبِهِ ‏.‏ وَمَا أَمْلِكُ لَهُ وَلاَ لِنَفْسِي شَيْئًا ‏\"‏ ‏.‏",
+        "heading": "باب مَنِ اكْتَوَى"
+      },
+      "english": {
+        "hadith": "“I heard my paternal uncle Yahya – and I have not seen a man among us like him – tell the people that Sa'd bin Zurarah, who was the grandfather of Muhammad through his mother, was suffering from pain in his throat, known as croup. The Prophet (ﷺ) said: ‘I shall do my best for Abu Umamah.’ Such that I will be excused (i.e., free of blame if he is not healed). And he cauterized him with his own hand, but he died. The Prophet (ﷺ) said: ‘May the Jews be doomed! They will say: “Why could he not avert death from his Companions?” But I have no power to do anything for him or for my own self.’”",
+        "heading": "Chapter: One who is cauterized",
+        "narrator": "Muhammad bin ‘Abdur-Rahman bin Sa’d bin Zurarah Al-Ansari said:"
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الطب",
+        "english": "Chapters on Medicine"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3492",
+      "inBookRef": "Book 31, Hadith 57",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48820,
+      "hadithNumber": "3493",
+      "chapterId": "31",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَمْرُو بْنُ رَافِعٍ، حَدَّثَنَا مُحَمَّدُ بْنُ عُبَيْدٍ الطَّنَافِسِيُّ، عَنِ الأَعْمَشِ، عَنْ أَبِي سُفْيَانَ، عَنْ جَابِرٍ، قَالَ مَرِضَ أُبَىُّ بْنُ كَعْبٍ مَرَضًا فَأَرْسَلَ إِلَيْهِ النَّبِيُّ طَبِيبًا فَكَوَاهُ عَلَى أَكْحَلِهِ ‏.‏",
+        "heading": "باب مَنِ اكْتَوَى"
+      },
+      "english": {
+        "hadith": "“Ubayy bin Ka’b fell sick, and the Prophet (ﷺ) sent a doctor to him who cauterized him on his medical arm vein.”",
+        "heading": "Chapter: One who is cauterized",
+        "narrator": "It was narrated that Jabir said:"
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الطب",
+        "english": "Chapters on Medicine"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3493",
+      "inBookRef": "Book 31, Hadith 58",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27848,
+      "hadithNumber": "3494",
+      "chapterId": "31",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ أَبِي الْخَصِيبِ، حَدَّثَنَا وَكِيعٌ، عَنْ سُفْيَانَ، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ كَوَى سَعْدَ بْنَ مُعَاذٍ فِي أَكْحَلِهِ مَرَّتَيْنِ ‏.‏",
+        "heading": "باب مَنِ اكْتَوَى"
+      },
+      "english": {
+        "hadith": "It was narrated from Jabir bin ‘Abdullah that the Messenger of Allah (ﷺ) cauterized Sa’d bin Mu’adh on his medial arm vein, twice.",
+        "heading": "Chapter: One who is cauterized",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الطب",
+        "english": "Chapters on Medicine"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3494",
+      "inBookRef": "Book 31, Hadith 59",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48821,
+      "hadithNumber": "3495",
+      "chapterId": "31",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو سَلَمَةَ، يَحْيَى بْنُ خَلَفٍ حَدَّثَنَا أَبُو عَاصِمٍ، حَدَّثَنِي عُثْمَانُ بْنُ عَبْدِ الْمَلِكِ، قَالَ سَمِعْتُ سَالِمَ بْنَ عَبْدِ اللَّهِ، يُحَدِّثُ عَنْ أَبِيهِ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ عَلَيْكُمْ بِالإِثْمِدِ فَإِنَّهُ يَجْلُو الْبَصَرَ وَيُنْبِتُ الشَّعَرَ ‏\"‏ ‏.‏",
+        "heading": "باب الْكُحْلِ بِالإِثْمِدِ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) said: ‘You should use antimony, for it improves the eyesight and makes the hair (eyelashes) grow.’”",
+        "heading": "Chapter: Kohl with antimony",
+        "narrator": "Salim bin ‘Abdullah narrated that his father said:"
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الطب",
+        "english": "Chapters on Medicine"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3495",
+      "inBookRef": "Book 31, Hadith 60",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48822,
+      "hadithNumber": "3496",
+      "chapterId": "31",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَبْدُ الرَّحِيمِ بْنُ سُلَيْمَانَ، عَنْ إِسْمَاعِيلَ بْنِ مُسْلِمٍ، عَنْ مُحَمَّدِ بْنِ الْمُنْكَدِرِ، عَنْ جَابِرٍ، قَالَ سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ عَلَيْكُمْ بِالإِثْمِدِ عِنْدَ النَّوْمِ فَإِنَّهُ يَجْلُو الْبَصَرَ وَيُنْبِتُ الشَّعَرَ ‏\"‏ ‏.‏",
+        "heading": "باب الْكُحْلِ بِالإِثْمِدِ"
+      },
+      "english": {
+        "hadith": "“I heard the Messenger of Allah (ﷺ) say: ‘You should use antimony when you go to sleep, for it improves the eyesight and makes the hair (eyelashes) grow.’”",
+        "heading": "Chapter: Kohl with antimony",
+        "narrator": "It was narrated that Jabir said:"
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الطب",
+        "english": "Chapters on Medicine"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3496",
+      "inBookRef": "Book 31, Hadith 61",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48823,
+      "hadithNumber": "3497",
+      "chapterId": "31",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا يَحْيَى بْنُ آدَمَ، عَنْ سُفْيَانَ، عَنِ ابْنِ خُثَيْمٍ، عَنْ سَعِيدِ بْنِ جُبَيْرٍ، عَنِ ابْنِ عَبَّاسٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ خَيْرُ أَكْحَالِكُمُ الإِثْمِدُ يَجْلُو الْبَصَرَ وَيُنْبِتُ الشَّعَرَ ‏\"‏ ‏.‏",
+        "heading": "باب الْكُحْلِ بِالإِثْمِدِ"
+      },
+      "english": {
+        "hadith": "“The best of your kohl is antimony, for it improves the eyesight and makes the hair (eyelashes) grow.”",
+        "heading": "Chapter: Kohl with antimony",
+        "narrator": "It was narrated from Ibn ‘Abbas that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الطب",
+        "english": "Chapters on Medicine"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3497",
+      "inBookRef": "Book 31, Hadith 62",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48824,
+      "hadithNumber": "3498",
+      "chapterId": "31",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ عُمَرَ، حَدَّثَنَا عَبْدُ الْمَلِكِ بْنُ الصَّبَّاحِ، عَنْ ثَوْرِ بْنِ يَزِيدَ، عَنْ حُصَيْنٍ الْحِمْيَرِيِّ، عَنْ أَبِي سَعْدِ الْخَيْرِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ مَنِ اكْتَحَلَ فَلْيُوتِرْ مَنْ فَعَلَ فَقَدْ أَحْسَنَ وَمَنْ لاَ فَلاَ حَرَجَ ‏\"‏ ‏.‏",
+        "heading": "باب مَنِ اكْتَحَلَ وِتْرًا"
+      },
+      "english": {
+        "hadith": "“Whoever applies kohl, let him do it an odd number of times. Whoever does that has done well, and whoever does not, it does not matter.”",
+        "heading": "Chapter: One who applies Kohl an odd number of times",
+        "narrator": "It was narrated from Abu Hurairah that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الطب",
+        "english": "Chapters on Medicine"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3498",
+      "inBookRef": "Book 31, Hadith 63",
+      "gradeArabic": ""
+    }
+  ]
+}

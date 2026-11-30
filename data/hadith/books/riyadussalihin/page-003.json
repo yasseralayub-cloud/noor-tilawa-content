@@ -1,0 +1,1265 @@
+{
+  "book": {
+    "slug": "riyadussalihin",
+    "name": "Riyad as-Salihin",
+    "arabicName": "رياض الصالحين",
+    "languagePair": "arabic_english",
+    "hadithCount": 1896
+  },
+  "page": 3,
+  "perPage": 50,
+  "total": 1896,
+  "totalPages": 38,
+  "hadiths": [
+    {
+      "id": 101,
+      "hadithNumber": "101",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "السابع‏:‏ عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏ حجبت النار بالشهوات، وحجبت الجنة بالمكاره‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب المجاهدة"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said. \"The (Hell) Fire is surrounded with all kinds of desires and passions, while Jannah is surrounded with adversities.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: The Struggle (in the Cause of Allah)",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 101",
+      "inBookRef": "Introduction, Hadith 101",
+      "gradeArabic": ""
+    },
+    {
+      "id": 102,
+      "hadithNumber": "102",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "الثامن‏:‏ عن أبي عبد الله حذيفة بن اليمان، رضي الله عنهما، قال‏:‏ صليت مع النبي صلى الله عليه وسلم ذات ليلة، فافتتح البقرة، فقلت يركع عند المائة، ثم مضى؛ فقلت يصلي بها في ركعة، فمضى؛ فقلت يركع بها، ثم افتتح النساء؛ فقرأها، ثم افتتح آل عمران فقرأها، يقرأ مترسلاً إذا مر بآية فيها تسبيح سبح، وإذا مر بسؤال سأل، وإذا مر بتعوذ تعوذ، ثم ركع فجعل يقول‏:‏ ‏\"‏ سبحان ربي العظيم‏\"‏ فكان ركوعه نحواً من قيامه ثم قال‏:‏ ‏\"‏ سمع الله لمن حمده، ربنا لك الحمد‏\"‏ ثم قام قياماً طويلاً قريباً مما ركع، ثم سجد فقال‏:‏ ‏\"‏ سبحان ربي الأعلى‏\"‏ فكان سجوده قريباً من قيامه‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏.‏",
+        "heading": "- باب المجاهدة"
+      },
+      "english": {
+        "hadith": "I offered Salat (Tahajjud - optional night prayer) with the Prophet (ﷺ) one night, and he started reciting (Surat) Al-Baqarah. I thought that he would bow at the end of one hundred Verses, but he continued reciting; I, then, thought that he would perhaps recite the whole (Surah) in a Rak'ah, but he proceeded on, and I thought he would perhaps bow on completing (this Surah); he then started (reciting Surat) An-Nisa'; he then started (Surat) Al-'Imran and his recitation was unhurried. And when he recited the Verses which referred to the Glory of Allah, he glorified Him (by saying Subhan Allah - My Rubb, the Supreme is far removed from every imperfection), the Great, and when he recited the Verses that mention supplication, he supplicated, and when he recited the Verses that mention seeking Refuge of the Rubb, he sought (His) Refuge. Then he bowed and said: \"My Rubb, the Supreme is far removed from every imperfection (Subhana Rabbiyal-Azim);\" his bowing lasted about the same length of time as his standing (and then on returning to the standing posture after Ruku') he said: \"Allah listened to him who praised Him (Sami' Allahu liman hamidah, Rabbana wa lakal hamd).\" Then he stood about the same length of time as he had spent in bowing. He then prostrated himself and said: \"My Rubb, the Supreme is far removed from every imperfection (Subhana Rabbiyal-A'la),\" and his prostration lasted nearly the same length of time as his standing.\n[Muslim].",
+        "heading": "Chapter: The Struggle (in the Cause of Allah)",
+        "narrator": "Hudhaifah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 102",
+      "inBookRef": "Introduction, Hadith 102",
+      "gradeArabic": ""
+    },
+    {
+      "id": 103,
+      "hadithNumber": "103",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "التاسع‏:‏ عن ابن مسعود رضي الله عنه قال‏:‏ صليت مع النبي صلى الله عليه وسلم ليلة، فأطال القيام حتى هممت بأمر سوء‏!‏ قيل‏:‏ وما هممت به‏؟‏\nقال‏:‏ هممت أن أجلس وأدعه‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب المجاهدة"
+      },
+      "english": {
+        "hadith": "One night I joined the Prophet (ﷺ) in his (optional) Salat. He prolonged the standing so much that I thought of doing something evil. He was asked: \"What did you intend to do?\" He replied: \"To sit down and leave him\".\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: The Struggle (in the Cause of Allah)",
+        "narrator": "Ibn Mas'ud (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 103",
+      "inBookRef": "Introduction, Hadith 103",
+      "gradeArabic": ""
+    },
+    {
+      "id": 104,
+      "hadithNumber": "104",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "العاشر عن أنس رضي الله عنه عن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏ يتبع الميت ثلاثة‏:‏ أهله وماله وعمله؛ فيرجع اثنان ويبقى واحد‏:‏ يرجع أهله وماله، ويبقى عمله‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب المجاهدة"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"Three follow a dead body: members of his family, his possessions and his deeds. Two of them return and one remains with him. His family and his possessions return; his deeds remain with him\".\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: The Struggle (in the Cause of Allah)",
+        "narrator": "Anas (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 104",
+      "inBookRef": "Introduction, Hadith 104",
+      "gradeArabic": ""
+    },
+    {
+      "id": 105,
+      "hadithNumber": "105",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "الحادي عشر‏:‏ عن ابن مسعود رضي الله عنه قال‏:‏ قال النبي صلى الله عليه وسلم‏:‏ ‏ \"‏ الجنة أقرب إلى أحدكم من شراك نعله، والنار مثل ذلك‏\"‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب المجاهدة"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"Jannah is nearer to anyone of you than your shoe-lace, and so is the (Hell) Fire\".\n[Al- Bukhari].",
+        "heading": "Chapter: The Struggle (in the Cause of Allah)",
+        "narrator": "Ibn Mas'ud (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 105",
+      "inBookRef": "Introduction, Hadith 105",
+      "gradeArabic": ""
+    },
+    {
+      "id": 106,
+      "hadithNumber": "106",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "الثاني عشر‏:‏ عن أبي فراس ربيعة بن كعب الأسلمى خادم رسول الله صلى الله عليه وسلم، ومن أهل الصفة رضي الله عنه قال‏:‏ ‏\"‏ كنت أبيت مع رسول الله صلى الله عليه وسلم، فآتيه بوضوئه، وحاجته فقال‏:‏ ‏\"‏سلني‏\"‏ فقلت‏:‏ أسألك مرافقتك في الجنة‏.‏ فقال‏:‏ ‏{‏ أوغير ذلك‏؟‏‏\"‏ قلت‏:‏ هو ذاك قال‏:‏ ‏\"‏ فأعني على نفسك بكثرة السجود‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب المجاهدة"
+      },
+      "english": {
+        "hadith": "I used to spend my night in the company of Messenger of Allah (ﷺ) and used to put up water for his ablutions. One day he said to me, \"Ask something of me.\" I said: \"I request for your companionship in Jannah\". He inquired, \"Is there anything else?\" I said, \"That is all.\" He said, \"Then help me in your request by multiplying your prostrations\".\n[Muslim].",
+        "heading": "Chapter: The Struggle (in the Cause of Allah)",
+        "narrator": "Rabi'ah bin Ka'b Al-Aslami (May Allah be pleased with him (a servant of the Messenger of Allah and also one of the people of As-Suffah) said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 106",
+      "inBookRef": "Introduction, Hadith 106",
+      "gradeArabic": ""
+    },
+    {
+      "id": 107,
+      "hadithNumber": "107",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "الثالث عشر‏:‏ عن أبي عبد الله- ويقال‏:‏ أبو عبد الرحمن- ثوبان مولى رسول الله صلى الله عليه وسلم قال‏:‏ سمعت رسول الله صلى الله عليه وسلم يقول‏:‏ ‏ \"‏ عليك بكثرة السجود، فإنك لن تسجد لله سجدة إلا رفعك الله بها درجة، وحط عنك بها خطيئة‏\"‏‏.‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب المجاهدة"
+      },
+      "english": {
+        "hadith": "I heard Messenger of Allah (ﷺ) saying, \"Perform Salah more often. For every prostration that you perform before Allah will raise your position one degree and will remit one of your sins\".\n[Muslim].",
+        "heading": "Chapter: The Struggle (in the Cause of Allah)",
+        "narrator": "Thauban (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 107",
+      "inBookRef": "Introduction, Hadith 107",
+      "gradeArabic": ""
+    },
+    {
+      "id": 108,
+      "hadithNumber": "108",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "الرابع عشر‏:‏ عن أبي صفوان عبد الله بن بسر الأسلمي، رضي الله عنه، قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ ‏\"‏ خير الناس من طال عمره وحسن عمله‏\"‏ ‏(‏‏(‏رواه الترمذي، وقال‏:‏ حديث حسن‏.‏ ‏\"‏بسر‏\"‏‏:‏ بضم الياء وبالسين المهملة‏)‏‏)‏‏.‏",
+        "heading": "- باب المجاهدة"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"The best of people is one whose life is long and his conduct is good\".\n[At- Tirmidhi, who categorized it as Hadith Hasan].",
+        "heading": "Chapter: The Struggle (in the Cause of Allah)",
+        "narrator": "'Abdullah bin Busr Al-Aslami (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 108",
+      "inBookRef": "Introduction, Hadith 108",
+      "gradeArabic": ""
+    },
+    {
+      "id": 109,
+      "hadithNumber": "109",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "الخامس عشر‏:‏ عن أنس رضي الله عنه، قال‏:‏ غاب عمي أنس ابن النضر رضي الله عنه، عن قتال بدر، فقال‏:‏ يارسول الله غبت عن أول قتال قاتلت المشركين، لئن الله أشهدني قتال المشركين ليرين الله ما أصنع‏.‏ فلما كان يوم أحد انكشف المسلمون، فقال اللهم أعتذر إليك مما صنع هؤلاء - يعني أصحابه- وأبرأ إليك مما صنع هؤلاء- يعني المشركين- ثم تقدم فاستقبله سعد بن معاذ، فقال‏:‏ ياسعد بن معاذ الجنة ورب الكعبة، إني أجد ريحها من دون أحد‏.‏ قال سعد‏:‏ فما استطعت يا رسول الله ما صنع‏!‏ قال أنس‏:‏ فوجدنا به بضعاً وثمانين ضربة بالسيف، أو طعنة برمح ، أو رمية بسهم، ووجدناه قد قتل ومثل به المشركون فما عرفه أحد إلا أخته ببنانه‏.‏\nقال أنس‏:‏ كنا نرى أو نظن أن هذه الآيه نزلت فيه وفي أشباهه‏:‏ ‏{‏من المؤمنين رجال صدقوا ما عهدوا الله عليه‏}‏ ‏(‏‏(‏ الأحزاب‏:‏ 23‏)‏‏)‏ إلى آخرها‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب المجاهدة"
+      },
+      "english": {
+        "hadith": "My uncle Anas bin An-Nadr (May Allah be pleased with him) was absent from the battle of Badr and he said: \"O Messenger of Allah! I was absent from the first battle you fought against the pagans, and if Allah let me participate in a battle against the pagans, Allah will see what I do.\" So he encountered the day of Uhud Battle. The Muslims left the positions (the Prophet (ﷺ) told them to keep) and were defeated, he said: \"O Allah! excuse these people (i.e., the Muslims) for what they have done, and I am clear from what the pagans have done\". Then he went forward with his sword and met Sa'd bin Mu'adh (fleeing) and said to him: \"By the Rubb of the Ka'bah! I can smell the fragrance of Jannah from a place closer than Uhud Mount\". Sa'd said: \"O Messenger of Allah, what he did was beyond my power\". Anas said: \"We saw over eighty wounds on his body caused by stabbing, striking and shooting of arrows and spears. We found that he was killed, and mutilated by the polytheists. Nobody was able to recognize him except his sister who recognized him by the tips of his fingers.\" Anas (May Allah be pleased with him) said: \"We believe that the Ayah 'Among the believers are men who have been true to their covenant with Allah [i.e., they have gone out for Jihad (holy fighting), and showed not their backs to the disbelievers]...' (33:23), refers to him and his like\".\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: The Struggle (in the Cause of Allah)",
+        "narrator": "Anas (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 109",
+      "inBookRef": "Introduction, Hadith 109",
+      "gradeArabic": ""
+    },
+    {
+      "id": 110,
+      "hadithNumber": "110",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "السادس عشر‏:‏ عن أبي مسعود عقبة بن عمرو الأنصاري البدري رضي الله عنه قال‏:‏ لما نزلت آيه الصدقة كنا نحامل على ظهورنا‏.‏ فجاء رجل فتصدق بشيء كثير فقالوا‏:‏ مراءٍ، وجاء رجل آخر فتصدق بصاع فقالوا‏:‏ إن الله لغني عن صاع هذا‏!‏ فنزلت ‏{‏ الذين يلمزون المطوعين من المؤمنين في الصدقات والذين لا يجدون إلا جهدهم‏}‏ الآية ‏(‏‏(‏التوبة‏:‏79‏)‏‏)‏‏.‏ ‏(‏‏(‏متفق عليه ‏)‏‏)‏‏.‏",
+        "heading": "- باب المجاهدة"
+      },
+      "english": {
+        "hadith": "When the Ayah enjoining Sadaqah (charity) was revealed,* we used to carry loads on our backs to earn something that we could give away in charity. One person presented a considerable amount for charity and the hypocrites said: \"He has done it to show off.\" Another one gave away a few Sa' of dates and they said: \"Allah does not stand in need of this person's dates\". Thereupon, it was revealed:\n\"Those who defame such of the believers who give charity (in Allah's Cause) voluntarily, and such who could not find to give charity (in Allah's Cause) except what is available to them...\" (9:79)\n[Al- Bukhari and Muslim].\n* This is the version of Al-Bukhari.",
+        "heading": "Chapter: The Struggle (in the Cause of Allah)",
+        "narrator": "Abu Mas'ud 'Uqbah bin 'Amr Al-Ansari (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 110",
+      "inBookRef": "Introduction, Hadith 110",
+      "gradeArabic": ""
+    },
+    {
+      "id": 111,
+      "hadithNumber": "111",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "السابع عشر‏:‏ عن سعيد بن عبد العزيز، عن ربيعة بن يزيد، عن أبي إدريس الخولاني، عن أبي ذر جندب بن جنادة، رضي الله عنه، عن النبي صلى الله عليه وسلم فيما يروى عن الله تبارك وتعالى أنه قال‏:‏ ‏\"‏ ياعبادي إني حرمت الظلم على نفسي وجعلته بينكم محرماً فلا تظالموا، يا عبادي كلكم ضال إلا من هديته؛ فاستهدوني أهدكم، يا عبادي كلكم جائع إلا من أطعمته؛ فاستطعموني أطعمكم،يا عبادي كلكم عارٍ إلا من كسوته، فاستكسوني أكسكم، يا عبادي إنكم تخطئون بالليل والنهار وأنا أغفر الذنوب جميعا، فاستغفروني أغفرلكم، ياعبادي إنكم لن تبلغوا ضري فتضروني، ولن تبلغوا نفعي فتنفعوني، يَا عِبَادي ، لَوْ أنَّ أوَّلَكُمْ وَآخِرَكُمْ وَإِنْسَكُمْ وَجنَّكُمْ كَانُوا عَلَى أتْقَى قَلْبِ رَجُلٍ وَاحِدٍ مِنْكُمْ مَا زَادَ ذلِكَ في مُلكي شيئاً . يَا عِبَادي ، لَوْ أنَّ أوَّلَكُمْ وَآخِرَكُمْ وَإِنْسَكُمْ وَجنَّكُمْ كَانُوا عَلَى أفْجَرِ قَلْبِ رَجُلٍ وَاحِدٍ مَا نَقَصَ ذلِكَ من مُلكي شيئاً، يا عبادي لو أن أولكم وآخركم، وإنسكم وجنكم قاموا في صعيد واحد، فسألوني فأعطيت كل إنسان مسألته، ما نقص ذلك مما عندي إلا كما ينقص المخيط إذا أدخل البحر، يا عبادي إنما هي أعمالكم أحصيها لكم، ثم أوفيكم إياها، فمن وجد خيراً فليحمد الله، ومن وجد غير ذلك فلا يلومن إلا نفسه‏\"‏‏.‏ قال سعيد‏:‏ كان أبو إدريس إذا حدث بهذا الحديث جثا على ركبتيه‏.‏ رواه مسلم‏.‏ (20)‏.‏",
+        "heading": "- باب المجاهدة"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"Allah, the Exalted, and Glorious, said; 'O My slaves, I have prohibited Myself injustice; and have made oppression unlawful for you, so do not oppress one another. O My slaves, all of you are liable to err except the one whom I guide on the Right Path, so seek guidance from Me so that I will guide you to the Right Path. O My slaves, all of you are hungry except the one whom I feed, so ask food from Me, I will feed you. O My slaves, all of you are naked except those whom I clothe, so ask clothing of Me and I shall clothe you. O My slaves, you commit sins night and day and I forgive all sins, so seek My forgiveness and I shall forgive you. O My slaves, you can neither do Me any harm nor can you do Me any good. O My slaves, were the first of you and the last of you, the human of you and jinn of you to be as pious as the most pious heart of any man of you, that would not increase My domain a thing. O My slaves, were the first of you, and the last of you, the human of you and the jinn of you to be as wicked as the most wicked heart of any man of you, that would not decrease My domain in a thing. O My slaves, were the first of you and the last of you, the human of you and the jinn of you to stand in one place and make a request of Me, and were I to give everyone what he requested, that would not decrease what I have, any more than a needle decrease the sea if put into it. O My slaves, it is but your deeds that I reckon for you and then recompense you for, so let him who finds good (i.e., in the Hereafter) praise Allah and let him who finds other than that blame no one but himself.\"'.\n[Muslim].",
+        "heading": "Chapter: The Struggle (in the Cause of Allah)",
+        "narrator": "Abu Dharr (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 111",
+      "inBookRef": "Introduction, Hadith 111",
+      "gradeArabic": ""
+    },
+    {
+      "id": 112,
+      "hadithNumber": "112",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وأما الأحاديث فالأول‏:‏ عن أبي هريرة رضي الله عنه، عن النبي صلى الله عليه وسلم قال‏:‏ ‏ \"‏ أعذر الله إلى امرئ أخر أجله حتى بلغ ستين سنة‏\"‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب الحث على الازدياد من الخير في أواخر العمر"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"Allah excuses and grants forgiveness to a person until he attains the age of sixty years\".\n[Al- Bukhari].",
+        "heading": "Chapter: Urging towards increasing Good Actions in later part of Life",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 112",
+      "inBookRef": "Introduction, Hadith 112",
+      "gradeArabic": ""
+    },
+    {
+      "id": 113,
+      "hadithNumber": "113",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "الثاني‏:‏ عن ابن عباس، رضي الله عنهما، قال‏:‏ كان عمر رضي الله عنه يدخلني مع أشياخ بدر، فكأن بعضهم وجد في نفسه فقال‏:‏ لم يدخل هذا معنا ولنا أبناء مثله‏!‏‏؟‏ فقال عمر‏:‏ إنه من حيث علمتم‏!‏ فدعاني ذات يوم فأدخلني معهم، فما رأيت أنه دعانى يومئذ إلا ليريهم قال‏:‏ ما تقولون في قول الله تعالى‏:‏ ‏{‏إذا جاء نصر الله والفتح‏؟‏‏)‏ ‏(‏‏(‏النصر‏:‏1‏)‏‏)‏ فقال بعضهم‏:‏ أمرنا نحمد الله ونستغفره إذا نصرنا وفتح علينا‏.‏ وسكت بعضهم فلم يقل شيئاً‏.‏ فقال لي‏:‏ أكذلك تقول يا ابن عباس‏؟‏ فقلت‏:‏ لا‏.‏ قال فما تقول‏؟‏ قلت‏:‏ هو أجل رسول الله صلى الله عليه وسلم، أعلمه له قال‏:‏ ‏{‏إذاجاء نصر الله والفتح‏}‏ وذلك علامة أجلك ‏{‏فسبح بحمد ربك واستغفره إنه كان تواباً‏}‏ ‏(‏‏(‏الفتح‏:‏ 3‏)‏‏)‏ فقال عمر رضي الله عنه‏:‏ ما أعلم منها إلا ما تقول‏.‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب الحث على الازدياد من الخير في أواخر العمر"
+      },
+      "english": {
+        "hadith": "'Umar (May Allah be pleased with him) used to make me sit with the noble elderly men who had participated in the battle of Badr. Some of them disliked it and said to 'Umar: \"Why do you bring in this boy to sit with us when we have sons like him?\" 'Umar replied: \"Because of the status he has, which you already know about (i.e., belongs to the source of knowledge and the house of the Prophet (ﷺ)).\" One day, 'Umar called me and seated me in the gathering of those people; and I think that he called me just to show them (of my religious knowledge). 'Umar then questioned them (in my presence). \"How do you interpret the ayah of Allah: 'When there comes the Help of Allah (to you, O Muhammad (ﷺ) against your enemies) and the Conquest (of Makkah).\"' Someone said that when Allah's Help and the Conquest (of Makkah) came to us, we were called upon to celebrate the Praise of Allah and ask for His forgiveness. Some others remained silent and did not utter a word. Thereupon 'Umar asked me: \"Ibn 'Abbas! Do you say the same.\" I replied: \"No\". He said: \"What do you say then?\" I replied: \"That is the sign of the Prophet's death about which he had been informed. Allah, the Exalted, says:\n'When there comes the help of Allah (to you, O Muhammad (ﷺ) against your enemies) and the Conquest (of Makkah)'.\nSo declare the remoteness of your Rubb from every imperfection, and ask for His forgiveness. Verily, He is the One Who accepts the repentance and Who forgives\".\nOn that 'Umar (May Allah be pleased with him) said: \"I do not know anything about it other than what you have said\".\n[Al- Bukhari]",
+        "heading": "Chapter: Urging towards increasing Good Actions in later part of Life",
+        "narrator": "Ibn 'Abbas (May Allah be pleased with them) said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 113",
+      "inBookRef": "Introduction, Hadith 113",
+      "gradeArabic": ""
+    },
+    {
+      "id": 114,
+      "hadithNumber": "114",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "الثالث‏:‏ عن عائشة رضي الله عنها قالت‏:‏ ما صلى رسول الله صلى الله عليه وسلم صلاة بعد أن نزلت عليه ‏{‏ إذا جاء نصر الله والفتح‏}‏ إلا يقول فيها‏:‏ ‏\"‏ سبحانك ربنا وبحمدك، اللهم اغفر لي‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏\nوفي رواية في الصحيحين‏\"‏ عنها‏:‏ كان رسول الله صلى الله عليه وسلم يكثر أن يقول في ركوعه وسجوده‏:‏ ‏\"‏سبحانك اللهم ربنا وبحمدك، اللهم اغفر لي‏\"‏ يتأول القرآن‏.‏\nوفي رواية لمسلم‏:‏ كان رسول الله صلى الله عليه وسلم يكثر أن يقول قبل أن يموت‏:‏ ‏\"‏سبحانك اللهم وبحمدك، أستغفرك وأتوب إليك‏\"‏‏.‏ قالت عائشة‏:‏ قلت‏:‏ يا رسول الله ما هذه الكلمات التي أراك أحدثتها تقولها‏؟‏ قال‏:‏ ‏\"‏جعلت لي علامة في أمتي إذا رأيتها قلتها ‏{‏إذا جاء نصر الله والفتح‏}‏ إلى آخر السورة‏\"‏‏.‏\nوفي رواية له‏:‏ كان رسول الله صلى الله عليه وسلم يكثر من قول‏:‏ ‏\"‏سبحان الله وبحمده، أستغفر الله وأتوب إليه‏\"‏‏.‏ قالت‏:‏ قلت‏:‏ يا رسول الله‏!‏ أراك تكثر من قول‏:‏ سبحان الله وبحمده، أستغفر الله وأتوب إليه‏؟‏ فقال‏:‏ ‏\"‏أخبرني ربي أني سأرى علامة في أمتي فإذا رأيتها أكثرت من قول‏:‏ سبحان الله وبحمده، أستغفر الله وأتوب إليه، فقد رأيتها‏:‏ ‏{‏إذا جاء نصر الله والفتح‏}‏ فتح مكة، ‏{‏ورأيت الناس يدخلون في دين الله أفواجاً، فسبح بحمد ربك واستغفره إنه كان تواباً‏}‏‏.‏",
+        "heading": "- باب الحث على الازدياد من الخير في أواخر العمر"
+      },
+      "english": {
+        "hadith": "After the revelation of (the Surah) \"When the Help of Allah comes (to you, O Muhammad (ﷺ) against your enemies) and the Conquest (of Makkah)\" (110:1), Messenger of Allah (ﷺ) used to recite in every prayer: \"Subhanaka Rabbana wa bihamdika, Allahum-maghfir li (Far removed You are from every imperfection, our Rubb, and all praise is for You, forgive me, O Allah)\".\n[Al-Bukhari and Muslim].\nAnother narration is: Messenger of Allah (ﷺ) recited frequently in bowing and prostration: \"Subhanaka Rabbana wa bihamdika, Allahum-maghfir li. (Far removed You are from every imperfection, our Rubb, and all praise is for You, forgive me, O Allah)\". He elucidated that it has been commanded in the Noble Qur'an to recite: \"So glorify the Praises of your Rubb, and ask for His forgiveness. Verily, He is the One Who accepts the repentance and Who forgives\". (V.110:1) And he (the Messenger of Allah) acted upon it.\nAccording to the narration in Muslim, Messenger of Allah (ﷺ) frequently recited these words just before he passed away: \"Subhanaka Rabbana wa bihamdika. Astaghfiruka wa atubu ilaika.\" I ('Aishah (May Allah be pleased with her) asked him: \"O Messenger of Allah! What are these new words which I hear from you repeatedly.\" He replied, \"A sign has been appointed for me relating to my people that I should repeat these words at the sight of that sign\". Then he recited Surat An-Nasr.\nAnother narration in Muslim related from 'Aishah (May Allah be pleased with her) is: Messenger of Allah (ﷺ) often recited, \"Glory be to Allah and praise be to Him; I seek forgiveness of Allah and turn to Him in repentance.\" I said to him: \"O Messenger of Allah, I hear you recite frequently: 'O Allah, You are free from every imperfection our Rubb and all praise is for You; I seek forgiveness of Allah and turn to Him in repentance.\"' He replied, \"My Rubb has informed me that I would soon see a sign regarding my people, whenever I see it, I repeat this statement more often (of His Glorification and Praise and beg pardon of Him and turn to Him). Now I have witnessed the sign. The revelation of Surat An-Nasr and the victory is the conquest of Makkah.\"\n\"When there comes the Help of Allah (to you, O Muhammad (ﷺ) against your enemies) and the Conquest (of Makkah). And you see that the people enter Allah's religion (Islam) in crowds. So glorify the Praises of your Rubb, and ask His forgiveness. Verily, He is the One Who accepts the repentance and Who forgives.\" (110:1-3)",
+        "heading": "Chapter: Urging towards increasing Good Actions in later part of Life",
+        "narrator": "' Aishah (May Allah be pleased with her) said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 114",
+      "inBookRef": "Introduction, Hadith 114",
+      "gradeArabic": ""
+    },
+    {
+      "id": 115,
+      "hadithNumber": "115",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "الرابع؛‏:‏ عن أنس رضي الله عنه قال‏:‏ إن الله عز وجل تابع الوحي على رسول الله صلى الله عليه وسلم قبل وفاته، حتى توفي أكثر ما كان الوحي‏\"‏‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب الحث على الازدياد من الخير في أواخر العمر"
+      },
+      "english": {
+        "hadith": "Allah the Rubb of honour and glory sent Revelation to His Messenger (ﷺ) more frequently before his death than at any other time.\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Urging towards increasing Good Actions in later part of Life",
+        "narrator": "Anas (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 115",
+      "inBookRef": "Introduction, Hadith 115",
+      "gradeArabic": ""
+    },
+    {
+      "id": 116,
+      "hadithNumber": "116",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "الخامس‏:‏ عن جابر رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ ‏ \"‏يبعث كل عبد على ما مات عليه‏\"‏‏.‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب الحث على الازدياد من الخير في أواخر العمر"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"Every one will be raised in the condition in which he dies\".\n[Muslim].",
+        "heading": "Chapter: Urging towards increasing Good Actions in later part of Life",
+        "narrator": "Jabir (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 116",
+      "inBookRef": "Introduction, Hadith 116",
+      "gradeArabic": ""
+    },
+    {
+      "id": 117,
+      "hadithNumber": "117",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "الأول‏:‏ عن أبي ذر جندب بن جنادة رضي الله عنها قال‏:‏ قلت يا رسول الله، أي الأعمال أفضل‏؟‏ قال‏:‏ ‏\"‏الإيمان بالله، والجهاد في سبيله‏\"‏‏.‏ قلت‏:‏ أي الرقاب أفضل‏؟‏ قال‏:‏ ‏\"‏أنفسها عند أهلها، وأكثرها ثمناً‏\"‏ قلت‏:‏ فإن لم أفعل‏؟‏ قال‏:‏ ‏\"‏تعين صانعاً أو تصنع لأخرق‏\"‏ قلت‏:‏ يا رسول الله أرأيت إن ضعفت عن بعض العمل‏؟‏ قال‏:‏ تكف شرك عن الناس فإنها صدقة منك على نفسك‏\"‏‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب بيان كثرة طرق الخير‏.‏"
+      },
+      "english": {
+        "hadith": "I asked: \"O Messenger of Allah! Which action is the best?\" He (ﷺ) said, \"Faith in Allah and Jihad in the way of Allah.\" I asked: \"Which neck (slave) is best (for emancipation)?\" He said, \"That which is dearest of them in price and most valuable of them to its masters\". I asked: \"If I cannot afford (it)?\" He said, \"Then help a labourer or work for one who is disabled\". I asked: \"If I cannot do (it)?\" He said, \"You should restrain yourself from doing wrong to people, because it (serves as) charity which you bestow upon yourself\".\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Numerous ways of doing Good",
+        "narrator": "Abu Dharr (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 117",
+      "inBookRef": "Introduction, Hadith 117",
+      "gradeArabic": ""
+    },
+    {
+      "id": 118,
+      "hadithNumber": "118",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "الثاني‏:‏ عن أبي ذر أيضاً رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏ يصبح على كل سلامى من أحدكم صدقة، فكل تسبيحة صدقة، وكل تحميدة صدقة، وكل تهليلة صدقة، وكل تكبيرة صدقة، وأمر بالمعروف صدقة، ونهى عن المنكر صدقة، ويجزيء من ذلك ركعتان يركعهما من الضحى‏\"‏ ‏(‏‏(‏رواه مسلم))\n‏‏‏ ‏ السلامى‏ ‏ بضم السين المهملة وتخفيف اللام وفتح الميم‏:‏ المفصل.‏",
+        "heading": "- باب بيان كثرة طرق الخير‏.‏"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"When you get up in the morning, charity is due from every one of your joints. There is charity in every ascription of glory to Allah; there is charity in every declaration of His Greatness; there is charity in every utterance of praise of Him; there is charity in every declaration that He is the only true God (worthy of worship); there is charity in enjoining good; there is charity in forbidding evil. Two Rak'ah of Duha (Forenoon prayer) is equal to all this (in reward)\".\n[Muslim].",
+        "heading": "Chapter: Numerous ways of doing Good",
+        "narrator": "Abu Dharr (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 118",
+      "inBookRef": "Introduction, Hadith 118",
+      "gradeArabic": ""
+    },
+    {
+      "id": 119,
+      "hadithNumber": "119",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "الثالث عنه قال‏:‏ قال النبي صلى الله عليه وسلم ‏:‏ ‏ \"‏ عرضت علي أعمال أمتي حسنها وسيئها، فوجدت في محاسن أعمالها الأذى يماط عن الطريق، ووجدت في مساوىء أعمالها النخاعة تكون في المسجد لا تدفن‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب بيان كثرة طرق الخير‏.‏"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"The deeds of my people, good and bad, were presented before me, and I found the removal of harmful objects from the road among their good deeds, and phlegm which might be in a mosque left unburied among their evil deeds\".\n[Muslim].",
+        "heading": "Chapter: Numerous ways of doing Good",
+        "narrator": "Abu Dharr (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 119",
+      "inBookRef": "Introduction, Hadith 119",
+      "gradeArabic": ""
+    },
+    {
+      "id": 120,
+      "hadithNumber": "120",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "الرابع عنه‏:‏ أن ناساً قالوا‏:‏ يارسول الله، ذهب أهل الدثور بالأجور، يصلون كما نصلي، ويصومون كما نصوم، ويتصدقون بفضول أموالهم قال‏:‏ ‏\"‏ أو ليس قد جعل الله لكم ما تصدقون به‏:‏ إن بكل تسبيحة صدقة، وكل تكبيرة صدقة، وكل تحميدة صدقة، وكل تهليلة صدقة، وأمر بالمعروف صدقة، ونهي عن المنكر صدقة وفي بضع أحدكم صدقة قالوا‏:‏ يارسول الله أيأتى أحدنا شهوته، ويكون له فيها أجر‏؟‏‏!‏ قال‏:‏ ‏\"‏ أرأيتم لو وضعها في حرام أكان عليه وزر‏؟‏ فكذلك إذا وضعها في الحلال كان له أجر‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب بيان كثرة طرق الخير‏.‏"
+      },
+      "english": {
+        "hadith": "Some people said to Messenger of Allah (ﷺ): \"O Messenger of Allah, the rich have taken away (all the) reward. They observe Salat (prayers) as we do; and give Sadaqah (charity) out of their surplus wealth.\" Upon this he (the Prophet (ﷺ)) said, \"Has Allah not prescribed for you (a course) following which you can (also) give Sadaqah? In every declaration of the glorification of Allah (i.e., saying Subhan Allah) there is a Sadaqah, and in every Takbir (i.e., saying Allahu Akbar) is a Sadaqah, and in every celebration of praise (saying Al-hamdu lillah) is a Sadaqah, and in every declaration that He is One (La ilaha illallah) is a Sadaqah, and in enjoining of good is a Sadaqah, and in forbidding evil is a Sadaqah, and in man's sexual intercourse (with his wife) there is a Sadaqah.\" They (the Companions) said: \"O Messenger of Allah, is there reward for him who satisfies his sexual need among us?\" He said, \"You see, if he were to satisfy it with something forbidden, would it not be a sin on his part? Similarly, if he were to satisfy it legally, he should be rewarded\".\n[Muslim].",
+        "heading": "Chapter: Numerous ways of doing Good",
+        "narrator": "Abu Dharr (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 120",
+      "inBookRef": "Introduction, Hadith 120",
+      "gradeArabic": ""
+    },
+    {
+      "id": 121,
+      "hadithNumber": "121",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "-الخامس‏:‏ عنه قال لي النبي صلى الله عليه وسلم‏:‏ ‏ \"‏ لا تحقرن من المعروف شيئاً ولو أن تلقى أخاك بوجهٍ طليق‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب بيان كثرة طرق الخير‏.‏"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"Do not belittle any good deed, even meeting your brother (Muslim) with a cheerful face\".\n[Muslim].",
+        "heading": "Chapter: Numerous ways of doing Good",
+        "narrator": "Abu Dharr (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 121",
+      "inBookRef": "Introduction, Hadith 121",
+      "gradeArabic": ""
+    },
+    {
+      "id": 122,
+      "hadithNumber": "122",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "السادس ‏:‏ عن أبي هريرة رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏\"‏ كل سلامى من الناس عليه صدقة كل يوم تطلع فيه الشمس‏:‏ تعدل بين الأثنين صدقة، وتعين الرجل في دابته، فتحمله عليها، أو ترفع له عليها متاعه صدقة، والكلمة الطيبة صدقة، وبكل خطوة تمشيها إلى الصلاة صدقة، وتميط الأذى عن الطريق صدقة‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏\nورواه مسلم أيضاً من رواية عائشة رضي الله عنها قالت‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ ‏\"‏ إنه خلق كل إنسان من بني آدم على ستين وثلاثمائه مفصل، فمن كبر الله، وحمد الله، وهلل الله، وسبح الله واستغفر الله، وعزل حجراً عن طريق الناس أو شوكة أو عظماً عن طريق الناس، أو أمر بمعروف أو نهى عن المنكر، عدد الستين والثلاثمائة، فإنه يمسي يومئذ وقد زحزح نفسه عن النار‏\"‏‏.‏",
+        "heading": "- باب بيان كثرة طرق الخير‏.‏"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"Every day the sun rises charity (Sadaqah) is due on every joint of a person: you administer justice between two men is a charity; and assisting a man to mount his beast, or helping him load his luggage on it is a charity; and a good word is a charity; and every step that you take (towards the mosque) for Salat (prayer) is a charity and removing harmful things from the road is a charity\".\n[Al-Bukhari and Muslim].\nIn Muslim, it is reported on the authority of 'Aishah (May Allah be pleased with her) that Messenger of Allah (ﷺ) said, \"Everyone of the children of Adam has been created with three hundred and sixty joints; so he who declares the Glory of Allah (i.e., saying Allahu Akbar), praises Allah (i.e., Al-hamdu lillah), declares Allah to be One (i.e., La ilaha illallah), glorifies Allah, and seeks forgiveness from Allah (i.e., Astaghfirullah), and removes stone, or thorn, or bone from people's path, and enjoins good and forbids evil, to the number of those three hundred and sixty, will walk that day having rescued himself from Hell\".",
+        "heading": "Chapter: Numerous ways of doing Good",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 122",
+      "inBookRef": "Introduction, Hadith 122",
+      "gradeArabic": ""
+    },
+    {
+      "id": 123,
+      "hadithNumber": "132",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "السابع‏:‏ عنه عن النبي صلى الله عليه وسلم قال‏:‏ ‏ \"‏ من غدا إلى المسجد أو راح، أعد الله له في الجنة نزلا كلما غدا أو راح‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب بيان كثرة طرق الخير‏.‏"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"He who goes to the mosque at dawn or dusk (for Salat), Allah prepares a hospitable abode for him in Jannah, every time when he walks to it or comes back from it\".\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Numerous ways of doing Good",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 132",
+      "inBookRef": "Introduction, Hadith 123",
+      "gradeArabic": ""
+    },
+    {
+      "id": 124,
+      "hadithNumber": "124",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "الثامن‏:‏ عنه قال رسول الله صلى الله عليه وسلم‏:‏ ‏ \"‏ يا نساء المسلمات لا تحقرن جارة لجارتها ولو فرسن شاة‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب بيان كثرة طرق الخير‏.‏"
+      },
+      "english": {
+        "hadith": "O Muslim women, never belittle any gift you give your neighbour even if it is a hoof of a sheep\".\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Numerous ways of doing Good",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 124",
+      "inBookRef": "Introduction, Hadith 124",
+      "gradeArabic": ""
+    },
+    {
+      "id": 125,
+      "hadithNumber": "125",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "التاسع‏:‏ عنه عن النبي صلى الله عليه وسلم قال‏:‏ ‏ \"‏ الإيمان بضع وسبعون، أو بضع وستون شعبة‏:‏ فأفضلها قول لا إله إلا الله، وأدناها إماطة الأذى عن الطريق، والحياء شعبة من الإيمان‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب بيان كثرة طرق الخير‏.‏"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"Iman has over seventy branches - or over sixty branches - the uppermost of which is the declaration: 'None has the right to be worshipped but Allah'; and the least of which is the removal of harmful object from the road, and modesty is a branch of Iman.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Numerous ways of doing Good",
+        "narrator": "Abu Hurairah (May Allah be pleased with him):"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 125",
+      "inBookRef": "Introduction, Hadith 125",
+      "gradeArabic": ""
+    },
+    {
+      "id": 126,
+      "hadithNumber": "126",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "العاشر‏:‏ عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏\"‏ بينما رجل يمشى بطريق اشتد عليه العطش، فوجد بئراً فنزل فيها فشرب، ثم خرج فإذا كلب يلهث يأكل الثرى من العطش، فقال الرجل‏:‏ لقد بلغ هذا الكلب من العطش مثل الذي كان قد بلغ منى، فنزل البئر فملأ خفه ماء ثم أمسكه بفيه، حتى رقي فسقى الكلب، فشكر الله له فغفر له‏\"‏ قالوا ‏:‏ يارسول الله إن لنا في البهائم أجراً‏؟‏ فقال‏:‏ في كل كبدٍ رطبة أجر‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب بيان كثرة طرق الخير‏.‏"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"While a man was walking on his way he became extremely thirsty. He found a well, he went down into it to drink water. Upon leaving it, he saw a dog which was panting out of thirst. His tongue was lolling out and he was eating moist earth from extreme thirst. The man thought to himself: 'This dog is extremely thirsty as I was.' So he descended into the well, filled up his leather sock with water, and holding it in his teeth, climbed up and quenched the thirst of the dog. Allah appreciated his action and forgave his sins\". The Companions asked: \"Shall we be rewarded for showing kindness to the animals also?\" He (ﷺ) said, \"A reward is given in connection with every living creature\".\n[Al-Bukhari and Muslim].\nIn the narration of Al-Bukhari, the Prophet (ﷺ) is reported to have said: \"Allah forgave him in appreciation of this act and admitted him to Jannah\".\nAnother narration says: \"Once a dog was going round the well and was about to die out of thirst. A prostitute of Banu Israel happened to see it. So she took off her leather sock and lowered it into the well. She drew out some water and gave the dog to drink. She was forgiven on account of her action\".",
+        "heading": "Chapter: Numerous ways of doing Good",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 126",
+      "inBookRef": "Introduction, Hadith 126",
+      "gradeArabic": ""
+    },
+    {
+      "id": 127,
+      "hadithNumber": "127",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "الحادي عشر‏:‏ عنه عن النبي صلى الله عليه وسلم قال‏:‏ ‏ \"‏ لقد رأيت رجلا يتقلب في الجنة في شجرة قطعها من ظهر الطريق كانت تؤذى المسلمين‏\"‏‏.‏‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏\nوفي رواية‏:‏ ‏ ‏ مر رجل بغصن شجرة على ظهر طريق فقال‏:‏ والله لأنحين هذا عن المسلمين لا يؤذيهم، فأدخل الجنة‏ ‏‏.‏\nوفي رواية لهما‏:‏ ‏ ‏ بينما رجل يمشى بطريق وجد غصن شوك على الطريق، فأخره فشكره الله له، فغفر له‏ .‏",
+        "heading": "- باب بيان كثرة طرق الخير‏.‏"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"I saw a man going about in Jannah (and enjoying himself) as a reward for cutting from the middle of the road, a tree which was causing inconvenience to the Muslims\".\n[Muslim].\nAnother narration says: \"A man who passed by a branch of a tree leaning over a road and decided to remove it, saying to himself, 'By Allah! I will remove from the way of Muslims so that it would not harm them.' On account of this he was admitted to Jannah\".\nAccording to the narration in Al-Bukhari and Muslim: Messenger of Allah (ﷺ) said, \"While a man was walking, he saw a thorny branch on the road, so he removed it and Allah appreciated his action and forgave him\".",
+        "heading": "Chapter: Numerous ways of doing Good",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 127",
+      "inBookRef": "Introduction, Hadith 127",
+      "gradeArabic": ""
+    },
+    {
+      "id": 128,
+      "hadithNumber": "128",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "الثاني عشر‏:‏ عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ ‏ \"‏ من توضأ فأحسن الوضوء، ثم أتى الجمعة، فاستمع وأنصت، غفر له ما بينه وبين الجمعة وزيادة ثلاثة أيام، ومن مس الحصا فقد لغا‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب بيان كثرة طرق الخير‏.‏"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"He who performs his Wudu' perfectly and comes to Jumu'ah prayer and listens (to the Khutbah) silently, the sins which he has committed since the previous Friday plus three more days (i.e., 10 days) will be forgiven for him. One who distracts himself with pebbles during the Khutbah will not get the (Jumu'ah) reward\".\n[Muslim].",
+        "heading": "Chapter: Numerous ways of doing Good",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 128",
+      "inBookRef": "Introduction, Hadith 128",
+      "gradeArabic": ""
+    },
+    {
+      "id": 129,
+      "hadithNumber": "129",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "الثالث عشر‏:‏ عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏ إذا توضأ العبد المسلم، أو المؤمن فغسل وجهه خرج من وجهه كل خطيئة نظر إليها بعينيه مع الماء، أو آخر قطر الماء، فإذا غسل رجليه خرجت كل خطيئة مشتها رجلاه مع الماء أو مع آخر قطر الماء حتى يخرج نقياً من الذنوب‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب بيان كثرة طرق الخير‏.‏"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"When a Muslim or a believer washes his face (in the course of Wudu'), every sin he has committed with his eyes is washed away from his face along with water, or with the last drop of water; when he washes his hands, every sin they wrought is erased from his hands with the water, or with the last drop of water; and when he washes his feet, every sin towards which his feet walked is washed away with water, or with the last drop of water, with the result that he comes out cleansed of all sins\".\n[Muslim].",
+        "heading": "Chapter: Numerous ways of doing Good",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 129",
+      "inBookRef": "Introduction, Hadith 129",
+      "gradeArabic": ""
+    },
+    {
+      "id": 130,
+      "hadithNumber": "130",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "الرابع عشر‏:‏ عنه عن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏ الصلوات الخمس، والجمعة إلى الجمعة، ورمضان إلى رمضان مكفرات لما بينهن إذا اجتنبت الكبائر‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب بيان كثرة طرق الخير‏.‏"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"The five (daily) Salat (prayers), and from one Jumu'ah prayer to the (next) Jumu'ah prayer, and from Ramadan to Ramadan are expiations for the (sins) committed in between (their intervals); provided the major sins are not committed\".\n[Muslim].",
+        "heading": "Chapter: Numerous ways of doing Good",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 130",
+      "inBookRef": "Introduction, Hadith 130",
+      "gradeArabic": ""
+    },
+    {
+      "id": 131,
+      "hadithNumber": "131",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "الخامس عشر‏:‏ عنه قال رسول الله صلى الله عليه وسلم‏:‏ ‏\"‏ ألا أدلكم على ما يمحو الله به الخطايا، ويرفع به الدرجات‏؟‏‏\"‏ قالوا‏:‏ بلى يا رسول الله، قال‏:‏ ‏\"‏ إسباغ الوضوء على المكاره، وكثرة الخطا إلى المساجد، وانتظار الصلاة بعد الصلاة، فذلكم الرباط‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب بيان كثرة طرق الخير‏.‏"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"Should I not direct you to something by which Allah obliterates the sins and elevates (your) ranks.\" They said: \"Yes, O Messenger of Allah\". He said, \"Performing Wudu' properly, even in difficulty, frequently going to the mosque, and waiting eagerly for the next Salat (prayer) after a Salat is over; indeed, that is Ar- Ribat\".\n[Muslim].",
+        "heading": "Chapter: Numerous ways of doing Good",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 131",
+      "inBookRef": "Introduction, Hadith 131",
+      "gradeArabic": ""
+    },
+    {
+      "id": 132,
+      "hadithNumber": "123",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "السادس عشر‏:‏ عن أبي موسى الأشعري رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ ‏ \"‏ من صلى البردين دخل الجنة‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب بيان كثرة طرق الخير‏.‏"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"He who observes the Fajr and 'Asr (prayers) will enter Jannah.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Numerous ways of doing Good",
+        "narrator": "Abu Musa Al-Ash'ari (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 123",
+      "inBookRef": "Introduction, Hadith 132",
+      "gradeArabic": ""
+    },
+    {
+      "id": 133,
+      "hadithNumber": "133",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "السابع عشر‏:‏ عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏‏ \"‏ إذا مرض العبد أو سافر كتب له مثل ما كان يعمل مقيماً صحيحاً‏\"‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب بيان كثرة طرق الخير‏.‏"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"When a slave of Allah suffers from illness or sets on a journey, he is credited with the equal of whatever good works he used to do when he was healthy or at home\".\n[Al-Bukhari].",
+        "heading": "Chapter: Numerous ways of doing Good",
+        "narrator": "Abu Musa Al-Ash'ari (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 133",
+      "inBookRef": "Introduction, Hadith 133",
+      "gradeArabic": ""
+    },
+    {
+      "id": 134,
+      "hadithNumber": "134",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "الثامن عشر‏:‏ عن جابر رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ ‏ \"‏ كل معروف صدقة‏\"‏ ‏(‏‏(‏رواه البخاري، ورواه مسلم من رواية حذيفة رضي الله عنه‏)‏‏)‏‏.‏",
+        "heading": "- باب بيان كثرة طرق الخير‏.‏"
+      },
+      "english": {
+        "hadith": "Jabir (May Allah be pleased with him) reported that he heard Messenger of Allah (ﷺ) saying, \"Every good deed is charity\".\n[Al-Bukhari].\nMuslim has reported the same on the authority of Hudhaifah (May Allah be pleased with him).",
+        "heading": "Chapter: Numerous ways of doing Good",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 134",
+      "inBookRef": "Introduction, Hadith 134",
+      "gradeArabic": ""
+    },
+    {
+      "id": 135,
+      "hadithNumber": "135",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "التاسع عشر‏:‏ عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ ‏\"‏ ما من مسلم يغرس غرساً إلا كان ما أكل منه له صدقة، وما سرق منه له صدقة، ولا يرزؤه أحد إلا كان له صدقة‏\"‏ ‏(‏‏(‏رواه مسلم‏.‏ ‏)‏‏)‏ وفي رواية له‏:‏ ‏\"‏ فلا يغرس المسلم غرساً، فيأكل منه إنسان ولا دابة ولا طير إلا كان له صدقة إلى يوم القيامة‏\"‏‏.‏\nوفي رواية له‏:‏ ‏\"‏ لا يغرس مسلم غرساً، ولا يزرع زرعاً، فيأكل منه إنسان ولا دابة ولا شىء إلا كانت له صدقة‏\"‏ وروياه جميعاً من رواية أنس رضي الله عنه‏.‏",
+        "heading": "- باب بيان كثرة طرق الخير‏.‏"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"When a Muslim plants a tree, whatever is eaten from it is charity from him and whatever is stolen is charity and whatever is subtracted from it is charity\".\n[Muslim].\nAnother narration says: \"If a Muslim plants a tree, or sows a field and men and beasts and birds eat from it, all of it is charity from him\".",
+        "heading": "Chapter: Numerous ways of doing Good",
+        "narrator": "Jabir (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 135",
+      "inBookRef": "Introduction, Hadith 135",
+      "gradeArabic": ""
+    },
+    {
+      "id": 136,
+      "hadithNumber": "136",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "العشرون‏:‏ عنه قال‏:‏ أراد بنو سلمة أن ينقلوا قرب المسجد فبلغ ذلك رسول الله صلى الله عليه وسلم، فقال لهم‏:‏ ‏\"‏ إنه قد بلغني أنكم تريدون أن تنتقلوا قرب المسجد‏؟‏‏\"‏ فقالوا‏:‏ نعم يارسول الله قد أردنا ذلك، فقال‏:‏‏\"‏بني سلمة دياركم؛ تكتب آثاركم ‎، دياركم، تكتب آثاركم‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب بيان كثرة طرق الخير‏.‏"
+      },
+      "english": {
+        "hadith": "The tribe Banu Salimah wanted to move nearer to the mosque. On learning this Messenger of Allah (ﷺ) said to them, \"I heard that you intend to move nearer to the mosque\". They said, \"That is so, O Messenger of Allah, we do want to do that\". He said, \"O Banu Salimah, keep to your homes, your steps (to the mosque) are recorded\".\n[Muslim].\nAnother narration says: \"There is for every step (towards the mosque) a degree (of reward) for you\".\n[Muslim].",
+        "heading": "Chapter: Numerous ways of doing Good",
+        "narrator": "Jabir (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 136",
+      "inBookRef": "Introduction, Hadith 136",
+      "gradeArabic": ""
+    },
+    {
+      "id": 137,
+      "hadithNumber": "137",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "الحادي والعشرون‏:‏ عن أبي المنذر أبي بن كعب رضي الله عنه قال‏:‏ كان رجل لا أعلم رجلاً أبعد من المسجد منه، وكان لا تخطئه صلاة فقيل له، أو فقلت له‏:‏ لو اشتريت حماراً تركبه في الظلماء، وفي الرمضاء، فقال‏:‏ ما يسرني أن منزلي إلى جنب المسجد، إني أريد أن يكتب لي ممشاي إلى المسجد، ورجوعي إذا رجعت إلى أهلي، فقال رسول الله صلى الله عليه وسلم‏:‏ ‏ \"‏قد جمع الله لك ذلك كله‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب بيان كثرة طرق الخير‏.‏"
+      },
+      "english": {
+        "hadith": "There was a man, and I do not know of any other man whose house was farther than his from the mosque, and he never missed Salat (in congregation). It was said to him (or I said to him): \"If you buy a donkey you could ride it in the dark nights and in the burning sand.\" He said: \"I do not like my house to be by the side of the mosque, for I (eagerly) desire that my steps towards the mosque and back from it should be recorded when I return to my family.\" Upon this Messenger of Allah (ﷺ) said, \"Allah has granted you all the rewards for you\".\n[Muslim].\nAnother narration says: \"You will get the reward for what you have anticipated\".",
+        "heading": "Chapter: Numerous ways of doing Good",
+        "narrator": "Ubayy bin Ka'b (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 137",
+      "inBookRef": "Introduction, Hadith 137",
+      "gradeArabic": ""
+    },
+    {
+      "id": 138,
+      "hadithNumber": "138",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "الثاني والعشرون‏:‏ عن أبي محمد عبد الله بن عمرو بن العاص رضي الله عنهما قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ ‏ \"‏أربعون خصلة أعلاها منيحة العنز، ما من عامل يعمل بخصلة منها رجاء ثوابها وتصديق موعودها إلا أدخله الله بها الجنة‏\"‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب بيان كثرة طرق الخير‏.‏"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"There are forty kinds of virtue; the uppermost of them is to lend a (milch) she-goat (to someone in order to benefit from it and then return it). He who practices any of these virtues expecting its reward and relying on the truthfulness of the promise made for it, shall enter Jannah.\"\n[Al-Bukhari].",
+        "heading": "Chapter: Numerous ways of doing Good",
+        "narrator": "Abdullah bin 'Amr bin Al-'as (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 138",
+      "inBookRef": "Introduction, Hadith 138",
+      "gradeArabic": ""
+    },
+    {
+      "id": 139,
+      "hadithNumber": "139",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "الثالث والعشرون‏:‏ عن عدي بن حاتم رضي الله عنه قال‏:‏ سمعت النبي صلى الله عليه وسلم يقول‏:‏ ‏\"‏ اتقوا النار ولو بشق تمرةٍ‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏\nوفي رواية لهما عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ ‏\"‏ ما منكم من أحد إلا سيكلمه ربه ليس بينه وبينه ترجمان فينظر أيمن منه فلا يرى إلا ما قدم، وينظر أشأم منه فلا يرى إلا ما قدم، ينظر بين يديه فلا يرى إلا النار تلقاء وجهه، فاتقوا النار ولو بشق تمرة، فمن لم يجد فبكلمة طيبةٍ‏\"‏‏.‏",
+        "heading": "- باب بيان كثرة طرق الخير‏.‏"
+      },
+      "english": {
+        "hadith": "I heard the Prophet (ﷺ) saying, \"Protect yourself from (Hell) Fire, by giving of half of a date (in charity)\".\n[Al-Bukhari and Muslim].\nIn another narration 'Adi bin Hatim (May Allah be pleased with him) reported Messenger of Allah (ﷺ) as saying: \"Allah will surely speak with everyone of you without an interpreter. He (the man) will look at his right side and will see nothing but (the deeds) which he had done before, and he will look to his left side and will see nothing but (the deeds) which he had done before. Then he will look in front of him and will find nothing but Hell-fire facing him. So protect (yourselves) from (Hell) Fire, by giving in charity even half a date; and if he does not finds it, then with a kind word\".",
+        "heading": "Chapter: Numerous ways of doing Good",
+        "narrator": "'Adi bin Hatim (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 139",
+      "inBookRef": "Introduction, Hadith 139",
+      "gradeArabic": ""
+    },
+    {
+      "id": 140,
+      "hadithNumber": "140",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "الرابع والعشرون‏:‏ عن أنس رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ ‏ \"‏إن الله ليرضى عن العبد أن يأكل الأكلة فيحمده عليها ، أو يشرب الشربة فيحمده عليها‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب بيان كثرة طرق الخير‏.‏"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"Allah will be pleased with His slave who praises Him (i.e., says Al-hamdu lillah) when he eats and praises Him when he drinks\".\n[Muslim].",
+        "heading": "Chapter: Numerous ways of doing Good",
+        "narrator": "Anas (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 140",
+      "inBookRef": "Introduction, Hadith 140",
+      "gradeArabic": ""
+    },
+    {
+      "id": 141,
+      "hadithNumber": "141",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "الخامس والعشرون‏:‏ عن أبي موس رضي الله عنه ، عن النبي صلى الله عليه وسلم قال‏:‏ ‏\"‏على كل مسلم صدقة‏\"‏ قال ‏:‏ أرأيت إن لم يجد‏؟‏ قال‏:‏ أرأيت إن لم يستطع‏؟‏ قال‏:‏ ‏\"‏يعين ذا الحاجة الملهوف‏\"‏ قال‏:‏ أرأيت إن لم يستطع‏؟‏ قال‏:‏ ‏\"‏يأمر بالمعروف أو الخير‏\"‏ قال ‏:‏ أرأيت إن لم يفعل‏؟‏ قال‏:‏ يمسك عن الشر فإنها صدقة‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب بيان كثرة طرق الخير‏.‏"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"Giving in charity is an obligation upon every Muslim\". It was said (to him): \"What about one who does not find (the means) to do so?\" He (ﷺ) said, \"Let him work with his hands, thus doing benefit to himself and give in charity.\" It was said to him: \"What if he does not have (the means) to do so?\" He (ﷺ) said, \"Then let him assist the needy, the aggrieved.\" It was said: \"What about if he cannot even do this?\" He (ﷺ) said, \"Then he should enjoin good.\" He was asked: \"What if he cannot do that?\" He (the Prophet (ﷺ)) said, \"He should then abstain from evil, for verily, that is a charity from him\".\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Numerous ways of doing Good",
+        "narrator": "Abu Musa Al-Ash'ari (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 141",
+      "inBookRef": "Introduction, Hadith 141",
+      "gradeArabic": ""
+    },
+    {
+      "id": 142,
+      "hadithNumber": "142",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "- وعن عائشة رضي الله عنها أن النبي صلى الله عليه وسلم دخل عليها وعندها امرأة قال‏:‏ من هذه‏؟‏ قالت‏:‏ هذه فلانة تذكر من صلاتها قال‏:‏ ‏ \"‏ مه عليكم بما تطيقون، فوالله لا يمل الله حتى تملوا‏\"‏ وكان أحب الدين إليه ما داوم صاحبه عليه‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب في الاقتصاد في العبادة"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) came in when a woman was sitting beside me. He asked me, \"Who is she?\" I said: \"She is the one whose performance of Salat (prayer) has become the talk of the town.\" Addressing her, he (ﷺ) said, \"(What is this!) You are required to take upon yourselves only what you can carry out easily. By Allah, Allah does not withhold His Mercy and forgiveness of you until you neglect and give up (good works). Allah likes the deeds best which a worshipper can carry out constantly\".\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Moderation in Worship",
+        "narrator": "Aishah (May Allah be pleased with her) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 142",
+      "inBookRef": "Introduction, Hadith 142",
+      "gradeArabic": ""
+    },
+    {
+      "id": 143,
+      "hadithNumber": "143",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أنس رضي الله عنه قال‏:‏ جاء ثلاثة رهط إلى بيوت أزواج النبي صلى الله عليه وسلم، يسألون عن عبادة النبي صلى الله عليه وسلم، فلما أخبروا كأنهم تقالوها وقالوا‏:‏ أين نحن من النبي صلى الله عليه وسلم قد غفر الله له تقدم من ذنبه وما تأخر‏.‏ قال أحدهم‏:‏ أما أنا فأصلي الليل أبداً وقال الآخر‏:‏ وأنا أصوم الدهر أبداً ولا أفطر، وقال الآخر‏:‏ وأنا أعتزل النساء فلا أتزوج أبداً، فجاء رسول الله صلى الله عليه وسلم إليهم فقال‏:‏ ‏ \"‏أنتم الذين قلتم كذا وكذا‏؟‏‏!‏ أما والله إني لأخشاكم لله وأتقاكم له لكني أصوم وأفطر، وأصلي وأرقد، وأتزوج النساء، فمن رغب عن سنتي فليس مني‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب في الاقتصاد في العبادة"
+      },
+      "english": {
+        "hadith": "Three men came to the houses of the wives of the Prophet (ﷺ) to inquire about the worship of the Prophet (ﷺ). When they were informed, they considered their worship insignificant and said: \"Where are we in comparison with the Prophet (ﷺ) while Allah has forgiven his past sins and future sins\". One of them said: \"As for me, I shall offer Salat all night long.\" Another said: \"I shall observe Saum (fasting) continuously and shall not break it\". Another said: \"I shall abstain from women and shall never marry\". The Prophet (ﷺ) came to them and said, \"Are you the people who said such and such things? By Allah, I fear Allah more than you do, and I am most obedient and dutiful among you to Him, but still I observe fast and break it; perform Salat and sleep at night and take wives. So whoever turns away from my Sunnah does not belong to me\".\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Moderation in Worship",
+        "narrator": "Anas (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 143",
+      "inBookRef": "Introduction, Hadith 143",
+      "gradeArabic": ""
+    },
+    {
+      "id": 144,
+      "hadithNumber": "144",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن مسعود رضي الله عنه أن النبي صلى الله عليه وسلم قال‏:‏ ‏\"‏هلك المتنطعون‏\"‏ قالها ثلاثاً ‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏",
+        "heading": "- باب في الاقتصاد في العبادة"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"Ruined are those who insist on hardship in matters of the Faith.\" He repeated this three times.\n[Muslim]",
+        "heading": "Chapter: Moderation in Worship",
+        "narrator": "Ibn Mas'ud (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 144",
+      "inBookRef": "Introduction, Hadith 144",
+      "gradeArabic": ""
+    },
+    {
+      "id": 145,
+      "hadithNumber": "145",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن أبي هريرة رضي الله عنه عن النبي صلى الله عليه وسلم قال‏:‏ ‏ \"‏ إن الدين يسر، ولن يشاد الدين إلا غلبه، فسددوا وقاربوا وأبشروا، واستعينوا بالغدوة والروحة وشيء من الدلجة‏\"‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏\nوفي رواية له ‏:‏ ‏ ‏سددوا وقاربوا واغدوا وروحوا، وشيء من الدلجة، القصد القصد تبلغوا‏ ‏‏.‏",
+        "heading": "- باب في الاقتصاد في العبادة"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"The religion (of Islam) is easy, and whoever makes the religion a rigour, it will overpower him. So, follow a middle course (in worship); if you can't do this, do something near to it and give glad tidings and seek help (of Allah) at morn and at dusk and some part of night\".\n[Al-Bukhari].",
+        "heading": "Chapter: Moderation in Worship",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 145",
+      "inBookRef": "Introduction, Hadith 145",
+      "gradeArabic": ""
+    },
+    {
+      "id": 146,
+      "hadithNumber": "146",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أنس رضي الله عنه قال‏:‏ دخل النبي صلى الله عليه وسلم المسجد فإذا حبل ممدود بين الساريتين فقال‏:‏ ‏\"‏ما هذا الحبل‏\"‏ قالوا ‏:‏ هذا حبل لزينب، فإذا فترت تعلقت به‏.‏ فقال النبي صلى الله عليه وسلم ‏\"‏ حلوه، ليصل أحدكم نشاطه فإذا فتر فليرقد‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب في الاقتصاد في العبادة"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) came into the mosque and noticed a rope stretched between two poles. He enquired, \"What is this rope for?\" He was told: \"This is Zainab's rope. When during her voluntary prayer, she begins to feel tired, she grasps it for support\". The Prophet (ﷺ) said, \"Untie it. You should perform prayers so long as you feel active. When you feel tired, you should go to sleep\".\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Moderation in Worship",
+        "narrator": "Anas (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 146",
+      "inBookRef": "Introduction, Hadith 146",
+      "gradeArabic": ""
+    },
+    {
+      "id": 147,
+      "hadithNumber": "147",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عائشة رضي الله عنها أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏ إذا نعس أحدكم وهو يصلي، فليرقد حتى يذهب عنه النوم، فإن أحدكم إذا صلى وهو ناعس لا يدري لعله يذهب ويستغفر فيسب نفسه‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب في الاقتصاد في العبادة"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"When one of you feels drowsy during prayer, let him lie down till drowsiness goes away from him, because when one of you performs prayers while feeling sleepy, he does not know whether he seeks forgiveness or abuses himself\".\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Moderation in Worship",
+        "narrator": "'Aishah (May Allah be pleased with her) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 147",
+      "inBookRef": "Introduction, Hadith 147",
+      "gradeArabic": ""
+    },
+    {
+      "id": 148,
+      "hadithNumber": "148",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي عبد الله جابر بن سمرة رضي الله عنهما قال‏:‏ ‏ \"‏كنت أصلى مع النبي صلى الله عليه وسلم الصلوات، فكانت صلاته قصداً وخطبته قصداً‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب في الاقتصاد في العبادة"
+      },
+      "english": {
+        "hadith": "I used to perform prayer with the Prophet (ﷺ) and his Salat was of a moderate length and his Khutbah too was moderate in length.\n[Muslim].",
+        "heading": "Chapter: Moderation in Worship",
+        "narrator": "Jabir bin Samurah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 148",
+      "inBookRef": "Introduction, Hadith 148",
+      "gradeArabic": ""
+    },
+    {
+      "id": 149,
+      "hadithNumber": "149",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي جحيفة وهب بن عبد الله رضي الله عنه قال‏:‏ آخى النبي صلى الله عليه وسلم بين سلمان وأبى الدرداء ، فزار سلمان أبا الدرداء، فرأى أم الدرداء متبذلة فقال‏:‏ ما شأنك قالت‏:‏ أخوك أبو الدرداء ليس له حاجة في الدنيا، فجاء أبو الدراداء فصنع له طعاماً، فقال له‏:‏ كل فإنى صائم، قال‏:‏ ما أنا بآكل حتى تأكل، فأكل، فلما كان الليل ذهب أبو الدرداء يقوم فقال له‏:‏ نم، فنام، ثم ذهب يقوم فقال له ‏:‏ نم، فلما كان من آخر الليل قال سلمان‏:‏ قم الآن‏:‏ فصليا جميعاً، فقال له سلمان‏:‏ إن لربك عليك حقاً، وإن لنفسك عليك حقاً، ولأهلك عليك حقاً، فأعط كل ذى حق حقه، فأتى النبي صلى الله عليه وسلم فذكر ذلك له، فقال النبي صلى الله عليه وسلم ‏ \"‏صدق سلمان‏\"‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب في الاقتصاد في العبادة"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) made a bond of brotherhood between Salman and Abud-Darda'. Salman paid a visit to Abud-Darda' and found Umm Darda' (his wife) dressed in shabby clothes and asked her why she was in that state. She replied: \"Your brother Abud-Darda' is not interested in (the luxuries of) this world. In the meantime Abud-Darda' came in and prepared a meal for Salman. Salman requested Abud-Darda' to eat (with him) but Abud-Darda' said: \"I am fasting.\" Salman said: \"I am not going to eat unless you eat.\" So, Abud-Darda' ate (with Salman). When it was night and (a part of the night passed), Abud-Darda' got up (to offer the night prayer) but Salman asked him to sleep and Abud-Darda' slept. After some time Abud-Darda' again got up but Salman asked him to sleep. When it was the last hours of the night, Salman asked him to get up and both of them offered (Tahajjud) prayer. Then Salman told Abud-Darda': \"You owe a duty to your Rubb, you owe a duty to your body; you owe a duty to your family; so you should give to every one his due. Abud-Darda' came to the Prophet (ﷺ) and reported the whole story. Prophet (ﷺ) said, \"Salman is right\".\n[Al- Bukhari].",
+        "heading": "Chapter: Moderation in Worship",
+        "narrator": "Abu Juhaifah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 149",
+      "inBookRef": "Introduction, Hadith 149",
+      "gradeArabic": ""
+    },
+    {
+      "id": 150,
+      "hadithNumber": "150",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي محمد عبد الله بن عمرو بن العاص رضي الله عنهما قال‏:‏ أخبر النبي صلى الله عليه وسلم أني أقول‏:‏ والله لأصومن النهار، ولأقومن الليل ماعشت، فقال رسول الله صلى الله عليه وسلم ‏:‏ أنت الذي تقول ذلك‏؟‏ فقلت له‏:‏ قد قلته بأبى أنت وأمى يا رسول الله‏.‏ قال‏:‏‏\"‏فإنك لا تستطيع ذلك؛ فصم وأفطر، ونم وقم، وصم من الشهر ثلاثة أيام فإن الحسنة بعشر أمثالها، وذلك مثل صيام الدهر‏\"‏ قلت‏:‏ فإنى أطيق أفضل من ذلك قال‏:‏ فصم يوما وأفطر يومين، قلت‏:‏ فإنى أطيق أفضل من ذلك، قال‏:‏ ‏\"‏فصم يوماً وأفطر يوماً، فذلك صيام داود صلى الله عليه وسلم، وهو أعدل الصيام‏\"‏‏.‏ وفي رواية‏:‏ ‏\"‏وهو أفضل الصيام‏\"‏ فقلت ‏:‏ فإني أطيق أفضل من ذلك‏.‏ فقال رسول الله صلى الله عليه وسلم‏:‏ ‏\"‏ لا أفضل من ذلك‏\"‏ ولأن أكون قبلت الثلاثة الأيام التي قال رسول الله صلى الله عليه وسلم أحب إلي من أهلي وما لي‏.‏ وفي رواية‏:‏ ‏\"‏ألم أخبر أنك تصوم النهار وتقوم الليل‏؟‏‏\"‏ قلت ‏:‏ بلى يا رسول الله قال‏:‏ ‏\"‏فلا تفعل‏:‏ صم وأفطر ، ونم وقم فإن لجسدك عليك حقاً، وإن لعينيك عليك حقاً، وإن لزوجك عليك حقاً، وإن لزورك عليك حقاً، وإن بحسبك أن تصوم في كل شهر ثلاثة أيام ، فإن لك بكل حسنة عشر أمثالها، فإن ذلك صيام الدهر‏\"‏ فشددت فشدد علي، قلت‏:‏ يا رسول الله إني أجد قوة، قال‏:‏ ‏\"‏صم صيام نبي الله داود ولا تزد عليه‏\"‏ قلت‏:‏ وما كان صيام داود‏؟‏ قال‏:‏ ‏\"‏نصف الدهر‏\"‏ فكان عبد الله يقول بعدما كبر‏:‏ يا ليتني قبلت رخصة رسول الله صلى الله عليه وسلم‏.‏ وفي رواية‏:‏ ‏\"‏ ألم أخبر أنك تصوم الدهر، وتقرأ القرآن كل ليلةٍ‏؟‏‍‍‍‍‍‍‏\"‏ فقلت‏:‏ بلى يا رسول الله، ولم أرد بذلك إلا الخير قال‏:‏ ‏\"‏فصم صوم نبي الله داود، فإنه كان أعبد الناس، واقرأِ القرآن كل شهرٍ‏\"‏ قلت‏:‏ يا نبي الله إني أطيق أفضل من ذلك‏؟‏ قال‏:‏ ‏\"‏فاقرأه في كل عشرين‏\"‏ قلت‏:‏ يا نبي الله إني أطيق أفضل من ذلك‏؟‏ قال‏:‏ ‏\"‏فاقرأه في كل عشر‏\"‏ قلت يا نبي الله إني أطيق أفضل من ذلك‏؟‏ قال‏:‏ ‏\"‏فاقرأه في كل سبع ولا تزد على ذلك‏\"‏‏.‏ فشددت فشدد علي ، وقال لي النبي صلى الله عليه وسلم‏:‏ ‏\"‏إنك لا تدري لعلك يطول بك عمر‏\"‏ قال‏:‏ فصرت إلى الذي قال لي النبي صلى الله عليه وسلم، فلما كبرت وددت أني كنت قبلت رخصة نبي الله صلى الله عليه وسلم‏.‏ وفي رواية‏:‏ ‏\"‏ وإن لولدك عليك حقاً‏\"‏ وفي رواية‏:‏ ‏\"‏ لا صام من صام الأبد‏\"‏ ثلاثاً‏.‏ وفي رواية‏:‏ ‏\"‏أحب الصيام إلى الله تعالى صيام داود، وأحب الصلاة إلى الله تعالى صلاة داود‏:‏ كان ينام نصف الليل، ويقوم ثلثه، وينام سدسه، وكان يصوم يوما ويفطر يوماً، ولا يفر إذا لاقى‏\"‏‏.‏ وفي رواية‏:‏ أنكحني أبي امرأة ذات حسب، وكان يتعاهد كنته-أي ‏:‏ امرأة ولده- فيسألها عن بعلها، فتقول له ‏:‏ نعم الرجل من رجل لم ييطأ لنا فراشاً ولم يفتش لنا كنفاً منذ أتيناه‏.‏ فلما طال ذلك عليه ذكر ذلك للنبي صلى الله عليه وسلم‏.‏ فقال‏:‏ ‏\"‏القنى به‏\"‏ فلقيته بعد ذلك فقال‏:‏ ‏\"‏كيف تصوم‏؟‏‏\"‏ قلت كل يوم، قال‏:‏ ‏\"‏وكيف تختم‏؟‏‏\"‏ قلت‏:‏ كل ليلةٍ، وذكر نحون ما سبق ، وكان يقرأ على بعض أهله السبع الذي يقرؤه، يعرضه من النهار ليكون أخف عليه بالليل، وإذا أراد أن يتقوى أفطر أياماً وأحصى وصام مثلهن كراهية أن يترك شيئاً فارق عليه النبي صلى الله عليه وسلم‏.‏ كل هذه الروايات صحيحة معظمها في الصحيحين وقليل منها في أحدهما‏.‏ ‏.‏",
+        "heading": "- باب في الاقتصاد في العبادة"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) was informed that I said that I would perform prayers the whole night and observe fasting every day as long as I live. Messenger of Allah (ﷺ) said, \"Is it you who said this?\" I said to him, \"O Messenger of Allah! I ransom you with my parents, it is I who said that.\" Messenger of Allah (ﷺ) said, \"You will not be able to do that. Observe fast and break it; sleep and get up for prayer, and observe fast for three days during the month; for every good is multiplied ten times and that will be equal to fasting the whole year.\" I said, \"O Messenger of Allah! I can do more than that.\" He said, \"Observe fast one day and leave off the next two days.\" I said, \"O Messenger of Allah! I have strength to do more than that.\" Messenger of Allah (ﷺ) said, \"Observe fast every other day, and that is the fasting of Dawud (ﷺ) and that is the most moderate fasting\".\nAccording to another narration: Messenger of Allah (ﷺ) said, \"That is the best fasting.\" I said, \"But I am capable of doing more than this\". Thereupon, Messenger of Allah (ﷺ) said, \"There is nothing better than this.\" 'Abdullah bin 'Amr (May Allah be pleased with them) said (when he grew old): \"Had I accepted the three days (fasting during every month) as the Messenger of Allah had said, it would have been dearer to me than my family and my property\".\nIn another narration 'Abdullah is reported to have said: Messenger of Allah (ﷺ) said to me, \"O 'Abdullah! Have I not been informed that you observe fast during the day and offer prayer all the night.\" I replied, \"Yes, O Messenger of Allah!\" Messenger of Allah (ﷺ) said, \"Don't do that. Observe fast for few days and then leave off for few days, perform prayers and also sleep at night, as your body has a right upon you, and your eyes have a right upon you; and your wife has a right upon you; your visitors have a right upon you. It is sufficient for you to observe fast three days in a month, as the reward of good deeds is multiplied ten times, so it will be like fasting the whole year.\" I insisted (on fasting) and so I was given a hard instruction. I said, \"O Messenger of Allah! I have strength.\" Messenger of Allah (ﷺ) said, \"Observe fast like the fasting of Prophet Dawud (ﷺ); and do not fast more than that.\" I said: \"How was the fasting of Prophet Dawud?\" He (ﷺ) said, \"Half of the year (i.e., he used to fast on every alternate day).\"\nAfterwards when 'Abdullah (May Allah be pleased with him) grew old, he used to say: \"Would that I had availed myself of the concession granted to me by Messenger of Allah.\"\nIn another narration 'Abdullah is reported to have said: Messenger of Allah (ﷺ) said, \"I have been informed that you observe fast continuously and recite (the whole of the Qur'an) every night.\" I said, \"Messenger of Allah! It is right, but I covet thereby nothing but good,\" whereupon he (ﷺ) said, \"Then observe fasts like the fasting of Prophet Dawud (ﷺ) as he was the most ardent worshipper of Allah; recite the Qur'an once every month.\" I said, \"O Prophet of Allah! I am capable of doing more than that.\" He said, \"Then recite it (the complete Qur'an) in every twenty days.\" I said, \"O Prophet of Allah I am capable of reciting more than that.\" He said, \"Then recite it once in every ten days.\" I said, \"O Prophet of Allah! I am capable of reciting more than that.\" He said, \"Then recite it once in every seven days, but not recite more than that.\" The Prophet of Allah also said to me, \"You do not know, you may have a longer life\". When I grew old I wished I had availed myself of the concession (granted to me by) the Prophet of Allah.\nIn another narration 'Abdullah is reported to have said: Messenger of Allah (ﷺ) said, \"The best fasting with Allah is that of (Prophet) Dawud, and the best prayer with Allah is that of Dawud (ﷺ) for he would sleep half of the night and stand for prayer for the third of it and (then) would sleep sixth part of it; he observed fast one day and leave off the other. He would not flee on meeting the enemy\".\nIn another narration 'Abdullah is reported to have said: My father helped me marry a noble woman and he used to inquire of his daughter-in-law regarding her husband. She would say: \"He is, indeed, a fine man. Since I have come to him, he has neither stepped on my bed nor he has had sexual intercourse with me\". When this state of affairs lasted for some time, my father mentioned the matter to Messenger of Allah (ﷺ) who directed my father saying, \"Send him to me\". I went to him accordingly. He asked me, \"How often do you observe fast?\" I replied; \"Daily\". He asked me, \"How long do you take in reading the Noble Qur'an completely.\" I said, \"Once every night\". Then he narrated the whole story. He (in his old age) would recite one seventh of his nightly recitation to some members of his family during the day to lighten his task at night. Whenever he wished to have a relief from his fast on alternate days, he would give up fasting for a few days and make up deficiency later by observing the number of fasts he had missed. He would not give up the number of fasts altogether because he did not like to abandon what he had settled with Messenger of Allah (ﷺ).",
+        "heading": "Chapter: Moderation in Worship",
+        "narrator": "'Abdullah bin 'Amr bin Al-'as (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 150",
+      "inBookRef": "Introduction, Hadith 150",
+      "gradeArabic": ""
+    }
+  ]
+}

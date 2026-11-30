@@ -1,0 +1,1265 @@
+{
+  "book": {
+    "slug": "ibnmajah",
+    "name": "Sunan Ibn Majah",
+    "arabicName": "سنن ابن ماجه",
+    "languagePair": "arabic_english",
+    "hadithCount": 4345
+  },
+  "page": 81,
+  "perPage": 50,
+  "total": 4345,
+  "totalPages": 87,
+  "hadiths": [
+    {
+      "id": 49284,
+      "hadithNumber": "3998",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا بِشْرُ بْنُ هِلاَلٍ الصَّوَّافُ، حَدَّثَنَا عَبْدُ الْوَارِثِ بْنُ سَعِيدٍ، عَنْ سُلَيْمَانَ التَّيْمِيِّ، ح وَحَدَّثَنَا عَمْرُو بْنُ رَافِعٍ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ الْمُبَارَكِ، عَنْ سُلَيْمَانَ التَّيْمِيِّ، عَنْ أَبِي عُثْمَانَ النَّهْدِيِّ، عَنْ أُسَامَةَ بْنِ زَيْدٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ مَا أَدَعُ بَعْدِي فِتْنَةً أَضَرَّ عَلَى الرِّجَالِ مِنَ النِّسَاءِ ‏\"‏ ‏.‏",
+        "heading": "باب فِتْنَةِ النِّسَاءِ"
+      },
+      "english": {
+        "hadith": "“I am not leaving behind me any tribulation that is more harmful to men than women.”",
+        "heading": "Chapter: The tribulation of women",
+        "narrator": "It was narrated from Usamah bin Zaid that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3998",
+      "inBookRef": "Book 36, Hadith 73",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49285,
+      "hadithNumber": "3999",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَعَلِيُّ بْنُ مُحَمَّدٍ، قَالاَ حَدَّثَنَا وَكِيعٌ، عَنْ خَارِجَةَ بْنِ مُصْعَبٍ، عَنْ زَيْدِ بْنِ أَسْلَمَ، عَنْ عَطَاءِ بْنِ يَسَارٍ، عَنْ أَبِي سَعِيدٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ مَا مِنْ صَبَاحٍ إِلاَّ وَمَلَكَانِ يُنَادِيَانِ وَيْلٌ لِلرِّجَالِ مِنَ النِّسَاءِ وَوَيْلٌ لِلنِّسَاءِ مِنَ الرِّجَالِ ‏\"‏ ‏.‏",
+        "heading": "باب فِتْنَةِ النِّسَاءِ"
+      },
+      "english": {
+        "hadith": "“No morning comes but two angels call out: ‘Woe to men from women, and woe to women from men.’”",
+        "heading": "Chapter: The tribulation of women",
+        "narrator": "It was narrated from Abu Sa’eed that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3999",
+      "inBookRef": "Book 36, Hadith 74",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49286,
+      "hadithNumber": "4000",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عِمْرَانُ بْنُ مُوسَى اللَّيْثِيُّ، حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ، حَدَّثَنَا عَلِيُّ بْنُ زَيْدِ بْنِ جُدْعَانَ، عَنْ أَبِي نَضْرَةَ، عَنْ أَبِي سَعِيدٍ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَامَ خَطِيبًا فَكَانَ فِيمَا قَالَ ‏ \"‏ إِنَّ الدُّنْيَا خَضِرَةٌ حُلْوَةٌ وَإِنَّ اللَّهَ مُسْتَخْلِفُكُمْ فِيهَا فَنَاظِرٌ كَيْفَ تَعْمَلُونَ أَلاَ فَاتَّقُوا الدُّنْيَا وَاتَّقُوا النِّسَاءَ ‏\"‏ ‏.‏",
+        "heading": "باب فِتْنَةِ النِّسَاءِ"
+      },
+      "english": {
+        "hadith": "“This world is fresh and sweet, and Allah will make your successive generations therein, so look at what you do and beware of (the temptations of) this world and beware of (the temptations of) women.”",
+        "heading": "Chapter: The tribulation of women",
+        "narrator": "It was narrated from Abu Sa’eed that the Messenger of Allah (ﷺ) stood up to deliver a sermon and one of the things that he said was:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4000",
+      "inBookRef": "Book 36, Hadith 75",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49287,
+      "hadithNumber": "4001",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَعَلِيُّ بْنُ مُحَمَّدٍ، قَالاَ حَدَّثَنَا عُبَيْدُ اللَّهِ بْنُ مُوسَى، عَنْ مُوسَى بْنِ عُبَيْدَةَ، عَنْ دَاوُدَ بْنِ مُدْرِكٍ، عَنْ عُرْوَةَ بْنِ الزُّبَيْرِ، عَنْ عَائِشَةَ، قَالَتْ بَيْنَمَا رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ جَالِسٌ فِي الْمَسْجِدِ إِذْ دَخَلَتِ امْرَأَةٌ مِنْ مُزَيْنَةَ تَرْفُلُ فِي زِينَةٍ لَهَا فِي الْمَسْجِدِ فَقَالَ النَّبِيُّ ـ صلى الله عليه وسلم ـ ‏\"‏ يَا أَيُّهَا النَّاسُ انْهَوْا نِسَاءَكُمْ عَنْ لُبْسِ الزِّينَةِ وَالتَّبَخْتُرِ فِي الْمَسْجِدِ فَإِنَّ بَنِي إِسْرَائِيلَ لَمْ يُلْعَنُوا حَتَّى لَبِسَ نِسَاؤُهُمُ الزِّينَةَ وَتَبَخْتَرْنَ فِي الْمَسَاجِدِ ‏\"‏ ‏.‏",
+        "heading": "باب فِتْنَةِ النِّسَاءِ"
+      },
+      "english": {
+        "hadith": "“While the Messenger of Allah (ﷺ) was sitting in the mosque, a woman from Muzainah (tribe) entered, trailing her garment in the mosque. The Prophet (ﷺ) said: ‘O people, tell your women not to wear their adornments and show pride in the mosque, for the Children of Israel were not cursed until their women wore adornments and walked proudly in their places of worship.’”",
+        "heading": "Chapter: The tribulation of women",
+        "narrator": "It was narrated that ‘Aishah said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4001",
+      "inBookRef": "Book 36, Hadith 76",
+      "gradeArabic": ""
+    },
+    {
+      "id": 28356,
+      "hadithNumber": "4002",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ عَاصِمٍ، عَنْ مَوْلَى أَبِي رُهْمٍ، - وَاسْمُهُ عُبَيْدٌ - أَنَّ أَبَا هُرَيْرَةَ، لَقِيَ امْرَأَةً مُتَطَيِّبَةً تُرِيدُ الْمَسْجِدَ فَقَالَ يَا أَمَةَ الْجَبَّارِ أَيْنَ تُرِيدِينَ قَالَتِ الْمَسْجِدَ قَالَ وَلَهُ تَطَيَّبْتِ قَالَتْ نَعَمْ ‏.‏ قَالَ فَإِنِّي سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ أَيُّمَا امْرَأَةٍ تَطَيَّبَتْ ثُمَّ خَرَجَتْ إِلَى الْمَسْجِدِ لَمْ تُقْبَلْ لَهَا صَلاَةٌ حَتَّى تَغْتَسِلَ ‏\"‏ ‏.‏",
+        "heading": "باب فِتْنَةِ النِّسَاءِ"
+      },
+      "english": {
+        "hadith": "“O slavewoman of the Compeller, where are you headed?” She said: “To the mosque.” He said: “And have you put on perfume for that?” She said: “Yes.” He said: “I heard the Messenger of Allah (ﷺ) say: ‘Any woman who puts on perfume then goes out to the mosque, no prayer will be accepted from her until she takes a bath.’”",
+        "heading": "Chapter: The tribulation of women",
+        "narrator": "It was narrated that Abu Hurairah met a woman who was wearing perfume and heading for the mosque. He said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4002",
+      "inBookRef": "Book 36, Hadith 77",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49288,
+      "hadithNumber": "4003",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ رُمْحٍ، أَنْبَأَنَا اللَّيْثُ بْنُ سَعْدٍ، عَنِ ابْنِ الْهَادِ، عَنْ عَبْدِ اللَّهِ بْنِ دِينَارٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ، عَنْ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ أَنَّهُ قَالَ ‏\"‏ يَا مَعْشَرَ النِّسَاءِ تَصَدَّقْنَ وَأَكْثِرْنَ مِنَ الاِسْتِغْفَارِ فَإِنِّي رَأَيْتُكُنَّ أَكْثَرَ أَهْلِ النَّارِ ‏\"‏ ‏.‏ فَقَالَتِ امْرَأَةٌ مِنْهُنَّ جَزْلَةٌ وَمَا لَنَا يَا رَسُولَ اللَّهِ أَكْثَرَ أَهْلِ النَّارِ قَالَ ‏\"‏ تُكْثِرْنَ اللَّعْنَ وَتَكْفُرْنَ الْعَشِيرَ مَا رَأَيْتُ مِنْ نَاقِصَاتِ عَقْلٍ وَدِينٍ أَغْلَبَ لِذِي لُبٍّ مِنْكُنَّ ‏\"‏ ‏.‏ قَالَتْ يَا رَسُولَ اللَّهِ وَمَا نُقْصَانُ الْعَقْلِ وَالدِّينِ قَالَ ‏\"‏ أَمَّا نُقْصَانُ الْعَقْلِ فَشَهَادَةُ امْرَأَتَيْنِ تَعْدِلُ شَهَادَةَ رَجُلٍ فَهَذَا مِنْ نُقْصَانِ الْعَقْلِ وَتَمْكُثُ اللَّيَالِيَ مَا تُصَلِّي وَتُفْطِرُ فِي رَمَضَانَ فَهَذَا مِنْ نُقْصَانِ الدِّينِ ‏\"‏ ‏.‏",
+        "heading": "باب فِتْنَةِ النِّسَاءِ"
+      },
+      "english": {
+        "hadith": "“O women, give in charity and pray a great deal for forgiveness, for I have seen that you form the majority of the people of Hell.” A woman who was very wise said: “Why is it, O Messenger of Allah, that we form the majority of the people of Hell?” He said: “You curse a great deal and you are ungrateful to your husbands, and I have never seen anyone lacking in discernment and religion more overwhelming to a man of wisdom than you.” She said: “O Messenger of Allah, what is this lacking in discernment and religion?” He said: “The lack of discernment is the fact that the testimony of two women is equal to the testimony of one man; this is the lack of reason. And (a woman) spends several nights when she does not pray, and she does not fast in Ramadhan, and this is the lack in religion.”",
+        "heading": "Chapter: The tribulation of women",
+        "narrator": "It was narrated from ‘Abdullah bin ‘Umar that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4003",
+      "inBookRef": "Book 36, Hadith 78",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49289,
+      "hadithNumber": "4004",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا مُعَاوِيَةُ بْنُ هِشَامٍ، عَنْ هِشَامِ بْنِ سَعْدٍ، عَنْ عَمْرِو بْنِ عُثْمَانَ، عَنْ عَاصِمِ بْنِ عُمَرَ بْنِ عُثْمَانَ، عَنْ عُرْوَةَ، عَنْ عَائِشَةَ، قَالَتْ سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ مُرُوا بِالْمَعْرُوفِ وَانْهَوْا عَنِ الْمُنْكَرِ قَبْلَ أَنْ تَدْعُوا فَلاَ يُسْتَجَابَ لَكُمْ ‏\"‏ ‏.‏",
+        "heading": "باب الأَمْرِ بِالْمَعْرُوفِ وَالنَّهْىِ عَنِ الْمُنْكَرِ"
+      },
+      "english": {
+        "hadith": "“I heard the Messenger of Allah (ﷺ) say: ‘enjoin what is good and forbid what is evil, before you call and you are not answered.’”",
+        "heading": "Chapter: Enjoining what is good and forbidding what is evil",
+        "narrator": "It was narrated that ‘Aishah said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4004",
+      "inBookRef": "Book 36, Hadith 79",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49290,
+      "hadithNumber": "4005",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ نُمَيْرٍ، وَأَبُو أُسَامَةَ عَنْ إِسْمَاعِيلَ بْنِ أَبِي خَالِدٍ، عَنْ قَيْسِ بْنِ أَبِي حَازِمٍ، قَالَ قَامَ أَبُو بَكْرٍ فَحَمِدَ اللَّهَ وَأَثْنَى عَلَيْهِ ثُمَّ قَالَ يَا أَيُّهَا النَّاسُ إِنَّكُمْ تَقْرَءُونَ هَذِهِ الآيَةَ ‏‏{يَا أَيُّهَا الَّذِينَ آمَنُوا عَلَيْكُمْ أَنْفُسَكُمْ لاَ يَضُرُّكُمْ مَنْ ضَلَّ إِذَا اهْتَدَيْتُمْ}‏ وَإِنَّا سَمِعْنَا رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ إِنَّ النَّاسَ إِذَا رَأَوُا الْمُنْكَرَ لاَ يُغَيِّرُونَهُ أَوْشَكَ أَنْ يَعُمَّهُمُ اللَّهُ بِعِقَابِهِ ‏\" ‏ ‏.‏ قَالَ أَبُو أُسَامَةَ مَرَّةً أُخْرَى فَإِنِّي سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ ‏.‏",
+        "heading": "باب الأَمْرِ بِالْمَعْرُوفِ وَالنَّهْىِ عَنِ الْمُنْكَرِ"
+      },
+      "english": {
+        "hadith": "“Abu Bakr stood up and praised and glorified Allah, then he said: ‘O people, you recite this Verse – “O you who believe! Take care of your own selves. If you follow the (right) guidance no hurt can come to you from those who are in error.”[5:105] – but I heard the Messenger of Allah (ﷺ) say: ‘If people see some evil but do not change it, soon Allah will send His punishment upon them all.’” (One of the narrators) Abu Usamah repeated: \"Indeed I heard that Messenger of Allah (ﷺ) say.\"",
+        "heading": "Chapter: Enjoining what is good and forbidding what is evil",
+        "narrator": "It was narrated that Qais bin Abu Hazim said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4005",
+      "inBookRef": "Book 36, Hadith 80",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49291,
+      "hadithNumber": "4006",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ مَهْدِيٍّ، حَدَّثَنَا سُفْيَانُ، عَنْ عَلِيِّ بْنِ بَذِيمَةَ، عَنْ أَبِي عُبَيْدَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِنَّ بَنِي إِسْرَائِيلَ لَمَّا وَقَعَ فِيهِمُ النَّقْصُ كَانَ الرَّجُلُ يَرَى أَخَاهُ عَلَى الذَّنْبِ فَيَنْهَاهُ عَنْهُ فَإِذَا كَانَ الْغَدُ لَمْ يَمْنَعْهُ مَا رَأَى مِنْهُ أَنْ يَكُونَ أَكِيلَهُ وَشَرِيبَهُ وَخَلِيطَهُ فَضَرَبَ اللَّهُ قُلُوبَ بَعْضِهِمْ بِبَعْضٍ وَنَزَلَ فِيهِمُ الْقُرْآنُ فَقَالَ ‏‏{لُعِنَ الَّذِينَ كَفَرُوا مِنْ بَنِي إِسْرَائِيلَ عَلَى لِسَانِ دَاوُدَ وَعِيسَى ابْنِ مَرْيَمَ}‏ حَتَّى بَلَغَ ‏‏{وَلَوْ كَانُوا يُؤْمِنُونَ بِاللَّهِ وَالنَّبِيِّ وَمَا أُنْزِلَ إِلَيْهِ مَا اتَّخَذُوهُمْ أَوْلِيَاءَ وَلَكِنَّ كَثِيرًا مِنْهُمْ فَاسِقُونَ }‏ ‏\"‏ ‏.‏ قَالَ وَكَانَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ مُتَّكِئًا فَجَلَسَ وَقَالَ ‏\"‏ لاَ حَتَّى تَأْخُذُوا عَلَى يَدَىِ الظَّالِمِ فَتَأْطِرُوهُ عَلَى الْحَقِّ أَطْرًا ‏\"‏ ‏.‏\nحَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا أَبُو دَاوُدَ، - أَمْلاَهُ عَلَىَّ - حَدَّثَنَا مُحَمَّدُ بْنُ أَبِي الْوَضَّاحِ، عَنْ عَلِيِّ بْنِ بَذِيمَةَ، عَنْ أَبِي عُبَيْدَةَ، عَنْ عَبْدِ اللَّهِ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ بِمِثْلِهِ ‏.‏",
+        "heading": "باب الأَمْرِ بِالْمَعْرُوفِ وَالنَّهْىِ عَنِ الْمُنْكَرِ"
+      },
+      "english": {
+        "hadith": "“When the Children of Isral became deficient in religious commitment, a man would see his brother committing sin and would tell him not to do it, but the next day, what he had seen him do did not prevent him from eating or drinking with him, or mixing with him. So Allah made the hearts of those who did not commit sin like the hearts of those who did, and He revealed Qur’an concerning them and said: “Those among the Children of Israel who disbelieved were cursed by the tongue of David and ‘Eisa, son of Maryam” until he reached: “And had they believed in Allah, and in the Prophet and in what has been revealed to him, never would they have taken them (the disbelievers) as their friends; but many of them are disobedient (to Allah).”[5:78-81] The Messenger of Allah (ﷺ) sat up and said: \"No, not until they take the hand of the wrongdoer (i.e. restrain him] and force him to follow the right way.\"",
+        "heading": "Chapter: Enjoining what is good and forbidding what is evil",
+        "narrator": "It was narrated from Abu ‘Ubaidah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4006",
+      "inBookRef": "Book 36, Hadith 81",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49292,
+      "hadithNumber": "4007",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عِمْرَانُ بْنُ مُوسَى، أَنْبَأَنَا حَمَّادُ بْنُ زَيْدٍ، حَدَّثَنَا عَلِيُّ بْنُ زَيْدِ بْنِ جُدْعَانَ، عَنْ أَبِي نَضْرَةَ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَامَ خَطِيبًا فَكَانَ فِيمَا قَالَ ‏ \"‏ أَلاَ لاَ يَمْنَعَنَّ رَجُلاً هَيْبَةُ النَّاسِ أَنْ يَقُولَ بِحَقٍّ إِذَا عَلِمَهُ ‏\" ‏ ‏.‏ قَالَ فَبَكَى أَبُو سَعِيدٍ وَقَالَ قَدْ وَاللَّهِ رَأَيْنَا أَشْيَاءَ فَهِبْنَا ‏.‏",
+        "heading": "باب الأَمْرِ بِالْمَعْرُوفِ وَالنَّهْىِ عَنِ الْمُنْكَرِ"
+      },
+      "english": {
+        "hadith": "“Indeed, fear of people should not prevent a man from speaking the truth, if he knows it.” Then Abu Sa'eed wept and said: \"By Allah, we have seen things that made us scared (and we did not speak up).\"",
+        "heading": "Chapter: Enjoining what is good and forbidding what is evil",
+        "narrator": "It was narrated from Abu Sa’eed Al-Khudri that the Messenger of Allah (ﷺ) stood up to deliver a sermon, and one of the things he said was:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4007",
+      "inBookRef": "Book 36, Hadith 82",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49293,
+      "hadithNumber": "4008",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ نُمَيْرٍ، وَأَبُو مُعَاوِيَةَ عَنِ الأَعْمَشِ، عَنْ عَمْرِو بْنِ مُرَّةَ، عَنْ أَبِي الْبَخْتَرِيِّ، عَنْ أَبِي سَعِيدٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ لاَ يَحْقِرْ أَحَدُكُمْ نَفْسَهُ ‏\"‏ ‏.‏ قَالُوا يَا رَسُولَ اللَّهِ كَيْفَ يَحْقِرُ أَحَدُنَا نَفْسَهُ قَالَ ‏\"‏ يَرَى أَمْرًا لِلَّهِ عَلَيْهِ فِيهِ مَقَالٌ ثُمَّ لاَ يَقُولُ فِيهِ فَيَقُولُ اللَّهُ عَزَّ وَجَلَّ لَهُ يَوْمَ الْقِيَامَةِ مَا مَنَعَكَ أَنْ تَقُولَ فِي كَذَا وَكَذَا فَيَقُولُ خَشْيَةُ النَّاسِ ‏.‏ فَيَقُولُ فَإِيَّاىَ كُنْتَ أَحَقَّ أَنْ تَخْشَى ‏\"‏ ‏.‏",
+        "heading": "باب الأَمْرِ بِالْمَعْرُوفِ وَالنَّهْىِ عَنِ الْمُنْكَرِ"
+      },
+      "english": {
+        "hadith": "“No one of you should belittle himself.” They said: “O Messenger of Allah, how could anyone of us belittle himself?” He said: “If he sees something concerning which he should speak out for the sake of Allah but does not say anything. Allah will say to him on the Day of Resurrection: “What prevented you from speaking concerning such and such?” He will say: “Fear of the people.” (Allah) will say: “Rather you should have feared Me.”",
+        "heading": "Chapter: Enjoining what is good and forbidding what is evil",
+        "narrator": "It was narrated from Abu Sa’eed that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4008",
+      "inBookRef": "Book 36, Hadith 83",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49294,
+      "hadithNumber": "4009",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، عَنْ إِسْرَائِيلَ، عَنْ أَبِي إِسْحَاقَ، عَنْ عُبَيْدِ اللَّهِ بْنِ جَرِيرٍ، عَنْ أَبِيهِ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ مَا مِنْ قَوْمٍ يُعْمَلُ فِيهِمْ بِالْمَعَاصِي هُمْ أَعَزُّ مِنْهُمْ وَأَمْنَعُ لاَ يُغَيِّرُونَ إِلاَّ عَمَّهُمُ اللَّهُ بِعِقَابٍ ‏\"‏ ‏.‏",
+        "heading": "باب الأَمْرِ بِالْمَعْرُوفِ وَالنَّهْىِ عَنِ الْمُنْكَرِ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) said: ‘There is no people among whom sins are committed when they are stronger and of a higher status (i.e. they have the power and ability to stop the sinners) and they do not change them, but Allah will send His punishment upon them all.’”",
+        "heading": "Chapter: Enjoining what is good and forbidding what is evil",
+        "narrator": "It was narrated from ‘Ubaidullah bin Jarir that his father said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4009",
+      "inBookRef": "Book 36, Hadith 84",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49295,
+      "hadithNumber": "4010",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا سُوَيْدُ بْنُ سَعِيدٍ، حَدَّثَنَا يَحْيَى بْنُ سُلَيْمٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُثْمَانَ بْنِ خُثَيْمٍ، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرٍ، قَالَ لَمَّا رَجَعَتْ إِلَى رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ مُهَاجِرَةُ الْبَحْرِ قَالَ ‏ \"‏ أَلاَ تُحَدِّثُونِي بِأَعَاجِيبِ مَا رَأَيْتُمْ بِأَرْضِ الْحَبَشَةِ ‏\"‏ ‏.‏ قَالَ فِتْيَةٌ مِنْهُمْ بَلَى يَا رَسُولَ اللَّهِ بَيْنَا نَحْنُ جُلُوسٌ مَرَّتْ بِنَا عَجُوزٌ مِنْ عَجَائِزِ رَهَابِينِهِمْ تَحْمِلُ عَلَى رَأْسِهَا قُلَّةً مِنْ مَاءٍ فَمَرَّتْ بِفَتًى مِنْهُمْ فَجَعَلَ إِحْدَى يَدَيْهِ بَيْنَ كَتِفَيْهَا ثُمَّ دَفَعَهَا فَخَرَّتْ عَلَى رُكْبَتَيْهَا فَانْكَسَرَتْ قُلَّتُهَا فَلَمَّا ارْتَفَعَتِ الْتَفَتَتْ إِلَيْهِ فَقَالَتْ سَوْفَ تَعْلَمُ يَا غُدَرُ إِذَا وَضَعَ اللَّهُ الْكُرْسِيَّ وَجَمَعَ الأَوَّلِينَ وَالآخِرِينَ وَتَكَلَّمَتِ الأَيْدِي وَالأَرْجُلُ بِمَا كَانُوا يَكْسِبُونَ فَسَوْفَ تَعْلَمُ كَيْفَ أَمْرِي وَأَمْرُكَ عِنْدَهُ غَدًا ‏.‏ قَالَ يَقُولُ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏\"‏ صَدَقَتْ صَدَقَتْ كَيْفَ يُقَدِّسُ اللَّهُ أُمَّةً لاَ يُؤْخَذُ لِضَعِيفِهِمْ مِنْ شَدِيدِهِمْ ‏\"‏ ‏.‏",
+        "heading": "باب الأَمْرِ بِالْمَعْرُوفِ وَالنَّهْىِ عَنِ الْمُنْكَرِ"
+      },
+      "english": {
+        "hadith": "“When the emigrants who had crossed the sea came back to the Messenger of Allah (ﷺ), he said: ‘Why don’t you tell me of the strange things that you saw in the land of Abyssinia?’ Some young men among them said: ‘Yes, O Messenger of Allah. While we were sitting, one of their elderly nuns came past, carrying a vessel of water on her head. She passed by some of their youth, one of whom placed his hand between her shoulders and pushed her. She fell on her knees and her vessel broke. When she stood up, she turned to him and said: “You will come to know, O traitor, that when Allah sets up the Footstool and gathers the first and the last, and hands and feet speak of what they used to earn, you will come to know your case and my case in His presence soon.’” The Messenger of Allah (ﷺ) said: ‘She spoke the truth, she spoke the truth. How can Allah purify any people (of sin) when they do not support their weak from their strong?’”",
+        "heading": "Chapter: Enjoining what is good and forbidding what is evil",
+        "narrator": "It was narrated that Jabir said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4010",
+      "inBookRef": "Book 36, Hadith 85",
+      "gradeArabic": ""
+    },
+    {
+      "id": 28365,
+      "hadithNumber": "4011",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا الْقَاسِمُ بْنُ زَكَرِيَّا بْنِ دِينَارٍ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ مُصْعَبٍ، ح وَحَدَّثَنَا مُحَمَّدُ بْنُ عَبَادَةَ الْوَاسِطِيُّ، حَدَّثَنَا يَزِيدُ بْنُ هَارُونَ، قَالاَ حَدَّثَنَا إِسْرَائِيلُ، أَنْبَأَنَا مُحَمَّدُ بْنُ جُحَادَةَ، عَنْ عَطِيَّةَ الْعَوْفِيِّ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ أَفْضَلُ الْجِهَادِ كَلِمَةُ عَدْلٍ عِنْدَ سُلْطَانٍ جَائِرٍ ‏\"‏ ‏.‏",
+        "heading": "باب الأَمْرِ بِالْمَعْرُوفِ وَالنَّهْىِ عَنِ الْمُنْكَرِ"
+      },
+      "english": {
+        "hadith": "“The best of jihad is a just word spoken to an unjust ruler.”",
+        "heading": "Chapter: Enjoining what is good and forbidding what is evil",
+        "narrator": "It was narrated from Abu Sa’eed Al-Khudri that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4011",
+      "inBookRef": "Book 36, Hadith 86",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49296,
+      "hadithNumber": "4012",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا رَاشِدُ بْنُ سَعِيدٍ الرَّمْلِيُّ، حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ، حَدَّثَنَا حَمَّادُ بْنُ سَلَمَةَ، عَنْ أَبِي غَالِبٍ، عَنْ أَبِي أُمَامَةَ، قَالَ عَرَضَ لِرَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ رَجُلٌ عِنْدَ الْجَمْرَةِ الأُولَى فَقَالَ يَا رَسُولَ اللَّهِ أَىُّ الْجِهَادِ أَفْضَلُ فَسَكَتَ عَنْهُ فَلَمَّا رَأَى الْجَمْرَةَ الثَّانِيَةَ سَأَلَهُ فَسَكَتَ عَنْهُ فَلَمَّا رَمَى جَمْرَةَ الْعَقَبَةِ وَضَعَ رِجْلَهُ فِي الْغَرْزِ لِيَرْكَبَ قَالَ ‏\"‏ أَيْنَ السَّائِلُ ‏\"‏ ‏.‏ قَالَ أَنَا يَا رَسُولَ اللَّهِ قَالَ ‏ \"‏ كَلِمَةُ حَقٍّ عِنْدَ ذِي سُلْطَانٍ جَائِرٍ ‏\"‏ ‏.‏",
+        "heading": "باب الأَمْرِ بِالْمَعْرُوفِ وَالنَّهْىِ عَنِ الْمُنْكَرِ"
+      },
+      "english": {
+        "hadith": "“A man came to the Messenger of Allah (ﷺ) at the first pillar and said: ‘O Messenger of Allah, which Jihad is best?’ but he kept quiet. When he saw the second Pillar, he asked again, and he kept quiet. When he stoned ‘Aqabah Pillar, he placed his foot in the stirrup, to ride, and said: ‘Where is the one who was asking?’ (The man) said: ‘Here I am, O Messenger of Allah.’ He said: ‘A word of truth spoken to an unjust ruler.’”",
+        "heading": "Chapter: Enjoining what is good and forbidding what is evil",
+        "narrator": "It was narrated that Abu Umamah said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4012",
+      "inBookRef": "Book 36, Hadith 87",
+      "gradeArabic": ""
+    },
+    {
+      "id": 28367,
+      "hadithNumber": "4013",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، عَنِ الأَعْمَشِ، عَنْ إِسْمَاعِيلَ بْنِ رَجَاءٍ، عَنْ أَبِيهِ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، وَعَنْ قَيْسِ بْنِ مُسْلِمٍ، عَنْ طَارِقِ بْنِ شِهَابٍ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، قَالَ أَخْرَجَ مَرْوَانُ الْمِنْبَرَ فِي يَوْمِ عِيدٍ فَبَدَأَ بِالْخُطْبَةِ قَبْلَ الصَّلاَةِ فَقَالَ رَجُلٌ يَا مَرْوَانُ خَالَفْتَ السُّنَّةَ أَخْرَجْتَ الْمِنْبَرَ فِي هَذَا الْيَوْمِ وَلَمْ يَكُنْ يُخْرَجُ وَبَدَأْتَ بِالْخُطْبَةِ قَبْلَ الصَّلاَةِ وَلَمْ يَكُنْ يُبْدَأُ بِهَا ‏.‏ فَقَالَ أَبُو سَعِيدٍ أَمَّا هَذَا فَقَدْ قَضَى مَا عَلَيْهِ سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ مَنْ رَأَى مِنْكُمْ مُنْكَرًا فَاسْتَطَاعَ أَنْ يُغَيِّرَهُ بِيَدِهِ فَلْيُغَيِّرْهُ بِيَدِهِ فَإِنْ لَمْ يَسْتَطِعْ فَبِلِسَانِهِ فَإِنْ لَمْ يَسْتَطِعْ فَبِقَلْبِهِ وَذَلِكَ أَضْعَفُ الإِيمَانِ ‏\"‏ ‏.‏",
+        "heading": "باب الأَمْرِ بِالْمَعْرُوفِ وَالنَّهْىِ عَنِ الْمُنْكَرِ"
+      },
+      "english": {
+        "hadith": "“Marwan brought out the pulpit on the day of ‘Eid, and he started with the sermon before the prayer. A man said: ‘O Marwan, you have gone against the Sunnah. You have brought out the pulpit on this day, and it was not brought out before, and you have started with the sermon before the prayer, and this was not done before.’ Abu Sa’eed said: ‘As for this man, he has done his duty. I heard the Messenger of Allah (ﷺ) say: ‘Whoever among you sees an evil action and can change it with his hand (by taking action), let him change it with his hand. If he cannot do that, then with his tongue (by speaking out); and if he cannot do that, then with his heart (by hating it and feeling that it is wrong), and that is the weakest of faith.’”",
+        "heading": "Chapter: Enjoining what is good and forbidding what is evil",
+        "narrator": "It was narrated that Abu Sa’eed Al-Khudri said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4013",
+      "inBookRef": "Book 36, Hadith 88",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49297,
+      "hadithNumber": "4014",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا صَدَقَةُ بْنُ خَالِدٍ، حَدَّثَنِي عُتْبَةُ بْنُ أَبِي حَكِيمٍ، حَدَّثَنِي عَمِّي، عَمْرُو بْنُ جَارِيَةَ عَنْ أَبِي أُمَيَّةَ الشَّعْبَانِيِّ، قَالَ أَتَيْتُ أَبَا ثَعْلَبَةَ الْخُشَنِيَّ قَالَ قُلْتُ كَيْفَ تَصْنَعُ فِي هَذِهِ الآيَةِ قَالَ أَيَّةُ آيَةٍ قُلْتُ ‏‏{يَا أَيُّهَا الَّذِينَ آمَنُوا عَلَيْكُمْ أَنْفُسَكُمْ لاَ يَضُرُّكُمْ مَنْ ضَلَّ إِذَا اهْتَدَيْتُمْ}‏ قَالَ سَأَلْتَ عَنْهَا خَبِيرًا سَأَلْتُ عَنْهَا رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ فَقَالَ ‏ \"‏ بَلِ ائْتَمِرُوا بِالْمَعْرُوفِ وَتَنَاهَوْا عَنِ الْمُنْكَرِ حَتَّى إِذَا رَأَيْتَ شُحًّا مُطَاعًا وَهَوًى مُتَّبَعًا وَدُنْيَا مُؤْثَرَةً وَإِعْجَابَ كُلِّ ذِي رَأْىٍ بِرَأْيِهِ وَرَأَيْتَ أَمْرًا لاَ يَدَانِ لَكَ بِهِ فَعَلَيْكَ خُوَيْصَّةَ نَفْسِكَ وَدَعْ أَمْرَ الْعَوَامِّ فَإِنَّ مِنْ وَرَائِكُمْ أَيَّامَ الصَّبْرِ الصَّبْرُ فِيهِنَّ مِثْلُ قَبْضٍ عَلَى الْجَمْرِ لِلْعَامِلِ فِيهِنَّ مِثْلُ أَجْرِ خَمْسِينَ رَجُلاً يَعْمَلُونَ بِمِثْلِ عَمَلِهِ ‏\"‏ ‏.‏",
+        "heading": "باب قَوْلِهِ تَعَالَى ‏{يَا أَيُّهَا الَّذِينَ آمَنُوا عَلَيْكُمْ أَنْفُسَكُمْ}‏ ‏"
+      },
+      "english": {
+        "hadith": "“I came to Abu Tha’labah Al-Khushani and said: ‘How do you understand this Verse?’ He said: ‘Which verse?’ I said: “O you who believe! Take care of your own selves. If you follow the (right) guidance, no hurt can come to you from those who are in error.”?[5:105] He said: ‘You have asked one who knows about it. I asked the Messenger of Allah (ﷺ) about it and he said: “Enjoin good upon one another and forbid one another to do evil, but if you see overwhelming stinginess, desires being followed, this world being preferred (to the Hereafter), every person with an opinion feeling proud of it, and you realize that you have no power to deal with it, then you have to mind your own business and leave the common folk to their own devices. After you will come days of patience, during which patience will be like grasping a burning ember, and one who does good deeds will have a reward like that of fifty men doing the same deed.”",
+        "heading": "Chapter: The words of Allah: \"O you who believe! Take care of your own selves.\"",
+        "narrator": "It was narrated that Abu Umayyah Sha’bani said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4014",
+      "inBookRef": "Book 36, Hadith 89",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49298,
+      "hadithNumber": "4015",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا الْعَبَّاسُ بْنُ الْوَلِيدِ الدِّمَشْقِيُّ، حَدَّثَنَا زَيْدُ بْنُ يَحْيَى بْنِ عُبَيْدٍ الْخُزَاعِيُّ، حَدَّثَنَا الْهَيْثَمُ بْنُ حُمَيْدٍ، حَدَّثَنَا أَبُو مُعَيْدٍ، حَفْصُ بْنُ غَيْلاَنَ الرُّعَيْنِيُّ عَنْ مَكْحُولٍ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ قِيلَ يَا رَسُولَ اللَّهِ مَتَى نَتْرُكُ الأَمْرَ بِالْمَعْرُوفِ وَالنَّهْىَ عَنِ الْمُنْكَرِ قَالَ ‏ \"‏ إِذَا ظَهَرَ فِيكُمْ مَا ظَهَرَ فِي الأُمَمِ قَبْلَكُمْ ‏\"‏ ‏.‏ قُلْنَا يَا رَسُولَ اللَّهِ وَمَا ظَهَرَ فِي الأُمَمِ قَبْلَنَا قَالَ ‏\"‏ الْمُلْكُ فِي صِغَارِكُمْ وَالْفَاحِشَةُ فِي كِبَارِكُمْ وَالْعِلْمُ فِي رُذَالَتِكُمْ ‏\"‏ ‏.‏ قَالَ زَيْدٌ تَفْسِيرُ مَعْنَى قَوْلِ النَّبِيِّ ـ صلى الله عليه وسلم ـ ‏\"‏ وَالْعِلْمُ فِي رُذَالَتِكُمْ ‏\"‏ ‏.‏ إِذَا كَانَ الْعِلْمُ فِي الْفُسَّاقِ ‏.‏",
+        "heading": "باب قَوْلِهِ تَعَالَى ‏{يَا أَيُّهَا الَّذِينَ آمَنُوا عَلَيْكُمْ أَنْفُسَكُمْ}‏ ‏"
+      },
+      "english": {
+        "hadith": "“It was said: ‘O Messenger of Allah, when should we stop enjoining what is good and forbidding what is evil?’ He said: ‘When there appears among you that which appeared among those who came before you.’ We said: ‘O Messenger of Allah, what appeared among those that came before us?’ He said: ‘Kingship given to your youth, immorality even among the old, and knowledge among the base and vile.’”",
+        "heading": "Chapter: The words of Allah: \"O you who believe! Take care of your own selves.\"",
+        "narrator": "It was narrated that Anas bin Malik said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4015",
+      "inBookRef": "Book 36, Hadith 90",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49299,
+      "hadithNumber": "4016",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا عَمْرُو بْنُ عَاصِمٍ، حَدَّثَنَا حَمَّادُ بْنُ سَلَمَةَ، عَنْ عَلِيِّ بْنِ زَيْدٍ، عَنِ الْحَسَنِ، عَنْ جُنْدُبٍ، عَنْ حُذَيْفَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ لاَ يَنْبَغِي لِلْمُؤْمِنِ أَنْ يُذِلَّ نَفْسَهُ ‏\"‏ ‏.‏ قَالُوا وَكَيْفَ يُذِلُّ نَفْسَهُ قَالَ ‏\"‏ يَتَعَرَّضُ مِنَ الْبَلاَءِ لِمَا لاَ يُطِيقُهُ ‏\"‏ ‏.‏",
+        "heading": "باب قَوْلِهِ تَعَالَى ‏{يَا أَيُّهَا الَّذِينَ آمَنُوا عَلَيْكُمْ أَنْفُسَكُمْ}‏ ‏"
+      },
+      "english": {
+        "hadith": "“The believer should not humiliate himself.” They said: “How could he humiliate himself?” He said: “By taking on a trial that he cannot deal with.”",
+        "heading": "Chapter: The words of Allah: \"O you who believe! Take care of your own selves.\"",
+        "narrator": "It was narrated from Hudhaifah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4016",
+      "inBookRef": "Book 36, Hadith 91",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49300,
+      "hadithNumber": "4017",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا مُحَمَّدُ بْنُ فُضَيْلٍ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ عَبْدِ الرَّحْمَنِ أَبُو طُوَالَةَ، حَدَّثَنَا نَهَارٌ الْعَبْدِيُّ، أَنَّهُ سَمِعَ أَبَا سَعِيدٍ الْخُدْرِيَّ، يَقُولُ سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ إِنَّ اللَّهَ لَيَسْأَلُ الْعَبْدَ يَوْمَ الْقِيَامَةِ حَتَّى يَقُولَ مَا مَنَعَكَ إِذْ رَأَيْتَ الْمُنْكَرَ أَنْ تُنْكِرَهُ فَإِذَا لَقَّنَ اللَّهُ عَبْدًا حُجَّتَهُ قَالَ يَا رَبِّ رَجَوْتُكَ وَفَرِقْتُ مِنَ النَّاسِ ‏\"‏ ‏.‏",
+        "heading": "باب قَوْلِهِ تَعَالَى ‏{يَا أَيُّهَا الَّذِينَ آمَنُوا عَلَيْكُمْ أَنْفُسَكُمْ}‏ ‏"
+      },
+      "english": {
+        "hadith": "“I heard the Messenger of Allah (ﷺ) say: ‘Allah will question His slave on the Day of Resurrection, until He says: “What kept you from denouncing evil when you saw it?” When Allah grants His slave a response, he will say: “O Lord, I hoped for Your mercy but I feared the people.”",
+        "heading": "Chapter: The words of Allah: \"O you who believe! Take care of your own selves.\"",
+        "narrator": "Abu Sa’eed Al-Khudri said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4017",
+      "inBookRef": "Book 36, Hadith 92",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49301,
+      "hadithNumber": "4018",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ نُمَيْرٍ، وَعَلِيُّ بْنُ مُحَمَّدٍ، قَالاَ حَدَّثَنَا أَبُو مُعَاوِيَةَ، عَنْ بُرَيْدِ بْنِ عَبْدِ اللَّهِ بْنِ أَبِي بُرْدَةَ، عَنْ أَبِي بُرْدَةَ، عَنْ أَبِي مُوسَى، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِنَّ اللَّهَ يُمْلِي لِلظَّالِمِ فَإِذَا أَخَذَهُ لَمْ يُفْلِتْهُ ‏\"‏ ‏.‏ ثُمَّ قَرَأَ ‏‏{وَكَذَلِكَ أَخْذُ رَبِّكَ إِذَا أَخَذَ الْقُرَى وَهِيَ ظَالِمَةٌ}‏ ‏.‏",
+        "heading": "باب الْعُقُوبَاتِ ‏"
+      },
+      "english": {
+        "hadith": "‘Allah gives respite to the wrongdoer, then when He seizes him, He does not let him go.” Then he recited: “Such is the Seizure of your Lord when He seizes the (population of) towns while they are doing wrong.”[11:102]",
+        "heading": "Chapter: Punishments",
+        "narrator": "It was narrated from Abu Musa that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4018",
+      "inBookRef": "Book 36, Hadith 93",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49302,
+      "hadithNumber": "4019",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مَحْمُودُ بْنُ خَالِدٍ الدِّمَشْقِيُّ، حَدَّثَنَا سُلَيْمَانُ بْنُ عَبْدِ الرَّحْمَنِ أَبُو أَيُّوبَ، عَنِ ابْنِ أَبِي مَالِكٍ، عَنْ أَبِيهِ، عَنْ عَطَاءِ بْنِ أَبِي رَبَاحٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ، قَالَ أَقْبَلَ عَلَيْنَا رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ فَقَالَ ‏\"‏ يَا مَعْشَرَ الْمُهَاجِرِينَ خَمْسٌ إِذَا ابْتُلِيتُمْ بِهِنَّ وَأَعُوذُ بِاللَّهِ أَنْ تُدْرِكُوهُنَّ لَمْ تَظْهَرِ الْفَاحِشَةُ فِي قَوْمٍ قَطُّ حَتَّى يُعْلِنُوا بِهَا إِلاَّ فَشَا فِيهِمُ الطَّاعُونُ وَالأَوْجَاعُ الَّتِي لَمْ تَكُنْ مَضَتْ فِي أَسْلاَفِهِمُ الَّذِينَ مَضَوْا ‏.‏ وَلَمْ يَنْقُصُوا الْمِكْيَالَ وَالْمِيزَانَ إِلاَّ أُخِذُوا بِالسِّنِينَ وَشِدَّةِ الْمَؤُنَةِ وَجَوْرِ السُّلْطَانِ عَلَيْهِمْ ‏.‏ وَلَمْ يَمْنَعُوا زَكَاةَ أَمْوَالِهِمْ إِلاَّ مُنِعُوا الْقَطْرَ مِنَ السَّمَاءِ وَلَوْلاَ الْبَهَائِمُ لَمْ يُمْطَرُوا وَلَمْ يَنْقُضُوا عَهْدَ اللَّهِ وَعَهْدَ رَسُولِهِ إِلاَّ سَلَّطَ اللَّهُ عَلَيْهِمْ عَدُوًّا مِنْ غَيْرِهِمْ فَأَخَذُوا بَعْضَ مَا فِي أَيْدِيهِمْ ‏.‏ وَمَا لَمْ تَحْكُمْ أَئِمَّتُهُمْ بِكِتَابِ اللَّهِ وَيَتَخَيَّرُوا مِمَّا أَنْزَلَ اللَّهُ إِلاَّ جَعَلَ اللَّهُ بَأْسَهُمْ بَيْنَهُمْ ‏\"‏ ‏.‏",
+        "heading": "باب الْعُقُوبَاتِ ‏"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) turned to us and said: ‘O Muhajirun, there are five things with which you will be tested, and I seek refuge with Allah lest you live to see them: Immorality never appears among a people to such an extent that they commit it openly, but plagues and diseases that were never known among the predecessors will spread among them. They do not cheat in weights and measures but they will be stricken with famine, severe calamity and the oppression of their rulers. They do not withhold the Zakah of their wealth, but rain will be withheld from the sky, and were it not for the animals, no rain would fall on them. They do not break their covenant with Allah and His Messenger, but Allah will enable their enemies to overpower them and take some of what is in their hands. Unless their leaders rule according to the Book of Allah and seek all good from that which Allah has revealed, Allah will cause them to fight one another.’”",
+        "heading": "Chapter: Punishments",
+        "narrator": "It was narrated that ‘Abdullah bin ‘Umar said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4019",
+      "inBookRef": "Book 36, Hadith 94",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49303,
+      "hadithNumber": "4020",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ سَعِيدٍ، حَدَّثَنَا مَعْنُ بْنُ عِيسَى، عَنْ مُعَاوِيَةَ بْنِ صَالِحٍ، عَنْ حَاتِمِ بْنِ حُرَيْثٍ، عَنْ مَالِكِ بْنِ أَبِي مَرْيَمَ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ غَنْمٍ الأَشْعَرِيِّ، عَنْ أَبِي مَالِكٍ الأَشْعَرِيِّ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ لَيَشْرَبَنَّ نَاسٌ مِنْ أُمَّتِي الْخَمْرَ يُسَمُّونَهَا بِغَيْرِ اسْمِهَا يُعْزَفُ عَلَى رُءُوسِهِمْ بِالْمَعَازِفِ وَالْمُغَنِّيَاتِ يَخْسِفُ اللَّهُ بِهِمُ الأَرْضَ وَيَجْعَلُ مِنْهُمُ الْقِرَدَةَ وَالْخَنَازِيرَ ‏\"‏ ‏.‏",
+        "heading": "باب الْعُقُوبَاتِ ‏"
+      },
+      "english": {
+        "hadith": "“People among my nation will drink wine, calling it by another name, and musical instruments will be played for them and singing girls (will sing for them). Allah will cause the earth to swallow them up, and will turn them into monkeys and pigs.”",
+        "heading": "Chapter: Punishments",
+        "narrator": "It was narrated from Abu Malik Ash’ari that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4020",
+      "inBookRef": "Book 36, Hadith 95",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49304,
+      "hadithNumber": "4021",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الصَّبَّاحِ، حَدَّثَنَا عَمَّارُ بْنُ مُحَمَّدٍ، عَنْ لَيْثٍ، عَنِ الْمِنْهَالِ، عَنْ زَاذَانَ، عَنِ الْبَرَاءِ بْنِ عَازِبٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ ‏‏{يَلْعَنُهُمُ اللَّهُ وَيَلْعَنُهُمُ اللاَّعِنُونَ }‏ ‏\"‏ ‏.‏ قَالَ ‏\"‏ دَوَابُّ الأَرْضِ ‏\"‏ ‏.‏",
+        "heading": "باب الْعُقُوبَاتِ ‏"
+      },
+      "english": {
+        "hadith": "“Allah will curse them and those who curse will curse them.” He said: “The inhabitants of the earth.”",
+        "heading": "Chapter: Punishments",
+        "narrator": "It was narrated from Bara’ bin ‘Azib that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4021",
+      "inBookRef": "Book 36, Hadith 96",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49305,
+      "hadithNumber": "4022",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، عَنْ سُفْيَانَ، عَنْ عَبْدِ اللَّهِ بْنِ عِيسَى، عَنْ عَبْدِ اللَّهِ بْنِ أَبِي الْجَعْدِ، عَنْ ثَوْبَانَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ لاَ يَزِيدُ فِي الْعُمْرِ إِلاَّ الْبِرُّ وَلاَ يَرُدُّ الْقَدَرَ إِلاَّ الدُّعَاءُ وَإِنَّ الرَّجُلَ لَيُحْرَمُ الرِّزْقَ بِالذَّنْبِ يُصِيبُهُ ‏\"‏ ‏.‏",
+        "heading": "باب الْعُقُوبَاتِ ‏"
+      },
+      "english": {
+        "hadith": "“Nothing increases one’s life span except righteousness and nothing repels the Divine decree except supplication, and a man may be deprived of provision by a sin that he commits.’”",
+        "heading": "Chapter: Punishments",
+        "narrator": "It was narrated from Thawban that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4022",
+      "inBookRef": "Book 36, Hadith 97",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49306,
+      "hadithNumber": "4023",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا يُوسُفُ بْنُ حَمَّادٍ الْمَعْنِيُّ، وَيَحْيَى بْنُ دُرُسْتَ، قَالاَ حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ، عَنْ عَاصِمٍ، عَنْ مُصْعَبِ بْنِ سَعْدٍ، عَنْ أَبِيهِ، سَعْدِ بْنِ أَبِي وَقَّاصٍ قَالَ قُلْتُ يَا رَسُولَ اللَّهِ أَىُّ النَّاسِ أَشَدُّ بَلاَءً قَالَ ‏ \"‏ الأَنْبِيَاءُ ثُمَّ الأَمْثَلُ فَالأَمْثَلُ يُبْتَلَى الْعَبْدُ عَلَى حَسَبِ دِينِهِ فَإِنْ كَانَ فِي دِينِهِ صُلْبًا اشْتَدَّ بَلاَؤُهُ وَإِنْ كَانَ فِي دِينِهِ رِقَّةٌ ابْتُلِيَ عَلَى حَسَبِ دِينِهِ فَمَا يَبْرَحُ الْبَلاَءُ بِالْعَبْدِ حَتَّى يَتْرُكَهُ يَمْشِي عَلَى الأَرْضِ وَمَا عَلَيْهِ مِنْ خَطِيئَةٍ ‏\"‏ ‏.‏",
+        "heading": "باب الصَّبْرِ عَلَى الْبَلاَءِ ‏"
+      },
+      "english": {
+        "hadith": "“I said: ‘O Messenger of Allah, which people are most severely tested?’ He said: ‘The Prophets, then the next best and the next best. A person is tested according to his religious commitment. If he is steadfast in his religious commitment, he will be tested more severely, and if he is frail in his religious commitment, his test will be according to his commitment. Trials will continue to afflict a person until they leave him walking on the earth with no sin on him.’”",
+        "heading": "Chapter: Patience at the time of calamity",
+        "narrator": "It was narrated from Mus’ab bin Sa’d that his father, Sa’d bin Abu Waqqas, said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4023",
+      "inBookRef": "Book 36, Hadith 98",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49307,
+      "hadithNumber": "4024",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ إِبْرَاهِيمَ، حَدَّثَنَا ابْنُ أَبِي فُدَيْكٍ، حَدَّثَنِي هِشَامُ بْنُ سَعْدٍ، عَنْ زَيْدِ بْنِ أَسْلَمَ، عَنْ عَطَاءِ بْنِ يَسَارٍ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، قَالَ دَخَلْتُ عَلَى النَّبِيِّ ـ صلى الله عليه وسلم ـ وَهُوَ يُوعَكُ فَوَضَعْتُ يَدِي عَلَيْهِ فَوَجَدْتُ حَرَّهُ بَيْنَ يَدَىَّ فَوْقَ اللِّحَافِ فَقُلْتُ يَا رَسُولَ اللَّهِ مَا أَشَدَّهَا عَلَيْكَ قَالَ ‏ \"‏ إِنَّا كَذَلِكَ يُضَعَّفُ لَنَا الْبَلاَءُ وَيُضَعَّفُ لَنَا الأَجْرُ ‏\"‏ ‏.‏ قُلْتُ يَا رَسُولَ اللَّهِ أَىُّ النَّاسِ أَشَدُّ بَلاَءً قَالَ ‏\"‏ الأَنْبِيَاءُ ‏\"‏ ‏.‏ قُلْتُ يَا رَسُولَ اللَّهِ ثُمَّ مَنْ قَالَ ‏\"‏ ثُمَّ الصَّالِحُونَ إِنْ كَانَ أَحَدُهُمْ لَيُبْتَلَى بِالْفَقْرِ حَتَّى مَا يَجِدُ أَحَدُهُمْ إِلاَّ الْعَبَاءَةَ يُحَوِّيهَا وَإِنْ كَانَ أَحَدُهُمْ لَيَفْرَحُ بِالْبَلاَءِ كَمَا يَفْرَحُ أَحَدُكُمْ بِالرَّخَاءِ ‏\"‏ ‏.‏",
+        "heading": "باب الصَّبْرِ عَلَى الْبَلاَءِ ‏"
+      },
+      "english": {
+        "hadith": "“I entered upon the Prophet (ﷺ) when he was suffering from a fever, I placed my hand on him and felt heat with my hand from above the blanket. I said: ‘O Messenger of Allah, how hard it is for you!’ He said: ‘We (Prophets) are like that. The trial is multiplied for us and so is the reward.’ I said: ‘O Messenger of Allah, which people are most severely tested?’ He said: ‘The Prophets.’ I said: ‘O Messenger of Allah, then who?’ He said: ‘Then the righteous, some of whom were tested with poverty until they could not find anything except a cloak to put around themselves. One of them will rejoice at calamity as one of you would rejoice at ease.’”",
+        "heading": "Chapter: Patience at the time of calamity",
+        "narrator": "Abu Sa’eed Al-Khudri said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4024",
+      "inBookRef": "Book 36, Hadith 99",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49308,
+      "hadithNumber": "4025",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ نُمَيْرٍ، حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا الأَعْمَشُ، عَنْ شَقِيقٍ، عَنْ عَبْدِ اللَّهِ، قَالَ كَأَنِّي أَنْظُرُ إِلَى رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ وَهُوَ يَحْكِي نَبِيًّا مِنَ الأَنْبِيَاءِ ضَرَبَهُ قَوْمُهُ وَهُوَ يَمْسَحُ الدَّمَ عَنْ وَجْهِهِ وَيَقُولُ رَبِّ اغْفِرْ لِقَوْمِي فَإِنَّهُمْ لاَ يَعْلَمُونَ ‏.‏",
+        "heading": "باب الصَّبْرِ عَلَى الْبَلاَءِ ‏"
+      },
+      "english": {
+        "hadith": "“It is as if I can see the Messenger of Allah (ﷺ), telling us the story of one of the Prophets: ‘His people beat him, and he was wiping the blood from his face and saying: “O Lord forgive my people, for they do not know.’”",
+        "heading": "Chapter: Patience at the time of calamity",
+        "narrator": "It was narrated that ‘Abdullah said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4025",
+      "inBookRef": "Book 36, Hadith 100",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49309,
+      "hadithNumber": "4026",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا حَرْمَلَةُ بْنُ يَحْيَى، وَيُونُسُ بْنُ عَبْدِ الأَعْلَى، قَالاَ حَدَّثَنَا عَبْدُ اللَّهِ بْنُ وَهْبٍ، أَخْبَرَنِي يُونُسُ بْنُ يَزِيدَ، عَنِ ابْنِ شِهَابٍ، عَنْ أَبِي سَلَمَةَ بْنِ عَبْدِ الرَّحْمَنِ بْنِ عَوْفٍ، وَسَعِيدِ بْنِ الْمُسَيَّبِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ نَحْنُ أَحَقُّ بِالشَّكِّ مِنْ إِبْرَاهِيمَ إِذْ قَالَ ‏‏‏{رَبِّ أَرِنِي كَيْفَ تُحْيِي الْمَوْتَى قَالَ أَوَ لَمْ تُؤْمِنْ قَالَ بَلَى وَلَكِنْ لِيَطْمَئِنَّ قَلْبِي}‏ وَيَرْحَمُ اللَّهُ لُوطًا لَقَدْ كَانَ يَأْوِي إِلَى رُكْنٍ شَدِيدٍ وَلَوْ لَبِثْتُ فِي السِّجْنِ طُولَ مَا لَبِثَ يُوسُفُ لأَجَبْتُ الدَّاعِيَ ‏\"‏ ‏.‏",
+        "heading": "باب الصَّبْرِ عَلَى الْبَلاَءِ ‏"
+      },
+      "english": {
+        "hadith": "“We are more likely to express doubt than Ibrahim when he said: “My Lord! Show me how You give life to the dead.’ He (Allah) said: ‘Do you not believe?’ He (Ibrahim) said: ‘Yes (I believe), but to be stronger in Faith.’[2:260] And may Allah have mercy on Lut. He wished to have a powerful support. And if i were to stay in prison as long as Yusuf stayed, I would have accepted the offer.’”",
+        "heading": "Chapter: Patience at the time of calamity",
+        "narrator": "It was narrated from Abu Hurairah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4026",
+      "inBookRef": "Book 36, Hadith 101",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49310,
+      "hadithNumber": "4027",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا نَصْرُ بْنُ عَلِيٍّ الْجَهْضَمِيُّ، وَمُحَمَّدُ بْنُ الْمُثَنَّى، قَالاَ حَدَّثَنَا عَبْدُ الْوَهَّابِ، حَدَّثَنَا حُمَيْدٌ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ لَمَّا كَانَ يَوْمُ أُحُدٍ كُسِرَتْ رَبَاعِيَةُ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ وَشُجَّ فَجَعَلَ الدَّمُ يَسِيلُ عَلَى وَجْهِهِ وَجَعَلَ يَمْسَحُ الدَّمَ عَنْ وَجْهِهِ وَيَقُولُ ‏ \"‏ كَيْفَ يُفْلِحُ قَوْمٌ خَضَبُوا وَجْهَ نَبِيِّهِمْ بِالدَّمِ وَهُوَ يَدْعُوهُمْ إِلَى اللَّهِ ‏\"‏ ‏.‏ فَأَنْزَلَ اللَّهُ عَزَّ وَجَلَّ ‏{لَيْسَ لَكَ مِنَ الأَمْرِ شَىْءٌ}‏ ‏.‏",
+        "heading": "باب الصَّبْرِ عَلَى الْبَلاَءِ ‏"
+      },
+      "english": {
+        "hadith": "On the Day of Uhud, a molar of the Messenger of Allah (ﷺ) was broken and he was wounded. Blood started pouring down his face, and he started to wipe his face and say: “How can any people prosper if they soak the face of their Prophet with blood when he is calling them to Allah?” Then Allah revealed: “Not for you is the decision.”[3:128]",
+        "heading": "Chapter: Patience at the time of calamity",
+        "narrator": "It was narrated that Anas bin Malik said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4027",
+      "inBookRef": "Book 36, Hadith 102",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49311,
+      "hadithNumber": "4028",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ طَرِيفٍ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، عَنِ الأَعْمَشِ، عَنْ أَبِي سُفْيَانَ، عَنْ أَنَسٍ، قَالَ جَاءَ جِبْرِيلُ عَلَيْهِ السَّلاَمُ ذَاتَ يَوْمٍ إِلَى رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ وَهُوَ جَالِسٌ حَزِينٌ قَدْ خُضِبَ بِالدِّمَاءِ قَدْ ضَرَبَهُ بَعْضُ أَهْلِ مَكَّةَ فَقَالَ مَا لَكَ فَقَالَ ‏ \"‏ فَعَلَ بِي هَؤُلاَءِ وَفَعَلُوا ‏\"‏ ‏.‏ قَالَ أَتُحِبُّ أَنْ أُرِيَكَ آيَةً قَالَ ‏\"‏ نَعَمْ أَرِنِي ‏\"‏ ‏.‏ فَنَظَرَ إِلَى شَجَرَةٍ مِنْ وَرَاءِ الْوَادِي فَقَالَ ادْعُ تِلْكَ الشَّجَرَةَ ‏.‏ فَدَعَاهَا فَجَاءَتْ تَمْشِي حَتَّى قَامَتْ بَيْنَ يَدَيْهِ قَالَ قُلْ لَهَا فَلْتَرْجِعْ فَقَالَ لَهَا فَرَجَعَتْ حَتَّى عَادَتْ إِلَى مَكَانِهَا فَقَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏\"‏ حَسْبِي ‏\"‏ ‏.‏",
+        "heading": "باب الصَّبْرِ عَلَى الْبَلاَءِ ‏"
+      },
+      "english": {
+        "hadith": "“One day, Jibril (as) came to the Messenger of Allah (ﷺ) when he was sitting in a sorrowful state with his face soaked with blood, because some of the people of Makkah had struck him. He said: ‘What is the matter with you?’ He said: ‘These people did such and such to me.’ He said: ‘Would you like me to show you a sign?’ He said: ‘Yes, show me.’ He looked at a tree on the far side of the valley and said: ‘Call that tree.’ So he called it, and it came walking until it stood before him. He said: ‘Tell it to go back.’ So he told it, and it went back to its place. Then the Messenger of Allah (ﷺ) said: ‘That is sufficient for me.’”",
+        "heading": "Chapter: Patience at the time of calamity",
+        "narrator": "It was narrated that Anas said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4028",
+      "inBookRef": "Book 36, Hadith 103",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49312,
+      "hadithNumber": "4029",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ نُمَيْرٍ، وَعَلِيُّ بْنُ مُحَمَّدٍ، قَالاَ حَدَّثَنَا أَبُو مُعَاوِيَةَ، عَنِ الأَعْمَشِ، عَنْ شَقِيقٍ، عَنْ حُذَيْفَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ أَحْصُوا لِي كُلَّ مَنْ تَلَفَّظَ بِالإِسْلاَمِ ‏\"‏ ‏.‏ قُلْنَا يَا رَسُولَ اللَّهِ أَتَخَافُ عَلَيْنَا وَنَحْنُ مَا بَيْنَ السِّتِّمِائَةِ إِلَى السَّبْعِمِائَةِ فَقَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏\"‏ إِنَّكُمْ لاَ تَدْرُونَ لَعَلَّكُمْ أَنْ تُبْتَلَوْا ‏\"‏ ‏.‏ قَالَ فَابْتُلِينَا حَتَّى جَعَلَ الرَّجُلُ مِنَّا مَا يُصَلِّي إِلاَّ سِرًّا ‏.‏",
+        "heading": "باب الصَّبْرِ عَلَى الْبَلاَءِ ‏"
+      },
+      "english": {
+        "hadith": "“Count for me all those who have uttered (the word of) Islam.” We said: “O Messenger of Allah, do you fear for us when we number between six and seven hundred?” The Messenger of Allah (ﷺ) said: “You do not know, perhaps you will be tested.”",
+        "heading": "Chapter: Patience at the time of calamity",
+        "narrator": "It was narrated from Hudhaifah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4029",
+      "inBookRef": "Book 36, Hadith 104",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49313,
+      "hadithNumber": "4030",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ، حَدَّثَنَا سَعِيدُ بْنُ بَشِيرٍ، عَنْ قَتَادَةَ، عَنْ مُجَاهِدٍ، عَنِ ابْنِ عَبَّاسٍ، عَنْ أُبَىِّ بْنِ كَعْبٍ، عَنْ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ أَنَّهُ لَيْلَةَ أُسْرِيَ بِهِ وَجَدَ رِيحًا طَيِّبَةً فَقَالَ ‏ \"‏ يَا جِبْرِيلُ مَا هَذِهِ الرِّيحُ الطَّيِّبَةُ قَالَ هَذِهِ رِيحُ قَبْرِ الْمَاشِطَةِ وَابْنَيْهَا وَزَوْجِهَا ‏.‏ قَالَ وَكَانَ بَدْءُ ذَلِكَ أَنَّ الْخَضِرَ كَانَ مِنْ أَشْرَافِ بَنِي إِسْرَائِيلَ وَكَانَ مَمَرُّهُ بِرَاهِبٍ فِي صَوْمَعَتِهِ فَيَطْلُعُ عَلَيْهِ الرَّاهِبُ فَيُعَلِّمُهُ الإِسْلاَمَ فَلَمَّا بَلَغَ الْخَضِرُ زَوَّجَهُ أَبُوهُ امْرَأَةً فَعَلَّمَهَا الْخَضِرُ وَأَخَذَ عَلَيْهَا أَنْ لاَ تُعْلِمَهُ أَحَدًا وَكَانَ لاَ يَقْرَبُ النِّسَاءَ فَطَلَّقَهَا ثُمَّ زَوَّجَهُ أَبُوهُ أُخْرَى فَعَلَّمَهَا وَأَخَذَ عَلَيْهَا أَنْ لاَ تُعْلِمَهُ أَحَدًا فَكَتَمَتْ إِحَدَاهُمَا وَأَفْشَتْ عَلَيْهِ الأُخْرَى فَانْطَلَقَ هَارِبًا حَتَّى أَتَى جَزِيرَةً فِي الْبَحْرِ فَأَقْبَلَ رَجُلاَنِ يَحْتَطِبَانِ فَرَأَيَاهُ فَكَتَمَ أَحَدُهُمَا وَأَفْشَى الآخَرُ وَقَالَ قَدْ رَأَيْتُ الْخَضِرَ ‏.‏ فَقِيلَ وَمَنْ رَآهُ مَعَكَ قَالَ فُلاَنٌ فَسُئِلَ فَكَتَمَ وَكَانَ فِي دِينِهِمْ أَنَّ مَنْ كَذَبَ قُتِلَ قَالَ فَتَزَوَّجَ الْمَرْأَةَ الْكَاتِمَةَ فَبَيْنَمَا هِيَ تَمْشُطُ ابْنَةَ فِرْعَوْنَ إِذْ سَقَطَ الْمُشْطُ فَقَالَتْ تَعِسَ فِرْعَوْنُ ‏.‏ فَأَخْبَرَتْ أَبَاهَا وَكَانَ لِلْمَرْأَةِ ابْنَانِ وَزَوْجٌ فَأَرْسَلَ إِلَيْهِمْ فَرَاوَدَ الْمَرْأَةَ وَزَوْجَهَا أَنْ يَرْجِعَا عَنْ دِينِهِمَا فَأَبَيَا فَقَالَ إِنِّي قَاتِلُكُمَا ‏.‏ فَقَالاَ إِحْسَانًا مِنْكَ إِلَيْنَا إِنْ قَتَلْتَنَا أَنْ تَجْعَلَنَا فِي بَيْتٍ فَفَعَلَ فَلَمَّا أُسْرِيَ بِالنَّبِيِّ ـ صلى الله عليه وسلم ـ وَجَدَ رِيحًا طَيِّبَةً فَسَأَلَ جِبْرِيلَ فَأَخْبَرَهُ ‏\"‏ ‏.‏",
+        "heading": "باب الصَّبْرِ عَلَى الْبَلاَءِ ‏"
+      },
+      "english": {
+        "hadith": "“O Jibril, what is this good fragrance?” He said: “This is the fragrance of the grave of the hairdresser and her two sons and her husband.” He said: “That began when Khadir, who was one of the nobles of the Children of Israel, used to pass by a monk in his cell. The monk used to meet him and he taught him Islam. When Khadir reached adolescence, his father married him to a woman. He taught her and made her promise not to teach it to anyone. He used not to touch women, so he divorced her, then his father married him to another woman, and he taught her and made her promise not to teach it to anyone. One of them kept the secret but the other disclosed it, so he fled until he came to an island in the sea. Two men came, gathering firewood, and saw him. One of them kept the secret but the other disclosed it and said: ‘I have seen Khadir.’ It was said: ‘Who else saw him besides you?’ He said: ‘So-and-so.’ (The other man) was questioned but he kept silent. According to their religion, the liar was to be killed. The woman who had kept the secret got married, and while she was combing the hair of Pharoah’s daughter, she dropped the comb and said: ‘May Pharoah perish!’ (The daughter) told her father about that. The woman had two sons and a husband. (Pharoah) sent for them, and tried to make the woman and her husband give up their religion, but they refused. He said: ‘I am going to kill you.’ They said: ‘It would be an act of kindness on your part, if you kill us, to put us in one grave.’ So he did that.” When the Prophet (ﷺ) was taken on the Night Journey (Isra’), he noticed a good fragrance and asked Jibril about it and he told him.”",
+        "heading": "Chapter: Patience at the time of calamity",
+        "narrator": "It was narrated from Ubayy bin Ka’b that on the night when he (ﷺ) was taken on the Night Journey (Isra’), the Messenger of Allah (ﷺ) noticed a good fragrance and said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4030",
+      "inBookRef": "Book 36, Hadith 105",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49314,
+      "hadithNumber": "4031",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ رُمْحٍ، أَنْبَأَنَا اللَّيْثُ بْنُ سَعْدٍ، عَنْ يَزِيدَ بْنِ أَبِي حَبِيبٍ، عَنْ سَعْدِ بْنِ سِنَانٍ، عَنْ أَنَسِ بْنِ مَالِكٍ، عَنْ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ أَنَّهُ قَالَ ‏ \"‏ عِظَمُ الْجَزَاءِ مَعَ عِظَمِ الْبَلاَءِ وَإِنَّ اللَّهَ إِذَا أَحَبَّ قَوْمًا ابْتَلاَهُمْ فَمَنْ رَضِيَ فَلَهُ الرِّضَا وَمَنْ سَخِطَ فَلَهُ السُّخْطُ ‏\"‏ ‏.‏",
+        "heading": "باب الصَّبْرِ عَلَى الْبَلاَءِ ‏"
+      },
+      "english": {
+        "hadith": "“The greatest reward comes with the greatest trial. When Allah loves a people He tests them. Whoever accepts that wins His pleasure but whoever is discontent with that earns His wrath.”",
+        "heading": "Chapter: Patience at the time of calamity",
+        "narrator": "It was narrated from Anas bin Malik that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4031",
+      "inBookRef": "Book 36, Hadith 106",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49315,
+      "hadithNumber": "4032",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مَيْمُونٍ الرَّقِّيُّ، حَدَّثَنَا عَبْدُ الْوَاحِدِ بْنُ صَالِحٍ، حَدَّثَنَا إِسْحَاقُ بْنُ يُوسُفَ، عَنِ الأَعْمَشِ، عَنْ يَحْيَى بْنِ وَثَّابٍ، عَنِ ابْنِ عُمَرَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ الْمُؤْمِنُ الَّذِي يُخَالِطُ النَّاسَ وَيَصْبِرُ عَلَى أَذَاهُمْ أَعْظَمُ أَجْرًا مِنَ الْمُؤْمِنِ الَّذِي لاَ يُخَالِطُ النَّاسَ وَلاَ يَصْبِرُ عَلَى أَذَاهُمْ ‏\"‏ ‏.‏",
+        "heading": "باب الصَّبْرِ عَلَى الْبَلاَءِ ‏"
+      },
+      "english": {
+        "hadith": "“The believer who mixes with people and bears their annoyance with patience will have a greater reward than the believer who does not mix with people and does not put up with their annoyance.”",
+        "heading": "Chapter: Patience at the time of calamity",
+        "narrator": "It was narrated from Ibn ‘Umar that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4032",
+      "inBookRef": "Book 36, Hadith 107",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49316,
+      "hadithNumber": "4033",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، وَمُحَمَّدُ بْنُ بَشَّارٍ، قَالاَ حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، حَدَّثَنَا شُعْبَةُ، قَالَ سَمِعْتُ قَتَادَةَ، يُحَدِّثُ عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ ثَلاَثٌ مَنْ كُنَّ فِيهِ وَجَدَ طَعْمَ الإِيمَانِ - وَقَالَ بُنْدَارٌ حَلاَوَةَ الإِيمَانِ - مَنْ كَانَ يُحِبُّ الْمَرْءَ لاَ يُحِبُّهُ إِلاَّ لِلَّهِ ‏.‏ وَمَنْ كَانَ اللَّهُ وَرَسُولُهُ أَحَبَّ إِلَيْهِ مِمَّا سِوَاهُمَا ‏.‏ وَمَنْ كَانَ أَنْ يُلْقَى فِي النَّارِ أَحَبَّ إِلَيْهِ مِنْ أَنْ يَرْجِعَ فِي الْكُفْرِ بَعْدَ إِذْ أَنْقَذَهُ اللَّهُ مِنْهُ ‏\"‏ ‏.‏",
+        "heading": "باب الصَّبْرِ عَلَى الْبَلاَءِ ‏"
+      },
+      "english": {
+        "hadith": "“There are three things, whoever has them has found the taste of faith (One of the narrators) Bundar said: ‘The sweetness of faith; When he loves a man and only loves him for the sake of Allah. When Allah and His Messenger are more beloved to him than anything else; and when being thrown into the fire is dearer to him than going back to disbelief after Allah has saved him from it.”",
+        "heading": "Chapter: Patience at the time of calamity",
+        "narrator": "It was narrated from Anas bin Malik that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4033",
+      "inBookRef": "Book 36, Hadith 108",
+      "gradeArabic": ""
+    },
+    {
+      "id": 28388,
+      "hadithNumber": "4034",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا الْحُسَيْنُ بْنُ الْحَسَنِ الْمَرْوَزِيُّ، حَدَّثَنَا ابْنُ أَبِي عَدِيٍّ، ح وَحَدَّثَنَا إِبْرَاهِيمُ بْنُ سَعِيدٍ الْجَوْهَرِيُّ، حَدَّثَنَا عَبْدُ الْوَهَّابِ بْنُ عَطَاءٍ، قَالاَ حَدَّثَنَا رَاشِدٌ أَبُو مُحَمَّدٍ الْحِمَّانِيُّ، عَنْ شَهْرِ بْنِ حَوْشَبٍ، عَنْ أُمِّ الدَّرْدَاءِ، عَنْ أَبِي الدَّرْدَاءِ، قَالَ أَوْصَانِي خَلِيلِي ـ صلى الله عليه وسلم ـ أَنْ ‏\"‏ لاَ تُشْرِكْ بِاللَّهِ شَيْئًا وَإِنْ قُطِّعْتَ وَحُرِّقْتَ وَلاَ تَتْرُكْ صَلاَةً مَكْتُوبَةً مُتَعَمِّدًا فَمَنْ تَرَكَهَا مُتَعَمِّدًا فَقَدْ بَرِئَتْ مِنْهُ الذِّمَّةُ وَلاَ تَشْرَبِ الْخَمْرَ فَإِنَّهَا مِفْتَاحُ كُلِّ شَرٍّ ‏\"‏ ‏.‏",
+        "heading": "باب الصَّبْرِ عَلَى الْبَلاَءِ ‏"
+      },
+      "english": {
+        "hadith": "“Do not associate anything with Allah, even if you are cut and burned. Do not neglect any prescribd prayer deliberately, for whoever neglects it deliberately no longer has the protection of Allah. And do not drink wine, for it is the key to all evil.”",
+        "heading": "Chapter: Patience at the time of calamity",
+        "narrator": "It was narrated from Abu Darda’ that my close friend (ﷺ) advised me:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4034",
+      "inBookRef": "Book 36, Hadith 109",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49317,
+      "hadithNumber": "4035",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا غِيَاثُ بْنُ جَعْفَرٍ الرَّحْبِيُّ، أَنْبَأَنَا الْوَلِيدُ بْنُ مُسْلِمٍ، سَمِعْتُ ابْنَ جَابِرٍ، يَقُولُ قَالَ سَمِعْتُ أَبَا عَبْدِ رَبِّهِ، يَقُولُ سَمِعْتُ مُعَاوِيَةَ، يَقُولُ سَمِعْتُ النَّبِيَّ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ لَمْ يَبْقَ مِنَ الدُّنْيَا إِلاَّ بَلاَءٌ وَفِتْنَةٌ ‏\"‏ ‏.‏",
+        "heading": "باب شِدَّةِ الزَّمَانِ ‏‏"
+      },
+      "english": {
+        "hadith": "“I heard the Prophet (ﷺ) say: ‘There is nothing left of this world except trials and tribulations.’”",
+        "heading": "Chapter: Hard times",
+        "narrator": "Mu’awiyah said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4035",
+      "inBookRef": "Book 36, Hadith 110",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49318,
+      "hadithNumber": "4036",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا يَزِيدُ بْنُ هَارُونَ، حَدَّثَنَا عَبْدُ الْمَلِكِ بْنُ قُدَامَةَ الْجُمَحِيُّ، عَنْ إِسْحَاقَ بْنِ أَبِي الْفُرَاتِ، عَنِ الْمَقْبُرِيِّ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ سَيَأْتِي عَلَى النَّاسِ سَنَوَاتٌ خَدَّاعَاتٌ يُصَدَّقُ فِيهَا الْكَاذِبُ وَيُكَذَّبُ فِيهَا الصَّادِقُ وَيُؤْتَمَنُ فِيهَا الْخَائِنُ وَيُخَوَّنُ فِيهَا الأَمِينُ وَيَنْطِقُ فِيهَا الرُّوَيْبِضَةُ قِيلَ وَمَا الرُّوَيْبِضَةُ قَالَ الرَّجُلُ التَّافِهُ فِي أَمْرِ الْعَامَّةِ ‏\"‏ ‏.‏",
+        "heading": "باب شِدَّةِ الزَّمَانِ ‏‏"
+      },
+      "english": {
+        "hadith": "“There will come to the people years of treachery, when the liar will be regarded as honest, and the honest man will be regarded as a liar; the traitor will be regarded as faithful, and the faithful man will be regarded as a traitor; and the Ruwaibidah will decide matters.’ It was said: ‘Who are the Ruwaibidah?’ He said: ‘Vile and base men who control the affairs of the people.’”",
+        "heading": "Chapter: Hard times",
+        "narrator": "It was narrated from Abu Hurairah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4036",
+      "inBookRef": "Book 36, Hadith 111",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49319,
+      "hadithNumber": "4037",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا وَاصِلُ بْنُ عَبْدِ الأَعْلَى، حَدَّثَنَا مُحَمَّدُ بْنُ فُضَيْلٍ، عَنْ أَبِي إِسْمَاعِيلَ الأَسْلَمِيِّ، عَنْ أَبِي حَازِمٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏\"‏ وَالَّذِي نَفْسِي بِيَدِهِ لاَ تَذْهَبُ الدُّنْيَا حَتَّى يَمُرَّ الرَّجُلُ عَلَى الْقَبْرِ فَيَتَمَرَّغَ عَلَيْهِ وَيَقُولُ يَا لَيْتَنِي كُنْتُ مَكَانَ صَاحِبِ هَذَا الْقَبْرِ وَلَيْسَ بِهِ الدِّينُ إِلاَّ الْبَلاَءُ ‏\"‏ ‏.‏",
+        "heading": "باب شِدَّةِ الزَّمَانِ ‏‏"
+      },
+      "english": {
+        "hadith": "“By the One in Whose Hand is my soul, this world will not pass away until a man will pass by a grave, and will roll on it and say: ‘Would that I were in the place of the occupant of this grave!’ And the reason for that will not be any religious motive, rather it will be because of calamity.”",
+        "heading": "Chapter: Hard times",
+        "narrator": "It was narrated from Abu Hurairah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4037",
+      "inBookRef": "Book 36, Hadith 112",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49320,
+      "hadithNumber": "4038",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عُثْمَانُ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا طَلْحَةُ بْنُ يَحْيَى، عَنْ يُونُسَ، عَنِ الزُّهْرِيِّ، عَنْ أَبِي حُمَيْدٍ، - يَعْنِي مَوْلَى مُسَافِعٍ - عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ لَتُنْتَقَوُنَّ كَمَا يُنْتَقَى التَّمْرُ مِنْ أَغْفَالِهِ فَلْيَذْهَبَنَّ خِيَارُكُمْ وَلَيَبْقَيَنَّ شِرَارُكُمْ فَمُوتُوا إِنِ اسْتَطَعْتُمْ ‏\"‏ ‏.‏",
+        "heading": "باب شِدَّةِ الزَّمَانِ ‏‏"
+      },
+      "english": {
+        "hadith": "“You will be picked over just as (good) dates are selected (separated) from its bad ones. So the best of you will be taken and the worst of you will be left, so die if you can.”",
+        "heading": "Chapter: Hard times",
+        "narrator": "It was narrated from Abu Hurairah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4038",
+      "inBookRef": "Book 36, Hadith 113",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49321,
+      "hadithNumber": "4039",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا يُونُسُ بْنُ عَبْدِ الأَعْلَى، حَدَّثَنَا مُحَمَّدُ بْنُ إِدْرِيسَ الشَّافِعِيُّ، حَدَّثَنِي مُحَمَّدُ بْنُ خَالِدٍ الْجَنَدِيُّ، عَنْ أَبَانَ بْنِ صَالِحٍ، عَنِ الْحَسَنِ، عَنْ أَنَسِ بْنِ مَالِكٍ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ لاَ يَزْدَادُ الأَمْرُ إِلاَّ شِدَّةً وَلاَ الدُّنْيَا إِلاَّ إِدْبَارًا وَلاَ النَّاسُ إِلاَّ شُحًّا وَلاَ تَقُومُ السَّاعَةُ إِلاَّ عَلَى شِرَارِ النَّاسِ وَلاَ الْمَهْدِيُّ إِلاَّ عِيسَى ابْنُ مَرْيَمَ ‏\"‏ ‏.‏",
+        "heading": "باب شِدَّةِ الزَّمَانِ ‏‏"
+      },
+      "english": {
+        "hadith": "“Adhering to religion will only become harder and worldly affairs will only become more difficult, and people will only become more stingy, and the Hour will only come upon the worst of people, and the only Mahdi (after Muhammad (ﷺ)) is ‘Eisa bin Maryam.”",
+        "heading": "Chapter: Hard times",
+        "narrator": "It was narrated from Anas bin Malik that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4039",
+      "inBookRef": "Book 36, Hadith 114",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49322,
+      "hadithNumber": "4040",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هَنَّادُ بْنُ السَّرِيِّ، وَأَبُو هِشَامٍ الرِّفَاعِيُّ مُحَمَّدُ بْنُ يَزِيدَ قَالاَ حَدَّثَنَا أَبُو بَكْرِ بْنُ عَيَّاشٍ، حَدَّثَنَا أَبُو حَصِينٍ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ بُعِثْتُ أَنَا وَالسَّاعَةُ كَهَاتَيْنِ ‏\"‏ ‏.‏ وَجَمَعَ بَيْنَ إِصْبَعَيْهِ ‏.‏",
+        "heading": "باب أَشْرَاطِ السَّاعَةِ ‏"
+      },
+      "english": {
+        "hadith": "“I and the Hour have been sent like these two,” and he held up his two fingers together.",
+        "heading": "Chapter: The portents of the Hour",
+        "narrator": "It was narrated from Abu Hurairah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4040",
+      "inBookRef": "Book 36, Hadith 115",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49323,
+      "hadithNumber": "4041",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا وَكِيعٌ، عَنْ سُفْيَانَ، عَنْ فُرَاتٍ الْقَزَّازِ، عَنْ أَبِي الطُّفَيْلِ، عَنْ حُذَيْفَةَ بْنِ أَسِيدٍ، قَالَ اطَّلَعَ عَلَيْنَا النَّبِيُّ ـ صلى الله عليه وسلم ـ مِنْ غُرْفَةٍ وَنَحْنُ نَتَذَاكَرُ السَّاعَةَ فَقَالَ ‏ \"‏ لاَ تَقُومُ السَّاعَةُ حَتَّى تَكُونَ عَشْرُ آيَاتٍ الدَّجَّالُ وَالدُّخَانُ وَطُلُوعُ الشَّمْسِ مِنْ مَغْرِبِهَا ‏\"‏ ‏.‏",
+        "heading": "باب أَشْرَاطِ السَّاعَةِ ‏"
+      },
+      "english": {
+        "hadith": "\"The Prophet (ﷺ) looked out at us from a room, when we were talking about the Hour. He said: 'The Hour will not begin until there are ten signs: Dajjal, (False Christ), the smoke, and the rising of the sun from the west.'\"",
+        "heading": "Chapter: The portents of the Hour",
+        "narrator": "It was narrated that Hudhaifah bin Asid said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4041",
+      "inBookRef": "Book 36, Hadith 116",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49324,
+      "hadithNumber": "4042",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ إِبْرَاهِيمَ، حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ الْعَلاَءِ، حَدَّثَنِي بُسْرُ بْنُ عُبَيْدِ اللَّهِ، حَدَّثَنِي أَبُو إِدْرِيسَ الْخَوْلاَنِيُّ، حَدَّثَنِي عَوْفُ بْنُ مَالِكٍ الأَشْجَعِيُّ، قَالَ أَتَيْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ وَهُوَ فِي غَزْوَةِ تَبُوكَ وَهُوَ فِي خِبَاءٍ مِنْ أَدَمٍ فَجَلَسْتُ بِفِنَاءِ الْخِبَاءِ فَقَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏\"‏ ادْخُلْ يَا عَوْفُ ‏\"‏ ‏.‏ فَقُلْتُ بِكُلِّي يَا رَسُولَ اللَّهِ قَالَ ‏\"‏ بِكُلِّكَ ‏\"‏ ‏.‏ ثُمَّ قَالَ ‏\"‏ يَا عَوْفُ احْفَظْ خِلاَلاً سِتًّا بَيْنَ يَدَىِ السَّاعَةِ إِحْدَاهُنَّ مَوْتِي ‏\"‏ ‏.‏ قَالَ فَوَجَمْتُ عِنْدَهَا وَجْمَةً شَدِيدَةً ‏.‏ فَقَالَ ‏\"‏ قُلْ إِحْدَى ثُمَّ فَتْحُ بَيْتِ الْمَقْدِسِ ثُمَّ دَاءٌ يَظْهَرُ فِيكُمْ يَسْتَشْهِدُ اللَّهُ بِهِ ذَرَارِيَّكُمْ وَأَنْفُسَكُمْ وَيُزَكِّي بِهِ أَمْوَالَكُمْ ثُمَّ تَكُونُ الأَمْوَالُ فِيكُمْ حَتَّى يُعْطَى الرَّجُلُ مِائَةَ دِينَارٍ فَيَظَلَّ سَاخِطًا وَفِتْنَةٌ تَكُونُ بَيْنَكُمْ لاَ يَبْقَى بَيْتُ مُسْلِمٍ إِلاَّ دَخَلَتْهُ ثُمَّ تَكُونُ بَيْنَكُمْ وَبَيْنَ بَنِي الأَصْفَرِ هُدْنَةٌ فَيَغْدِرُونَ بِكُمْ فَيَسِيرُونَ إِلَيْكُمْ فِي ثَمَانِينَ غَايَةٍ تَحْتَ كُلِّ غَايَةٍ اثْنَا عَشَرَ أَلْفًا ‏\"‏ ‏.‏",
+        "heading": "باب أَشْرَاطِ السَّاعَةِ ‏"
+      },
+      "english": {
+        "hadith": "“I came to the Messenger of Allah (ﷺ) during the campaign of Tabuk, when he was in a tent made of leather, so I sat in front of the tent. The Messenger of Allah (ﷺ) said: ‘Enter, O ‘Awf.’ I said, ‘All of me, O Messenger of Allah?’ He said: ‘All of you.’ Then he said: ‘O ‘Awf, remember six things (that will occur) before the Hour comes, one of which is my death.’ I was very shocked and saddened at that. He said: ‘Count that as the first. Then (will come) the conquest of Baitul-Maqdis (Jerusalem); then a disease which will appear among you and cause you and your offspring to die as martyrs and will purify your deeds; then there will be (much) wealth among you, so that if a man were to be given one hundred Dinar he would still be dissatisfied; and there will be tribulation among you that will not leave any Muslim house untouched;* then there will be a treaty between you and the Romans, then they will betray you and march against you with eighty banners, under each of which will be twelve thousand (troops).’”",
+        "heading": "Chapter: The portents of the Hour",
+        "narrator": "‘Awf bin Malik Al-Ashja’i said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4042",
+      "inBookRef": "Book 36, Hadith 117",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49325,
+      "hadithNumber": "4043",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا عَبْدُ الْعَزِيزِ الدَّرَاوَرْدِيُّ، حَدَّثَنَا عَمْرٌو، - مَوْلَى الْمُطَّلِبِ - عَنْ عَبْدِ اللَّهِ بْنِ عَبْدِ الرَّحْمَنِ الأَنْصَارِيِّ، عَنْ حُذَيْفَةَ بْنِ الْيَمَانِ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ لاَ تَقُومُ السَّاعَةُ حَتَّى تَقْتُلُوا إِمَامَكُمْ وَتَجْتَلِدُوا بِأَسْيَافِكُمْ وَيَرِثُ دُنْيَاكُمْ شِرَارُكُمْ ‏\"‏ ‏.‏",
+        "heading": "باب أَشْرَاطِ السَّاعَةِ ‏"
+      },
+      "english": {
+        "hadith": "“The Hour will not begin until you kill your ruler and fight one another with swords, and your world is inherited by the worst of you.”",
+        "heading": "Chapter: The portents of the Hour",
+        "narrator": "It was narrated from Hudhaifah bin Yaman that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4043",
+      "inBookRef": "Book 36, Hadith 118",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49326,
+      "hadithNumber": "4044",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا إِسْمَاعِيلُ ابْنُ عُلَيَّةَ، عَنْ أَبِي حَيَّانَ، عَنْ أَبِي زُرْعَةَ، عَنْ أَبِي هُرَيْرَةَ، قَالَ كَانَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ يَوْمًا بَارِزًا لِلنَّاسِ فَأَتَاهُ رَجُلٌ فَقَالَ يَا رَسُولَ اللَّهِ مَتَى السَّاعَةُ فَقَالَ ‏ \"‏ مَا الْمَسْئُولُ عَنْهَا بِأَعْلَمَ مِنَ السَّائِلِ وَلَكِنْ سَأُخْبِرُكَ عَنْ أَشْرَاطِهَا إِذَا وَلَدَتِ الأَمَةُ رَبَّتَهَا فَذَاكَ مِنْ أَشْرَاطِهَا وَإِذَا كَانَتِ الْحُفَاةُ الْعُرَاةُ رُءُوسَ النَّاسِ فَذَاكَ مِنْ أَشْرَاطِهَا وَإِذَا تَطَاوَلَ رِعَاءُ الْغَنَمِ فِي الْبُنْيَانِ فَذَاكَ مِنْ أَشْرَاطِهَا فِي خَمْسٍ لاَ يَعْلَمُهُنَّ إِلاَّ اللَّهُ ‏\"‏ ‏.‏ فَتَلاَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏‏{إِنَّ اللَّهَ عِنْدَهُ عِلْمُ السَّاعَةِ وَيُنَزِّلُ الْغَيْثَ وَيَعْلَمُ مَا فِي الأَرْحَامِ}‏ الآيَةَ ‏.‏",
+        "heading": "باب أَشْرَاطِ السَّاعَةِ ‏"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) came out one day to the people, and a man came to him and said: ‘O Messenger of Allah, when will the Hour be?’ He said: ‘The one who is asked about it does not know more than the one who is asking. But I will tell you of its portents. When the slave woman gives birth to her mistress, that is one of its portents. When the barefoot and naked become leaders of the people, that is one of its portents. When shepherds compete in constructing buildings, that is one of its portents. (The Hour) is one of five (things) which no one knows except Allah.’ Then the Messenger of Allah (ﷺ) recited the words: “Verily, Allah, with Him (alone) is the knowledge of the Hour, He sends down the rain, and knows that which is in the wombs. (to the end of the Verse).”[31:34]",
+        "heading": "Chapter: The portents of the Hour",
+        "narrator": "It was narrated that Abu Hurairah said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4044",
+      "inBookRef": "Book 36, Hadith 119",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49327,
+      "hadithNumber": "4045",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، وَمُحَمَّدُ بْنُ الْمُثَنَّى، قَالاَ حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، حَدَّثَنَا شُعْبَةُ، سَمِعْتُ قَتَادَةَ، يُحَدِّثُ عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ أَلاَ أُحَدِّثُكُمْ حَدِيثًا سَمِعْتُهُ مِنْ، رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ لاَ يُحَدِّثُكُمْ بِهِ أَحَدٌ بَعْدِي سَمِعْتُهُ مِنْهُ ‏ \"‏ إِنَّ مِنْ أَشْرَاطِ السَّاعَةِ أَنْ يُرْفَعَ الْعِلْمُ وَيَظْهَرَ الْجَهْلُ وَيَفْشُوَ الزِّنَا وَيُشْرَبَ الْخَمْرُ وَيَذْهَبَ الرِّجَالُ وَيَبْقَى النِّسَاءُ حَتَّى يَكُونَ لِخَمْسِينَ امْرَأَةً قَيِّمٌ وَاحِدٌ ‏\"‏ ‏.‏",
+        "heading": "باب أَشْرَاطِ السَّاعَةِ ‏"
+      },
+      "english": {
+        "hadith": "“Shall I not tell you a Hadith that I heard from the Messenger of Allah (ﷺ), which no one will tell you after me? I heard it from him (saying): ‘Among the portents of the Hour are that knowledge will be taken away and ignorance will prevail, illegal sex will become widespread and wine will be drunk, and men will disappear and women will be left, until there is one man in charge of fifty women.”",
+        "heading": "Chapter: The portents of the Hour",
+        "narrator": "It was narrated that Anas bin Malik said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4045",
+      "inBookRef": "Book 36, Hadith 120",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49328,
+      "hadithNumber": "4046",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا مُحَمَّدُ بْنُ بِشْرٍ، عَنْ مُحَمَّدِ بْنِ عَمْرٍو، عَنْ أَبِي سَلَمَةَ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ لاَ تَقُومُ السَّاعَةُ حَتَّى يَحْسِرَ الْفُرَاتُ عَنْ جَبَلٍ مِنْ ذَهَبٍ فَيَقْتَتِلُ النَّاسُ عَلَيْهِ فَيُقْتَلُ مِنْ كُلِّ عَشَرَةٍ تِسْعَةٌ ‏\"‏ ‏.‏",
+        "heading": "باب أَشْرَاطِ السَّاعَةِ ‏"
+      },
+      "english": {
+        "hadith": "“The Hour will not begin until the Euphrates uncovers a mountain of gold and people fight over it, and out of every ten, nine will be killed.’”",
+        "heading": "Chapter: The portents of the Hour",
+        "narrator": "It was narrated from Abu Hurairah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4046",
+      "inBookRef": "Book 36, Hadith 121",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49329,
+      "hadithNumber": "4047",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو مَرْوَانَ الْعُثْمَانِيُّ، حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ أَبِي حَازِمٍ، عَنِ الْعَلاَءِ بْنِ عَبْدِ الرَّحْمَنِ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ لاَ تَقُومُ السَّاعَةُ حَتَّى يَفِيضَ الْمَالُ وَتَظْهَرَ الْفِتَنُ وَيَكْثُرَ الْهَرْجُ ‏\"‏ ‏.‏ قَالُوا وَمَا الْهَرْجُ يَا رَسُولَ اللَّهِ قَالَ ‏\"‏ الْقَتْلُ الْقَتْلُ الْقَتْلُ ‏\"‏ ‏.‏ ثَلاَثًا ‏.‏",
+        "heading": "باب أَشْرَاطِ السَّاعَةِ ‏"
+      },
+      "english": {
+        "hadith": "“The Hour will not begin until wealth becomes abundant and tribulations appear, and Harj increases.” They said: “What is Harj, O Messenger of Allah?” He said: “Killing, killing, killing,” three times.",
+        "heading": "Chapter: The portents of the Hour",
+        "narrator": "It was narrated from Abu Hurairah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4047",
+      "inBookRef": "Book 36, Hadith 122",
+      "gradeArabic": ""
+    }
+  ]
+}

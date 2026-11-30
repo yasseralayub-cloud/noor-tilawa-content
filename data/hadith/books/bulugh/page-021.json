@@ -1,0 +1,1265 @@
+{
+  "book": {
+    "slug": "bulugh",
+    "name": "Bulugh al-Maram",
+    "arabicName": "بلوغ المرام",
+    "languagePair": "arabic_english",
+    "hadithCount": 1767
+  },
+  "page": 21,
+  "perPage": 50,
+  "total": 1767,
+  "totalPages": 36,
+  "hadiths": [
+    {
+      "id": 1001,
+      "hadithNumber": "870",
+      "chapterId": "7",
+      "bookSlug": "bulugh",
+      "arabic": {
+        "hadith": "وَعَنْ عَمْرِو بْنِ شُعَيْبٍ, عَنْ أَبِيهِ, عَنْ جَدِّهِ; أَنَّ رَسُولَ اَللَّهِ ‏- صلى الله عليه وسلم ‏-قَالَ: { لَا يَجُوزُ لِاِمْرَأَةٍ عَطِيَّةٌ إِلَّا بِإِذْنِ زَوْجِهَا }",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Allah's Messenger (ﷺ) said: \"It is not permissible to give a gift without her husband's permission.\"",
+        "heading": "",
+        "narrator": "Narrated 'Amr bin Shu'aib on his father'ss authority from his grandfather (RA):"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب البيوع",
+        "english": "Business Transactions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 7, Hadith 112",
+      "inBookRef": "Book 7, Hadith 112",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1002,
+      "hadithNumber": "870",
+      "chapterId": "7",
+      "bookSlug": "bulugh",
+      "arabic": {
+        "hadith": "وَفِي لَفْظٍ: { لَا يَجُوزُ لِلْمَرْأَةِ أَمْرٌ فِي مَالِهَا, إِذَا مَلَكَ زَوْجُهَا عِصْمَتَهَا } رَوَاهُ أَحْمَدُ, وَأَصْحَابُ اَلسُّنَنِ إِلَّا اَلتِّرْمِذِيَّ, وَصَحَّحَهُ اَلْحَاكِمُ 1‏ .‏\n‏1 ‏- صحيح.‏ رواه أحمد ( 2 / 179 و 184 )‏، وأبو داود ( 3547 )‏، والنسائي ( 5 / 65 ‏- 66 )‏، وابن ماجه ( 2388 )‏، والحاكم ( 2 / 47 )‏.‏ وهو وإن كان حسن الإسناد؛ إلا أنه صحيح لما له من شواهد، وقد ذكرتها في \" الأصل \" كما أشرت إلى الرويات ومخرجيها.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "\"It is not permissible for a woman to dispose anything of her wealth if her husband is responsible for her.\" [Reported by Ahmad and the collectors of as-Sunan except at-Tirmidhi and al-Hakim graded it Sahih (authentic)].",
+        "heading": "",
+        "narrator": "Another wording is:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب البيوع",
+        "english": "Business Transactions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 7, Hadith 113",
+      "inBookRef": "Book 7, Hadith 113",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1003,
+      "hadithNumber": "871",
+      "chapterId": "7",
+      "bookSlug": "bulugh",
+      "arabic": {
+        "hadith": "وَعَنْ قَبِيصَةَ بْنِ مُخَارِقٍ [ اَلْهِلَالِيِّ ] ‏- رضى الله عنه ‏- قَالَ: قَالَ رَسُولُ اَللَّهِ ‏- صلى الله عليه وسلم ‏-{ إِنَّ اَلْمَسْأَلَةَ لَا تَحِلُّ إِلَّا لِأَحَدِ ثَلَاثَةٍ: رَجُلٍ تَحَمَّلَ حَمَالَةً فَحَلَّتْ لَهُ اَلْمَسْأَلَةُ حَتَّى يُصِيبَهَا ثُمَّ يُمْسِكَ، وَرَجُلٍ أَصَابَتْهُ جَائِحَةٌ اِجْتَاحَتْ مَالَهُ, فَحَلَّتْ لَهُ اَلْمَسْأَلَةُ حَتَّى يُصِيبَ قِوَامًا مِنْ عَيْشٍ، وَرَجُلٍ أَصَابَتْهُ فَاقَةٌ حَتَّى يَقُولَ ثَلَاثَةٌ مِنْ ذَوِي الْحِجَى مِنْ قَوْمِهِ: لَقَدْ أَصَابَتْ فُلَانًا فَاقَةٌ, فَحَلَّتْ لَهُ اَلْمَسْأَلَةُ } رَوَاهُ مُسْلِمٌ 1‏ .‏\n‏1 ‏- صحيح.‏ تقدم برقم 645.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Allah's Messenger (ﷺ) said: \"Begging is not lawful except to one of three (people): a man who has become a guarantor for a payment, for whom begging is lawful till he gets it, after which he must stop begging; a man whose wealth has been destroyed by a calamity which has befallen him, for whom begging is lawful till he gets what will support life; and a man who has been struck by poverty, the genuineness of which is confirmed by three intelligent members of his people, so it is lawful for him to beg.\" [Reported by Muslim].",
+        "heading": "",
+        "narrator": "Narrated Qabisa bin Mukhariq al-Hilali (RA):"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب البيوع",
+        "english": "Business Transactions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 7, Hadith 114",
+      "inBookRef": "Book 7, Hadith 114",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1004,
+      "hadithNumber": "872",
+      "chapterId": "7",
+      "bookSlug": "bulugh",
+      "arabic": {
+        "hadith": "عَنْ عَمْرِو بْنِ عَوْفٍ اَلْمُزَنِيِّ ‏- رضى الله عنه ‏- أَنَّ رَسُولَ اَللَّهِ ‏- صلى الله عليه وسلم ‏-قَالَ: { اَلصُّلْحُ جَائِزٌ بَيْنَ اَلْمُسْلِمِينَ, إِلَّا صُلْحاً حَرَّمَ حَلَالاً وَ 1‏ أَحَلَّ حَرَاماً، وَالْمُسْلِمُونَ عَلَى شُرُوطِهِمْ, إِلَّا شَرْطاً حَرَّمَ حَلَالاً وَ 2‏ أَحَلَّ حَرَاماً } رَوَاهُ اَلتِّرْمِذِيُّ وَصَحَّحَهُ 3‏ .‏ وَأَنْكَرُوا عَلَيْهِ; 4‏ .‏ لِأَنَّ رَاوِيَهُ كَثِيرَ بْنَ عَبْدِ اَللَّهِ بْنِ عَمْرِوِ بْنِ عَوْفٍ ضَعِيفٌ 5‏ .‏ وَكَأَنَّهُ اِعْتَبَرَهُ بِكَثْرَةِ طُرُقِهِ 6‏ .‏ وَقَدْ صَحَّحَهُ اِبْنُ حِبَّانَ مِنْ حَدِيثِ أَبِي هُرَيْرَةَ 7‏ .‏\n‏1 ‏- كذا \" بالأصلين \"، وفي \" السنن \": \" أو \".‏\n‏2 ‏- كذا \" بالأصلين \"، وفي \" السنن \": \" أو \".‏\n‏3 ‏- السنن رقم ( 1352 )‏، وقال: \" هذا حديث حسن صحيح \".‏\n‏4 ‏- كقول الذهبي في \" الميزان \" ( 3 / 407 )‏: \" وأما الترمذي فروى من حديثه: الصلح جائز بين المسلمين.‏ وصححه؛ فلهذا لا يعتمد العلماء على تصحيح الترمذي.‏\n‏5 ‏- بل قال الشافعي وأبو داود: هو ركن من أركان الكذب.‏\n‏6 ‏- لعله يريد \" كثرة شواهده \" إذ يروى عن أبي هريرة، وأنس بن مالك، وابن عمر، وعائشة، وغيرهم، وكلها مذكورة في \" الأصل \".‏\n‏7 ‏- حسن.‏ رواه ابن حبان ( 1199 )‏، ورواه ابن الجارود، والحاكم، ومن قبلهما رواه أبو داود ( 3594 )‏.‏ وقال الحافظ في \" التغليق \" ( 3 / 281 )‏.‏ حديث: المسلمون عند شروطهم روي من حديث أبي هريرة، وعمرو بن عوف، وأنس بن مالك، ورافع بن خديج، وعبد الله بن عمر، وغيرهم، وكلها فيها مقال، لكن حديث أبي هريرة أمثلها \".‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Allah's Messenger (ﷺ) said: \"Reconciliation is permissible between Muslims, except one which makes unlawful something which is lawful, or makes lawful something which is unlawful; and Muslims must abide by their conditions (which they have made), except for a condition which makes unlawful something which is lawful, or makes lawful something which is unlawful.\" [at-Tirmidhi reported it and graded it Sahih (authentic)]. However, the Hadith scholars criticized him (for grading this Hadith as Sahih) because the narration of Kathir bin 'Abdullah bin 'Amr bin 'Auf is weak. It is as though at-Tirmidhi considered it (reliable) due to its many chains of narration. Ibn Hibban declared the aforesaid Hadith to be Sahih (authentic) from the narration of Abu Hurairah (RA).",
+        "heading": "",
+        "narrator": "Narrated 'Amr bin 'Auf al-Muzani (RA):"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب البيوع",
+        "english": "Business Transactions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 7, Hadith 115",
+      "inBookRef": "Book 7, Hadith 115",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1005,
+      "hadithNumber": "874",
+      "chapterId": "7",
+      "bookSlug": "bulugh",
+      "arabic": {
+        "hadith": "وَعَنْ أَبِي هُرَيْرَةَ ‏- رضى الله عنه ‏- أَنَّ اَلنَّبِيَّ ‏- صلى الله عليه وسلم ‏- \" قَالَ: { لَا يَمْنَعُ جَارٌ جَارَهُ أَنْ يَغْرِزَ خَشَبَةً فِي جِدَارِهِ \".‏ ثُمَّ يَقُولُ أَبُو هُرَيْرَةَ ‏- رضى الله عنه ‏- مَا لِي أَرَاكُمْ عَنْهَا مُعْرِضِينَ? وَاَللَّهِ لَأَرْمِيَنَّ بِهَا بَيْنَ أَكْتَافِكُمْ } مُتَّفَقٌ عَلَيْهِ 1‏ .‏\n‏1 ‏- صحيح.‏ رواه البخاري ( 2463 )‏، ومسلم ( 1609 )‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said: \"One must not prevent his neighbor from fixing a wooden peg in his wall.\" Abu Hurairah (RA) then said, \"Why do I see you turning away (averse to this Sunnah)? I swear by Allah that I will always narrate it to you.\" [Agreed upon].",
+        "heading": "",
+        "narrator": "Narrated Abu Hurairah (RA):"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب البيوع",
+        "english": "Business Transactions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 7, Hadith 116",
+      "inBookRef": "Book 7, Hadith 116",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1006,
+      "hadithNumber": "875",
+      "chapterId": "7",
+      "bookSlug": "bulugh",
+      "arabic": {
+        "hadith": "وَعَنْ أَبِي حُمَيْدٍ اَلسَّاعِدِيِّ ‏- رضى الله عنه ‏- قَالَ: قَالَ رَسُولُ اَللَّهِ ‏- صلى الله عليه وسلم ‏-{ لَا يَحِلُّ لِامْرِئٍ أَنْ يَأْخُذَ عَصَا أَخِيهِ بِغَيْرِ طِيبِ نَفْسٍ مِنْهُ } رَوَاهُ اِبْنُ حِبَّانَ, وَالْحَاكِمُ فِي \" صَحِيحَيْهِمَا \" 1‏ .‏\n‏1 ‏- صحيح.‏ رواه ابن حبان ( 1166 )‏، وأما عزوه للحاكم فلعله وهم من الحافظ.‏ والله أعلم.‏ وللحديث شواهد كثيرة مذكورة في \" الأصل \".‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Allah's Messenger (ﷺ) said: \"It is not lawful for a person to take his brother's stick except if he is pleased with such.\" [Ibn Hibban and al-Hakim reported it in their two Sahih books].",
+        "heading": "",
+        "narrator": "Narrated Abu Humaid as-Sa'idi (RA):"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب البيوع",
+        "english": "Business Transactions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 7, Hadith 117",
+      "inBookRef": "Book 7, Hadith 117",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1007,
+      "hadithNumber": "876",
+      "chapterId": "7",
+      "bookSlug": "bulugh",
+      "arabic": {
+        "hadith": "عَنْ أَبِي هُرَيْرَةَ ‏- رضى الله عنه ‏- قَالَ: قَالَ رَسُولُ اَللَّهِ ‏- صلى الله عليه وسلم ‏-{ مَطْلُ اَلْغَنِيِّ ظُلْمٌ, وَإِذَا أُتْبِعُ أَحَدُكُمْ عَلَى مَلِيٍّ فَلْيَتْبَعْ } مُتَّفَقٌ عَلَيْهِ 1‏ .‏\n‏1 ‏- صحيح.‏ رواه البخاري ( 2287 )‏، ومسلم ( 1564 )‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Allah's Messenger (ﷺ) said: \"Delay in payment by a rich man is injustice. So, if one of you is referred for payment to a wealthy man he should accept the reference.\" [Agreed upon].",
+        "heading": "",
+        "narrator": "Narrated Abu Hurairah (RA):"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب البيوع",
+        "english": "Business Transactions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 7, Hadith 118",
+      "inBookRef": "Book 7, Hadith 118",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1008,
+      "hadithNumber": "876",
+      "chapterId": "7",
+      "bookSlug": "bulugh",
+      "arabic": {
+        "hadith": "وَفِي رِوَايَةِ أَحْمَدَ: { فَلْيَحْتَلْ } 1‏ .‏\n‏1 ‏- المسند ( 2 / 463 )‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "\"And if anyone is referred to another, let him accept that.\"",
+        "heading": "",
+        "narrator": "A narration by Ahmad has:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب البيوع",
+        "english": "Business Transactions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 7, Hadith 119",
+      "inBookRef": "Book 7, Hadith 119",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1009,
+      "hadithNumber": "877",
+      "chapterId": "7",
+      "bookSlug": "bulugh",
+      "arabic": {
+        "hadith": "وَعَنْ جَابِرٍ ‏- رضى الله عنه ‏- قَالَ: { تُوُفِّيَ رَجُلٌ مِنَّا, فَغَسَّلْنَاهُ, وَحَنَّطْنَاهُ, وَكَفَّنَّاهُ, ثُمَّ أَتَيْنَا بِهِ رَسُولَ اَللَّهِ ‏- صلى الله عليه وسلم ‏-فَقُلْنَا: تُصَلِّي عَلَيْهِ? فَخَطَا خُطًى, ثُمَّ قَالَ: \" أَعَلَيْهِ دَيْنٌ? \" قُلْنَا: دِينَارَانِ، فَانْصَرَفَ, فَتَحَمَّلَهُمَا أَبُو قَتَادَةَ، فَأَتَيْنَاهُ, فَقَالَ أَبُو قَتَادَةَ: اَلدِّينَارَانِ عَلَيَّ، فَقَالَ رَسُولُ اَللَّهِ ‏- صلى الله عليه وسلم ‏-\" أُحِقَّ اَلْغَرِيمُ وَبَرِئَ مِنْهُمَا اَلْمَيِّتُ? \" قَالَ: نَعَمْ, فَصَلَّى عَلَيْهِ } رَوَاهُ أَحْمَدُ, وَأَبُو دَاوُدَ, وَالنَّسَائِيُّ, وَصَحَّحَهُ اِبْنُ حِبَّانَ, وَالْحَاكِمُ 1‏ .‏\n‏1 ‏- صحيح.‏ رواه أحمد ( 3 / 330 )‏، وأبو داود ( 3343 )‏، والنسائي ( 4 / 65 ‏- 66 )‏، وابن حبان ( 3064 )‏، واللفظ لأحمد وسنده حسن، وأما الباقون فلهم لفظ آخر وسندهم على شرط الشيخين، وتفصيل ذلك \" بالأصل \".‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "A man from among us died, so we washed, embalmed and shrouded him. We then brought him to Allah's Messenger (ﷺ) and asked him to pray over him. He went forward some steps and then asked, \"Does he have any debt against him?\" We replied, \"Two Dinars.\" He turned away, but Abu Qatada (RA) took upon himself the bearing of them. We then came to him (again) (ﷺ) and Abu Qatada (RA) said: \"I shall discharge the two Dinars.\" Allah's Messenger (ﷺ) thereupon said, \"[Will you be responsible for paying them as] a right to the creditor; and the dead man will then be free from them?\" He replied, \"Yes.\" So, he prayed over him. [Reported by Ahmad, Abu Dawud, and an-Nasa'i. Ibn Hibban and al-Hakim graded it Sahih (authentic)].",
+        "heading": "",
+        "narrator": "Narrated Jabir (RA):"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب البيوع",
+        "english": "Business Transactions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 7, Hadith 120",
+      "inBookRef": "Book 7, Hadith 120",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1010,
+      "hadithNumber": "878",
+      "chapterId": "7",
+      "bookSlug": "bulugh",
+      "arabic": {
+        "hadith": "وَعَنْ أَبِي هُرَيْرَةَ ‏- رضى الله عنه ‏- { أَنَّ رَسُولَ اَللَّهِ ‏- صلى الله عليه وسلم ‏-كَانَ يُؤْتَى بِالرَّجُلِ اَلْمُتَوَفَّى عَلَيْهِ اَلدَّيْنُ, فَيَسْأَلُ: \" هَلْ تَرَكَ لِدَيْنِهِ مِنْ قَضَاءٍ? \" فَإِنْ حُدِّثَ أَنَّهُ تَرَكَ وَفَاءً صَلَّى عَلَيْهِ, وَإِلَّا قَالَ: \" صَلُّوا عَلَى صَاحِبِكُمْ \" فَلَمَّا فَتَحَ اَللَّهُ عَلَيْهِ اَلْفُتُوحَ قَالَ: \" أَنَا أَوْلَى بِالْمُؤْمِنِينَ مِنْ أَنْفُسِهِمْ, فَمَنْ تُوُفِّيَ, وَعَلَيْهِ دَيْنٌ فَعَلَيَّ قَضَاؤُهُ } مُتَّفَقٌ عَلَيْهِ 1‏ .‏\n‏1 ‏- صحيح.‏ رواه البخاري ( 2398 )‏، ومسلم ( 1619 )‏، وزادا: \" ومن ترك مالا فهو لورثته \".‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "A man who had died in debt would be brought to Allah's Messenger (ﷺ) and he would ask, \"Has he left anything to discharge his debt?\" If he was told that he left enough he would pray over him. Otherwise, he would say, \"Pray over your companion.\" Then, when Allah brought the conquests (of other lands) at his hands he said, \"I am closer to the believers than their own selves. So, whoever dies leaving a debt, the responsibility for repaying it shall be upon me.\" [Agreed upon].",
+        "heading": "",
+        "narrator": "Narrated Abu Hurairah (RA):"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب البيوع",
+        "english": "Business Transactions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 7, Hadith 121",
+      "inBookRef": "Book 7, Hadith 121",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1011,
+      "hadithNumber": "878",
+      "chapterId": "7",
+      "bookSlug": "bulugh",
+      "arabic": {
+        "hadith": "وَفِي رِوَايَةٍ لِلْبُخَارِيِّ: { فَمَنْ مَاتَ وَلَمْ يَتْرُكْ وَفَاءً } 1‏ .‏\n‏1 ‏- البخاري برقم ( 6731 )‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "\"Whoever dies and leavings nothing to discharge his debt...\"",
+        "heading": "",
+        "narrator": "A narration by al-Bukhari has:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب البيوع",
+        "english": "Business Transactions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 7, Hadith 122",
+      "inBookRef": "Book 7, Hadith 122",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1012,
+      "hadithNumber": "879",
+      "chapterId": "7",
+      "bookSlug": "bulugh",
+      "arabic": {
+        "hadith": "وَعَنْ عَمْرِو بْنِ شُعَيْبٍ, عَنْ أَبِيهِ, عَنْ جَدِّهِ قَالَ: قَالَ رَسُولُ اَللَّهِ ‏- صلى الله عليه وسلم ‏-{ لَا كَفَالَةَ فِي حَدٍّ } رَوَاهُ اَلْبَيْهَقِيُّ بِإِسْنَادٍ ضَعِيفٍ 1‏ .‏\n‏1 ‏- منكر.‏ رواه البيهقي ( 6 / 77 )‏ وقال: \" إسناده ضعيف.‏ تفرد به بقية، عن أبي محمد؛ عمر بن أبي عمر الكلاعي، وهو من مشايخ بقية المجهولين، ورواياته منكرة \".‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Allah's Messenger (ﷺ) said: \"No surety is allowed regarding a prescribed punishment.\" [Reported by al-Baihaqi with a Da'if (weak) chain of narrators].",
+        "heading": "",
+        "narrator": "Narrated 'Amr bin Shu'aib on his father's authority from his grandfather (RA):"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب البيوع",
+        "english": "Business Transactions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 7, Hadith 123",
+      "inBookRef": "Book 7, Hadith 123",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1013,
+      "hadithNumber": "880",
+      "chapterId": "7",
+      "bookSlug": "bulugh",
+      "arabic": {
+        "hadith": "عَنْ أَبِي هُرَيْرَةَ ‏- رضى الله عنه ‏- قَالَ: قَالَ رَسُولُ اَللَّهِ ‏- صلى الله عليه وسلم ‏-{ قَالَ اَللَّهُ: أَنَا ثَالِثُ اَلشَّرِيكَيْنِ مَا لَمْ يَخُنْ أَحَدُهُمَا صَاحِبَهُ, فَإِذَا خَانَ خَرَجْتُ مِنْ بَيْنِهِمَا } رَوَاهُ أَبُو دَاوُدَ, وَصَحَّحَهُ اَلْحَاكِمُ 1‏ .‏\n‏1 ‏- ضعيف.‏ رواه أبو داود ( 3383 )‏، والحاكم ( 2 / 52 )‏ وله علتان: جهالة أحد رواته، والاختلاف في وصله وإرساله.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Allah's Messenger (ﷺ) said: \"Allah, the Most High, said, 'I am the third (partner) of two partners as long as one of them does not cheat the his companion. Then, if he cheats (his partner) I depart from them.'\" [Reported by Abu Dawud and al-Hakim graded it Sahih (authentic)].",
+        "heading": "",
+        "narrator": "Narrated Abu Hurairah (RA):"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب البيوع",
+        "english": "Business Transactions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 7, Hadith 124",
+      "inBookRef": "Book 7, Hadith 124",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1014,
+      "hadithNumber": "881",
+      "chapterId": "7",
+      "bookSlug": "bulugh",
+      "arabic": {
+        "hadith": "وَعَنْ اَلسَّائِبِ [ بْنِ يَزِيدَ ] اَلْمَخْزُومِيِّ { أَنَّهُ كَانَ شَرِيكَ اَلنَّبِيِّ ‏- صلى الله عليه وسلم ‏-قَبْلَ اَلْبَعْثَةِ, فَجَاءَ يَوْمَ اَلْفَتْحِ, فَقَالَ: \" مَرْحَباً بِأَخِي وَشَرِيكِي } رَوَاهُ أَحْمَدُ, وَأَبُو دَاوُدَ, وَابْنُ مَاجَةَ 1‏ .‏\n‏1 ‏- حسن.‏ رواه أحمد ( 3 / 425 )‏، واللفظ له.‏ وأما عزوه بهذا اللفظ لأبي داود ( 4836 )‏، وابن ماجه ( 2287 )‏ فليس بدقيق، وبيان ذلك في \" الأصل \".‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "That he was the partner of the Prophet (ﷺ) before the Prophethood. Then, he came (to Makkah) on the day of the Conquest (of Makkah), and he (the Prophet) said: \"Welcome to my brother and partner.\" [Reported by Ahmad, Abu Dawud and Ibn Majah].",
+        "heading": "",
+        "narrator": "Narrated as-Saib al-Makhzumi (RA):"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب البيوع",
+        "english": "Business Transactions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 7, Hadith 125",
+      "inBookRef": "Book 7, Hadith 125",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1015,
+      "hadithNumber": "882",
+      "chapterId": "7",
+      "bookSlug": "bulugh",
+      "arabic": {
+        "hadith": "وَعَنْ عَبْدِ اَللَّهِ بْنِ مَسْعُودٍ ‏- رضى الله عنه ‏- قَالَ: { اِشْتَرَكْتُ أَنَا وَعَمَّارٌ وَسَعْدٌ فِيمَا نُصِيبُ يَوْمَ بَدْرٍ.‏.‏ } اَلْحَدِيثَ.‏ رَوَاهُ النَّسَائِيُّ وَغَيْرُهُ 1‏ .‏\n‏1 ‏- ضعيف.‏ رواه النسائي ( 7 / 319 )‏، وأبو داود ( 3388 )‏، وابن ماجه ( 2288 )‏، من طريق أبي عبيدة، عن أبيه عبد الله بن مسعود، به، وتمامه: \" فلم أجيء أنا وعمار بشيء، وجاء سعيد بأسيرين \".‏ قلت: وسبب الضعف الانقطاع بين أبي عبيدة وأبيه.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "\"Ammar, Sa'd and I agrred to be partners in whatever we would get (from the spoils of war) on the day of Badr.\" The narrator quoted the rest of the Hadith which concludes: \"Then Sa'd brought two captives, but neither Ammar nor I brought anything.\" [Reported by an-Nasa'i and others].",
+        "heading": "",
+        "narrator": "Narrated 'Abdullah bin Mas'ud (RA):"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب البيوع",
+        "english": "Business Transactions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 7, Hadith 126",
+      "inBookRef": "Book 7, Hadith 126",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1016,
+      "hadithNumber": "883",
+      "chapterId": "7",
+      "bookSlug": "bulugh",
+      "arabic": {
+        "hadith": "وَعَنْ جَابِرِ بْنِ عَبْدِ اَللَّهِ ‏-رَضِيَ اَللَّهُ عَنْهُمَا‏- { قَالَ: أَرَدْتُ اَلْخُرُوجَ إِلَى خَيْبَرَ, فَأَتَيْتُ اَلنَّبِيَّ ‏- صلى الله عليه وسلم ‏-فَقَالَ: \" إِذَا أَتَيْتَ وَكِيلِي بِخَيْبَرَ, فَخُذْ مِنْهُ خَمْسَةَ عَشَرَ وَسْقًا } رَوَاهُ أَبُو دَاوُدَ وَصَحَّحَهُ 1‏ .‏\n‏1 ‏- ضعيف.‏ رواه أبو داود ( 3632 )‏، وفي سند محمد بن إسحاق وهو مدلس وقد عنعنه، ولا أجد مستندا للحافظ في تحسينه للحديث في \" التلخيص \" ( 3 / 51 )‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "I intended to go to Khaibar, so I went to the Prophet (ﷺ) and he said, \"When you meet my agent at Khaibar take fifteen Wasq (of dates) from him.\" [Abu Dawud reported and graded it Sahih (authentic)].",
+        "heading": "",
+        "narrator": "Narrated Jabir bin 'Abdullah (RA):"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب البيوع",
+        "english": "Business Transactions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 7, Hadith 127",
+      "inBookRef": "Book 7, Hadith 127",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1017,
+      "hadithNumber": "884",
+      "chapterId": "7",
+      "bookSlug": "bulugh",
+      "arabic": {
+        "hadith": "وَعَنْ عُرْوَةَ الْبَارِقِيِّ ‏- رضى الله عنه ‏- { أَنَّ رَسُولَ اَللَّهِ ‏- صلى الله عليه وسلم ‏-بَعَثَ مَعَهُ بِدِينَارٍ يَشْتَرِي لَهُ أُضْحِيَّةً.‏.‏ } اَلْحَدِيثَ.‏ رَوَاهُ اَلْبُخَارِيُّ فِي أَثْنَاءِ حَدِيثٍ, وَقَدْ تَقَدَّمَ 1‏ .‏\n‏1 ‏- صحيح، وانظر رقم ( 819 )‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Allah's Messenger (ﷺ) sent him with a Dinar to buy a sacrificial animal for him. [The reporter mentioned the rest of the Hadith. al-Bukhari reported it in the context of another previously mentioned Hadith].",
+        "heading": "",
+        "narrator": "Narrated 'Urwa al-Bariqi (RA):"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب البيوع",
+        "english": "Business Transactions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 7, Hadith 128",
+      "inBookRef": "Book 7, Hadith 128",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1018,
+      "hadithNumber": "885",
+      "chapterId": "7",
+      "bookSlug": "bulugh",
+      "arabic": {
+        "hadith": "وَعَنْ أَبِي هُرَيْرَةَ ‏- رضى الله عنه ‏- قَالَ: { بَعَثَ رَسُولُ اَللَّهِ ‏- صلى الله عليه وسلم ‏-عُمَرَ عَلَى اَلصَّدَقَةِ.‏.‏ } اَلْحَدِيثَ.‏ مُتَّفَقٌ عَلَيْهِ 1‏ .‏\n‏1 ‏- صحيح.‏ رواه البخاري ( 1468 )‏، ومسلم ( 983 )‏، واللفظ المذكور لمسلم، وليس في لفظ البخاري ذكر \" عمر \"، وتمام الحديث عندهما: \" فقيل: منع ابن جميل وخالد بن الوليد، والعباس [ بن عبد المطلب ] ‏- عم رسول الله ‏-صلى الله عليه وسلم ‏-.‏ فقال رسول الله ‏-صلى الله عليه وسلم‏-: ما ينقم ابن جميل إلا أنه كان فقيرا فأغناه الله [ ورسوله ] وأما خالد فإنكم تظلمون خالدا، قد احتبس أدراعه وأعتاده في سبيل الله.‏ وأما العباس [ بن عبد المطلب فعم رسول الله ‏-صلى الله عليه وسلم‏- ] فهي علي ( رواية: عليه )‏ [ صدقة ] ومثلها معها.‏ [ يا عمر ! أما شعرت أن عم الرجل صنو أبيه ].‏ والزيادات الأولى والثالثة والرابعة والخامسة والرواية للبخاري، والثانية والسادسة لمسلم.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "\"Allah's Messenger (ﷺ) sent 'Umar to collect the Sadaqah.\" The reported mentioned the rest of the Hadith. [Agreed upon].",
+        "heading": "",
+        "narrator": "Narrated Abu Hurairah (RA):"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب البيوع",
+        "english": "Business Transactions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 7, Hadith 129",
+      "inBookRef": "Book 7, Hadith 129",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1019,
+      "hadithNumber": "886",
+      "chapterId": "7",
+      "bookSlug": "bulugh",
+      "arabic": {
+        "hadith": "وَعَنْ جَابِرٍ ‏- رضى الله عنه ‏- { أَنَّ اَلنَّبِيَّ ‏- صلى الله عليه وسلم ‏-نَحَرَ ثَلَاثًا وَسِتِّينَ, وَأَمَرَ عَلِيًّا أَنْ يَذْبَحَ اَلْبَاقِيَ } اَلْحَدِيثَ.‏ رَوَاهُ مُسْلِمٌ 1‏ .‏\n‏1 ‏- صحيح.‏ وقد تقدم برقم ( 742 )‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "\"The Prophet (ﷺ) slaughtered sixty-three (sacrificial) camels and ordered 'Ali to slaughter the remainder [thirty-seven].\" The reported mentioned the rest of the Hadith. [Reported by Muslim].",
+        "heading": "",
+        "narrator": "Narrated Jabir (RA):"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب البيوع",
+        "english": "Business Transactions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 7, Hadith 130",
+      "inBookRef": "Book 7, Hadith 130",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1020,
+      "hadithNumber": "887",
+      "chapterId": "7",
+      "bookSlug": "bulugh",
+      "arabic": {
+        "hadith": "وَعَنْ أَبِي هُرَيْرَةَ ‏- رضى الله عنه ‏- فِي قِصَّةِ اَلْعَسِيفِ.‏ قَالَ اَلنَّبِيُّ ‏- صلى الله عليه وسلم ‏-{ وَاغْدُ يَا أُنَيْسُ عَلَى اِمْرَأَةِ هَذَا, فَإِنْ اِعْتَرَفَتْ فَارْجُمْهَا.‏.‏ } اَلْحَدِيثَ.‏ مُتَّفَقٌ عَلَيْهِ 1‏ .‏ فِيهِ اَلَّذِي قَبْلَهُ وَمَا أَشْبَهَهُ\n‏1 ‏- صحيح.‏ رواه البخاري ( 5 / 323 ‏- 324 / فتح )‏، ومسلم ( 3 / 1324 ‏- 1325 )‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said: 'Unais, go (in the morning) to this man's wife, and if she confesses, stone her to death.\" The reported mentioned the rest of the previous Hadith. [Agreed upon].",
+        "heading": "",
+        "narrator": "Narrated Abu Hurairah (RA) regarding the story of the hired servant:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب البيوع",
+        "english": "Business Transactions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 7, Hadith 131",
+      "inBookRef": "Book 7, Hadith 131",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1021,
+      "hadithNumber": "888",
+      "chapterId": "7",
+      "bookSlug": "bulugh",
+      "arabic": {
+        "hadith": "عَنْ أَبِي ذَرٍّ ‏- رضى الله عنه ‏- قَالَ: قَالَ لِي رَسُولُ اَللَّهِ ‏- صلى الله عليه وسلم ‏-{ قُلِ اَلْحَقَّ, وَلَوْ كَانَ مُرًّا } صَحَّحَهُ اِبْنُ حِبَّانَ فِي حَدِيثٍ طَوِيلٍ 1‏ .‏\n‏1 ‏- صحيح.‏ رواه ابن حبان ( 361 و 449 )‏، وله طرق عن أبي ذر، وله شاهد أيضا.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Allah's Messenger (ﷺ) said to me, \"Say the truth even though it is bitter (i.e. difficult to admit).\" [Ibn Hibban graded it Sahih (authentic) as a part of a long Hadith].",
+        "heading": "",
+        "narrator": "Narrated Abu Dhar (RA):"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب البيوع",
+        "english": "Business Transactions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 7, Hadith 132",
+      "inBookRef": "Book 7, Hadith 132",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1022,
+      "hadithNumber": "889",
+      "chapterId": "7",
+      "bookSlug": "bulugh",
+      "arabic": {
+        "hadith": "عَنْ سَمُرَةَ بْنِ جُنْدُبٍ ‏- رضى الله عنه ‏- قَالَ: قَالَ رَسُولُ اَللَّهِ ‏- صلى الله عليه وسلم ‏-{ عَلَى اَلْيَدِ مَا أَخَذَتْ حَتَّى تُؤَدِّيَهُ } رَوَاهُ أَحْمَدُ, وَالْأَرْبَعَةُ, وَصَحَّحَهُ اَلْحَاكِمُ 1‏ .‏\n‏1 ‏- ضعيف.‏ رواه أحمد ( 5 / 8 / و12 و13 )‏، وأبو داود ( 3561 )‏، والنسائي في \" الكبرى \" ( 3 / 411 )‏، والترمذي ( 1266 )‏، وابن ماجه ( 2400 )‏، والحاكم ( 2 / 47 )‏ من طريق الحسن، عن سمرة، به.‏ وزادوا إلا النسائي وابن ماجه.‏ \" ثم نسي الحسن فقال: هو أمينك لا ضمان عليه \".‏ وقال الترمذي: \" هذا حديث حسن صحيح \".‏ وقال الحاكم: \" صحيح على شرط البخاري \".‏ قلت: ولكن الحسن مدلس، وقد عنعنه، وليس البحث هنا بحث سماع الحسن من سمرة أم لا كما فعل ذلك صاحب السبل، ولكن البحث بحث التدليس.‏ وقد قال الذهبي في \" السير \" ( 4 / 588 )‏.‏ \" قال قائل: إنما أعرض أهل الصحيح عن كثير مما يقول فيه الحسن: عن فلان.‏ وإن كان مما قد ثبت لقيه فيه لفلان المعين؛ لأن الحسن معروف بالتدليس، ويدلس عن الضعفاء، فيبقى في النفس من ذلك، فإننا وإن ثبتنا سماعه من سمرة، يجوز أن يكون لم يسمع فيه غالب النسخة التي عن سمرة.‏ والله أعلم \".‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Allah's Messenger (ﷺ) said: \"The hand (which takes) is responsible for what it has taken till it returns it.\" [Reported by Ahmad and al-Arba'a. al-Hakim graded it Sahih (authentic)].",
+        "heading": "",
+        "narrator": "Narrated Samura bin Jundub (RA):"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب البيوع",
+        "english": "Business Transactions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 7, Hadith 133",
+      "inBookRef": "Book 7, Hadith 133",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1023,
+      "hadithNumber": "890",
+      "chapterId": "7",
+      "bookSlug": "bulugh",
+      "arabic": {
+        "hadith": "وَعَنْ أَبِي هُرَيْرَةَ ‏- رضى الله عنه ‏- قَالَ: قَالَ رَسُولُ اَللَّهِ ‏- صلى الله عليه وسلم ‏-{ أَدِّ اَلْأَمَانَةَ إِلَى مَنْ اِئْتَمَنَكَ, وَلَا تَخُنْ مَنْ خَانَكَ } رَوَاهُ أَبُو دَاوُدَ, وَاَلتِّرْمِذِيُّ وَحَسَّنَهُ, وَصَحَّحَهُ اَلْحَاكِمُ, وَاسْتَنْكَرَهُ أَبُو حَاتِمٍ اَلرَّازِيُّ 1‏ .‏\n‏1 ‏- صحيح.‏ رواه أبو داود ( 3535 )‏، والترمذي ( 1264 )‏، بسند حسن، وقال الترمذي: \" حسن غريب \".‏ قلت: وهو صحيح بشواهده ففي الباب، عن أنس، وأبي أمامة، وأبي بن كعب، وغيرهم.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Allah's Messenger (ﷺ) said: \"Give back what has been entrusted (to you) to him who has entrusted you, and do not violate the trust of him who violates your trust.\" [Reported by at-Tirmidhi and Abu Dawud; at-Tirmidhi graded it Hasan (good) and al-Hakim graded it Sahih (authentic). Abu Hatim ar-Razi considered it Munkar (rejected)].",
+        "heading": "",
+        "narrator": "Narrated Abu Hurairah (RA):"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب البيوع",
+        "english": "Business Transactions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 7, Hadith 134",
+      "inBookRef": "Book 7, Hadith 134",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1024,
+      "hadithNumber": "891",
+      "chapterId": "7",
+      "bookSlug": "bulugh",
+      "arabic": {
+        "hadith": "وَعَنْ يَعْلَى بْنِ أُمَيَّةَ ‏- رضى الله عنه ‏- قَالَ: قَالَ رَسُولُ اَللَّهِ ‏- صلى الله عليه وسلم ‏-{ إِذَا أَتَتْكَ رُسُلِي فَأَعْطِهِمْ ثَلَاثِينَ دِرْعاً \", قُلْتُ: يَا رَسُولَ اَللَّهِ ! أَعَارِيَةٌ مَضْمُونَةٌ أَوْ عَارِيَةٌ مُؤَدَّاةٌ? قَالَ: بَلْ عَارِيَةٌ مُؤَدَّاةٌ } رَوَاهُ أَحْمَدُ, وَأَبُو دَاوُدَ, وَالنَّسَائِيُّ, وَصَحَّحَهُ اِبْنُ حِبَّانَ 1‏ .‏\n‏1 ‏- صحيح.‏ رواه أحمد ( 4 / 222 )‏، وأبو داود ( 3566 )‏، والنسائي في \" الكبرى \" ( 3 / 409 )‏، وابن حبان ( 1173 )‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Allah's Messenger (ﷺ) said to me, \"When my messengers come to you, give them thirty coats of armor.\" I asked, \"O Allah's Messenger, is it a loan with a guarantee (of its return), or a borrowed object that must be returned?\" He replied, \"No, it is a borrowed object that must be returned.\" [Reported by Ahmad, Abu Dawud and an-Nasa'i. Ibn Hibban graded it Sahih (authentic)].",
+        "heading": "",
+        "narrator": "Narrated Ya'la bin Umaiya (RA):"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب البيوع",
+        "english": "Business Transactions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 7, Hadith 135",
+      "inBookRef": "Book 7, Hadith 135",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1025,
+      "hadithNumber": "892",
+      "chapterId": "7",
+      "bookSlug": "bulugh",
+      "arabic": {
+        "hadith": "وَعَنْ صَفْوَانَ بْنِ أُمَيَّةَ; { أَنَّ اَلنَّبِيَّ ‏- صلى الله عليه وسلم ‏-اِسْتَعَارَ مِنْهُ دُرُوعاً يَوْمَ حُنَيْنٍ.‏ فَقَالَ: أَغَصْبٌ يَا مُحَمَّدُ? قَالَ: بَلْ عَارِيَةٌ مَضْمُونَةٌ } رَوَاهُ أَبُو دَاوُدَ, وَالنَّسَائِيُّ, وَصَحَّحَهُ اَلْحَاكِمُ 1‏ .‏\n‏1 ‏- صحيح.‏ رواه أحمد ( 3 / 401 )‏، وأبو داود ( 3562 )‏، والنسائي في \" الكبرى \" ( 3 / 410 )‏ وهو صحيح بطرقه وشواهده.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "At the battle of Hunain, the Prophet (ﷺ) borrowed coats of mail from him and he asked, \"Are you taking them by force, O Muhammad (ﷺ)?\" He replied, \"No, it is a loan with a guarantee of their reutrn.\" [Reported by Abu Dawud and an-Nasa'i; al-Hakim graded it Sahih (authentic)].",
+        "heading": "",
+        "narrator": "Narrated Safwan bin Umaiya (RA):"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب البيوع",
+        "english": "Business Transactions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 7, Hadith 136",
+      "inBookRef": "Book 7, Hadith 136",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1026,
+      "hadithNumber": "893",
+      "chapterId": "7",
+      "bookSlug": "bulugh",
+      "arabic": {
+        "hadith": "وَأَخْرَجَ لَهُ شَاهِدًا ضَعِيفًا عَنْ اِبْنِ عَبَّاسٍ 1‏ .‏\n‏1 ‏- ضعيف جدا.‏ رواه الحاكم ( 2 / 47 )‏ وفي سنده \" متروك \" كما أن في متنه مخالفة أخرى.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "He also reported for this Hadith a Shahid (supporting narration) which is weak, from Ibn 'Abbas.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب البيوع",
+        "english": "Business Transactions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 7, Hadith 137",
+      "inBookRef": "Book 7, Hadith 137",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1027,
+      "hadithNumber": "894",
+      "chapterId": "7",
+      "bookSlug": "bulugh",
+      "arabic": {
+        "hadith": "عَنْ سَعِيدِ بْنِ زَيْدٍ ‏-رَضِيَ اَللَّهُ عَنْهُمَا‏-; أَنَّ رَسُولَ اَللَّهِ ‏- صلى الله عليه وسلم ‏-قَالَ: { مَنْ اِقْتَطَعَ شِبْرًا مِنْ اَلْأَرْضِ ظُلْماً طَوَّقَهُ اَللَّهُ إِيَّاهُ يَوْمَ اَلْقِيَامَةِ مِنْ سَبْعِ أَرَضِينَ } مُتَّفَقٌ عَلَيْهِ 1‏ .‏\n‏1 ‏- صحيح.‏ واه البخاري ( 3198 )‏، ومسلم ( 1610 )‏، واللفظ لمسلم.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Allah's Messenger (ﷺ) said: \"If anyone takes a span of land unjustly, on the Day of Resurrection Allah will strangle him with it from seven earths.\" [Agreed upon].",
+        "heading": "",
+        "narrator": "Narrated Sa'id bin Zaid (RA):"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب البيوع",
+        "english": "Business Transactions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 7, Hadith 138",
+      "inBookRef": "Book 7, Hadith 138",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1028,
+      "hadithNumber": "895",
+      "chapterId": "7",
+      "bookSlug": "bulugh",
+      "arabic": {
+        "hadith": "وَعَنْ أَنَسٍ; { أَنَّ اَلنَّبِيَّ ‏- صلى الله عليه وسلم ‏-كَانَ عِنْدَ بَعْضِ نِسَائِهِ، فَأَرْسَلَتْ إِحْدَى أُمَّهَاتِ اَلْمُؤْمِنِينَ 1‏ مَعَ خَادِمٍ لَهَا بِقَصْعَةٍ فِيهَا طَعَامٌ، فَكَسَرَتِ اَلْقَصْعَةَ، فَضَمَّهَا, وَجَعَلَ فِيهَا اَلطَّعَامَ.‏ وَقَالَ: \" كُلُوا \" وَدَفَعَ اَلْقَصْعَةَ اَلصَّحِيحَةَ لِلرَّسُولِ, وَحَبَسَ اَلْمَكْسُورَةَ } رَوَاهُ اَلْبُخَارِيُّ 2‏ .‏\n‏1 ‏- صحيح.‏ رواه البخاري ( 2481 )‏.‏\n‏2 ‏- صحيح.‏ رواه البخاري ( 2481 )‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) was with one of his wives when one of the Mothers of the Believers (another of his wives) sent a bowl containing food with a servant of hers. Then, she (in whose house he was) struck it with her hand and the bowl was broken. He collected the pieces of the bowl and began to collect the follow in it and said, \"You eat,\" and gave an unbroken bowl to the messenger (servant) and kept the broken one. [Reported by al-Bukhari].",
+        "heading": "",
+        "narrator": "Narrated Anas (RA):"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب البيوع",
+        "english": "Business Transactions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 7, Hadith 139",
+      "inBookRef": "Book 7, Hadith 139",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1029,
+      "hadithNumber": "895",
+      "chapterId": "7",
+      "bookSlug": "bulugh",
+      "arabic": {
+        "hadith": "وَاَلتِّرْمِذِيُّ, وَسَمَّى اَلضَّارِبَةَ عَائِشَةَ, وَزَادَ: فَقَالَ اَلنَّبِيُّ ‏- صلى الله عليه وسلم ‏-{ طَعَامٌ بِطَعَامٍ, وَإِنَاءٌ بِإِنَاءٍ } وَصَحَّحَهُ 1‏ .‏\n‏1 ‏- صحيح.‏ رواه الترمذي ( 1359 )‏، وقال: \" حديث حسن صحيح \".‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) then said, \"Food for food, and a vessel for a vessel.\" [at-Tirmidhi graded it Sahih (authentic)].",
+        "heading": "",
+        "narrator": "at-Tirmidhi named the one who broke it as 'Aishah (RA) and added:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب البيوع",
+        "english": "Business Transactions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 7, Hadith 140",
+      "inBookRef": "Book 7, Hadith 140",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1030,
+      "hadithNumber": "896",
+      "chapterId": "7",
+      "bookSlug": "bulugh",
+      "arabic": {
+        "hadith": "وَعَنْ رَافِعِ بْنِ خَدِيجٍ ‏- رضى الله عنه ‏- قَالَ: قَالَ رَسُولُ اَللَّهِ ‏- صلى الله عليه وسلم ‏-{ مَنْ زَرَعَ فِي أَرْضِ قَوْمٍ بِغَيْرِ إِذْنِهِمْ, فَلَيْسَ لَهُ مِنْ اَلزَّرْعِ شَيْءٌ, وَلَهُ نَفَقَتُهُ } رَوَاهُ أَحْمَدُ, وَالْأَرْبَعَةُ إِلَّا النَّسَائِيَّ, وَحَسَّنَهُ اَلتِّرْمِذِيُّ 1‏ .‏\n‏1 ‏- صحيح بطرقه.‏ رواه أحمد ( 3 / 465 و 4 / 141 )‏، وأبو داود ( 3403 )‏، والترمذي ( 1366 )‏.‏ وقال الترمذي: \" حسن غريب \".‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Allah's Messenger (ﷺ) said: \"Whoever sows in the land of a people without their permission, he has no right to any of the crop. However, he is entitled to what he spent on it.\" [Reported by Ahmad and al-Arba'a except an-Nasa'i. at-Tirmidhi graded it Hasan (good).",
+        "heading": "",
+        "narrator": "Narrated Rafi' bin Khadij (RA):"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب البيوع",
+        "english": "Business Transactions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 7, Hadith 141",
+      "inBookRef": "Book 7, Hadith 141",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1031,
+      "hadithNumber": "896",
+      "chapterId": "7",
+      "bookSlug": "bulugh",
+      "arabic": {
+        "hadith": "وَيُقَالُ: إِنَّ اَلْبُخَارِيَّ ضَعَّفَهُ 1‏ .‏\n‏1 ‏- نقل ذلك الخطابي في \" المعالم \" ( 3 / 82 )‏ فقال: \" وضعفه البخاري أيضا.‏ وقال: تفرد بذلك ش/ريك، عن أبي إسحاق \" !.‏ قلت: وكلام البخاري لا يفهم منه تضعيف الحديث، وإنما هو صريح في تضعيف طريق من طرق الحديث، ولا أظن أن هناك أصرح مما نقله عنه الترمذي في ذلك ( 3 / 648 )‏ فقال: \" سألت محمد بن إسماعيل عن هذا الحديث؟ فقال: هو حديث حسن.‏ وقال: لا أعرفه من حديث أبي إسحاق إلا من رواية شريك \".‏ وأيضا ممن قواه بطرقه أبو حاتم.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "It has been said that al-Bukhari graded it Da'if (weak).",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب البيوع",
+        "english": "Business Transactions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 7, Hadith 142",
+      "inBookRef": "Book 7, Hadith 142",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1032,
+      "hadithNumber": "897",
+      "chapterId": "7",
+      "bookSlug": "bulugh",
+      "arabic": {
+        "hadith": "وَعَنْ عُرْوَةَ بْنِ اَلزُّبَيْرِ قَالَ: قَالَ رَجُلٌ مِنْ اَلصَّحَابَةِ; مِنْ أَصْحَابِ رَسُولِ اَللَّهِ ‏- صلى الله عليه وسلم ‏-{ إِنَّ رَجُلَيْنِ اِخْتَصَمَا إِلَى رَسُولِ اَللَّهِ ‏- صلى الله عليه وسلم ‏-فِي أَرْضٍ, غَرَسَ أَحَدُهُمَا فِيهَا نَخْلًا, وَالْأَرْضُ لِلْآخَرِ, فَقَضَى رَسُولُ اَللَّهِ ‏- صلى الله عليه وسلم ‏-بِالْأَرْضِ لِصَاحِبِهَا, وَأَمَرَ صَاحِبَ اَلنَّخْلِ أَنْ يُخْرِجَ نَخْلَهُ.‏ وَقَالَ: \" لَيْسَ لِعِرْقٍ ظَالِمٍ حَقٌّ } رَوَاهُ أَبُو دَاوُدَ, وَإِسْنَادُهُ حَسَنٌ 1‏ .‏ وَآخِرُهُ عِنْدَ أَصْحَابِ \" اَلسُّنَنِ \" مِنْ رِوَايَةِ عُرْوَةَ, عَنْ سَعِيدِ بْنِ زَيْدٍ.‏\n‏1 ‏- حديث صحيح.‏ وهو في \" سنن أبي داود \" ( 3074 )‏ وفيه قوله صلى الله عليه وسلم: \" من أحيا أرضا ميتة فهي له \" وهو صحيح، وسيذكره المصنف برقم ( 916 )‏ وانظر ما بعده.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "A man among the Companions of Allah's Messenger (ﷺ) said: \"Two men brought a dispute before Allah's Messenger (ﷺ) concerning a land in which one of them had planted palm trees and the land belonged to the other. So, Allah's Messenger (ﷺ) ruled that the land belongs to its owner, and commanded the owner of the palm trees to uproot his palm trees. He said, \"The labor of an unjust person has no right.\" [Reported by Abu Dawud and its chain of narrators is Hasan (good). The last (quoted) part of the aforesaid Hadith is found in the books of the collections of as-Sunan, from 'Urwa's narration on the authority of Sa'id bin Zaid.",
+        "heading": "",
+        "narrator": "Narrated 'Urwa bin az-Zubair (RA):"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب البيوع",
+        "english": "Business Transactions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 7, Hadith 143",
+      "inBookRef": "Book 7, Hadith 143",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1033,
+      "hadithNumber": "898",
+      "chapterId": "7",
+      "bookSlug": "bulugh",
+      "arabic": {
+        "hadith": "وَاخْتُلِفَ فِي وَصْلِهِ وَإِرْسَالِهِ, وَفِي تَعْيِين صَحَابِيِّهِ 1‏ .‏\n‏1 ‏- قلت: وهذا على ما فيه كما ذكر الحافظ إلا أنه أحد الشواهد الكثيرة للحديث السابق، وتفصيل القول فيها \" بالأصل \"، وقد قال في \" الفتح \" ( 5 / 19 )‏ بعد أن ساق هذه الشواهد: \" وفي أسانيدها مقال، لكن يتقوى بعضها ببعض \".‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "However, there is disagreement regarding whether it is Mawsul (an unbroken chain) or Mursal (missing link after the Tabi'i) as well as the determination of the name of the Companion who heard it from the Prophet (ﷺ).",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب البيوع",
+        "english": "Business Transactions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 7, Hadith 144",
+      "inBookRef": "Book 7, Hadith 144",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1034,
+      "hadithNumber": "899",
+      "chapterId": "7",
+      "bookSlug": "bulugh",
+      "arabic": {
+        "hadith": "وَعَنْ أَبِي بَكْرَةَ; ‏- رضى الله عنه ‏- أَنَّ اَلنَّبِيَّ ‏- صلى الله عليه وسلم ‏-قَالَ: فِي خُطْبَتِهِ يَوْمَ اَلنَّحْرِ بِمِنًى 1‏ { إِنَّ دِمَاءَكُمْ وَأَمْوَالَكُمْ [ وَأَعْرَاضَكُمْ ] عَلَيْكُمْ حَرَامٌ, كَحُرْمَةِ يَوْمِكُمْ هَذَا، فِي بَلَدِكُمْ هَذَا، فِي شَهْرِكُمْ هَذَا } مُتَّفَقٌ عَلَيْهِ 2‏ .‏\n‏1 ‏- تحرف في \" أ \" إلى: \" بمعنى \".‏\n‏2 ‏- صحيح.‏ رواه البخاري ( 67 )‏، ومسلم ( 1679 )‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "In his Khutbah (religious talk - sermon) on the Day of Sacrifice at Mina, the Prophet (ﷺ) said: \"Your blood and your property and your honor are forbidden for you to violate, like the sacredness of this day of yours, in this month of yours, in this city of yours.\" [Agreed upon].",
+        "heading": "",
+        "narrator": "Narrated Abu Bakra (RA):"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب البيوع",
+        "english": "Business Transactions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 7, Hadith 145",
+      "inBookRef": "Book 7, Hadith 145",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1035,
+      "hadithNumber": "900",
+      "chapterId": "7",
+      "bookSlug": "bulugh",
+      "arabic": {
+        "hadith": "عَنْ جَابِرِ بْنِ عَبْدِ اَللَّهِ ‏-رَضِيَ اَللَّهُ عَنْهُمَا‏- قَالَ: { قَضَى رَسُولُ اَللَّهِ ‏- صلى الله عليه وسلم ‏-\" بِالشُّفْعَةِ فِي كُلِّ مَا لَمْ يُقْسَمْ, فَإِذَا وَقَعَتِ اَلْحُدُودُ وَصُرِّفَتْ اَلطُّرُقُ فَلَا شُفْعَةَ } مُتَّفَقٌ عَلَيْهِ, وَاللَّفْظُ لِلْبُخَارِيِّ 1‏ .‏\n‏1 ‏- صحيح.‏ رواه البخاري ( 2257 )‏.‏ وصرفت: بينت.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Allah's Messenger (ﷺ) ruled that the option to buy a partner's share in property is applicable to everything that has not been divided. However, when boundaries are fixed and separate roads are made there is no partner's option.\" [Agreed upon; the wording is al-Bukhari's].",
+        "heading": "",
+        "narrator": "Narrated Jabir bin 'Abdullah (RA):"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب البيوع",
+        "english": "Business Transactions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 7, Hadith 146",
+      "inBookRef": "Book 7, Hadith 146",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1036,
+      "hadithNumber": "900",
+      "chapterId": "7",
+      "bookSlug": "bulugh",
+      "arabic": {
+        "hadith": "وَفِي رِوَايَةِ مُسْلِمٍ: { اَلشُّفْعَةُ فِي كُلِّ شِرْكٍ: أَرْضٍ, أَوْ رَبْعٍ, أَوْ حَائِطٍ, لَا يَصْلُحُ أَنْ يَبِيعَ حَتَّى يَعْرِضَ عَلَى شَرِيكِهِ } 1‏ .‏\n‏1 ‏- صحيح.‏ رواه مسلم ( 1608 )‏ ( 135 )‏ وزاد: \" فيأخذ أو يدع.‏ فإن أبى فشريكه أحق به حتى يؤذنه \".‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "\"The option to buy a partner's share in property is applicable to everything which is shared, whether land, a dwelling or a garden and it is not lawful to sell before informing one's partner.\"",
+        "heading": "",
+        "narrator": "Muslims' narration has:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب البيوع",
+        "english": "Business Transactions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 7, Hadith 147",
+      "inBookRef": "Book 7, Hadith 147",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1037,
+      "hadithNumber": "900",
+      "chapterId": "7",
+      "bookSlug": "bulugh",
+      "arabic": {
+        "hadith": "وَفِي رِوَايَةِ اَلطَّحَاوِيِّ: قَضَى اَلنَّبِيُّ ‏- صلى الله عليه وسلم ‏-بِالشُّفْعَةِ فِي كُلِّ شَيْءٍ, وَرِجَالُهُ ثِقَاتٌ 1‏ .‏\n‏1 ‏- رواه الطحاوي في \" شرح المعاني \" ( 4 / 126 )‏، وقال الحافظ في \" الفتح \" ( 4 / 436 )‏.‏ وروى البيهقي من حديث ابن عباس مرفوعا: \" الشفعة في كل شيء \".‏ ورجاله ثقات إلا أنه أعل بالإرسال، وأخرج الطحاوي له شاهدا من حديث جابر بإسناد لا بأس برواته \".‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "\"The Prophet (ﷺ) ruled for the right of partner's option regarding everything.\" [Its narrators are reliable].",
+        "heading": "",
+        "narrator": "at-Tahawi's narration has:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب البيوع",
+        "english": "Business Transactions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 7, Hadith 148",
+      "inBookRef": "Book 7, Hadith 148",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1038,
+      "hadithNumber": "901",
+      "chapterId": "7",
+      "bookSlug": "bulugh",
+      "arabic": {
+        "hadith": "وَعَنْ أَبِي رَافِعٍ ‏- رضى الله عنه ‏- قَالَ: قَالَ رَسُولُ اَللَّهِ ‏- صلى الله عليه وسلم ‏-{ اَلْجَارُ أَحَقُّ بِصَقَبِهِ } أَخْرَجَهُ اَلْبُخَارِيُّ, وَفِيهِ قِصَّةٌ 1‏ .‏\n‏1 ‏- صحيح.‏ رواه البخاري ( 2258 )‏ من طريق عمرو بن الشريد قال: \" وقفت على سعد بن أبي وقاص فجاء المسور بن مخرمة فوضع يده على إحدى منكبي، إذ جاء أبو رافع مولى النبي ‏-صلى الله عليه وسلم‏- فقال: يا سعد ابتع مني بيتي في دارك.‏ فقال سعد: والله ما أبتاعهما.‏ فقال المسور: والله لتبتاعهما.‏ فقال سعد: والله لا أزيدك على أربعة آلاف منجمة أو مقطعة.‏ فقال أبو رافع: لقد أعطيت بها خمسمائة دينار، ولولا أني سمعت النبي ‏-صلى الله عليه وسلم‏- يقول: الجار أحق بسقبه ما أعطيتكها بأربعة آلاف، وأنا أعطي بها خمسمائة دينار، فأعطاه إياه\" .‏ والسقب: بالسين المهلة وأيضا الصاد المهلة: القرب والملاصقة.‏ ومنجمة أو مقطعة: المراد مؤجلة على أقساط معلومة.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Allah's Messenger (ﷺ) said: \"The neighbor has more right (to be given preference) to the property which is near to him.\" [al-Bukhari reported it, and there is a story related to it].",
+        "heading": "",
+        "narrator": "Narrated Abu Rafi' (RA):"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب البيوع",
+        "english": "Business Transactions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 7, Hadith 149",
+      "inBookRef": "Book 7, Hadith 149",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1039,
+      "hadithNumber": "902",
+      "chapterId": "7",
+      "bookSlug": "bulugh",
+      "arabic": {
+        "hadith": "وَعَنْ أَنَسِ بْنِ مَالِكٍ ‏- رضى الله عنه ‏- قَالَ: قَالَ رَسُولُ اَللَّهِ ‏- صلى الله عليه وسلم ‏-{ جَارُ اَلدَّارِ أَحَقُّ بِالدَّارِ } رَوَاهُ النَّسَائِيُّ, وَصَحَّحَهُ اِبْنُ حِبَّانَ, وَلَهُ عِلَّةٌ 1‏ .‏\n‏1 ‏- ضعيف.‏ رواه النسائي في \" الكبرى \" كما في \" التحفة \" ( 4 / 69 )‏ من طريق قتادة، عن الحسن، عن سمرة، ومن هذا الوجه رواه أبو داود ( 3517 )‏، والترمذي ( 1368 )‏.‏ وقال الترمذي: \" حديث سمرة حديث حسن صحيح، وروى عيسى بن يونس، عن سعيد بن أبي عروبة، عن قتادة، عن أنس، عن النبي ‏-صلى الله عليه وسلم‏-.‏ والصحيح عند أهل العلم حديث الحسن عن سمرة، ولا نعرف حديث قتادة، عن أنس إلا من حديث عيسى بن يونس \".‏ قلت: ومن الوجه الثاني رواه ابن حبان ( 1153 )‏ وإلى هذا الاختلاف يشير قول الحافظ: \" وله علة \".‏ وخلاصة الكلام أن الحديث عند قتادة من وجهين: الأول: عن الحسن، عن سمرة، وهو الصواب عند أهل العلم.‏ والثاني: عن أنس، به.‏ وأيا كان الأمر فهو ضعيف من الوجهين؛ لعدم تصريح قتادة والحسن بالسماع؛ وكلاهما موصوف بالتدليس.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Allah's Messenger (ﷺ) said: \"The neighbor of the house has the most right to buy it.\" [Reported by an-Nasa'i. Ibn Hibban graded it Sahih (authentic), but it (this chain from Qatada from Anas) has a defect].",
+        "heading": "",
+        "narrator": "Narrated Anas bin Malik (RA):"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب البيوع",
+        "english": "Business Transactions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 7, Hadith 150",
+      "inBookRef": "Book 7, Hadith 150",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1040,
+      "hadithNumber": "903",
+      "chapterId": "7",
+      "bookSlug": "bulugh",
+      "arabic": {
+        "hadith": "وَعَنْ جَابِرٍ قَالَ: قَالَ رَسُولُ اَللَّهِ ‏- صلى الله عليه وسلم ‏-{ اَلْجَارُ أَحَقُّ بِشُفْعَةِ جَارِهِ, يُنْتَظَرُ بِهَا ‏- وَإِنْ كَانَ غَائِبًا ‏- إِذَا كَانَ طَرِيقُهُمَا وَاحِدًا } رَوَاهُ أَحْمَدُ, وَالْأَرْبَعَةُ, وَرِجَالُهُ ثِقَاتٌ 1‏ .‏\n‏1 ‏- صحيح.‏ رواه أحمد ( 3 / 303 )‏، وأبو داود ( 3518 )‏، والنسائي في \" الكبرى \" كما في \" التحفة \" ( 2 / 229 )‏، والترمذي ( 1369 )‏، وابن ماجه ( 2494 )‏ وقد أعل الحديث بما لا يقدح.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Allah's Messenger (ﷺ) said: \"The neighbor is most entitled to the right of option to buy his neighbor's property, and its exercise should be waited for, even if he is absent, if the two properties have one road.\" [Reported by Ahmad and al-Arba'a; its narrators are reliable (thiqah)].",
+        "heading": "",
+        "narrator": "Narrated Jabir (RA):"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب البيوع",
+        "english": "Business Transactions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 7, Hadith 151",
+      "inBookRef": "Book 7, Hadith 151",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1041,
+      "hadithNumber": "904",
+      "chapterId": "7",
+      "bookSlug": "bulugh",
+      "arabic": {
+        "hadith": "وَعَنْ اِبْنِ عُمَرَ ‏-رَضِيَ اَللَّهُ عَنْهُمَا‏-, عَنِ اَلنَّبِيِّ ‏- صلى الله عليه وسلم ‏-قَالَ: { اَلشُّفْعَةُ كَحَلِّ اَلْعِقَالِ } رَوَاهُ اِبْنُ مَاجَهْ وَالْبَزَّارُ, وَزَادَ: \" وَلَا شُفْعَةَ لِغَائِبٍ \" وَإِسْنَادُهُ ضَعِيفٌ 1‏ .‏\n‏1 ‏- ضعيف جدا.‏ رواه ابن ماجه ( 2500 )‏.‏ وقال الحافظ في \" التلخيص \" ( 3 / 56 )‏ \" إسناده ضعيف جدا \".‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said: \"The option to buy neighboring property is like loosening the knot (which restraints the camel).\" [Reported by Ibn Majah and al-Bazzar, who added: \"And there is no option to buy a neighboring property for one who is absent.\" Its chain of narrators is Da'if (weak)].",
+        "heading": "",
+        "narrator": "Narrated Ibn 'Umar (RA):"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب البيوع",
+        "english": "Business Transactions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 7, Hadith 152",
+      "inBookRef": "Book 7, Hadith 152",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1042,
+      "hadithNumber": "905",
+      "chapterId": "7",
+      "bookSlug": "bulugh",
+      "arabic": {
+        "hadith": "عَنْ صُهَيْبٍ ‏- رضى الله عنه ‏- أَنَّ اَلنَّبِيَّ ‏- صلى الله عليه وسلم ‏-قَالَ: { ثَلَاثٌ فِيهِنَّ اَلْبَرَكَةُ: اَلْبَيْعُ إِلَى أَجَلٍ، وَالْمُقَارَضَةُ، وَخَلْطُ اَلْبُرِّ بِالشَّعِيرِ لِلْبَيْتِ, لَا لِلْبَيْعِ } رَوَاهُ اِبْنُ مَاجَهْ بِإِسْنَادٍ ضَعِيفٍ 1‏ .‏\n‏1 ‏- ضعيف.‏ رواه ابن ماجه ( 2289 )‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said: \"There are three things which contain blessings: A business transaction in which payment is agreed on a fixed later time, al-Muqaradah (speculative partnership), and mixing wheat and barley for one's household use but not for sale.\" [Reported by Ibn Majah through a Da'if (weak) chain of narrators].",
+        "heading": "",
+        "narrator": "Narrated Suhaib (RA):"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب البيوع",
+        "english": "Business Transactions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 7, Hadith 153",
+      "inBookRef": "Book 7, Hadith 153",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1043,
+      "hadithNumber": "905",
+      "chapterId": "7",
+      "bookSlug": "bulugh",
+      "arabic": {
+        "hadith": "وَعَنْ حَكِيمِ بْنِ حِزَامٍ ‏- رضى الله عنه ‏- { أَنَّهُ كَانَ يَشْتَرِطُ عَلَى اَلرَّجُلِ إِذَا أَعْطَاهُ مَالًا مُقَارَضَةً: أَنْ لَا تَجْعَلَ مَالِي فِي كَبِدٍ رَطْبَةٍ, وَلَا تَحْمِلَهُ فِي بَحْرٍ, وَلَا تَنْزِلَ بِهِ فِي بَطْنِ مَسِيلٍ, فَإِنْ فَعَلْتَ شَيْئًا مِنْ ذَلِكَ فَقَدَ ضَمِنْتَ مَالِي } رَوَاهُ اَلدَّارَقُطْنِيُّ, وَرِجَالُهُ ثِقَاتٌ 1‏ .‏\n‏1 ‏- رواه الدار قطني ( 3 / 63 )‏، وقوى الحافظ إسناده في \" التلخيص \" ( 3 / 58 )‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "He used to make a condition on the man to whom he gave his property in al-Muqaradah (to trade with, and the profit being shared between them), that: \"You should not trade with my property in living beings, and do not transport it by sea, and do not settle with it at the bottom of a river-bed; and if you do any of the aforesaid acts you should then guarantee my property.\" [ad-Daraqutni reported it and its narrators are reliable (thiqah)].",
+        "heading": "",
+        "narrator": "Narrated al-Hakim bin Hazim (RA):"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب البيوع",
+        "english": "Business Transactions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 7, Hadith 154",
+      "inBookRef": "Book 7, Hadith 154",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1044,
+      "hadithNumber": "905",
+      "chapterId": "7",
+      "bookSlug": "bulugh",
+      "arabic": {
+        "hadith": "وَقَالَ مَالِكٌ فِي \" اَلْمُوَطَّأِ \" عَنْ اَلْعَلَاءِ بْنِ عَبْدِ اَلرَّحْمَنِ بْنِ يَعْقُوبَ, عَنْ أَبِيهِ, عَنْ جَدِّهِ: { أَنَّهُ عَمِلَ فِي مَالٍ لِعُثْمَانَ عَلَى أَنَّ اَلرِّبْحَ بَيْنَهُمَا } وَهُوَ مَوْقُوفٌ صَحِيحٌ 1‏ .‏\n‏1 ‏- الموطأ ( 2 / 688 )‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Malik said in al-Muwatta' from al-'Ala bin 'Abdur-Rahman bin Ya'qub from his father on the authority of his grandfather that he traded with some property belonging to 'Uthman (RA) so that the profit would be divided between them. [This hadith is Mawquf (saying of a Companion) Sahih (authentic)].",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب البيوع",
+        "english": "Business Transactions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 7, Hadith 155",
+      "inBookRef": "Book 7, Hadith 155",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1045,
+      "hadithNumber": "906",
+      "chapterId": "7",
+      "bookSlug": "bulugh",
+      "arabic": {
+        "hadith": "عَنْ اِبْنِ عُمَرَ ‏-رَضِيَ اَللَّهُ عَنْهُمَا‏-; { أَنَّ رَسُولَ اَللَّهِ ‏- صلى الله عليه وسلم ‏-عَامَلَ أَهْلَ خَيْبَرَ بِشَطْرِ مَا يَخْرُجُ مِنْهَا مِنْ ثَمَرٍ, أَوْ زَرْعٍ } مُتَّفَقٌ عَلَيْهِ 1‏ .‏\n‏1 ‏- صحيح.‏ رواه البخاري ( 2329 )‏، ومسلم ( 1551 )‏ ( 1 )‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Allah's Messenger (ﷺ) had agreed with the people of Khaibar to give (to the Muslim authority) half what it produced of fruits or crops. [Agreed upon].",
+        "heading": "",
+        "narrator": "Narrated Ibn 'Umar (RA):"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب البيوع",
+        "english": "Business Transactions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 7, Hadith 156",
+      "inBookRef": "Book 7, Hadith 156",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1046,
+      "hadithNumber": "906",
+      "chapterId": "7",
+      "bookSlug": "bulugh",
+      "arabic": {
+        "hadith": "وَفِي رِوَايَةٍ لَهُمَا: فَسَأَلُوا أَنْ يُقِرَّهُمْ بِهَا عَلَى أَنْ يَكْفُوا عَمَلَهَا وَلَهُمْ نِصْفُ اَلثَّمَرِ, فَقَالَ لَهُمْ رَسُولُ اَللَّهِ ‏- صلى الله عليه وسلم ‏-{ نُقِرُّكُمْ بِهَا عَلَى ذَلِكَ مَا شِئْنَا \", فَقَرُّوا بِهَا, حَتَّى أَجْلَاهُمْ عُمَرُ } 1‏ .‏\n‏1 ‏- صحيح.‏ رواه البخاري ( 2338 )‏، ومسلم ( 1551 )‏ ( 6 )‏ وزادا: \" إلى تيماء وأريحاء \".‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "They asked him (ﷺ) to allow them to stay on the land, on condition that they should do all the cultivation and have half the dates. Allah's Messenger (ﷺ) replied to them, \"We shall allow you to stay on the land, on that condition, as long as we wish.\" So they remained on the land till 'Umar (RA) expelled them.",
+        "heading": "",
+        "narrator": "A narration by al-Bukhari and Muslim has:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب البيوع",
+        "english": "Business Transactions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 7, Hadith 157",
+      "inBookRef": "Book 7, Hadith 157",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1047,
+      "hadithNumber": "906",
+      "chapterId": "7",
+      "bookSlug": "bulugh",
+      "arabic": {
+        "hadith": "وَلِمُسْلِمٍ: { أَنَّ رَسُولَ اَللَّهِ ‏- صلى الله عليه وسلم ‏-دَفَعَ إِلَى يَهُودِ خَيْبَرَ نَخْلَ خَيْبَرَ وَأَرْضَهَا عَلَى أَنْ يَعْتَمِلُوهَا مِنْ أَمْوَالِهِمْ, وَلَهُ شَطْرُ ثَمَرِهَا } 1‏ .‏\n‏1 ‏- صحيح.‏ رواه مسلم ( 1551 )‏ ( 5 )‏ ووقع في \" أ \": \" ولهم \" بدل: \" وله \".‏ وعند مسلم: \" ولرسول الله ‏-صلى الله عليه وسلم‏- شطر ثمرها \".‏ وأيضا البخاري ( 2331 )‏ بنحوه.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Allah's Messenger (ﷺ) handed over to the Jews of Khaibar, the palm-trees and the land of Khaibar, on condition that they should employ their own resources in working on it and keep half of its produce.",
+        "heading": "",
+        "narrator": "Muslim has:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب البيوع",
+        "english": "Business Transactions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 7, Hadith 158",
+      "inBookRef": "Book 7, Hadith 158",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1048,
+      "hadithNumber": "907",
+      "chapterId": "7",
+      "bookSlug": "bulugh",
+      "arabic": {
+        "hadith": "وَعَنْ حَنْظَلَةَ بْنِ قَيْسٍ قَالَ: { سَأَلْتُ رَافِعَ بْنَ خَدِيجٍ ‏- رضى الله عنه ‏- عَنْ كِرَاءِ اَلْأَرْضِ بِالذَّهَبِ وَالْفِضَّةِ? فَقَالَ: لَا بَأْسَ بِهِ, إِنَّمَا كَانَ اَلنَّاسُ يُؤَاجِرُونَ عَلَى عَهْدِ رَسُولِ اَللَّهِ ‏- صلى الله عليه وسلم ‏-عَلَى الْمَاذِيَانَاتِ, وَأَقْبَالِ اَلْجَدَاوِلِ, وَأَشْيَاءَ مِنْ اَلزَّرْعِ, فَيَهْلِكُ هَذَا وَيَسْلَمُ هَذَا, وَيَسْلَمُ هَذَا وَيَهْلِكُ هَذَا, وَلَمْ يَكُنْ لِلنَّاسِ كِرَاءٌ إِلَّا هَذَا, فَلِذَلِكَ زَجَرَ عَنْهُ, فَأَمَّا شَيْءٌ مَعْلُومٌ مَضْمُونٌ فَلَا بَأْسَ بِهِ } رَوَاهُ مُسْلِمٌ 1‏ .‏ وَفِيهِ بَيَانٌ لِمَا أُجْمِلَ فِي اَلْمُتَّفَقَ عَلَيْهِ مِنْ إِطْلَاقِ اَلنَّهْيِ عَنْ كِرَاءِ اَلْأَرْضِ.‏\n‏1 ‏- صحيح.‏ رواه مسلم ( 1547 )‏ ( 116 )‏ ( ج 3 ص 1183 )‏.‏ والماذيانات: مسايل المياه، وقيل: ما ينبت حول السواقي.‏ وأقبال الجداول: أوائل ورؤوس الأنهار الصغيرة.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "I asked Rafi' bin Khadij (RA) about renting land for gold and silver and he replied, \"There is no harm in that, as the people used to rent land in the time of Allah's Messenger (ﷺ) for what grew by the river-beds, and the edges of the brooks/streams, or for a portion of the crop. However, sometimes this portion of the crop would be destroyed while the other is saved, or vice-versa. Thus, there would be no wages to pay the people (the owners of the land) except for the portion which produced a crop.\" For this reason, he warned against this (practice). However, if it is (rented) for something known and guaranteed, then there is no harm in it. [Muslim reported it]. This narration contains a clarification of what was mentioned in general terms in the previous narration of al-Bukhari and Muslim, regarding the general prohibition of renting out land.",
+        "heading": "",
+        "narrator": "Narrated Hanzala bin Qais (RA):"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب البيوع",
+        "english": "Business Transactions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 7, Hadith 159",
+      "inBookRef": "Book 7, Hadith 159",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1049,
+      "hadithNumber": "908",
+      "chapterId": "7",
+      "bookSlug": "bulugh",
+      "arabic": {
+        "hadith": "وَعَنْ ثَابِتِ بْنِ اَلضَّحَّاكِ ‏- رضى الله عنه ‏- { أَنَّ رَسُولَ اَللَّهِ ‏- صلى الله عليه وسلم ‏-نَهَى عَنْ اَلْمُزَارَعَةِ [ وَأَمَرَ ] 1‏ بِالْمُؤَاجَرَةِ } رَوَاهُ مُسْلِمٌ أَيْضًا 2‏ .‏\n‏1 ‏- سقط من \" أ \" ولكنها ثابتة في \" الأصل \"، و \" صحيح مسلم \".‏\n‏2 ‏- صحيح.‏ رواه مسلم ( 1549 )‏ ( 119 )‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Allah's Messenger (ﷺ) forbade al-Muzara'ah (employing people on land for a share of the produce), and ordered al-Mu'ajara (renting it out for cash). [Reported by Muslim].",
+        "heading": "",
+        "narrator": "Narrated Thabit bin Dahhak (RA):"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب البيوع",
+        "english": "Business Transactions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 7, Hadith 160",
+      "inBookRef": "Book 7, Hadith 160",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1050,
+      "hadithNumber": "909",
+      "chapterId": "7",
+      "bookSlug": "bulugh",
+      "arabic": {
+        "hadith": "وَعَنْ اِبْنِ عَبَّاسٍ ‏-رَضِيَ اَللَّهُ عَنْهُمَا‏-; أَنَّهُ قَالَ: { اِحْتَجَمَ رَسُولُ اَللَّهِ ‏- صلى الله عليه وسلم ‏-وَأَعْطَى اَلَّذِي حَجَمَهُ أَجْرَهُ } وَلَوْ كَانَ حَرَاماً لَمْ يُعْطِهِ.‏ رَوَاهُ اَلْبُخَارِيُّ 1‏ .‏\n‏1 ‏- صحيح.‏ رواه البخاري ( 2103 )‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Allah's Messenger (ﷺ) had himself cupped and gave the one who cupped him his pay; and if it were prohibited he would not have given him (his pay). [Reported by al-Bukhari].",
+        "heading": "",
+        "narrator": "Narrated Ibn 'Abbas (RA):"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب البيوع",
+        "english": "Business Transactions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 7, Hadith 161",
+      "inBookRef": "Book 7, Hadith 161",
+      "gradeArabic": ""
+    }
+  ]
+}

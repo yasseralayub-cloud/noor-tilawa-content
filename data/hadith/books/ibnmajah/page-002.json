@@ -1,0 +1,1265 @@
+{
+  "book": {
+    "slug": "ibnmajah",
+    "name": "Sunan Ibn Majah",
+    "arabicName": "سنن ابن ماجه",
+    "languagePair": "arabic_english",
+    "hadithCount": 4345
+  },
+  "page": 2,
+  "perPage": 50,
+  "total": 4345,
+  "totalPages": 87,
+  "hadiths": [
+    {
+      "id": 46208,
+      "hadithNumber": "51",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ إِبْرَاهِيمَ الدِّمَشْقِيُّ، وَهَارُونُ بْنُ إِسْحَاقَ، قَالاَ حَدَّثَنَا ابْنُ أَبِي فُدَيْكٍ، عَنْ سَلَمَةَ بْنِ وَرْدَانَ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ مَنْ تَرَكَ الْكَذِبَ وَهُوَ بَاطِلٌ بُنِيَ لَهُ قَصْرٌ فِي رَبَضِ الْجَنَّةِ وَمَنْ تَرَكَ الْمِرَاءَ وَهُوَ مُحِقٌّ بُنِيَ لَهُ فِي وَسَطِهَا وَمَنْ حَسَّنَ خُلُقَهُ بُنِيَ لَهُ فِي أَعْلاَهَا ‏\"‏ ‏.‏",
+        "heading": "باب اجْتِنَابِ الْبِدَعِ وَالْجَدَلِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah (ﷺ) said: 'Whoever gives up telling lies in support of a false claim, a palace will be built for him in the outskirts of Paradise. Whoever gives up argument when he is in the right, a palace will be built from him in the middle (of Paradise). And whoever had good behavior, a palace will be built for him in the highest reaches (of Paradise).'\"",
+        "heading": "Chapter: Avoiding Bid'ah (innovation) and dispute",
+        "narrator": "It was narrated that Ans bin Malik said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 51",
+      "inBookRef": "Introduction, Hadith 51",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46209,
+      "hadithNumber": "52",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو كُرَيْبٍ، مُحَمَّدُ بْنُ الْعَلاَءِ حَدَّثَنَا عَبْدُ اللَّهِ بْنُ إِدْرِيسَ، وَعَبْدَةُ، وَأَبُو مُعَاوِيَةَ وَعَبْدُ اللَّهِ بْنُ نُمَيْرٍ وَمُحَمَّدُ بْنُ بِشْرٍ ح وَحَدَّثَنَا سُوَيْدُ بْنُ سَعِيدٍ، حَدَّثَنَا عَلِيُّ بْنُ مُسْهِرٍ، وَمَالِكُ بْنُ أَنَسٍ، وَحَفْصُ بْنُ مَيْسَرَةَ، وَشُعَيْبُ بْنُ إِسْحَاقَ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، عَنْ عَبْدِ اللَّهِ بْنِ عَمْرِو بْنِ الْعَاصِ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ إِنَّ اللَّهَ لاَ يَقْبِضُ الْعِلْمَ انْتِزَاعًا يَنْتَزِعُهُ مِنَ النَّاسِ وَلَكِنْ يَقْبِضُ الْعِلْمَ بِقَبْضِ الْعُلَمَاءِ فَإِذَا لَمْ يُبْقِ عَالِمًا اتَّخَذَ النَّاسُ رُءُوسًا جُهَّالاً فَسُئِلُوا فَأَفْتَوْا بِغَيْرِ عِلْمٍ فَضَلُّوا وَأَضَلُّوا ‏\"‏ ‏.‏",
+        "heading": "باب اجْتِنَابِ الرَّأْىِ وَالْقِيَاسِ"
+      },
+      "english": {
+        "hadith": "the Messenger of Allah (ﷺ) said: 'Allah will not take away knowledge by removing it from people (from their hearts). Rather He will take away knowledge by taking away the scholars, then when there are no scholars left, the people will take the ignorant as their leaders. They will be asked questions and they will issue verdicts without knowledge, thus they will go astray and lead others astray.'\"",
+        "heading": "Chapter: Avoiding individual opinion and analogy (with regard to matters of religion)",
+        "narrator": "It was narrated from 'Abdullah bin 'Amr bin 'As that:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 52",
+      "inBookRef": "Introduction, Hadith 52",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46210,
+      "hadithNumber": "53",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يَزِيدَ، عَنْ سَعِيدِ بْنِ أَبِي أَيُّوبَ، حَدَّثَنِي أَبُو هَانِئٍ، حُمَيْدُ بْنُ هَانِئٍ الْخَوْلاَنِيُّ عَنْ أَبِي عُثْمَانَ، مُسْلِمِ بْنِ يَسَارٍ عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ مَنْ أُفْتِيَ بِفُتْيَا غَيْرَ ثَبَتٍ فَإِنَّمَا إِثْمُهُ عَلَى مَنْ أَفْتَاهُ ‏\"‏ ‏.‏",
+        "heading": "باب اجْتِنَابِ الرَّأْىِ وَالْقِيَاسِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah (ﷺ) said: 'Whoever is given a Fatwa (verdict) that has no basis, then his sin will be upon the one who issued that Fatwa.'\"",
+        "heading": "Chapter: Avoiding individual opinion and analogy (with regard to matters of religion)",
+        "narrator": "It was narrated that Abu Hurairah said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 53",
+      "inBookRef": "Introduction, Hadith 53",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46211,
+      "hadithNumber": "54",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الْعَلاَءِ الْهَمْدَانِيُّ، حَدَّثَنِي رِشْدِينُ بْنُ سَعْدٍ، وَجَعْفَرُ بْنُ عَوْنٍ، عَنِ ابْنِ أَنْعُمٍ، - هُوَ الإِفْرِيقِيُّ - عَنْ عَبْدِ الرَّحْمَنِ بْنِ رَافِعٍ، عَنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ الْعِلْمُ ثَلاَثَةٌ فَمَا وَرَاءَ ذَلِكَ فَهُوَ فَضْلٌ آيَةٌ مُحْكَمَةٌ أَوْ سُنَّةٌ قَائِمَةٌ أَوْ فَرِيضَةٌ عَادِلَةٌ ‏\"‏ ‏.‏",
+        "heading": "باب اجْتِنَابِ الرَّأْىِ وَالْقِيَاسِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah (ﷺ) said: 'Knowledge is based on three things, and anything beyond that is superfluous: a clear Verse, an established Sunnah, or the rulings by which the inheritance is divided fairly.'\"",
+        "heading": "Chapter: Avoiding individual opinion and analogy (with regard to matters of religion)",
+        "narrator": "It was narrated that 'Abdullah bin 'Amr said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 54",
+      "inBookRef": "Introduction, Hadith 54",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46212,
+      "hadithNumber": "55",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا الْحَسَنُ بْنُ حَمَّادٍ، سَجَّادَةُ حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ الأَمَوِيُّ، عَنْ مُحَمَّدِ بْنِ سَعِيدِ بْنِ حَسَّانَ، عَنْ عُبَادَةَ بْنِ نُسَىٍّ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ غَنْمٍ، حَدَّثَنَا مُعَاذُ بْنُ جَبَلٍ، قَالَ لَمَّا بَعَثَنِي رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ إِلَى الْيَمَنِ قَالَ ‏ \"‏ لاَ تَقْضِيَنَّ وَلاَ تَفْصِلَنَّ إِلاَّ بِمَا تَعْلَمُ فَإِنْ أَشْكَلَ عَلَيْكَ أَمْرٌ فَقِفْ حَتَّى تُبَيِّنَهُ أَوْ تَكْتُبَ إِلَىَّ فِيهِ ‏\"‏ ‏.‏",
+        "heading": "باب اجْتِنَابِ الرَّأْىِ وَالْقِيَاسِ"
+      },
+      "english": {
+        "hadith": "\"When the Messenger of Allah (ﷺ) sent me to Yemen, he said: 'Do not pass any judgment or make any decision except on the basis of what you know. If you are uncertain about a matter, wait until you understand it fully, or write to me concerning it.'\" (Maudu')",
+        "heading": "Chapter: Avoiding individual opinion and analogy (with regard to matters of religion)",
+        "narrator": "Mu'adh bin Jabal said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 55",
+      "inBookRef": "Introduction, Hadith 55",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46213,
+      "hadithNumber": "56",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا سُوَيْدُ بْنُ سَعِيدٍ، حَدَّثَنَا ابْنُ أَبِي الرِّجَالِ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ عَمْرٍو الأَوْزَاعِيِّ، عَنْ عَبْدَةَ بْنِ أَبِي لُبَابَةَ، عَنْ عَبْدِ اللَّهِ بْنِ عَمْرِو بْنِ الْعَاصِ، قَالَ سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ لَمْ يَزَلْ أَمْرُ بَنِي إِسْرَائِيلَ مُعْتَدِلاً حَتَّى نَشَأَ فِيهِمُ الْمُوَلَّدُونَ أَبْنَاءُ سَبَايَا الأُمَمِ فَقَالُوا بِالرَّأْىِ فَضَلُّوا وَأَضَلُّوا ‏\"‏ ‏.‏",
+        "heading": "باب اجْتِنَابِ الرَّأْىِ وَالْقِيَاسِ"
+      },
+      "english": {
+        "hadith": "\"I heard the Messenger of Allah (ﷺ) say: 'The affairs of the Children of Israel remained fair until Muwalladun emerged among them - the children of female slaves from other nations. They spoke of their own opinions (in religious matters) and so they went astray and led others astray.'\"",
+        "heading": "Chapter: Avoiding individual opinion and analogy (with regard to matters of religion)",
+        "narrator": "It was narrated that 'Abdullah bin 'Amr bin 'As said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 56",
+      "inBookRef": "Introduction, Hadith 56",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46214,
+      "hadithNumber": "57",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ الطَّنَافِسِيُّ، حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا سُفْيَانُ، عَنْ سُهَيْلِ بْنِ أَبِي صَالِحٍ، عَنْ عَبْدِ اللَّهِ بْنِ دِينَارٍ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ الإِيمَانُ بِضْعٌ وَسِتُّونَ أَوْ سَبْعُونَ بَابًا أَدْنَاهَا إِمَاطَةُ الأَذَى عَنِ الطَّرِيقِ وَأَرْفَعُهَا قَوْلُ لاَ إِلَهَ إِلاَّ اللَّهُ وَالْحَيَاءُ شُعْبَةٌ مِنَ الإِيمَانِ ‏\" ‏ ‏.‏ حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَبُو خَالِدٍ الأَحْمَرُ، عَنِ ابْنِ عَجْلاَنَ، ح وَحَدَّثَنَا عَمْرُو بْنُ رَافِعٍ، حَدَّثَنَا جَرِيرٌ، عَنْ سُهَيْلٍ، جَمِيعًا عَنْ عَبْدِ اللَّهِ بْنِ دِينَارٍ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ نَحْوَهُ ‏.‏",
+        "heading": "باب فِي الإِيمَانِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah (ﷺ) said: 'Faith has sixty-some or seventy parts, the least of which is to remove a harmful thing from the road and the greatest of which is to say La ilaha illalah (none has the right to be worshipped but Allah). And modesty is a branch of faith.'\" Another chain from Abu Hurairah, from the Prophet (ﷺ) with similar wording.",
+        "heading": "Chapter: Regarding Faith",
+        "narrator": "It was narrated that Abu Hurairah said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 57",
+      "inBookRef": "Introduction, Hadith 57",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46215,
+      "hadithNumber": "58",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا سَهْلُ بْنُ أَبِي سَهْلٍ، وَمُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ يَزِيدَ، قَالاَ حَدَّثَنَا سُفْيَانُ، عَنِ الزُّهْرِيِّ، عَنْ سَالِمٍ، عَنْ أَبِيهِ، قَالَ سَمِعَ النَّبِيُّ ـ صلى الله عليه وسلم ـ رَجُلاً يَعِظُ أَخَاهُ فِي الْحَيَاءِ فَقَالَ ‏ \"‏ إِنَّ الْحَيَاءَ شُعْبَةٌ مِنَ الإِيمَانِ ‏\"‏ ‏.‏",
+        "heading": "باب فِي الإِيمَانِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah (ﷺ) said heard a man urging his brother to be modest. He said: 'Indeed modesty is a branch of faith.'\"",
+        "heading": "Chapter: Regarding Faith",
+        "narrator": "It was narrated from Salim that his father said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 58",
+      "inBookRef": "Introduction, Hadith 58",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46216,
+      "hadithNumber": "59",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا سُوَيْدُ بْنُ سَعِيدٍ، حَدَّثَنَا عَلِيُّ بْنُ مُسْهِرٍ، عَنِ الأَعْمَشِ، ح وَحَدَّثَنَا عَلِيُّ بْنُ مَيْمُونٍ الرَّقِّيُّ، حَدَّثَنَا سَعِيدُ بْنُ مَسْلَمَةَ، عَنِ الأَعْمَشِ، عَنْ إِبْرَاهِيمَ، عَنْ عَلْقَمَةَ، عَنْ عَبْدِ اللَّهِ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ لاَ يَدْخُلُ الْجَنَّةَ مَنْ كَانَ فِي قَلْبِهِ مِثْقَالُ حَبَّةٍ مِنْ خَرْدَلٍ مِنْ كِبْرٍ وَلاَ يَدْخُلُ النَّارَ مَنْ كَانَ فِي قَلْبِهِ مِثْقَالُ حَبَّةٍ مِنْ خَرْدَلٍ مِنْ إِيمَانٍ ‏\"‏ ‏.‏",
+        "heading": "باب فِي الإِيمَانِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah (ﷺ) said: 'No one will enter Paradise who has even a mustard-seed's weight of arrogance in his heart, and no one will enter Hell who has even a mustard-seed's weight of faith in his heart.'\"",
+        "heading": "Chapter: Regarding Faith",
+        "narrator": "It was narrated that Abdullah said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 59",
+      "inBookRef": "Introduction, Hadith 59",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46217,
+      "hadithNumber": "60",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا عَبْدُ الرَّزَّاقِ، أَنْبَأَنَا مَعْمَرٌ، عَنْ زَيْدِ بْنِ أَسْلَمَ، عَنْ عَطَاءِ بْنِ يَسَارٍ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏\"‏ إِذَا خَلَّصَ اللَّهُ الْمُؤْمِنِينَ مِنَ النَّارِ وَأَمِنُوا فَمَا مُجَادَلَةُ أَحَدِكُمْ لِصَاحِبِهِ فِي الْحَقِّ يَكُونُ لَهُ فِي الدُّنْيَا أَشَدَّ مُجَادَلَةً مِنَ الْمُؤْمِنِينَ لِرَبِّهِمْ فِي إِخْوَانِهِمُ الَّذِينَ أُدْخِلُوا النَّارَ ‏.‏ قَالَ يَقُولُونَ رَبَّنَا إِخْوَانُنَا كَانُوا يُصَلُّونَ مَعَنَا وَيَصُومُونَ مَعَنَا وَيَحُجُّونَ مَعَنَا فَأَدْخَلْتَهُمُ النَّارَ ‏.‏ فَيَقُولُ اذْهَبُوا فَأَخْرِجُوا مَنْ عَرَفْتُمْ مِنْهُمْ فَيَأْتُونَهُمْ فَيَعْرِفُونَهُمْ بِصُوَرِهِمْ لاَ تَأْكُلُ النَّارُ صُوَرَهُمْ فَمِنْهُمْ مَنْ أَخَذَتْهُ النَّارُ إِلَى أَنْصَافِ سَاقَيْهِ وَمِنْهُمْ مَنْ أَخَذَتْهُ إِلَى كَعْبَيْهِ فَيُخْرِجُونَهُمْ فَيَقُولُونَ رَبَّنَا أَخْرَجْنَا مَنْ قَدْ أَمَرْتَنَا ‏.‏ ثُمَّ يَقُولُ أَخْرِجُوا مَنْ كَانَ فِي قَلْبِهِ وَزْنُ دِينَارٍ مِنَ الإِيمَانِ ثُمَّ مَنْ كَانَ فِي قَلْبِهِ وَزْنُ نِصْفِ دِينَارٍ ثُمَّ مَنْ كَانَ فِي قَلْبِهِ مِثْقَالُ حَبَّةٍ مِنْ خَرْدَلٍ ‏\" ‏ ‏.‏ قَالَ أَبُو سَعِيدٍ فَمَنْ لَمْ يُصَدِّقْ هَذَا فَلْيَقْرَأْ ‏{إِنَّ اللَّهَ لاَ يَظْلِمُ مِثْقَالَ ذَرَّةٍ وَإِنْ تَكُ حَسَنَةً يُضَاعِفْهَا وَيُؤْتِ مِنْ لَدُنْهُ أَجْرًا عَظِيمًا}‏ ‏.‏",
+        "heading": "باب فِي الإِيمَانِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah (ﷺ) said: 'When Allah has saved the believers from Hell and they are safe, none of you will dispute with his companion more vehemently for some right of his in this world than the believers will dispute with their Lord on behalf of their brothers in faith who have entered Hell. They will say: \" Our Lord! They are our brothers, they used to pray with us, fast with us and perform Hajj with us, and you have admitted them to Hell.\" He will say: \"Go and bring forth those whom you recognize among them.\" So they will come to them , and they will recognize them by their faces. The Fire will not consume their faces, although there will be some whom the Fire will seize halfway up their shins, and others whom it will seize up to their ankles. They will bring them forth, and will say. \"Our Lord, we have brought forth those whom You commanded us to bring forth.\" Then He will say: \"Bring forth those who have a Dinar's weight of faith in their hearts, then those who have half a Dinar's weight in their hearts, then those who have a mustard-seed's weight.\" Abu Sa'eed said. :\"He who does not believe this, let him recite, 'Surely, Allah wrongs not even of the weight of an atom (or a small ant), but is there is any good (done), He doubles it, and gives from Him a great reward.'\"",
+        "heading": "Chapter: Regarding Faith",
+        "narrator": "It was narrated that Abu Sa'eed Khudri said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 60",
+      "inBookRef": "Introduction, Hadith 60",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46218,
+      "hadithNumber": "61",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا حَمَّادُ بْنُ نَجِيحٍ، - وَكَانَ ثِقَةً - عَنْ أَبِي عِمْرَانَ الْجَوْنِيِّ، عَنْ جُنْدُبِ بْنِ عَبْدِ اللَّهِ، قَالَ كُنَّا مَعَ النَّبِيِّ ـ صلى الله عليه وسلم ـ وَنَحْنُ فِتْيَانٌ حَزَاوِرَةٌ فَتَعَلَّمْنَا الإِيمَانَ قَبْلَ أَنْ نَتَعَلَّمَ الْقُرْآنَ ثُمَّ تَعَلَّمْنَا الْقُرْآنَ فَازْدَدْنَا بِهِ إِيمَانًا ‏\"‏ ‏.‏",
+        "heading": "باب فِي الإِيمَانِ"
+      },
+      "english": {
+        "hadith": "\"We were with the Prophet (ﷺ), and we were strong youths, so we learned faith before we learned Qur'an. Then we learned Qur'an and our faith increased thereby.\"",
+        "heading": "Chapter: Regarding Faith",
+        "narrator": "It was narrated that Jundub bin 'Abdullah said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 61",
+      "inBookRef": "Introduction, Hadith 61",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46219,
+      "hadithNumber": "62",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا مُحَمَّدُ بْنُ فُضَيْلٍ، حَدَّثَنَا عَلِيُّ بْنُ نِزَارٍ، عَنْ أَبِيهِ، عَنْ عِكْرِمَةَ، عَنِ ابْنِ عَبَّاسٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ صِنْفَانِ مِنْ هَذِهِ الأُمَّةِ لَيْسَ لَهُمَا فِي الإِسْلاَمِ نَصِيبٌ الْمُرْجِئَةُ وَالْقَدَرِيَّةُ ‏\"‏ ‏.‏",
+        "heading": "باب فِي الإِيمَانِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah (ﷺ) said: 'There are two types of people among this Ummah who have no share of Islam: The Murji'ah and the Qadariyyah.'\"",
+        "heading": "Chapter: Regarding Faith",
+        "narrator": "It was narrated that Ibn 'Abbas said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 62",
+      "inBookRef": "Introduction, Hadith 62",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46220,
+      "hadithNumber": "63",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، عَنْ كَهْمَسِ بْنِ الْحَسَنِ، عَنْ عَبْدِ اللَّهِ بْنِ بُرَيْدَةَ، عَنْ يَحْيَى بْنِ يَعْمَرَ، عَنِ ابْنِ عُمَرَ، عَنْ عُمَرَ، قَالَ كُنَّا جُلُوسًا عِنْدَ النَّبِيِّ ـ صلى الله عليه وسلم ـ فَجَاءَ رَجُلٌ شَدِيدُ بَيَاضِ الثِّيَابِ شَدِيدُ سَوَادِ شَعَرِ الرَّأْسِ لاَ يُرَى عَلَيْهِ أَثَرُ السَّفَرِ وَلاَ يَعْرِفُهُ مِنَّا أَحَدٌ ‏.‏ قَالَ فَجَلَسَ إِلَى النَّبِيِّ ـ صلى الله عليه وسلم ـ فَأَسْنَدَ رُكْبَتَهُ إِلَى رُكْبَتِهِ وَوَضَعَ يَدَيْهِ عَلَى فَخِذَيْهِ ‏.‏ ثُمَّ قَالَ يَا مُحَمَّدُ مَا الإِسْلاَمُ قَالَ ‏\"‏ شَهَادَةُ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَأَنِّي رَسُولُ اللَّهِ وَإِقَامُ الصَّلاَةِ وَإِيتَاءُ الزَّكَاةِ وَصَوْمُ رَمَضَانَ وَحَجُّ الْبَيْتِ ‏\"‏ ‏.‏ قَالَ صَدَقْتَ ‏.‏ فَعَجِبْنَا مِنْهُ يَسْأَلُهُ وَيُصَدِّقُهُ ‏.‏ ثُمَّ قَالَ يَا مُحَمَّدُ مَا الإِيمَانُ قَالَ ‏\"‏ أَنْ تُؤْمِنَ بِاللَّهِ وَمَلاَئِكَتِهِ وَرُسُلِهِ وَكُتُبِهِ وَالْيَوْمِ الآخِرِ وَالْقَدَرِ خَيْرِهِ وَشَرِّهِ ‏\"‏ ‏.‏ قَالَ صَدَقْتَ ‏.‏ فَعَجِبْنَا مِنْهُ يَسْأَلُهُ وَيُصَدِّقُهُ ‏.‏ ثُمَّ قَالَ يَا مُحَمَّدُ مَا الإِحْسَانُ قَالَ ‏\"‏ أَنْ تَعْبُدَ اللَّهَ كَأَنَّكَ تَرَاهُ فَإِنَّكَ إِنْ لاَ تَرَاهُ فَإِنَّهُ يَرَاكَ ‏\"‏ ‏.‏ قَالَ فَمَتَى السَّاعَةُ قَالَ ‏\"‏ مَا الْمَسْئُولُ عَنْهَا بِأَعْلَمَ مِنَ السَّائِلِ ‏\"‏ ‏.‏ قَالَ فَمَا أَمَارَتُهَا قَالَ ‏\"‏ أَنْ تَلِدَ الأَمَةُ رَبَّتَهَا ‏\"‏ ‏.‏ قَالَ وَكِيعٌ يَعْنِي تَلِدُ الْعَجَمُ الْعَرَبَ ‏\"‏ وَأَنْ تَرَى الْحُفَاةَ الْعُرَاةَ الْعَالَةَ رِعَاءَ الشَّاءِ يَتَطَاوَلُونَ فِي الْبِنَاءِ ‏\"‏ ‏.‏ قَالَ ثُمَّ قَالَ فَلَقِيَنِي النَّبِيُّ ـ صلى الله عليه وسلم ـ بَعْدَ ثَلاَثٍ فَقَالَ ‏\"‏ أَتَدْرِي مَنِ الرَّجُلُ ‏\"‏ ‏.‏ قُلْتُ اللَّهُ وَرَسُولُهُ أَعْلَمُ ‏.‏ قَالَ ‏\"‏ ذَاكَ جِبْرِيلُ أَتَاكُمْ يُعَلِّمُكُمْ مَعَالِمَ دِينِكُمْ ‏\"‏ ‏.‏",
+        "heading": "باب فِي الإِيمَانِ"
+      },
+      "english": {
+        "hadith": "\"We were sitting with the Prophet (ﷺ) when a man came to him whose clothes were intensely white and whose hair was intensely black; no signs of travel could be seen upon him, and none of us recognized him. He sat down facing the Prophet (ﷺ), with his knees touching his, and he put his hands on his thighs, and said: 'O Muhammad, what is Islam?' He said: 'To testify that none has the right to be worshipped but Allah, and that I am the Messenger of Allah, to establish regular prayer, to pay Zakat, to fast in Ramadan, and to perform Hajj to the House (the Ka'bah).' He said: 'You have spoken the truth.' We were amazed by him: He asked a question, then told him that he had spoken the truth. Then he said: 'O Muhammad, what is Iman faith? He said: 'To believe in Allah, His angels, His Messengers, His books, the Last day, and the Divine Decree (Qadar), both the good of it and the bad of it.' He said' You have spoken the truth.' We were amazed by him. He asked a question, then told him that he had spoken the truth. Then he said: 'O Muhammad, what is Ihsan (right action, goodness, sincerity)? He said: 'To worship Allah as if you see Him, for even though you do not see Him, He sees you.' He asked: \"When will the Hour be?' He said: 'The one who is being asked about it does not know more than the one who is asking.' He asked: 'Then what are its signs?' he said: 'When the slave woman gives birth to her mistress' (Waki' said: This means when non-Arabs will give birth to Arabs\") 'and when you see barefoot, naked, destitute shepherds competing in constructing tall buildings.' The Prophet (ﷺ) met me three days later and asked me: 'Do you know who that man was? I said\" 'Allah and his Messenger know best.' He said: 'That was Jibril, who came to you to teach you your religion.'\"",
+        "heading": "Chapter: Regarding Faith",
+        "narrator": "It was narrated that 'Umar said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 63",
+      "inBookRef": "Introduction, Hadith 63",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46221,
+      "hadithNumber": "64",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا إِسْمَاعِيلُ ابْنُ عُلَيَّةَ، عَنْ أَبِي حَيَّانَ، عَنْ أَبِي زُرْعَةَ، عَنْ أَبِي هُرَيْرَةَ، قَالَ كَانَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ يَوْمًا بَارِزًا لِلنَّاسِ ‏.‏ فَأَتَاهُ رَجُلٌ فَقَالَ يَا رَسُولَ اللَّهِ مَا الإِيمَانُ قَالَ ‏\"‏ أَنْ تُؤْمِنَ بِاللَّهِ وَمَلاَئِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ وَلِقَائِهِ وَتُؤْمِنَ بِالْبَعْثِ الآخِرِ ‏\"‏ ‏.‏ قَالَ يَا رَسُولَ اللَّهِ مَا الإِسْلاَمُ قَالَ ‏\"‏ أَنْ تَعْبُدَ اللَّهَ وَلاَ تُشْرِكَ بِهِ شَيْئًا وَتُقِيمَ الصَّلاَةَ الْمَكْتُوبَةَ وَتُؤْتِيَ الزَّكَاةَ الْمَفْرُوضَةَ وَتَصُومَ رَمَضَانَ ‏\"‏ ‏.‏ قَالَ يَا رَسُولَ اللَّهِ مَا الإِحْسَانُ قَالَ ‏\"‏ أَنْ تَعْبُدَ اللَّهَ كَأَنَّكَ تَرَاهُ فَإِنَّكَ إِنْ لاَ تَرَاهُ فَإِنَّهُ يَرَاكَ ‏\"‏ ‏.‏ قَالَ يَا رَسُولَ اللَّهِ مَتَى السَّاعَةُ قَالَ ‏\"‏ مَا الْمَسْئُولُ عَنْهَا بِأَعْلَمَ مِنَ السَّائِلِ وَلَكِنْ سَأُحَدِّثُكَ عَنْ أَشْرَاطِهَا إِذَا وَلَدَتِ الأَمَةُ رَبَّتَهَا فَذَلِكَ مِنْ أَشْرَاطِهَا وَإِذَا تَطَاوَلَ رِعَاءُ الْغَنَمِ فِي الْبُنْيَانِ فَذَلِكَ مِنْ أَشْرَاطِهَا فِي خَمْسٍ لاَ يَعْلَمُهُنَّ إِلاَّ اللَّهُ ‏\"‏ ‏.‏ فَتَلاَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏{إِنَّ اللَّهَ عِنْدَهُ عِلْمُ السَّاعَةِ وَيُنَزِّلُ الْغَيْثَ وَيَعْلَمُ مَا فِي الأَرْحَامِ وَمَا تَدْرِي نَفْسٌ مَاذَا تَكْسِبُ غَدًا وَمَا تَدْرِي نَفْسٌ بِأَىِّ أَرْضٍ تَمُوتُ إِنَّ اللَّهَ عَلِيمٌ خَبِيرٌ‏}‏ ‏.‏",
+        "heading": "باب فِي الإِيمَانِ"
+      },
+      "english": {
+        "hadith": "\"One day the Prophet (ﷺ) appeared among the people. A man came to him and said: 'O messenger of Allah, what is Iman (faith)?' He said: 'To believe in Allah, His angels, His books, His Messengers and the meeting with, and to believe in the Final Resurrection.' He said: 'O Messenger of Allah, what is Islam?' He said: 'To worship Allah (alone) and not to associate anything with Him; to establish the prescribed prayers, to pay the obligatory Zakat, and to fast Ramadan.' He said: 'O Messenger of Allah, what is Ihsan? He said: 'To worship Allah as if you see Him, for even though you do not see Him, He sees you.' He said: \"O Messenger of Allah, when will the Hour be?' He said: 'The one who is being asked about it does not know more than the one who is asking. But I will tell you about its signs. When the slave woman gives birth to her mistress that is one of its signs. When the shepherds compete in constructing tall buildings that is one of its signs. And there are five things which no one knows except Allah.' Then the Messenger of Allah (ﷺ) recited the Verse: \"Verily, Allah, with Him (Alone) is the knowledge of the Hour, He sends down the rain, and knows that which is in the wombs. No person knows what he will earn tomorrow, and no person knows in what land he will die. Verily, Allah is All-Knower, All-Aware (of things).\"",
+        "heading": "Chapter: Regarding Faith",
+        "narrator": "It was narrated that Abu Hurairah said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 64",
+      "inBookRef": "Introduction, Hadith 64",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46222,
+      "hadithNumber": "65",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا سَهْلُ بْنُ أَبِي سَهْلٍ، وَمُحَمَّدُ بْنُ إِسْمَاعِيلَ، قَالاَ حَدَّثَنَا عَبْدُ السَّلاَمِ بْنُ صَالِحٍ أَبُو الصَّلْتِ الْهَرَوِيُّ، حَدَّثَنَا عَلِيُّ بْنُ مُوسَى الرِّضَا، عَنْ أَبِيهِ، عَنْ جَعْفَرِ بْنِ مُحَمَّدٍ، عَنْ أَبِيهِ، عَنْ عَلِيِّ بْنِ الْحُسَيْنِ، عَنْ أَبِيهِ، عَنْ عَلِيِّ بْنِ أَبِي طَالِبٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ الإِيمَانُ مَعْرِفَةٌ بِالْقَلْبِ وَقَوْلٌ بِاللِّسَانِ وَعَمَلٌ بِالأَرْكَانِ ‏\"‏ ‏.‏ قَالَ أَبُو الصَّلْتِ لَوْ قُرِئَ هَذَا الإِسْنَادُ عَلَى مَجْنُونٍ لَبَرَأَ ‏.‏",
+        "heading": "باب فِي الإِيمَانِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah (ﷺ) said: 'Faith is knowledge in the heart, words on the tongue and action with the physical faculties. (limbs of the body).'\" (Maudu')",
+        "heading": "Chapter: Regarding Faith",
+        "narrator": "It was narrated that 'Ali bin Abu Talib said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 65",
+      "inBookRef": "Introduction, Hadith 65",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46223,
+      "hadithNumber": "66",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، وَمُحَمَّدُ بْنُ الْمُثَنَّى، قَالاَ حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، حَدَّثَنَا شُعْبَةُ، قَالَ سَمِعْتُ قَتَادَةَ، يُحَدِّثُ عَنْ أَنَسِ بْنِ مَالِكٍ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ لاَ يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لأَخِيهِ - أَوْ قَالَ لِجَارِهِ - مَا يُحِبُّ لِنَفْسِهِ ‏\"‏ ‏.‏",
+        "heading": "باب فِي الإِيمَانِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah (ﷺ) said: 'None of you truly believes until he loves for his brother\" or he said \"for his neighbor, what he loves for himself.\"",
+        "heading": "Chapter: Regarding Faith",
+        "narrator": "It was narrated from Anas bin Malik that:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 66",
+      "inBookRef": "Introduction, Hadith 66",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46224,
+      "hadithNumber": "67",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، وَمُحَمَّدُ بْنُ الْمُثَنَّى، قَالاَ حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، حَدَّثَنَا شُعْبَةُ، قَالَ سَمِعْتُ قَتَادَةَ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ لاَ يُؤْمِنُ أَحَدُكُمْ حَتَّى أَكُونَ أَحَبَّ إِلَيْهِ مِنْ وَلَدِهِ وَوَالِدِهِ وَالنَّاسِ أَجْمَعِينَ ‏\"‏ ‏.‏",
+        "heading": "باب فِي الإِيمَانِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah (ﷺ) said: 'None of you truly believes until I am more beloved to him than his child, his father and all the people.'\"",
+        "heading": "Chapter: Regarding Faith",
+        "narrator": "It was narrated that Anas bin Malik said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 67",
+      "inBookRef": "Introduction, Hadith 67",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46225,
+      "hadithNumber": "68",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا وَكِيعٌ، وَأَبُو مُعَاوِيَةَ عَنِ الأَعْمَشِ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏\"‏ وَالَّذِي نَفْسِي بِيَدِهِ لاَ تَدْخُلُوا الْجَنَّةَ حَتَّى تُؤْمِنُوا وَلاَ تُؤْمِنُوا حَتَّى تَحَابُّوا أَوَلاَ أَدُلُّكُمْ عَلَى شَىْءٍ إِذَا فَعَلْتُمُوهُ تَحَابَبْتُمْ أَفْشُوا السَّلاَمَ بَيْنَكُمْ ‏\"‏ ‏.‏",
+        "heading": "باب فِي الإِيمَانِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah (ﷺ) said: 'By the One in whose Hand is my soul! You will not enter Paradise until you believe, and you will not (truly) believe until you love one another. Shall I not tell you of something which, if you do it, you will love one another? Spread the greetings of Salam amongst yourselves.'\"",
+        "heading": "Chapter: Regarding Faith",
+        "narrator": "It was narrated that Abu Hurairah said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 68",
+      "inBookRef": "Introduction, Hadith 68",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46226,
+      "hadithNumber": "69",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ نُمَيْرٍ، حَدَّثَنَا عَفَّانُ، حَدَّثَنَا شُعْبَةُ، عَنِ الأَعْمَشِ، ح وَحَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا عِيسَى بْنُ يُونُسَ، حَدَّثَنَا الأَعْمَشُ، عَنْ أَبِي وَائِلٍ، عَنْ عَبْدِ اللَّهِ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ سِبَابُ الْمُسْلِمِ فُسُوقٌ وَقِتَالُهُ كُفْرٌ ‏\"‏ ‏.‏",
+        "heading": "باب فِي الإِيمَانِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah (ﷺ) said: 'Verbally abusing a Muslim is immorality and fighting him is Kufr (disbelief).'\"",
+        "heading": "Chapter: Regarding Faith",
+        "narrator": "It was narrated that 'Abdullah said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 69",
+      "inBookRef": "Introduction, Hadith 69",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46227,
+      "hadithNumber": "70",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا نَصْرُ بْنُ عَلِيٍّ الْجَهْضَمِيُّ، حَدَّثَنَا أَبُو أَحْمَدَ، حَدَّثَنَا أَبُو جَعْفَرٍ الرَّازِيُّ، عَنِ الرَّبِيعِ بْنِ أَنَسٍ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ مَنْ فَارَقَ الدُّنْيَا عَلَى الإِخْلاَصِ لِلَّهِ وَحْدَهُ وَعِبَادَتِهِ لاَ شَرِيكَ لَهُ وَإِقَامِ الصَّلاَةِ وَإِيتَاءِ الزَّكَاةِ مَاتَ وَاللَّهُ عَنْهُ رَاضٍ ‏\" ‏ ‏.‏ قَالَ أَنَسٌ وَهُوَ دِينُ اللَّهِ الَّذِي جَاءَتْ بِهِ الرُّسُلُ وَبَلَّغُوهُ عَنْ رَبِّهِمْ قَبْلَ هَرْجِ الأَحَادِيثِ وَاخْتِلاَفِ الأَهْوَاءِ وَتَصْدِيقُ ذَلِكَ فِي كِتَابِ اللَّهِ فِي آخِرِ مَا نَزَلَ يَقُولُ اللَّهُ {فَإِنْ تَابُوا}‏ قَالَ خَلَعُوا الأَوْثَانَ وَعِبَادَتَهَا ‏{وَأَقَامُوا الصَّلاَةَ وَآتَوُا الزَّكَاةَ}‏ وَقَالَ فِي آيَةٍ أُخْرَى ‏‏{فَإِنْ تَابُوا وَأَقَامُوا الصَّلاَةَ وَآتَوُا الزَّكَاةَ فَإِخْوَانُكُمْ فِي الدِّينِ}‏ حَدَّثَنَا أَبُو حَاتِمٍ، حَدَّثَنَا عُبَيْدُ اللَّهِ بْنُ مُوسَى الْعَبْسِيُّ، حَدَّثَنَا أَبُو جَعْفَرٍ الرَّازِيُّ، عَنِ الرَّبِيعِ بْنِ أَنَسٍ، مِثْلَهُ ‏.‏",
+        "heading": "باب فِي الإِيمَانِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah (ﷺ) said: 'Whoever departs this world with sincerity towards Allah, worshipping Him alone with no partner, establishing regular prayer and paying Zakat, he dies while Allah is pleased with him.'\" Anas said: \"This is the religion of Allah which was brought by the Messengers, and which they conveyed from their Lord before there arose the confusion of people's chattering and conflicting desires. This is confirmed in the Book of Allah, in one of the Last Verses to be revealed, where Allah says: \"But if they repent.\" Renounce their idols and worshipping them; \"And establish Salat and give Zakat.\" And Allah says in another Verse.\" But if they repent, perform Salat and give Zakat, then they are your brethren in religion.\" (Da'if) Another chain with similar wording.",
+        "heading": "Chapter: Regarding Faith",
+        "narrator": "It was narrated that Anas bin Malik said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 70",
+      "inBookRef": "Introduction, Hadith 70",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46228,
+      "hadithNumber": "71",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَحْمَدُ بْنُ الأَزْهَرِ، حَدَّثَنَا أَبُو النَّضْرِ، حَدَّثَنَا أَبُو جَعْفَرٍ، عَنْ يُونُسَ، عَنِ الْحَسَنِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ أُمِرْتُ أَنْ أُقَاتِلَ النَّاسَ حَتَّى يَشْهَدُوا أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَأَنِّي رَسُولُ اللَّهِ وَيُقِيمُوا الصَّلاَةَ وَيُؤْتُوا الزَّكَاةَ ‏\"‏ ‏.‏",
+        "heading": "باب فِي الإِيمَانِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah (ﷺ) said: 'I have been commanded to fight the people until they testify to La ilaha ill-allah (none has the right to be worshipped but Allah) and that I am the Messenger of Allah, and establish regular prayers and pay Zakat.'\"",
+        "heading": "Chapter: Regarding Faith",
+        "narrator": "It was narrated that Abu Hurairah said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 71",
+      "inBookRef": "Introduction, Hadith 71",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46229,
+      "hadithNumber": "72",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَحْمَدُ بْنُ الأَزْهَرِ، حَدَّثَنَا مُحَمَّدُ بْنُ يُوسُفَ، حَدَّثَنَا عَبْدُ الْحَمِيدِ بْنُ بَهْرَامَ، عَنْ شَهْرِ بْنِ حَوْشَبٍ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ غَنْمٍ، عَنْ مُعَاذِ بْنِ جَبَلٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ أُمِرْتُ أَنْ أُقَاتِلَ النَّاسَ حَتَّى يَشْهَدُوا أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَأَنِّي رَسُولُ اللَّهِ وَيُقِيمُوا الصَّلاَةَ وَيُؤْتُوا الزَّكَاةَ ‏\"‏ ‏.‏",
+        "heading": "باب فِي الإِيمَانِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah (ﷺ) said: 'I have been commanded to fight the people until they testify to La ilaha ill-allah (none has the right to be worshipped but Allah) and that I am the Messenger of Allah, and establish regular prayers and pay Zakat.'\"",
+        "heading": "Chapter: Regarding Faith",
+        "narrator": "It was narrated that Mu'adh bin Jabal said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 72",
+      "inBookRef": "Introduction, Hadith 72",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46230,
+      "hadithNumber": "73",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ إِسْمَاعِيلَ الرَّازِيُّ، أَنْبَأَنَا يُونُسُ بْنُ مُحَمَّدٍ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ مُحَمَّدٍ اللَّيْثِيُّ، حَدَّثَنَا نِزَارُ بْنُ حَيَّانَ، عَنْ عِكْرِمَةَ، عَنِ ابْنِ عَبَّاسٍ، وَعَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، قَالاَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ صِنْفَانِ مِنْ أُمَّتِي لَيْسَ لَهُمَا فِي الإِسْلاَمِ نَصِيبٌ أَهْلُ الإِرْجَاءِ وَأَهْلُ الْقَدَرِ ‏\" ‏ ‏.‏",
+        "heading": "باب فِي الإِيمَانِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah (ﷺ) said: 'There are two types among my Ummah who have no share of Islam: the people of Irja' and the people of Qadar.'\"",
+        "heading": "Chapter: Regarding Faith",
+        "narrator": "It was narrated that Ibn 'Abbas and Jabir bin 'Abdullah said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 73",
+      "inBookRef": "Introduction, Hadith 73",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46231,
+      "hadithNumber": "74",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو عُثْمَانَ الْبُخَارِيُّ، سَعِيدُ بْنُ سَعْدٍ قَالَ حَدَّثَنَا الْهَيْثَمُ بْنُ خَارِجَةَ، حَدَّثَنَا إِسْمَاعِيلُ، - يَعْنِي ابْنَ عَيَّاشٍ - عَنْ عَبْدِ الْوَهَّابِ بْنِ مُجَاهِدٍ، عَنْ مُجَاهِدٍ، عَنْ أَبِي هُرَيْرَةَ، وَابْنِ، عَبَّاسٍ قَالاَ الإِيمَانُ يَزِيدُ وَيَنْقُصُ ‏.‏",
+        "heading": "باب فِي الإِيمَانِ"
+      },
+      "english": {
+        "hadith": "\"Faith increases and decreases.\"",
+        "heading": "Chapter: Regarding Faith",
+        "narrator": "It was narrated that Abu Hurairah and Ibn 'Abbas said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 74",
+      "inBookRef": "Introduction, Hadith 74",
+      "gradeArabic": ""
+    },
+    {
+      "id": 24429,
+      "hadithNumber": "75",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو عُثْمَانَ الْبُخَارِيُّ، حَدَّثَنَا الْهَيْثَمُ، حَدَّثَنَا إِسْمَاعِيلُ، عَنْ جَرِيرِ بْنِ عُثْمَانَ، عَنِ الْحَارِثِ، - أَظُنُّهُ - عَنْ مُجَاهِدٍ، عَنْ أَبِي الدَّرْدَاءِ، قَالَ الإِيمَانُ يَزْدَادُ وَيَنْقُصُ ‏.‏",
+        "heading": "باب فِي الإِيمَانِ"
+      },
+      "english": {
+        "hadith": "\"Faith increases and decreases.\"",
+        "heading": "Chapter: Regarding Faith",
+        "narrator": "It was narrated that Abu Darda' said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 75",
+      "inBookRef": "Introduction, Hadith 75",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46232,
+      "hadithNumber": "76",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، وَمُحَمَّدُ بْنُ فُضَيْلٍ، وَأَبُو مُعَاوِيَةَ ح وَحَدَّثَنَا عَلِيُّ بْنُ مَيْمُونٍ الرَّقِّيُّ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، وَمُحَمَّدُ بْنُ عُبَيْدٍ، عَنِ الأَعْمَشِ، عَنْ زَيْدِ بْنِ وَهْبٍ، قَالَ قَالَ عَبْدُ اللَّهِ بْنُ مَسْعُودٍ حَدَّثَنَا رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ وَهُوَ الصَّادِقُ الْمَصْدُوقُ قَالَ ‏\"‏ يُجْمَعُ خَلْقُ أَحَدِكُمْ فِي بَطْنِ أُمِّهِ أَرْبَعِينَ يَوْمًا ثُمَّ يَكُونُ عَلَقَةً مِثْلَ ذَلِكَ ثُمَّ يَكُونُ مُضْغَةً مِثْلَ ذَلِكَ ثُمَّ يَبْعَثُ اللَّهُ إِلَيْهِ الْمَلَكَ فَيُؤْمَرُ بِأَرْبَعِ كَلِمَاتٍ فَيَقُولُ اكْتُبْ عَمَلَهُ وَأَجَلَهُ وَرِزْقَهُ وَشَقِيٌّ أَمْ سَعِيدٌ ‏.‏ فَوَالَّذِي نَفْسِي بِيَدِهِ إِنَّ أَحَدَكُمْ لَيَعْمَلُ بِعَمَلِ أَهْلِ الْجَنَّةِ حَتَّى مَا يَكُونُ بَيْنَهُ وَبَيْنَهَا إِلاَّ ذِرَاعٌ فَيَسْبِقُ عَلَيْهِ الْكِتَابُ فَيَعْمَلُ بِعَمَلِ أَهْلِ النَّارِ فَيَدْخُلُهَا وَإِنَّ أَحَدَكُمْ لَيَعْمَلُ بِعَمَلِ أَهْلِ النَّارِ حَتَّى مَا يَكُونُ بَيْنَهُ وَبَيْنَهَا إِلاَّ ذِرَاعٌ فَيَسْبِقُ عَلَيْهِ الْكِتَابُ فَيَعْمَلُ بِعَمَلِ أَهْلِ الْجَنَّةِ فَيَدْخُلُهَا ‏\"‏ ‏.‏",
+        "heading": "باب فِي الْقَدَرِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah (ﷺ), the true and truly inspired one, told us that: 'The creation of one of you is put together in his mother's womb for forty days, then it becomes a clot for a similar length of time, then it becomes a chewed lump of flesh for a similar length of time. Then Allah sends the angel to him and commands him to write down four things. He says: \"Write down his deeds, his life span, his provision, and whether he is doomed (destined for Hell) or blessed (destined for Paradise).\" By the One in Whose Hand is my soul! One of you may do the deeds of the people of Paradise until there is no more than a forearm's length between him and it, then the decree overtakes him and he does the deeds of the people of Hell until there is no more than a forearm's length between him and it, then the decree overtakes him and he does the deeds of the people of Paradise until he enters therein.\"",
+        "heading": "Chapter: Regarding the Divine Decree (Qadr)",
+        "narrator": "'Abdullah bin Mas'ud said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 76",
+      "inBookRef": "Introduction, Hadith 76",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46233,
+      "hadithNumber": "77",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا إِسْحَاقُ بْنُ سُلَيْمَانَ، قَالَ سَمِعْتُ أَبَا سِنَانٍ، عَنْ وَهْبِ بْنِ خَالِدٍ الْحِمْصِيِّ، عَنِ ابْنِ الدَّيْلَمِيِّ، قَالَ وَقَعَ فِي نَفْسِي شَىْءٌ مِنْ هَذَا الْقَدَرِ خَشِيتُ أَنْ يُفْسِدَ عَلَىَّ دِينِي وَأَمْرِي فَأَتَيْتُ أُبَىَّ بْنَ كَعْبٍ فَقَلْتُ أَبَا الْمُنْذِرِ إِنَّهُ قَدْ وَقَعَ فِي قَلْبِي شَىْءٌ مِنْ هَذَا الْقَدَرِ فَخَشِيتُ عَلَى دِينِي وَأَمْرِي فَحَدِّثْنِي مِنْ ذَلِكَ بِشَىْءٍ لَعَلَّ اللَّهَ أَنْ يَنْفَعَنِي بِهِ ‏.‏ فَقَالَ لَوْ أَنَّ اللَّهَ عَذَّبَ أَهْلَ سَمَوَاتِهِ وَأَهْلَ أَرْضِهِ لَعَذَّبَهُمْ وَهُوَ غَيْرُ ظَالِمٍ لَهُمْ وَلَوْ رَحِمَهُمْ لَكَانَتْ رَحْمَتُهُ خَيْرًا لَهُمْ مِنْ أَعْمَالِهِمْ ‏.‏ وَلَوْ كَانَ لَكَ مِثْلُ جَبَلِ أُحُدٍ ذَهَبًا أَوْ مِثْلُ جَبَلِ أُحُدٍ تُنْفِقُهُ فِي سَبِيلِ اللَّهِ مَا قُبِلَ مِنْكَ حَتَّى تُؤْمِنَ بِالْقَدَرِ ‏.‏ فَتَعْلَمَ أَنَّ مَا أَصَابَكَ لَمْ يَكُنْ لِيُخْطِئَكَ وَأَنَّ مَا أَخْطَأَكَ لَمْ يَكُنْ لِيُصِيبَكَ ‏.‏ وَأَنَّكَ إِنْ مُتَّ عَلَى غَيْرِ هَذَا دَخَلْتَ النَّارَ وَلاَ عَلَيْكَ أَنْ تَأْتِيَ أَخِي عَبْدَ اللَّهِ بْنَ مَسْعُودٍ فَتَسْأَلَهُ ‏.‏ فَأَتَيْتُ عَبْدَ اللَّهِ فَسَأَلْتُهُ فَذَكَرَ مِثْلَ مَا قَالَ أُبَىٌّ وَقَالَ لِي وَلاَ عَلَيْكَ أَنْ تَأْتِيَ حُذَيْفَةَ ‏.‏ فَأَتَيْتُ حُذَيْفَةَ فَسَأَلْتُهُ فَقَالَ مِثْلَ مَا قَالاَ وَقَالَ ائْتِ زَيْدَ بْنَ ثَابِتٍ فَاسْأَلْهُ ‏.‏ فَأَتَيْتُ زَيْدَ بْنَ ثَابِتٍ فَسَأَلْتُهُ فَقَالَ سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ لَوْ أَنَّ اللَّهَ عَذَّبَ أَهْلَ سَمَوَاتِهِ وَأَهْلَ أَرْضِهِ لَعَذَّبَهُمْ وَهُوَ غَيْرُ ظَالِمٍ لَهُمْ وَلَوْ رَحِمَهُمْ لَكَانَتْ رَحْمَتُهُ خَيْرًا لَهُمْ مِنْ أَعْمَالِهِمْ وَلَوْ كَانَ لَكَ مِثْلُ أُحُدٍ ذَهَبًا أَوْ مِثْلُ جَبَلِ أُحُدٍ ذَهَبًا تُنْفِقُهُ فِي سَبِيلِ اللَّهِ مَا قَبِلَهُ مِنْكَ حَتَّى تُؤْمِنَ بِالْقَدَرِ كُلِّهِ فَتَعْلَمَ أَنَّ مَا أَصَابَكَ لَمْ يَكُنْ لِيُخْطِئَكَ وَمَا أَخْطَأَكَ لَمْ يَكُنْ لِيُصِيبَكَ وَأَنَّكَ إِنْ مُتَّ عَلَى غَيْرِ هَذَا دَخَلْتَ النَّارَ ‏\"‏ ‏.‏",
+        "heading": "باب فِي الْقَدَرِ"
+      },
+      "english": {
+        "hadith": "\"I was confused about this Divine Decree (Qadar), and I was afraid lest that adversely affect my religion and my affairs. So I went to Ubayy bin Ka'b and said: 'O Abu Mundhir! I am confused about the Divine Decree, and I fear for my religion and my affairs, so tell me something about that through which Allah may benefit me.' He said: 'If Allah were to punish the inhabitants of His heavens and of his earth, He would do so and He would not be unjust towards them. And if He were to have mercy on them, His mercy would be better for them than their own deeds. If you had the equivalent of Mount Uhud which you spent in the cause of Allah, that would not be accepted from you until you believed in the Divine Decree and you know that whatever has befallen you, could not have passed you by; and whatever has passed you by, could not have befallen you; and that if you were to die believing anything other than this, you would enter Hell. And it will not harm you to go to my brother, 'Abdullah bin Mas'ud, and ask him (about this).' So I went to 'Abdullah and asked him , and he said something similar to what Ubayy had said, and he told me: 'It will not harm you to go to Hudhaifah.' So I went to Hudhaifah and asked him, and he said something similar to what they had said. And he told me: 'Go to Zaid bin Thabit and ask him.' So I went to Zaid bun Thabit and asked him, and he said: 'I heard the Messenger of Allah (ﷺ) say: \"If Allah were to punish the inhabitants of His heavens and of His earth, he would do so and He would not be unjust towards them. And if He were to have mercy on them, His mercy would be better for them than their own deeds. If you had the equivalent of Mount Uhud which you spent in the cause of Allah, that would not be accepted from you until you believed in the Divine Decree and you know that whatever has befallen you, could not have passed you by; and whatever has passed you by, could not have befallen you; and that if you were to die believing anything other than this, you would enter Hell\"",
+        "heading": "Chapter: Regarding the Divine Decree (Qadr)",
+        "narrator": "It was narrated that Ibn Dailami said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 77",
+      "inBookRef": "Introduction, Hadith 77",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46234,
+      "hadithNumber": "78",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عُثْمَانُ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا وَكِيعٌ، ح وَحَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، وَوَكِيعٌ، عَنِ الأَعْمَشِ، عَنْ سَعْدِ بْنِ عُبَيْدَةَ، عَنْ أَبِي عَبْدِ الرَّحْمَنِ السُّلَمِيِّ، عَنْ عَلِيٍّ، قَالَ كُنَّا جُلُوسًا عِنْدَ النَّبِيِّ ـ صلى الله عليه وسلم ـ وَبِيَدِهِ عُودٌ فَنَكَتَ فِي الأَرْضِ ثُمَّ رَفَعَ رَأْسَهُ فَقَالَ ‏ \"‏ مَا مِنْكُمْ مِنْ أَحَدٍ إِلاَّ وَقَدْ كُتِبَ مَقْعَدُهُ مِنَ الْجَنَّةِ وَمَقْعَدُهُ مِنَ النَّارِ ‏\"‏ ‏.‏ قِيلَ يَا رَسُولَ اللَّهِ أَفَلاَ نَتَّكِلُ قَالَ ‏\"‏ لاَ اعْمَلُوا وَلاَ تَتَّكِلُوا فَكُلٌّ مُيَسَّرٌ لِمَا خُلِقَ لَهُ ‏\"‏ ‏.‏ ثُمَّ قَرَأَ ‏{فَأَمَّا مَنْ أَعْطَى وَاتَّقَى * وَصَدَّقَ بِالْحُسْنَى * فَسَنُيَسِّرُهُ لِلْيُسْرَى * وَأَمَّا مَنْ بَخِلَ وَاسْتَغْنَى * وَكَذَّبَ بِالْحُسْنَى * فَسَنُيَسِّرُهُ لِلْعُسْرَى}‏ ‏.‏",
+        "heading": "باب فِي الْقَدَرِ"
+      },
+      "english": {
+        "hadith": "\"We were sitting with the Prophet (ﷺ) and he had a stick in his hand. He scratched in the ground with it, then raised his head and said: 'There is no one among you but his place in Paradise or Hell has already been decreed.' He was asked: 'O Messenger of Allah, should we not then rely upon that?' He said: 'No, strive and do not rely upon that, for it will be made easy for each person to do that for which he was created.' Then he recited: \"As for him who gives (in charity) and keeps his duty to Allah and fears Him, and believes in Al-Husna. We will make smooth for him the path of ease (goodness). But he who is a greedy miser and thinks himself self-sufficient. And denies Al-Husna. We will make smooth for him the path for evil. \"",
+        "heading": "Chapter: Regarding the Divine Decree (Qadr)",
+        "narrator": "It was narrated that 'Ali said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 78",
+      "inBookRef": "Introduction, Hadith 78",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46235,
+      "hadithNumber": "79",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَعَلِيُّ بْنُ مُحَمَّدٍ الطَّنَافِسِيُّ، قَالاَ حَدَّثَنَا عَبْدُ اللَّهِ بْنُ إِدْرِيسَ، عَنْ رَبِيعَةَ بْنِ عُثْمَانَ، عَنْ مُحَمَّدِ بْنِ يَحْيَى بْنِ حَبَّانَ، عَنِ الأَعْرَجِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ الْمُؤْمِنُ الْقَوِيُّ خَيْرٌ وَأَحَبُّ إِلَى اللَّهِ مِنَ الْمُؤْمِنِ الضَّعِيفِ وَفِي كُلٍّ خَيْرٌ احْرِصْ عَلَى مَا يَنْفَعُكَ وَاسْتَعِنْ بِاللَّهِ وَلاَ تَعْجِزْ فَإِنْ أَصَابَكَ شَىْءٌ فَلاَ تَقُلْ لَوْ أَنِّي فَعَلْتُ كَذَا وَكَذَا ‏.‏ وَلَكِنْ قُلْ قَدَّرَ اللَّهُ وَمَا شَاءَ فَعَلَ فَإِنَّ ‏\"‏ لَوْ ‏\"‏ تَفْتَحُ عَمَلَ الشَّيْطَانِ ‏\"‏ ‏.‏",
+        "heading": "باب فِي الْقَدَرِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah (ﷺ) said: 'The strong believer is better and more beloved to Allah than the weak believer, although both are good. Strive for that which will benefit you, seek the help of Allah, and do not feel helpless. If anything befalls you, do not say, \"if only I had done such and such\" rather say \"Qaddara Allahu wa ma sha'a fa'ala (Allah has decreed and whatever he wills, He does).\" For (saying) 'If' opens (the door) to the deeds of Satan.'\"",
+        "heading": "Chapter: Regarding the Divine Decree (Qadr)",
+        "narrator": "It was narrated that Abu Hurairah said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 79",
+      "inBookRef": "Introduction, Hadith 79",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46236,
+      "hadithNumber": "80",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، وَيَعْقُوبُ بْنُ حُمَيْدِ بْنِ كَاسِبٍ، قَالاَ حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ عَمْرِو بْنِ دِينَارٍ، سَمِعَ طَاوُسًا، يَقُولُ سَمِعْتُ أَبَا هُرَيْرَةَ، يُخْبِرُ عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ احْتَجَّ آدَمُ وَمُوسَى فَقَالَ لَهُ مُوسَى يَا آدَمُ أَنْتَ أَبُونَا خَيَّبْتَنَا وَأَخْرَجْتَنَا مِنَ الْجَنَّةِ بِذَنْبِكَ ‏.‏ فَقَالَ لَهُ آدَمُ يَا مُوسَى اصْطَفَاكَ اللَّهُ بِكَلاَمِهِ وَخَطَّ لَكَ التَّوْرَاةَ بِيَدِهِ أَتَلُومُنِي عَلَى أَمْرٍ قَدَّرَهُ اللَّهُ عَلَىَّ قَبْلَ أَنْ يَخْلُقَنِي بِأَرْبَعِينَ سَنَةً فَحَجَّ آدَمُ مُوسَى فَحَجَّ آدَمُ مُوسَى فَحَجَّ آدَمُ مُوسَى ‏\"‏ ‏.‏ ثَلاَثًا ‏.‏",
+        "heading": "باب فِي الْقَدَرِ"
+      },
+      "english": {
+        "hadith": "\"I heard Abu Hurairah narrating that the Prophet (ﷺ) said: 'Adam and Musa debated, and Musa said to him: \"O Adam, you are our father but have deprived us and caused us to be expelled from Paradise because of your sin.\" Adam said to him: \"O Musa, Allah chose you to speak with, and he wrote the Tawrah for you with His own Hand. Are you blaming me for something which Allah decreed for me forty years before He created me?\" Thus Adam won the argument with Musa, thus Adam won the argument with Musa.'\"",
+        "heading": "Chapter: Regarding the Divine Decree (Qadr)",
+        "narrator": "It was narrated that 'Amr bin Dinar heard Tawus say:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 80",
+      "inBookRef": "Introduction, Hadith 80",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46237,
+      "hadithNumber": "81",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ عَامِرِ بْنِ زُرَارَةَ، حَدَّثَنَا شَرِيكٌ، عَنْ مَنْصُورٍ، عَنْ رِبْعِيٍّ، عَنْ عَلِيٍّ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ لاَ يُؤْمِنُ عَبْدٌ حَتَّى يُؤْمِنَ بِأَرْبَعٍ بِاللَّهِ وَحْدَهُ لاَ شَرِيكَ لَهُ وَأَنِّي رَسُولُ اللَّهِ وَبِالْبَعْثِ بَعْدَ الْمَوْتِ وَالْقَدَرِ ‏\"‏ ‏.‏",
+        "heading": "باب فِي الْقَدَرِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah (ﷺ) said: 'No slave truly believes until he believes in four things: in Allah alone with no partner; that I am the Messenger of Allah; in the resurrection after death; and in the Divine Decree (Qadar).'\"",
+        "heading": "Chapter: Regarding the Divine Decree (Qadr)",
+        "narrator": "It was narrated that 'Ali said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 81",
+      "inBookRef": "Introduction, Hadith 81",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46238,
+      "hadithNumber": "82",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَعَلِيُّ بْنُ مُحَمَّدٍ، قَالاَ حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا طَلْحَةُ بْنُ يَحْيَى بْنِ طَلْحَةَ بْنِ عُبَيْدِ اللَّهِ، عَنْ عَمَّتِهِ، عَائِشَةَ بِنْتِ طَلْحَةَ عَنْ عَائِشَةَ أُمِّ الْمُؤْمِنِينَ، قَالَتْ دُعِيَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ إِلَى جِنَازَةِ غُلاَمٍ مِنَ الأَنْصَارِ فَقُلْتُ يَا رَسُولَ اللَّهِ طُوبَى لِهَذَا عُصْفُورٌ مِنْ عَصَافِيرِ الْجَنَّةِ لَمْ يَعْمَلِ السُّوءَ وَلَمْ يُدْرِكْهُ ‏.‏ قَالَ ‏ \"‏ أَوَ غَيْرُ ذَلِكَ يَا عَائِشَةُ إِنَّ اللَّهَ خَلَقَ لِلْجَنَّةِ أَهْلاً خَلَقَهُمْ لَهَا وَهُمْ فِي أَصْلاَبِ آبَائِهِمْ وَخَلَقَ لِلنَّارِ أَهْلاً خَلَقَهُمْ لَهَا وَهُمْ فِي أَصْلاَبِ آبَائِهِمْ ‏\"‏ ‏.‏",
+        "heading": "باب فِي الْقَدَرِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah (ﷺ) was called to the funeral of a child from among the Ansar. I said: 'O Messenger of Allah, glad tidings for him! He is one of the little birds of Paradise, who never did evil or reached the age of doing evil (i.e, the age of accountability).' He said: 'It may not be so, O 'Aishah! For Allah created people for Paradise, He created them for it when they were still in their father's loins, And He has created people for Hell, He created them for it when they were still in their fathers' loins.'\"",
+        "heading": "Chapter: Regarding the Divine Decree (Qadr)",
+        "narrator": "It was narrated that 'Aishah the Mother of the Believers said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 82",
+      "inBookRef": "Introduction, Hadith 82",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46239,
+      "hadithNumber": "83",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَعَلِيُّ بْنُ مُحَمَّدٍ، قَالاَ حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا سُفْيَانُ الثَّوْرِيُّ، عَنْ زِيَادِ بْنِ إِسْمَاعِيلَ الْمَخْزُومِيِّ، عَنْ مُحَمَّدِ بْنِ عَبَّادِ بْنِ جَعْفَرٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ جَاءَ مُشْرِكُو قُرَيْشٍ يُخَاصِمُونَ النَّبِيَّ ـ صلى الله عليه وسلم ـ فِي الْقَدَرِ فَنَزَلَتْ هَذِهِ الآيَةُ ‏{يَوْمَ يُسْحَبُونَ فِي النَّارِ عَلَى وُجُوهِهِمْ ذُوقُوا مَسَّ سَقَرَ * إِنَّا كُلَّ شَىْءٍ خَلَقْنَاهُ بِقَدَرٍ ‏}‏ ‏.‏",
+        "heading": "باب فِي الْقَدَرِ"
+      },
+      "english": {
+        "hadith": "\"The idolators and Quraish came and disputed with the Prophet (ﷺ) concerning the Divine Decree. Then the following verse was revealed: 'The Day they will be dragged on their faces into the Fire (it will be said to them): \"Taste you the touch of Hell!\" Verily We have created all things with Qadar. (Divine Decree)'\"",
+        "heading": "Chapter: Regarding the Divine Decree (Qadr)",
+        "narrator": "It was narrated that Abu Hurairah said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 83",
+      "inBookRef": "Introduction, Hadith 83",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46240,
+      "hadithNumber": "84",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، قَالَ حَدَّثَنَا مَالِكُ بْنُ إِسْمَاعِيلَ، حَدَّثَنَا يَحْيَى بْنُ عُثْمَانَ، مَوْلَى أَبِي بَكْرٍ حَدَّثَنَا يَحْيَى بْنُ عَبْدِ اللَّهِ بْنِ أَبِي مُلَيْكَةَ، عَنْ أَبِيهِ، أَنَّهُ دَخَلَ عَلَى عَائِشَةَ فَذَكَرَ لَهَا شَيْئًا مِنَ الْقَدَرِ فَقَالَتْ سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ مَنْ تَكَلَّمَ فِي شَىْءٍ مِنَ الْقَدَرِ سُئِلَ عَنْهُ يَوْمَ الْقِيَامَةِ وَمَنْ لَمْ يَتَكَلَّمْ فِيهِ لَمْ يُسْأَلْ عَنْهُ ‏\" ‏ ‏.‏\nقَالَ أَبُو الْحَسَنِ الْقَطَّانُ حَدَّثَنَاهُ خَازِمُ بْنُ يَحْيَى، حَدَّثَنَا عَبْدُ الْمَلِكِ بْنُ شَيْبَانَ، حَدَّثَنَا يَحْيَى بْنُ عُثْمَانَ، فَذَكَرَ نَحْوَهُ ‏.‏",
+        "heading": "باب فِي الْقَدَرِ"
+      },
+      "english": {
+        "hadith": "She said: \"I heard The Messenger of Allah (ﷺ) say: 'Whoever says anything about the Divine decree will be questioned about that on the Day of Resurrection, and whoever does not say anything about it will not be questioned about it.'\" Another chain with similar wording.",
+        "heading": "Chapter: Regarding the Divine Decree (Qadr)",
+        "narrator": "`Abdullah bin Abi Mulaikah narrated that his father entered upon `A'ishah and said something to her about the Divine Decree:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 84",
+      "inBookRef": "Introduction, Hadith 84",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46241,
+      "hadithNumber": "85",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، حَدَّثَنَا دَاوُدُ بْنُ أَبِي هِنْدٍ، عَنْ عَمْرِو بْنِ شُعَيْبٍ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، قَالَ خَرَجَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ عَلَى أَصْحَابِهِ وَهُمْ يَخْتَصِمُونَ فِي الْقَدَرِ فَكَأَنَّمَا يُفْقَأُ فِي وَجْهِهِ حَبُّ الرُّمَّانِ مِنَ الْغَضَبِ فَقَالَ ‏ \"‏ بِهَذَا أُمِرْتُمْ أَوْ لِهَذَا خُلِقْتُمْ تَضْرِبُونَ الْقُرْآنَ بَعْضَهُ بِبَعْضٍ ‏.‏ بِهَذَا هَلَكَتِ الأُمَمُ قَبْلَكُمْ ‏\" ‏ ‏.‏ قَالَ فَقَالَ عَبْدُ اللَّهِ بْنُ عَمْرٍو مَا غَبَطْتُ نَفْسِي بِمَجْلِسٍ تَخَلَّفْتُ فِيهِ عَنْ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ مَا غَبَطْتُ نَفْسِي بِذَلِكَ الْمَجْلِسِ وَتَخَلُّفِي عَنْهُ.‏",
+        "heading": "باب فِي الْقَدَرِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah (ﷺ) came out to his Companions when they were disputing about the Divine Decree, and it was as if pomegranate seeds had burst on his face (i.e. turned red) because of anger. He said: 'Have you been commanded to do this, or were you created for this purpose? You are using one part of the Qur'an against another part, and this is what led to the doom of the nations who came before you.'\" 'Abdullah bin 'Amr said: \"I was never happy to have missed a gathering with the Messenger of Allah (ﷺ) as I was to have missed that gathering.'\"",
+        "heading": "Chapter: Regarding the Divine Decree (Qadr)",
+        "narrator": "'Amr in Shu'aib narrated from his father that his grandfather said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 85",
+      "inBookRef": "Introduction, Hadith 85",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46242,
+      "hadithNumber": "86",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَعَلِيُّ بْنُ مُحَمَّدٍ، قَالاَ حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا يَحْيَى بْنُ أَبِي حَيَّةَ أَبُو جَنَابٍ الْكَلْبِيُّ، عَنْ أَبِيهِ، عَنِ ابْنِ عُمَرَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ لاَ عَدْوَى وَلاَ طِيَرَةَ وَلاَ هَامَةَ ‏\"‏ ‏.‏ فَقَامَ إِلَيْهِ رَجُلٌ أَعْرَابِيٌّ فَقَالَ يَا رَسُولَ اللَّهِ أَرَأَيْتَ الْبَعِيرَ يَكُونُ بِهِ الْجَرَبُ فَيُجْرِبُ الإِبِلَ كُلَّهَا قَالَ ‏\"‏ ذَلِكُمُ الْقَدَرُ فَمَنْ أَجْرَبَ الأَوَّلَ ‏\"‏ ‏.‏",
+        "heading": "باب فِي الْقَدَرِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah (ﷺ) said: 'There is no 'Adwa (contagion), no Tiyarah (evil omen) and no Hamah.' A Bedouin man stood up and said: 'O Messenger of Allah, what do you think about a camel that suffers from mange and then all other camels get mange?' He said: 'That is because of the Divine Decree. How else did the first one get mange?'\"\nNote: The majority of scholars interpret this to mean that these things in and of themselves do not transmit or cause harm through supernatural or hidden means but that Allah is ultimately in control and any fearful superstition around these is false.",
+        "heading": "Chapter: Regarding the Divine Decree (Qadr)",
+        "narrator": "It was narrated that Ibn 'Umar said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 86",
+      "inBookRef": "Introduction, Hadith 86",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46243,
+      "hadithNumber": "87",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا يَحْيَى بْنُ عِيسَى الْجَرَّارُ، عَنْ عَبْدِ الأَعْلَى بْنِ أَبِي الْمُسَاوِرِ، عَنِ الشَّعْبِيِّ، قَالَ لَمَّا قَدِمَ عَدِيُّ بْنُ حَاتِمٍ الْكُوفَةَ أَتَيْنَاهُ فِي نَفَرٍ مِنْ فُقَهَاءِ أَهْلِ الْكُوفَةِ ‏.‏ فَقُلْنَا لَهُ حَدِّثْنَا مَا سَمِعْتَ مِنْ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ ‏.‏ فَقَالَ أَتَيْتُ النَّبِيَّ ـ صلى الله عليه وسلم ـ فَقَالَ ‏\"‏ يَا عَدِيَّ بْنَ حَاتِمٍ أَسْلِمْ تَسْلَمْ ‏\"‏ ‏.‏ قُلْتُ وَمَا الإِسْلاَمُ فَقَالَ ‏\"‏ تَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَأَنِّي رَسُولُ اللَّهِ وَتُؤْمِنُ بِالأَقْدَارِ كُلِّهَا خَيْرِهَا وَشَرِّهَا حُلْوِهَا وَمُرِّهَا ‏\"‏ ‏.‏",
+        "heading": "باب فِي الْقَدَرِ"
+      },
+      "english": {
+        "hadith": "\"When 'Adi bin Hatim came to Kufah, we came to him with a delegation of the Fuqaha of Kufah and said to him: 'Tell us of something that you heard from the Messenger of Allah (ﷺ).' He said: 'I came to the Prophet (ﷺ) and he said: \"O 'Adi bin Hatim, enter Islam and you will be safe.\" I said, \"What is Islam?\" He said: \"To testify to La ilaha illallah (none has the right to be worshipped but Allah) and that I am the Messenger of Allah, and to believe in all the Divine Decrees, the good of them and the bad of them, the sweet of them and the bitter of them.\"",
+        "heading": "Chapter: Regarding the Divine Decree (Qadr)",
+        "narrator": "Sha'bi said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 87",
+      "inBookRef": "Introduction, Hadith 87",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46244,
+      "hadithNumber": "88",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ نُمَيْرٍ، حَدَّثَنَا أَسْبَاطُ بْنُ مُحَمَّدٍ، حَدَّثَنَا الأَعْمَشُ، عَنْ يَزِيدَ الرَّقَاشِيِّ، عَنْ غُنَيْمِ بْنِ قَيْسٍ، عَنْ أَبِي مُوسَى الأَشْعَرِيِّ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ مَثَلُ الْقَلْبِ مَثَلُ الرِّيشَةِ تُقَلِّبُهَا الرِّيَاحُ بِفَلاَةٍ ‏\"‏ ‏.‏",
+        "heading": "باب فِي الْقَدَرِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah (ﷺ) said: 'The likeness of the heart is that of a feather blown about by the wind in the desert.'\"",
+        "heading": "Chapter: Regarding the Divine Decree (Qadr)",
+        "narrator": "It was narrated that Abu Musa Al-Ash'ari said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 88",
+      "inBookRef": "Introduction, Hadith 88",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46245,
+      "hadithNumber": "89",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا خَالِي، يَعْلَى عَنِ الأَعْمَشِ، عَنْ سَالِمِ بْنِ أَبِي الْجَعْدِ، عَنْ جَابِرٍ، قَالَ جَاءَ رَجُلٌ مِنَ الأَنْصَارِ إِلَى النَّبِيِّ ـ صلى الله عليه وسلم ـ فَقَالَ يَا رَسُولَ اللَّهِ إِنَّ لِي جَارِيَةً أَعْزِلُ عَنْهَا قَالَ ‏ \"‏ سَيَأْتِيهَا مَا قُدِّرَ لَهَا ‏\"‏ ‏.‏ فَأَتَاهُ بَعْدَ ذَلِكَ فَقَالَ قَدْ حَمَلَتِ الْجَارِيَةُ ‏.‏ فَقَالَ النَّبِيُّ ـ صلى الله عليه وسلم ـ ‏\"‏ مَا قُدِّرَ لِنَفْسٍ شَىْءٌ إِلاَّ هِيَ كَائِنَةٌ ‏\"‏ ‏.‏",
+        "heading": "باب فِي الْقَدَرِ"
+      },
+      "english": {
+        "hadith": "\"A man from among the Ansar came to the Prophet (ﷺ) and said: 'O Messenger of Allah (ﷺ), I have a slave girl. Should I do 'Azl (coitus interruptus) with her?' He said 'Whatever is decreed for her shall come to her.\" He (the Ansari) came to him later on and said: \"The slave girl has become pregnant.\" The Prophet (ﷺ) said: \"Nothing is decreed for a person but it will surely come to pass.\"",
+        "heading": "Chapter: Regarding the Divine Decree (Qadr)",
+        "narrator": "It was narrated that Jabir said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 89",
+      "inBookRef": "Introduction, Hadith 89",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46246,
+      "hadithNumber": "90",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، عَنْ سُفْيَانَ، عَنْ عَبْدِ اللَّهِ بْنِ عِيسَى، عَنْ عَبْدِ اللَّهِ بْنِ أَبِي الْجَعْدِ، عَنْ ثَوْبَانَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ لاَ يَزِيدُ فِي الْعُمْرِ إِلاَّ الْبِرُّ وَلاَ يَرُدُّ الْقَدَرَ إِلاَّ الدُّعَاءُ وَإِنَّ الرَّجُلَ لَيُحْرَمُ الرِّزْقَ لِلْخَطِيئَةِ يَعْمَلُهَا ‏\"‏ ‏.‏",
+        "heading": "باب فِي الْقَدَرِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah (ﷺ) said: 'Nothing extends one's life span but righteousness, nothing averts the Divine Decree but supplication, and nothing deprives a man of provision but the sin that he commits.'\"",
+        "heading": "Chapter: Regarding the Divine Decree (Qadr)",
+        "narrator": "It was narrated that Thawban said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 90",
+      "inBookRef": "Introduction, Hadith 90",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46247,
+      "hadithNumber": "91",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا عَطَاءُ بْنُ مُسْلِمٍ الْخَفَّافُ، حَدَّثَنَا الأَعْمَشُ، عَنْ مُجَاهِدٍ، عَنْ سُرَاقَةَ بْنِ جُعْشُمٍ، قَالَ قُلْتُ يَا رَسُولَ اللَّهِ الْعَمَلُ فِيمَا جَفَّ بِهِ الْقَلَمُ وَجَرَتْ بِهِ الْمَقَادِيرُ أَوْ فِي أَمْرٍ مُسْتَقْبَلٍ قَالَ ‏ \"‏ بَلْ فِيمَا جَفَّ بِهِ الْقَلَمُ وَجَرَتْ بِهِ الْمَقَادِيرُ وَكُلٌّ مُيَسَّرٌ لِمَا خُلِقَ لَهُ ‏\"‏ ‏.‏",
+        "heading": "باب فِي الْقَدَرِ"
+      },
+      "english": {
+        "hadith": "\"I said: 'O Messenger of Allah (ﷺ), is one's deed in that which has already dried of the Pen and what has passed of the Divine Decree, or is it in the future?' He said: 'No, it is in that which he already dried of the Pen and what has passed of the Divine Decree, and each person is facilitated for what he has been created.'\"",
+        "heading": "Chapter: Regarding the Divine Decree (Qadr)",
+        "narrator": "It was narrated that Suraqah bin Ju'shum said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 91",
+      "inBookRef": "Introduction, Hadith 91",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46248,
+      "hadithNumber": "92",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الْمُصَفَّى الْحِمْصِيُّ، حَدَّثَنَا بَقِيَّةُ بْنُ الْوَلِيدِ، عَنِ الأَوْزَاعِيِّ، عَنِ ابْنِ جُرَيْجٍ، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِنَّ مَجُوسَ هَذِهِ الأُمَّةِ الْمُكَذِّبُونَ بِأَقْدَارِ اللَّهِ إِنْ مَرِضُوا فَلاَ تَعُودُوهُمْ وَإِنْ مَاتُوا فَلاَ تَشْهَدُوهُمْ وَإِنْ لَقِيتُمُوهُمْ فَلاَ تُسَلِّمُوا عَلَيْهِمْ ‏\"‏ ‏.‏",
+        "heading": "باب فِي الْقَدَرِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah (ﷺ) said: 'The Magicians of this Ummah are those who deny the decrees of Allah. If they fall sick, do not visit them; if they die, do not attend their funerals; and if you meet them, do not greet them with Salam.'\"",
+        "heading": "Chapter: Regarding the Divine Decree (Qadr)",
+        "narrator": "It was narrated that Jabir bin 'Abdullah said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 92",
+      "inBookRef": "Introduction, Hadith 92",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46249,
+      "hadithNumber": "93",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا الأَعْمَشُ، عَنْ عَبْدِ اللَّهِ بْنِ مُرَّةَ، عَنْ أَبِي الأَحْوَصِ، عَنْ عَبْدِ اللَّهِ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ أَلاَ إِنِّي أَبْرَأُ إِلَى كُلِّ خَلِيلٍ مِنْ خُلَّتِهِ وَلَوْ كُنْتُ مُتَّخِذًا خَلِيلاً لاَتَّخَذْتُ أَبَا بَكْرٍ خَلِيلاً إِنَّ صَاحِبَكُمْ خَلِيلُ اللَّهِ ‏\" ‏ ‏.‏ قَالَ وَكِيعٌ يَعْنِي نَفْسَهُ ‏.‏",
+        "heading": "باب فَضْلِ أَبِي بَكْرٍ الصِّدِّيقِ رضى الله عنه"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah said: 'I have no need of the friendship of any Khalil (close friend) but if I were to have taken anyone as a close friend, I would have taken Abu Bakr as a close friend, but your companion is the close friend of Allah,'\" (One of the narrators) Waki' said: (by the phrase 'your companion'), he was referring to himself.",
+        "heading": "Chapter: The Virtue of Abu Bakr Siddiq (ra)",
+        "narrator": "It was narrated that 'Abdullah said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 93",
+      "inBookRef": "Introduction, Hadith 93",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46250,
+      "hadithNumber": "94",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَعَلِيُّ بْنُ مُحَمَّدٍ، قَالاَ حَدَّثَنَا أَبُو مُعَاوِيَةَ، حَدَّثَنَا الأَعْمَشُ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ مَا نَفَعَنِي مَالٌ قَطُّ مَا نَفَعَنِي مَالُ أَبِي بَكْرٍ ‏\"‏ ‏.‏ قَالَ فَبَكَى أَبُو بَكْرٍ وَقَالَ هَلْ أَنَا وَمَالِي إِلاَّ لَكَ يَا رَسُولَ اللَّهِ",
+        "heading": "باب فَضْلِ أَبِي بَكْرٍ الصِّدِّيقِ رضى الله عنه"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah said: 'The wealth of none of you has benefited me as much as the wealth of Abu Bakr.'\" Abu Bakr wept and said: 'O Messenger of Allah, I and my wealth are only for you, O Messenger of Allah.'\"",
+        "heading": "Chapter: The Virtue of Abu Bakr Siddiq (ra)",
+        "narrator": "It was narrated that Abu Hurairah said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 94",
+      "inBookRef": "Introduction, Hadith 94",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46251,
+      "hadithNumber": "95",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا سُفْيَانُ، عَنِ الْحَسَنِ بْنِ عُمَارَةَ، عَنْ فِرَاسٍ، عَنِ الشَّعْبِيِّ، عَنِ الْحَارِثِ، عَنْ عَلِيٍّ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ أَبُو بَكْرٍ وَعُمَرُ سَيِّدَا كُهُولِ أَهْلِ الْجَنَّةِ مِنَ الأَوَّلِينَ وَالآخِرِينَ إِلاَّ النَّبِيِّينَ وَالْمُرْسَلِينَ لاَ تُخْبِرْهُمَا يَا عَلِيُّ مَا دَامَا حَيَّيْنِ ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ أَبِي بَكْرٍ الصِّدِّيقِ رضى الله عنه"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah said: 'Abu Bakr and 'Umar are the leaders of the mature people of Paradise, and the first and the last, except for the Prophets and Messengers, but do not tell them about that, O 'Ali, as long as they are still alive.'\"",
+        "heading": "Chapter: The Virtue of Abu Bakr Siddiq (ra)",
+        "narrator": "It was narrated that 'Ali said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 95",
+      "inBookRef": "Introduction, Hadith 95",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46252,
+      "hadithNumber": "96",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، وَعَمْرُو بْنُ عَبْدِ اللَّهِ، قَالاَ حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا الأَعْمَشُ، عَنْ عَطِيَّةَ بْنِ سَعْدٍ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِنَّ أَهْلَ الدَّرَجَاتِ الْعُلَى يَرَاهُمْ مَنْ أَسْفَلَ مِنْهُمْ كَمَا يُرَى الْكَوْكَبُ الطَّالِعُ فِي الأُفُقِ مِنْ آفَاقِ السَّمَاءِ وَإِنَّ أَبَا بَكْرٍ وَعُمَرَ مِنْهُمْ وَأَنْعَمَا ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ أَبِي بَكْرٍ الصِّدِّيقِ رضى الله عنه"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah said: 'The people of the highest degrees of Paradise will be seen by those beneath them as a rising star is seen on the horizon. Abu Bakr and 'Umar will be among them, and how blessed they are!'\"",
+        "heading": "Chapter: The Virtue of Abu Bakr Siddiq (ra)",
+        "narrator": "It was narrated that Abu Sa'eed Al-Khudri said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 96",
+      "inBookRef": "Introduction, Hadith 96",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46253,
+      "hadithNumber": "97",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، ح وَحَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا مُؤَمَّلٌ، قَالاَ حَدَّثَنَا سُفْيَانُ، عَنْ عَبْدِ الْمَلِكِ بْنِ عُمَيْرٍ، عَنْ مَوْلًى، لِرِبْعِيِّ بْنِ حِرَاشٍ عَنْ رِبْعِيِّ بْنِ حِرَاشٍ، عَنْ حُذَيْفَةَ بْنِ الْيَمَانِ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِنِّي لاَ أَدْرِي قَدْرَ بَقَائِي فِيكُمْ فَاقْتَدُوا بِاللَّذَيْنِ مِنْ بَعْدِي ‏\"‏ ‏.‏ وَأَشَارَ إِلَى أَبِي بَكْرٍ وَعُمَرَ ‏.‏",
+        "heading": "باب فَضْلِ أَبِي بَكْرٍ الصِّدِّيقِ رضى الله عنه"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah (ﷺ) said: 'I do not know how long I will stay among you, so follow the example of these two after I am gone,' and he pointed to Abu Bakr and `Umar.\"",
+        "heading": "Chapter: The Virtue of Abu Bakr Siddiq (ra)",
+        "narrator": "It was narrated that Hudhaifah bin Yaman said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 97",
+      "inBookRef": "Introduction, Hadith 97",
+      "gradeArabic": ""
+    },
+    {
+      "id": 24452,
+      "hadithNumber": "98",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا يَحْيَى بْنُ آدَمَ، حَدَّثَنَا ابْنُ الْمُبَارَكِ، عَنْ عُمَرَ بْنِ سَعِيدِ بْنِ أَبِي حُسَيْنٍ، عَنِ ابْنِ أَبِي مُلَيْكَةَ، قَالَ سَمِعْتُ ابْنَ عَبَّاسٍ، يَقُولُ لَمَّا وُضِعَ عُمَرُ عَلَى سَرِيرِهِ اكْتَنَفَهُ النَّاسُ يَدْعُونَ وَيُصَلُّونَ - أَوْ قَالَ يُثْنُونَ وَيُصَلُّونَ - عَلَيْهِ قَبْلَ أَنْ يُرْفَعَ وَأَنَا فِيهِمْ فَلَمْ يَرُعْنِي إِلاَّ رَجُلٌ قَدْ زَحَمَنِي وَأَخَذَ بِمَنْكِبِي فَالْتَفَتُّ فَإِذَا عَلِيُّ بْنُ أَبِي طَالِبٍ فَتَرَحَّمَ عَلَى عُمَرَ ثُمَّ قَالَ مَا خَلَّفْتُ أَحَدًا أَحَبَّ إِلَىَّ أَنْ أَلْقَى اللَّهَ بِمِثْلِ عَمَلِهِ مِنْكَ وَايْمُ اللَّهِ إِنْ كُنْتُ لأَظُنُّ لَيَجْعَلَنَّكَ اللَّهُ عَزَّ وَجَلَّ مَعَ صَاحِبَيْكَ وَذَلِكَ أَنِّي كُنْتُ أَكْثَرُ أَنْ أَسْمَعَ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ ذَهَبْتُ أَنَا وَأَبُو بَكْرٍ وَعُمَرُ وَدَخَلْتُ أَنَا وَأَبُو بَكْرٍ وَعُمَرُ وَخَرَجْتُ أَنَا وَأَبُو بَكْرٍ وَعُمَرُ ‏\"‏ ‏.‏ فَكُنْتُ أَظُنُّ لَيَجْعَلَنَّكَ اللَّهُ مَعَ صَاحِبَيْكَ ‏.‏",
+        "heading": "باب فَضْلِ أَبِي بَكْرٍ الصِّدِّيقِ رضى الله عنه"
+      },
+      "english": {
+        "hadith": "\"I heard Ibn 'Abbas say: 'When 'Umar was placed on his bed (i.e., his bier), the people around him gathered around him, praying and invoking blessings upon him,' or he said, 'praising him and invoking blessings upon him before (the bier) was lifted up, and I was among them. No one alarmed me except a man who crowded against me and seized me by the shoulder. I turned and saw that it was 'Ali bin Abu Talib. He prayed for mercy for 'Umar, then he said: \"You have not left behind anyone who it is more beloved to me to meet Allah with the like of his deeds than yourself. By Allah, I think that Allah will most certainly unite you with your two companions, and that is because I often heard the Messenger of Allah saying: 'Abu Bakr, 'Umar and I went; Abu Bakr, 'Umar and I came in; Abu Bakr, 'Umar and I went out.' So I think that Allah will most certainly join you to your two companions.\"",
+        "heading": "Chapter: The Virtue of Abu Bakr Siddiq (ra)",
+        "narrator": "It was narrated that Ibn Abi Mulaikah said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 98",
+      "inBookRef": "Introduction, Hadith 98",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46254,
+      "hadithNumber": "99",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مَيْمُونٍ الرَّقِّيُّ، حَدَّثَنَا سَعِيدُ بْنُ مَسْلَمَةَ، عَنْ إِسْمَاعِيلَ بْنِ أُمَيَّةَ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، قَالَ خَرَجَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ بَيْنَ أَبِي بَكْرٍ وَعُمَرَ فَقَالَ ‏ \"‏ هَكَذَا نُبْعَثُ ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ أَبِي بَكْرٍ الصِّدِّيقِ رضى الله عنه"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah came out standing between Abu Bakr and 'Umar and said: 'Thus will I be resurrected,'\"",
+        "heading": "Chapter: The Virtue of Abu Bakr Siddiq (ra)",
+        "narrator": "It was narrated that Ibn 'Umar said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 99",
+      "inBookRef": "Introduction, Hadith 99",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46255,
+      "hadithNumber": "100",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو شُعَيْبٍ، صَالِحُ بْنُ الْهَيْثَمِ الْوَاسِطِيُّ حَدَّثَنَا عَبْدُ الْقُدُّوسِ بْنُ بَكْرِ بْنِ خُنَيْسٍ، حَدَّثَنَا مَالِكُ بْنُ مِغْوَلٍ، عَنْ عَوْنِ بْنِ أَبِي جُحَيْفَةَ، عَنْ أَبِيهِ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ أَبُو بَكْرٍ وَعُمَرُ سَيِّدَا كُهُولِ أَهْلِ الْجَنَّةِ مِنَ الأَوَّلِينَ وَالآخِرِينَ إِلاَّ النَّبِيِّينَ وَالْمُرْسَلِينَ ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ أَبِي بَكْرٍ الصِّدِّيقِ رضى الله عنه"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah said: 'Abu Bakr and 'Umar are the leaders of the mature people of Paradise, the first and the last, except for the Prophets and the Messengers.'\"",
+        "heading": "Chapter: The Virtue of Abu Bakr Siddiq (ra)",
+        "narrator": "It was narrated from 'Awn bin Abi Juhaifah that his father said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 100",
+      "inBookRef": "Introduction, Hadith 100",
+      "gradeArabic": ""
+    }
+  ]
+}

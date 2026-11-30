@@ -1,0 +1,1265 @@
+{
+  "book": {
+    "slug": "ibnmajah",
+    "name": "Sunan Ibn Majah",
+    "arabicName": "سنن ابن ماجه",
+    "languagePair": "arabic_english",
+    "hadithCount": 4345
+  },
+  "page": 32,
+  "perPage": 50,
+  "total": 4345,
+  "totalPages": 87,
+  "hadiths": [
+    {
+      "id": 47517,
+      "hadithNumber": "1551",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ الْمَلِكِ بْنُ مُحَمَّدٍ الرَّقَاشِيُّ، حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ الْخَطَّابِ، حَدَّثَنَا مِنْدَلُ بْنُ عَلِيٍّ، أَخْبَرَنِي مُحَمَّدُ بْنُ عُبَيْدِ اللَّهِ بْنِ أَبِي رَافِعٍ، عَنْ دَاوُدَ بْنِ الْحُصَيْنِ، عَنْ أَبِيهِ، عَنْ أَبِي رَافِعٍ، قَالَ سَلَّ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ سَعْدًا وَرَشَّ عَلَى قَبْرِهِ مَاءً ‏.‏",
+        "heading": "باب مَا جَاءَ فِي إِدْخَالِ الْمَيِّتِ الْقَبْرَ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) placed Sa’d gently in his grave and sprinkled water on it.”",
+        "heading": "Chapter: What was narrated concerning placing the deceased in the grave",
+        "narrator": "It was narrated that Abu Rafi’ said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1551",
+      "inBookRef": "Book 6, Hadith 119",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25906,
+      "hadithNumber": "1552",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هَارُونُ بْنُ إِسْحَاقَ، حَدَّثَنَا الْمُحَارِبِيُّ، عَنْ عَمْرِو بْنِ قَيْسٍ، عَنْ عَطِيَّةَ، عَنْ أَبِي سَعِيدٍ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ أُخِذَ مِنْ قِبَلِ الْقِبْلَةِ وَاسْتُقْبِلَ اسْتِقْبَالاً وَاسْتُلَّ اسْتِلاَلاً ‏.‏",
+        "heading": "باب مَا جَاءَ فِي إِدْخَالِ الْمَيِّتِ الْقَبْرَ"
+      },
+      "english": {
+        "hadith": "It was narrated from Abu Sa’eed that the Messenger of Allah (ﷺ) was brought into his grave from the direction of the Qiblah, and he was placed in his grave gently.",
+        "heading": "Chapter: What was narrated concerning placing the deceased in the grave",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1552",
+      "inBookRef": "Book 6, Hadith 120",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25907,
+      "hadithNumber": "1553",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا حَمَّادُ بْنُ عَبْدِ الرَّحْمَنِ الْكَلْبِيُّ، حَدَّثَنَا إِدْرِيسُ الأَوْدِيُّ، عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، قَالَ حَضَرْتُ ابْنَ عُمَرَ فِي جِنَازَةٍ فَلَمَّا وَضَعَهَا فِي اللَّحْدِ قَالَ بِسْمِ اللَّهِ وَفِي سَبِيلِ اللَّهِ وَعَلَى مِلَّةِ رَسُولِ اللَّهِ ‏.‏ فَلَمَّا أُخِذَ فِي تَسْوِيَةِ اللَّبِنِ عَلَى اللَّحْدِ قَالَ اللَّهُمَّ أَجِرْهَا مِنَ الشَّيْطَانِ وَمِنْ عَذَابِ الْقَبْرِ اللَّهُمَّ جَافِ الأَرْضَ عَنْ جَنْبَيْهَا وَصَعِّدْ رُوحَهَا وَلَقِّهَا مِنْكَ رِضْوَانًا ‏.‏ قُلْتُ يَا ابْنَ عُمَرَ أَشَىْءٌ سَمِعْتَهُ مِنْ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ أَمْ قُلْتَهُ بِرَأْيِكَ قَالَ إِنِّي إِذًا لَقَادِرٌ عَلَى الْقَوْلِ بَلْ شَىْءٌ سَمِعْتُهُ مِنْ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي إِدْخَالِ الْمَيِّتِ الْقَبْرَ"
+      },
+      "english": {
+        "hadith": "“I was present with Ibn ‘Umar at a funeral. When the body was placed in the niche-grave) he said, ‘Bismillah wa fi sabil-illah wa ‘ala millati rasul-illah’ (In the Name of Allah, for the sake of Allah and according to the religion of the Messenger of Allah). When he started to place bricks in the niche-grave he said: ‘Allahumma ajirha min ash-shaitani wa min ‘adhabil-qabr. Allahumma Jafil-arda ‘an janbaiha, wa sa’id ruhaha, wa laqqiha minka ridwana (O Allah, protect him from Satan and from the torment of the grave; O Allah, keep the earth away from his two sides and take his soul up and grant him pleasure from Yourself).’ I said: ‘O Ibn ‘Umar, is this something that you heard from the Messenger of Allah (ﷺ) or is it your own words?’ He said: ‘I could have said something like that, but this is something that I heard from the Messenger of Allah (ﷺ).’”",
+        "heading": "Chapter: What was narrated concerning placing the deceased in the grave",
+        "narrator": "It was narrated that Sa’eed bin Musayyab said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1553",
+      "inBookRef": "Book 6, Hadith 121",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47518,
+      "hadithNumber": "1554",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ نُمَيْرٍ، حَدَّثَنَا حَكَّامُ بْنُ سَلْمٍ الرَّازِيُّ، قَالَ سَمِعْتُ عَلِيَّ بْنَ عَبْدِ الأَعْلَى، يَذْكُرُ عَنْ أَبِيهِ، عَنْ سَعِيدِ بْنِ جُبَيْرٍ، عَنِ ابْنِ عَبَّاسٍ، قَالَ: قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ اللَّحْدُ لَنَا وَالشَّقُّ لِغَيْرِنَا ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي اسْتِحْبَابِ اللَّحْدِ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) said: ‘The niche-grave is for us and the ditch-grave is for others.”",
+        "heading": "Chapter: What was narrated concerning the niche-grave being recommended",
+        "narrator": "It was narrated that Ibn ‘Abbas said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1554",
+      "inBookRef": "Book 6, Hadith 122",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47519,
+      "hadithNumber": "1555",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا إِسْمَاعِيلُ بْنُ مُوسَى السُّدِّيُّ، حَدَّثَنَا شَرِيكٌ، عَنْ أَبِي الْيَقْظَانِ، عَنْ زَاذَانَ، عَنْ جَرِيرِ بْنِ عَبْدِ اللَّهِ الْبَجَلِيِّ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ اللَّحْدُ لَنَا وَالشَّقُّ لِغَيْرِنَا ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي اسْتِحْبَابِ اللَّحْدِ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) said: ‘The niche-grave is for us and the ditch-grave is for others.’”",
+        "heading": "Chapter: What was narrated concerning the niche-grave being recommended",
+        "narrator": "It was narrated that Jarir bin ‘Abdullah Al-Bajali said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1555",
+      "inBookRef": "Book 6, Hadith 123",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47520,
+      "hadithNumber": "1556",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا أَبُو عَامِرٍ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ جَعْفَرٍ الزُّهْرِيُّ، عَنْ إِسْمَاعِيلَ بْنِ مُحَمَّدِ بْنِ سَعْدٍ، عَنْ عَامِرِ بْنِ سَعْدٍ، عَنْ سَعْدٍ، أَنَّهُ قَالَ: أَلْحِدُوا لِي لَحْدًا وَانْصِبُوا عَلَىَّ اللَّبِنَ نَصْبًا كَمَا فُعِلَ بِرَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي اسْتِحْبَابِ اللَّحْدِ"
+      },
+      "english": {
+        "hadith": "“Make a niche-grave for me, and block it up with bricks as was done for the Messenger of Allah (ﷺ).”",
+        "heading": "Chapter: What was narrated concerning the niche-grave being recommended",
+        "narrator": "It was narrated that Sa’d said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1556",
+      "inBookRef": "Book 6, Hadith 124",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47521,
+      "hadithNumber": "1557",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مَحْمُودُ بْنُ غَيْلاَنَ، حَدَّثَنَا هَاشِمُ بْنُ الْقَاسِمِ، حَدَّثَنَا مُبَارَكُ بْنُ فَضَالَةَ، حَدَّثَنِي حُمَيْدٌ الطَّوِيلُ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ: لَمَّا تُوُفِّيَ النَّبِيُّ ـ صلى الله عليه وسلم ـ كَانَ بِالْمَدِينَةِ رَجُلٌ يَلْحَدُ وَآخَرُ يَضْرَحُ. فَقَالُوا: نَسْتَخِيرُ رَبَّنَا وَنَبْعَثُ إِلَيْهِمَا فَأَيُّهُمَا سَبَقَ تَرَكْنَاهُ ‏.‏ فَأُرْسِلَ إِلَيْهِمَا فَسَبَقَ صَاحِبُ اللَّحْدِ. فَلَحَدُوا لِلنَّبِيِّ ـ صلى الله عليه وسلم ـ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الشَّقِّ"
+      },
+      "english": {
+        "hadith": "“When the Prophet (ﷺ) died, there was a man in Al-Madinah who used to make a niche in the grave and another who used to dig graves without a niche. They said: ‘Let us pray Istikharah to our Lord and call for them both, and whichever of them comes first, we will let him do it.’ So they were both sent for, and the one who used to make the niche-grave came first, so they made a niche-grave for the Prophet (ﷺ).”",
+        "heading": "Chapter: What was narrated concerning the ditch-grave",
+        "narrator": "It was narrated that Anas bin Malik said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1557",
+      "inBookRef": "Book 6, Hadith 125",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47522,
+      "hadithNumber": "1558",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عُمَرُ بْنُ شَبَّةَ بْنِ عُبَيْدَةَ بْنِ زَيْدٍ، حَدَّثَنَا عُبَيْدُ بْنُ طُفَيْلٍ الْمُقْرِئُ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ أَبِي مُلَيْكَةَ الْقُرَشِيُّ، حَدَّثَنَا ابْنُ أَبِي مُلَيْكَةَ، عَنْ عَائِشَةَ، قَالَتْ لَمَّا مَاتَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ اخْتَلَفُوا فِي اللَّحْدِ وَالشَّقِّ حَتَّى تَكَلَّمُوا فِي ذَلِكَ وَارْتَفَعَتْ أَصْوَاتُهُمْ ‏.‏ فَقَالَ: عُمَرُ لاَ تَصْخَبُوا عِنْدَ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ حَيًّا وَلاَ مَيِّتًا أَوْ كَلِمَةً نَحْوَهَا ‏.‏ فَأَرْسَلُوا إِلَى الشَّقَّاقِ وَاللاَّحِدِ جَمِيعًا فَجَاءَ اللاَّحِدُ فَلَحَدَ لِرَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ ثُمَّ دُفِنَ ـ صلى الله عليه وسلم ـ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الشَّقِّ"
+      },
+      "english": {
+        "hadith": "“When the Messenger of Allah (ﷺ) died, they differed as to whether his grave should have a niche or a ditch in the ground, until they spoke and raised their voices concerning that. Then ‘Umar said: ‘Do not shout in the presence of the Messenger of Allah (ﷺ), living or dead,’ or words to that effect. So they sent for both the one who made a niche and the one who dug graves without a niche, and the one who used to make a niche came and dug a grave with a niche for the Messenger of Allah (ﷺ), then he (ﷺ) was buried.”",
+        "heading": "Chapter: What was narrated concerning the ditch-grave",
+        "narrator": "It was narrated that ‘Aishah said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1558",
+      "inBookRef": "Book 6, Hadith 126",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47523,
+      "hadithNumber": "1559",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا زَيْدُ بْنُ الْحُبَابِ، حَدَّثَنَا مُوسَى بْنُ عُبَيْدَةَ، حَدَّثَنِي سَعِيدُ بْنُ أَبِي سَعِيدٍ، عَنِ الأَدْرَعِ السُّلَمِيِّ، قَالَ جِئْتُ لَيْلَةً أَحْرُسُ النَّبِيَّ ـ صلى الله عليه وسلم ـ فَإِذَا رَجُلٌ قِرَاءَتُهُ عَالِيَةٌ فَخَرَجَ النَّبِيُّ ـ صلى الله عليه وسلم ـ فَقُلْتُ يَا رَسُولَ اللَّهِ هَذَا مُرَاءٍ ‏.‏ قَالَ فَمَاتَ بِالْمَدِينَةِ فَفَرَغُوا مِنْ جِهَازِهِ فَحَمَلُوا نَعْشَهُ فَقَالَ النَّبِيُّ ـ صلى الله عليه وسلم ـ ‏ \"‏ ارْفُقُوا بِهِ رَفَقَ اللَّهُ بِهِ إِنَّهُ كَانَ يُحِبُّ اللَّهَ وَرَسُولَهُ ‏\"‏ ‏.‏ قَالَ وَحَفَرَ حُفْرَتَهُ فَقَالَ ‏\"‏ أَوْسِعُوا لَهُ وَسَّعَ اللَّهُ عَلَيْهِ ‏\"‏ ‏.‏ فَقَالَ بَعْضُ أَصْحَابِهِ يَا رَسُولَ اللَّهِ لَقَدْ حَزِنْتَ عَلَيْهِ ‏.‏ فَقَالَ ‏\"‏ أَجَلْ إِنَّهُ كَانَ يُحِبُّ اللَّهَ وَرَسُولَهُ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي حَفْرِ الْقَبْرِ"
+      },
+      "english": {
+        "hadith": "“I came one night to guard the Prophet (ﷺ), and there was a man reciting loudly. The Prophet (ﷺ) came out and I said: ‘O Messenger of Allah, this man is showing off.’ Then he died in Al-Madinah, and they finished preparing him, then they carried his dead body. The Prophet (ﷺ) said: ‘Be gentle with him, may Allah be gentle with him, for he loved Allah and His Messenger.’ Then his grave was dug and he (the Prophet (ﷺ)) said: ‘Make it spacious for him, and may Allah make it spacious for him.’ Some of his Companions said: ‘O Messenger of Allah, you are grieving for him.’ He said: ‘Yes indeed, for he loved Allah and His Messenger.’”",
+        "heading": "Chapter: What was narrated concerning digging the grave",
+        "narrator": "It was narrated that Adra’ As-Sulami said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1559",
+      "inBookRef": "Book 6, Hadith 127",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47524,
+      "hadithNumber": "1560",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَزْهَرُ بْنُ مَرْوَانَ، حَدَّثَنَا عَبْدُ الْوَارِثِ بْنُ سَعِيدٍ، حَدَّثَنَا أَيُّوبُ، عَنْ حُمَيْدِ بْنِ هِلاَلٍ، عَنْ أَبِي الدَّهْمَاءِ، عَنْ هِشَامِ بْنِ عَامِرٍ، قَالَ: قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ احْفِرُوا وَأَوْسِعُوا وَأَحْسِنُوا ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي حَفْرِ الْقَبْرِ"
+      },
+      "english": {
+        "hadith": "“Dig the grave deep, make it spacious and prepare it well.”",
+        "heading": "Chapter: What was narrated concerning digging the grave",
+        "narrator": "It was narrated from Hisham bin ‘Amir that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1560",
+      "inBookRef": "Book 6, Hadith 128",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25915,
+      "hadithNumber": "1561",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا الْعَبَّاسُ بْنُ جَعْفَرٍ، حَدَّثَنَا مُحَمَّدُ بْنُ أَيُّوبَ أَبُو هُرَيْرَةَ الْوَاسِطِيُّ، حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ مُحَمَّدٍ، عَنْ كَثِيرِ بْنِ زَيْدٍ، عَنْ زَيْنَبَ بِنْتِ نُبَيْطٍ، عَنْ أَنَسِ بْنِ مَالِكٍ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ أَعْلَمَ قَبْرَ عُثْمَانَ بْنِ مَظْعُونٍ بِصَخْرَةٍ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْعلَّامَةِ فِي الْقَبْرِ"
+      },
+      "english": {
+        "hadith": "It was narrated from Anas bin Malik that the Messenger of Allah (ﷺ) marked the grave of ‘Uthman bin Maz’un with a rock.",
+        "heading": "Chapter: What was narrated concerning markers on graves",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1561",
+      "inBookRef": "Book 6, Hadith 129",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47525,
+      "hadithNumber": "1562",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَزْهَرُ بْنُ مَرْوَانَ، وَمُحَمَّدُ بْنُ زِيَادٍ، قَالاَ حَدَّثَنَا عَبْدُ الْوَارِثِ، عَنْ أَيُّوبَ، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرٍ، قَالَ نَهَى رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ عَنْ تَقْصِيصِ الْقُبُورِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي النَّهْىِ عَنِ الْبِنَاءِ، عَلَى الْقُبُورِ وَتَجْصِيصِهَا وَالْكِتَابَةِ عَلَيْهَا"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) forbade plastering over graves.”",
+        "heading": "Chapter: What was narrated concerning the prohibition of building over graves, plastering over them and writing on them",
+        "narrator": "It was narrated that Jabir said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1562",
+      "inBookRef": "Book 6, Hadith 130",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47526,
+      "hadithNumber": "1563",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ سَعِيدٍ، حَدَّثَنَا حَفْصُ بْنُ غِيَاثٍ، عَنِ ابْنِ جُرَيْجٍ، عَنْ سُلَيْمَانَ بْنِ مُوسَى، عَنْ جَابِرٍ، قَالَ نَهَى رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ أَنْ يُكْتَبَ عَلَى الْقَبْرِ شَىْءٌ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي النَّهْىِ عَنِ الْبِنَاءِ، عَلَى الْقُبُورِ وَتَجْصِيصِهَا وَالْكِتَابَةِ عَلَيْهَا"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) forbade writing anything on graves.”",
+        "heading": "Chapter: What was narrated concerning the prohibition of building over graves, plastering over them and writing on them",
+        "narrator": "It was narrated that Jabir said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1563",
+      "inBookRef": "Book 6, Hadith 131",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25918,
+      "hadithNumber": "1564",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ الرَّقَاشِيُّ، حَدَّثَنَا وُهَيْبٌ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ يَزِيدَ بْنِ جَابِرٍ، عَنِ الْقَاسِمِ بْنِ مُخَيْمِرَةَ، عَنْ أَبِي سَعِيدٍ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ نَهَى أَنْ يُبْنَى عَلَى الْقَبْرِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي النَّهْىِ عَنِ الْبِنَاءِ، عَلَى الْقُبُورِ وَتَجْصِيصِهَا وَالْكِتَابَةِ عَلَيْهَا"
+      },
+      "english": {
+        "hadith": "It was narrated from Abu Sa’eed that the Prophet (ﷺ) forbade building structures over graves.",
+        "heading": "Chapter: What was narrated concerning the prohibition of building over graves, plastering over them and writing on them",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1564",
+      "inBookRef": "Book 6, Hadith 132",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25919,
+      "hadithNumber": "1565",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا الْعَبَّاسُ بْنُ الْوَلِيدِ الدِّمَشْقِيُّ، حَدَّثَنَا يَحْيَى بْنُ صَالِحٍ، حَدَّثَنَا سَلَمَةُ بْنُ كُلْثُومٍ، حَدَّثَنَا الأَوْزَاعِيُّ، عَنْ يَحْيَى بْنِ أَبِي كَثِيرٍ، عَنْ أَبِي سَلَمَةَ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ صَلَّى عَلَى جِنَازَةٍ ثُمَّ أَتَى قَبْرَ الْمَيِّتِ فَحَثَى عَلَيْهِ مِنْ قِبَلِ رَأْسِهِ ثَلاَثًا ‏.‏",
+        "heading": "باب مَا جَاءَ فِي حَثْوِ التُّرَابِ فِي الْقَبْرِ"
+      },
+      "english": {
+        "hadith": "It was narrated from Abu Hurairah that the Messenger of Allah (ﷺ) offered the funeral prayer, then he came to the grave of the deceased and scattered three handfuls of earth from the side of (the deceased’s) head.",
+        "heading": "Chapter: What was narrated concerning scattering earth in the grave",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1565",
+      "inBookRef": "Book 6, Hadith 133",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47527,
+      "hadithNumber": "1566",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا سُوَيْدُ بْنُ سَعِيدٍ، حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ أَبِي حَازِمٍ، عَنْ سُهَيْلٍ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ لأَنْ يَجْلِسَ أَحَدُكُمْ عَلَى جَمْرَةٍ تُحْرِقُهُ خَيْرٌ لَهُ مِنْ أَنْ يَجْلِسَ عَلَى قَبْرٍ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي النَّهْىِ عَنِ الْمَشْىِ عَلَى الْقُبُورِ وَالْجُلُوسِ عَلَيْهَا"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said: “If one of you were to sit on a live coal that burns him, that would be better for him than if he were to sit on a grave.”",
+        "heading": "Chapter: What was narrated concerning the prohibition of walking or sitting on graves",
+        "narrator": "It was narrated from Abu Hurairah said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1566",
+      "inBookRef": "Book 6, Hadith 134",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47528,
+      "hadithNumber": "1567",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ إِسْمَاعِيلَ بْنِ سَمُرَةَ، حَدَّثَنَا الْمُحَارِبِيُّ، عَنِ اللَّيْثِ بْنِ سَعْدٍ، عَنْ يَزِيدَ بْنِ أَبِي حَبِيبٍ، عَنْ أَبِي الْخَيْرِ، مَرْثَدِ بْنِ عَبْدِ اللَّهِ الْيَزَنِيِّ عَنْ عُقْبَةَ بْنِ عَامِرٍ، قَالَ: قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ لأَنْ أَمْشِيَ عَلَى جَمْرَةٍ أَوْ سَيْفٍ أَوْ أَخْصِفَ نَعْلِي بِرِجْلِي أَحَبُّ إِلَىَّ مِنْ أَنْ أَمْشِيَ عَلَى قَبْرِ مُسْلِمٍ وَمَا أُبَالِي أَوَسَطَ الْقُبُورِ قَضَيْتُ حَاجَتِي أَوْ وَسَطَ السُّوقِ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي النَّهْىِ عَنِ الْمَشْىِ عَلَى الْقُبُورِ وَالْجُلُوسِ عَلَيْهَا"
+      },
+      "english": {
+        "hadith": "‘If I were to walk on a live coal or a sword, or if I were to sew shows to my feet, that would be better for me than walking on the grave of a Muslim. And I see no difference between relieving myself in the midst of graves or in the middle of the marketplace.”",
+        "heading": "Chapter: What was narrated concerning the prohibition of walking or sitting on graves",
+        "narrator": "It was narrated from ‘Uqbah bin ‘Amir that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1567",
+      "inBookRef": "Book 6, Hadith 135",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47529,
+      "hadithNumber": "1568",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا الأَسْوَدُ بْنُ شَيْبَانَ، عَنْ خَالِدِ بْنِ سُمَيْرٍ، عَنْ بَشِيرِ بْنِ نَهِيكٍ، عَنْ بَشِيرِ بْنِ الْخَصَاصِيَةِ، قَالَ بَيْنَمَا أَنَا أَمْشِي، مَعَ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ فَقَالَ ‏ \"‏ يَا ابْنَ الْخَصَاصِيَةِ مَا تَنْقِمُ عَلَى اللَّهِ أَصْبَحْتَ تُمَاشِي رَسُولَ اللَّهِ ‏\"‏ ‏.‏ فَقُلْتُ يَا رَسُولَ اللَّهِ مَا أَنْقِمُ عَلَى اللَّهِ شَيْئًا كُلُّ خَيْرٍ قَدْ أَتَانِيهِ اللَّهُ ‏.‏ فَمَرَّ عَلَى مَقَابِرِ الْمُسْلِمِينَ فَقَالَ ‏\"‏ أَدْرَكَ هَؤُلاَءِ خَيْرًا كَثِيرًا ‏\"‏ ‏.‏ ثُمَّ مَرَّ عَلَى مَقَابِرِ الْمُشْرِكِينَ فَقَالَ ‏\"‏ سَبَقَ هَؤُلاَءِ خَيْرٌ كَثِيرٌ ‏\"‏ ‏.‏ قَالَ فَالْتَفَتَ فَرَأَى رَجُلاً يَمْشِي بَيْنَ الْمَقَابِرِ فِي نَعْلَيْهِ فَقَالَ ‏\"‏ يَا صَاحِبَ السِّبْتِيَّتَيْنِ أَلْقِهِمَا ‏\" ‏ ‏.‏ حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ مَهْدِيٍّ قَالَ كَانَ عَبْدُ اللَّهِ بْنُ عُثْمَانَ يَقُولُ حَدِيثٌ جَيِّدٌ وَرَجُلٌ ثِقَةٌ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي خَلْعِ النَّعْلَيْنِ فِي الْمَقَابِرِ"
+      },
+      "english": {
+        "hadith": "“While I was walking with the Messenger of Allah (ﷺ) he said: ‘O son of Khasasiyyah, why are you angry with Allah when you are walking with the Messenger of Allah?’ I said: ‘O Messenger of Allah! I am not angry with Allah at all. Allah has bestowed all good on me.’ Then he passed by the graves of the Muslims and said: ‘They have caught up with a great deal of good.’ Then he passed by the graves of the idolaters and said: ‘They died before a great deal of good came to them.’ Then he turned and saw a man walking between the graves in his shoes and he said: ‘O you with the shoes, take them off.’”\nMuhammad bin Bashar narrated from Abdur-Rahman bin Mahdi that he said: Abdullah bin Uthman used to say (about this hadith): \"A good hadith and a reliable narrator.\"",
+        "heading": "Chapter: What was narrated concerning taking off one’s shoes in the graveyard",
+        "narrator": "It was narrated that Bashir bin Khasasiyyah said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1568",
+      "inBookRef": "Book 6, Hadith 136",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47530,
+      "hadithNumber": "1569",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا مُحَمَّدُ بْنُ عُبَيْدٍ، عَنْ يَزِيدَ بْنِ كَيْسَانَ، عَنْ أَبِي حَازِمٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ زُورُوا الْقُبُورَ فَإِنَّهَا تُذَكِّرُكُمُ الآخِرَةَ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي زِيَارَةِ الْقُبُورِ"
+      },
+      "english": {
+        "hadith": "“Visit the graves, for they will remind you of the Hereafter.”",
+        "heading": "Chapter: What was narrated concerning visiting the graves",
+        "narrator": "It was narrated from Abu Hurairah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1569",
+      "inBookRef": "Book 6, Hadith 137",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25924,
+      "hadithNumber": "1570",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا إِبْرَاهِيمُ بْنُ سَعِيدٍ الْجَوْهَرِيُّ، حَدَّثَنَا رَوْحٌ، حَدَّثَنَا بِسْطَامُ بْنُ مُسْلِمٍ، قَالَ سَمِعْتُ أَبَا التَّيَّاحِ، قَالَ سَمِعْتُ ابْنَ أَبِي مُلَيْكَةَ، عَنْ عَائِشَةَ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ رَخَّصَ فِي زِيَارَةِ الْقُبُورِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي زِيَارَةِ الْقُبُورِ"
+      },
+      "english": {
+        "hadith": "It was narrated from ‘Aishah that the Messenger of Allah (ﷺ) gave permission for visiting the graves.",
+        "heading": "Chapter: What was narrated concerning visiting the graves",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1570",
+      "inBookRef": "Book 6, Hadith 138",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25925,
+      "hadithNumber": "1571",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا يُونُسُ بْنُ عَبْدِ الأَعْلَى، حَدَّثَنَا ابْنُ وَهْبٍ، أَنْبَأَنَا ابْنُ جُرَيْجٍ، عَنْ أَيُّوبَ بْنِ هَانِئٍ، عَنْ مَسْرُوقِ بْنِ الأَجْدَعِ، عَنِ ابْنِ مَسْعُودٍ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ كُنْتُ نَهَيْتُكُمْ عَنْ زِيَارَةِ الْقُبُورِ فَزُورُوا الْقُبُورَ فَإِنَّهَا تُزَهِّدُ فِي الدُّنْيَا وَتُذَكِّرُ الآخِرَةَ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي زِيَارَةِ الْقُبُورِ"
+      },
+      "english": {
+        "hadith": "It was narrated from Ibn Mas’ud that the Messenger of Allah (ﷺ) said, “I used to forbid you to visit the graves, but now visit them, for they will draw your attention away from this world and remind you of the Hereafter.”",
+        "heading": "Chapter: What was narrated concerning visiting the graves",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1571",
+      "inBookRef": "Book 6, Hadith 139",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47531,
+      "hadithNumber": "1572",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا مُحَمَّدُ بْنُ عُبَيْدٍ، حَدَّثَنَا يَزِيدُ بْنُ كَيْسَانَ، عَنْ أَبِي حَازِمٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ زَارَ النَّبِيُّ ـ صلى الله عليه وسلم ـ قَبْرَ أُمِّهِ فَبَكَى وَأَبْكَى مَنْ حَوْلَهُ فَقَالَ: ‏\"‏ اسْتَأْذَنْتُ رَبِّي فِي أَنْ أَسْتَغْفِرَ لَهَا فَلَمْ يَأْذَنْ لِي وَاسْتَأْذَنْتُ رَبِّي فِي أَنْ أَزُورَ قَبْرَهَا فَأَذِنَ لِي فَزُورُوا الْقُبُورَ فَإِنَّهَا تُذَكِّرُكُمُ الْمَوْتَ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي زِيَارَةِ قُبُورِ الْمُشْرِكِينَ"
+      },
+      "english": {
+        "hadith": "“The Prophet (ﷺ) visited the grave of his mother and wept, causing the people around him to weep. Then he said: ‘I asked my Lord for permission to seek forgiveness for her, but He did not give me permission. Then I asked my Lord for permission to visit her grave and He gave me permission. So visit the graves, for they will remind you of death.’”",
+        "heading": "Chapter: What was narrated concerning visiting the graves of the idolaters",
+        "narrator": "It was narrated that Abu Hurairah said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1572",
+      "inBookRef": "Book 6, Hadith 140",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47532,
+      "hadithNumber": "1573",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ إِسْمَاعِيلَ بْنِ الْبَخْتَرِيِّ الْوَاسِطِيُّ، حَدَّثَنَا يَزِيدُ بْنُ هَارُونَ، عَنْ إِبْرَاهِيمَ بْنِ سَعْدٍ، عَنِ الزُّهْرِيِّ، عَنْ سَالِمٍ، عَنْ أَبِيهِ، قَالَ جَاءَ أَعْرَابِيٌّ إِلَى النَّبِيِّ ـ صلى الله عليه وسلم ـ فَقَالَ يَا رَسُولَ اللَّهِ إِنَّ أَبِي كَانَ يَصِلُ الرَّحِمَ وَكَانَ وَكَانَ. فَأَيْنَ هُوَ قَالَ ‏\"‏ فِي النَّارِ ‏\"‏ ‏.‏ قَالَ فَكَأَنَّهُ وَجَدَ مِنْ ذَلِكَ فَقَالَ يَا رَسُولَ اللَّهِ فَأَيْنَ أَبُوكَ فَقَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏\"‏ حَيْثُمَا مَرَرْتَ بِقَبْرِ كَافِرٍ فَبَشِّرْهُ بِالنَّارِ ‏\" ‏ ‏.‏ قَالَ فَأَسْلَمَ الأَعْرَابِيُّ بَعْدُ وَقَالَ لَقَدْ كَلَّفَنِي رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ تَعَبًا مَا مَرَرْتُ بِقَبْرِ كَافِرٍ إِلاَّ بَشَّرْتُهُ بِالنَّارِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي زِيَارَةِ قُبُورِ الْمُشْرِكِينَ"
+      },
+      "english": {
+        "hadith": "“A Bedouin came to the Prophet (ﷺ) and said: ‘O Messenger of Allah, my father used to uphold the ties of kinship, and so and so forth, where is he?’ He said: ‘In the Fire.’ It was as if he found that difficult to bear. Then he said: ‘O Messenger of Allah. Where is your father?’ The Messenger of Allah (ﷺ) said: ‘Whenever you pass by the grave of an idolater, give him the tidings of Hell-fire.’ The Bedouin later became Muslim, and he said: ‘The Messenger of Allah (ﷺ) gave me a difficult task. I never passed the grave of an idolater but I gave him the tidings of Hell-fire.’”",
+        "heading": "Chapter: What was narrated concerning visiting the graves of the idolaters",
+        "narrator": "It was narrated from Salim that his father said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1573",
+      "inBookRef": "Book 6, Hadith 141",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25928,
+      "hadithNumber": "1574",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَأَبُو بِشْرٍ قَالاَ حَدَّثَنَا قَبِيصَةُ، ح: وَحَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا عُبَيْدُ بْنُ سَعِيدٍ، ح: وَحَدَّثَنَا مُحَمَّدُ بْنُ خَلَفٍ الْعَسْقَلاَنِيُّ، حَدَّثَنَا الْفِرْيَابِيُّ، وَقَبِيصَةُ، كُلُّهُمْ عَنْ سُفْيَانَ، عَنْ عَبْدِ اللَّهِ بْنِ عُثْمَانَ بْنِ خُثَيْمٍ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ بَهْمَانَ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ حَسَّانَ بْنِ ثَابِتٍ، عَنْ أَبِيهِ، قَالَ: لَعَنَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ زُوَّارَاتِ الْقُبُورِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي النَّهْىِ عَنْ زِيَارَةِ النِّسَاءِ الْقُبُورَ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) cursed women who visit graves.”",
+        "heading": "Chapter: What was narrated concerning the prohibition of women visiting the graves",
+        "narrator": "It was narrated from ‘Abdur-Rahman bin Hassan bin Thabit that his father said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1574",
+      "inBookRef": "Book 6, Hadith 142",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47533,
+      "hadithNumber": "1575",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَزْهَرُ بْنُ مَرْوَانَ، حَدَّثَنَا عَبْدُ الْوَارِثِ، حَدَّثَنَا مُحَمَّدُ بْنُ جُحَادَةَ، عَنْ أَبِي صَالِحٍ، عَنِ ابْنِ عَبَّاسٍ، قَالَ: لَعَنَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ زُوَّارَاتِ الْقُبُورِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي النَّهْىِ عَنْ زِيَارَةِ النِّسَاءِ الْقُبُورَ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) cursed women who visit graves.”",
+        "heading": "Chapter: What was narrated concerning the prohibition of women visiting the graves",
+        "narrator": "It was narrated that Ibn ‘Abbas said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1575",
+      "inBookRef": "Book 6, Hadith 143",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47534,
+      "hadithNumber": "1576",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ خَلَفٍ الْعَسْقَلاَنِيُّ أَبُو نَصْرٍ، حَدَّثَنَا مُحَمَّدُ بْنُ طَالِبٍ، حَدَّثَنَا أَبُو عَوَانَةَ، عَنْ عُمَرَ بْنِ أَبِي سَلَمَةَ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: لَعَنَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ زُوَّارَاتِ الْقُبُورِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي النَّهْىِ عَنْ زِيَارَةِ النِّسَاءِ الْقُبُورَ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) cursed women who visit graves.”",
+        "heading": "Chapter: What was narrated concerning the prohibition of women visiting the graves",
+        "narrator": "It was narrated that Abu Hurairah said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1576",
+      "inBookRef": "Book 6, Hadith 144",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25931,
+      "hadithNumber": "1577",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَبُو أُسَامَةَ، عَنْ هِشَامٍ، عَنْ حَفْصَةَ، عَنْ أُمِّ عَطِيَّةَ، قَالَتْ: نُهِينَا عَنِ اتِّبَاعِ الْجَنَائِزِ، وَلَمْ يُعْزَمْ عَلَيْنَا ‏.‏",
+        "heading": "باب مَا جَاءَ فِي اتِّبَاعِ النِّسَاءِ الْجَنَائِزَ"
+      },
+      "english": {
+        "hadith": "“We were prevented from following the funeral, but that was not made binding on us.”",
+        "heading": "Chapter: What was narrated concerning women following the funeral (procession)",
+        "narrator": "It was narrated that Umm ‘Atiyyah said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1577",
+      "inBookRef": "Book 6, Hadith 145",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47535,
+      "hadithNumber": "1578",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الْمُصَفَّى الْحِمْصِيُّ، حَدَّثَنَا أَحْمَدُ بْنُ خَالِدٍ، حَدَّثَنَا إِسْرَائِيلُ، عَنْ إِسْمَاعِيلَ بْنِ سَلْمَانَ، عَنْ دِينَارٍ أَبِي عُمَرَ، عَنِ ابْنِ الْحَنَفِيَّةِ، عَنْ عَلِيٍّ، قَالَ خَرَجَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ فَإِذَا نِسْوَةٌ جُلُوسٌ فَقَالَ ‏ \"‏ مَا يُجْلِسُكُنَّ ‏\"‏ ‏.‏ قُلْنَ نَنْتَظِرُ الْجِنَازَةَ ‏.‏ قَالَ ‏\"‏ هَلْ تَغْسِلْنَ ‏\"‏ ‏.‏ قُلْنَ لاَ ‏.‏ قَالَ ‏\"‏ هَلْ تَحْمِلْنَ ‏\"‏ ‏.‏ قُلْنَ لاَ ‏.‏ قَالَ ‏\"‏ هَلْ تُدْلِينَ فِيمَنْ يُدْلِي ‏\"‏ ‏.‏ قُلْنَ لاَ ‏.‏ قَالَ ‏\"‏ فَارْجِعْنَ مَأْزُورَاتٍ غَيْرَ مَأْجُورَاتٍ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي اتِّبَاعِ النِّسَاءِ الْجَنَائِزَ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) went out and saw some women sitting, and he said: ‘What are you sitting here for?’ They said: ‘We are waiting for the funeral.’ He said: ‘Are you going to wash the deceased?’ They said: ‘No.’ He said: ‘Are you going to lower him into the grave?’ They said: ‘No.’ He said: ‘Then go back with a burden of sin and not rewarded.’”",
+        "heading": "Chapter: What was narrated concerning women following the funeral (procession)",
+        "narrator": "It was narrated that ‘Ali said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1578",
+      "inBookRef": "Book 6, Hadith 146",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47536,
+      "hadithNumber": "1579",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا وَكِيعٌ، عَنْ يَزِيدَ بْنِ عَبْدِ اللَّهِ، مَوْلَى الصَّهْبَاءِ عَنْ شَهْرِ بْنِ حَوْشَبٍ، عَنْ أُمِّ سَلَمَةَ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ ‏‏{وَلاَ يَعْصِينَكَ فِي مَعْرُوفٍ}‏ قَالَ: ‏\"‏ النَّوْحُ ‏\"‏ ‏.‏",
+        "heading": "باب فِي النَّهْىِ عَنِ النِّيَاحَةِ"
+      },
+      "english": {
+        "hadith": "“And that they will not disobey you in Ma’ruf (all that is good in Islam);” he said: “(It is about) wailing.”",
+        "heading": "Chapter: What was narrated concerning the prohibition of wailing",
+        "narrator": "It was narrated from Umm Salamah from the Prophet (ﷺ) regarding:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1579",
+      "inBookRef": "Book 6, Hadith 147",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47537,
+      "hadithNumber": "1580",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا إِسْمَاعِيلُ بْنُ عَيَّاشٍ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ دِينَارٍ، حَدَّثَنَا حَرِيزٌ، مَوْلَى مُعَاوِيَةَ قَالَ خَطَبَ مُعَاوِيَةُ بِحِمْصَ فَذَكَرَ فِي خُطْبَتِهِ أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ نَهَى عَنِ النَّوْحِ ‏.‏",
+        "heading": "باب فِي النَّهْىِ عَنِ النِّيَاحَةِ"
+      },
+      "english": {
+        "hadith": "“Mu’awiyah delivered a sermon in Hims, and in his sermon he mentioned that the Messenger of Allah (ﷺ) forbade wailing.”",
+        "heading": "Chapter: What was narrated concerning the prohibition of wailing",
+        "narrator": "Jarir, the freed slave of Mu’awiyah, said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1580",
+      "inBookRef": "Book 6, Hadith 148",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47538,
+      "hadithNumber": "1581",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا الْعَبَّاسُ بْنُ عَبْدِ الْعَظِيمِ الْعَنْبَرِيُّ، وَمُحَمَّدُ بْنُ يَحْيَى، قَالاَ حَدَّثَنَا عَبْدُ الرَّزَّاقِ، أَنْبَأَنَا مَعْمَرٌ، عَنْ يَحْيَى بْنِ أَبِي كَثِيرٍ، عَنِ ابْنِ مُعَانِقٍ، عَنْ أَبِي مَالِكٍ الأَشْعَرِيِّ، قَالَ: قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ النِّيَاحَةُ مِنْ أَمْرِ الْجَاهِلِيَّةِ وَإِنَّ النَّائِحَةَ إِذَا مَاتَتْ وَلَمْ تَتُبْ قَطَعَ اللَّهُ لَهَا ثِيَابًا مِنْ قَطِرَانٍ وَدِرْعًا مِنْ لَهَبِ النَّارِ ‏\"‏ ‏.‏",
+        "heading": "باب فِي النَّهْىِ عَنِ النِّيَاحَةِ"
+      },
+      "english": {
+        "hadith": "‘Wailing is one of the affairs of the Days of Ignorance, and if the woman who wails dies without having repented, Allah will cut a garment of pitch (tar) for her and a shirt of flaming fire.’”",
+        "heading": "Chapter: What was narrated concerning the prohibition of wailing",
+        "narrator": "It was narrated from Abu Malik Ash’ari that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1581",
+      "inBookRef": "Book 6, Hadith 149",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47539,
+      "hadithNumber": "1582",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا مُحَمَّدُ بْنُ يُوسُفَ، حَدَّثَنَا عُمَرُ بْنُ رَاشِدٍ الْيَمَامِيُّ، عَنْ يَحْيَى بْنِ أَبِي كَثِيرٍ، عَنْ عِكْرِمَةَ، عَنِ ابْنِ عَبَّاسٍ، قَالَ: قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ النِّيَاحَةُ عَلَى الْمَيِّتِ مِنْ أَمْرِ الْجَاهِلِيَّةِ فَإِنَّ النَّائِحَةَ إِنْ لَمْ تَتُبْ قَبْلَ أَنْ تَمُوتَ فَإِنَّهَا تُبْعَثُ يَوْمَ الْقِيَامَةِ عَلَيْهَا سَرَابِيلُ مِنْ قَطِرَانٍ ثُمَّ يُعْلَى عَلَيْهَا بِدُرُوعٍ مِنْ لَهَبِ النَّارِ ‏\"‏ ‏.‏",
+        "heading": "باب فِي النَّهْىِ عَنِ النِّيَاحَةِ"
+      },
+      "english": {
+        "hadith": "“Wailing over the dead is one of the affairs of the Days of Ignorance and if the woman who wails does not repent before she dies, she will be resurrected on the Day of Resurrection wearing a shirt of pitch (tar), over which she will wear a shirt of flaming fire.”",
+        "heading": "Chapter: What was narrated concerning the prohibition of wailing",
+        "narrator": "It was narrated from Ibn ‘Abbas that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1582",
+      "inBookRef": "Book 6, Hadith 150",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47540,
+      "hadithNumber": "1583",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَحْمَدُ بْنُ يُوسُفَ، حَدَّثَنَا عُبَيْدُ اللَّهِ، أَنْبَأَنَا إِسْرَائِيلُ، عَنْ أَبِي يَحْيَى، عَنْ مُجَاهِدٍ، عَنِ ابْنِ عُمَرَ، قَالَ: نَهَى رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ أَنْ تُتْبَعَ جِنَازَةٌ مَعَهَا رَانَّةٌ ‏.‏",
+        "heading": "باب فِي النَّهْىِ عَنِ النِّيَاحَةِ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) forbade following a funeral that was accompanied by a wailing woman.”",
+        "heading": "Chapter: What was narrated concerning the prohibition of wailing",
+        "narrator": "It was narrated that Ibn ‘Umar said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1583",
+      "inBookRef": "Book 6, Hadith 151",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25938,
+      "hadithNumber": "1584",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، ح وَحَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، وَعَبْدُ الرَّحْمَنِ، جَمِيعًا عَنْ سُفْيَانَ، عَنْ زُبَيْدٍ، عَنْ إِبْرَاهِيمَ، عَنْ مَسْرُوقٍ، ح وَحَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، وَأَبُو بَكْرِ بْنُ خَلاَّدٍ قَالاَ: حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا الأَعْمَشُ، عَنْ عَبْدِ اللَّهِ بْنِ مُرَّةَ، عَنْ مَسْرُوقٍ، عَنْ عَبْدِ اللَّهِ، قَالَ: قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ لَيْسَ مِنَّا مَنْ شَقَّ الْجُيُوبَ وَضَرَبَ الْخُدُودَ وَدَعَا بِدَعْوَى الْجَاهِلِيَّةِ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي النَّهْىِ عَنْ ضَرْبِ الْخُدُودِ، وَشَقِّ الْجُيُوبِ"
+      },
+      "english": {
+        "hadith": "“He is not one of us who tears his garments, strikes his cheeks, and cries with the cry of the Days of Ignorance.’”",
+        "heading": "Chapter: What was narrated concerning the prohibition of striking one’s cheeks and tearing one’s garment",
+        "narrator": "It was narrated from ‘Abdullah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1584",
+      "inBookRef": "Book 6, Hadith 152",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25939,
+      "hadithNumber": "1585",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ جَابِرٍ الْمُحَارِبِيُّ، وَمُحَمَّدُ بْنُ كَرَامَةَ، قَالاَ حَدَّثَنَا أَبُو أُسَامَةَ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ يَزِيدَ بْنِ جَابِرٍ، عَنْ مَكْحُولٍ، وَالْقَاسِمِ، عَنْ أَبِي أُمَامَةَ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ لَعَنَ الْخَامِشَةَ وَجْهَهَا وَالشَّاقَّةَ جَيْبَهَا وَالدَّاعِيَةَ بِالْوَيْلِ وَالثُّبُورِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي النَّهْىِ عَنْ ضَرْبِ الْخُدُودِ، وَشَقِّ الْجُيُوبِ"
+      },
+      "english": {
+        "hadith": "It was narrated from Abu Umamah that the Messenger of Allah (ﷺ) cursed the woman who scratches her face and rends her garment and cries that she is doomed (i.e. because of the death of this person).",
+        "heading": "Chapter: What was narrated concerning the prohibition of striking one’s cheeks and tearing one’s garment",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1585",
+      "inBookRef": "Book 6, Hadith 153",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47541,
+      "hadithNumber": "1586",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَحْمَدُ بْنُ عُثْمَانَ بْنِ حَكِيمٍ الأَوْدِيُّ، حَدَّثَنَا جَعْفَرُ بْنُ عَوْنٍ، عَنْ أَبِي الْعُمَيْسِ، قَالَ سَمِعْتُ أَبَا صَخْرَةَ، يَذْكُرُ عَنْ عَبْدِ الرَّحْمَنِ بْنِ يَزِيدَ، وَأَبِي، بُرْدَةَ قَالاَ: لَمَّا ثَقُلَ أَبُو مُوسَى أَقْبَلَتِ امْرَأَتُهُ أُمُّ عَبْدِ اللَّهِ تَصِيحُ بِرَنَّةٍ فَأَفَاقَ فَقَالَ لَهَا: أَوَ مَا عَلِمْتِ أَنِّي بَرِيءٌ مِمَّنْ بَرِئَ مِنْهُ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ وَكَانَ يُحَدِّثُهَا أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ: ‏ \"‏ أَنَا بَرِيءٌ مِمَّنْ حَلَقَ وَسَلَقَ وَخَرَقَ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي النَّهْىِ عَنْ ضَرْبِ الْخُدُودِ، وَشَقِّ الْجُيُوبِ"
+      },
+      "english": {
+        "hadith": "“When Abu Musa fell sick, his wife Umm ‘Abdullah started to wail loudly. He woke up and said to her: ‘Do you not know that I am innocent of those whom the Messenger of Allah (ﷺ) declared innocence of?’ And he told her that the Messenger of Allah (ﷺ) said: ‘I am innocent of those who shave their heads, raise their voices and tear their garments (at times of calamity).’”",
+        "heading": "Chapter: What was narrated concerning the prohibition of striking one’s cheeks and tearing one’s garment",
+        "narrator": "‘Abdur-Rahman bin Yazid and Abu Burdah said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1586",
+      "inBookRef": "Book 6, Hadith 154",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25941,
+      "hadithNumber": "1587",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَعَلِيُّ بْنُ مُحَمَّدٍ، قَالاَ حَدَّثَنَا وَكِيعٌ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ وَهْبِ بْنِ كَيْسَانَ، عَنْ مُحَمَّدِ بْنِ عَمْرِو بْنِ عَطَاءٍ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ كَانَ فِي جِنَازَةٍ فَرَأَى عُمَرُ امْرَأَةً فَصَاحَ بِهَا فَقَالَ النَّبِيُّ ـ صلى الله عليه وسلم ـ ‏ \"‏ دَعْهَا يَا عُمَرُ فَإِنَّ الْعَيْنَ دَامِعَةٌ وَالنَّفْسَ مُصَابَةٌ وَالْعَهْدَ قَرِيبٌ ‏\" ‏ ‏.‏\nحَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَفَّانُ، عَنْ حَمَّادِ بْنِ سَلَمَةَ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ وَهْبِ بْنِ كَيْسَانَ، عَنْ مُحَمَّدِ بْنِ عَمْرِو بْنِ عَطَاءٍ، عَنْ سَلَمَةَ بْنِ الأَزْرَقِ، عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ بِنَحْوِهِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْبُكَاءِ عَلَى الْمَيِّتِ"
+      },
+      "english": {
+        "hadith": "It was narrated from Abu Hurairah that the Prophet (ﷺ) was attending a funeral. ‘Umar saw a woman and shouted at her, but the Prophet (ﷺ) said, “Leave her alone, O ‘Umar, for the eye weeps and the heart is afflicted, and the bereavement is recent.”",
+        "heading": "Chapter: What was narrated concerning weeping for the deceased",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1587",
+      "inBookRef": "Book 6, Hadith 155",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47542,
+      "hadithNumber": "1588",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ الْمَلِكِ بْنِ أَبِي الشَّوَارِبِ، حَدَّثَنَا عَبْدُ الْوَاحِدِ بْنُ زِيَادٍ، حَدَّثَنَا عَاصِمٌ الأَحْوَلُ، عَنْ أَبِي عُثْمَانَ، عَنْ أُسَامَةَ بْنِ زَيْدٍ، قَالَ كَانَ ابْنٌ لِبَعْضِ بَنَاتِ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ يَقْضِي فَأَرْسَلَتْ إِلَيْهِ أَنْ يَأْتِيَهَا فَأَرْسَلَ إِلَيْهَا أَنَّ ‏\"‏ لِلَّهِ مَا أَخَذَ وَلَهُ مَا أَعْطَى وَكُلُّ شَىْءٍ عِنْدَهُ إِلَى أَجَلٍ مُسَمًّى فَلْتَصْبِرْ وَلْتَحْتَسِبْ ‏\"‏ ‏.‏ فَأَرْسَلَتْ إِلَيْهِ فَأَقْسَمَتْ عَلَيْهِ فَقَامَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ وَقُمْتُ مَعَهُ وَمَعَهُ مُعَاذُ بْنُ جَبَلٍ وَأُبَىُّ بْنُ كَعْبٍ وَعُبَادَةُ بْنُ الصَّامِتِ فَلَمَّا دَخَلْنَا نَاوَلُوا الصَّبِيَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ وَرُوحُهُ تَقَلْقَلُ فِي صَدْرِهِ ‏.‏ قَالَ حَسِبْتُهُ قَالَ كَأَنَّهُ شَنَّةٌ ‏.‏ قَالَ فَبَكَى رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ فَقَالَ لَهُ عُبَادَةُ بْنُ الصَّامِتِ: مَا هَذَا يَا رَسُولَ اللَّهِ؟ قَالَ: ‏ \"‏ الرَّحْمَةُ الَّتِي جَعَلَهَا اللَّهُ فِي بَنِي آدَمَ وَإِنَّمَا يَرْحَمُ اللَّهُ مِنْ عِبَادِهِ الرُّحَمَاءَ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْبُكَاءِ عَلَى الْمَيِّتِ"
+      },
+      "english": {
+        "hadith": "“The son of one of the daughters of the Messenger of Allah (ﷺ) was dying. She sent for him, asking him to come to her, and he sent word to her, saying: ‘To Allah belongs what He has taken and to Him belongs what He has given. Everything has an appointed time with Him, so be patient and seek reward.’ But she sent for him again, adjuring him to come. So the Messenger of Allah (ﷺ) got up, and I got up with him, as did Mu’adh bin Jabal, Ubayy bin Ka’b and ‘Ubadah bin Samit. When we entered they handed the child to the Messenger of Allah (ﷺ), and his soul was rattling in his chest.” I think he was that it was like a water skin. “The Messenger of Allah (ﷺ) wept, and ‘Ubadah bin Samit said to him: ‘What is this, O Messenger of Allah?’ He said: ‘It is compassion which Allah has created in the son of Adam. Allah only shows mercy to those of His slaves who are compassionate.’”",
+        "heading": "Chapter: What was narrated concerning weeping for the deceased",
+        "narrator": "Usamah bin Zaid said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1588",
+      "inBookRef": "Book 6, Hadith 156",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47543,
+      "hadithNumber": "1589",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا سُوَيْدُ بْنُ سَعِيدٍ، حَدَّثَنَا يَحْيَى بْنُ سُلَيْمٍ، عَنِ ابْنِ خُثَيْمٍ، عَنْ شَهْرِ بْنِ حَوْشَبٍ، عَنْ أَسْمَاءَ بِنْتِ يَزِيدَ، قَالَتْ لَمَّا تُوُفِّيَ ابْنُ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ إِبْرَاهِيمُ بَكَى رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ فَقَالَ لَهُ الْمُعَزِّي - إِمَّا أَبُو بَكْرٍ وَإِمَّا عُمَرُ - أَنْتَ أَحَقُّ مَنْ عَظَّمَ اللَّهَ حَقَّهُ ‏.‏ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ تَدْمَعُ الْعَيْنُ وَيَحْزَنُ الْقَلْبُ وَلاَ نَقُولُ مَا يُسْخِطُ الرَّبَّ لَوْلاَ أَنَّهُ وَعْدٌ صَادِقٌ وَمَوْعُودٌ جَامِعٌ وَأَنَّ الآخِرَ تَابِعٌ لِلأَوَّلِ لَوَجَدْنَا عَلَيْكَ يَا إِبْرَاهِيمُ أَفْضَلَ مِمَّا وَجَدْنَا وَإِنَّا بِكَ لَمَحْزُونُونَ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْبُكَاءِ عَلَى الْمَيِّتِ"
+      },
+      "english": {
+        "hadith": "“When Ibrahim, the son of the Messenger of Allah (ﷺ), died, the Messenger of Allah (ﷺ) wept. The one who was consoling him, either Abu Bakr or ‘Umar, said to him: ‘You are indeed the best of those who glorify Allah with what is due to him.’ The Messenger of Allah (ﷺ) said: ‘The eye weeps and the heart grieves, but we do not say anything that angers the Lord. Were it not that death is something that inevitably comes to all, and that the latter will surely join the former, then we would have been more than we are, verily we grieve for you.’”",
+        "heading": "Chapter: What was narrated concerning weeping for the deceased",
+        "narrator": "It was narrated that Asma’ bint Yazid said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1589",
+      "inBookRef": "Book 6, Hadith 157",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25944,
+      "hadithNumber": "1590",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا إِسْحَاقُ بْنُ مُحَمَّدٍ الْفَرْوِيُّ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ عُمَرَ، عَنْ إِبْرَاهِيمَ بْنِ مُحَمَّدِ بْنِ عَبْدِ اللَّهِ بْنِ جَحْشٍ، عَنْ أَبِيهِ، عَنْ حَمْنَةَ بِنْتِ جَحْشٍ، أَنَّهُ قِيلَ لَهَا قُتِلَ أَخُوكِ ‏.‏ فَقَالَتْ رَحِمَهُ اللَّهُ وَإِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ ‏.‏ قَالُوا قُتِلَ زَوْجُكِ ‏.‏ قَالَتْ وَاحُزْنَاهُ ‏.‏ فَقَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِنَّ لِلزَّوْجِ مِنَ الْمَرْأَةِ لَشُعْبَةً مَا هِيَ لِشَىْءٍ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْبُكَاءِ عَلَى الْمَيِّتِ"
+      },
+      "english": {
+        "hadith": "“Your brother has been killed.” She said: “May Allah have mercy on him. Inna lillahi wa inna ilayhi raji’un (Truly, to Allah we belong and truly, to Him we shall return).” They said: “Your husband has been killed.” She said: “O grief!” The Messenger of Allah (ﷺ) said: “The woman has a strong love for her husband, which she does not have for anything else.”",
+        "heading": "Chapter: What was narrated concerning weeping for the deceased",
+        "narrator": "It was narrated from Hamnah bint Jahsh that it was said to her:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1590",
+      "inBookRef": "Book 6, Hadith 158",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47544,
+      "hadithNumber": "1591",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هَارُونُ بْنُ سَعِيدٍ الْمِصْرِيُّ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ وَهْبٍ، أَنْبَأَنَا أُسَامَةُ بْنُ زَيْدٍ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ مَرَّ بِنِسَاءِ عَبْدِ الأَشْهَلِ يَبْكِينَ هَلْكَاهُنَّ يَوْمَ أُحُدٍ فَقَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ لَكِنَّ حَمْزَةَ لاَ بَوَاكِيَ لَهُ ‏\"‏ ‏.‏ فَجَاءَ نِسَاءُ الأَنْصَارِ يَبْكِينَ حَمْزَةَ فَاسْتَيْقَظَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ فَقَالَ ‏\"‏ وَيْحَهُنَّ مَا انْقَلَبْنَ بَعْدُ؟ مُرُوهُنَّ فَلْيَنْقَلِبْنَ وَلاَ يَبْكِينَ عَلَى هَالِكٍ بَعْدَ الْيَوْمِ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْبُكَاءِ عَلَى الْمَيِّتِ"
+      },
+      "english": {
+        "hadith": "“But there is no one to weep for Hamzah.” So the women of Ansar started to weep for Hamzah. The Messenger of Allah (ﷺ) woke up and said, ‘Woe to them, have they not gone home yet? Tell them to go home and not to weep for anyone who dies after this day.’”",
+        "heading": "Chapter: What was narrated concerning weeping for the deceased",
+        "narrator": "It was narrated from Ibn ‘Umar that the Messenger of Allah (ﷺ) passed by some women of ‘Abdul-Ashhal who were weeping for their slain on the Day of Uhud. The Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1591",
+      "inBookRef": "Book 6, Hadith 159",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47545,
+      "hadithNumber": "1592",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا سُفْيَانُ، عَنْ إِبْرَاهِيمَ الْهَجَرِيِّ، عَنِ ابْنِ أَبِي أَوْفَى، قَالَ نَهَى رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ عَنِ الْمَرَاثِي ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْبُكَاءِ عَلَى الْمَيِّتِ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) forbade eulogies.”",
+        "heading": "Chapter: What was narrated concerning weeping for the deceased",
+        "narrator": "It was narrated that Ibn Abi Awfa said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1592",
+      "inBookRef": "Book 6, Hadith 160",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25947,
+      "hadithNumber": "1593",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا شَاذَانُ، ح: وَحَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، وَمُحَمَّدُ بْنُ الْوَلِيدِ، قَالاَ: حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، ح: وَحَدَّثَنَا نَصْرُ بْنُ عَلِيٍّ، حَدَّثَنَا عَبْدُ الصَّمَدِ، وَوَهْبُ بْنُ جَرِيرٍ، قَالُوا: حَدَّثَنَا شُعْبَةُ، عَنْ قَتَادَةَ، عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، عَنِ ابْنِ عُمَرَ، عَنْ عُمَرَ بْنِ الْخَطَّابِ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ: ‏ \"‏ الْمَيِّتُ يُعَذَّبُ بِمَا نِيحَ عَلَيْهِ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْمَيِّتِ يُعَذَّبُ بِمَا نِيحَ عَلَيْهِ"
+      },
+      "english": {
+        "hadith": "“The deceased is punished for the wailing over him.”",
+        "heading": "Chapter: What was narrated concerning the deceased being punished for the wailing over him",
+        "narrator": "It was narrated from ‘Umar bin Khattab that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1593",
+      "inBookRef": "Book 6, Hadith 161",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47546,
+      "hadithNumber": "1594",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا يَعْقُوبُ بْنُ حُمَيْدِ بْنِ كَاسِبٍ، حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ مُحَمَّدٍ الدَّرَاوَرْدِيُّ، حَدَّثَنَا أَسِيدُ بْنُ أَبِي أَسِيدٍ، عَنْ مُوسَى بْنِ أَبِي مُوسَى الأَشْعَرِيِّ، عَنْ أَبِيهِ، ‏.‏ أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ الْمَيِّتُ يُعَذَّبُ بِبُكَاءِ الْحَىِّ إِذَا قَالُوا وَاعَضُدَاهْ وَاكَاسِيَاهْ ‏.‏ وَانَاصِرَاهْ وَاجَبَلاَهْ وَنَحْوَ هَذَا - يُتَعْتَعُ وَيُقَالُ أَنْتَ كَذَلِكَ أَنْتَ كَذَلِكَ ‏\" ‏ ‏.‏ قَالَ أَسِيدٌ فَقُلْتُ سُبْحَانَ اللَّهِ إِنَّ اللَّهَ يَقُولُ ‏‏{وَلاَ تَزِرُ وَازِرَةٌ وِزْرَ أُخْرَى }‏ ‏.‏ قَالَ وَيْحَكَ أُحَدِّثُكَ أَنَّ أَبَا مُوسَى حَدَّثَنِي عَنْ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ فَتَرَى أَنَّ أَبَا مُوسَى كَذَبَ عَلَى النَّبِيِّ ـ صلى الله عليه وسلم ـ أَوْ تَرَى أَنِّي كَذَبْتُ عَلَى أَبِي مُوسَى؟",
+        "heading": "باب مَا جَاءَ فِي الْمَيِّتِ يُعَذَّبُ بِمَا نِيحَ عَلَيْهِ"
+      },
+      "english": {
+        "hadith": "“The deceased is punished for the weeping of the living. If they say: ‘O my strength, O he who clothed us, O my help, O my rock,’ and so on, he is rebuked and it is said: ‘Were you really like that? Were you really like that?’” Asid said: \"I said: 'Subhan-Allah! Allah says: \"And no bearer of burdens shall another's burden (35:18).\" He said: \"Woe to you, I tell you that Abu Musa narrated to me from the Messenger of Allah (ﷺ), and you think that Abu Musa was telling lies about the Prophet (ﷺ)? Or do you think that I am telling lies about Abu Musa?\"",
+        "heading": "Chapter: What was narrated concerning the deceased being punished for the wailing over him",
+        "narrator": "It was narrated from Asid bin Abu Asid, from Musa bin Abu Musa Ash’ari, from his father that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1594",
+      "inBookRef": "Book 6, Hadith 162",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47547,
+      "hadithNumber": "1595",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ عَمْرٍو، عَنِ ابْنِ أَبِي مُلَيْكَةَ، عَنْ عَائِشَةَ، قَالَتْ إِنَّمَا كَانَتْ يَهُودِيَّةٌ مَاتَتْ. فَسَمِعَهُمُ النَّبِيُّ ـ صلى الله عليه وسلم ـ يَبْكُونَ عَلَيْهَا قَالَ: ‏ \"‏ فَإِنَّ أَهْلَهَا يَبْكُونَ عَلَيْهَا وَإِنَّهَا تُعَذَّبُ فِي قَبْرِهَا ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْمَيِّتِ يُعَذَّبُ بِمَا نِيحَ عَلَيْهِ"
+      },
+      "english": {
+        "hadith": "“A Jewish woman had died, and the Prophet (ﷺ) heard the weeping for her. He said: ‘Her family is weeping for her, and she is being punished in her grave.’”",
+        "heading": "Chapter: What was narrated concerning the deceased being punished for the wailing over him",
+        "narrator": "It was narrated that ‘Aishah said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1595",
+      "inBookRef": "Book 6, Hadith 163",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47548,
+      "hadithNumber": "1596",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ رُمْحٍ، أَنْبَأَنَا اللَّيْثُ بْنُ سَعْدٍ، عَنْ يَزِيدَ بْنِ أَبِي حَبِيبٍ، عَنْ سَعْدِ بْنِ سِنَانٍ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ: قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِنَّمَا الصَّبْرُ عِنْدَ الصَّدْمَةِ الأُولَى ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الصَّبْرِ عَلَى الْمُصِيبَةِ"
+      },
+      "english": {
+        "hadith": "\"Patience should come with the first shock.\"",
+        "heading": "Chapter: What was narrated concerning bearing calamity with patience",
+        "narrator": "It was narrated from Anas bin Malik that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1596",
+      "inBookRef": "Book 6, Hadith 164",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47549,
+      "hadithNumber": "1597",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا إِسْمَاعِيلُ بْنُ عَيَّاشٍ، حَدَّثَنَا ثَابِتُ بْنُ عَجْلاَنَ، عَنِ الْقَاسِمِ، عَنْ أَبِي أُمَامَةَ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ: ‏ \"‏ يَقُولُ اللَّهُ سُبْحَانَهُ: ابْنَ آدَمَ إِنْ صَبَرْتَ وَاحْتَسَبْتَ عِنْدَ الصَّدْمَةِ الأُولَى لَمْ أَرْضَ لَكَ ثَوَابًا دُونَ الْجَنَّةِ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الصَّبْرِ عَلَى الْمُصِيبَةِ"
+      },
+      "english": {
+        "hadith": "“Allah says: ‘O son of Adam! If you are patient and seek reward at the moment of first shock, I will not approve of any reward for you less than Paradise.’”",
+        "heading": "Chapter: What was narrated concerning bearing calamity with patience",
+        "narrator": "It was narrated from Abu Umamah that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1597",
+      "inBookRef": "Book 6, Hadith 165",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47550,
+      "hadithNumber": "1598",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا يَزِيدُ بْنُ هَارُونَ، أَنْبَأَنَا عَبْدُ الْمَلِكِ بْنُ قُدَامَةَ الْجُمَحِيُّ، عَنْ أَبِيهِ، عَنْ عُمَرَ بْنِ أَبِي سَلَمَةَ، عَنْ أُمِّ سَلَمَةَ، أَنَّ أَبَا سَلَمَةَ، حَدَّثَهَا أَنَّهُ، سَمِعَ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ: ‏ \"‏ مَا مِنْ مُسْلِمٍ يُصَابُ بِمُصِيبَةٍ فَيَفْزَعُ إِلَى مَا أَمَرَ اللَّهُ بِهِ مِنْ قَوْلِهِ: إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ اللَّهُمَّ عِنْدَكَ احْتَسَبْتُ مُصِيبَتِي فَأْجُرْنِي فِيهَا وَعُضْنِي مِنْهَا - إِلاَّ آجَرَهُ اللَّهُ عَلَيْهَا وَعَاضَهُ خَيْرًا مِنْهَا ‏\" ‏ ‏.‏ قَالَتْ: فَلَمَّا تُوُفِّيَ أَبُو سَلَمَةَ ذَكَرْتُ الَّذِي حَدَّثَنِي عَنْ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ فَقُلْتُ: إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ اللَّهُمَّ عِنْدَكَ احْتَسَبْتُ مُصِيبَتِي هَذِهِ فَأْجُرْنِي عَلَيْهَا ‏.‏ فَإِذَا أَرَدْتُ أَنْ أَقُولَ وَعُضْنِي خَيْرًا مِنْهَا قُلْتُ فِي نَفْسِي: أُعَاضُ خَيْرًا مِنْ أَبِي سَلَمَةَ ؟ ثُمَّ قُلْتُهَا فَعَاضَنِي اللَّهُ مُحَمَّدًا ـ صلى الله عليه وسلم ـ ‏.‏ وَآجَرَنِي فِي مُصِيبَتِي ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الصَّبْرِ عَلَى الْمُصِيبَةِ"
+      },
+      "english": {
+        "hadith": "“There is no Muslim who is stricken with a calamity and reacts by saying as Allah has commanded: ‘Inna lillahi, wa inna ilayhi raji’un. Allahumma indaka ahtasabtu musibati, fajurni fiha, wa ‘awwidni minha (Truly, to Allah we belong and truly, to Him we shall return. O Allah, with You I seek reward for my calamity, so reward me for it and compensate me),’ but Allah will reward him for that and compensate him with something better than it.” She said: “When Abu Salamah died, I remembered what he had told me from the Messenger of Allah (ﷺ) and I said: ‘Inna lillahi, wa inna ilayhi raji’un. Allahumma indaka ahtasabtu musibati, fajurni alaiha (Truly, to Allah we belong and truly, to Him we shall return. O Allah, with You I seek reward for my calamity, so reward me for it).’ But when I wanted to say wa ‘awwidni minha (and compensate me with better), I said to myself: ‘How can I be compensated with something better than Abu Salamah?’ Then I said it, and Allah compensated me with Muhammad (ﷺ) and rewarded me for my calamity.”",
+        "heading": "Chapter: What was narrated concerning bearing calamity with patience",
+        "narrator": "It was narrated from Umm Salamah that Abu Salamah told her that he heard the Messenger of Allah (ﷺ) say:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1598",
+      "inBookRef": "Book 6, Hadith 166",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47551,
+      "hadithNumber": "1599",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا الْوَلِيدُ بْنُ عَمْرِو بْنِ السُّكَيْنِ، حَدَّثَنَا أَبُو هَمَّامٍ، حَدَّثَنَا مُوسَى بْنُ عُبَيْدَةَ، حَدَّثَنَا مُصْعَبُ بْنُ مُحَمَّدٍ، عَنْ أَبِي سَلَمَةَ بْنِ عَبْدِ الرَّحْمَنِ، عَنْ عَائِشَةَ، قَالَتْ فَتَحَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ بَابًا بَيْنَهُ وَبَيْنَ النَّاسِ أَوْ كَشَفَ سِتْرًا فَإِذَا النَّاسُ يُصَلُّونَ وَرَاءَ أَبِي بَكْرٍ فَحَمِدَ اللَّهَ عَلَى مَا رَأَى مِنْ حُسْنِ حَالِهِمْ رَجَاءَ أَنْ يَخْلُفَهُ اللَّهُ فِيهِمْ بِالَّذِي رَآهُمْ فَقَالَ ‏\"‏ يَا أَيُّهَا النَّاسُ أَيُّمَا أَحَدٍ مِنَ النَّاسِ أَوْ مِنَ الْمُؤْمِنِينَ أُصِيبَ بِمُصِيبَةٍ فَلْيَتَعَزَّ بِمُصِيبَتِهِ بِي عَنِ الْمُصِيبَةِ الَّتِي تُصِيبُهُ بِغَيْرِي فَإِنَّ أَحَدًا مِنْ أُمَّتِي لَنْ يُصَابَ بِمُصِيبَةٍ بَعْدِي أَشَدَّ عَلَيْهِ مِنْ مُصِيبَتِي ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الصَّبْرِ عَلَى الْمُصِيبَةِ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) opened a door that was between him and the people or drew back a curtain and he saw the people praying behind Abu Bakr. He praised Allah for what he saw of their good situation and hoped that Allah succeed him by what he saw in them.* He said: ‘O people, whoever among the people or among the believers is stricken with a calamity, then let him console himself with the loss of me, for no one among my nation will be stricken with any calamity worse than my loss.’”",
+        "heading": "Chapter: What was narrated concerning bearing calamity with patience",
+        "narrator": "It was narrated that ‘Aishah said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1599",
+      "inBookRef": "Book 6, Hadith 167",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47552,
+      "hadithNumber": "1600",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا وَكِيعُ بْنُ الْجَرَّاحِ، عَنْ هِشَامِ بْنِ زِيَادٍ، عَنْ أُمِّهِ، عَنْ فَاطِمَةَ بِنْتِ الْحُسَيْنِ، عَنْ أَبِيهَا، قَالَ قَالَ النَّبِيُّ ـ صلى الله عليه وسلم ـ ‏ \"‏ مَنْ أُصِيبَ بِمُصِيبَةٍ فَذَكَرَ مُصِيبَتَهُ فَأَحْدَثَ اسْتِرْجَاعًا - وَإِنْ تَقَادَمَ عَهْدُهَا - كَتَبَ اللَّهُ لَهُ مِنَ الأَجْرِ مِثْلَهُ يَوْمَ أُصِيبَ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الصَّبْرِ عَلَى الْمُصِيبَةِ"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said: “Whoever was stricken with a calamity and when he remembers it he says ‘Inna lillahi, wa inna ilayhi raji’un (Truly, to Allah we belong and truly, to Him we shall return),’ even though it happened a long time ago, Allah will record for him a reward like that of the day it befell him.”",
+        "heading": "Chapter: What was narrated concerning bearing calamity with patience",
+        "narrator": "It was narrated from Fatimah bint Husain that her father said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1600",
+      "inBookRef": "Book 6, Hadith 168",
+      "gradeArabic": ""
+    }
+  ]
+}

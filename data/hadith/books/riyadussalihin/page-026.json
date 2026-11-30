@@ -1,0 +1,1265 @@
+{
+  "book": {
+    "slug": "riyadussalihin",
+    "name": "Riyad as-Salihin",
+    "arabicName": "رياض الصالحين",
+    "languagePair": "arabic_english",
+    "hadithCount": 1896
+  },
+  "page": 26,
+  "perPage": 50,
+  "total": 1896,
+  "totalPages": 38,
+  "hadiths": [
+    {
+      "id": 1251,
+      "hadithNumber": "1251",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن عباس رضي الله عنهما أن رسول الله صلى الله عليه وسلم صام يوم عاشوراء، وأمر بصيامه‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏",
+        "heading": "- باب فضل صوم يوم عرفة وعاشوراء وتاسوعاء‏:"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) observed Saum (fasting) on the day of 'Ashura' and commanded us to fast on this day.\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: The Excellence of Observing Saum on the Day of 'Arafah, 'Ashura' and Tasu'a (i.e., 9th of Muharram)",
+        "narrator": "Ibn 'Abbas (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1251",
+      "inBookRef": "Book 8, Hadith 261",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1252,
+      "hadithNumber": "1252",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي قتادة رضي الله عنه أن رسول الله صلى الله عليه وسلم سئل عن صيام يوم عاشوراء فقال‏:‏ ‏ \"‏يكفر السنة الماضية‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل صوم يوم عرفة وعاشوراء وتاسوعاء‏:"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) was asked about observing As-Saum (the fast) on the tenth day of Muharram, and he replied, \"It is an expiation for the sins of the preceding year.\"\n[Muslim].",
+        "heading": "Chapter: The Excellence of Observing Saum on the Day of 'Arafah, 'Ashura' and Tasu'a (i.e., 9th of Muharram)",
+        "narrator": "Abu Qatadah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1252",
+      "inBookRef": "Book 8, Hadith 262",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1253,
+      "hadithNumber": "1253",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن عباس رضي الله عنهما قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ ‏ \"‏لئن بقيت إلى قابل لأصومن التاسع‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل صوم يوم عرفة وعاشوراء وتاسوعاء‏:"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"If I remain alive till the next year, I shall also observe fast on the ninth of Muharram.\"\n[Muslim].",
+        "heading": "Chapter: The Excellence of Observing Saum on the Day of 'Arafah, 'Ashura' and Tasu'a (i.e., 9th of Muharram)",
+        "narrator": "Ibn 'Abbas (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1253",
+      "inBookRef": "Book 8, Hadith 263",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1254,
+      "hadithNumber": "1254",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن أبي أيوب رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏من صام رمضان ثم أتبعه بست من شوال كان كصيام الدهر‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب استحباب صوم ستة أيام من شوال‏:‏"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"He who observes As-Saum (the fasts) in the month of Ramadan, and also observes As-Saum for six days in the month of Shawwal, it is as if he has observed As-Saum for the whole year.\"\n[Muslim].",
+        "heading": "Chapter: The Desirability of Fasting six Days in the Month of Shawwal",
+        "narrator": "Abu Ayyub (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1254",
+      "inBookRef": "Book 8, Hadith 264",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1255,
+      "hadithNumber": "1255",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن أبي قتادة رضي الله عنه أن رسول الله صلى الله عليه وسلم‏:‏ سئل عن صوم يوم الاثنين فقال‏:‏ ‏ \"‏ذلك يوم ولدت فيه، ويوم بعثت أو أنزل علي فيه‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب استحباب صوم الاثنين والخميس‏:‏"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) was asked about fasting on Mondays. He said, \"That is the day on which I was born and the day on which I received Revelation.\"\n[Muslim].",
+        "heading": "Chapter: The Desirability of Observing Saum (Fasting) on Monday and Thursday",
+        "narrator": "Abu Qatadah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1255",
+      "inBookRef": "Book 8, Hadith 265",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1256,
+      "hadithNumber": "1256",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه عن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏ تعرض الأعمال يوم الاثنين والخميس، فأحب أن يعرض عملي وأنا صائم‏\"‏ ‏(‏‏(‏رواه الترمذي وقال‏:‏ حديث حسن، ورواه مسلم بغير ذكر الصوم‏)‏‏)‏‏.‏",
+        "heading": "- باب استحباب صوم الاثنين والخميس‏:‏"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Deeds of people are presented (to Allah) on Mondays and Thursdays. So I like that my actions be presented while I am fasting.\"\n[At-Tirmidhi].",
+        "heading": "Chapter: The Desirability of Observing Saum (Fasting) on Monday and Thursday",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1256",
+      "inBookRef": "Book 8, Hadith 266",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1257,
+      "hadithNumber": "1257",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عائشة رضي الله عنها قالت‏:‏ كان رسول الله صلى الله عليه وسلم يتحرى صوم الاثنين والخميس‏.‏ ‏(‏‏(‏رواه الترمذي وقال حديث حسن‏)‏‏)‏‏.‏",
+        "heading": "- باب استحباب صوم الاثنين والخميس‏:‏"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) used to observe fast on Mondays and Thursdays.\n[At-Tirmidhi].",
+        "heading": "Chapter: The Desirability of Observing Saum (Fasting) on Monday and Thursday",
+        "narrator": "'Aishah (May Allah be pleased with her)u reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1257",
+      "inBookRef": "Book 8, Hadith 267",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1258,
+      "hadithNumber": "1258",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه قال‏:‏ أوصاني خليلي صلى الله عليه وسلم بثلاث‏:‏ صيام ثلاثة أيام من كل شهر، وركعتي الضحى وأن أوتر قبل أن أنام‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏",
+        "heading": "- باب استحباب صوم ثلاثة أيام من كل شهر‏:"
+      },
+      "english": {
+        "hadith": "My friend (the Messenger of Allah) (ﷺ) directed me to observe fast for three days in every month, to perform two Rak'ah (optional) Duha prayer at forenoon and to perform the Witr prayer before going to bed.\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: The Desirability of Observing Three Days of Fasting in Every Month",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1258",
+      "inBookRef": "Book 8, Hadith 268",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1259,
+      "hadithNumber": "1259",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي الدرداء رضي الله عنه قال‏:‏ أوصاني حبيبي، صلى الله عليه وسلم بثلاث لن أدعهن ما عشت‏:‏ بصيام ثلاثة أيام من كل شهر، وصلاة الضحى، وبأن لا أنام حتى أوتر‏.‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب استحباب صوم ثلاثة أيام من كل شهر‏:"
+      },
+      "english": {
+        "hadith": "My friend (the Messenger of Allah) (ﷺ) directed me to observe Saum (fasting) for three days in every month, to perform two Rak'ah (optional) Duha prayer at forenoon, and to perform the Witr prayer before going to bed.\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: The Desirability of Observing Three Days of Fasting in Every Month",
+        "narrator": "Abud-Darda (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1259",
+      "inBookRef": "Book 8, Hadith 269",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1260,
+      "hadithNumber": "1260",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عبد الله بن عمرو بن العاص، رضي الله عنهما، قال‏:‏ قال رسول الله‏:‏ ‏ \"‏صوم ثلاثة أيام من كل شهر صوم الدهر كله‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏",
+        "heading": "- باب استحباب صوم ثلاثة أيام من كل شهر‏:"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Observing Saum (fasting) on three days of every month is equivalent to a full month's fasting.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: The Desirability of Observing Three Days of Fasting in Every Month",
+        "narrator": "'Abdullah bin 'Amr bin Al-'As (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1260",
+      "inBookRef": "Book 8, Hadith 270",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1261,
+      "hadithNumber": "1261",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن معاذة العدوية أنها سألت عائشة رضي الله عنها‏:‏ أكان رسول الله صلى الله عليه وسلم يصوم من كل شهر ثلاثة أيام، فقالت‏:‏ نعم‏.‏ فقلت‏:‏ من أي الشهر كان يصوم‏؟‏ قالت‏:‏ لم يكن يبالي من أي الشهر يصوم‏.‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب استحباب صوم ثلاثة أيام من كل شهر‏:"
+      },
+      "english": {
+        "hadith": "I asked 'Aishah (May Allah be pleased with her). Did the Messenger of Allah (ﷺ) use to observe three days of Saum (fasting) in every month?\" She replied, \"Yes.\" I asked, \"On which days in the month did he observed fast?\" She replied that he did not mind on which days of the month he observed fast.\n[Muslim].",
+        "heading": "Chapter: The Desirability of Observing Three Days of Fasting in Every Month",
+        "narrator": "Mu'adhah Al-'Adawiyah (May Allah be pleased with her) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1261",
+      "inBookRef": "Book 8, Hadith 271",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1262,
+      "hadithNumber": "1262",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي ذر رضي الله عنه، قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ ‏ \"‏إذا صمت من الشهر ثلاثًا، فصم ثلاث عشرة، وأربع عشرة وخمس عشرة‏\"‏ رواه الترمذي وقال‏:‏ حديث حسن‏.‏",
+        "heading": "- باب استحباب صوم ثلاثة أيام من كل شهر‏:"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"If you want to observe Saum on three days in a month, then fast on the thirteenth, fourteenth and fifteenth of the (lunar) month.\"\n[At-Tirmidhi].",
+        "heading": "Chapter: The Desirability of Observing Three Days of Fasting in Every Month",
+        "narrator": "Abu Dharr (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1262",
+      "inBookRef": "Book 8, Hadith 272",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1263,
+      "hadithNumber": "1263",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن قتادة بن ملحان، رضي الله عنه، قال‏:‏ كان رسول الله صلى الله عليه وسلم يأمرنا بصيام أيام البيض‏:‏ ثلاث عشرة، وأربع شعرة وخمس عشرة‏.‏ ‏(‏‏(‏رواه أبو داود‏.‏",
+        "heading": "- باب استحباب صوم ثلاثة أيام من كل شهر‏:"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) directed us to observe Saum (fasting) on the thirteenth, fourteenth and fifteenth of the (lunar) month.\n[Abu Dawud].",
+        "heading": "Chapter: The Desirability of Observing Three Days of Fasting in Every Month",
+        "narrator": "Qatadah bin Milhan (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1263",
+      "inBookRef": "Book 8, Hadith 273",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1264,
+      "hadithNumber": "1264",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن عباس، رضي الله عنهما، قال‏:‏ كان رسول الله صلى الله عليه وسلم ‏ \"‏لا يفطر أيام البيض في حضر ولا سفر‏\"‏ ‏(‏‏(‏رواه النسائي بإسناد حسن‏)‏‏)‏‏.‏",
+        "heading": "- باب استحباب صوم ثلاثة أيام من كل شهر‏:"
+      },
+      "english": {
+        "hadith": "It was the practice of the Messenger of Allah (ﷺ) to not to omit fast on 'bright days' whether he was staying at a place or on a journey.\n[An-Nasa'i].",
+        "heading": "Chapter: The Desirability of Observing Three Days of Fasting in Every Month",
+        "narrator": "Ibn 'Abbas (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1264",
+      "inBookRef": "Book 8, Hadith 274",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1265,
+      "hadithNumber": "1265",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن زيد بن خالد الجهني، رضي الله عنه عن النبي صلى الله عليه وسلم قال‏:‏ ‏ \"‏من فطر صائمًا، كان له مثل أجره غير أنه لا ينقص من أجر الصائم شيء‏\"‏ ‏(‏‏(‏رواه الترمذي وقال‏:‏ حديث حسن صحيح‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل من فطر صائمًا، وفضل الصائم الذي يؤكل عنده ودعاء الآكل للمأكول عنده‏:"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"He who provides a fasting person something with which to break his fast, will earn the same reward as the one who was observing the fast, without diminishing in any way the reward of the latter.\"\n[At-Tirmidhi].",
+        "heading": "Chapter: The Merit of Providing something to the Person Observing Saum (Fasting) for breaking the Fast",
+        "narrator": "Zaid bin Khalid Al-Juhani (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1265",
+      "inBookRef": "Book 8, Hadith 275",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1266,
+      "hadithNumber": "1266",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أم عمارة الأنصارية، رضي الله عنها أن النبي صلى الله عليه وسلم دخل عليها فقدمت إليه طعامًا فقال ‏\"‏ كلي‏\"‏ فقالت‏:‏ إني صائمة، فقال رسول الله صلى الله عليه وسلم‏:‏ ‏\"‏إن الصائم تصلي عليه الملائكة إذا أكل عنده حتى يفرغوا‏\"‏ وربما قال‏:‏ ‏\"‏حتى يشبعوا‏\"‏ ‏(‏‏(‏رواه الترمذي وقال‏:‏ حديث حسن‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل من فطر صائمًا، وفضل الصائم الذي يؤكل عنده ودعاء الآكل للمأكول عنده‏:"
+      },
+      "english": {
+        "hadith": "Once the Prophet (ﷺ) visited us and I served him some food. He (ﷺ) asked me to eat. I replied that I was observing (optional) fast. He (ﷺ) said, \"When people eat by a person observing fast, the angels keep asking Allah's forgiveness for that person until they have had their fill.\"\n[At-Tirmidhi].",
+        "heading": "Chapter: The Merit of Providing something to the Person Observing Saum (Fasting) for breaking the Fast",
+        "narrator": "Umm 'Umarah Al-Ansariyah (May Allah be pleased with her) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1266",
+      "inBookRef": "Book 8, Hadith 276",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1267,
+      "hadithNumber": "1267",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أنس رضي الله عنه أن النبي صلى الله عليه وسلم جاء إلى سعد بن عبادة رضي الله عنه فجاء بخبز وزيت، فأكل ثم قال النبي صلى الله عليه وسلم‏:‏ ‏ \"‏أفطر عندكم الصائمون وأكل طعامكم الأبرار وصلت عليكم الملائكة‏\"‏‏.‏ ‏(‏‏(‏رواه أبو داود بإسناد صحيح‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل من فطر صائمًا، وفضل الصائم الذي يؤكل عنده ودعاء الآكل للمأكول عنده‏:"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) came to visit Sa'd bin 'Ubadah (May Allah be pleased with him) who presented bread and olive oil to him. The Prophet (ﷺ) ate it and said, \"The observers of fast have broken their fast with you (this is the literal translation, but the meaning is: 'May Allah reward you for providing a fasting people with food to break their fast'); the pious people have eat your food and the angels invoked blessings on you.\"\n[Abu Dawud].",
+        "heading": "Chapter: The Merit of Providing something to the Person Observing Saum (Fasting) for breaking the Fast",
+        "narrator": "Anas (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1267",
+      "inBookRef": "Book 8, Hadith 277",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1268,
+      "hadithNumber": "1268",
+      "chapterId": "9",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن ابن عمر رضي الله عنهما، قال‏:‏ كان رسول الله صلى الله عليه وسلم يعتكف العشر الأواخر من رمضان‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏",
+        "heading": "- باب الاعتكاف في رمضان"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) used to observe I`tikaf in the last ten days of Ramadan.\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: I'tikaf (Seclusion in the Mosque) in the Month of Ramadan",
+        "narrator": "Ibn `Umar (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب الاعتكاف",
+        "english": "The Book of I'tikaf"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1268",
+      "inBookRef": "Book 9, Hadith 1",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1269,
+      "hadithNumber": "1269",
+      "chapterId": "9",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عائشة رضي الله عنها أن النبي صلى الله عليه وسلم كان يعتكف العشر الأواخر من رمضان، حتى توفاه الله، تعالى ثم اعتكف أزواجه من بعده‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏",
+        "heading": "- باب الاعتكاف في رمضان"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) used to engage himself in I'tikaf (seclusion for prayers) in the mosque during the last ten nights of Ramadan till he passed away; thereafter, his wives followed this practice after him.\n[Al- Bukhari and Muslim].",
+        "heading": "Chapter: I'tikaf (Seclusion in the Mosque) in the Month of Ramadan",
+        "narrator": "'Aishah (May Allah be pleased with her) reported:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب الاعتكاف",
+        "english": "The Book of I'tikaf"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1269",
+      "inBookRef": "Book 9, Hadith 2",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1270,
+      "hadithNumber": "1270",
+      "chapterId": "9",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه قال‏:‏ كان النبي صلى الله عليه وسلم يعتكف في كل رمضان عشرة أيام، فلما كان العام الذي قبض فيه اعتكف عشرين يومًا ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب الاعتكاف في رمضان"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) used to observe I'tikaf every year (during Ramadan) for ten days; in the year in which he passed away, he observed I'tikaf for twenty days.\n[Al-Bukhari].",
+        "heading": "Chapter: I'tikaf (Seclusion in the Mosque) in the Month of Ramadan",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب الاعتكاف",
+        "english": "The Book of I'tikaf"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1270",
+      "inBookRef": "Book 9, Hadith 3",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1271,
+      "hadithNumber": "1271",
+      "chapterId": "10",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن عمر رضي الله عنهما أن رسول الله صلى الله عليه وسلم قال‏:‏ بني الإسلام على خمس‏:‏ شهادة أن لا إله إلى الله وأن محمدًا رسول الله، وإقام الصلاة، وإيتاء الزكاة، وحج البيت، وصوم رمضان‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏",
+        "heading": "- باب وجوب الحج وفضله"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"(The superstructure of) Islam is based on five (pillars), testifying the fact that La ilaha illallah wa anna Muhammad-ar-Rasul-ullah [there is no true god except Allah, and Muhammad ((ﷺ)) is the Messenger of Allah], establishing As- Salat (the prayers), paying Zakat (poor due), the pilgrimage to the House [of Allah (Ka'bah)], and the Saum (fasting) during the month of Ramadan.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: The Obligation of Hajj (Pilgrimage) and its Excellence",
+        "narrator": "Ibn 'Umar (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "10",
+        "arabic": "كتاب الحج",
+        "english": "The Book of Hajj"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1271",
+      "inBookRef": "Book 10, Hadith 1",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1272,
+      "hadithNumber": "1272",
+      "chapterId": "10",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه قال‏:‏ خطبنا رسول الله صلى الله عليه وسلم فقال‏:‏ ‏\"‏يا أيها الناس إن الله قد فرض عليكم الحج فحجوا‏\"‏ فقال رجل‏:‏ أكل عام يا رسول الله‏؟‏ فسكت، حتى قالها ثلاثًا فقال رسول الله صلى الله عليه وسلم ‏:‏ ‏\"‏لو قلت نعم لوجبت، ولما استطعتم‏\"‏ ثم قال‏:‏ ‏\"‏ذروني ما تركتكم، فإنما هلك من كان قبلكم بكثرة سؤالهم، واختلافهم على أنبيائهم، فإذا أمرتكم بشيء فأتوا منه ما استطعتم، وإذا نهيتكم عن شيء فدعوه‏\"‏‏.‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب وجوب الحج وفضله"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) delivered a Khutbah and said, \"O people! Hajj (pilgrimage to the House of Allah) has been made incumbent upon you, so perform Hajj.\" A man inquired: \"O Messenger of Allah, is it prescribed every year?\" He (ﷺ) remained silent till the man repeated it thrice. Then he (ﷺ) said, \"Had I replied in the affirmative, it would have surely become obligatory, and you would not have been able to fulfill it.\" Afterwards he said, \"Do not ask me so long as I do not impose anything upon you, because those who were before you were destroyed on account of their frequent questioning and their disagreement with their Prophets. So when I order you to do something, do it as far as you can; and when I forbid you from doing anything, eschew it.\"\n[Muslim].",
+        "heading": "Chapter: The Obligation of Hajj (Pilgrimage) and its Excellence",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "10",
+        "arabic": "كتاب الحج",
+        "english": "The Book of Hajj"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1272",
+      "inBookRef": "Book 10, Hadith 2",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1273,
+      "hadithNumber": "1273",
+      "chapterId": "10",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه قال‏:‏ سئل النبي صلى الله عليه وسلم أي العمل أفضل‏؟‏ قال‏:‏ ‏\"‏إيمان بالله ورسوله‏\"‏ قيل‏:‏ ثم ماذا‏؟‏ قال‏:‏ ‏\"‏الجهاد في سبيل الله‏\"‏ قيل ثم ماذا‏؟‏ قال‏:‏ ‏\"‏حج مبرور‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏\n‏\"‏المبرور‏\"‏ هو الذي لا يرتكب صاحبه فيه معصية‏.‏",
+        "heading": "- باب وجوب الحج وفضله"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) was asked: \"Which deed is the best?\" He (ﷺ) replied, \"Faith in Allah and His Messenger.\" Then he was asked: \"What is next?\" He replied, \"Jihad (holy fighting) in the Cause of Allah.\" Then he was asked, \"What is after that?\" He (ﷺ) replied, \"Hajj Mabrur (an accepted pilgrimage).\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: The Obligation of Hajj (Pilgrimage) and its Excellence",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "10",
+        "arabic": "كتاب الحج",
+        "english": "The Book of Hajj"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1273",
+      "inBookRef": "Book 10, Hadith 3",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1274,
+      "hadithNumber": "1274",
+      "chapterId": "10",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه قال سمعت رسول الله صلى الله عليه وسلم يقول‏:‏ ‏ \"‏من حج، فلم يرفث ولم يفسق، رجع كيوم ولدته أمه‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏",
+        "heading": "- باب وجوب الحج وفضله"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Whoever performs Hajj (pilgrimage) and does not have sexual relations (with his wife), nor commits sin, nor disputes unjustly (during Hajj), then he returns from Hajj as pure and free from sins as on the day on which his mother gave birth to him.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: The Obligation of Hajj (Pilgrimage) and its Excellence",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "10",
+        "arabic": "كتاب الحج",
+        "english": "The Book of Hajj"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1274",
+      "inBookRef": "Book 10, Hadith 4",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1275,
+      "hadithNumber": "1275",
+      "chapterId": "10",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏العمرة إلى العمرة كفارة لما بينهما، والحج المبرور ليس له جزاء إلا الجنة‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏",
+        "heading": "- باب وجوب الحج وفضله"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"(The performance of) 'Umrah is an expiation for the sins committed between it and the previous 'Umrah; and the reward of Hajj Mabrur (i.e., one accepted) is nothing but Jannah.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: The Obligation of Hajj (Pilgrimage) and its Excellence",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "10",
+        "arabic": "كتاب الحج",
+        "english": "The Book of Hajj"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1275",
+      "inBookRef": "Book 10, Hadith 5",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1276,
+      "hadithNumber": "1276",
+      "chapterId": "10",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عائشة رضي الله عنها قالت‏:‏ قلت يا رسول الله نرى الجهاد أفضل العمل، أفلا نجاهد‏؟‏ فقال‏:‏ ‏:‏ ‏ \"‏لَكُنّ أفضل الجهاد حج مبرور‏\"‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب وجوب الحج وفضله"
+      },
+      "english": {
+        "hadith": "I said: \"O Messenger of Allah! We consider Jihad as the best deed, should we not then go for Jihad?\" The Messenger of Allah (ﷺ) said, \"The best Jihad for you women is Hajj Mabrur (i.e., one accepted by Allah).\"\n[Al-Bukhari].",
+        "heading": "Chapter: The Obligation of Hajj (Pilgrimage) and its Excellence",
+        "narrator": "'Aishah (May Allah be pleased with her) reported:"
+      },
+      "chapter": {
+        "number": "10",
+        "arabic": "كتاب الحج",
+        "english": "The Book of Hajj"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1276",
+      "inBookRef": "Book 10, Hadith 6",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1277,
+      "hadithNumber": "1277",
+      "chapterId": "10",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنها أن رسول الله صلى الله عليه وسلم، قال‏:‏ ‏ \"‏ما من يوم أكثر من أن يعتق الله فيه عبدًا من النار من يوم عرفة‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب وجوب الحج وفضله"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"There is no day on which Allah sets free more slaves from Hell than He does on the Day of 'Arafah.\"\n[Muslim].",
+        "heading": "Chapter: The Obligation of Hajj (Pilgrimage) and its Excellence",
+        "narrator": "'Aishah (May Allah be pleased with her) reported:"
+      },
+      "chapter": {
+        "number": "10",
+        "arabic": "كتاب الحج",
+        "english": "The Book of Hajj"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1277",
+      "inBookRef": "Book 10, Hadith 7",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1278,
+      "hadithNumber": "1278",
+      "chapterId": "10",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن عباس رضي الله عنهما، أن النبي صلى الله عليه وسلم قال‏:‏ ‏ \"‏عمرة في رمضان تعدل عمرة أو حجة معي‏\"‏‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏",
+        "heading": "- باب وجوب الحج وفضله"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"(The performance of) 'Umrah during Ramadan is equal to Hajj (pilgrimage).\" Or said, \"Equal to the performance of Hajj with me.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: The Obligation of Hajj (Pilgrimage) and its Excellence",
+        "narrator": "Ibn 'Abbas (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "10",
+        "arabic": "كتاب الحج",
+        "english": "The Book of Hajj"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1278",
+      "inBookRef": "Book 10, Hadith 8",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1279,
+      "hadithNumber": "1279",
+      "chapterId": "10",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه أن امرأة قالت‏:‏ يا رسول الله إن فريضة الله على عباده في الحج، أدركت أبي شيخًا كبيرًا، لا يثبت على الراحلة، أفأحج عنه‏؟‏ قال‏:‏ ‏ \"‏نعم‏\"‏‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏",
+        "heading": "- باب وجوب الحج وفضله"
+      },
+      "english": {
+        "hadith": "A woman came to the Messenger of Allah (ﷺ) and said, \"Allah's obligation upon His slaves has become obligatory on my father in his old age. My father is very old and incapable of riding. May I perform Hajj on his behalf?\" He (ﷺ) said, \"Yes.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: The Obligation of Hajj (Pilgrimage) and its Excellence",
+        "narrator": "Ibn 'Abbas (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "10",
+        "arabic": "كتاب الحج",
+        "english": "The Book of Hajj"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1279",
+      "inBookRef": "Book 10, Hadith 9",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1280,
+      "hadithNumber": "1280",
+      "chapterId": "10",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن لقيط بن عامر رضي الله عنه أنه أتى النبي صلى الله عليه وسلم فقال‏:‏ إن أبي شيخ كبير لا يستطيع الحج ولا العمرة، ولا الظعن قال‏:‏ ‏ \"‏حج عن أبيك واعتمر‏\"‏ ‏(‏‏(‏رواه أبو داود والترمذي وقال‏:‏ حديث حسن صحيح‏.‏ ‏)‏‏)‏‏.‏",
+        "heading": "- باب وجوب الحج وفضله"
+      },
+      "english": {
+        "hadith": "I came to the Prophet (ﷺ) and said: \"My father is a very old man and does not have strength to perform Hajj (pilgrimage) or 'Umrah or to undertake the journey.\" The Prophet (ﷺ) said, \"Perform Hajj and 'Umrah on behalf of your father.\"\n[Abu Dawud and At- Tirmidhi].",
+        "heading": "Chapter: The Obligation of Hajj (Pilgrimage) and its Excellence",
+        "narrator": "Laqit bin 'Amir (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "10",
+        "arabic": "كتاب الحج",
+        "english": "The Book of Hajj"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1280",
+      "inBookRef": "Book 10, Hadith 10",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1281,
+      "hadithNumber": "1281",
+      "chapterId": "10",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن السائب بن يزيد رضي الله عنه، قال‏:‏ حج بي مع رسول الله صلى الله عليه وسلم في حجة الوداع وأنا ابن سبع سنين‏.‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب وجوب الحج وفضله"
+      },
+      "english": {
+        "hadith": "I was seven years old when I was taken to perform Hajj (pilgrimage). This was during the time the Messenger of Allah (ﷺ) performed the Hajjat-ul-Wada' (Farewell Pilgrimage).\n[Al- Bukhari].",
+        "heading": "Chapter: The Obligation of Hajj (Pilgrimage) and its Excellence",
+        "narrator": "As-Sai'b bin Yazid (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "10",
+        "arabic": "كتاب الحج",
+        "english": "The Book of Hajj"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1281",
+      "inBookRef": "Book 10, Hadith 11",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1282,
+      "hadithNumber": "1282",
+      "chapterId": "10",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن عباس رضي الله عنهما أن النبي صلى الله عليه وسلم لقي ركبا بالروحاء فقال‏:‏ ‏\"‏من القوم‏؟‏‏\"‏ قالوا‏:‏ المسلمون‏.‏ قالوا من أنت‏؟‏ قال‏:‏ ‏\"‏رسول الله‏\"‏ فرفعت امرأة صبيًا فقالت‏:‏ ألهذا حج‏؟‏ قال ‏\"‏نعم ولك أجر‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب وجوب الحج وفضله"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) came across a caravan at Ar-Rauha' and asked who the people in the caravan were. They replied that they were Muslims. They asked: \"Who are you?\" He (ﷺ) said, \"I am the Messenger of Allah.\" Then a woman lifted up a boy to him and asked: \"Would this child be credited with having performed the Hajj (pilgrimage)?\" Whereupon he (ﷺ) said, \"Yes, and you will have a reward.\"\n[Muslim].",
+        "heading": "Chapter: The Obligation of Hajj (Pilgrimage) and its Excellence",
+        "narrator": "Ibn 'Abbas (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "10",
+        "arabic": "كتاب الحج",
+        "english": "The Book of Hajj"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1282",
+      "inBookRef": "Book 10, Hadith 12",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1283,
+      "hadithNumber": "1283",
+      "chapterId": "10",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أنس رضي الله عنه، أن رسول الله صلى الله عليه وسلم حج على رحل وكانت زاملته‏.‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب وجوب الحج وفضله"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) performed the pilgrimage on an unsaddled camel which also carried his provisions (i.e., his Zamilah).\n[Al- Bukhari].",
+        "heading": "Chapter: The Obligation of Hajj (Pilgrimage) and its Excellence",
+        "narrator": "Anas (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "10",
+        "arabic": "كتاب الحج",
+        "english": "The Book of Hajj"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1283",
+      "inBookRef": "Book 10, Hadith 13",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1284,
+      "hadithNumber": "1284",
+      "chapterId": "10",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن عباس رضي الله عنهما قال‏:‏ كانت عكاظ ومجنة، وذو المجاز أسواقًا في الجاهلية، فتأثموا أن يتجروا في المواسم، فنزلت‏:‏ ‏{‏ليس عليكم جناح أن تبتغوا فضلا من ربكم‏}‏ ‏(‏‏(‏البقرة‏:‏ 198‏)‏‏)‏ في مواسم الحج‏.‏‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب وجوب الحج وفضله"
+      },
+      "english": {
+        "hadith": "Ukaz, Mijannah and Dhul-Majaz were markets during the pre-Islamic period. The Companions disliked trading there till the following Ayat of the Noble Qur'an were revealed: \"There is no sin on you if you seek the Bounty of your Rubb (during pilgrimage by trading)...\" (2:198)\n[Al- Bukhari].",
+        "heading": "Chapter: The Obligation of Hajj (Pilgrimage) and its Excellence",
+        "narrator": "Ibn 'Abbas (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "10",
+        "arabic": "كتاب الحج",
+        "english": "The Book of Hajj"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1284",
+      "inBookRef": "Book 10, Hadith 14",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1285,
+      "hadithNumber": "1285",
+      "chapterId": "11",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن أبي هريرة رضي الله عنه قال‏:‏ سئل رسول الله صلى الله عليه وسلم أي العمل أفضل‏؟‏ قال‏:‏ ‏\"‏إيمان بالله ورسوله‏\"‏ قيل‏:‏ ثم ماذا‏؟‏ قال‏:‏ ‏\"‏الجهاد في سبيل الله‏\"‏ قيل‏:‏ ثم ماذا‏؟‏ قال‏:‏ ‏\"‏حج مبرور‏\"‏‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏",
+        "heading": "- باب وجوب الجهاد وفضل الغدوة والروحة"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) was asked, \"Which deed is the best?\" He (ﷺ) replied, \"Faith in Allah and His Messenger.\" He (ﷺ) was asked, \"What is next?\" He (ﷺ) replied, \"Jihad (holy fighting) in the Cause of Allah.\" Then he was asked: \"What is after that (in goodness)?\" He (ﷺ) replied, \"Hajj Mabrur (which is accepted by Allah).\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Obligation of Jihad",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "11",
+        "arabic": "كتاب الجهاد",
+        "english": "The Book of Jihad"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1285",
+      "inBookRef": "Book 11, Hadith 1",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1286,
+      "hadithNumber": "1286",
+      "chapterId": "11",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن مسعود، رضي الله عنه قال‏:‏ قلت يا رسول الله أي العمل أحب إلى الله تعالى‏؟‏ قال‏:‏ ‏\"‏الصلاة على وقتها‏\"‏ قلت‏:‏ ثم أي‏؟‏ قال‏:‏ ‏\"‏بر الوالدين‏\"‏ قلت ثم أي‏:‏ قال‏:‏ ‏\"‏الجهاد في سبيل الله‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏",
+        "heading": "- باب وجوب الجهاد وفضل الغدوة والروحة"
+      },
+      "english": {
+        "hadith": "I asked the Messenger of Allah (ﷺ): \"Which action is dearest to Allah?\" He (ﷺ) replied, \"Performing As-Salat (the prayer) at its earliest fixed time.\" I asked, \"What is next (in goodness)?\" He (ﷺ) said, \"Kindness towards parents.\" I asked, \"What is next (in goodness)?\" He (ﷺ) said, \"To participate in Jihad in the Cause of Allah.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Obligation of Jihad",
+        "narrator": "Ibn Mas'ud (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "11",
+        "arabic": "كتاب الجهاد",
+        "english": "The Book of Jihad"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1286",
+      "inBookRef": "Book 11, Hadith 2",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1287,
+      "hadithNumber": "1287",
+      "chapterId": "11",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي ذر رضي الله عنه قال‏:‏ قلت يا رسول الله أي العمل أفضل‏؟‏ قال‏:‏ ‏ \"‏الإيمان بالله والجهاد في سبيله‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏",
+        "heading": "- باب وجوب الجهاد وفضل الغدوة والروحة"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) was asked: \"Which deed is the best?\" He (ﷺ) replied, \"Faith in Allah and Jihad (fighting, struggle) in the Cause of Allah.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Obligation of Jihad",
+        "narrator": "Abu Dharr (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "11",
+        "arabic": "كتاب الجهاد",
+        "english": "The Book of Jihad"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1287",
+      "inBookRef": "Book 11, Hadith 3",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1288,
+      "hadithNumber": "1288",
+      "chapterId": "11",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أنس رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏لغدوة في سبيل الله أو روحة خير من الدنيا وما فيها‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏",
+        "heading": "- باب وجوب الجهاد وفضل الغدوة والروحة"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Verily! Setting out in the early morning or in the evening in order to fight in Allah's way is better than the world and what it contains.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Obligation of Jihad",
+        "narrator": "Anas (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "11",
+        "arabic": "كتاب الجهاد",
+        "english": "The Book of Jihad"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1288",
+      "inBookRef": "Book 11, Hadith 4",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1289,
+      "hadithNumber": "1289",
+      "chapterId": "11",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي سعيد الخدري رضي الله عنه قال‏:‏ أتى رجل رسول الله صلى الله عليه وسلم فقال‏:‏ أي الناس أفضل‏؟‏ قال‏:‏ ‏\"‏مؤمن يجاهد بنفسه وماله في سبيل الله‏\"‏ قال‏:‏ ثم من‏؟‏ قال‏:‏ ‏\"‏مؤمن في شعب من الشعاب يعبد الله ويدع الناس من شره‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏",
+        "heading": "- باب وجوب الجهاد وفضل الغدوة والروحة"
+      },
+      "english": {
+        "hadith": "A man came to the Messenger of Allah (ﷺ) and said, \"Who is the best among men?\" He (ﷺ) replied, \"A believer who strives in the way of Allah with his wealth and life.\" The man asked again, \"Who is next to him (in excellence)?\" He (ﷺ) said, \"Next to him is a man who is engaged in worshipping his Rubb in a mountain valley, leaving the people secure from his mischief.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Obligation of Jihad",
+        "narrator": "Abu Sa'id Al-Khudri (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "11",
+        "arabic": "كتاب الجهاد",
+        "english": "The Book of Jihad"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1289",
+      "inBookRef": "Book 11, Hadith 5",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1290,
+      "hadithNumber": "1290",
+      "chapterId": "11",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن سهل بن سعد رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏\"‏رباط يوم في سبيل الله خير من الدنيا وما عليها، وموضع سوط أحدكم من الجنة خير من الدنيا وما عليها، والروحة يروحها العبد في سبيل الله تعالى، أو الغدوة خير من الدنيا وما عليها‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏",
+        "heading": "- باب وجوب الجهاد وفضل الغدوة والروحة"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Observing Ribat (e.g., guarding the Islamic frontier for the sake of Allah) for a single day is far better than the world and all that it contains. A place in Jannah as small as the whip of your horse is far better than the world and all that it contains. An endeavour (fighting) in the Cause of Allah in the evening or in the morning is far better than the world and all that it contains.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Obligation of Jihad",
+        "narrator": "Sahl bin Sa'd (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "11",
+        "arabic": "كتاب الجهاد",
+        "english": "The Book of Jihad"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1290",
+      "inBookRef": "Book 11, Hadith 6",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1291,
+      "hadithNumber": "1291",
+      "chapterId": "11",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن سلمان رضي الله عنه قال‏:‏ سمعت رسول الله صلى الله عليه وسلم يقول‏:‏ ‏ \"‏رباط يوم وليلة خير من صيام شهر وقيامه، وإن مات فيه أجري عليه عمله الذي كان يعمل، وأجري عليه رزقه، وأمن الفتان‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب وجوب الجهاد وفضل الغدوة والروحة"
+      },
+      "english": {
+        "hadith": "I heard the Messenger of Allah (ﷺ) as saying, \"Observing Ribat in the way of Allah for a day and a night is far better than observing Saum (fasting) for a whole month and standing in Salat (prayer) in all its nights. If a person dies (while performing this duty), he will go on receiving his reward for his meritorious deeds perpetually, and he will be saved from Al- Fattan.\"\n[Muslim].",
+        "heading": "Chapter: Obligation of Jihad",
+        "narrator": "Salman (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "11",
+        "arabic": "كتاب الجهاد",
+        "english": "The Book of Jihad"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1291",
+      "inBookRef": "Book 11, Hadith 7",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1292,
+      "hadithNumber": "1292",
+      "chapterId": "11",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن فضالة بن عبيد رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏\"‏كل ميت يختم على عمله إلا المرابط في سبيل الله فإنه ينمى له عمله إلى يوم القيامة، ويؤمن فتنة القبر” ‏(‏‏(‏رواه أبو داود والترمذي وقال‏:‏ حديث حسن صحيح‏)‏‏)‏‏.‏",
+        "heading": "- باب وجوب الجهاد وفضل الغدوة والروحة"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"The actions of every dead person come to a halt with his death except the one who is on the frontier in Allah's way (i.e., observing Ribat). This latter's deeds will be made to go on increasing for him till the Day of Resurrection, and he will be secure from the trials in the grave.\"\n[Abu Dawud and At- Tirmidhi].",
+        "heading": "Chapter: Obligation of Jihad",
+        "narrator": "Fadalah bin 'Ubaid (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "11",
+        "arabic": "كتاب الجهاد",
+        "english": "The Book of Jihad"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1292",
+      "inBookRef": "Book 11, Hadith 8",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1293,
+      "hadithNumber": "1293",
+      "chapterId": "11",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عثمان رضي الله عنه قال‏:‏ سمعت رسول الله صلى الله عليه وسلم يقول‏:‏ ‏ \"‏رباط يوم في سبيل الله خير من ألف يوم فيما سواه من المنازل‏\"‏ ‏(‏‏(‏رواه الترمذي وقال‏:‏ حديث حسن صحيح‏)‏‏)‏‏.‏",
+        "heading": "- باب وجوب الجهاد وفضل الغدوة والروحة"
+      },
+      "english": {
+        "hadith": "I heard the Messenger of Allah (ﷺ) saying: \"Spending a day on the frontier in Allah's way is better than one thousand days in any other place.\"\n[At-Tirmidhi].",
+        "heading": "Chapter: Obligation of Jihad",
+        "narrator": "'Uthman (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "11",
+        "arabic": "كتاب الجهاد",
+        "english": "The Book of Jihad"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1293",
+      "inBookRef": "Book 11, Hadith 9",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1294,
+      "hadithNumber": "1294",
+      "chapterId": "11",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ ‏\"‏تضمن الله لمن خرج في سبيله لا يخرجه إلا جهاد في سبيلي، وإيمان بي وتصديق برسلي فهو علي ضامن أن أدخله الجنة، أو أرجعه إلى منزله الذي خرج منه بما نال من أجر، أو غنيمة، والذي نفس محمد بيده ما من كلم يكلم في سبيل الله إلا جاء يوم القيامة كهيئته يوم كلم، لونه لون دم، وريحه ريح مسك، والذي نفس محمد بيده لولا أن يشق على المسلمين ما قعدت خلاف سرية تغزو في سبيل الله أبدا، ولكن لا أجد سعة فأحملهم ولا يجدون سعة عليهم أن يتخلفوا عني، والذي نفس محمد بيده لوددت أن أغزو في سبيل الله فأقتل، ثم أغزو فأقتل ثم أغزو فأقتل‏\"‏ ‏(‏‏(‏رواه مسلم وروى البخاري بعضه‏)‏‏)‏‏.‏\n‏(‏‏(‏‏\"‏الكلم‏\"‏ الجرح‏.‏‏)‏‏)‏",
+        "heading": "- باب وجوب الجهاد وفضل الغدوة والروحة"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Allah guarantees that he who goes out to fight in His way believing in Him and affirming the truth of His Messenger, will either be admitted to Jannah or will be brought back to his home (safely) from where he has set out, with whatever reward or share of booty he may have gained. By Him in Whose Hand Muhammad's soul is, if a person is wounded in the way of Allah, he will come on the Day of Resurrection with his wound in the same condition as it was on the day when he received it; its colour will be the colour of blood but its smell will be the smell of musk. By Him in Whose Hand Muhammad's soul is, if it were not to be too hard upon the Muslims, I would not lag behind any expedition to fight in the Cause of Allah, but I have neither abundant means to provide them conveyance (horses) nor all other Muslims have it, and it will be hard on them to remain behind when I go forth (for Jihad). By Him in Whose Hand Muhammad's soul is, I love to fight in the way of Allah and get killed, to fight again and get killed and to fight again and get killed.\"\n[Muslim].",
+        "heading": "Chapter: Obligation of Jihad",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "11",
+        "arabic": "كتاب الجهاد",
+        "english": "The Book of Jihad"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1294",
+      "inBookRef": "Book 11, Hadith 10",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1295,
+      "hadithNumber": "1295",
+      "chapterId": "11",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه قال‏:‏ قال‏:‏ رسول الله صلى الله عليه وسلم ‏\"‏ما من مكلوم يكلم في سبيل الله إلا جاء يوم القيامة، وكلمه يدمي اللون لون دم، والريح ريح مسك‏:‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏",
+        "heading": "- باب وجوب الجهاد وفضل الغدوة والروحة"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Whoever is wounded while fighting in the way of Allah, will come on the Day of Resurrection with blood oozing from his wound having the colour of blood but with the fragrance of musk.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Obligation of Jihad",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "11",
+        "arabic": "كتاب الجهاد",
+        "english": "The Book of Jihad"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1295",
+      "inBookRef": "Book 11, Hadith 11",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1296,
+      "hadithNumber": "1296",
+      "chapterId": "11",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن معاذ رضي الله عنه عن النبي صلى الله عليه وسلم قال‏:‏ ‏ \"‏من قاتل في سبييل الله من رجل مسلم فواق ناقة وجبت له الجنة، ومن جرح جرحًا في سبيل الله أو نكب نكبة فإنها تجيء يوم القيامة كأغزر ما كانت‏:‏ لونها الزعفران، وريحها كالمسك‏\"‏ ‏(‏‏(‏رواه أبو داود والترمذي وقال‏:‏ حديث حسن‏)‏‏)‏‏.‏",
+        "heading": "- باب وجوب الجهاد وفضل الغدوة والروحة"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"Jannah becomes incumbent for a Muslim who fights for the Cause of Allah for a period as long as the time between two consecutive turns of milking a she-camel. He who receives a wound or a bruise in the Cause of Allah will appear on the Day of Resurrection as fresh as possible, its colour will be the colour of saffron and its fragrance will be that of musk.\"\n[At-Tirmidhi and Abu Dawud].",
+        "heading": "Chapter: Obligation of Jihad",
+        "narrator": "Muadh (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "11",
+        "arabic": "كتاب الجهاد",
+        "english": "The Book of Jihad"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1296",
+      "inBookRef": "Book 11, Hadith 12",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1297,
+      "hadithNumber": "1297",
+      "chapterId": "11",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه قال‏:‏ مر رجل من أصحاب رسول الله صلى الله عليه وسلم بشعب فيه عيينة من ماء عذبة فأعجبته، فقال‏:‏ لو اعتزلت الناس فأقمت في هذا الشعب، ولن أفعل حتى استأذن رسول الله صلى الله عليه وسلم فذكر ذلك لرسول الله صلى الله عليه وسلم فقال‏:‏ ‏\"‏لا تفعل فإن مقام أحدكم في سبيل الله أفضل من صلاته في بيته سبعين عامًا، ألا تحبون أن يغفر الله لكم ويدخلكم الجنة‏؟‏ اغزو في سبيل الله من قاتل في سبيل الله فواق ناقة وجبت له الجنة‏\"‏ ‏(‏‏(‏رواه الترمذي وقال‏:‏ حديث حسن‏)‏‏)‏‏.‏ ‏(‏‏(‏‏\"‏والفواق‏\"‏‏:‏ ما بين الحلبتين‏)‏‏)‏‏.‏",
+        "heading": "- باب وجوب الجهاد وفضل الغدوة والروحة"
+      },
+      "english": {
+        "hadith": "One of the Prophet's Companions came upon a valley containing a rivulet of fresh water and was delighted by it. He reflected: 'I wish to withdraw from people and settle in this valley; but I won't do so without the permission of the Messenger of Allah (ﷺ).' This was mentioned to the Messenger of Allah (ﷺ) and he said (to the man), \"Do not do that, for when any of you remains in Allah's way, it is better for him than performing Salat (prayer) in his house for seventy years. Do you not wish that Allah should forgive you and admit you to Jannah? Fight in Allah's way, for he who fights in Allah's Cause as long as the time between two consecutive turns of milking a she-camel, will be surely admitted to Jannah.\"\n[At-Tirmidhi].",
+        "heading": "Chapter: Obligation of Jihad",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "11",
+        "arabic": "كتاب الجهاد",
+        "english": "The Book of Jihad"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1297",
+      "inBookRef": "Book 11, Hadith 13",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1298,
+      "hadithNumber": "1298",
+      "chapterId": "11",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه قال قيل يا رسول الله‏:‏ ما يعدل الجهاد في سبيل الله‏؟‏ قال‏:‏ ‏\"‏لاتستطيعونه‏\"‏ فأعادوا عليه مرتين أو ثلاثًا كل ذلك يقول‏:‏ ‏\"‏لاتستطيعونه‏!‏‏\"‏ ثم قال‏:‏ ‏\"‏مثل المجاهد في سبيل الله كمثل الصائم القائم القانت بآيات الله لا يفتر‏:‏ من صلاة ولا صيام، حتى يرجع المجاهد في سبيل الله‏\"‏ ‏(‏‏(‏متفق عليه، وهذا لفظ مسلم‏)‏‏)‏ ‏.‏ وفي رواية البخاري، أن رجلا قال‏:‏ يا رسول الله دلني على عمل يعدل الجهاد‏؟‏ قال‏:‏ ‏\"‏لا أجده‏\"‏ ثم قال‏:‏ ‏\"‏هل تستطيع إذا خرج المجاهد أن تدخل مسجدك فتقوم ولا تفتر وتصوم ولا تفطر‏؟‏ فقال‏:‏ ومن يستطيع ذلك‏؟‏‏!‏‏.‏",
+        "heading": "- باب وجوب الجهاد وفضل الغدوة والروحة"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) was asked: \"What other good deed could be an equivalent of Jihad in the way of Allah?\" He (ﷺ) replied, \"You do not have the strength to do it.\" (The narrator said:) The question was repeated twice or thrice, but every time he (ﷺ) answered, \"You do not have the strength to do it.\" Then he (ﷺ) said, \"One who goes out for Jihad in the Cause of Allah is like a person who observes Saum (fasting), stands in Salat (prayer) constantly, recites the Ayat of the Qur'an and does not exhibit any lassitude in fasting and prayer until the participant of Jihad in the way of Allah returns.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Obligation of Jihad",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "11",
+        "arabic": "كتاب الجهاد",
+        "english": "The Book of Jihad"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1298",
+      "inBookRef": "Book 11, Hadith 14",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1299,
+      "hadithNumber": "1299",
+      "chapterId": "11",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏من خير معاش الناس لهم رجل ممسك بعنان فرسه في سبيل الله، يطير على متنه كلما سمع هيعة، أو فزعة طار على متنه، يبتغي القتل أو الموت مظانه، أو رجل في غنيمة أو شعفة من هذه الشعف أو بطن واد من هذه الأودية يقيم الصلاة ويؤتي الزكاة، ويعبد ربه حتى يأتيه اليقين ليس من الناس إلا في خير‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب وجوب الجهاد وفضل الغدوة والروحة"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"The best life is that of the man who holds his horse's rein in Allah's way and flies on its back to the places from whence he hears a war cry or the clatter of arms, seeking martyrdom or slaughter on the battlefield; or that of a person who goes to stay on the top of the hill or in a valley, and there he performs Salat (prayer), pays the Zakat and worships his Rubb till death overtakes him. He has no concern with the affairs of anyone except the doing of good.\"\n[Muslim].",
+        "heading": "Chapter: Obligation of Jihad",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "11",
+        "arabic": "كتاب الجهاد",
+        "english": "The Book of Jihad"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1299",
+      "inBookRef": "Book 11, Hadith 15",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1300,
+      "hadithNumber": "1300",
+      "chapterId": "11",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏إن في الجنة مائة درجة أعدها للمجاهدين في سبيل الله ما بين الدرجتين كما بين السماء والأرض‏\"‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب وجوب الجهاد وفضل الغدوة والروحة"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"In Jannah there are a hundred grades which Allah has prepared for those who fight in His Cause; and the distance between any two of those grades is like the distance between the heaven and the earth.\"\n[Al-Bukhari].",
+        "heading": "Chapter: Obligation of Jihad",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "11",
+        "arabic": "كتاب الجهاد",
+        "english": "The Book of Jihad"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1300",
+      "inBookRef": "Book 11, Hadith 16",
+      "gradeArabic": ""
+    }
+  ]
+}

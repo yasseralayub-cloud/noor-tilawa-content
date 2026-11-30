@@ -1,0 +1,1265 @@
+{
+  "book": {
+    "slug": "riyadussalihin",
+    "name": "Riyad as-Salihin",
+    "arabicName": "رياض الصالحين",
+    "languagePair": "arabic_english",
+    "hadithCount": 1896
+  },
+  "page": 32,
+  "perPage": 50,
+  "total": 1896,
+  "totalPages": 38,
+  "hadiths": [
+    {
+      "id": 1551,
+      "hadithNumber": "1551",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن أبي زيد ثابت بن الضحاك الأنصاري رضي الله عنه، وهو من أهل بيعة الرضوان قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏ \"‏من حلف على يمين بملة غير الإسلام كاذبًا متعمدًا، فهو كما قال، ومن قتل نفسه بشيء، عُذب به يوم القيامة، وليس على رجل نذر فيما لا يملكه، ولعن المؤمن كقتله‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب تحريم لعن إنسان بعينه أو دابة"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"He who swears by a religion other than that of Islam, is like what he has professed. He who kills himself with something, will be tormented with it on the Day of Resurrection. A person is not bound to fulfill a vow about something which he does not possess. Cursing a believer is like murdering him.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Prohibition of Cursing one Particular Man or Animal",
+        "narrator": "Abu Zaid Thabit bin Ad-Dahhak Al-Ansari (May Allah be pleased with him( (he is one of those who gave their pledge of allegiance to the Messenger of Allah (ﷺ) under the Tree) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1551",
+      "inBookRef": "Book 17, Hadith 41",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1552,
+      "hadithNumber": "1552",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏لا ينبغي لصدِّيق أن يكون لعانًا‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب تحريم لعن إنسان بعينه أو دابة"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said: \"It does not befit a Siddiq (righteous Muslim) to frequently curse others.\"\n[Muslim]",
+        "heading": "Chapter: Prohibition of Cursing one Particular Man or Animal",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1552",
+      "inBookRef": "Book 17, Hadith 42",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1553,
+      "hadithNumber": "1553",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي الدرداء رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏ \"‏لا يكون اللعانون شفعاء، ولا شهداء يوم القيامة‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب تحريم لعن إنسان بعينه أو دابة"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Those who frequently resort to cursing (people) would neither be accepted as witnesses nor as intercessors on the Day of Resurrection.\"\n[Muslim].",
+        "heading": "Chapter: Prohibition of Cursing one Particular Man or Animal",
+        "narrator": "Abud-Darda' (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1553",
+      "inBookRef": "Book 17, Hadith 43",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1554,
+      "hadithNumber": "1554",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن سَمُرَة بن جُندب رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏ \"‏لا تلاعنوا بلعنة الله، ولا بغضبه، ولا بالنار‏\"‏‏.‏ ‏(‏‏(‏رواه أبو داود والترمذي وقال حديث حسن صحيح‏)‏‏)‏‏.‏",
+        "heading": "- باب تحريم لعن إنسان بعينه أو دابة"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Do not curse one another, invoking Curse of Allah or Wrath of Allah or the fire of Hell.\"\n[Abu Dawud and At-Tirmidhi].",
+        "heading": "Chapter: Prohibition of Cursing one Particular Man or Animal",
+        "narrator": "Samurah bin Jundub (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1554",
+      "inBookRef": "Book 17, Hadith 44",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1555,
+      "hadithNumber": "1555",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن مسعود رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏ \"‏ليس المؤمن بالطعان، ولا اللعان، ولا الفاحش، ولا البذي‏\"‏‏.‏ ‏(‏‏(‏رواه الترمذي وقال حديث حسن‏)‏‏)‏‏.‏",
+        "heading": "- باب تحريم لعن إنسان بعينه أو دابة"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"A true believer is not involved in taunting, or frequently cursing (others) or in indecency or abusing.\"\n[At-Tirmidhi].",
+        "heading": "Chapter: Prohibition of Cursing one Particular Man or Animal",
+        "narrator": "Ibn Mas'ud (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1555",
+      "inBookRef": "Book 17, Hadith 45",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1556,
+      "hadithNumber": "1556",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي الدرداء رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏ \"‏إن العبد إذا لعن شيئًا، صعدت اللعنة إلى السماء، فتغلق أبواب السماء دونها، ثم تهبط إلى الأرض، فتغلق أبوابها دونها، ثم تأخذ يمينًا وشمالا، فإذا لم تجد مساغًا رجعت إلى الذي لُعن، فإن كان أهلا لذلك، وإلا رجعت إلى قائلها‏\"‏‏.‏ رواه أبو داود.",
+        "heading": "- باب تحريم لعن إنسان بعينه أو دابة"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"When a person curses somebody or something, the curse goes up to heaven and the gates of heaven get closed. Then it comes down to the earth and its gates get closed. Then it turns right and left, and if it does not find an entrance to go anywhere, it returns to the person or thing that was cursed; if he or it deserves to be cursed; otherwise it returns to the person who uttered it.\"\n[Abu Dawud].",
+        "heading": "Chapter: Prohibition of Cursing one Particular Man or Animal",
+        "narrator": "Abud-Darda' (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1556",
+      "inBookRef": "Book 17, Hadith 46",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1557,
+      "hadithNumber": "1557",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عمران بن الحصين رضي الله عنه الله عنهما قال‏:‏ بينما رسول الله صلى الله عليه وسلم في بعض أسفاره، وامرأة من الأنصار على ناقة، فضجرت، فلعنتها، فسمع ذلك رسول الله صلى الله عليه وسلم فقال‏:‏ ‏ \"‏خذوا ما عليها ودعوها، فإنها ملعونة‏\"‏ قال عمران‏:‏ فكأني أراها الآن تمشي في الناس ما يَعرض لها أحد‏.‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب تحريم لعن إنسان بعينه أو دابة"
+      },
+      "english": {
+        "hadith": "We were with the Messenger of Allah (ﷺ) on a journey and there was a woman from the Ansar riding a she-camel. She abused and invoked curse upon it. The Messenger of Allah (ﷺ) heard it and said, \"Off load the she- camel and set it free because it has been cursed.\"\n[Muslim].",
+        "heading": "Chapter: Prohibition of Cursing one Particular Man or Animal",
+        "narrator": "'Imran bin Husain (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1557",
+      "inBookRef": "Book 17, Hadith 47",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1558,
+      "hadithNumber": "1558",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي برزة نضلة بن عبيد الأسلمي رضي الله عنه قال بينما جارية على ناقة عليها بعض متاع القوم، إذ بصرت بالنبي صلى الله عليه وسلم، وتضايق بهم الجبل، فقالت‏:‏ حل، اللهم العنها‏.‏ فقال النبي صلى الله عليه وسلم ‏:‏ ‏ \"‏لا تصاحبنا ناقة عليها لعنة‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏. ‏قوله: حل بفتح الحاء المهملة، وإسكان اللام وهي كلمة لزجر الإبل واعلم أن هذا الحديث قد يستشكل معناه ولا إشكال فيه بل المراد النهي أن تصاحبهم تلك الناقة وليس فيه نهي عن بيعها وذبحها وركوبها في غير صحبة النبي صلى الله عليه وسلم بل كل ذلك وما سواه من التصرفات جائز لا منع منه إلا من مصاحبته صلى الله عليه وسلم بها لأن هذه التصرفات كلها كانت جائزة فمنع بعض منها فبقي الباقي على ما كان والله أعلم",
+        "heading": "- باب تحريم لعن إنسان بعينه أو دابة"
+      },
+      "english": {
+        "hadith": "A young woman was riding a she-camel on which there was the luggage of people. Suddenly she saw the Prophet (ﷺ). The pass of the mountain became narrow for her people (because of fear). The young woman said to the she-camel: \"Go ahead.\" When it did not move, she said, \"O Allah! Curse it.\" The Prophet (ﷺ) said, \"The she-camel that has been cursed should not accompany us.\"\n[Muslim].",
+        "heading": "Chapter: Prohibition of Cursing one Particular Man or Animal",
+        "narrator": "Abu Barzah Nadlah bin 'Ubaid Al-Aslami (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1558",
+      "inBookRef": "Book 17, Hadith 48",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1559,
+      "hadithNumber": "1559",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن مسعود رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏ \"‏سباب المسلم فسوق، وقتاله كفر‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب تحريم سب المسلم بغير حق"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Reviling a Muslim is Fusuq (disobedience of Allah) and killing him is (tantamount to) disbelief.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Prohibition of Reviling a Muslim without any cause",
+        "narrator": "Ibn Mas'ud (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1559",
+      "inBookRef": "Book 17, Hadith 49",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1560,
+      "hadithNumber": "1560",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي ذر رضي الله عنه أنه سمع رسول الله صلى الله عليه وسلم يقول‏:‏ ‏ \"‏لا يرمي رجل رجلا بالفسق أو الكفر، إلا ارتدت عليه، إن لم يكن صاحبه كذلك‏\"‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب تحريم سب المسلم بغير حق"
+      },
+      "english": {
+        "hadith": "I heard the Messenger of Allah (ﷺ) saying, \"When any Muslim accuses another Muslim of sin or of disbelief, the reproach rebounds upon the one who utters it, if the other person is not deserving of it.\"\n[Al- Bukhari].",
+        "heading": "Chapter: Prohibition of Reviling a Muslim without any cause",
+        "narrator": "Abu Dharr (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1560",
+      "inBookRef": "Book 17, Hadith 50",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1561,
+      "hadithNumber": "1561",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏المتسابان ما قالا فعلى البادي منهما حتى يعتدي المظلوم‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب تحريم سب المسلم بغير حق"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"When two persons indulge in abusing each other, the beginner will be the sinner so long as the oppressed does not transgress the limits.\"\n[Muslim].",
+        "heading": "Chapter: Prohibition of Reviling a Muslim without any cause",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1561",
+      "inBookRef": "Book 17, Hadith 51",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1562,
+      "hadithNumber": "1562",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه قال‏:‏ أتي النبي صلى الله عليه وسلم برجل قد شرب قال‏:‏ ‏\"‏اضربوه‏\"‏ قال أبو هريرة‏:‏ فمنا الضارب بيده، والضارب بنعله، والضارب بثوبه‏.‏ فلما انصرف، قال بعض القوم‏:‏ أخزاك الله، قال‏:‏ ‏\"‏لا تقولوا هذا، لا تُعينوا عليه الشيطان‏\"‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب تحريم سب المسلم بغير حق"
+      },
+      "english": {
+        "hadith": "A drunkard was brought to the Prophet (ﷺ). He said, \"Give him a beating.\" Then some beat him with their hands, some with their shoes, and some with (a folded) piece of cloth. When he left, someone said to him: \"May Allah disgrace you!\" The Prophet (ﷺ) said, \"Do not help Satan overcome him by uttering such words.\"\n[Al- Bukhari].",
+        "heading": "Chapter: Prohibition of Reviling a Muslim without any cause",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1562",
+      "inBookRef": "Book 17, Hadith 52",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1563,
+      "hadithNumber": "1563",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه قال‏:‏ سمعت رسول الله صلى الله عليه وسلم يقول‏:‏ ‏ \"‏من قذف مملوكه بالزنا يقام عليه الحد يوم القيامة، إلا أن يكون كما قال‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب تحريم سب المسلم بغير حق"
+      },
+      "english": {
+        "hadith": "I heard the Messenger of Allah (ﷺ) saying, \"He who accuses his slave of Zina will receive the punishment (Hadd) of slander on the Day of Resurrection, unless the accusation of Zina was true.\"\n[Al- Bukhari and Muslim].",
+        "heading": "Chapter: Prohibition of Reviling a Muslim without any cause",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1563",
+      "inBookRef": "Book 17, Hadith 53",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1564,
+      "hadithNumber": "1564",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عائشة رضي الله عنها قالت‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏ \"‏لا تسبوا الأموات فإنهم قد أفضوا إلى ما قدموا‏\"‏‏.‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب تحريم سب الأموات بغير حق ومصلحة شرعية"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Do not abuse the dead, because they have attained that which they had forwarded (i.e., their deeds, good or bad).\"\n[Al-Bukhari].",
+        "heading": "Chapter: Prohibition of Abusing the Deceased without a valid Legal reason approved by Shari'ah",
+        "narrator": "'Aishah (May Allah be pleased with her) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1564",
+      "inBookRef": "Book 17, Hadith 54",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1565,
+      "hadithNumber": "1565",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عبد الله بن عمرو بن العاص رضي الله عنهما قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏ \"‏المسلم من سلم المسلمون من لسانه ويده، والمهاجر من هجر ما نهى الله عنه‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب النهي عن الإيذاء"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"A (true) Muslim is one from whose tongue and hand the Muslims are safe; and a Muhajir (Emigrant) is he who leaves the deeds which Allah has prohibited.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Prohibition of Maligning",
+        "narrator": "'Abdullah bin 'Amr bin Al-'As (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1565",
+      "inBookRef": "Book 17, Hadith 55",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1566,
+      "hadithNumber": "1566",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏ \"‏من أحب أن يزحزح عن النار، ويدخل الجنة، فلتأته منيته وهو يؤمن بالله واليوم الآخر، وليأتِ إلى الناس الذي يحب أن يؤتى إليه‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏ وهو بعض حديث طويل سبق في باب طاعة ولاة الأمور‏.‏",
+        "heading": "- باب النهي عن الإيذاء"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"He who desires to be rescued from the fire of Hell and to enter Jannah, should die in a state of complete belief in Allah and the Last Day, and should do unto others what he wishes to be done unto him.\"\n[Muslim].",
+        "heading": "Chapter: Prohibition of Maligning",
+        "narrator": "'Abdullah bin 'Amr bin Al-'As (May Allah be pleased with them) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1566",
+      "inBookRef": "Book 17, Hadith 56",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1567,
+      "hadithNumber": "1567",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أنس رضي الله عنه أن النبي صلى الله عليه وسلم قال‏:‏ ‏ \"‏لا تباغضوا، ولا تحاسدوا ولا تدابروا، ولا تقاطعوا، وكونوا عباد الله إخوانًا، ولا يحل لمسلم أن يهجر أخاه فوق ثلاث‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب النهي عن التباغض والتقاطع والتدابر"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"Do not harbour grudge against one another, nor jealousy, nor enmity; and do not show your backs to one another; and become as fellow brothers and slaves of Allah. It is not lawful for a Muslim to avoid speaking with his brother beyond three days.\"\n[Al- Bukhari and Muslim].",
+        "heading": "Chapter: Prohibition of Nursing Rancor and Enmity",
+        "narrator": "Anas bin Malik (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1567",
+      "inBookRef": "Book 17, Hadith 57",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1568,
+      "hadithNumber": "1568",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏\"‏تُفتح أبواب الجنة يوم الاثنين ويوم الخميس، فيغفر لكل عبد لا يشرك بالله شيئًا، إلا رجلا كانت بينه وبين أخيه شحناء فيقال‏:‏ أنظروا هذين حتى يصطلحا‏!‏ أنظروا هذين حتى يصطلحا‏!‏‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏ وفي رواية له ‏\"‏تعرض الأعمال في كل يوم خميس واثنين‏\"‏ وذكر نحوه‏.‏",
+        "heading": "- باب النهي عن التباغض والتقاطع والتدابر"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"The gates of Jannah are opened on Mondays and Thursdays, and then every slave (of Allah) is granted forgiveness if he does not associate anything with Allah in worship. But the person in whose heart there is rancour against his (Muslim) brother, they will not be pardoned and with regard to them it will be said twice: 'Hold both of them until they are reconciled with each other.\"'\n[Muslim].",
+        "heading": "Chapter: Prohibition of Nursing Rancor and Enmity",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1568",
+      "inBookRef": "Book 17, Hadith 58",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1569,
+      "hadithNumber": "1569",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه أن النبي صلى الله عليه وسلم قال‏:‏ ‏ \"‏إياكم والحسد، فإن الحسد يأكل الحسنات كما تأكل النار الحطب، أو قال‏:‏ العشب‏\"‏‏.‏ رواه أَبُو دَاوُدَ",
+        "heading": "- باب تحريم الحسد وهو تمني زوال النعمة عن صاحبها‏:‏ سواء كانت نعمة دين أو دنيا"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"Beware of envy because envy consumes (destroys) the virtues just as the fire consumes the firewood,\" or he said \"grass.\"\n[Abu Dawud].",
+        "heading": "Chapter: Prohibition of Envy",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1569",
+      "inBookRef": "Book 17, Hadith 59",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1570,
+      "hadithNumber": "1570",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏\"‏إياكم والظن، فإن الظن أكذب الحديث، ولا تحسسوا، ولا تجسسوا ولا تنافسوا، ولا تحاسدوا، ولا تباغضوا، ولا تدابروا، وكونوا عباد الله إخوانًا كما أمركم‏.‏ المسلم أخو المسلم، لا يظلمه، ولا يخذله ولا يحقره‏.‏ التقوى ههنا، ‏\"‏ ويشير إلى صدره ‏\"‏بحسب امرئ من الشر أن يحقر أخاه المسلم، كل المسلم على المسلم حرام‏:‏ دمه، وعرضه، وماله، إن الله لا ينظر إلى أجسادكم، ولا إلى صوركم، ولكن ينظر إلى قلوبكم وأعمالكم‏\"‏‏.‏ وفي رواية‏:‏ ‏\"‏لا تحاسدوا، ولا تباغضوا، ولا تجسسوا، ولا تحسسوا ولا تناجشوا وكونوا عباد الله إخوانًا‏\"‏‏.‏\nوفي رواية‏:‏ ‏\"‏لا تقاطعوا، ولا تدابروا، ولا تباغضوا ولا تحاسدوا، وكونوا عباد الله إخوانًا‏\"‏‏.‏ وفي رواية‏:‏ ‏\"‏لا تهاجروا ولا يبع بعضكم على بيع بعض‏\"‏‏.‏\n‏(‏‏(‏رواه مسلم بكل هذه الروايات، وروى البخاري أكثرها‏)‏‏)‏‏.‏",
+        "heading": "- باب النهي عن التجسس والتسمع لكلام من يكره استماعه"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Beware of suspicion, for suspicion is the worst of false tales. Do not look for other's faults. Do not spy one another, and do not practise Najsh (means to offer a high price for something in order to allure another customer who is interested in the thing). Do not be jealous of one another and do not nurse enmity against one another. Do not sever ties with one another. Become the slaves of Allah, and be brothers to one another as He commanded. A Muslim is the brother of a Muslim. He should neither oppress him nor humiliate him. The piety is here! The piety is here!\" While saying so he pointed towards his chest. \"It is enough evil for a Muslim to look down upon his Muslim brother. All things of a Muslim are inviolable for his brother in Faith: his blood, his wealth and his honour. Verily, Allah does not look to your bodies nor to your faces but He looks to your hearts and your deeds.\"\nAnother narration is: \"Do not feel envy against one another; do not nurse enmity; do not spy on one another and do not cheat one another. Be Allah's slaves, brethren to one another.\"\nAnother narration is: \"Do not have estranged relations with one another. Do not nurse enmity and do not feel envy against one another. O Allah's worshippers! Be brothers!\"\nAnother narration is: \"Do not estrange mutual relations and do not intervene into the transaction which is likely to be settled with another person.\"\n[Muslim].",
+        "heading": "Chapter: Prohibition of Spying on Muslims and to be Inquisitive about Others",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1570",
+      "inBookRef": "Book 17, Hadith 60",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1571,
+      "hadithNumber": "1571",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن معاوية رضي الله عنه قال‏:‏ سمعت رسول الله صلى الله عليه وسلم يقول‏:‏ ‏ \"‏إنك إن اتبعت عورات المسلمين أفسدتهم، أو كدت تفسدهم‏\"‏‏.‏ حديث صحيح رواه أبو داود بإسناد صحيح‏.‏",
+        "heading": "- باب النهي عن التجسس والتسمع لكلام من يكره استماعه"
+      },
+      "english": {
+        "hadith": "I heard the Messenger of Allah (ﷺ) saying, \"If you find faults with Muslims, you will corrupt them.\"\n[Abu Dawud].",
+        "heading": "Chapter: Prohibition of Spying on Muslims and to be Inquisitive about Others",
+        "narrator": "Muawiyah (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1571",
+      "inBookRef": "Book 17, Hadith 61",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1572,
+      "hadithNumber": "1572",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن مسعود رضي الله عنه أنه أتي برجل فقيل له، هذا فلان تقطر لحيته خمرًا، فقال‏:‏ إنَّا قد نهينا عن التجسس، ولكن إن يظهر لنا شئ، نأخذ به‏\"‏‏.‏ حديث حسن صحيح رواه أبو داود بإسناد على شرط البخاري ومسلم‏.‏",
+        "heading": "- باب النهي عن التجسس والتسمع لكلام من يكره استماعه"
+      },
+      "english": {
+        "hadith": "\"We have been prohibited from spying (on Muslims) and finding faults (with them). But we can take to task only and only if the sin is overt.\n[Abu Dawud].",
+        "heading": "Chapter: Prohibition of Spying on Muslims and to be Inquisitive about Others",
+        "narrator": "It has been reported that a man was brought before Abdullah bin Mas'ud (May Allah be pleased with him) because his beard was giving out smell of wine. Ibn Mas'ud said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1572",
+      "inBookRef": "Book 17, Hadith 62",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1573,
+      "hadithNumber": "1573",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏إياكم والظن، فإن الظن أكذب الحديث‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب النهي عن سوء الظن بالمسلمين من غير ضرورة"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Beware of suspicion, for suspicion is the worst of false tales.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Prohibition of Suspicion",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1573",
+      "inBookRef": "Book 17, Hadith 63",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1574,
+      "hadithNumber": "1574",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏بحسب امرئ من الشر أن يحقر المسلم‏\"‏‏.‏ ‏(‏‏(‏رواه مسلم، وقد سبق قريبًا بطوله‏)‏‏)‏‏.‏",
+        "heading": "- باب تحريم احتقار المسلمين"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"It is enough evil for a Muslim to look down upon his (Muslim) brother.\"\n[Muslim].",
+        "heading": "Chapter: Prohibition of Despising Muslims",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1574",
+      "inBookRef": "Book 17, Hadith 64",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1575,
+      "hadithNumber": "1575",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن مسعود رضي الله عنه عن النبي صلى الله عليه وسلم قال‏:‏ ‏\"‏لا يدخل الجنة من كان في قلبه مثقال ذرة من كبر‏\"‏ فقال رجل‏:‏ إن الرجل يحب أن يكون ثوبه حسنًا، ونعله حسنة، فقال‏:‏ ‏\"‏إن الله جميل يحب الجمال، الكبر بَطَر الحق، وغمط الناس‏\"‏‏.‏‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏\nومعنى ‏\"‏بَطَر الحق‏\"‏‏:‏ دفعه، ‏\"‏وغمطهم‏\"‏‏:‏ احتقارهم، وقد سبق بيانه أوضح من هذا في باب الكبر‏.‏",
+        "heading": "- باب تحريم احتقار المسلمين"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"The haughty, even with pride equal to a mustard seed in his heart, will not enter Jannah.\" A man enquired: \"What about that a person likes fine dress and fine shoes?\" He said: \"Allah is Beautiful and likes beauty. Pride amounts to disclaiming truth out of self- esteem, and despising people .\"\n[Muslim].",
+        "heading": "Chapter: Prohibition of Despising Muslims",
+        "narrator": "Ibn Mas'ud (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1575",
+      "inBookRef": "Book 17, Hadith 65",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1576,
+      "hadithNumber": "1576",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن جُندب بن عبد الله رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏ \"‏قال رجل‏:‏ والله لا يغفر الله لفلان، فقال الله عز وجل‏:‏ من ذا الذي يتألى علي أن لا أغفر لفلان‏!‏ فإني قد غفرت له، وأحبطت عملك‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب تحريم احتقار المسلمين"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Once someone said: 'By Allah! Allah will not forgive such and such (a person).' Thereupon Allah, the Exalted and the Glorious, said: 'Who is he who takes an oath in My Name that I will not grant pardon to so-and-so? I have granted pardon to so-and-so and rendered your good deeds fruitless.\"'\n[Muslim].",
+        "heading": "Chapter: Prohibition of Despising Muslims",
+        "narrator": "Jundub bin 'Abdullah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1576",
+      "inBookRef": "Book 17, Hadith 66",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1577,
+      "hadithNumber": "1577",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن واثلة بن الأسقع رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏\"‏ لا تظهر الشماتة لأخيك، فيرحمه الله ويبتليك‏\"‏‏.‏ ‏(‏‏(‏رواه الترمذي وقال‏:‏ حديث حسن‏)‏‏)‏\nوفي الباب حديث أبي هريرة السابق في باب التجسس‏:‏ ‏\"‏ كل المسلم على المسلم حرام‏\"‏ الحديث‏.‏",
+        "heading": "- باب النهي عن إظهار الشماتة بالمسلم"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Do not express pleasure at the misfortune of a (Muslim) brother lest Allah should bestow mercy upon him and make you suffer from a misfortune.\"\n[At- Tirmidhi].",
+        "heading": "Chapter: Prohibition of Rejoicing over another's Trouble",
+        "narrator": "Wathilah bin Al-Asqa' (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1577",
+      "inBookRef": "Book 17, Hadith 67",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1578,
+      "hadithNumber": "1578",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏ \"‏ اثنتان في الناس هما بهم كفر‏:‏ الطعن في النسب، والنياحة على الميت‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب تحريم الطعن في الأنساب الثابتة في ظاهر الشرع"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Two matters are signs of disbelief on the part of those who indulge in them: Defaming and speaking evil of a person's lineage, and wailing over the dead.\"\n[Muslim].",
+        "heading": "Chapter: Prohibition of Deriding one's Lineage",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1578",
+      "inBookRef": "Book 17, Hadith 68",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1579,
+      "hadithNumber": "1579",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏\"‏ من حمل علينا السلاح، فليس منا، ومن غشنا، فليس منا‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏\nوفي رواية له أن رسول الله صلى الله عليه وسلم مر على صبرة طعام، فأدخل يده فيها، فنالت أصابعه بللا، فقال‏:‏ ‏\"‏ ما هذا ياصاحب الطعام‏؟‏‏\"‏ قال أصابته السماء يارسول الله، قال‏:‏ ‏\"‏ أفلا جعلته فوق الطعام حتى يراه الناس‏!‏ من غشنا فليس منا‏\"‏‏.‏",
+        "heading": "- باب النهي عن الغش والخداع"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"He who takes up arms against us is none of us; and he who cheats us is none of us.\"\n[Muslim].\nAnother narration of Muslim is: The Messenger of Allah (ﷺ) happened to pass by a heap of corn. He thrust his hand in that (heap) and his fingers felt wetness. He said to the owner of that heap of corn, \"What is this?\" He replied: \"O Messenger of Allah! These have been drenched by rainfall.\" He remarked, \"Why did you not place this (the drenched part of the heap) over the corn so that people might see it? He who deceives is not of us.\"",
+        "heading": "Chapter: Prohibition of Deceiving others",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1579",
+      "inBookRef": "Book 17, Hadith 69",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1580,
+      "hadithNumber": "1580",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه أن رسول الله صلى الله عليه وسلم ، قال‏:‏ ‏ \"‏ لا تناجشوا‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب النهي عن الغش والخداع"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Do not practise Najsh (to cheat).\"\n[Muslim].",
+        "heading": "Chapter: Prohibition of Deceiving others",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1580",
+      "inBookRef": "Book 17, Hadith 70",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1581,
+      "hadithNumber": "1581",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن عمر رضي الله عنهما، أن النبي صلى الله عليه وسلم نهى عن النَجَش، ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب النهي عن الغش والخداع"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) prohibited the practice of Najsh.\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Prohibition of Deceiving others",
+        "narrator": "Ibn 'Umar (May Allah be pleased with them) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1581",
+      "inBookRef": "Book 17, Hadith 71",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1582,
+      "hadithNumber": "1582",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه قال‏:‏ ذكر رجل لرسول الله صلى الله عليه وسلم أنه يُخدع في البيوع فقال رسول الله صلى الله عليه وسلم‏:‏ ‏\"‏من بايعت‏؟‏ فقل ‏:‏ لا خلابة‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏ ‏\"‏الخِلابة‏\"‏ بخاء معجمة مكسورة، وباء موحدة‏:‏ وهي الخديعة‏.‏",
+        "heading": "- باب النهي عن الغش والخداع"
+      },
+      "english": {
+        "hadith": "A man mentioned to the Messenger of Allah (ﷺ) that he was often deceived in dealings. The Messenger of Allah (ﷺ) said to him, \"When you enter into a transaction you should say: \"There should be no deception.\"'\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Prohibition of Deceiving others",
+        "narrator": "Ibn 'Umar (May Allah be pleased with them) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1582",
+      "inBookRef": "Book 17, Hadith 72",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1583,
+      "hadithNumber": "1583",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏\"‏من خبب زوجة امرئ، أو مملوكه، فليس منا‏\"‏‏.‏\n‏\"‏خَبَب‏\"‏ بخاء معجمة، ثم باء موحدة مكررة‏:‏ أي‏:‏ أفسده وخدعه‏.‏",
+        "heading": "- باب النهي عن الغش والخداع"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"He who deceives another's wife or his slave is none of us.\"\n[Abu Dawud].",
+        "heading": "Chapter: Prohibition of Deceiving others",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1583",
+      "inBookRef": "Book 17, Hadith 73",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1584,
+      "hadithNumber": "1584",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عبد الله بن عمرو بن العاص رضي الله عنهما أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏ أربع من كن فيه، كان منافقًا خالصًا، ومن كانت فيه خصلة منهن، كان فيه خصلة من النفاق حتى يدعها‏:‏ إذا اؤتمن خان، وإذا حدث كذب، وإذا عاهد غدر، وإذا خاصم فجر‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب تحريم الغدر"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Whosoever possesses these four characteristics is a sheer hypocrite; and anyone who possesses one of them possesses a characteristic of hypocrisy till he gives it up. These are: when he is entrusted with something, he proves dishonest; when he speaks, he tells a lie; when he makes a covenant, he proves treacherous; and when he quarrels, he behaves in very imprudent, evil, insulting manner.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Prohibition of the Treachery and Breaking one's Covenant",
+        "narrator": "'Abdullah bin 'Amr bin Al-'As (May Allah be pleased with them) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1584",
+      "inBookRef": "Book 17, Hadith 74",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1585,
+      "hadithNumber": "1585",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن مسعود، وابن عمر، وأنس رضي الله عنهم قالوا‏:‏ قال النبي صلى الله عليه وسلم ‏:‏ ‏ \"‏ لكل غادر لواء يوم القيامة، يقال‏:‏ هذه غدرة فلان‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب تحريم الغدر"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"For every one who breaks his covenant, there will be a (huge) flag on the Day of Resurrection and it will be said: 'This flag proclaims a breach of covenant by so-and-so.\"'\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Prohibition of the Treachery and Breaking one's Covenant",
+        "narrator": "Ibn Mas'ud, Ibn 'Umar and Anas (May Allah be pleased with them) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1585",
+      "inBookRef": "Book 17, Hadith 75",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1586,
+      "hadithNumber": "1586",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي سعيد الخدري رضي الله عنه أن النبي صلى الله عليه وسلم قال ‏:‏ ‏ \"‏ لكل غادر لواء عند استه يوم القيامة يرفع له بقدر غدره، ألا لا غادر أعظم غدرًا من أمير عامة‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب تحريم الغدر"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"Every one who breaks a covenant will have a flag by his buttocks on the Day of Resurrection. It will be raised higher according to the nature of his breach. Behold, there will be no greater a sin with respect to breaking the covenant than that of a ruler who breaks his covenant with the Muslim masses.\"\n[Muslim].",
+        "heading": "Chapter: Prohibition of the Treachery and Breaking one's Covenant",
+        "narrator": "Abu Sa'id Al-Khudri (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1586",
+      "inBookRef": "Book 17, Hadith 76",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1587,
+      "hadithNumber": "1587",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه عن النبي صلى الله عليه وسلم قال‏:‏ ‏ \"‏ قال الله تعالى‏:‏ ثلاثة أنا خصمهم يوم القيامة ‏:‏ رجل أعطى بي ثم غدر، ورجل باع حرًا فأكل ثمنه، ورجل استأجر أجيرًا، فاستوفى منه، ولم يعطه أجره‏\"‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب تحريم الغدر"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"Allah, the Exalted, says: 'I will contend on the Day of Resurrection against three (types of) people: One who makes a covenant in My Name and then breaks it; one who sells a free man as a slave and devours his price; and one who hires a workman and having taken full work from him, does not pay him his wages.\"'\n[Al- Bukhari].",
+        "heading": "Chapter: Prohibition of the Treachery and Breaking one's Covenant",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1587",
+      "inBookRef": "Book 17, Hadith 77",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1588,
+      "hadithNumber": "1588",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي ذر رضي الله عنه عن النبي صلى الله عليه وسلم قال‏:‏ ‏\"‏ ثلاثة لا يكلمهم الله يوم القيامة ولا ينظر إليهم، ولا يزكيهم ولهم عذاب أليم‏\"‏ قال‏:‏ فقرأها رسول الله صلى الله عليه وسلم ثلاث مرار‏.‏ قال أبو ذر‏:‏ خابوا وخسروا من هم يا رسول الله‏؟‏ قال‏:‏ المسبل، والمنان، والمنفق سلعته بالحلف الكاذب‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏\nوفي رواية له ‏:‏ ‏\"‏ المسبل إزاره‏\"‏ يعني‏:‏ المسبل إزاره وثوبه أسفل من الكعبين للخُيلاء‏.‏",
+        "heading": "- باب النهي عن المن بالعطية ونحوها"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) observed: \"There are three (types of) people to whom Allah will neither speak on the Day of Resurrection nor look at them nor purify them, and they will have a painful chastisement.\" The Messenger of Allah (ﷺ) repeated it three times. Abu Dharr (May Allah be pleased with him) remarked: \"They are ruined. Who are they, O Messenger of Allah?\" Upon this, the Messenger of Allah (ﷺ) said, \"One who lets down his lower garments (below his ankels) out of arrogance, one who boasts of his favours done to another; and who sells his goods by taking a false oath.\"\n[Muslim].",
+        "heading": "Chapter: Prohibition of Recounting of Favors",
+        "narrator": "Abu Dharr (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1588",
+      "inBookRef": "Book 17, Hadith 78",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1589,
+      "hadithNumber": "1589",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عياض بن حمار رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏ \"‏إن الله تعالى أوحى إلي أن تواضعوا حتى لا يبغي أحد على أحد، ولا يفخر أحد على أحد‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏ قال أهل اللغة‏:‏ البغي‏:‏ التعدي والاستطالة‏.‏",
+        "heading": "- باب النهي عن الافتخار والبغي"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Verily, Allah has revealed to me that you should adopt humility. So that no one may wrong another and no one may be disdainful and haughty towards another.\"\n[Muslim].",
+        "heading": "Chapter: Prohibition of Arrogance and Oppression",
+        "narrator": "'Iyad bin Himar (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1589",
+      "inBookRef": "Book 17, Hadith 79",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1590,
+      "hadithNumber": "1590",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏إذا قال الرجل‏:‏ هلك الناس، فهو أهلكهم‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏\n‏الرواية المشهورة‏:‏ ‏ ‏أهلكَُهم‏ ‏ برفع الكاف، وروي بنصبها، وهذا هو الحرام، وأما من قاله ذلك عجبًا بنفسه، وتصاغرا للناس، وارتفاعًا عليهم، فهذا هو الحرام، وأما من قاله لما يرى في الناس من نقص في أمر دينهم، وقاله تحزنًا عليهم، وعلى الدين فلا بأس به‏.‏ هكذا فسره العلماء وفصلوه، ومن قاله من الأئمة الأعلام‏:‏ مالك بن أنس، والخطابي، والحميدي وآخرون، وقد أوضحته في كتاب ‏ ‏الأذكار‏ ‏‏.",
+        "heading": "- باب النهي عن الافتخار والبغي"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"When a person says: 'People have been ruined, he is the one to be ruined the most.\"'\n[Muslim]\nIn another version: \"He himself is the most ruined among them.\"",
+        "heading": "Chapter: Prohibition of Arrogance and Oppression",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1590",
+      "inBookRef": "Book 17, Hadith 80",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1591,
+      "hadithNumber": "1591",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أنس رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏ \"‏لا تقاطعوا ولا تدابروا، ولا تباغضوا، ولا تحاسدوا، وكونوا عباد الله إخوانًا، ولا يحل لمسلم أن يهجر أخاه فوق ثلاث‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب تحريم الهجران بين المسلمين فوق ثلاثة أيام إلا لبدعة في المهجور أو تظاهر بفسق أو نحو ذلك"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Do not desert (stop talking to) one another, do not nurse hatred towards one another, do not be jealous of one another, and become as fellow brothers and slaves of Allah. It is not lawful for a Muslim to stop talking to his brother (Muslim) for more than three days.\"\n[Al-Bukhari and Muslim]",
+        "heading": "Chapter: Prohibition of Breaking ties and Relationships",
+        "narrator": "Anas bin Malik (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1591",
+      "inBookRef": "Book 17, Hadith 81",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1592,
+      "hadithNumber": "1592",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي أيوب رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏لا يحل لمسلم أن يهجر أخاه فوق ثلاث ليال‏:‏ يلتقيان، فيعرض هذا ويعرض هذا، وخيرهما الذي يبدأ بالسلام‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب تحريم الهجران بين المسلمين فوق ثلاثة أيام إلا لبدعة في المهجور أو تظاهر بفسق أو نحو ذلك"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"It is not lawful for a Muslim to desert (stop talking to) his brother beyond three nights, the one turning one way and the other turning to the other way when they meet, the better of the two is one who is the first to greet the other.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Prohibition of Breaking ties and Relationships",
+        "narrator": "Abu Ayyub Al-Ansari (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1592",
+      "inBookRef": "Book 17, Hadith 82",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1593,
+      "hadithNumber": "1593",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏ \"‏تعرض الأعمال في كل اثنين وخميس، فيغفر الله لكل امرئ لا يشرك بالله شيئا، إلا امرءا كانت بينه وبين أخيه شحناء، فيقول‏:‏ اتركوا هذين حتى يصطلحا‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب تحريم الهجران بين المسلمين فوق ثلاثة أيام إلا لبدعة في المهجور أو تظاهر بفسق أو نحو ذلك"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"People's deeds are presented before Allah on Mondays and Thursdays, and then every slave (of Allah) is granted forgiveness (of minor sins) if he does not associate anything with Allah in worship. But the person in whose heart there is rancour against his brother, will not be pardoned. With regard to them, it is said twice: 'Hold these two until they are reconciled'.\"\n[Muslim].",
+        "heading": "Chapter: Prohibition of Breaking ties and Relationships",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1593",
+      "inBookRef": "Book 17, Hadith 83",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1594,
+      "hadithNumber": "1594",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن جابر رضي الله عنه قال‏:‏ سمعت رسول الله صلى الله عليه وسلم يقول‏:‏ ‏ \"‏إن الشيطان قد يئس أن يعبده المصلون في جزيرة العرب، ولكن في والتحريش بينهم ‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏\nالتحريش‏:‏ الإفساد وتغيير قلوبهم وتقاطعهم‏.‏",
+        "heading": "- باب تحريم الهجران بين المسلمين فوق ثلاثة أيام إلا لبدعة في المهجور أو تظاهر بفسق أو نحو ذلك"
+      },
+      "english": {
+        "hadith": "I heard the Messenger of Allah (ﷺ) as saying, \"The Satan has despaired of being worshipped by those who engage in prayer in the Arabian Peninsula but (has not lost hope) in creating dissension among them.\"\n[Muslim].",
+        "heading": "Chapter: Prohibition of Breaking ties and Relationships",
+        "narrator": "Jabir (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1594",
+      "inBookRef": "Book 17, Hadith 84",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1595,
+      "hadithNumber": "1595",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏ \"‏لا يحل لمسلم أن يهجر أخاه فوق ثلاث، فمن هجر فوق ثلاث، فمات دخل النار‏\"‏‏.‏‏(‏‏(‏رواه أبو داود بإسناد على شرط البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب تحريم الهجران بين المسلمين فوق ثلاثة أيام إلا لبدعة في المهجور أو تظاهر بفسق أو نحو ذلك"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"It is not lawful for a Muslim to forsake his (Muslim) brother beyond three days; and whosoever does so for more than three days, and then dies, will certainly enter the Hell.\"\n[Abu Dawud].",
+        "heading": "Chapter: Prohibition of Breaking ties and Relationships",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1595",
+      "inBookRef": "Book 17, Hadith 85",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1596,
+      "hadithNumber": "1596",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي خراش حدرد بن أبي حدرد الأسلمي، ويقال السلمي الصحابي رضي الله عنه أنه سمع النبي صلى الله عليه وسلم يقول‏:‏ ‏ \"‏من هجر أخاه سنة فهو كسفك دمه‏\"‏‏.‏‏(‏‏(‏رواه أبو داود بإسناد صحيح‏)‏‏)‏‏.‏",
+        "heading": "- باب تحريم الهجران بين المسلمين فوق ثلاثة أيام إلا لبدعة في المهجور أو تظاهر بفسق أو نحو ذلك"
+      },
+      "english": {
+        "hadith": "I heard the Prophet (ﷺ) saying, \"Whosoever forsakes his brother for a year is like one who sheds his blood.\"\n[Abu Dawud].",
+        "heading": "Chapter: Prohibition of Breaking ties and Relationships",
+        "narrator": "Abu Khirash Hadrad bin Abu Hadrad Al-Aslami (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1596",
+      "inBookRef": "Book 17, Hadith 86",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1597,
+      "hadithNumber": "1597",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏لا يحل لمؤمن أن يهجر مؤمنًا فوق ثلاث، فإن مرت به ثلاث، فليلقه، وليسلم عليه، فإن رد عليه السلام، فقد اشتركا في الأجر، وإن لم يرد عليه، فقد باء بالإثم، وخرج المسلم من الهجرة‏\"‏‏.‏ ‏(‏‏(‏رواه أبو داود بإسناد حسن قال أبو داود‏:‏ إذا كانت الهجرة لله تعالى، فليس من هذا في شيء‏)‏‏)‏‏.‏",
+        "heading": "- باب تحريم الهجران بين المسلمين فوق ثلاثة أيام إلا لبدعة في المهجور أو تظاهر بفسق أو نحو ذلك"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"It is not permissible for a believer to forsake his (Muslim) brother for more than three days. If three days have passed, he should meet him and greet him; and if other responds to it they will both share the reward; but if he does not respond, he will bear his sin and the one who (has taken the initiative to) greet (the other) will be absolved of the sin of forsaking (one's brother in Faith).\"\n[Abu Dawud].",
+        "heading": "Chapter: Prohibition of Breaking ties and Relationships",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1597",
+      "inBookRef": "Book 17, Hadith 87",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1598,
+      "hadithNumber": "1598",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن عمر رضي الله عنهما أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏\"‏إذا كانوا ثلاثة فلا يتناجى اثنان دون الثالث‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏\n‏(‏‏(‏ورواه أبو دواد وزاد‏:‏ قال أبو صالح‏:‏ قلت لابن عمر‏:‏ فأربعة‏؟‏ قال‏:‏ لا يضرك‏.‏ ورواه مالك في الموطأ‏:‏ عن عبد الله بن دينار قال‏:‏ كنت أنا وابن عمر عند دار خالد بن عقبة التي في السوق، فجاء رجل يريد أن يناجيه، وليس مع ابن عمر أحد غيري، فدعا ابن عمر رجلا آخر حتى كنا أربعة فقال لي وللرجل الثالث الذي دعا‏:‏ استأخرا شيئًا، فإني سمعت رسول الله صلى الله عليه وسلم يقول‏:‏ ‏\"‏لا يتناجى اثنان دون واحد‏\"‏‏.‏",
+        "heading": "- باب النهي عن تناجي اثنين دون الثالث بغير إذنه إلا لحاجة وهو أن يتحدثا سرًا بحيث لا يسمعهما وفي معناه إذا تحدثا بلسان لا يفهمه"
+      },
+      "english": {
+        "hadith": "the Messenger of Allah (ﷺ) said, \"In the presence of three people, two should not hold secret counsel, to the exclusion of the third.\"\n[Al- Bukhari and Muslim].\nIn Abu Dawud, Abu Salih related: I asked Ibn 'Umar: \"What if there are four people.\" He said, \"There is no harm in that.\"\nMalik reported in Al-Muwatta that 'Abdullah bin Dinar related: Ibn 'Umar and I were together in Khalid bin 'Uqbah's house which was situated in the market place. A man came to consult Ibn 'Umar. None besides me was present. Ibn 'Umar called another man in and we became four and said to me and the man he had called: Move away a bit because I have heard the Messenger of Allah (ﷺ) saying, \"The two people should not hold secret counsel together excluding the third.\"",
+        "heading": "Chapter: Prohibition of two Holding Secret Counsel to the Exclusion of Conversing together a Third",
+        "narrator": "Ibn 'Umar (May Allah be pleased with them) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1598",
+      "inBookRef": "Book 17, Hadith 88",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1599,
+      "hadithNumber": "1599",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن مسعود رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏إذا كنتم ثلاثة، فلا يتناجى اثنان دون الآخر حتى تختلطوا بالناس، من أجل أن ذلك يحزنه‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب النهي عن تناجي اثنين دون الثالث بغير إذنه إلا لحاجة وهو أن يتحدثا سرًا بحيث لا يسمعهما وفي معناه إذا تحدثا بلسان لا يفهمه"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"When three of you are together, two of you must not converse privately ignoring the third till the number increases, lest the third should be grieved.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Prohibition of two Holding Secret Counsel to the Exclusion of Conversing together a Third",
+        "narrator": "Ibn Mas'ud (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1599",
+      "inBookRef": "Book 17, Hadith 89",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1600,
+      "hadithNumber": "1600",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن عمر رضي الله عنهما أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏عذبت امرأة في هِرة حبستها حتى ماتت، فدخلت فيها النار، لا هي أطعمتها وسقتها، إذ هي حبستها، ولا هي تركتها تأكل من خشاش الأرض‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏ ((خشاش الأرض)) يفتح الخاء المعجمة وبالشين المعجمة المكررة، وهي: هوامها وحشراتها.",
+        "heading": "- باب النهي عن تعذيب العبد والدابة والمرأة والولد بغير سبب شرعي أو زائد على قدر الأدب"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"A woman was punished in Hell because of a cat which she had confined until it died. She did not give it to eat or to drink when it was confined, nor did she free it so that it might eat the vermin of the earth.\"\n[Al-Bukhari and Muslim]",
+        "heading": "Chapter: Prohibition of Cruelty",
+        "narrator": "Ibn 'Umar (May Allah be pleased with them) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1600",
+      "inBookRef": "Book 17, Hadith 90",
+      "gradeArabic": ""
+    }
+  ]
+}

@@ -1,0 +1,1265 @@
+{
+  "book": {
+    "slug": "ibnmajah",
+    "name": "Sunan Ibn Majah",
+    "arabicName": "سنن ابن ماجه",
+    "languagePair": "arabic_english",
+    "hadithCount": 4345
+  },
+  "page": 83,
+  "perPage": 50,
+  "total": 4345,
+  "totalPages": 87,
+  "hadiths": [
+    {
+      "id": 49376,
+      "hadithNumber": "4097",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ أَبِي الزِّنَادِ، عَنِ الأَعْرَجِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ لاَ تَقُومُ السَّاعَةُ حَتَّى تُقَاتِلُوا قَوْمًا صِغَارَ الأَعْيُنِ ذُلْفَ الأُنُوفِ كَأَنَّ وُجُوهَهُمُ الْمَجَانُّ الْمُطْرَقَةُ وَلاَ تَقُومُ السَّاعَةُ حَتَّى تُقَاتِلُوا قَوْمًا نِعَالُهُمُ الشَّعَرُ ‏\"‏ ‏.‏",
+        "heading": "باب التُّرْكِ ‏"
+      },
+      "english": {
+        "hadith": "‘The Hour will not begin until you fight people with small eyes and small, even noses, as if their faces were hammered shields. And the Hour will not begin until you fight people whose shoes are made of hair.”",
+        "heading": "Chapter: The Turks",
+        "narrator": "It was narrated from Abu Hurairah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4097",
+      "inBookRef": "Book 36, Hadith 173",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49377,
+      "hadithNumber": "4098",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةُ، حَدَّثَنَا أَسْوَدُ بْنُ عَامِرٍ، حَدَّثَنَا جَرِيرُ بْنُ حَازِمٍ، حَدَّثَنَا الْحَسَنُ، عَنْ عَمْرِو بْنِ تَغْلِبَ، قَالَ سَمِعْتُ النَّبِيَّ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ إِنَّ مِنْ أَشْرَاطِ السَّاعَةِ أَنْ تُقَاتِلُوا قَوْمًا عِرَاضَ الْوُجُوهِ كَأَنَّ وُجُوهَهُمُ الْمَجَانُّ الْمُطْرَقَةُ وَإِنَّ مِنْ أَشْرَاطِ السَّاعَةِ أَنْ تُقَاتِلُوا قَوْمًا يَنْتَعِلُونَ الشَّعَرَ ‏\"‏ ‏.‏",
+        "heading": "باب التُّرْكِ ‏"
+      },
+      "english": {
+        "hadith": "“I heard the Prophet (ﷺ) say: ‘One of the portents of the Hour is that you fight people with broad faces, as if their faces are hammered shields. And one of hte portents of the Hour is that you will fight people who wear shoes of hair.’”",
+        "heading": "Chapter: The Turks",
+        "narrator": "It was narrated that ‘Amr bin Taghlib said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4098",
+      "inBookRef": "Book 36, Hadith 174",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49378,
+      "hadithNumber": "4099",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا الْحَسَنُ بْنُ عَرَفَةَ، حَدَّثَنَا عَمَّارُ بْنُ مُحَمَّدٍ، عَنِ الأَعْمَشِ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ لاَ تَقُومُ السَّاعَةُ حَتَّى تُقَاتِلُوا قَوْمًا صِغَارَ الأَعْيُنِ عِرَاضَ الْوُجُوهِ كَأَنَّ أَعْيُنَهُمْ حَدَقُ الْجَرَادِ كَأَنَّ وُجُوهَهُمُ الْمَجَانُّ الْمُطْرَقَةُ يَنْتَعِلُونَ الشَّعَرَ وَيَتَّخِذُونَ الدَّرَقَ يَرْبِطُونَ خَيْلَهُمْ بِالنَّخْلِ ‏\"‏ ‏.‏",
+        "heading": "باب التُّرْكِ ‏"
+      },
+      "english": {
+        "hadith": "“The Hour will not begin until you fight people with small eyes and wide faces, as if their eyes are the pupils of locusts and as if their faces are hammered shields. They will be wearing shoes of hair, using leather shields and tying their horses to date-palm trees.”",
+        "heading": "Chapter: The Turks",
+        "narrator": "It was narrated from Abu Sa’eed Al-Khudri that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4099",
+      "inBookRef": "Book 36, Hadith 175",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49379,
+      "hadithNumber": "4100",
+      "chapterId": "37",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا عَمْرُو بْنُ وَاقِدٍ الْقُرَشِيُّ، حَدَّثَنَا يُونُسُ بْنُ مَيْسَرَةَ بْنِ حَلْبَسٍ، عَنْ أَبِي إِدْرِيسَ الْخَوْلاَنِيِّ، عَنْ أَبِي ذَرٍّ الْغِفَارِيِّ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ لَيْسَ الزَّهَادَةُ فِي الدُّنْيَا بِتَحْرِيمِ الْحَلاَلِ وَلاَ فِي إِضَاعَةِ الْمَالِ وَلَكِنِ الزَّهَادَةُ فِي الدُّنْيَا أَنْ لاَ تَكُونَ بِمَا فِي يَدَيْكَ أَوْثَقَ مِنْكَ بِمَا فِي يَدِ اللَّهِ وَأَنْ تَكُونَ فِي ثَوَابِ الْمُصِيبَةِ إِذَا أُصِبْتَ بِهَا أَرْغَبَ مِنْكَ فِيهَا لَوْ أَنَّهَا أُبْقِيَتْ لَكَ ‏\" ‏ ‏.‏ قَالَ هِشَامٌ كَانَ أَبُو إِدْرِيسَ الْخَوْلاَنِيُّ يَقُولُ مِثْلُ هَذَا الْحَدِيثِ فِي الأَحَادِيثِ كَمِثْلِ الإِبْرِيزِ فِي الذَّهَبِ ‏.‏",
+        "heading": "باب الزُّهْدِ فِي الدُّنْيَا ‏.‏"
+      },
+      "english": {
+        "hadith": "“Indifference towards this world does not mean forbidding what is permitted, or squandering wealth, rather indifference towards this world means not thinking that what you have in your hand is more reliable than what is in Allah’s Hand, and it means feeling that the reward for a calamity that befalls you is greater than that which the calamity makes you miss out on.’”",
+        "heading": "Chapter: Indifference towards this world",
+        "narrator": "It was narrated from Abu Dharr Al-Ghifari that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "37",
+        "arabic": "كتاب الزهد",
+        "english": "Zuhd"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4100",
+      "inBookRef": "Book 37, Hadith 1",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49380,
+      "hadithNumber": "4101",
+      "chapterId": "37",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا الْحَكَمُ بْنُ هِشَامٍ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، عَنْ أَبِي فَرْوَةَ، عَنْ أَبِي خَلاَّدٍ، - وَكَانَتْ لَهُ صُحْبَةٌ - قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِذَا رَأَيْتُمُ الرَّجُلَ قَدْ أُعْطِيَ زُهْدًا فِي الدُّنْيَا وَقِلَّةَ مَنْطِقٍ فَاقْتَرِبُوا مِنْهُ فَإِنَّهُ يُلَقَّى الْحِكْمَةَ ‏\"‏ ‏.‏",
+        "heading": "باب الزُّهْدِ فِي الدُّنْيَا ‏.‏"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) said: ‘If you see a man who has been given indifference with regard to this world and who speaks little, then draw close to him for he will indeed offer wisdom.’”",
+        "heading": "Chapter: Indifference towards this world",
+        "narrator": "It was narrated that Abu Khallad, who was one of the Companions of the Prophet (ﷺ), said:"
+      },
+      "chapter": {
+        "number": "37",
+        "arabic": "كتاب الزهد",
+        "english": "Zuhd"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4101",
+      "inBookRef": "Book 37, Hadith 2",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49381,
+      "hadithNumber": "4102",
+      "chapterId": "37",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو عُبَيْدَةَ بْنُ أَبِي السَّفَرِ، حَدَّثَنَا شِهَابُ بْنُ عَبَّادٍ، حَدَّثَنَا خَالِدُ بْنُ عَمْرٍو الْقُرَشِيُّ، عَنْ سُفْيَانَ الثَّوْرِيِّ، عَنْ أَبِي حَازِمٍ، عَنْ سَهْلِ بْنِ سَعْدٍ السَّاعِدِيِّ، قَالَ أَتَى النَّبِيَّ ـ صلى الله عليه وسلم ـ رَجُلٌ فَقَالَ يَا رَسُولَ اللَّهِ دُلَّنِي عَلَى عَمَلٍ إِذَا أَنَا عَمِلْتُهُ أَحَبَّنِيَ اللَّهُ وَأَحَبَّنِيَ النَّاسُ فَقَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ ازْهَدْ فِي الدُّنْيَا يُحِبَّكَ اللَّهُ وَازْهَدْ فِيمَا فِي أَيْدِي النَّاسِ يُحِبُّوكَ ‏\"‏ ‏.‏",
+        "heading": "باب الزُّهْدِ فِي الدُّنْيَا ‏.‏"
+      },
+      "english": {
+        "hadith": "“A man came to the Prophet (ﷺ) and said: ‘O Messenger of Allah, show me a deed which, if I do it, Allah will love me and people will love me. The Messenger of Allah (ﷺ) said: “Be indifferent towards this world, and Allah will love you. Be indifferent to what is in people’s hands, and they will love you.”",
+        "heading": "Chapter: Indifference towards this world",
+        "narrator": "It was narrated that Sahl bin Sa’d As-Sa’idi said:"
+      },
+      "chapter": {
+        "number": "37",
+        "arabic": "كتاب الزهد",
+        "english": "Zuhd"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4102",
+      "inBookRef": "Book 37, Hadith 3",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49382,
+      "hadithNumber": "4103",
+      "chapterId": "37",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الصَّبَّاحِ، أَنْبَأَنَا جَرِيرٌ، عَنْ مَنْصُورٍ، عَنْ أَبِي وَائِلٍ، عَنْ سَمُرَةَ بْنِ سَهْمٍ، - رَجُلٌ مِنْ قَوْمِهِ - قَالَ نَزَلْتُ عَلَى أَبِي هَاشِمِ بْنِ عُتْبَةَ وَهُوَ طَعِينٌ فَأَتَاهُ مُعَاوِيَةُ يَعُودُهُ فَبَكَى أَبُو هَاشِمٍ فَقَالَ مُعَاوِيَةُ مَا يُبْكِيكَ أَىْ خَالِ أَوَجَعٌ يُشْئِزُكَ أَمْ عَلَى الدُّنْيَا فَقَدْ ذَهَبَ صَفْوُهَا قَالَ عَلَى كُلٍّ لاَ وَلَكِنْ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ عَهِدَ إِلَىَّ عَهْدًا وَدِدْتُ أَنِّي كُنْتُ تَبِعْتُهُ قَالَ ‏ \"‏ إِنَّكَ لَعَلَّكَ تُدْرِكُ أَمْوَالاً تُقْسَمُ بَيْنَ أَقْوَامٍ وَإِنَّمَا يَكْفِيكَ مِنْ ذَلِكَ خَادِمٌ وَمَرْكَبٌ فِي سَبِيلِ اللَّهِ ‏\"‏ ‏.‏ فَأَدْرَكْتُ فَجَمَعْتُ ‏.‏",
+        "heading": "باب الزُّهْدِ فِي الدُّنْيَا ‏.‏"
+      },
+      "english": {
+        "hadith": "“We stopped with Abu Hashim bin ‘Utbah, who had been stabbed, and Mu’awiyah came to visit him. Abu Hashim wept and Mu’awiyah said to him: ‘Why are you weeping, O maternal uncle? Is there some pain bothering you, or is it because of this world, the best of which has already passed?’ He said: ‘It is not for any of these reasons. But the Messenger of Allah (ﷺ) gave me some advice and I wish that I had followed it. He (ﷺ) said: “There may come a time when you will see wealth divided among the people, and all you will need of that is a servant and a mount to ride in the cause of Allah.” That time came, but I accumulated wealth.’”",
+        "heading": "Chapter: Indifference towards this world",
+        "narrator": "It was narrated from Abu Wa’il that a man from his people – Samurah bin Sahm – said:"
+      },
+      "chapter": {
+        "number": "37",
+        "arabic": "كتاب الزهد",
+        "english": "Zuhd"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4103",
+      "inBookRef": "Book 37, Hadith 4",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49383,
+      "hadithNumber": "4104",
+      "chapterId": "37",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا الْحَسَنُ بْنُ أَبِي الرَّبِيعِ، حَدَّثَنَا عَبْدُ الرَّزَّاقِ، حَدَّثَنَا جَعْفَرُ بْنُ سُلَيْمَانَ، عَنْ ثَابِتٍ، عَنْ أَنَسٍ، قَالَ اشْتَكَى سَلْمَانُ فَعَادَهُ سَعْدٌ فَرَآهُ يَبْكِي فَقَالَ لَهُ سَعْدٌ مَا يُبْكِيكَ يَا أَخِي أَلَيْسَ قَدْ صَحِبْتَ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ أَلَيْسَ أَلَيْسَ قَالَ سَلْمَانُ مَا أَبْكِي وَاحِدَةً مِنَ اثْنَتَيْنِ مَا أَبْكِي صَبًّا لِلدُّنْيَا وَلاَ كَرَاهِيَةً لِلآخِرَةِ وَلَكِنْ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ عَهِدَ إِلَىَّ عَهْدًا فَمَا أُرَانِي إِلاَّ قَدْ تَعَدَّيْتُ ‏.‏ قَالَ وَمَا عَهِدَ إِلَيْكَ قَالَ عَهِدَ إِلَىَّ أَنَّهُ يَكْفِي أَحَدَكُمْ مِثْلُ زَادِ الرَّاكِبِ وَلاَ أُرَانِي إِلاَّ قَدْ تَعَدَّيْتُ وَأَمَّا أَنْتَ يَا سَعْدُ فَاتَّقِ اللَّهَ عِنْدَ حُكْمِكَ إِذَا حَكَمْتَ وَعِنْدَ قَسْمِكَ إِذَا قَسَمْتَ وَعِنْدَ هَمِّكَ إِذَا هَمَمْتَ ‏.‏ قَالَ ثَابِتٌ فَبَلَغَنِي أَنَّهُ مَا تَرَكَ إِلاَّ بِضْعَةً وَعِشْرِينَ دِرْهَمًا مِنْ نَفَقَةٍ كَانَتْ عِنْدَهُ ‏.‏",
+        "heading": "باب الزُّهْدِ فِي الدُّنْيَا ‏.‏"
+      },
+      "english": {
+        "hadith": "“Salman felt sick and Sa’d came to visit him, and when he saw him he wept. Sa’d said to him: ‘Why are you weeping, my brother? Are you not a Companion of the Messenger of Allah (ﷺ)? Are you not? Are you not?’ Salman said: ‘I am only weeping for one reason: I am not weeping because of longing for this world or for dislike of the Hereafter. But the Messenger of Allah (ﷺ) gave me some advice and I think that I have transgressed.’ He said: ‘What was his advice to you?’ He said: ‘He advised me that something like the provision of a rider is sufficient for anyone of you, and I think that I have transgressed that. As for you, O Sa’d, fear Allah when you pass a verdict, and when you distribute (spoils of war), and when you decide to do anything.’”",
+        "heading": "Chapter: Indifference towards this world",
+        "narrator": "It was narrated from Thabit that Anas said:"
+      },
+      "chapter": {
+        "number": "37",
+        "arabic": "كتاب الزهد",
+        "english": "Zuhd"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4104",
+      "inBookRef": "Book 37, Hadith 5",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49384,
+      "hadithNumber": "4105",
+      "chapterId": "37",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، حَدَّثَنَا شُعْبَةُ، عَنْ عُمَرَ بْنِ سُلَيْمَانَ، قَالَ سَمِعْتُ عَبْدَ الرَّحْمَنِ بْنَ أَبَانَ بْنِ عُثْمَانَ بْنِ عَفَّانَ، عَنْ أَبِيهِ، قَالَ خَرَجَ زَيْدُ بْنُ ثَابِتٍ مِنْ عِنْدِ مَرْوَانَ بِنِصْفِ النَّهَارِ فَقُلْتُ مَا بَعَثَ إِلَيْهِ هَذِهِ السَّاعَةَ إِلاَّ لِشَىْءٍ سَأَلَ عَنْهُ ‏.‏ فَسَأَلْتُهُ فَقَالَ سَأَلَنَا عَنْ أَشْيَاءَ سَمِعْنَاهَا مِنْ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ مَنْ كَانَتِ الدُّنْيَا هَمَّهُ فَرَّقَ اللَّهُ عَلَيْهِ أَمْرَهُ وَجَعَلَ فَقْرَهُ بَيْنَ عَيْنَيْهِ وَلَمْ يَأْتِهِ مِنَ الدُّنْيَا إِلاَّ مَا كُتِبَ لَهُ وَمَنْ كَانَتِ الآخِرَةُ نِيَّتَهُ جَمَعَ اللَّهُ لَهُ أَمْرَهُ وَجَعَلَ غِنَاهُ فِي قَلْبِهِ وَأَتَتْهُ الدُّنْيَا وَهِيَ رَاغِمَةٌ ‏\"‏ ‏.‏",
+        "heading": "باب الْهَمِّ بِالدُّنْيَا ‏.‏"
+      },
+      "english": {
+        "hadith": "“Zaid bin Thabit departed from Marwan at mid-day. I said: ‘He has not sent him out at this time of the day except for something he asked.’ So I asked him, and he said: ‘He asked me about some things we heard from the Messenger of Allah (ﷺ) say: “Whoever is focused only on this world, Allah will confound his affairs and make him fear poverty constantly, and he will not get anything of this world except that which has been decreed for him. Whoever is focused on the Hereafter, Allah will settle his affairs for him and make him feel content with his lot, and his provision and worldly gains will undoubtedly come to him.”",
+        "heading": "Chapter: Being concerned with this world",
+        "narrator": "‘Abdur-Rahman bin Aban bin ‘Uthman bin ‘Affan narrated that his father said:"
+      },
+      "chapter": {
+        "number": "37",
+        "arabic": "كتاب الزهد",
+        "english": "Zuhd"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4105",
+      "inBookRef": "Book 37, Hadith 6",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49385,
+      "hadithNumber": "4106",
+      "chapterId": "37",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، وَالْحُسَيْنُ بْنُ عَبْدِ الرَّحْمَنِ، قَالاَ حَدَّثَنَا عَبْدُ اللَّهِ بْنُ نُمَيْرٍ، عَنْ مُعَاوِيَةَ النَّصْرِيِّ، عَنْ نَهْشَلٍ، عَنِ الضَّحَّاكِ، عَنِ الأَسْوَدِ بْنِ يَزِيدَ، قَالَ قَالَ عَبْدُ اللَّهِ سَمِعْتُ نَبِيَّكُمْ، ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ مَنْ جَعَلَ الْهُمُومَ هَمًّا وَاحِدًا هَمَّ الْمَعَادِ كَفَاهُ اللَّهُ هَمَّ دُنْيَاهُ وَمَنْ تَشَعَّبَتْ بِهِ الْهُمُومُ فِي أَحْوَالِ الدُّنْيَا لَمْ يُبَالِ اللَّهُ فِي أَىِّ أَوْدِيَتِهِ هَلَكَ ‏\"‏ ‏.‏",
+        "heading": "باب الْهَمِّ بِالدُّنْيَا ‏.‏"
+      },
+      "english": {
+        "hadith": "“I heard your Prophet (ﷺ) say: ‘Whoever focuses all his concerns on one thing, the Hereafter, Allah will relieve him of worldly concerns, but whoever has disparate concerns scattered among a number of worldly issues, Allah will not care in which of its valleys he died.’”",
+        "heading": "Chapter: Being concerned with this world",
+        "narrator": "‘Abdullah said:"
+      },
+      "chapter": {
+        "number": "37",
+        "arabic": "كتاب الزهد",
+        "english": "Zuhd"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4106",
+      "inBookRef": "Book 37, Hadith 7",
+      "gradeArabic": ""
+    },
+    {
+      "id": 28461,
+      "hadithNumber": "4107",
+      "chapterId": "37",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا نَصْرُ بْنُ عَلِيٍّ الْجَهْضَمِيُّ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ دَاوُدَ، عَنْ عِمْرَانَ بْنِ زَائِدَةَ، عَنْ أَبِيهِ، عَنْ أَبِي خَالِدٍ الْوَالِبِيِّ، عَنْ أَبِي هُرَيْرَةَ، قَالَ - وَلاَ أَعْلَمُهُ إِلاَّ قَدْ رَفَعَهُ - قَالَ ‏ \"‏ يَقُولُ اللَّهُ سُبْحَانَهُ يَا ابْنَ آدَمَ تَفَرَّغْ لِعِبَادَتِي أَمْلأْ صَدْرَكَ غِنًى وَأَسُدَّ فَقْرَكَ وَإِنْ لَمْ تَفْعَلْ مَلأْتُ صَدْرَكَ شُغْلاً وَلَمْ أَسُدَّ فَقْرَكَ ‏\"‏ ‏.‏",
+        "heading": "باب الْهَمِّ بِالدُّنْيَا ‏.‏"
+      },
+      "english": {
+        "hadith": "“I do not know except that he attributed it to the Prophet (ﷺ)” – “Allah says: ‘O son of Adam, devote yourself to My worship, and I will fill your heart with contentment and take care of your poverty; but if you do not do that, then I will fill your heart with worldly concerns and will not take care of your poverty.’”",
+        "heading": "Chapter: Being concerned with this world",
+        "narrator": "(Abu) Khalid Al-Walibi narrated from Abu Hurairah and he (one of the narrators) said:"
+      },
+      "chapter": {
+        "number": "37",
+        "arabic": "كتاب الزهد",
+        "english": "Zuhd"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4107",
+      "inBookRef": "Book 37, Hadith 8",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49386,
+      "hadithNumber": "4108",
+      "chapterId": "37",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ نُمَيْرٍ، حَدَّثَنَا أَبِي وَمُحَمَّدُ بْنُ بِشْرٍ، قَالاَ حَدَّثَنَا إِسْمَاعِيلُ بْنُ أَبِي خَالِدٍ، عَنْ قَيْسِ بْنِ أَبِي حَازِمٍ، قَالَ سَمِعْتُ الْمُسْتَوْرِدَ، أَخَا بَنِي فِهْرٍ يَقُولُ سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ مَا مَثَلُ الدُّنْيَا فِي الآخِرَةِ إِلاَّ مَثَلُ مَا يَجْعَلُ أَحَدُكُمْ إِصْبَعَهُ فِي الْيَمِّ فَلْيَنْظُرْ بِمَ يَرْجِعُ ‏\"‏ ‏.‏",
+        "heading": "باب مَثَلِ الدُّنْيَا‏"
+      },
+      "english": {
+        "hadith": "“I heard the Messenger of Allah (ﷺ) say: ‘The likeness of this world in comparison to the Hereafter is that of anyone of you dipping his finger into the sea: let him see what he brings forth.’”",
+        "heading": "Chapter: The likeness of this world",
+        "narrator": "Mustawrid, a brother of Banu Fihr, said:"
+      },
+      "chapter": {
+        "number": "37",
+        "arabic": "كتاب الزهد",
+        "english": "Zuhd"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4108",
+      "inBookRef": "Book 37, Hadith 9",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49387,
+      "hadithNumber": "4109",
+      "chapterId": "37",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا يَحْيَى بْنُ حَكِيمٍ، حَدَّثَنَا أَبُو دَاوُدَ، حَدَّثَنَا الْمَسْعُودِيُّ، أَخْبَرَنِي عَمْرُو بْنُ مُرَّةَ، عَنْ إِبْرَاهِيمَ، عَنْ عَلْقَمَةَ، عَنْ عَبْدِ اللَّهِ، قَالَ اضْطَجَعَ النَّبِيُّ ـ صلى الله عليه وسلم ـ عَلَى حَصِيرٍ فَأَثَّرَ فِي جِلْدِهِ فَقُلْتُ بِأَبِي وَأُمِّي يَا رَسُولَ اللَّهِ لَوْ كُنْتَ آذَنْتَنَا فَفَرَشْنَا لَكَ عَلَيْهِ شَيْئًا يَقِيكَ مِنْهُ ‏.‏ فَقَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ مَا أَنَا وَالدُّنْيَا إِنَّمَا أَنَا وَالدُّنْيَا كَرَاكِبٍ اسْتَظَلَّ تَحْتَ شَجَرَةٍ ثُمَّ رَاحَ وَتَرَكَهَا ‏\"‏ ‏.‏",
+        "heading": "باب مَثَلِ الدُّنْيَا‏"
+      },
+      "english": {
+        "hadith": "“The Prophet (ﷺ) lay down on a reed mat, and it left marks on his skin. I said: ‘May my father and mother be ransomed for you, O Messenger of Allah! If you had told us we would have provided you with something that would save you this trouble.’ The Messenger of Allah (ﷺ) said: ‘What is there between myself and the world? This world and I are just like a rider who stops to rest beneath the shade of a tree then goes and leaves it.’”",
+        "heading": "Chapter: The likeness of this world",
+        "narrator": "It was narrated that ‘Abdullah said:"
+      },
+      "chapter": {
+        "number": "37",
+        "arabic": "كتاب الزهد",
+        "english": "Zuhd"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4109",
+      "inBookRef": "Book 37, Hadith 10",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49388,
+      "hadithNumber": "4110",
+      "chapterId": "37",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، وَإِبْرَاهِيمُ بْنُ الْمُنْذِرِ الْحِزَامِيُّ، وَمُحَمَّدُ بْنُ الصَّبَّاحِ، قَالُوا حَدَّثَنَا أَبُو يَحْيَى، زَكَرِيَّا بْنُ مَنْظُورٍ حَدَّثَنَا أَبُو حَازِمٍ، عَنْ سَهْلِ بْنِ سَعْدٍ، قَالَ كُنَّا مَعَ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ بِذِي الْحُلَيْفَةِ فَإِذَا هُوَ بِشَاةٍ مَيِّتَةٍ شَائِلَةٍ بِرِجْلِهَا فَقَالَ ‏ \"‏ أَتُرَوْنَ هَذِهِ هَيِّنَةً عَلَى صَاحِبِهَا فَوَالَّذِي نَفْسِي بِيَدِهِ لَلدُّنْيَا أَهْوَنُ عَلَى اللَّهِ مِنْ هَذِهِ عَلَى صَاحِبِهَا وَلَوْ كَانَتِ الدُّنْيَا تَزِنُ عِنْدَ اللَّهِ جَنَاحَ بَعُوضَةٍ مَا سَقَى كَافِرًا مِنْهَا قَطْرَةً أَبَدًا ‏\"‏ ‏.‏",
+        "heading": "باب مَثَلِ الدُّنْيَا‏"
+      },
+      "english": {
+        "hadith": "“We were with the Messenger of Allah (ﷺ) in Dhul-Hulaifah, when we saw a dead sheep lifting its leg (because of bloating). He said: ‘Don’t you think this is worthless to its owner? By the One in Whose hand is my soul, this world is more worthless to Allah than this (dead sheep) is to its owner. If this world was worth the wing of a mosquito to Allah, the disbeliever would not have a drop to drink from it.’”",
+        "heading": "Chapter: The likeness of this world",
+        "narrator": "It was narrated that Sahl bin Sa’d said:"
+      },
+      "chapter": {
+        "number": "37",
+        "arabic": "كتاب الزهد",
+        "english": "Zuhd"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4110",
+      "inBookRef": "Book 37, Hadith 11",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49389,
+      "hadithNumber": "4111",
+      "chapterId": "37",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا يَحْيَى بْنُ حَبِيبِ بْنِ عَرَبِيٍّ، حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ، عَنْ مُجَالِدِ بْنِ سَعِيدٍ الْهَمْدَانِيِّ، عَنْ قَيْسِ بْنِ أَبِي حَازِمٍ الْهَمْدَانِيِّ، قَالَ حَدَّثَنَا الْمُسْتَوْرِدُ بْنُ شَدَّادٍ، قَالَ إِنِّي لَفِي الرَّكْبِ مَعَ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ إِذْ أَتَى عَلَى سَخْلَةٍ مَنْبُوذَةٍ قَالَ فَقَالَ ‏ \"‏ أَتُرَوْنَ هَذِهِ هَانَتْ عَلَى أَهْلِهَا ‏\"‏ ‏.‏ قَالَ قِيلَ يَا رَسُولَ اللَّهِ مِنْ هَوَانِهَا أَلْقَوْهَا ‏.‏ أَوْ كَمَا قَالَ قَالَ ‏\"‏ فَوَالَّذِي نَفْسِي بِيَدِهِ لَلدُّنْيَا أَهْوَنُ عَلَى اللَّهِ مِنْ هَذِهِ عَلَى أَهْلِهَا ‏\"‏ ‏.‏",
+        "heading": "باب مَثَلِ الدُّنْيَا‏"
+      },
+      "english": {
+        "hadith": "“I was riding with the Messenger of Allah (ﷺ) when he came across a dead lamb that had been thrown out.’ He said: ‘Don’t you think that this is worthless to its owners?’ It was said: ‘O Messenger of Allah, it is because it is worthless that they have thrown it out, - or words to that effect. He said: ‘By the One in Whose Hand is my soul, this world is more worthless to Allah than this is to its owners.’”",
+        "heading": "Chapter: The likeness of this world",
+        "narrator": "Mustawrid bin Shaddad said:"
+      },
+      "chapter": {
+        "number": "37",
+        "arabic": "كتاب الزهد",
+        "english": "Zuhd"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4111",
+      "inBookRef": "Book 37, Hadith 12",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49390,
+      "hadithNumber": "4112",
+      "chapterId": "37",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مَيْمُونٍ الرَّقِّيُّ، حَدَّثَنَا أَبُو خُلَيْدٍ، عُتْبَةُ بْنُ حَمَّادٍ الدِّمَشْقِيُّ عَنِ ابْنِ ثَوْبَانَ، عَنْ عَطَاءِ بْنِ قُرَّةَ، عَنْ عَبْدِ اللَّهِ بْنِ ضَمْرَةَ السَّلُولِيِّ، قَالَ حَدَّثَنَا أَبُو هُرَيْرَةَ، قَالَ سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ وَهُوَ يَقُولُ ‏ \"‏ الدُّنْيَا مَلْعُونَةٌ مَلْعُونٌ مَا فِيهَا إِلاَّ ذِكْرَ اللَّهِ وَمَا وَالاَهُ أَوْ عَالِمًا أَوْ مُتَعَلِّمًا ‏\"‏ ‏.‏",
+        "heading": "باب مَثَلِ الدُّنْيَا‏"
+      },
+      "english": {
+        "hadith": "“I heard the Messenger of Allah (ﷺ) saying: ‘This world is cursed and what is in it is cursed, except the remembrance of Allah (dhikr) and what is conducive to that, or one who has knowledge or who acquires knowledge.’”",
+        "heading": "Chapter: The likeness of this world",
+        "narrator": "Abu Hurairah said:"
+      },
+      "chapter": {
+        "number": "37",
+        "arabic": "كتاب الزهد",
+        "english": "Zuhd"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4112",
+      "inBookRef": "Book 37, Hadith 13",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49391,
+      "hadithNumber": "4113",
+      "chapterId": "37",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو مَرْوَانَ، مُحَمَّدُ بْنُ عُثْمَانَ الْعُثْمَانِيُّ حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ أَبِي حَازِمٍ، عَنِ الْعَلاَءِ بْنِ عَبْدِ الرَّحْمَنِ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ الدُّنْيَا سِجْنُ الْمُؤْمِنِ وَجَنَّةُ الْكَافِرِ ‏\"‏ ‏.‏",
+        "heading": "باب مَثَلِ الدُّنْيَا‏"
+      },
+      "english": {
+        "hadith": "“This world is a prison for the believer and a paradise for the disbeliever.’”",
+        "heading": "Chapter: The likeness of this world",
+        "narrator": "It was narrated from Abu Hurairah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "37",
+        "arabic": "كتاب الزهد",
+        "english": "Zuhd"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4113",
+      "inBookRef": "Book 37, Hadith 14",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49392,
+      "hadithNumber": "4114",
+      "chapterId": "37",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا يَحْيَى بْنُ حَبِيبِ بْنِ عَرَبِيٍّ، حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ، عَنْ لَيْثٍ، عَنْ مُجَاهِدٍ، عَنِ ابْنِ عُمَرَ، قَالَ أَخَذَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ بِبَعْضِ جَسَدِي فَقَالَ ‏\"‏ يَا عَبْدَ اللَّهِ كُنْ فِي الدُّنْيَا كَأَنَّكَ غَرِيبٌ أَوْ كَأَنَّكَ عَابِرُ سَبِيلٍ وَعُدَّ نَفْسَكَ مِنْ أَهْلِ الْقُبُورِ ‏\"‏ ‏.‏",
+        "heading": "باب مَثَلِ الدُّنْيَا‏"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) took hold of some part of my body and said: ‘O ‘Abdullah, be in this world like a stranger, or one who is passing through, and consider yourself as one of the people of the graves.’”",
+        "heading": "Chapter: The likeness of this world",
+        "narrator": "It was narrated that Ibn ‘Umar said:"
+      },
+      "chapter": {
+        "number": "37",
+        "arabic": "كتاب الزهد",
+        "english": "Zuhd"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4114",
+      "inBookRef": "Book 37, Hadith 15",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49393,
+      "hadithNumber": "4115",
+      "chapterId": "37",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا سُوَيْدُ بْنُ عَبْدِ الْعَزِيزِ، عَنْ زَيْدِ بْنِ وَاقِدٍ، عَنْ بُسْرِ بْنِ عُبَيْدِ اللَّهِ، عَنْ أَبِي إِدْرِيسَ الْخَوْلاَنِيِّ، عَنْ مُعَاذِ بْنِ جَبَلٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ أَلاَ أُخْبِرُكَ عَنْ مُلُوكِ الْجَنَّةِ ‏\"‏ ‏.‏ قُلْتُ بَلَى ‏.‏ قَالَ ‏\"‏ رَجُلٌ ضَعِيفٌ مُسْتَضْعَفٌ ذُو طِمْرَيْنِ لاَ يُؤْبَهُ لَهُ لَوْ أَقْسَمَ عَلَى اللَّهِ لأَبَرَّهُ ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ لاَ يُؤْبَهُ لَهُ ‏"
+      },
+      "english": {
+        "hadith": "“Shall I not tell you about the kings of Paradise?’ I said: ‘Yes.’ He said: ‘A weak and oppressed man who wears tattered clothes and is not paid any heed. If he swears (an oath) by Allah, Allah fulfills it.’”",
+        "heading": "Chapter: One who is not paid any heed",
+        "narrator": "It was narrated from Mu’adh bin Jabal that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "37",
+        "arabic": "كتاب الزهد",
+        "english": "Zuhd"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4115",
+      "inBookRef": "Book 37, Hadith 16",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49394,
+      "hadithNumber": "4116",
+      "chapterId": "37",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ مَهْدِيٍّ، حَدَّثَنَا سُفْيَانُ، عَنْ مَعْبَدِ بْنِ خَالِدٍ، قَالَ سَمِعْتُ حَارِثَةَ بْنَ وَهْبٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ أَلاَ أُنَبِّئُكُمْ بِأَهْلِ الْجَنَّةِ كُلُّ ضَعِيفٍ مُتَضَعِّفٍ أَلاَ أُنَبِّئُكُمْ بِأَهْلِ النَّارِ كُلُّ عُتُلٍّ جَوَّاظٍ مُسْتَكْبِرٍ ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ لاَ يُؤْبَهُ لَهُ ‏"
+      },
+      "english": {
+        "hadith": "“Shall I not tell you about the people of Paradise? Every weak and oppressed one. Shall I not tell you about the people of Hell? Every harsh, haughty and arrogant one.”",
+        "heading": "Chapter: One who is not paid any heed",
+        "narrator": "Harithah bin Wahb narrated that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "37",
+        "arabic": "كتاب الزهد",
+        "english": "Zuhd"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4116",
+      "inBookRef": "Book 37, Hadith 17",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49395,
+      "hadithNumber": "4117",
+      "chapterId": "37",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا عَمْرُو بْنُ أَبِي سَلَمَةَ، عَنْ صَدَقَةَ بْنِ عَبْدِ اللَّهِ، عَنْ إِبْرَاهِيمَ بْنِ مُرَّةَ، عَنْ أَيُّوبَ بْنِ سُلَيْمَانَ، عَنْ أَبِي أُمَامَةَ، عَنْ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ إِنَّ أَغْبَطَ النَّاسِ عِنْدِي مُؤْمِنٌ خَفِيفُ الْحَاذِ ذُو حَظٍّ مِنْ صَلاَةٍ غَامِضٌ فِي النَّاسِ لاَ يُؤْبَهُ لَهُ كَانَ رِزْقُهُ كَفَافًا وَصَبَرَ عَلَيْهِ عَجِلَتْ مَنِيَّتُهُ وَقَلَّ تُرَاثُهُ وَقَلَّتْ بَوَاكِيهِ ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ لاَ يُؤْبَهُ لَهُ ‏"
+      },
+      "english": {
+        "hadith": "“The one who most deserved to be envied, un my view, is the one who has the least burden, who prays a great deal and finds joy in prayer, and who is unknown among people and is not paid any heed. His provision will be sufficient, he will be content with it, his death will come quickly, his estate will be small and his mourners will be few.”",
+        "heading": "Chapter: One who is not paid any heed",
+        "narrator": "It was narrated from Abu Umamah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "37",
+        "arabic": "كتاب الزهد",
+        "english": "Zuhd"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4117",
+      "inBookRef": "Book 37, Hadith 18",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49396,
+      "hadithNumber": "4118",
+      "chapterId": "37",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا كَثِيرُ بْنُ عُبَيْدٍ الْحِمْصِيُّ، حَدَّثَنَا أَيُّوبُ بْنُ سُوَيْدٍ، عَنْ أُسَامَةَ بْنِ زَيْدٍ، عَنْ عَبْدِ اللَّهِ بْنِ أَبِي أُمَامَةَ الْحَارِثِيِّ، عَنْ أَبِيهِ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ الْبَذَاذَةُ مِنَ الإِيمَانِ ‏\"‏ ‏.‏ قَالَ الْبَذَاذَةُ الْقَشَافَةُ يَعْنِي التَّقَشُّفَ ‏.‏",
+        "heading": "باب مَنْ لاَ يُؤْبَهُ لَهُ ‏"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) said: ‘Simplicity is part of faith.’”",
+        "heading": "Chapter: One who is not paid any heed",
+        "narrator": "It was narrated from ‘Abdullah bin Abi Umamah Al-Harithi that his father said:"
+      },
+      "chapter": {
+        "number": "37",
+        "arabic": "كتاب الزهد",
+        "english": "Zuhd"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4118",
+      "inBookRef": "Book 37, Hadith 19",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49397,
+      "hadithNumber": "4119",
+      "chapterId": "37",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا سُوَيْدُ بْنُ سَعِيدٍ، حَدَّثَنَا يَحْيَى بْنُ سُلَيْمٍ، عَنِ ابْنِ خُثَيْمٍ، عَنْ شَهْرِ بْنِ حَوْشَبٍ، عَنْ أَسْمَاءَ بِنْتِ يَزِيدَ، أَنَّهَا سَمِعَتْ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ أَلاَ أُنَبِّئُكُمْ بِخِيَارِكُمْ ‏\"‏ ‏.‏ قَالُوا بَلَى يَا رَسُولَ اللَّهِ ‏.‏ قَالَ ‏\"‏ خِيَارُكُمُ الَّذِينَ إِذَا رُءُوا ذُكِرَ اللَّهُ عَزَّ وَجَلَّ ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ لاَ يُؤْبَهُ لَهُ ‏"
+      },
+      "english": {
+        "hadith": "“Shall I not tell you of the best of you?” They said: “Yes, O Messenger of Allah.” He said: “The best of you are those who, when they are seen, Allah the Mighty, the Majestic, is remembered.”",
+        "heading": "Chapter: One who is not paid any heed",
+        "narrator": "It was narrated from Asma’ bint Yazid that she heard the Messenger of Allah (ﷺ) say:"
+      },
+      "chapter": {
+        "number": "37",
+        "arabic": "كتاب الزهد",
+        "english": "Zuhd"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4119",
+      "inBookRef": "Book 37, Hadith 20",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49398,
+      "hadithNumber": "4120",
+      "chapterId": "37",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الصَّبَّاحِ، حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ أَبِي حَازِمٍ، حَدَّثَنِي أَبِي، عَنْ سَهْلِ بْنِ سَعْدٍ السَّاعِدِيِّ، قَالَ مَرَّ عَلَى رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ رَجُلٌ فَقَالَ النَّبِيُّ ـ صلى الله عليه وسلم ـ ‏\"‏ مَا تَقُولُونَ فِي هَذَا الرَّجُلِ قَالُوا رَأْيَكَ فِي ‏.‏ هَذَا نَقُولُ هَذَا مِنْ أَشْرَافِ النَّاسِ هَذَا حَرِيٌّ إِنْ خَطَبَ أَنْ يُخَطَّبَ وَإِنْ شَفَعَ أَنْ يُشَفَّعَ وَإِنْ قَالَ أَنْ يُسْمَعَ لِقَوْلِهِ ‏.‏ فَسَكَتَ النَّبِيُّ ـ صلى الله عليه وسلم ـ وَمَرَّ رَجُلٌ آخَرُ فَقَالَ النَّبِيُّ ـ صلى الله عليه وسلم ـ ‏ \"‏ مَا تَقُولُونَ فِي هَذَا ‏\"‏ ‏.‏ قَالُوا نَقُولُ وَاللَّهِ يَا رَسُولَ اللَّهِ هَذَا مِنْ فُقَرَاءِ الْمُسْلِمِينَ هَذَا حَرِيٌّ إِنْ خَطَبَ لَمْ يُنْكَحْ وَإِنْ شَفَعَ لاَ يُشَفَّعْ وَإِنْ قَالَ لاَ يُسْمَعْ لِقَوْلِهِ فَقَالَ النَّبِيُّ ـ صلى الله عليه وسلم ـ ‏\"‏ لَهَذَا خَيْرٌ مِنْ مِلْءِ الأَرْضِ مِثْلَ هَذَا ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ الْفُقَرَاءِ ‏"
+      },
+      "english": {
+        "hadith": "“A man passed by the Messenger of Allah (ﷺ) and the Prophet (ﷺ) said: ‘What do you say about this man?’ They said: ‘We agree with your opinion concerning him. We say: He is one of the noblest of people. If he proposes marriage, his proposal deserves to be accepted; and if he intercedes, his intercession deserves to be accepted; and if he speaks, he deserves to be listened to.’ The Prophet (ﷺ) remained silent, and another man passed by. The Prophet (ﷺ) said: ‘What do you think about this man?’ We said: ‘By Allah, O Messenger of Allah, this is one of the poor Muslims. If he proposes marriage, he does not deserve to get married; and if he intercedes, his intercession does not deserve to be accepted; and if he speaks, he does not deserve to be listened to.’ The Prophet (ﷺ) said: ‘This one is better than an earthful of (men like) the other man.’”",
+        "heading": "Chapter: The virtue of poverty",
+        "narrator": "It was narrated that Sahl bin Sa’d As-Sa’idi said:"
+      },
+      "chapter": {
+        "number": "37",
+        "arabic": "كتاب الزهد",
+        "english": "Zuhd"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4120",
+      "inBookRef": "Book 37, Hadith 21",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49399,
+      "hadithNumber": "4121",
+      "chapterId": "37",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عُبَيْدُ اللَّهِ بْنُ يُوسُفَ الْجُبَيْرِيُّ، حَدَّثَنَا حَمَّادُ بْنُ عِيسَى، حَدَّثَنَا مُوسَى بْنُ عُبَيْدَةَ، أَخْبَرَنِي الْقَاسِمُ بْنُ مِهْرَانَ، عَنْ عِمْرَانَ بْنِ حُصَيْنٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِنَّ اللَّهَ يُحِبُّ عَبْدَهُ الْمُؤْمِنَ الْفَقِيرَ الْمُتَعَفِّفَ أَبَا الْعِيَالِ ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ الْفُقَرَاءِ ‏"
+      },
+      "english": {
+        "hadith": "“Allah loves His believing slave who is poor, does not beg and has many children.”",
+        "heading": "Chapter: The virtue of poverty",
+        "narrator": "It was narrated from ‘Imran bin Husain that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "37",
+        "arabic": "كتاب الزهد",
+        "english": "Zuhd"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4121",
+      "inBookRef": "Book 37, Hadith 22",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49400,
+      "hadithNumber": "4122",
+      "chapterId": "37",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا مُحَمَّدُ بْنُ بِشْرٍ، عَنْ مُحَمَّدِ بْنِ عَمْرٍو، عَنْ أَبِي سَلَمَةَ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ يَدْخُلُ فُقَرَاءُ الْمُؤْمِنِينَ الْجَنَّةَ قَبْلَ الأَغْنِيَاءِ بِنِصْفِ يَوْمٍ خَمْسِمِائَةِ عَامٍ ‏\"‏ ‏.‏",
+        "heading": "باب مَنْزِلَةِ الْفُقَرَاءِ ‏"
+      },
+      "english": {
+        "hadith": "“The poor believers will enter Paradise half a day – five hundred years – before the rich.’”",
+        "heading": "Chapter: The status of the poor",
+        "narrator": "It was narrated from Abu Hurairah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "37",
+        "arabic": "كتاب الزهد",
+        "english": "Zuhd"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4122",
+      "inBookRef": "Book 37, Hadith 23",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49401,
+      "hadithNumber": "4123",
+      "chapterId": "37",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا بَكْرُ بْنُ عَبْدِ الرَّحْمَنِ، حَدَّثَنَا عِيسَى بْنُ الْمُخْتَارِ، عَنْ مُحَمَّدِ بْنِ أَبِي لَيْلَى، عَنْ عَطِيَّةَ الْعَوْفِيِّ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، عَنْ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ إِنَّ فُقَرَاءَ الْمُهَاجِرِينَ يَدْخُلُونَ الْجَنَّةَ قَبْلَ أَغْنِيَائِهِمْ بِمِقْدَارِ خَمْسِمِائَةِ سَنَةٍ ‏\"‏ ‏.‏",
+        "heading": "باب مَنْزِلَةِ الْفُقَرَاءِ ‏"
+      },
+      "english": {
+        "hadith": "“The poor Muhajirun will enter Paradise before the rich, the equivalent of five hundred years.”",
+        "heading": "Chapter: The status of the poor",
+        "narrator": "It was narrated from Abu Sa’eed Al-Khudri that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "37",
+        "arabic": "كتاب الزهد",
+        "english": "Zuhd"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4123",
+      "inBookRef": "Book 37, Hadith 24",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49402,
+      "hadithNumber": "4124",
+      "chapterId": "37",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا إِسْحَاقُ بْنُ مَنْصُورٍ، أَنْبَأَنَا أَبُو غَسَّانَ، بُهْلُولٌ حَدَّثَنَا مُوسَى بْنُ عُبَيْدَةَ، عَنْ عَبْدِ اللَّهِ بْنِ دِينَارٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ، قَالَ اشْتَكَى فُقَرَاءُ الْمُهَاجِرِينَ إِلَى رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ مَا فَضَّلَ اللَّهُ بِهِ عَلَيْهِمْ أَغْنِيَاءَهُمْ فَقَالَ ‏ \"‏ يَا مَعْشَرَ الْفُقَرَاءِ أَلاَ أُبَشِّرُكُمْ أَنَّ فُقَرَاءَ الْمُؤْمِنِينَ يَدْخُلُونَ الْجَنَّةَ قَبْلَ أَغْنِيَائِهِمْ بِنِصْفِ يَوْمٍ خَمْسِمِائَةِ عَامٍ ‏\"‏ ‏.\nثُمَّ تَلاَ مُوسَى هَذِهِ الآيَةَ ‏‏{وَإِنَّ يَوْمًا عِنْدَ رَبِّكَ كَأَلْفِ سَنَةٍ مِمَّا تَعُدُّونَ }‏",
+        "heading": "باب مَنْزِلَةِ الْفُقَرَاءِ ‏"
+      },
+      "english": {
+        "hadith": "“The poor Muhajirun complained to the Messenger of Allah (ﷺ) about that with which Allah had favored the rich over them. He said: ‘O poor people, shall I not give you the glad tidings that the poor believers will enter Paradise half a day, five hundred years, before the rich?’”",
+        "heading": "Chapter: The status of the poor",
+        "narrator": "It was narrated that ‘Abdullah bin ‘Umar said:"
+      },
+      "chapter": {
+        "number": "37",
+        "arabic": "كتاب الزهد",
+        "english": "Zuhd"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4124",
+      "inBookRef": "Book 37, Hadith 25",
+      "gradeArabic": ""
+    },
+    {
+      "id": 28479,
+      "hadithNumber": "4125",
+      "chapterId": "37",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ سَعِيدٍ الْكِنْدِيُّ، حَدَّثَنَا إِسْمَاعِيلُ بْنُ إِبْرَاهِيمَ التَّيْمِيُّ أَبُو يَحْيَى، حَدَّثَنَا إِبْرَاهِيمُ أَبُو إِسْحَاقَ الْمَخْزُومِيُّ، عَنِ الْمَقْبُرِيِّ، عَنْ أَبِي هُرَيْرَةَ، قَالَ كَانَ جَعْفَرُ بْنُ أَبِي طَالِبٍ يُحِبُّ الْمَسَاكِينَ وَيَجْلِسُ إِلَيْهِمْ وَيُحَدِّثُهُمْ وَيُحَدِّثُونَهُ وَكَانَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ يَكْنِيهِ أَبَا الْمَسَاكِينِ ‏.‏",
+        "heading": "باب مُجَالَسَةِ الْفُقَرَاءِ ‏"
+      },
+      "english": {
+        "hadith": "“Ja’far bin Abu Talib used to like the poor; he would sit with them and talk to them, and they would talk to him. And the Messenger of Allah (ﷺ) gave him the Kunyah of Abul-Masakin (Father of the Poor).”",
+        "heading": "Chapter: Keeping company with the poor",
+        "narrator": "It was narrated that Abu Hurairah said:"
+      },
+      "chapter": {
+        "number": "37",
+        "arabic": "كتاب الزهد",
+        "english": "Zuhd"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4125",
+      "inBookRef": "Book 37, Hadith 26",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49403,
+      "hadithNumber": "4126",
+      "chapterId": "37",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَعَبْدُ اللَّهِ بْنُ سَعِيدٍ، قَالاَ حَدَّثَنَا أَبُو خَالِدٍ الأَحْمَرُ، عَنْ يَزِيدَ بْنِ سِنَانٍ، عَنْ أَبِي الْمُبَارَكِ، عَنْ عَطَاءٍ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، قَالَ أَحِبُّوا الْمَسَاكِينَ فَإِنِّي سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ فِي دُعَائِهِ ‏ \"‏ اللَّهُمَّ أَحْيِنِي مِسْكِينًا وَأَمِتْنِي مِسْكِينًا وَاحْشُرْنِي فِي زُمْرَةِ الْمَسَاكِينِ ‏\"‏ ‏.‏",
+        "heading": "باب مُجَالَسَةِ الْفُقَرَاءِ ‏"
+      },
+      "english": {
+        "hadith": "“Love the poor, for I heard the Messenger of Allah (ﷺ) say in his supplication: ‘O Allah, cause me to live poor and cause me to die poor, and gather me among the poor (on the Day of Resurrection).’”",
+        "heading": "Chapter: Keeping company with the poor",
+        "narrator": "It was narrated that Abu Sa’eed Al-Khudri said:"
+      },
+      "chapter": {
+        "number": "37",
+        "arabic": "كتاب الزهد",
+        "english": "Zuhd"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4126",
+      "inBookRef": "Book 37, Hadith 27",
+      "gradeArabic": ""
+    },
+    {
+      "id": 28481,
+      "hadithNumber": "4127",
+      "chapterId": "37",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَحْمَدُ بْنُ مُحَمَّدِ بْنِ يَحْيَى بْنِ سَعِيدٍ الْقَطَّانِ، حَدَّثَنَا عَمْرُو بْنُ مُحَمَّدٍ الْعَنْقَزِيُّ، حَدَّثَنَا أَسْبَاطُ بْنُ نَصْرٍ، عَنِ السُّدِّيِّ، عَنْ أَبِي سَعْدٍ الأَزْدِيِّ، وَكَانَ، قَارِئَ الأَزْدِ عَنْ أَبِي الْكَنُودِ، عَنْ خَبَّابٍ، فِي قَوْلِهِ تَعَالَى ‏‏{وَلاَ تَطْرُدِ الَّذِينَ يَدْعُونَ رَبَّهُمْ بِالْغَدَاةِ وَالْعَشِيِّ}‏ إِلَى قَوْلِهِ ‏‏{فَتَكُونَ مِنَ الظَّالِمِينَ}‏ قَالَ جَاءَ الأَقْرَعُ بْنُ حَابِسٍ التَّمِيمِيُّ وَعُيَيْنَةُ بْنُ حِصْنٍ الْفَزَارِيُّ فَوَجَدُوا رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ مَعَ صُهَيْبٍ وَبِلاَلٍ وَعَمَّارٍ وَخَبَّابٍ قَاعِدًا فِي نَاسٍ مِنَ الضُّعَفَاءِ مِنَ الْمُؤْمِنِينَ فَلَمَّا رَأَوْهُمْ حَوْلَ النَّبِيِّ ـ صلى الله عليه وسلم ـ حَقَرُوهُمْ فَأَتَوْهُ فَخَلَوْا بِهِ وَقَالُوا إِنَّا نُرِيدُ أَنْ تَجْعَلَ لَنَا مِنْكَ مَجْلِسًا تَعْرِفُ لَنَا بِهِ الْعَرَبُ فَضْلَنَا فَإِنَّ وُفُودَ الْعَرَبِ تَأْتِيكَ فَنَسْتَحْيِي أَنْ تَرَانَا الْعَرَبُ مَعَ هَذِهِ الأَعْبُدِ فَإِذَا نَحْنُ جِئْنَاكَ فَأَقِمْهُمْ عَنْكَ فَإِذَا نَحْنُ فَرَغْنَا فَاقْعُدْ مَعَهُمْ إِنْ شِئْتَ ‏.‏ قَالَ ‏\"‏ نَعَمْ ‏\"‏ ‏.‏ قَالُوا فَاكْتُبْ لَنَا عَلَيْكَ كِتَابًا ‏.‏ قَالَ فَدَعَا بِصَحِيفَةٍ وَدَعَا عَلِيًّا لِيَكْتُبَ وَنَحْنُ قُعُودٌ فِي نَاحِيَةٍ فَنَزَلَ جِبْرَائِيلُ عَلَيْهِ السَّلاَمُ فَقَالَ ‏{وَلاَ تَطْرُدِ الَّذِينَ يَدْعُونَ رَبَّهُمْ بِالْغَدَاةِ وَالْعَشِيِّ يُرِيدُونَ وَجْهَهُ مَا عَلَيْكَ مِنْ حِسَابِهِمْ مِنْ شَىْءٍ وَمَا مِنْ حِسَابِكَ عَلَيْهِمْ مِنْ شَىْءٍ فَتَطْرُدَهُمْ فَتَكُونَ مِنَ الظَّالِمِينَ}‏ ثُمَّ ذَكَرَ الأَقْرَعَ بْنَ حَابِسٍ وَعُيَيْنَةَ بْنَ حِصْنٍ فَقَالَ ‏‏{وَكَذَلِكَ فَتَنَّا بَعْضَهُمْ بِبَعْضٍ لِيَقُولُوا أَهَؤُلاَءِ مَنَّ اللَّهُ عَلَيْهِمْ مِنْ بَيْنِنَا أَلَيْسَ اللَّهُ بِأَعْلَمَ بِالشَّاكِرِينَ}‏ ‏.‏ ثُمَّ قَالَ ‏‏{وَإِذَا جَاءَكَ الَّذِينَ يُؤْمِنُونَ بِآيَاتِنَا فَقُلْ سَلاَمٌ عَلَيْكُمْ كَتَبَ رَبُّكُمْ عَلَى نَفْسِهِ الرَّحْمَةَ }‏ ‏.‏ قَالَ فَدَنَوْنَا مِنْهُ حَتَّى وَضَعْنَا رُكَبَنَا عَلَى رُكْبَتِهِ وَكَانَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ يَجْلِسُ مَعَنَا فَإِذَا أَرَادَ أَنْ يَقُومُ قَامَ وَتَرَكَنَا فَأَنْزَلَ اللَّهُ ‏‏{وَاصْبِرْ نَفْسَكَ مَعَ الَّذِينَ يَدْعُونَ رَبَّهُمْ بِالْغَدَاةِ وَالْعَشِيِّ يُرِيدُونَ وَجْهَهُ وَلاَ تَعْدُ عَيْنَاكَ عَنْهُمْ}‏ وَلاَ تُجَالِسِ الأَشْرَافَ ‏‏{تُرِيدُ زِينَةَ الْحَيَاةِ الدُّنْيَا وَلاَ تُطِعْ مَنْ أَغْفَلْنَا قَلْبَهُ عَنْ ذِكْرِنَا}‏ - يَعْنِي عُيَيْنَةَ وَالأَقْرَعَ - ‏‏{وَاتَّبَعَ هَوَاهُ وَكَانَ أَمْرُهُ فُرُطًا }‏ - قَالَ هَلاَكًا - قَالَ أَمْرُ عُيَيْنَةَ وَالأَقْرَعِ ‏.‏ ثُمَّ ضَرَبَ لَهُمْ مَثَلَ الرَّجُلَيْنِ وَمَثَلَ الْحَيَاةِ الدُّنْيَا ‏.‏ قَالَ خَبَّابٌ فَكُنَّا نَقْعُدُ مَعَ النَّبِيِّ ـ صلى الله عليه وسلم ـ فَإِذَا بَلَغْنَا السَّاعَةَ الَّتِي يَقُومُ فِيهَا قُمْنَا وَتَرَكْنَاهُ حَتَّى يَقُومَ ‏.‏",
+        "heading": "باب مُجَالَسَةِ الْفُقَرَاءِ ‏"
+      },
+      "english": {
+        "hadith": "“And turn not away those who invoke their Lord, morning and afternoon...” up to His saying: “...and thus become of the unjust.” [6:52] He said: “Aqra’ bin Habis At-Tamimi and ‘Uyainah bin Hisn Al-Fazri came and found the Messenger of Allah (ﷺ) with Suhaib, Bilal, ‘Ammar and Khabbab, sitting with some of the believers who were weak (i.e., socially). When they saw them around the Prophet (ﷺ) they looked down on them. They took him aside and said: ‘We want you to sit with us along, so that the ‘Arabs will recognize our superiority. If the delegations of the Arabs come to you we will feel ashamed if the Arabs see us with these slaves. So, when we come to you, make them get up from your presence, then when we have finished, sit with them if you wish.’ He said: ‘Yes.’ They said: ‘Write a document for us (binding you to that).’ So he called for a piece of paper and he called ‘Ali to write, and we were sitting in a corner. Then Jibra’il (as), came down and said: “And turn not away those who invoke their Lord, morning and afternoon seeking His Face. You are accountable for them in nothing, and they are accountable for you in nothing, that you may turn them away, and thus become of the unjust.” [6:52] Then he mentioned Aqra’ bin Habis and ‘Uyaynah bin Hisn, then he said: “Thus We have tried some of them with others, that they might say: ‘Is it these (poor believers) whom Allah has favored from amongst us?’ Does not Allah know best those who are grateful.” [6:53] Then he said: “When those who believe in Our Ayat come to you, say: Salamun ‘Alaykum (peace be on you); your Lord has written (prescribed) mercy for Himself”.” [6:54] He said: “Then we got so close to him that our knees were touching his, and the Messenger of Allah (ﷺ) was sitting with us. When he wanted to get up, he stood up and left us. Then Allah revealed: “And keep yourself patiently with those who call on their Lord morning and afternoon, seeking His Face; and let not your eyes overlook them,” – and do not sit with the nobles – “desiring the pomp and glitter of the life of the world; and obey not him whose heart We have made heedless of Our remembrance,” – meaning ‘Uyainah and Aqra’ – “and who follows his own lusts, and those affair (deeds) has been lost” [18:28] He said: ‘May they be doomed.’ He said: ‘May ‘Uyainah and Aqra’ be doomed.’ Then he made the parable for them of two men and the parable of this world. Khabbab said: “We used to sit with the Prophet (ﷺ) and if the time came for him to leave, we would get up and leave him, then he would leave.”",
+        "heading": "Chapter: Keeping company with the poor",
+        "narrator": "It was narrated from Khabbab, concerning the Verse:"
+      },
+      "chapter": {
+        "number": "37",
+        "arabic": "كتاب الزهد",
+        "english": "Zuhd"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4127",
+      "inBookRef": "Book 37, Hadith 28",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49404,
+      "hadithNumber": "4128",
+      "chapterId": "37",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا يَحْيَى بْنُ حَكِيمٍ، حَدَّثَنَا أَبُو دَاوُدَ، حَدَّثَنَا قَيْسُ بْنُ الرَّبِيعِ، عَنِ الْمِقْدَامِ بْنِ شُرَيْحٍ، عَنْ أَبِيهِ، عَنْ سَعْدٍ، قَالَ نَزَلَتْ هَذِهِ الآيَةُ فِينَا سِتَّةٍ فِيَّ وَفِي ابْنِ مَسْعُودٍ وَصُهَيْبٍ وَعَمَّارٍ وَالْمِقْدَادِ وَبِلاَلٍ ‏.‏ قَالَ قَالَتْ قُرَيْشٌ لِرَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ إِنَّا لاَ نَرْضَى أَنْ نَكُونَ أَتْبَاعًا لَهُمْ فَاطْرُدْهُمْ عَنْكَ ‏.‏ قَالَ فَدَخَلَ قَلْبَ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ مِنْ ذَلِكَ مَا شَاءَ اللَّهُ أَنْ يَدْخُلَ فَأَنْزَلَ اللَّهُ عَزَّ وَجَلَّ ‏‏{وَلاَ تَطْرُدِ الَّذِينَ يَدْعُونَ رَبَّهُمْ بِالْغَدَاةِ وَالْعَشِيِّ يُرِيدُونَ وَجْهَهُ}‏ الآيَةَ ‏.‏",
+        "heading": "باب مُجَالَسَةِ الْفُقَرَاءِ ‏"
+      },
+      "english": {
+        "hadith": "“This Verse was revealed concerning us six: Myself, Ibn Mas’ud, Suhaib, ‘Ammar, Miqdad and Bilal. The Quraish said to the Messenger of Allah (ﷺ): ‘We do not want to join them, send them away.’ Thoughts of that entered the heart of the Messenger of Allah (ﷺ) as much as Allah willed, then Allah revealed: “And turn not away those who invoke their Lord, morning and afternoon seeking His Face. You are accountable for them in nothing, and they are accountable for you in nothing, that you may turn them away, and thus become of the unjust.” [6:52]",
+        "heading": "Chapter: Keeping company with the poor",
+        "narrator": "It was narrated that Sa’d said:"
+      },
+      "chapter": {
+        "number": "37",
+        "arabic": "كتاب الزهد",
+        "english": "Zuhd"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4128",
+      "inBookRef": "Book 37, Hadith 29",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49405,
+      "hadithNumber": "4129",
+      "chapterId": "37",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَأَبُو كُرَيْبٍ قَالاَ حَدَّثَنَا بَكْرُ بْنُ عَبْدِ الرَّحْمَنِ، حَدَّثَنَا عِيسَى بْنُ الْمُخْتَارِ، عَنْ مُحَمَّدِ بْنِ أَبِي لَيْلَى، عَنْ عَطِيَّةَ الْعَوْفِيِّ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، عَنْ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ أَنَّهُ قَالَ ‏ \"‏ وَيْلٌ لِلْمُكْثِرِينَ إِلاَّ مَنْ قَالَ بِالْمَالِ هَكَذَا وَهَكَذَا وَهَكَذَا وَهَكَذَا ‏\"‏ ‏.‏ أَرْبَعٌ عَنْ يَمِينِهِ وَعَنْ شِمَالِهِ وَمِنْ قُدَّامِهِ وَمِنْ وَرَائِهِ ‏.‏",
+        "heading": "باب فِي الْمُكْثِرِينَ"
+      },
+      "english": {
+        "hadith": "“Woe to the most wealthy except those who do such and such with the money, and such and such” – four things, (pointing) to his right, to his left, in front of him and behind him.",
+        "heading": "Chapter: The most wealthy",
+        "narrator": "It was narrated from Abu Sa’eed Al-Khudri that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "37",
+        "arabic": "كتاب الزهد",
+        "english": "Zuhd"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4129",
+      "inBookRef": "Book 37, Hadith 30",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49406,
+      "hadithNumber": "4130",
+      "chapterId": "37",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا الْعَبَّاسُ بْنُ عَبْدِ الْعَظِيمِ الْعَنْبَرِيُّ، حَدَّثَنَا النَّضْرُ بْنُ مُحَمَّدٍ، حَدَّثَنَا عِكْرِمَةُ بْنُ عَمَّارٍ، حَدَّثَنِي أَبُو زُمَيْلٍ، - هُوَ سِمَاكٌ - عَنْ مَالِكِ بْنِ مَرْثَدٍ الْحَنَفِيِّ، عَنْ أَبِيهِ، عَنْ أَبِي ذَرٍّ، قَالَ قَالَ رَسُولُ ـ صلى الله عليه وسلم ـ ‏ \"‏ الأَكْثَرُونَ هُمُ الأَسْفَلُونَ يَوْمَ الْقِيَامَةِ إِلاَّ مَنْ قَالَ بِالْمَالِ هَكَذَا وَهَكَذَا وَكَسَبَهُ مِنْ طَيِّبٍ ‏\"‏ ‏.‏",
+        "heading": "باب فِي الْمُكْثِرِينَ"
+      },
+      "english": {
+        "hadith": "“The wealthiest will be the lowest on the Day of Resurrection, except those who do such and such with their money, and earn it from good sources.”",
+        "heading": "Chapter: The most wealthy",
+        "narrator": "It was narrated from Abu Dharr that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "37",
+        "arabic": "كتاب الزهد",
+        "english": "Zuhd"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4130",
+      "inBookRef": "Book 37, Hadith 31",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49407,
+      "hadithNumber": "4131",
+      "chapterId": "37",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا يَحْيَى بْنُ حَكِيمٍ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ الْقَطَّانُ، عَنْ مُحَمَّدِ بْنِ عَجْلاَنَ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ الأَكْثَرُونَ هُمُ الأَسْفَلُونَ إِلاَّ مَنْ قَالَ هَكَذَا وَهَكَذَا وَهَكَذَا ‏\"‏ ‏.‏ ثَلاَثًا ‏.‏",
+        "heading": "باب فِي الْمُكْثِرِينَ"
+      },
+      "english": {
+        "hadith": "“The wealthiest will be the lowest, except one who does such and such,’ three things.”",
+        "heading": "Chapter: The most wealthy",
+        "narrator": "It was narrated from Abu Hurairah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "37",
+        "arabic": "كتاب الزهد",
+        "english": "Zuhd"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4131",
+      "inBookRef": "Book 37, Hadith 32",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49408,
+      "hadithNumber": "4132",
+      "chapterId": "37",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا يَعْقُوبُ بْنُ حُمَيْدِ بْنِ كَاسِبٍ، حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ مُحَمَّدٍ، عَنْ أَبِي سُهَيْلِ بْنِ مَالِكٍ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ مَا أُحِبُّ أَنَّ أُحُدًا عِنْدِي ذَهَبًا فَتَأْتِي عَلَىَّ ثَالِثَةٌ وَعِنْدِي مِنْهُ شَىْءٌ إِلاَّ شَىْءٌ أُرْصِدُهُ فِي قَضَاءِ دَيْنٍ ‏\"‏ ‏.‏",
+        "heading": "باب فِي الْمُكْثِرِينَ"
+      },
+      "english": {
+        "hadith": "“I would not like to have (the equivalent of) Uhud in gold, then a third night comes to me and I have anything of it left, except something that I set aside to pay off a debt.”",
+        "heading": "Chapter: The most wealthy",
+        "narrator": "It was narrated from Abu Hurairah that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "37",
+        "arabic": "كتاب الزهد",
+        "english": "Zuhd"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4132",
+      "inBookRef": "Book 37, Hadith 33",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49409,
+      "hadithNumber": "4133",
+      "chapterId": "37",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا صَدَقَةُ بْنُ خَالِدٍ، حَدَّثَنَا يَزِيدُ بْنُ أَبِي مَرْيَمَ، عَنْ أَبِي عُبَيْدِ اللَّهِ، مُسْلِمِ بْنِ مِشْكَمٍ عَنْ عَمْرِو بْنِ غَيْلاَنَ الثَّقَفِيِّ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ اللَّهُمَّ مَنْ آمَنَ بِي وَصَدَّقَنِي وَعَلِمَ أَنَّ مَا جِئْتُ بِهِ هُوَ الْحَقُّ مِنْ عِنْدِكَ - فَأَقْلِلْ مَالَهُ وَوَلَدَهُ وَحَبِّبْ إِلَيْهِ لِقَاءَكَ وَعَجِّلْ لَهُ الْقَضَاءَ وَمَنْ لَمْ يُؤْمِنْ بِي وَلَمْ يُصَدِّقْنِي وَلَمْ يَعْلَمْ أَنَّ مَا جِئْتُ بِهِ هُوَ الْحَقُّ مِنْ عِنْدِكَ فَأَكْثِرْ مَالَهُ وَوَلَدَهُ وَأَطِلْ عُمْرَهُ ‏\"‏ ‏.‏",
+        "heading": "باب فِي الْمُكْثِرِينَ"
+      },
+      "english": {
+        "hadith": "“O Allah, whoever believes in my and knows that what I have brought is the truth from You, decrease his wealth and his children, and make the meeting with You dear to him, and hasten his death. Whoever does not believe in me and does not know that what I have brought is the truth from You, increase his wealth and his children and make his life long.’”",
+        "heading": "Chapter: The most wealthy",
+        "narrator": "It was narrated from ‘Amr bin Ghailan Ath-Thaqafi that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "37",
+        "arabic": "كتاب الزهد",
+        "english": "Zuhd"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4133",
+      "inBookRef": "Book 37, Hadith 34",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49410,
+      "hadithNumber": "4134",
+      "chapterId": "37",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَفَّانُ، حَدَّثَنَا غَسَّانُ بْنُ بُرْزِينَ، ح وَحَدَّثَنَا عَبْدُ اللَّهِ بْنُ مُعَاوِيَةَ الْجُمَحِيُّ، حَدَّثَنَا غَسَّانُ بْنُ بُرْزِينَ، حَدَّثَنَا سَيَّارُ بْنُ سَلاَمَةَ، عَنِ الْبَرَاءِ السَّلِيطِيِّ، عَنْ نُقَادَةَ الأَسَدِيِّ، قَالَ بَعَثَنِي رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ إِلَى رَجُلٍ يَسْتَمْنِحُهُ نَاقَةً فَرَدَّهُ ثُمَّ بَعَثَنِي إِلَى رَجُلٍ آخَرَ فَأَرْسَلَ إِلَيْهِ بِنَاقَةٍ فَلَمَّا أَبْصَرَهَا رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ اللَّهُمَّ بَارِكْ فِيهَا وَفِيمَنْ بَعَثَ بِهَا ‏\"‏ ‏.‏ قَالَ نُقَادَةُ فَقُلْتُ لِرَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ وَفِيمَنْ جَاءَ بِهَا قَالَ ‏\"‏ وَفِيمَنْ جَاءَ بِهَا ‏\"‏ ‏.‏ ثُمَّ أَمَرَ بِهَا فَحُلِبَتْ فَدَرَّتْ فَقَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏\"‏ اللَّهُمَّ أَكْثِرْ مَالَ فُلاَنٍ ‏\"‏ ‏.‏ لِلْمَانِعِ الأَوَّلِ ‏\"‏ وَاجْعَلْ رِزْقَ فُلاَنٍ يَوْمًا بِيَوْمٍ ‏\"‏ ‏.‏ لِلَّذِي بَعَثَ بِالنَّاقَةِ ‏.‏",
+        "heading": "باب فِي الْمُكْثِرِينَ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) sent me to a man whom he was talking to lend him a she-camel (for milking) and to be returned, but he refused. Then he sent me to another man, who sent a she-camel to him. When the Messenger of Allah (ﷺ) saw it, he said: ‘O Allah, bless it and bless the one who sent it.’” Nuqadah said: \"I said to the Messenger of Allah (ﷺ): 'And for the one who brought it.' He said: 'And (bless) the one who brought it.' Then he ordered that it should be milked and it yielded plenty of milk. The Messenger of Allah (ﷺ) said: 'O Allah, increase the wealth of so-and-so,' meaning the first one who did not give a camel; 'and give so-and-so provision day by day,' meaning the one who had sent the she-camel.\"",
+        "heading": "Chapter: The most wealthy",
+        "narrator": "It was narrated that Nuqadah Al-Asadi said:"
+      },
+      "chapter": {
+        "number": "37",
+        "arabic": "كتاب الزهد",
+        "english": "Zuhd"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4134",
+      "inBookRef": "Book 37, Hadith 35",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49411,
+      "hadithNumber": "4135",
+      "chapterId": "37",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا الْحَسَنُ بْنُ حَمَّادٍ، حَدَّثَنَا أَبُو بَكْرِ بْنُ عَيَّاشٍ، عَنْ أَبِي حَصِينٍ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ تَعِسَ عَبْدُ الدِّينَارِ وَعَبْدُ الدِّرْهَمِ وَعَبْدُ الْقَطِيفَةِ وَعَبْدُ الْخَمِيصَةِ إِنْ أُعْطِيَ رَضِيَ وَإِنْ لَمْ يُعْطَ لَمْ يَفِ ‏\"‏ ‏.‏",
+        "heading": "باب فِي الْمُكْثِرِينَ"
+      },
+      "english": {
+        "hadith": "“Wretched is the slave of the Dinar and the slave of the Dirham, and the slave of velvet and the slave of the Khamisah.* If he is given, he is pleased and if he is not given, he does not fulfill (his oath of allegiance).”",
+        "heading": "Chapter: The most wealthy",
+        "narrator": "It was narrated from Abu Hurairah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "37",
+        "arabic": "كتاب الزهد",
+        "english": "Zuhd"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4135",
+      "inBookRef": "Book 37, Hadith 36",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49412,
+      "hadithNumber": "4136",
+      "chapterId": "37",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا يَعْقُوبُ بْنُ حُمَيْدٍ، حَدَّثَنَا إِسْحَاقُ بْنُ سَعِيدٍ، عَنْ صَفْوَانَ بْنِ سُلَيْمٍ، عَنْ عَبْدِ اللَّهِ بْنِ دِينَارٍ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ تَعِسَ عَبْدُ الدِّينَارِ وَعَبْدُ الدِّرْهَمِ وَعَبْدُ الْخَمِيصَةِ تَعِسَ وَانْتَكَسَ وَإِذَا شِيكَ فَلاَ انْتَقَشَ ‏\"‏ ‏.‏",
+        "heading": "باب فِي الْمُكْثِرِينَ"
+      },
+      "english": {
+        "hadith": "“Wretched is the slave of the Dinar, the slave of the Dirham and the slave of the Khamisah. He is wretched and will be thrown (into Hell) on his face, and if he is pricked with a thorn may find no relief.”",
+        "heading": "Chapter: The most wealthy",
+        "narrator": "It was narrated from Abu Hurairah that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "37",
+        "arabic": "كتاب الزهد",
+        "english": "Zuhd"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4136",
+      "inBookRef": "Book 37, Hadith 37",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49413,
+      "hadithNumber": "4137",
+      "chapterId": "37",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ أَبِي الزِّنَادِ، عَنِ الأَعْرَجِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ لَيْسَ الْغِنَى عَنْ كَثْرَةِ الْعَرَضِ وَلَكِنَّ الْغِنَى غِنَى النَّفْسِ ‏\"‏ ‏.‏",
+        "heading": "باب الْقَنَاعَةِ"
+      },
+      "english": {
+        "hadith": "“Richness is not an abundance of worldly goods, rather richness is contentment with one’s lot.”",
+        "heading": "Chapter: Contentment",
+        "narrator": "It was narrated from Abu Hurairah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "37",
+        "arabic": "كتاب الزهد",
+        "english": "Zuhd"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4137",
+      "inBookRef": "Book 37, Hadith 38",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49414,
+      "hadithNumber": "4138",
+      "chapterId": "37",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ رُمْحٍ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ لَهِيعَةَ، عَنْ عُبَيْدِ اللَّهِ بْنِ أَبِي جَعْفَرٍ، وَحُمَيْدِ بْنِ هَانِئٍ الْخَوْلاَنِيِّ، أَنَّهُمَا سَمِعَا أَبَا عَبْدِ الرَّحْمَنِ الْحُبُلِيَّ، يُخْبِرُ عَنْ عَبْدِ اللَّهِ بْنِ عَمْرِو بْنِ الْعَاصِ، عَنْ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ أَنَّهُ قَالَ ‏ \"‏ قَدْ أَفْلَحَ مَنْ هُدِيَ إِلَى الإِسْلاَمِ وَرُزِقَ الْكَفَافَ وَقَنِعَ بِهِ ‏\"‏ ‏.‏",
+        "heading": "باب الْقَنَاعَةِ"
+      },
+      "english": {
+        "hadith": "“He has succeeded who is guided to Islam and is granted sufficient provision and is content with it.”",
+        "heading": "Chapter: Contentment",
+        "narrator": "It was narrated from ‘Abdullah bin ‘Amr bin ‘As that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "37",
+        "arabic": "كتاب الزهد",
+        "english": "Zuhd"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4138",
+      "inBookRef": "Book 37, Hadith 39",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49415,
+      "hadithNumber": "4139",
+      "chapterId": "37",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ نُمَيْرٍ، وَعَلِيُّ بْنُ مُحَمَّدٍ، قَالاَ حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا الأَعْمَشُ، عَنْ عُمَارَةَ بْنِ الْقَعْقَاعِ، عَنْ أَبِي زُرْعَةَ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ اللَّهُمَّ اجْعَلْ رِزْقَ آلِ مُحَمَّدٍ قُوتًا ‏\"‏ ‏.‏",
+        "heading": "باب الْقَنَاعَةِ"
+      },
+      "english": {
+        "hadith": "“O Allah, make the provision of the family of Muhammad sufficient for them.”",
+        "heading": "Chapter: Contentment",
+        "narrator": "It was narrated from Abu Hurairah hat the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "37",
+        "arabic": "كتاب الزهد",
+        "english": "Zuhd"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4139",
+      "inBookRef": "Book 37, Hadith 40",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49416,
+      "hadithNumber": "4140",
+      "chapterId": "37",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ نُمَيْرٍ، حَدَّثَنَا أَبِي وَيَعْلَى، عَنْ إِسْمَاعِيلَ بْنِ أَبِي خَالِدٍ، عَنْ نُفَيْعٍ، عَنْ أَنَسٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ مَا مِنْ غَنِيٍّ وَلاَ فَقِيرٍ إِلاَّ وَدَّ يَوْمَ الْقِيَامَةِ أَنَّهُ أُتِيَ مِنَ الدُّنْيَا قُوتًا ‏\"‏ ‏.‏",
+        "heading": "باب الْقَنَاعَةِ"
+      },
+      "english": {
+        "hadith": "“There is no rich man or poor man but he will wish on the Day of Resurrection that he had been given the bare minimum of provision.”",
+        "heading": "Chapter: Contentment",
+        "narrator": "It was narrated from Anas that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "37",
+        "arabic": "كتاب الزهد",
+        "english": "Zuhd"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4140",
+      "inBookRef": "Book 37, Hadith 41",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49417,
+      "hadithNumber": "4141",
+      "chapterId": "37",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا سُوَيْدُ بْنُ سَعِيدٍ، وَمُجَاهِدُ بْنُ مُوسَى، قَالاَ حَدَّثَنَا مَرْوَانُ بْنُ مُعَاوِيَةَ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ أَبِي شُمَيْلَةَ، عَنْ سَلَمَةَ بْنِ عُبَيْدِ اللَّهِ بْنِ مِحْصَنٍ الأَنْصَارِيِّ، عَنْ أَبِيهِ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ مَنْ أَصْبَحَ مِنْكُمْ مُعَافًى فِي جَسَدِهِ آمِنًا فِي سِرْبِهِ عِنْدَهُ قُوتُ يَوْمِهِ فَكَأَنَّمَا حِيزَتْ لَهُ الدُّنْيَا ‏\"‏ ‏.‏",
+        "heading": "باب الْقَنَاعَةِ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) said: ‘Whoever among you wakes up physically healthy, feeling safe and secure within himself, with food for the day, it is as if he acquired the whole world.’”",
+        "heading": "Chapter: Contentment",
+        "narrator": "It was narrated from Salamah bin ‘Ubaidullah bin Mihsan Al-Ansari that his father said:"
+      },
+      "chapter": {
+        "number": "37",
+        "arabic": "كتاب الزهد",
+        "english": "Zuhd"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4141",
+      "inBookRef": "Book 37, Hadith 42",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49418,
+      "hadithNumber": "4142",
+      "chapterId": "37",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرٍ، حَدَّثَنَا وَكِيعٌ، وَأَبُو مُعَاوِيَةَ عَنِ الأَعْمَشِ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ انْظُرُوا إِلَى مَنْ هُوَ أَسْفَلَ مِنْكُمْ وَلاَ تَنْظُرُوا إِلَى مَنْ هُوَ فَوْقَكُمْ فَإِنَّهُ أَجْدَرُ أَنْ لاَ تَزْدَرُوا نِعْمَةَ اللَّهِ ‏\" ‏ ‏.‏ قَالَ أَبُو مُعَاوِيَةَ ‏\"‏ عَلَيْكُمْ ‏\"‏ ‏.‏",
+        "heading": "باب الْقَنَاعَةِ"
+      },
+      "english": {
+        "hadith": "“Look at those who are beneath you and do not look at those who are above you, for it is more suitable that you should not consider as less the blessing of Allah.”",
+        "heading": "Chapter: Contentment",
+        "narrator": "Abu Hurairah narrated that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "37",
+        "arabic": "كتاب الزهد",
+        "english": "Zuhd"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4142",
+      "inBookRef": "Book 37, Hadith 43",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49419,
+      "hadithNumber": "4143",
+      "chapterId": "37",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَحْمَدُ بْنُ سِنَانٍ، حَدَّثَنَا كَثِيرُ بْنُ هِشَامٍ، حَدَّثَنَا جَعْفَرُ بْنُ بُرْقَانَ، حَدَّثَنَا يَزِيدُ بْنُ الأَصَمِّ، عَنْ أَبِي هُرَيْرَةَ، رَفَعَهُ إِلَى النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ إِنَّ اللَّهَ لاَ يَنْظُرُ إِلَى صُوَرِكُمْ وَأَمْوَالِكُمْ وَلَكِنْ إِنَّمَا يَنْظُرُ إِلَى أَعْمَالِكُمْ وَقُلُوبِكُمْ ‏\"‏ ‏.‏",
+        "heading": "باب الْقَنَاعَةِ"
+      },
+      "english": {
+        "hadith": "“Allah does not look at your forms or your wealth, rather He looks at your deeds and your hearts.”",
+        "heading": "Chapter: Contentment",
+        "narrator": "It was narrated that Abu Hurairah, who attributed it to the Prophet (ﷺ), said:"
+      },
+      "chapter": {
+        "number": "37",
+        "arabic": "كتاب الزهد",
+        "english": "Zuhd"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4143",
+      "inBookRef": "Book 37, Hadith 44",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49420,
+      "hadithNumber": "4144",
+      "chapterId": "37",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ نُمَيْرٍ، وَأَبُو أُسَامَةَ عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ، قَالَتْ إِنْ كُنَّا آلَ مُحَمَّدٍ ـ صلى الله عليه وسلم ـ لَنَمْكُثُ شَهْرًا مَا نُوقِدُ فِيهِ بِنَارٍ مَا هُوَ إِلاَّ التَّمْرُ وَالْمَاءُ ‏.‏إِلاَّ أَنَّ ابْنَ نُمَيْرٍ قَالَ نَلْبَثُ شَهْرًا ‏.‏",
+        "heading": "باب مَعِيشَةِ آلِ مُحَمَّدٍ ـ صلى الله عليه وسلم ـ"
+      },
+      "english": {
+        "hadith": "“We, the family of Muhammad (ﷺ), would stay for a month during which no fire would be lit (for cooking) and we had only dates and water.”",
+        "heading": "Chapter: The livelihood of the family of Muhammad (saws)",
+        "narrator": "It was narrated that ‘Aishah said:"
+      },
+      "chapter": {
+        "number": "37",
+        "arabic": "كتاب الزهد",
+        "english": "Zuhd"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4144",
+      "inBookRef": "Book 37, Hadith 45",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49421,
+      "hadithNumber": "4145",
+      "chapterId": "37",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا يَزِيدُ بْنُ هَارُونَ، حَدَّثَنَا مُحَمَّدُ بْنُ عَمْرٍو، عَنْ أَبِي سَلَمَةَ، عَنْ عَائِشَةَ، قَالَتْ لَقَدْ كَانَ يَأْتِي عَلَى آلِ مُحَمَّدٍ ـ صلى الله عليه وسلم ـ الشَّهْرُ مَا يُرَى فِي بَيْتٍ مِنْ بُيُوتِهِ الدُّخَانُ ‏.‏ قُلْتُ فَمَا كَانَ طَعَامُهُمْ قَالَتِ الأَسْوَدَانِ التَّمْرُ وَالْمَاءُ غَيْرَ أَنَّهُ كَانَ لَنَا جِيرَانٌ مِنَ الأَنْصَارِ جِيرَانُ صِدْقٍ وَكَانَتْ لَهُمْ رَبَائِبُ فَكَانُوا يَبْعَثُونَ إِلَيْهِ أَلْبَانَهَا ‏.‏ قَالَ مُحَمَّدٌ وَكَانُوا تِسْعَةَ أَبْيَاتٍ ‏.‏",
+        "heading": "باب مَعِيشَةِ آلِ مُحَمَّدٍ ـ صلى الله عليه وسلم ـ"
+      },
+      "english": {
+        "hadith": "“There would come a month when no smoke was seen in any of the households of the family of Muhammad (ﷺ). I said: \"What did you eat?\" She said: \"The two black ones - dates and water.\" But we had neighbors among the Ansar, sincere neighbors, who had domestic sheep, and they used to send some of their milk to us. (One of the narrators) Muhammad said: \"And they were nine households.\"",
+        "heading": "Chapter: The livelihood of the family of Muhammad (saws)",
+        "narrator": "It was narrated from Abu Salamah that ‘Aishah said:"
+      },
+      "chapter": {
+        "number": "37",
+        "arabic": "كتاب الزهد",
+        "english": "Zuhd"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4145",
+      "inBookRef": "Book 37, Hadith 46",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49422,
+      "hadithNumber": "4146",
+      "chapterId": "37",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا نَصْرُ بْنُ عَلِيٍّ، حَدَّثَنَا بِشْرُ بْنُ عُمَرَ، حَدَّثَنَا شُعْبَةُ، عَنْ سِمَاكٍ، عَنِ النُّعْمَانِ بْنِ بَشِيرٍ، قَالَ سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ، يَقُولُ رَأَيْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَلْتَوِي فِي الْيَوْمِ مِنَ الْجُوعِ مَا يَجِدُ مِنَ الدَّقَلِ مَا يَمْلأُ بِهِ بَطْنَهُ ‏.‏",
+        "heading": "باب مَعِيشَةِ آلِ مُحَمَّدٍ ـ صلى الله عليه وسلم ـ"
+      },
+      "english": {
+        "hadith": "“I heard ‘Umar bin Khattab say: ‘I saw the Messenger of Allah (ﷺ) writhing with hunger during the day, and he could not even find the worst of dates with which to fill his stomach.’”",
+        "heading": "Chapter: The livelihood of the family of Muhammad (saws)",
+        "narrator": "It was narrated that Nu’man bin Bashir said:"
+      },
+      "chapter": {
+        "number": "37",
+        "arabic": "كتاب الزهد",
+        "english": "Zuhd"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4146",
+      "inBookRef": "Book 37, Hadith 47",
+      "gradeArabic": ""
+    }
+  ]
+}

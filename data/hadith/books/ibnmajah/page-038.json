@@ -1,0 +1,1265 @@
+{
+  "book": {
+    "slug": "ibnmajah",
+    "name": "Sunan Ibn Majah",
+    "arabicName": "سنن ابن ماجه",
+    "languagePair": "arabic_english",
+    "hadithCount": 4345
+  },
+  "page": 38,
+  "perPage": 50,
+  "total": 4345,
+  "totalPages": 87,
+  "hadiths": [
+    {
+      "id": 47789,
+      "hadithNumber": "1851",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا الْحُسَيْنُ بْنُ عَلِيٍّ، عَنْ زَائِدَةَ، عَنْ شَبِيبِ بْنِ غَرْقَدَةَ الْبَارِقِيِّ، عَنْ سُلَيْمَانَ بْنِ عَمْرِو بْنِ الأَحْوَصِ، حَدَّثَنِي أَبِي أَنَّهُ، شَهِدَ حِجَّةَ الْوَدَاعِ مَعَ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ فَحَمِدَ اللَّهَ وَأَثْنَى عَلَيْهِ وَذَكَّرَ وَوَعَظَ ثُمَّ قَالَ ‏ \"‏ اسْتَوْصُوا بِالنِّسَاءِ خَيْرًا فَإِنَّمَا هُنَّ عِنْدَكُمْ عَوَانٍ ‏.‏ لَيْسَ تَمْلِكُونَ مِنْهُنَّ شَيْئًا غَيْرَ ذَلِكَ إِلاَّ أَنْ يَأْتِينَ بِفَاحِشَةٍ مُبَيِّنَةٍ فَإِنْ فَعَلْنَ فَاهْجُرُوهُنَّ فِي الْمَضَاجِعِ وَاضْرِبُوهُنَّ ضَرْبًا غَيْرَ مُبَرِّحٍ فَإِنْ أَطَعْنَكُمْ فَلاَ تَبْغُوا عَلَيْهِنَّ سَبِيلاً إِنَّ لَكُمْ مِنْ نِسَائِكُمْ حَقًّا وَلِنِسَائِكُمْ عَلَيْكُمْ حَقًّا فَأَمَّا حَقُّكُمْ عَلَى نِسَائِكُمْ فَلاَ يُوطِئْنَ فُرُشَكُمْ مَنْ تَكْرَهُونَ وَلاَ يَأْذَنَّ فِي بُيُوتِكُمُ لِمَنْ تَكْرَهُونَ أَلاَ وَحَقُّهُنَّ عَلَيْكُمْ أَنْ تُحْسِنُوا إِلَيْهِنَّ فِي كِسْوَتِهِنَّ وَطَعَامِهِنَّ ‏\"‏ ‏.‏",
+        "heading": "باب حَقِّ الْمَرْأَةِ عَلَى الزَّوْجِ"
+      },
+      "english": {
+        "hadith": "Sulaiman bin Amr bin Ahwas said: “My father told me that he was present at the Farewell Pilgrimage with the Messenger of Allah. He praised and glorified Allah, and reminded and exhorted (the people). Then he said: 'I enjoin good treatment of women, for they are prisoners with you, and you have no right to treat them otherwise, unless they commit clear indecency. If they do that, then forsake them in their beds and hit them, but without causing injury or leaving a mark. If they obey you, then do not seek means of annoyance against them. You have rights over your women and your women have rights over you. Your rights over your women are that they are not to allow anyone whom you dislike to tread on your bedding (furniture), nor allow anyone whom you dislike to enter your houses. And their right over you are that you should treat them kindly with regard to their clothing and food.' ”",
+        "heading": "Chapter: The wife’s rights over the husband",
+        "narrator": "It was narrated that:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1851",
+      "inBookRef": "Book 9, Hadith 7",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47790,
+      "hadithNumber": "1852",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَفَّانُ، حَدَّثَنَا حَمَّادُ بْنُ سَلَمَةَ، عَنْ عَلِيِّ بْنِ زَيْدِ بْنِ جُدْعَانَ، عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، عَنْ عَائِشَةَ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ لَوْ أَمَرْتُ أَحَدًا أَنْ يَسْجُدَ لأَحَدٍ لأَمَرْتُ الْمَرْأَةَ أَنْ تَسْجُدَ لِزَوْجِهَا وَلَوْ أَنَّ رَجُلاً أَمَرَ امْرَأَةً أَنْ تَنْقُلَ مِنْ جَبَلٍ أَحْمَرَ إِلَى جَبَلٍ أَسْوَدَ وَمِنْ جَبَلٍ أَسْوَدَ إِلَى جَبَلٍ أَحْمَرَ - لَكَانَ نَوْلُهَا أَنْ تَفْعَلَ ‏\"‏ ‏.‏",
+        "heading": "باب حَقِّ الزَّوْجِ عَلَى الْمَرْأَةِ"
+      },
+      "english": {
+        "hadith": "that the messenger of Allah of said: “If I were to command anyone to prostrate to anyone else, I would have commanded women to prostrate to their husbands. If a man were to command his wife to move (something) from a red mountain to a black mountain, and from a black mountain to a red mountain, her duty is to obey to him.”",
+        "heading": "Chapter: The husband’s rights over his wife",
+        "narrator": "It was narrated from Aishah:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1852",
+      "inBookRef": "Book 9, Hadith 8",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47791,
+      "hadithNumber": "1853",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَزْهَرُ بْنُ مَرْوَانَ، حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ، عَنْ أَيُّوبَ، عَنِ الْقَاسِمِ الشَّيْبَانِيِّ، عَنْ عَبْدِ اللَّهِ بْنِ أَبِي أَوْفَى، قَالَ لَمَّا قَدِمَ مُعَاذٌ مِنَ الشَّامِ سَجَدَ لِلنَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ ‏\"‏ مَا هَذَا يَا مُعَاذُ ‏\"‏ ‏.‏ قَالَ أَتَيْتُ الشَّامَ فَوَافَقْتُهُمْ يَسْجُدُونَ لأَسَاقِفَتِهِمْ وَبَطَارِقَتِهِمْ فَوَدِدْتُ فِي نَفْسِي أَنْ نَفْعَلَ ذَلِكَ بِكَ ‏.‏ فَقَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ فَلاَ تَفْعَلُوا فَإِنِّي لَوْ كُنْتُ آمِرًا أَحَدًا أَنْ يَسْجُدَ لِغَيْرِ اللَّهِ لأَمَرْتُ الْمَرْأَةَ أَنْ تَسْجُدَ لِزَوْجِهَا وَالَّذِي نَفْسُ مُحَمَّدٍ بِيَدِهِ لاَ تُؤَدِّي الْمَرْأَةُ حَقَّ رَبِّهَا حَتَّى تُؤَدِّيَ حَقَّ زَوْجِهَا وَلَوْ سَأَلَهَا نَفْسَهَا وَهِيَ عَلَى قَتَبٍ لَمْ تَمْنَعْهُ ‏\"‏ ‏.‏",
+        "heading": "باب حَقِّ الزَّوْجِ عَلَى الْمَرْأَةِ"
+      },
+      "english": {
+        "hadith": "Abdullah bin Abu Awfa said “When Muadh bin Jabal came from Sham, he prostrated to the Prophet who said: 'What is this, O Muadh?' He said: 'I went to Sham and saw them prostrating to their bishops and patricians and I wanted to do that for you.' The messenger of Allah said: 'Do not do that. If I were to command anyone to prostrate to anyone other than Allah, I would have commanded women to prostrate to their husbands. By the One in Whose Hand is the soul of Muhammad! No woman can fulfill her duty towards Allah until she fulfills her duty towards her husband. If he asks her (for intimacy) even if she is on her camel saddle, she should not refuse.' ”",
+        "heading": "Chapter: The husband’s rights over his wife",
+        "narrator": "It was narrated that:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1853",
+      "inBookRef": "Book 9, Hadith 9",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47792,
+      "hadithNumber": "1854",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا مُحَمَّدُ بْنُ فُضَيْلٍ، عَنْ أَبِي نَصْرٍ عَبْدِ اللَّهِ بْنِ عَبْدِ الرَّحْمَنِ، عَنْ مُسَاوِرٍ الْحِمْيَرِيِّ، عَنْ أُمِّهِ، قَالَتْ سَمِعْتُ أُمَّ سَلَمَةَ، تَقُولُ سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ أَيُّمَا امْرَأَةٍ مَاتَتْ وَزَوْجُهَا عَنْهَا رَاضٍ دَخَلَتِ الْجَنَّةَ ‏\"‏ ‏.‏",
+        "heading": "باب حَقِّ الزَّوْجِ عَلَى الْمَرْأَةِ"
+      },
+      "english": {
+        "hadith": "she heard Umm Salamah say: “I heard the Messenger of Allah say: 'Any woman who dies when her husband is pleased with her, will enter Paradise.' ”",
+        "heading": "Chapter: The husband’s rights over his wife",
+        "narrator": "It was narrated that from Musawir Al Himyari from his mother that:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1854",
+      "inBookRef": "Book 9, Hadith 10",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47793,
+      "hadithNumber": "1855",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا عِيسَى بْنُ يُونُسَ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ زِيَادِ بْنِ أَنْعُمٍ، عَنْ عَبْدِ اللَّهِ بْنِ يَزِيدَ، عَنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ إِنَّمَا الدُّنْيَا مَتَاعٌ وَلَيْسَ مِنْ مَتَاعِ الدُّنْيَا شَىْءٌ أَفْضَلَ مِنَ الْمَرْأَةِ الصَّالِحَةِ ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ النِّسَاءِ"
+      },
+      "english": {
+        "hadith": "the Messenger of Allah said: “This world is but provisions, and there is no provision in this world better than a righteous wife.”",
+        "heading": "Chapter: The best of women",
+        "narrator": "It was narrated that from Abdullah bin Amr that :"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1855",
+      "inBookRef": "Book 9, Hadith 11",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47794,
+      "hadithNumber": "1856",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ إِسْمَاعِيلَ بْنِ سَمُرَةَ، حَدَّثَنَا وَكِيعٌ، عَنْ عَبْدِ اللَّهِ بْنِ عَمْرِو بْنِ مُرَّةَ، عَنْ أَبِيهِ، عَنْ سَالِمِ بْنِ أَبِي الْجَعْدِ، عَنْ ثَوْبَانَ، قَالَ لَمَّا نَزَلَ فِي الْفِضَّةِ وَالذَّهَبِ مَا نَزَلَ قَالُوا فَأَىَّ الْمَالِ نَتَّخِذُ قَالَ عُمَرُ فَأَنَا أَعْلَمُ لَكُمْ ذَلِكَ ‏.‏ فَأَوْضَعَ عَلَى بَعِيرِهِ فَأَدْرَكَ النَّبِيَّ ـ صلى الله عليه وسلم ـ وَأَنَا فِي أَثَرِهِ فَقَالَ يَا رَسُولَ اللَّهِ أَىَّ الْمَالِ نَتَّخِذُ فَقَالَ ‏ \"‏ لِيَتَّخِذْ أَحَدُكُمْ قَلْبًا شَاكِرًا وَلِسَانًا ذَاكِرًا وَزَوْجَةً مُؤْمِنَةً تُعِينُ أَحَدَكُمْ عَلَى أَمْرِ الآخِرَةِ ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ النِّسَاءِ"
+      },
+      "english": {
+        "hadith": "Thawban said: “When the Verse concerning silver and gold was revealed, they said: 'What kind of wealth should we acquire?' Umar said: 'I will tell you about that.' So he rode on his camel and caught up with the Prophet, and I followed him. He said: 'O Messenger of Allah what kind of wealth should we acquire?' He said: 'Let one of you acquire a thankful heart, a tongue that remembers Allah and a believing wife who will help him with regard to the Hereafter.' ”",
+        "heading": "Chapter: The best of women",
+        "narrator": "It was narrated that:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1856",
+      "inBookRef": "Book 9, Hadith 12",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47795,
+      "hadithNumber": "1857",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا صَدَقَةُ بْنُ خَالِدٍ، حَدَّثَنَا عُثْمَانُ بْنُ أَبِي الْعَاتِكَةِ، عَنْ عَلِيِّ بْنِ يَزِيدَ، عَنِ الْقَاسِمِ، عَنْ أَبِي أُمَامَةَ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ أَنَّهُ كَانَ يَقُولُ ‏ \"‏ مَا اسْتَفَادَ الْمُؤْمِنُ بَعْدَ تَقْوَى اللَّهِ خَيْرًا لَهُ مِنْ زَوْجَةٍ صَالِحَةٍ إِنْ أَمَرَهَا أَطَاعَتْهُ وَإِنْ نَظَرَ إِلَيْهَا سَرَّتْهُ وَإِنْ أَقْسَمَ عَلَيْهَا أَبَرَّتْهُ وَإِنْ غَابَ عَنْهَا نَصَحَتْهُ فِي نَفْسِهَا وَمَالِهِ ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ النِّسَاءِ"
+      },
+      "english": {
+        "hadith": "the Prophet used to say: “Nothing is of more benefit to the believer after Taqwa of Allah than a righteous wife whom, if he commands her she obeys him, if he looks at her he is pleased, if he swears an oath concerning her she fulfills it, and when he is away from her she is sincere towards him with regard to herself and his wealth.”",
+        "heading": "Chapter: The best of women",
+        "narrator": "It was narrated from Abu Umamah that:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1857",
+      "inBookRef": "Book 9, Hadith 13",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47796,
+      "hadithNumber": "1858",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا يَحْيَى بْنُ حَكِيمٍ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، عَنْ عُبَيْدِ اللَّهِ بْنِ عُمَرَ، عَنْ سَعِيدِ بْنِ أَبِي سَعِيدٍ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ تُنْكَحُ النِّسَاءُ لأَرْبَعٍ لِمَالِهَا وَلِحَسَبِهَا وَلِجَمَالِهَا وَلِدِينِهَا ‏.‏ فَاظْفَرْ بِذَاتِ الدِّينِ تَرِبَتْ يَدَاكَ ‏\"‏ ‏.‏",
+        "heading": "باب تَزْوِيجِ ذَوَاتِ الدِّينِ"
+      },
+      "english": {
+        "hadith": "the Prophet said: “A woman may be married for four things: Her wealth, her lineage, her beauty or for her religion. Choose the religious, may your hands be rubbed with dust (i.e., may you prosper).”",
+        "heading": "Chapter: Marrying a religious woman",
+        "narrator": "It was narrated from Abu Hurairah that:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1858",
+      "inBookRef": "Book 9, Hadith 14",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47797,
+      "hadithNumber": "1859",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ الْمُحَارِبِيُّ، وَجَعْفَرُ بْنُ عَوْنٍ، عَنِ الإِفْرِيقِيِّ، عَنْ عَبْدِ اللَّهِ بْنِ يَزِيدَ، عَنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ لاَ تَزَوَّجُوا النِّسَاءَ لِحُسْنِهِنَّ فَعَسَى حُسْنُهُنَّ أَنْ يُرْدِيَهُنَّ وَلاَ تَزَوَّجُوهُنَّ لأَمْوَالِهِنَّ فَعَسَى أَمْوَالُهُنَّ أَنْ تُطْغِيَهُنَّ وَلَكِنْ تَزَوَّجُوهُنَّ عَلَى الدِّينِ وَلأَمَةٌ خَرْمَاءُ سَوْدَاءُ ذَاتُ دِينٍ أَفْضَلُ ‏\"‏ ‏.‏",
+        "heading": "باب تَزْوِيجِ ذَوَاتِ الدِّينِ"
+      },
+      "english": {
+        "hadith": "the Prophet said: “Do not marry women for their beauty for it may lead to their doom. Do not marry them for their wealth, for it may lead them to fall into sin. Rather, marry them for their religion. A black slave woman with piercings who is religious is better.”",
+        "heading": "Chapter: Marrying a religious woman",
+        "narrator": "It was narrated from Abdullah bin Amr that:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1859",
+      "inBookRef": "Book 9, Hadith 15",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47798,
+      "hadithNumber": "1860",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هَنَّادُ بْنُ السَّرِيِّ، حَدَّثَنَا عَبْدَةُ بْنُ سُلَيْمَانَ، عَنْ عَبْدِ الْمَلِكِ، عَنْ عَطَاءٍ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، قَالَ تَزَوَّجْتُ امْرَأَةً عَلَى عَهْدِ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ فَلَقِيتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ فَقَالَ ‏ \"‏ أَتَزَوَّجْتَ يَا جَابِرُ ‏\"‏ ‏.‏ قُلْتُ نَعَمْ ‏.‏ قَالَ ‏\"‏ أَبِكْرًا أَوْ ثَيِّبًا ‏\"‏ ‏.‏ قُلْتُ ثَيِّبًا ‏.‏ قَالَ ‏\"‏ فَهَلاَّ بِكْرًا تُلاَعِبُهَا ‏\"‏ ‏.‏ قُلْتُ كُنَّ لِي أَخَوَاتٌ فَخَشِيتُ أَنْ تَدْخُلَ بَيْنِي وَبَيْنَهُنَّ ‏.‏ قَالَ ‏\"‏ فَذَاكَ إِذًا ‏\"‏ ‏.‏",
+        "heading": "باب تَزْوِيجِ الأَبْكَارِ"
+      },
+      "english": {
+        "hadith": "Jabir bin Abdullah said: “I married a woman during the time of the Prophet and he said: 'Have you got married, O Jabir?' I said: 'Yes'. He said: 'To a virgin or to a previously-married woman?' I said: 'A previously married woman.' He said: 'Why not a virgin so you could play with her?' I said: 'I have sisters and did not want her to create trouble between them and me.' He said: 'That is better then.' ”",
+        "heading": "Chapter: Marrying virgins",
+        "narrator": "It was narrated that:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1860",
+      "inBookRef": "Book 9, Hadith 16",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47799,
+      "hadithNumber": "1861",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا إِبْرَاهِيمُ بْنُ الْمُنْذِرِ الْحِزَامِيُّ، حَدَّثَنَا مُحَمَّدُ بْنُ طَلْحَةَ التَّيْمِيُّ، حَدَّثَنِي عَبْدُ الرَّحْمَنِ بْنُ سَالِمِ بْنِ عُتْبَةَ بْنِ عُوَيْمِ بْنِ سَاعِدَةَ الأَنْصَارِيُّ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ عَلَيْكُمْ بِالأَبْكَارِ فَإِنَّهُنَّ أَعْذَبُ أَفْوَاهًا وَأَنْتَقُ أَرْحَامًا وَأَرْضَى بِالْيَسِيرِ ‏\"‏ ‏.‏",
+        "heading": "باب تَزْوِيجِ الأَبْكَارِ"
+      },
+      "english": {
+        "hadith": "his grandfather said: “The Messenger of Allah said: 'You should marry virgins, for their mouths are sweeter, their wombs are more prolific and they are satisfied with less.'”",
+        "heading": "Chapter: Marrying virgins",
+        "narrator": "It was narrated from Abdur-Rahman bin Salim bin Utbah bin Salim bin Uwaim bin Sa'idah Al-Ansari, from his father that:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1861",
+      "inBookRef": "Book 9, Hadith 17",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47800,
+      "hadithNumber": "1862",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا سَلاَّمُ بْنُ سَوَّارٍ، حَدَّثَنَا كَثِيرُ بْنُ سَلِيمٍ، عَنِ الضَّحَّاكِ بْنِ مُزَاحِمٍ، قَالَ سَمِعْتُ أَنَسَ بْنَ مَالِكٍ، يَقُولُ سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ مَنْ أَرَادَ أَنْ يَلْقَى اللَّهَ طَاهِرًا مُطَهَّرًا فَلْيَتَزَوَّجِ الْحَرَائِرَ ‏\"‏ ‏.‏",
+        "heading": "باب تَزْوِيجِ الْحَرَائِرِ وَالْوَلُودِ"
+      },
+      "english": {
+        "hadith": "Anas bin Malik said: “I heard the Messenger of Allah say: 'Whoever wants to meet Allah pure and purified, let him marry free women.' ”",
+        "heading": "Chapter: Marrying free women who are fertile",
+        "narrator": "It was narrated that:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1862",
+      "inBookRef": "Book 9, Hadith 18",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47801,
+      "hadithNumber": "1863",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا يَعْقُوبُ بْنُ حُمَيْدِ بْنِ كَاسِبٍ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ الْحَارِثِ الْمَخْزُومِيُّ، عَنْ طَلْحَةَ، عَنْ عَطَاءٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ انْكِحُوا فَإِنِّي مُكَاثِرٌ بِكُمْ ‏\"‏ ‏.‏",
+        "heading": "باب تَزْوِيجِ الْحَرَائِرِ وَالْوَلُودِ"
+      },
+      "english": {
+        "hadith": "the Messenger of Allah said: “Marry, for I will boast of your great numbers.”",
+        "heading": "Chapter: Marrying free women who are fertile",
+        "narrator": "It was narrated from Abu Hurairah that:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1863",
+      "inBookRef": "Book 9, Hadith 19",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47802,
+      "hadithNumber": "1864",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا حَفْصُ بْنُ غِيَاثٍ، عَنْ حَجَّاجٍ، عَنْ مُحَمَّدِ بْنِ سُلَيْمَانَ، عَنْ عَمِّهِ، سَهْلِ بْنِ أَبِي حَثْمَةَ عَنْ مُحَمَّدِ بْنِ مَسْلَمَةَ، قَالَ خَطَبْتُ امْرَأَةً فَجَعَلْتُ أَتَخَبَّأُ لَهَا حَتَّى نَظَرْتُ إِلَيْهَا فِي نَخْلٍ لَهَا فَقِيلَ لَهُ أَتَفْعَلُ هَذَا وَأَنْتَ صَاحِبُ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ فَقَالَ سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ إِذَا أَلْقَى اللَّهُ فِي قَلْبِ امْرِئٍ خِطْبَةَ امْرَأَةٍ فَلاَ بَأْسَ أَنْ يَنْظُرَ إِلَيْهَا ‏\"‏ ‏.‏",
+        "heading": "باب النَّظَرِ إِلَى الْمَرْأَةِ إِذَا أَرَادَ أَنْ يَتَزَوَّجَهَا"
+      },
+      "english": {
+        "hadith": "Muhammad bin Salamah said: “I proposed marriage to a woman, then I hid and waited to see her until I saw her among some date palm trees that belonged to her.” It was said to him: “Do you do such a thing when you are a companion of the Messenger of Allah?” He said: “I heard the Messenger of Allah saying: 'When Allah causes a man to propose to a woman, there is nothing wrong with him looking at her.' ”",
+        "heading": "Chapter: Looking at a woman when wanting to marry her",
+        "narrator": "It was narrated that:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1864",
+      "inBookRef": "Book 9, Hadith 20",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47803,
+      "hadithNumber": "1865",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا الْحَسَنُ بْنُ عَلِيٍّ الْخَلاَّلُ، وَزُهَيْرُ بْنُ مُحَمَّدٍ، وَمُحَمَّدُ بْنُ عَبْدِ الْمَلِكِ، قَالُوا حَدَّثَنَا عَبْدُ الرَّزَّاقِ، عَنْ مَعْمَرٍ، عَنْ ثَابِتٍ، عَنْ أَنَسِ بْنِ مَالِكٍ، أَنَّ الْمُغِيرَةَ بْنَ شُعْبَةَ، أَرَادَ أَنْ يَتَزَوَّجَ، امْرَأَةً فَقَالَ لَهُ النَّبِيُّ ـ صلى الله عليه وسلم ـ ‏ \"‏ اذْهَبْ فَانْظُرْ إِلَيْهَا فَإِنَّهُ أَحْرَى أَنْ يُؤْدَمَ بَيْنَكُمَا ‏\" ‏ ‏.‏ فَفَعَلَ فَتَزَوَّجَهَا فَذَكَرَ مِنْ مُوَافَقَتِهَا ‏.‏",
+        "heading": "باب النَّظَرِ إِلَى الْمَرْأَةِ إِذَا أَرَادَ أَنْ يَتَزَوَّجَهَا"
+      },
+      "english": {
+        "hadith": "Mughirah bin Shubah wanted to marry a woman. The Prophet (ﷺ) said to him: “Go and look at her, for that is more likely to create love between you.” So he did that, and married her, and mentioned how well he got along with her.",
+        "heading": "Chapter: Looking at a woman when wanting to marry her",
+        "narrator": "It was narrated from Anas bin Malik that:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1865",
+      "inBookRef": "Book 9, Hadith 21",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47804,
+      "hadithNumber": "1866",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا الْحَسَنُ بْنُ أَبِي الرَّبِيعِ، أَنْبَأَنَا عَبْدُ الرَّزَّاقِ، عَنْ مَعْمَرٍ، عَنْ ثَابِتٍ الْبُنَانِيِّ، عَنْ بَكْرِ بْنِ عَبْدِ اللَّهِ الْمُزَنِيِّ، عَنِ الْمُغِيرَةِ بْنِ شُعْبَةَ، قَالَ أَتَيْتُ النَّبِيَّ ـ صلى الله عليه وسلم ـ فَذَكَرْتُ لَهُ امْرَأَةً أَخْطُبُهَا فَقَالَ ‏ \"‏ اذْهَبْ فَانْظُرْ إِلَيْهَا فَإِنَّهُ أَجْدَرُ أَنْ يُؤْدَمَ بَيْنَكُمَا ‏\"‏ ‏.‏ فَأَتَيْتُ امْرَأَةً مِنَ الأَنْصَارِ فَخَطَبْتُهَا إِلَى أَبَوَيْهَا وَأَخْبَرْتُهُمَا بِقَوْلِ النَّبِيِّ ـ صلى الله عليه وسلم ـ ‏.‏ فَكَأَنَّهُمَا كَرِهَا ذَلِكَ ‏.‏ قَالَ فَسَمِعَتْ ذَلِكَ الْمَرْأَةُ وَهِيَ فِي خِدْرِهَا فَقَالَتْ إِنْ كَانَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ أَمَرَكَ أَنْ تَنْظُرَ فَانْظُرْ ‏.‏ وَإِلاَّ فَإِنِّي أَنْشُدُكَ كَأَنَّهَا أَعْظَمَتْ ذَلِكَ ‏.‏ قَالَ فَنَظَرْتُ إِلَيْهَا فَتَزَوَّجْتُهَا ‏.‏ فَذَكَرَ مِنْ مُوَافَقَتِهَا ‏.‏",
+        "heading": "باب النَّظَرِ إِلَى الْمَرْأَةِ إِذَا أَرَادَ أَنْ يَتَزَوَّجَهَا"
+      },
+      "english": {
+        "hadith": "Mughirah bin Shubah said: “I came to the Prophet and told him of a woman to whom I had to propose marriage. He said: 'Go and look at her, for that is more likely to create love between you.' So I went to a woman among the Ansar and proposed marriage through her parents. I told them what the Prophet had said, and it was as if they did not like that. Then I heard that woman, behind her curtain, say: 'If the Messenger of Allah has told you to do that, then do it, otherwise I adjure you by Allah (not to do so)'. And it was as if she regarded that as a serious matter. So I looked at her and married her.” And he mentioned how well he got along with her.",
+        "heading": "Chapter: Looking at a woman when wanting to marry her",
+        "narrator": "It was narrated that:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1866",
+      "inBookRef": "Book 9, Hadith 22",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47805,
+      "hadithNumber": "1867",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، وَسَهْلُ بْنُ أَبِي سَهْلٍ، قَالاَ حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنِ الزُّهْرِيِّ، عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ لاَ يَخْطُبِ الرَّجُلُ عَلَى خِطْبَةِ أَخِيهِ ‏\"‏ ‏.‏",
+        "heading": "باب لاَ يَخْطُبِ الرَّجُلُ عَلَى خِطْبَةِ أَخِيهِ"
+      },
+      "english": {
+        "hadith": "the Messenger of Allah said: “A man should not propose to a woman to whom his brother has already proposed.”",
+        "heading": "Chapter: A man should not propose marriage to a woman to whom his brother already proposed",
+        "narrator": "It was narrated from Abu Hurairah that:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1867",
+      "inBookRef": "Book 9, Hadith 23",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47806,
+      "hadithNumber": "1868",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا يَحْيَى بْنُ حَكِيمٍ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، عَنْ عُبَيْدِ اللَّهِ بْنِ عُمَرَ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ لاَ يَخْطُبِ الرَّجُلُ عَلَى خِطْبَةِ أَخِيهِ ‏\"‏ ‏.‏",
+        "heading": "باب لاَ يَخْطُبِ الرَّجُلُ عَلَى خِطْبَةِ أَخِيهِ"
+      },
+      "english": {
+        "hadith": "the Messenger of Allah said: “A man should not propose to a woman to whom his brother has already proposed.”",
+        "heading": "Chapter: A man should not propose marriage to a woman to whom his brother already proposed",
+        "narrator": "It was narrated from Ibn Umar that:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1868",
+      "inBookRef": "Book 9, Hadith 24",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47807,
+      "hadithNumber": "1869",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَعَلِيُّ بْنُ مُحَمَّدٍ، قَالاَ حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا سُفْيَانُ، عَنْ أَبِي بَكْرِ بْنِ أَبِي الْجَهْمِ بْنِ صُخَيْرٍ الْعَدَوِيِّ، قَالَ سَمِعْتُ فَاطِمَةَ بِنْتَ قَيْسٍ، تَقُولُ قَالَ لِي رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏\"‏ إِذَا حَلَلْتِ فَآذِنِينِي ‏\"‏ ‏.‏ فَآذَنَتْهُ فَخَطَبَهَا مُعَاوِيَةُ وَأَبُو الْجَهْمِ بْنُ صُخَيْرٍ وَأُسَامَةُ بْنُ زَيْدٍ فَقَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ أَمَّا مُعَاوِيَةُ فَرَجُلٌ تَرِبٌ لاَ مَالَ لَهُ وَأَمَّا أَبُو الْجَهْمِ فَرَجُلٌ ضَرَّابٌ لِلنِّسَاءِ وَلَكِنْ أُسَامَةُ ‏\"‏ ‏.‏ فَقَالَتْ بِيَدِهَا هَكَذَا أُسَامَةُ أُسَامَةُ ‏.‏ فَقَالَ لَهَا رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏\"‏ طَاعَةُ اللَّهِ وَطَاعَةُ رَسُولِهِ خَيْرٌ لَكِ ‏\" ‏ ‏.‏ قَالَتْ فَتَزَوَّجْتُهُ فَاغْتَبَطْتُ بِهِ ‏.‏",
+        "heading": "باب لاَ يَخْطُبِ الرَّجُلُ عَلَى خِطْبَةِ أَخِيهِ"
+      },
+      "english": {
+        "hadith": "Abu Bakr bin Abu Jahm bin Sukhair Al-Adawi said: “I heard Fathima bint Qais say: 'The Messenger of Allah said to me: “When you become lawful, tell me.” So I told him.' Then Muawiyah, Abu Jahm bin Sukhair and Usamah bin Zaid proposed marriage to her. The Messenger of Allah said: 'As for Muawiyah, he is a poor man who has no money. As from Abu Jahm he is a man who habitually beats woman. But Usamah (is good).' She gestured with her hand, saying: 'Usamah, Usamah!?' The Messenger of Allah said to her: 'Obedience to Allah and obedience to His Messenger is better for you.' She said: 'So I married him and I was pleased with him.' ”",
+        "heading": "Chapter: A man should not propose marriage to a woman to whom his brother already proposed",
+        "narrator": "It was narrated that:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1869",
+      "inBookRef": "Book 9, Hadith 25",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47808,
+      "hadithNumber": "1870",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا إِسْمَاعِيلُ بْنُ مُوسَى السُّدِّيُّ، حَدَّثَنَا مَالِكُ بْنُ أَنَسٍ، عَنْ عَبْدِ اللَّهِ بْنِ الْفَضْلِ الْهَاشِمِيِّ، عَنْ نَافِعِ بْنِ جُبَيْرِ بْنِ مُطْعِمٍ، عَنِ ابْنِ عَبَّاسٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ الأَيِّمُ أَوْلَى بِنَفْسِهَا مِنْ وَلِيِّهَا وَالْبِكْرُ تُسْتَأْمَرُ فِي نَفْسِهَا ‏\"‏ ‏.‏ قِيلَ يَا رَسُولَ اللَّهِ إِنَّ الْبِكْرَ تَسْتَحْيِي أَنْ تَتَكَلَّمَ ‏.‏ قَالَ ‏\"‏ إِذْنُهَا سُكُوتُهَا ‏\"‏ ‏.‏",
+        "heading": "باب اسْتِئْمَارِ الْبِكْرِ وَالثَّيِّبِ"
+      },
+      "english": {
+        "hadith": "the Messenger of Allah said: “A widow has more right (to decide) concerning herself than her guardian, and a virgin should be consulted”. It was said: “O Messenger of Allah, a virgin may be too shy to speak.” He said: “Her consent is her silence.”",
+        "heading": "Chapter: Seeking the consent of virgins and previously-married women",
+        "narrator": "It was narrated from Ibn Abbas that:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1870",
+      "inBookRef": "Book 9, Hadith 26",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47809,
+      "hadithNumber": "1871",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ إِبْرَاهِيمَ الدِّمَشْقِيُّ، حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ، حَدَّثَنَا الأَوْزَاعِيُّ، حَدَّثَنِي يَحْيَى بْنُ أَبِي كَثِيرٍ، عَنْ أَبِي سَلَمَةَ، عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ لاَ تُنْكَحُ الثَّيِّبُ حَتَّى تُسْتَأْمَرَ وَلاَ الْبِكْرُ حَتَّى تُسْتَأْذَنَ وَإِذْنُهَا الصُّمُوتُ ‏\"‏ ‏.‏",
+        "heading": "باب اسْتِئْمَارِ الْبِكْرِ وَالثَّيِّبِ"
+      },
+      "english": {
+        "hadith": "the Messenger of Allah said: “A previously-married woman should not be married until she is consulted, and a virgin should not be married until her consent is sought, and her consent is her silence.”",
+        "heading": "Chapter: Seeking the consent of virgins and previously-married women",
+        "narrator": "It was narrated from Abu Hurairah that:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1871",
+      "inBookRef": "Book 9, Hadith 27",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47810,
+      "hadithNumber": "1872",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عِيسَى بْنُ حَمَّادٍ الْمِصْرِيُّ، أَنْبَأَنَا اللَّيْثُ بْنُ سَعْدٍ، عَنْ عَبْدِ اللَّهِ بْنِ عَبْدِ الرَّحْمَنِ بْنِ أَبِي حُسَيْنٍ، عَنْ عَدِيِّ بْنِ عَدِيٍّ الْكِنْدِيِّ، عَنْ أَبِيهِ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ الثَّيِّبُ تُعْرِبُ عَنْ نَفْسِهَا وَالْبِكْرُ رِضَاهَا صَمْتُهَا ‏\"‏ ‏.‏",
+        "heading": "باب اسْتِئْمَارِ الْبِكْرِ وَالثَّيِّبِ"
+      },
+      "english": {
+        "hadith": "his father said: “The Messenger of Allah said: 'A previously-married woman can speak for herself, and the consent of a virgin is her silence.' ”",
+        "heading": "Chapter: Seeking the consent of virgins and previously-married women",
+        "narrator": "It was narrated from Adi bin Adi Al-Kindi that:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1872",
+      "inBookRef": "Book 9, Hadith 28",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26227,
+      "hadithNumber": "1873",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا يَزِيدُ بْنُ هَارُونَ، عَنْ يَحْيَى بْنِ سَعِيدٍ، أَنَّ الْقَاسِمَ بْنَ مُحَمَّدٍ، أَخْبَرَهُ أَنَّ عَبْدَ الرَّحْمَنِ بْنَ يَزِيدَ وَمُجَمِّعَ بْنَ يَزِيدَ الأَنْصَارِيَّيْنِ أَخْبَرَاهُ أَنَّ رَجُلاً مِنْهُمْ يُدْعَى خِذَامًا أَنْكَحَ ابْنَةً لَهُ فَكَرِهَتْ نِكَاحَ أَبِيهَا فَأَتَتْ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ فَذَكَرَتْ لَهُ فَرَدَّ عَلَيْهَا نِكَاحَ أَبِيهَا فَنَكَحَتْ أَبَا لُبَابَةَ بْنَ عَبْدِ الْمُنْذِرِ ‏.‏ وَذَكَرَ يَحْيَى أَنَّهَا كَانَتْ ثَيِّبًا ‏.‏",
+        "heading": "باب مَنْ زَوَّجَ ابْنَتَهُ وَهِيَ كَارِهَةٌ"
+      },
+      "english": {
+        "hadith": "that a man among them who was called Khidam arranged a marriage for his daughter, and she did not like the marriage arranged by her father. She went to the Messenger of Allah and told him about that, and he annulled the marriage arranged by her father. Then she married Abu Lubabah bin Abdul-Mundhir.",
+        "heading": "Chapter: One who arranges his daughter’s marriage when she is unwilling",
+        "narrator": "Abdur Rahman bin Yazid Al-Ansari and Mujamma bin Yazid Al-Ansari said:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1873",
+      "inBookRef": "Book 9, Hadith 29",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47811,
+      "hadithNumber": "1874",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هَنَّادُ بْنُ السَّرِيِّ، حَدَّثَنَا وَكِيعٌ، عَنْ كَهْمَسِ بْنِ الْحَسَنِ، عَنِ ابْنِ بُرَيْدَةَ، عَنْ أَبِيهِ، قَالَ جَاءَتْ فَتَاةٌ إِلَى النَّبِيِّ ـ صلى الله عليه وسلم ـ فَقَالَتْ إِنَّ أَبِي زَوَّجَنِي ابْنَ أَخِيهِ لِيَرْفَعَ بِي خَسِيسَتَهُ ‏.‏ قَالَ فَجَعَلَ الأَمْرَ إِلَيْهَا ‏.‏ فَقَالَتْ قَدْ أَجَزْتُ مَا صَنَعَ أَبِي وَلَكِنْ أَرَدْتُ أَنْ تَعْلَمَ النِّسَاءُ أَنْ لَيْسَ إِلَى الآبَاءِ مِنَ الأَمْرِ شَىْءٌ ‏.‏",
+        "heading": "باب مَنْ زَوَّجَ ابْنَتَهُ وَهِيَ كَارِهَةٌ"
+      },
+      "english": {
+        "hadith": "his father said: “A girl came to the Prophet and said: 'My father married me to his brother's son so that he might raise his status thereby.' The Prophet gave her the choice, and she said: 'I approve of what my father did, but I wanted women to know that their fathers have no right to do that.' ”",
+        "heading": "Chapter: One who arranges his daughter’s marriage when she is unwilling",
+        "narrator": "It was narrated from Ibn Buraidah that:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1874",
+      "inBookRef": "Book 9, Hadith 30",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47812,
+      "hadithNumber": "1875",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو السَّقْرِ، يَحْيَى بْنُ يَزْدَادَ الْعَسْكَرِيُّ حَدَّثَنَا الْحُسَيْنُ بْنُ مُحَمَّدٍ الْمَرُّوذِيُّ، حَدَّثَنِي جَرِيرُ بْنُ حَازِمٍ، عَنْ أَيُّوبَ، عَنْ عِكْرِمَةَ، عَنِ ابْنِ عَبَّاسٍ، ‏.‏ أَنَّ جَارِيَةً، بِكْرًا أَتَتِ النَّبِيَّ ـ صلى الله عليه وسلم ـ فَذَكَرَتْ لَهُ أَنَّ أَبَاهَا زَوَّجَهَا وَهِيَ كَارِهَةٌ ‏.‏ فَخَيَّرَهَا النَّبِيُّ ـ صلى الله عليه وسلم ـ ‏.‏\nحَدَّثَنَا مُحَمَّدُ بْنُ الصَّبَّاحِ، أَنْبَأَنَا مُعَمَّرُ بْنُ سُلَيْمَانَ الرَّقِّيُّ، عَنْ زَيْدِ بْنِ حِبَّانَ، عَنْ أَيُّوبَ السَّخْتِيَانِيِّ، عَنْ عِكْرِمَةَ، عَنِ ابْنِ عَبَّاسٍ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ مِثْلَهُ ‏.‏",
+        "heading": "باب مَنْ زَوَّجَ ابْنَتَهُ وَهِيَ كَارِهَةٌ"
+      },
+      "english": {
+        "hadith": "a virgin girl came to the Prophet and told him that her father arranged a marriage that she did not like, and the Prophet gave her the choice.",
+        "heading": "Chapter: One who arranges his daughter’s marriage when she is unwilling",
+        "narrator": "It was narrated from Ibn Abbas that:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1875",
+      "inBookRef": "Book 9, Hadith 31",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26230,
+      "hadithNumber": "1876",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا سُوَيْدُ بْنُ سَعِيدٍ، حَدَّثَنَا عَلِيُّ بْنُ مُسْهِرٍ، حَدَّثَنَا هِشَامُ بْنُ عُرْوَةَ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ، قَالَتْ تَزَوَّجَنِي رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ وَأَنَا بِنْتُ سِتِّ سِنِينَ فَقَدِمْنَا الْمَدِينَةَ فَنَزَلْنَا فِي بَنِي الْحَارِثِ بْنِ الْخَزْرَجِ فَوُعِكْتُ فَتَمَرَّقَ شَعَرِي حَتَّى وَفَى لَهُ جُمَيْمَةٌ فَأَتَتْنِي أُمِّي أُمُّ رُومَانَ وَإِنِّي لَفِي أُرْجُوحَةٍ وَمَعِي صَوَاحِبَاتٌ لِي فَصَرَخَتْ بِي فَأَتَيْتُهَا وَمَا أَدْرِي مَا تُرِيدُ فَأَخَذَتْ بِيَدِي فَأَوْقَفَتْنِي عَلَى بَابِ الدَّارِ وَإِنِّي لأَنْهَجُ حَتَّى سَكَنَ بَعْضُ نَفَسِي ثُمَّ أَخَذَتْ شَيْئًا مِنْ مَاءٍ فَمَسَحَتْ بِهِ عَلَى وَجْهِي وَرَأْسِي ثُمَّ أَدْخَلَتْنِي الدَّارَ فَإِذَا نِسْوَةٌ مِنَ الأَنْصَارِ فِي بَيْتٍ فَقُلْنَ عَلَى الْخَيْرِ وَالْبَرَكَةِ وَعَلَى خَيْرِ طَائِرٍ ‏.‏ فَأَسْلَمَتْنِي إِلَيْهِنَّ فَأَصْلَحْنَ مِنْ شَأْنِي فَلَمْ يَرُعْنِي إِلاَّ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ضُحًى ‏.‏ فَأَسْلَمَتْنِي إِلَيْهِ وَأَنَا يَوْمَئِذٍ بِنْتُ تِسْعِ سِنِينَ ‏.‏",
+        "heading": "باب نِكَاحِ الصِّغَارِ يُزَوِّجُهُنَّ الآبَاءُ"
+      },
+      "english": {
+        "hadith": "Aishah said: “The Messenger of Allah married me when I was six years old. Then we came to Al-Madinah and settled among Banu Harith bin Khazraj. I became ill and my hair fell out, then it grew back and became abundant. My mother Umm Ruman came to me while I was on an Urjuhah with some of my friends, and called for me. I went to her, and I did not know what she wanted. She took me by the hand and made me stand at the door of the house, and I was panting. When I got my breath back, she took some water and wiped my face and head, and led me into the house. There were some woman of the Ansar inside the house, and they said: 'With blessings and good fortune (from Allah).' (My mother) handed me over to them and they tidied me up. And suddenly I saw the Messenger of Allah in the morning. And she handed me over to him and I was at that time, nine years old.”",
+        "heading": "Chapter: Marriage of minor girls arranged by their fathers",
+        "narrator": "It was narrated that:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1876",
+      "inBookRef": "Book 9, Hadith 32",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47813,
+      "hadithNumber": "1877",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَحْمَدُ بْنُ سِنَانٍ، حَدَّثَنَا أَبُو أَحْمَدَ، حَدَّثَنَا إِسْرَائِيلُ، عَنْ أَبِي إِسْحَاقَ، عَنْ أَبِي عُبَيْدَةَ، عَنْ عَبْدِ اللَّهِ، قَالَ تَزَوَّجَ النَّبِيُّ ـ صلى الله عليه وسلم ـ عَائِشَةَ وَهِيَ بِنْتُ سَبْعٍ وَبَنَى بِهَا وَهِيَ بِنْتُ تِسْعٍ وَتُوُفِّيَ عَنْهَا وَهِيَ بِنْتُ ثَمَانِي عَشْرَةَ سَنَةً ‏.‏",
+        "heading": "باب نِكَاحِ الصِّغَارِ يُزَوِّجُهُنَّ الآبَاءُ"
+      },
+      "english": {
+        "hadith": "Abdullah said: “The Prophet married Aishah when she was seven years old, and consummated the marriage with her when she was nine, and he passed away when she was eighteen.”",
+        "heading": "Chapter: Marriage of minor girls arranged by their fathers",
+        "narrator": "It was narrated that:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1877",
+      "inBookRef": "Book 9, Hadith 33",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26232,
+      "hadithNumber": "1878",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ إِبْرَاهِيمَ الدِّمَشْقِيُّ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ نَافِعٍ الصَّائِغُ، حَدَّثَنِي عَبْدُ اللَّهِ بْنُ نَافِعٍ، عَنْ أَبِيهِ، عَنِ ابْنِ عُمَرَ، ‏.‏ أَنَّهُ حِينَ هَلَكَ عُثْمَانُ بْنُ مَظْعُونٍ تَرَكَ ابْنَةً لَهُ ‏.‏ قَالَ ابْنُ عُمَرَ فَزَوَّجَنِيهَا خَالِي قُدَامَةُ وَهُوَ عَمُّهَا وَلَمْ يُشَاوِرْهَا وَذَلِكَ بَعْدَ مَا هَلَكَ أَبُوهَا فَكَرِهَتْ نِكَاحَهُ وَأَحَبَّتِ الْجَارِيَةُ أَنْ يُزَوِّجَهَا الْمُغِيرَةَ بْنَ شُعْبَةَ فَزَوَّجَهَا إِيَّاهُ ‏.‏",
+        "heading": "باب نِكَاحِ الصِّغَارِ يُزَوِّجُهُنَّ غَيْرُ الآبَاءِ"
+      },
+      "english": {
+        "hadith": "when Uthman bin Mazun died, he left behind a daughter. Ibn Umar said: “My maternal uncle Qudamah, who was her paternal uncle, married me to her, but he did not consult her. That was after her father had died. She did not like this marriage, and the girl wanted to marry Mughirah bin Shubah, so she married him.”",
+        "heading": "Chapter: Marriage of minor girls arranged by someone other than their fathers",
+        "narrator": "It was narrated from Ibn Umar that:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1878",
+      "inBookRef": "Book 9, Hadith 34",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47814,
+      "hadithNumber": "1879",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا مُعَاذُ بْنُ مُعَاذٍ، حَدَّثَنَا ابْنُ جُرَيْجٍ، عَنْ سُلَيْمَانَ بْنِ مُوسَى، عَنِ الزُّهْرِيِّ، عَنْ عُرْوَةَ، عَنْ عَائِشَةَ، قَالَتْ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ أَيُّمَا امْرَأَةٍ لَمْ يُنْكِحْهَا الْوَلِيُّ فَنِكَاحُهَا بَاطِلٌ فَنِكَاحُهَا بَاطِلٌ فَنِكَاحُهَا بَاطِلٌ فَإِنْ أَصَابَهَا فَلَهَا مَهْرُهَا بِمَا أَصَابَ مِنْهَا فَإِنِ اشْتَجَرُوا فَالسُّلْطَانُ وَلِيُّ مَنْ لاَ وَلِيَّ لَهُ ‏\"‏ ‏.‏",
+        "heading": "باب لاَ نِكَاحَ إِلاَّ بِوَلِيٍّ"
+      },
+      "english": {
+        "hadith": "the Messenger of Allah said: “Any woman whose marriage is not arranged by her guardian, her marriage is invalid, her marriage is invalid, her marriage is invalid. If (the man) has had intercourse with her, then the Mahr belongs to her in return for his intimacy with her. And if there is any dispute then the ruler is the guardian of the one who does not have a guardian.”",
+        "heading": "Chapter: No marriage except with a guardian",
+        "narrator": "It was narrated from Aishah that :"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1879",
+      "inBookRef": "Book 9, Hadith 35",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47815,
+      "hadithNumber": "1880",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ الْمُبَارَكِ، عَنْ حَجَّاجٍ، عَنِ الزُّهْرِيِّ، عَنْ عُرْوَةَ، عَنْ عَائِشَةَ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ وَعَنْ عِكْرِمَةَ، عَنِ ابْنِ عَبَّاسٍ، ‏.‏ قَالاَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ لاَ نِكَاحَ إِلاَّ بِوَلِيٍّ ‏\" ‏ ‏.‏ وَفِي حَدِيثِ عَائِشَةَ ‏\"‏ وَالسُّلْطَانُ وَلِيُّ مَنْ لاَ وَلِيَّ لَهُ ‏\"‏ ‏.‏",
+        "heading": "باب لاَ نِكَاحَ إِلاَّ بِوَلِيٍّ"
+      },
+      "english": {
+        "hadith": "Aisha and Ibn Abbas said: “The Messenger of Allah said: 'There is no marriage except with a guardian.' ”According to the Hadith of Aishah: “And the ruler is the guardian of the one who does not have a guardian. ”",
+        "heading": "Chapter: No marriage except with a guardian",
+        "narrator": "It was narrated that:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1880",
+      "inBookRef": "Book 9, Hadith 36",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47816,
+      "hadithNumber": "1881",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ الْمَلِكِ بْنِ أَبِي الشَّوَارِبِ، حَدَّثَنَا أَبُو عَوَانَةَ، حَدَّثَنَا أَبُو إِسْحَاقَ الْهَمْدَانِيُّ، عَنْ أَبِي بُرْدَةَ، عَنْ أَبِي مُوسَى، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ لاَ نِكَاحَ إِلاَّ بِوَلِيٍّ ‏\"‏ ‏.‏",
+        "heading": "باب لاَ نِكَاحَ إِلاَّ بِوَلِيٍّ"
+      },
+      "english": {
+        "hadith": "the Messenger of Allah said: “There is no marriage except with a guardian.”",
+        "heading": "Chapter: No marriage except with a guardian",
+        "narrator": "It was narrated from Abu Musa that:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1881",
+      "inBookRef": "Book 9, Hadith 37",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47817,
+      "hadithNumber": "1882",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا جَمِيلُ بْنُ الْحَسَنِ الْعَتَكِيُّ، حَدَّثَنَا مُحَمَّدُ بْنُ مَرْوَانَ الْعُقَيْلِيُّ، حَدَّثَنَا هِشَامُ بْنُ حَسَّانَ، عَنْ مُحَمَّدِ بْنِ سِيرِينَ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ لاَ تُزَوِّجُ الْمَرْأَةُ الْمَرْأَةَ وَلاَ تُزَوِّجُ الْمَرْأَةُ نَفْسَهَا فَإِنَّ الزَّانِيَةَ هِيَ الَّتِي تُزَوِّجُ نَفْسَهَا ‏\"‏ ‏.‏",
+        "heading": "باب لاَ نِكَاحَ إِلاَّ بِوَلِيٍّ"
+      },
+      "english": {
+        "hadith": "the Messenger of Allah said: “No woman should arrange the marriage of another woman, and no woman should arrange her own marriage. The adulteress is the one who arranges her own marriage.”",
+        "heading": "Chapter: No marriage except with a guardian",
+        "narrator": "It was narrated from Abu Hurairah that:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1882",
+      "inBookRef": "Book 9, Hadith 38",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47818,
+      "hadithNumber": "1883",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا سُوَيْدُ بْنُ سَعِيدٍ، حَدَّثَنَا مَالِكُ بْنُ أَنَسٍ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، قَالَ نَهَى رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ عَنِ الشِّغَارِ وَالشِّغَارُ أَنْ يَقُولَ الرَّجُلُ لِلرَّجُلِ زَوِّجْنِي ابْنَتَكَ أَوْ أُخْتَكَ عَلَى أَنْ أُزَوِّجَكَ ابْنَتِي أَوْ أُخْتِي ‏.‏ وَلَيْسَ بَيْنَهُمَا صَدَاقٌ ‏.‏",
+        "heading": "باب النَّهْىِ عَنِ الشِّغَارِ"
+      },
+      "english": {
+        "hadith": "Ibn Umar said: “The Messenger of Allah forbade Shighar. Shighar is when a man says to another man: 'Marry your daughter or sister to me, on condition that I will marry my daughter or sister to you,' and they do not give any dower (i.e. neither of them give other the dower).”",
+        "heading": "Chapter: Prohibition of Shighar",
+        "narrator": "It was narrated that:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1883",
+      "inBookRef": "Book 9, Hadith 39",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47819,
+      "hadithNumber": "1884",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، وَأَبُو أُسَامَةَ عَنْ عُبَيْدِ اللَّهِ، عَنْ أَبِي الزِّنَادِ، عَنِ الأَعْرَجِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ نَهَى رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ عَنِ الشِّغَارِ ‏.‏",
+        "heading": "باب النَّهْىِ عَنِ الشِّغَارِ"
+      },
+      "english": {
+        "hadith": "Abu Hurairah said: “The Messenger of Allah forbade Shighar.”",
+        "heading": "Chapter: Prohibition of Shighar",
+        "narrator": "It was narrated that:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1884",
+      "inBookRef": "Book 9, Hadith 40",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47820,
+      "hadithNumber": "1885",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا الْحُسَيْنُ بْنُ مَهْدِيٍّ، أَنْبَأَنَا عَبْدُ الرَّزَّاقِ، أَنْبَأَنَاَ مَعْمَرٌ، عَنْ ثَابِتٍ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ لاَ شِغَارَ فِي الإِسْلاَمِ ‏\"‏ ‏.‏",
+        "heading": "باب النَّهْىِ عَنِ الشِّغَارِ"
+      },
+      "english": {
+        "hadith": "the Messenger of Allah said: “There is no Shighar in Islam.”",
+        "heading": "Chapter: Prohibition of Shighar",
+        "narrator": "It was narrated from Anas bin Malik that:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1885",
+      "inBookRef": "Book 9, Hadith 41",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47821,
+      "hadithNumber": "1886",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الصَّبَّاحِ، أَنْبَأَنَا عَبْدُ الْعَزِيزِ الدَّرَاوَرْدِيُّ، عَنْ يَزِيدَ بْنِ عَبْدِ اللَّهِ بْنِ الْهَادِ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ، عَنْ أَبِي سَلَمَةَ، قَالَ سَأَلْتُ عَائِشَةَ كَمْ كَانَ صَدَاقُ نِسَاءِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَتْ كَانَ صَدَاقُهُ فِي أَزْوَاجِهِ اثْنَتَىْ عَشْرَةَ أُوقِيَّةً وَنَشًّا هَلْ تَدْرِي مَا النَّشُّ هُوَ نِصْفُ أُوقِيَّةٍ وَذَلِكَ خَمْسُمِائَةِ دِرْهَمٍ ‏.‏",
+        "heading": "باب صَدَاقِ النِّسَاءِ"
+      },
+      "english": {
+        "hadith": "Abu Salamah said: “I asked Aishah: 'How much was the dowry of the wives of the Prophet?' She said: 'The dowry he gave to his wives was twelve Uqiyyah and a Nash (of silver). Do you know what a Nash is? It is one half of an Uqiyyah. And that is equal to to five hundred Dirham.' ”",
+        "heading": "Chapter: Dowries of women",
+        "narrator": "It was narrated that:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1886",
+      "inBookRef": "Book 9, Hadith 42",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26241,
+      "hadithNumber": "1887",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا يَزِيدُ بْنُ هَارُونَ، عَنِ ابْنِ عَوْنٍ، ح وَحَدَّثَنَا نَصْرُ بْنُ عَلِيٍّ الْجَهْضَمِيُّ، حَدَّثَنَا يَزِيدُ بْنُ زُرَيْعٍ، حَدَّثَنَا ابْنُ عَوْنٍ، عَنْ مُحَمَّدِ بْنِ سِيرِينَ، عَنْ أَبِي الْعَجْفَاءِ السُّلَمِيِّ، قَالَ قَالَ عُمَرُ بْنُ الْخَطَّابِ لاَ تُغَالُوا صَدَاقَ النِّسَاءِ فَإِنَّهَا لَوْ كَانَتْ مَكْرُمَةً فِي الدُّنْيَا أَوْ تَقْوًى عِنْدَ اللَّهِ كَانَ أَوْلاَكُمْ وَأَحَقَّكُمْ بِهَا مُحَمَّدٌ ـ صلى الله عليه وسلم ـ مَا أَصْدَقَ امْرَأَةً مِنْ نِسَائِهِ وَلاَ أُصْدِقَتِ امْرَأَةٌ مِنْ بَنَاتِهِ أَكْثَرَ مِنِ اثْنَتَىْ عَشْرَةَ أُوقِيَّةً وَإِنَّ الرَّجُلَ لَيُثَقِّلُ صَدَقَةَ امْرَأَتِهِ حَتَّى يَكُونَ لَهَا عَدَاوَةٌ فِي نَفْسِهِ وَيَقُولُ قَدْ كَلِفْتُ إِلَيْكِ عَلَقَ الْقِرْبَةِ أَوْ عَرَقَ الْقِرْبَةِ ‏.‏ وَكُنْتُ رَجُلاً عَرَبِيًّا مُوَلَّدًا مَا أَدْرِي مَا عَلَقُ الْقِرْبَةِ أَوْ عَرَقُ الْقِرْبَةِ ‏.‏",
+        "heading": "باب صَدَاقِ النِّسَاءِ"
+      },
+      "english": {
+        "hadith": "Abu Ajfa As-Sulami said: “Umar bin Khattab said: 'Do not go to extremes with regard to the dowries of women, for if that were a sign of honor and dignity in this world or a sign of Taqwa before Allah, then Muhammad (ﷺ) would have done that before you. But he did not give any of his wives and none of his daughters were given more than twelve uqiyyah. A man may increase dowry until he feels resentment against her and says: “You cost me everything I own,” or, “You caused me a great deal of hardship.”'” (Hassan)",
+        "heading": "Chapter: Dowries of women",
+        "narrator": "It was narrated that:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1887",
+      "inBookRef": "Book 9, Hadith 43",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47822,
+      "hadithNumber": "1888",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو عُمَرَ الضَّرِيرُ، وَهَنَّادُ بْنُ السَّرِيِّ، قَالاَ حَدَّثَنَا وَكِيعٌ، عَنْ سُفْيَانَ، عَنْ عَاصِمِ بْنِ عُبَيْدِ اللَّهِ، عَنْ عَبْدِ اللَّهِ بْنِ عَامِرِ بْنِ رَبِيعَةَ، عَنْ أَبِيهِ، أَنَّ رَجُلاً، مِنْ بَنِي فَزَارَةَ تَزَوَّجَ عَلَى نَعْلَيْنِ فَأَجَازَ النَّبِيُّ ـ صلى الله عليه وسلم ـ نِكَاحَهُ ‏.‏",
+        "heading": "باب صَدَاقِ النِّسَاءِ"
+      },
+      "english": {
+        "hadith": "A man among Banu Fazarah got married for a pair of sandals, and the Prophet permitted his marriage.",
+        "heading": "Chapter: Dowries of women",
+        "narrator": "It was narrated from Abdullah bin Amir bin Rabiah from his father, that:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1888",
+      "inBookRef": "Book 9, Hadith 44",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47823,
+      "hadithNumber": "1889",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا حَفْصُ بْنُ عَمْرٍو، حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ مَهْدِيٍّ، عَنْ سُفْيَانَ، عَنْ أَبِي حَازِمٍ، عَنْ سَهْلِ بْنِ سَعْدٍ، قَالَ جَاءَتِ امْرَأَةٌ إِلَى النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ ‏\"‏ مَنْ يَتَزَوَّجُهَا ‏\"‏ ‏.‏ فَقَالَ رَجُلٌ أَنَا ‏.‏ فَقَالَ لَهُ النَّبِيُّ ـ صلى الله عليه وسلم ـ ‏\"‏ أَعْطِهَا وَلَوْ خَاتَمًا مِنْ حَدِيدٍ ‏\"‏ ‏.‏ فَقَالَ لَيْسَ مَعِي ‏.‏ قَالَ ‏\"‏ قَدْ زَوَّجْتُكَهَا عَلَى مَا مَعَكَ مِنَ الْقُرْآنِ ‏\"‏ ‏.‏",
+        "heading": "باب صَدَاقِ النِّسَاءِ"
+      },
+      "english": {
+        "hadith": "Sahl bin Sa'd said: “A woman came to the Prophet and he said: 'Who will marry her ?' A man said: 'I will.' The Prophet said: 'Give her something, even if it is an iron ring.' He said: 'I do not have one.' He said: 'I marry her to you for what you know of the Quran.'”",
+        "heading": "Chapter: Dowries of women",
+        "narrator": "It was narrated that:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1889",
+      "inBookRef": "Book 9, Hadith 45",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47824,
+      "hadithNumber": "1890",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو هِشَامٍ الرِّفَاعِيُّ، مُحَمَّدُ بْنُ يَزِيدَ حَدَّثَنَا يَحْيَى بْنُ يَمَانٍ، حَدَّثَنَا الأَغَرُّ الرَّقَاشِيُّ، عَنْ عَطِيَّةَ الْعَوْفِيِّ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ تَزَوَّجَ عَائِشَةَ عَلَى مَتَاعِ بَيْتٍ قِيمَتُهُ خَمْسُونَ دِرْهَمًا ‏.‏",
+        "heading": "باب صَدَاقِ النِّسَاءِ"
+      },
+      "english": {
+        "hadith": "the Prophet (ﷺ) married Aishah with the household goods the value of which was fifty Dirham.",
+        "heading": "Chapter: Dowries of women",
+        "narrator": "It was narrated from Abu Saeed Al-Khudri that:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1890",
+      "inBookRef": "Book 9, Hadith 46",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26245,
+      "hadithNumber": "1891",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ مَهْدِيٍّ، عَنْ سُفْيَانَ، عَنْ فِرَاسٍ، عَنِ الشَّعْبِيِّ، عَنْ مَسْرُوقٍ، عَنْ عَبْدِ اللَّهِ، أَنَّهُ سُئِلَ عَنْ رَجُلٍ، تَزَوَّجَ امْرَأَةً فَمَاتَ عَنْهَا وَلَمْ يَدْخُلْ بِهَا وَلَمْ يَفْرِضْ لَهَا ‏.‏ قَالَ فَقَالَ عَبْدُ اللَّهِ لَهَا الصَّدَاقُ وَلَهَا الْمِيرَاثُ وَعَلَيْهَا الْعِدَّةُ ‏.‏ فَقَالَ مَعْقِلُ بْنُ سِنَانٍ الأَشْجَعِيُّ شَهِدْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَضَى فِي بَرْوَعَ بِنْتِ وَاشِقٍ بِمِثْلِ ذَلِكَ ‏.‏ حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ مَهْدِيٍّ، عَنْ سُفْيَانَ، عَنْ مَنْصُورٍ، عَنْ إِبْرَاهِيمَ، عَنْ عَلْقَمَةَ، عَنْ عَبْدِ اللَّهِ، مِثْلَهُ ‏.‏",
+        "heading": "باب الرَّجُلِ يَتَزَوَّجُ وَلاَ يَفْرِضُ لَهَا فَيَمُوتُ عَلَى ذَلِكَ"
+      },
+      "english": {
+        "hadith": "Abdullah was asked about a man who married a woman and died without having consummated the marriage with her, nor stipulating the dowry. Abdullah said: “The dowry is hers, and the inheritance is hers and she has to observe the waiting period.” Ma'qil bin Sinan Al-Ashja'i said: “I saw the Messenger of Allah (ﷺ) pass a similar ruling concerning Birwa' bint Washiq.” (Sahih) Another chain from 'Alqamah, from Abdullah, with similar wording. It was narrated from Masruq that: Abdullah was asked about a man who married a woman and died without having consummated the marriage with her, nor stipulating the dowry. Abdullah said: “The dowry is hers, and the inheritance is hers and she has to observe the waiting period.” Ma'qil bin Sinan Al-Ashja'i said: “I saw the Messenger of Allah pass a similar ruling concerning Birwa' bint Washiq.” (Sahih) Another chain from 'Alqamah, from Abdullah, with similar wording.",
+        "heading": "Chapter: A man who gets married without stipulating the dowry and then dies",
+        "narrator": "It was narrated from Masruq that:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "Da'if, (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1891",
+      "inBookRef": "Book 9, Hadith 47",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47825,
+      "hadithNumber": "1892",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا عِيسَى بْنُ يُونُسَ، حَدَّثَنِي أَبِي، عَنْ جَدِّي أَبِي إِسْحَاقَ، عَنْ أَبِي الأَحْوَصِ، عَنْ عَبْدِ اللَّهِ بْنِ مَسْعُودٍ، قَالَ أُوتِيَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ جَوَامِعَ الْخَيْرِ وَخَوَاتِمَهُ - أَوْ قَالَ فَوَاتِحَ الْخَيْرِ - فَعَلَّمَنَا خُطْبَةَ الصَّلاَةِ وَخُطْبَةَ الْحَاجَةِ خُطْبَةُ الصَّلاَةِ التَّحِيَّاتُ لِلَّهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ السَّلاَمُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ السَّلاَمُ عَلَيْنَا وَعَلَى عِبَادِ اللَّهِ الصَّالِحِينَ أَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ ‏.‏ وَخُطْبَةُ الْحَاجَةِ إِنَّ الْحَمْدَ لِلَّهِ نَحْمَدُهُ وَنَسْتَعِينُهُ وَنَسْتَغْفِرُهُ وَنَعُوذُ بِاللَّهِ مِنْ شُرُورِ أَنْفُسِنَا وَمِنْ سَيِّئَاتِ أَعْمَالِنَا مَنْ يَهْدِهِ اللَّهُ فَلاَ مُضِلَّ لَهُ وَمَنْ يُضْلِلْ فَلاَ هَادِيَ لَهُ وَأَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ ‏.‏ ثُمَّ تَصِلُ خُطْبَتَكَ بِثَلاَثِ آيَاتٍ مِنْ كِتَابِ اللَّهِ ‏‏{‏يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ حَقَّ تُقَاتِهِ‏}‏ إِلَى آخِرِ الآيَةِ ‏‏{‏ وَاتَّقُوا اللَّهَ الَّذِي تَسَاءَلُونَ بِهِ وَالأَرْحَامَ ‏}‏ إِلَى آخِرِ الآيَةِ ‏‏{‏اتَّقُوا اللَّهَ وَقُولُوا قَوْلاً سَدِيدًا يُصْلِحْ لَكُمْ أَعْمَالَكُمْ وَيَغْفِرْ لَكُمْ ذُنُوبَكُمْ‏}‏ إِلَى آخِرِ الآيَةِ ‏.‏",
+        "heading": "باب خُطْبَةِ النِّكَاحِ"
+      },
+      "english": {
+        "hadith": "`Abdullah bin Mas`ud said: “The Messenger of Allah (ﷺ) was granted a combination of all manner of goodness, as well as its seal,” or he said: “The opening (of the way to) all good. He (ﷺ) taught us the Khutbah of prayer and Khutbah of need. 'The Khutbah of prayer is: At-tahiyyatu lillahi was-salawatu wat-tayyibat. As-salamu `alaika ayyuhan-Nabiyyu was rahmat-ullahi was barakatuhu. As-salamu `alaina wa `ala `ibadillahis-salihin. Ashhadu an la ilaha illallah. Wa ashhadu anna Muhammadan `abduhu wa rasuluh (All compliments, prayers and pure words are due to Allah. Peace be upon you, O Prophet, and the mercy of Allah and His blessings. Peace be upon us and upon the righteous slaves of Allah. I bear witness that none has the right to be worshiped but Allah. And I bear witness that Muhammad (ﷺ) is His slave and Messenger). The Khutbah of need is: Al-hamdu lillahi nahmadhu wa nasta`inuhu wa nastaghfiruhu, wa na`udhu billahi min shururi anfusina wa min sayi'ati a`malina, man yahdihillahu fala mudilla lahu, wa man yudlil fala hadiya lahu. Wa ashadu an la ilaha illallahu wahduhu la sharika lahu, wa anna Muhammadan `abduhu wa rasuluhu. (Praise is to Allah, we praise Him and we seek His help and His forgiveness. We seek refuge with Allah from the evil of our own souls and from our bad deeds, Whomsoever Allah guides will never be led astray; and whomsoever is led astray, no one can guide. I bear witness that none has the right to be worshiped but Allah, alone with no partner or associate, and that Muhammad (ﷺ) is His slave and His Messenger). Then add to your Khutbah the following three verses: 'O you who believe! Fear Allah as He should be feared, and die not except in the state of Islam (as Muslims) with complete submission to Allah.' And: 'O mankind! Be dutiful to your Lord, Who created you from a single person, and from him He created his wife, and from them both He created many men and women, and fear Allah through Whom you demand your mutual (rights), and (do not cut the relations of) the wombs (kinship). Surely, Allah is Ever an All-Watcher over you.' And: 'O you who believe! Keep your duty to Allah and fear Him, and speak (always) the truth. He will direct you to do righteous good deeds and will forgive you your sins...' until the end of the verse.”",
+        "heading": "Chapter: Sermon of marriage",
+        "narrator": "It was narrated that:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1892",
+      "inBookRef": "Book 9, Hadith 48",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47826,
+      "hadithNumber": "1893",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا بَكْرُ بْنُ خَلَفٍ أَبُو بِشْرٍ، حَدَّثَنَا يَزِيدُ بْنُ زُرَيْعٍ، حَدَّثَنَا دَاوُدُ بْنُ أَبِي هِنْدٍ، حَدَّثَنِي عَمْرُو بْنُ سَعِيدٍ، عَنْ سَعِيدِ بْنِ جُبَيْرٍ، عَنِ ابْنِ عَبَّاسٍ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ الْحَمْدُ لِلَّهِ نَحْمَدُهُ وَنَسْتَعِينُهُ وَنَعُوذُ بِاللَّهِ مِنْ شُرُورِ أَنْفُسِنَا وَمِنْ سَيِّئَاتِ أَعْمَالِنَا مَنْ يَهْدِهِ اللَّهُ فَلاَ مُضِلَّ لَهُ وَمَنْ يُضْلِلْ فَلاَ هَادِيَ لَهُ وَأَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ وَأَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ ‏.‏ أَمَّا بَعْدُ ‏\"‏ ‏.‏",
+        "heading": "باب خُطْبَةِ النِّكَاحِ"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said: “Al-hamdu lillahi nahmadhu wa nasta`inuhu wa na`udhu billahi min shururi anfusina wa min sayi'ati a`malina, man yahdihillahu fala mudilla lahu, wa man yudlil fala hadiya lahu. Wa ashadu an la ilaha illallahu wahduhu la sharika lahu, wa anna Muhammadan `abduhu wa rasuluhu. Amma ba`d. (Praise is to Allah, we praise Him and we seek His help. We seek refuge with Allah from the evil of our own souls and from our bad deeds, Whomsoever Allah guides will never be led astray; and whomsoever is led astray, no one can guide. I bear witness that none has the right to be worshiped but Allah, alone with no partner or associate, and that Muhammad is His slave and His Messenger. To proceed).”",
+        "heading": "Chapter: Sermon of marriage",
+        "narrator": "It was narrated from Ibn `Abbas that:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1893",
+      "inBookRef": "Book 9, Hadith 49",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47827,
+      "hadithNumber": "1894",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَمُحَمَّدُ بْنُ يَحْيَى، وَمُحَمَّدُ بْنُ خَلَفٍ الْعَسْقَلاَنِيُّ، قَالُوا حَدَّثَنَا عُبَيْدُ اللَّهِ بْنُ مُوسَى، عَنِ الأَوْزَاعِيِّ، عَنْ قُرَّةَ، عَنِ الزُّهْرِيِّ، عَنْ أَبِي سَلَمَةَ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ كُلُّ أَمْرٍ ذِي بَالٍ لاَ يُبْدَأُ فِيهِ بِالْحَمْدِ أَقْطَعُ ‏\"‏ ‏.‏",
+        "heading": "باب خُطْبَةِ النِّكَاحِ"
+      },
+      "english": {
+        "hadith": "the Messenger of Allah said: “Every important matter that does not start with praise of Allah, is devoid (of blessings).”",
+        "heading": "Chapter: Sermon of marriage",
+        "narrator": "It was narrated from Abu Hurairah that:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1894",
+      "inBookRef": "Book 9, Hadith 50",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47828,
+      "hadithNumber": "1895",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا نَصْرُ بْنُ عَلِيٍّ الْجَهْضَمِيُّ، وَالْخَلِيلُ بْنُ عَمْرٍو، قَالاَ حَدَّثَنَا عِيسَى بْنُ يُونُسَ، عَنْ خَالِدِ بْنِ إِلْيَاسَ، عَنْ رَبِيعَةَ بْنِ أَبِي عَبْدِ الرَّحْمَنِ، عَنِ الْقَاسِمِ، عَنْ عَائِشَةَ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ أَعْلِنُوا هَذَا النِّكَاحَ وَاضْرِبُوا عَلَيْهِ بِالْغِرْبَالِ ‏\"‏ ‏.‏",
+        "heading": "باب إِعْلاَنِ النِّكَاحِ"
+      },
+      "english": {
+        "hadith": "that the Prophet said: “Announce this marriage, and beat the sieve for it.”",
+        "heading": "Chapter: Announcing marriages",
+        "narrator": "It was narrated from 'Aishah:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1895",
+      "inBookRef": "Book 9, Hadith 51",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47829,
+      "hadithNumber": "1896",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَمْرُو بْنُ رَافِعٍ، حَدَّثَنَا هُشَيْمٌ، عَنْ أَبِي بَلْجٍ، عَنْ مُحَمَّدِ بْنِ حَاطِبٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ فَصْلُ مَا بَيْنَ الْحَلاَلِ وَالْحَرَامِ الدُّفُّ وَالصَّوْتُ فِي النِّكَاحِ ‏\"‏ ‏.‏",
+        "heading": "باب إِعْلاَنِ النِّكَاحِ"
+      },
+      "english": {
+        "hadith": "“What differentiates between the lawful and the unlawful is (beating) the Daff and raising the voices (in song) at the time of marriage.”",
+        "heading": "Chapter: Announcing marriages",
+        "narrator": "It was narrated from Muhammad bin Hatib that the Messenger of Allah said:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1896",
+      "inBookRef": "Book 9, Hadith 52",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26251,
+      "hadithNumber": "1897",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا يَزِيدُ بْنُ هَارُونَ، حَدَّثَنَا حَمَّادُ بْنُ سَلَمَةَ، عَنْ أَبِي الْحُسَيْنِ، - اسْمُهُ خَالِدٌ الْمَدَنِيُّ - قَالَ كُنَّا بِالْمَدِينَةِ يَوْمَ عَاشُورَاءَ وَالْجَوَارِي يَضْرِبْنَ بِالدُّفِّ وَيَتَغَنَّيْنَ فَدَخَلْنَا عَلَى الرُّبَيِّعِ بِنْتِ مُعَوِّذٍ فَذَكَرْنَا ذَلِكَ لَهَا ‏.‏ فَقَالَتْ دَخَلَ عَلَىَّ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ صَبِيحَةَ عُرْسِي وَعِنْدِي جَارِيَتَانِ تُغَنِّيَانِ وَتَنْدُبَانِ آبَائِي الَّذِينَ قُتِلُوا يَوْمَ بَدْرٍ وَتَقُولاَنِ فِيمَا تَقُولاَنِ وَفِينَا نَبِيٌّ يَعْلَمُ مَا فِي غَدٍ ‏.‏ فَقَالَ ‏ \"‏ أَمَّا هَذَا فَلاَ تَقُولُوهُ مَا يَعْلَمُ مَا فِي غَدٍ إِلاَّ اللَّهُ ‏\"‏ ‏.‏",
+        "heading": "باب الْغِنَاءِ وَالدُّفِّ"
+      },
+      "english": {
+        "hadith": "“We were in Al-Madinah on the Say of 'Ashura and the girls were beating the Daff and singing. We entered upon Rubai' bint Mu'awwidh and mentioned that to her. She said: 'The Messenger of Allah entered upon me on the morning of my wedding, and there were two girls with me who were singing and mentioning the qualities of my forefathers who were killed on the Day of Badr. One of the things they were saying was: “Among us there is a Prophet who knows what will happen tomorrow.” He said: “Do not say this, for no one knows what will happen tomorrow except Allah.”",
+        "heading": "Chapter: Singing and (beating) the Daff",
+        "narrator": "It was narrated that Abu Husain, whose name was Khalid Al-Madani, said:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1897",
+      "inBookRef": "Book 9, Hadith 53",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47830,
+      "hadithNumber": "1898",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَبُو أُسَامَةَ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ، قَالَتْ دَخَلَ عَلَىَّ أَبُو بَكْرٍ وَعِنْدِي جَارِيَتَانِ مِنْ جَوَارِي الأَنْصَارِ تُغَنِّيَانِ بِمَا تَقَاوَلَتْ بِهِ الأَنْصَارُ فِي يَوْمِ بُعَاثٍ ‏.‏ قَالَتْ وَلَيْسَتَا بِمُغَنِّيَتَيْنِ ‏.‏ فَقَالَ أَبُو بَكْرٍ أَبِمَزْمُورِ الشَّيْطَانِ فِي بَيْتِ النَّبِيِّ ـ صلى الله عليه وسلم ـ وَذَلِكَ فِي يَوْمِ عِيدِ الْفِطْرِ فَقَالَ النَّبِيُّ ـ صلى الله عليه وسلم ـ ‏ \"‏ يَا أَبَا بَكْرٍ إِنَّ لِكُلِّ قَوْمٍ عِيدًا وَهَذَا عِيدُنَا ‏\"‏ ‏.‏",
+        "heading": "باب الْغِنَاءِ وَالدُّفِّ"
+      },
+      "english": {
+        "hadith": "“Abu Bakr entered upon me, and there were two girls from the Ansar with me, singing about the Day of Bu'ath.” She said: “And they were not really singers. Abu Bakr said: 'The wind instruments of Satan in the house of the Prophet ?' That was on the day of 'Eid(Al-Fitr). But the Prophet said: 'O Abu Bakr, every people has its festival and this is our festival.' ”",
+        "heading": "Chapter: Singing and (beating) the Daff",
+        "narrator": "It was narrated that 'Aishah said:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1898",
+      "inBookRef": "Book 9, Hadith 54",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47831,
+      "hadithNumber": "1899",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا عِيسَى بْنُ يُونُسَ، حَدَّثَنَا عَوْفٌ، عَنْ ثُمَامَةَ بْنِ عَبْدِ اللَّهِ، عَنْ أَنَسِ بْنِ مَالِكٍ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ مَرَّ بِبَعْضِ الْمَدِينَةِ فَإِذَا هُوَ بِجَوَارٍ يَضْرِبْنَ بِدُفِّهِنَّ وَيَتَغَنَّيْنَ وَيَقُلْنَ نَحْنُ جَوَارٍ مِنْ بَنِي النَّجَّارِ يَا حَبَّذَا مُحَمَّدٌ مِنْ جَارِ ‏.‏ فَقَالَ النَّبِيُّ ـ صلى الله عليه وسلم ـ ‏ \"‏ يَعْلَمُ اللَّهُ إِنِّي لأُحِبُّكُنَّ ‏\"‏ ‏.‏",
+        "heading": "باب الْغِنَاءِ وَالدُّفِّ"
+      },
+      "english": {
+        "hadith": "that the Prophet passed by some part of Al-Madinah and saw some girls beating their Daff And singing, saying: “We are girls from Banu Najjar what an excellent neighbor is Muhammad.” The Prophet said: “Allah knows that you are dear to me.”",
+        "heading": "Chapter: Singing and (beating) the Daff",
+        "narrator": "It was narrated from Anas bin Malik:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1899",
+      "inBookRef": "Book 9, Hadith 55",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47832,
+      "hadithNumber": "1900",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا إِسْحَاقُ بْنُ مَنْصُورٍ، أَنْبَأَنَا جَعْفَرُ بْنُ عَوْنٍ، أَنْبَأَنَا الأَجْلَحُ، عَنْ أَبِي الزُّبَيْرِ، عَنِ ابْنِ عَبَّاسٍ، قَالَ أَنْكَحَتْ عَائِشَةُ ذَاتَ قَرَابَةٍ لَهَا مِنَ الأَنْصَارِ فَجَاءَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ فَقَالَ ‏\"‏ أَهْدَيْتُمُ الْفَتَاةَ ‏\"‏ ‏.‏ قَالُوا نَعَمْ ‏.‏ قَالَ ‏\"‏ أَرْسَلْتُمْ مَعَهَا مَنْ يُغَنِّي قَالَتْ لاَ ‏.‏ فَقَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِنَّ الأَنْصَارَ قَوْمٌ فِيهِمْ غَزَلٌ فَلَوْ بَعَثْتُمْ مَعَهَا مَنْ يَقُولُ أَتَيْنَاكُمْ أَتَيْنَاكُمْ فَحَيَّانَا وَحَيَّاكُمْ ‏\"‏ ‏.‏",
+        "heading": "باب الْغِنَاءِ وَالدُّفِّ"
+      },
+      "english": {
+        "hadith": "'Aisha arranged a marriage for a female relative of hers among the Ansar. The Messenger of Allah came and said: Have you taken the girl (to her husbands house)?” They said: “Yes.” He said: “Have you sent someone with her to sing?” She said: “No.” The Messenger of Allah said: “The Ansar are People with romantic feelings. Why don't you send someone with her to say: 'We have come to you, we have come to you, may Allah bless you and us?'”",
+        "heading": "Chapter: Singing and (beating) the Daff",
+        "narrator": "It was narrated that Ibn'Abbas said:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1900",
+      "inBookRef": "Book 9, Hadith 56",
+      "gradeArabic": ""
+    }
+  ]
+}

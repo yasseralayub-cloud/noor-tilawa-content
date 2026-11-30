@@ -1,0 +1,1265 @@
+{
+  "book": {
+    "slug": "adab",
+    "name": "Al-Adab Al-Mufrad",
+    "arabicName": "الأدب المفرد",
+    "languagePair": "arabic_english",
+    "hadithCount": 1326
+  },
+  "page": 24,
+  "perPage": 50,
+  "total": 1326,
+  "totalPages": 27,
+  "hadiths": [
+    {
+      "id": 1151,
+      "hadithNumber": "1148",
+      "chapterId": "46",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو مَعْمَرٍ، قَالَ‏:‏ حَدَّثَنَا عَبْدُ الْوَارِثِ، قَالَ‏:‏ حَدَّثَنَا عُتْبَةُ بْنُ عَبْدِ الْمَلِكِ قَالَ‏:‏ حَدَّثَنِي زُرَارَةُ بْنُ كَرِيمِ بْنِ الْحَارِثِ بْنِ عَمْرٍو السَّهْمِيُّ، أَنَّ الْحَارِثَ بْنَ عَمْرٍو السَّهْمِيَّ حَدَّثَهُ قَالَ‏:‏ أَتَيْتُ النَّبِيَّ صلى الله عليه وسلم وَهُوَ بِمِنًى، أَوْ بِعَرَفَاتٍ، وَقَدْ أَطَافَ بِهِ النَّاسُ، وَيَجِيءُ الأَعْرَابُ، فَإِذَا رَأَوْا وَجْهَهُ قَالُوا‏:‏ هَذَا وَجْهٌ مُبَارَكٌ، قُلْتُ‏:‏ يَا رَسُولَ اللهِ، اسْتَغْفِرْ لِي، فَقَالَ‏:‏ اللَّهُمَّ اغْفِرْ لَنَا، فَدُرْتُ فَقُلْتُ‏:‏ اسْتَغْفِرْ لِي، قَالَ‏:‏ اللَّهُمَّ اغْفِرْ لَنَا، فَدُرْتُ فَقُلْتُ‏:‏ اسْتَغْفِرْ لِي، فَقَالَ‏:‏ اللَّهُمَّ اغْفِرْ لَنَا، فَذَهَبَ يَبْزُقُ، فَقَالَ بِيَدِهِ فَأَخَذَ بِهَا بُزَاقَهُ، وَمَسَحَ بِهِ نَعْلَهُ، كَرِهَ أَنْ يُصِيبَ أَحَدًا مِنْ حَوْلِهِ‏.‏",
+        "heading": "بَابُ الرَّجُلُ يَكُونُ فِي الْقَوْمِ فَيَبْزُقُ"
+      },
+      "english": {
+        "hadith": "Al-Harith ibn 'Amr as-Sahmi related, \"I came to the Prophet, may Allah bless him and grant him peace, when he was at Mina or at 'Arafa. People crowded around him and some Bedouins arrived. When they saw his face, they said, 'This is a blessed face.' I said, 'Messenger of Allah, pray for forgiveness for me.' He said, 'O Allah, forgive us!' I said, 'Ask forgiveness for me.' He said, 'O Allah, forgive us!' I turned and said, Ask forgiveness for me.' He said, 'O Allah, forgive us!' He spat on his hand and wiped it on his sandal. He did not want it to get on anyone around him.\"",
+        "heading": "Chapter: When someone in a group of people spits",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "46",
+        "arabic": "كتاب الْمَجَالِسِ",
+        "english": "Gatherings"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 1148",
+      "inBookRef": "Book 46, Hadith 13",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1152,
+      "hadithNumber": "1149",
+      "chapterId": "46",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ عَبْدِ اللهِ، قَالَ‏:‏ حَدَّثَنَا سُلَيْمَانُ بْنُ بِلاَلٍ، عَنِ الْعَلاَءِ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ النَّبِيَّ صلى الله عليه وسلم نَهَى عَنِ الْمَجَالِسِ بِالصُّعُدَاتِ، فَقَالُوا‏:‏ يَا رَسُولَ اللهِ، لَيَشُقُّ عَلَيْنَا الْجُلُوسُ فِي بُيُوتِنَا‏؟‏ قَالَ‏:‏ فَإِنْ جَلَسْتُمْ فَأَعْطُوا الْمَجَالِسَ حَقَّهَا، قَالُوا‏:‏ وَمَا حَقُّهَا يَا رَسُولَ اللهِ‏؟‏ قَالَ‏:‏ إِدْلاَلُ السَّائِلِ، وَرَدُّ السَّلاَمِ، وَغَضُّ الأَبْصَارِ، وَالأَمْرُ بِالْمَعْرُوفِ، وَالنَّهْيُ عَنِ الْمُنْكَرِ‏.‏",
+        "heading": "بَابُ مَجَالِسِ الصُّعُدَاتِ"
+      },
+      "english": {
+        "hadith": "Abu Hurayra reported that the Prophet, may Allah bless him and grant him peace, forbade gatherings in the road. They said, \"Messenger of Allah, it is hard for us to sit in our houses.\" He said, \"If you must sit there, then fulfil the rights of the gathering.\" They asked, 'What is their right, Messenger of Allah?\" He replied, \"Guiding anyone who asks for directions, returning the greeting, lowering the eye, commanding the correct and forbidding the bad.\"",
+        "heading": "Chapter: Gatherings on roads",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "46",
+        "arabic": "كتاب الْمَجَالِسِ",
+        "english": "Gatherings"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 1149",
+      "inBookRef": "Book 46, Hadith 14",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1153,
+      "hadithNumber": "1150",
+      "chapterId": "46",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عُبَيْدِ اللهِ، قَالَ‏:‏ حَدَّثَنَا الدَّرَاوَرْدِيُّ، عَنْ زَيْدِ بْنِ أَسْلَمَ، عَنْ عَطَاءِ بْنِ يَسَارٍ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ رَضِيَ اللَّهُ عَنْهُ، أَنَّ النَّبِيَّ صلى الله عليه وسلم قَالَ‏:‏ إِيَّاكُمْ وَالْجُلُوسَ فِي الطُّرُقَاتِ، قَالُوا‏:‏ يَا رَسُولَ اللهِ، مَا لَنَا بُدٌّ مِنْ مَجَالِسِنَا نَتَحَدَّثُ فِيهَا، فَقَالَ رَسُولُ اللهِ صلى الله عليه وسلم‏:‏ أَمَّا إِذْ أَبَيْتُمْ، فَأَعْطُوا الطَّرِيقَ حَقَّهُ، قَالُوا‏:‏ وَمَا حَقُّ الطَّرِيقِ يَا رَسُولَ اللهِ‏؟‏ قَالَ‏:‏ غَضُّ الْبَصَرِ، وَكَفُّ الأَذَى، وَالأَمْرُ بِالْمَعْرُوفِ، وَالنَّهْيُ عَنِ الْمُنْكَرِ‏.‏",
+        "heading": "بَابُ مَجَالِسِ الصُّعُدَاتِ"
+      },
+      "english": {
+        "hadith": "Abu Sa'id al-Khudri reported that the Prophet, may Allah bless him and grant him peace, said, \"Beware of sitting in the road.\" They said, \"Messenger of Allah, we must meet where we can sit to talk.\" The Messenger of Allah, may Allah bless him and grant him peace, said, \"If you must do it, then give the road its due. \"What is the due of the road, Messenger of Allah,\" they asked. He replied, \"Lowering the eye, avoiding doing anything harmful, commanding the correct and forbidding the bad.\"",
+        "heading": "Chapter: Gatherings on roads",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "46",
+        "arabic": "كتاب الْمَجَالِسِ",
+        "english": "Gatherings"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 1150",
+      "inBookRef": "Book 46, Hadith 15",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1154,
+      "hadithNumber": "1151",
+      "chapterId": "46",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا سَعِيدُ بْنُ أَبِي مَرْيَمَ، قَالَ‏:‏ حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، عَنْ شَرِيكِ بْنِ عَبْدِ اللهِ، عَنْ سَعِيدِ بْنِ الْمُسَيِّبِ، عَنْ أَبِي مُوسَى الأَشْعَرِيِّ قَالَ‏:‏ خَرَجَ النَّبِيُّ صلى الله عليه وسلم يَوْمًا إِلَى حَائِطٍ مِنْ حَوَائِطِ الْمَدِينَةِ لِحَاجَتِهِ، وَخَرَجْتُ فِي أَثَرِهِ، فَلَمَّا دَخَلَ الْحَائِطَ جَلَسْتُ عَلَى بَابِهِ، وَقُلْتُ‏:‏ لَأَكُونَنَّ الْيَوْمَ بَوَّابَ النَّبِيِّ صلى الله عليه وسلم، وَلَمْ يَأْمُرْنِي، فَذَهَبَ النَّبِيُّ صلى الله عليه وسلم فَقَضَى حَاجَتَهُ وَجَلَسَ عَلَى قُفِّ الْبِئْرِ، وَكَشَفَ عَنْ سَاقَيْهِ، وَدَلاَّهُمَا فِي الْبِئْرِ، فَجَاءَ أَبُو بَكْرٍ رَضِيَ اللَّهُ عَنْهُ لِيَسْتَأْذِنَ عَلَيْهِ لِيَدْخُلَ، فَقُلْتُ‏:‏ كَمَا أَنْتَ حَتَّى أَسْتَأْذِنَ لَكَ، فَوَقَفَ، وَجِئْتُ النَّبِيَّ صلى الله عليه وسلم فَقُلْتُ‏:‏ يَا رَسُولَ اللهِ، أَبُو بَكْرٍ يَسْتَأْذِنُ عَلَيْكَ‏؟‏ فَقَالَ‏:‏ ائْذَنْ لَهُ، وَبَشِّرْهُ بِالْجَنَّةِ، فَدَخَلَ فَجَاءَ عَنْ يَمِينِ النَّبِيِّ صلى الله عليه وسلم، فَكَشَفَ عَنْ سَاقَيْهِ وَدَلاَّهُمَا فِي الْبِئْرِ‏.‏ فَجَاءَ عُمَرُ، فَقُلْتُ‏:‏ كَمَا أَنْتَ حَتَّى أَسْتَأْذِنَ لَكَ، فَقَالَ النَّبِيُّ صلى الله عليه وسلم‏:‏ ائْذَنْ لَهُ، وَبَشِّرْهُ بِالْجَنَّةِ، فَجَاءَ عُمَرُ عَنْ يَسَارِ النَّبِيِّ صلى الله عليه وسلم فَكَشَفَ عَنْ سَاقَيْهِ وَدَلاَّهُمَا فِي الْبِئْرِ فَامْتَلَأَ الْقُفُّ، فَلَمْ يَكُنْ فِيهِ مَجْلِسٌ‏.‏ ثُمَّ جَاءَ عُثْمَانُ، فَقُلْتُ‏:‏ كَمَا أَنْتَ حَتَّى أَسْتَأْذِنَ لَكَ، فَقَالَ النَّبِيُّ صلى الله عليه وسلم‏:‏ ائْذَنْ لَهُ، وَبَشِّرْهُ بِالْجَنَّةِ مَعَهَا بَلاَءٌ يُصِيبُهُ، فَدَخَلَ فَلَمْ يَجِدْ مَعَهُمْ مَجْلِسًا، فَتَحَوَّلَ حَتَّى جَاءَ مُقَابِلَهُمْ عَلَى شَفَةِ الْبِئْرِ، فَكَشَفَ عَنْ سَاقَيْهِ ثُمَّ دَلاَّهُمَا فِي الْبِئْرِ، فَجَعَلْتُ أَتَمَنَّى أَنْ يَأْتِيَ أَخٌ لِي، وَأَدْعُو اللَّهَ أَنْ يَأْتِيَ بِهِ، فَلَمْ يَأْتِ حَتَّى قَامُوا‏.‏",
+        "heading": "بَابُ مَنْ أَدْلَى رِجْلَيْهِ إِلَى الْبِئْرِ إِذَا جَلَسَ وَكَشَفَ عَنِ السَّاقَيْنِ"
+      },
+      "english": {
+        "hadith": "Abu Musa al-Ash'ari said, \"The Messenger of Allah, may Allah bless him and grant him peace, went out one day to one of the walled gardens of Madina, and I went out after him. When he entered the garden, I sat at the gate and said, I will be the doorkeeper of the Messenger of Allah today even if he has not commanded me to do it.' The Prophet went and answered a call of nature and then sat on the edge of the well. He uncovered his legs and dangled them in the well. Abu Bakr came and asked for permission to enter.' I said, 'Stay where you are until I ask permission for you.' He waited and I went to the Prophet, may Allah bless him and grant him peace, and said, 'Messenger of Allah, it is Abu Bakr asking permission to come in.' He said, 'Let him in and give him the good news of the Garden.' He entered and sat at the right side of the Prophet, may Allah bless him and grant him peace. uncovered his legs and dangled them in the water. Then 'Umar came. I said, 'Stay where you are until I ask permission for you.' The Prophet, may Allah bless him and grant him peace, said, 'Let him in and give him the good news of the Garden.' 'Umar went in and sat at the left side of the Prophet, may Allah bless him and grant him peace, uncovered his legs and dangled his feet in the well. The rim of the well was then full and there was no place left to sit. Then 'Uthman came. I said, 'Stay where you are until I ask permission for you.' The Prophet, may Allah bless him and grant him peace, said, 'Let him in and give him the good news of the Garden as well as an affliction which will befall him.' 'Uthman came in and could not find a place with them. He moved around until he was facing them on the other side of the well, uncovered his legs and dangled them in the well. I began to wish that a brother of mine would come and I asked Allah to make him come, but he did not come before they had got up.\"",
+        "heading": "Chapter: Someone who sits dangling his feet in a well with his legs uncovered",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "46",
+        "arabic": "كتاب الْمَجَالِسِ",
+        "english": "Gatherings"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 1151",
+      "inBookRef": "Book 46, Hadith 16",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1155,
+      "hadithNumber": "1152",
+      "chapterId": "46",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ، قَالَ‏:‏ حَدَّثَنَا سُفْيَانُ، عَنْ عُبَيْدِ اللهِ بْنِ أَبِي يَزِيدَ، عَنْ نَافِعِ بْنِ جُبَيْرِ بْنِ مُطْعِمٍ، عَنْ أَبِي هُرَيْرَةَ، خَرَجَ النَّبِيُّ صلى الله عليه وسلم فِي طَائِفَةِ النَّهَارِ لاَ يُكَلِّمُنِي وَلاَ أُكَلِّمُهُ، حَتَّى أَتَى سُوقَ بَنِي قَيْنُقَاعٍ، فَجَلَسَ بِفِنَاءِ بَيْتِ فَاطِمَةَ، فَقَالَ‏:‏ أَثَمَّ لُكَعٌ‏؟‏ أَثَمَّ لُكَعٌ‏؟‏ فَحَبَستْهُ شَيْئًا، فَظَنَنْتُ أَنَّهَا تُلْبِسُهُ سِخَابًا أَوْ تُغَسِّلُهُ، فَجَاءَ يَشْتَدُّ حَتَّى عَانَقَهُ وَقَبَّلَهُ، وَقَالَ‏:‏ اللَّهُمَّ أَحْبِبْهُ، وَأَحْبِبْ مَنْ يُحِبُّهُ‏.‏",
+        "heading": "بَابُ مَنْ أَدْلَى رِجْلَيْهِ إِلَى الْبِئْرِ إِذَا جَلَسَ وَكَشَفَ عَنِ السَّاقَيْنِ"
+      },
+      "english": {
+        "hadith": "Abu Hurayra said, \"The Prophet, may Allah bless him and grant him peace, went out in the heat of the day. He did not speak to me nor did I speak to him until he came to the market of Qaynuqa'. He sat in the courtyard of Fatima's house and asked, 'Is the little one here? Is the little one here?' Fatima held her son back for a short time. I think that she was putting a necklace on him or washing him. Then he came running and he hugged him and kissed him. He said, 'O Allah, love him and love those who love him.'\"",
+        "heading": "Chapter: Someone who sits dangling his feet in a well with his legs uncovered",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "46",
+        "arabic": "كتاب الْمَجَالِسِ",
+        "english": "Gatherings"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 1152",
+      "inBookRef": "Book 46, Hadith 17",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1156,
+      "hadithNumber": "1153",
+      "chapterId": "47",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا قَبِيصَةُ، قَالَ‏:‏ حَدَّثَنَا سُفْيَانُ، عَنْ عُبَيْدِ اللهِ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ قَالَ‏:‏ نَهَى النَّبِيُّ صلى الله عليه وسلم أَنْ يُقِيمَ الرَّجُلَ مِنَ الْمَجْلِسِ ثُمَّ يَجْلِسُ فِيهِ‏.‏",
+        "heading": "بَابُ إِذَا قَامَ لَهُ رَجُلٌ مِنْ مَجْلِسِهِ لَمْ يَقْعُدْ فِيهِ"
+      },
+      "english": {
+        "hadith": "Ibn 'Umar said, \"The Prophet, may Allah bless him and grant him peace, forbade anyone forcing a man to rise from his seat so that someone else could sit in his place.\"",
+        "heading": "Chapter: When a man rises to give place for someone in a gathering, that person should not sit in it",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "47",
+        "arabic": "كتاب تعامل الناس",
+        "english": "Behaviour with people"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 1153",
+      "inBookRef": "Book 47, Hadith 18",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1157,
+      "hadithNumber": "1154",
+      "chapterId": "47",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو نُعَيْمٍ، قَالَ‏:‏ حَدَّثَنَا سُلَيْمَانُ، عَنْ ثَابِتٍ، عَنْ أَنَسٍ‏:‏ خَدَمْتُ رَسُولَ اللهِ صلى الله عليه وسلم يَوْمًا، حَتَّى إِذَا رَأَيْتُ أَنِّي قَدْ فَرَغْتُ مِنْ خِدْمَتِهِ قُلْتُ‏:‏ يَقِيلُ النَّبِيُّ صلى الله عليه وسلم، فَخَرَجْتُ مِنْ عِنْدِهِ، فَإِذَا غِلْمَةٌ يَلْعَبُونَ، فَقُمْتُ أَنْظُرُ إِلَيْهِمْ إِلَى لَعِبِهِمْ، فَجَاءَ النَّبِيُّ صلى الله عليه وسلم فَانْتَهَى إِلَيْهِمْ فَسَلَّمَ عَلَيْهِمْ، ثُمَّ دَعَانِي فَبَعَثَنِي إِلَى حَاجَةٍ، فَكَانَ فِي فَيْءٍ حَتَّى أَتَيْتُهُ‏.‏ وَأَبْطَأْتُ عَلَى أُمِّي، فَقَالَتْ‏:‏ مَا حَبَسَكَ‏؟‏ قُلْتُ‏:‏ بَعَثَنِي النَّبِيُّ صلى الله عليه وسلم إِلَى حَاجَةٍ، قَالَتْ‏:‏ مَا هِيَ‏؟‏ قُلْتُ‏:‏ إِنَّهُ سِرٌّ لِلنَّبِيِّ صلى الله عليه وسلم، فَقَالَتِ‏:‏ احْفَظْ عَلَى رَسُولِ اللهِ صلى الله عليه وسلم سِرَّهُ، فَمَا حَدَّثْتُ بِتِلْكَ الْحَاجَةِ أَحَدًا مِنَ الْخَلْقِ، فَلَوْ كُنْتُ مُحَدِّثًا حَدَّثْتُكَ بِهَا‏.‏",
+        "heading": "بَابُ الأمَانَةِ"
+      },
+      "english": {
+        "hadith": "Anas said, \"I was serving the Messenger of Allah, may Allah bless him and grant him peace, one day. When I thought I had finished serving him, I said, 'The Prophet, may Allah bless him and grant him peace, is having a midday nap.' So I left him and there were some children playing. I stood looking at them and their game. The Prophet, may Allah bless him and grant him peace, came out, and came up to them and greeted them. Then he called me and sent me to get something he needed. He remained in the shade until I came back to him. I was late for my mother and she and he asked, 'What kept you?' I replied, The Prophet, may Allah bless him and grant him peace, sent me for something he needed.' 'What was it?' she asked. I replied, 'It is a secret of the Prophet, may Allah bless him and grant him peace.' She said, Keep the secret of the Messenger of Allah, may Allah bless him and grant him peace.' I did not tell anyone that secret. If I had told it, I would have told it to her.'\"",
+        "heading": "Chapter: The Trust",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "47",
+        "arabic": "كتاب تعامل الناس",
+        "english": "Behaviour with people"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 1154",
+      "inBookRef": "Book 47, Hadith 1",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1158,
+      "hadithNumber": "1155",
+      "chapterId": "47",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا إِسْحَاقُ بْنُ الْعَلاَءِ قَالَ‏:‏ حَدَّثَنِي عَمْرُو بْنُ الْحَارِثِ قَالَ‏:‏ حَدَّثَنِي عَبْدُ اللهِ بْنُ سَالِمٍ، عَنِ الزُّبَيْدِيِّ قَالَ‏:‏ أَخْبَرَنِي مُحَمَّدُ بْنُ مُسْلِمٍ، عَنْ سَعِيدِ بْنِ الْمُسَيِّبِ أَنَّهُ سَمِعَ أَبَا هُرَيْرَةَ يَصِفُ رَسُولَ اللهِ صلى الله عليه وسلم‏:‏ كَانَ رَبْعَةً، وَهُوَ إِلَى الطُّوَلِ أَقْرَبُ، شَدِيدُ الْبَيَاضِ، أَسْوَدُ شَعْرِ اللِّحْيَةِ، حَسَنُ الثَّغْرِ، أَهْدَبُ أَشْفَارِ الْعَيْنَيْنِ، بَعِيدُ مَا بَيْنَ الْمَنْكِبَيْنِ، مُفَاضُ الْجَبِينِ، يَطَأُ بِقَدَمِهِ جَمِيعًا، لَيْسَ لَهَا أَخْمُصُ، يُقْبِلُ جَمِيعًا، وَيُدْبِرُ جَمِيعًا، لَمْ أَرَ مِثْلَهُ قَبْلُ وَلا بَعْدُ‏.‏",
+        "heading": "بَابُ إِذَا الْتَفَتَ الْتَفَتَ جَمِيعًا"
+      },
+      "english": {
+        "hadith": "Abu Hurayra described the Messenger of Allah, may Allah bless him and grant him peace, with the words, \"He was of medium height, but nearer to being tall. He was very white with a black beard and good front teeth. He had long eye-lashes. He was very broad between the shoulders and had full cheeks. He walked on his entire foot, but they did not have a hollow. He turned completely towards people or turned his back completely. I have not seen anyone like him before or since.'\"",
+        "heading": "Chapter: When he turned, he turned completely",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "47",
+        "arabic": "كتاب تعامل الناس",
+        "english": "Behaviour with people"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 1155",
+      "inBookRef": "Book 47, Hadith 2",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1159,
+      "hadithNumber": "1156",
+      "chapterId": "47",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدٌ، قَالَ‏:‏ أَخْبَرَنَا عَبْدُ اللهِ بْنُ زَيْدِ بْنِ أَسْلَمَ، عَنْ أَبِيهِ، عَنْ جَدِّهِ قَالَ‏:‏ قَالَ لِي عُمَرُ‏:‏ إِذَا أَرْسَلْتُكَ إِلَى رَجُلٍ، فَلاَ تُخْبِرْهُ بِمَا أَرْسَلْتُكَ إِلَيْهِ، فَإِنَّ الشَّيْطَانَ يُعِدُّ لَهُ كِذْبَةً عِنْدَ ذَلِكَ‏.‏",
+        "heading": "بَابُ إِذَا أَرْسَلَ رَجُلاً فِي حَاجَةٍ فَلا يُخْبِرُهُ"
+      },
+      "english": {
+        "hadith": "Aslam said, \"'Umar said to me, 'If I send you to a man, do not tell him why I sent you to him. If you do, Shaytan will prepare a lie for him in that.'\"",
+        "heading": "Chapter: When a man is sent to another man for some reasonand he does not tell him what it is",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "47",
+        "arabic": "كتاب تعامل الناس",
+        "english": "Behaviour with people"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 1156",
+      "inBookRef": "Book 47, Hadith 3",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1160,
+      "hadithNumber": "1157",
+      "chapterId": "47",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا حَامِدُ بْنُ عُمَرَ، عَنْ حَمَّادِ بْنِ زَيْدٍ، عَنْ لَيْثٍ، عَنْ مُجَاهِدٍ قَالَ‏:‏ كَانَ يَكْرَهُ أَنْ يُحِدَّ الرَّجُلُ النَّظَرَ إِلَى أَخِيهِ، أَوْ يُتْبِعَهُ بَصَرَهُ إِذَا قَامَ مِنْ عِنْدِهِ، أَوْ يَسْأَلَهُ‏:‏ مِنْ أَيْنَ جِئْتَ، وَأَيْنَ تَذْهَبُ‏؟‏‏.‏",
+        "heading": "بَابُ هَلْ يَقُولُ‏:‏ مِنْ أَيْنَ أَقْبَلْتَ‏؟‏"
+      },
+      "english": {
+        "hadith": "Mujahid said, \"It is disliked for a man to look sharply at his brother or to follow him with his glance when he leaves or to ask him, 'Where have you come from and where are you going?'\"",
+        "heading": "Chapter: Should you say, \"Where have you come from?\"",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "47",
+        "arabic": "كتاب تعامل الناس",
+        "english": "Behaviour with people"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 1157",
+      "inBookRef": "Book 47, Hadith 4",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1161,
+      "hadithNumber": "1158",
+      "chapterId": "47",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو نُعَيْمٍ، قَالَ‏:‏ حَدَّثَنَا زُهَيْرٌ، عَنْ أَبِي إِسْحَاقَ، عَنْ مَالِكِ بْنِ زُبَيْدٍ قَالَ‏:‏ مَرَرْنَا عَلَى أَبِي ذَرٍّ بِالرَّبَذَةِ، فَقَالَ‏:‏ مِنْ أَيْنَ أَقْبَلْتُمْ‏؟‏ قُلْنَا‏:‏ مِنْ مَكَّةَ، أَوْ مِنَ الْبَيْتِ الْعَتِيقِ، قَالَ‏:‏ هَذَا عَمَلُكُمْ‏؟‏ قُلْنَا‏:‏ نَعَمْ، قَالَ‏:‏ أَمَا مَعَهُ تِجَارَةٌ وَلاَ بَيْعٌ‏؟‏ قُلْنَا‏:‏ لاَ، قَالَ‏:‏ اسْتَأْنِفُوا الْعَمَلَ‏.‏",
+        "heading": "بَابُ هَلْ يَقُولُ‏:‏ مِنْ أَيْنَ أَقْبَلْتَ‏؟‏"
+      },
+      "english": {
+        "hadith": "Malik ibn Zubayd said, \"We passed by Abu Dharr at ar-Rabadha. He said, 'Where have you come from?' We said, 'Makka - or from the Ancient House.' He said, 'Is this what you have done?' We said, 'Yes.' He said, 'And was there commerce or selling with it?' 'No,' he replied. He said, 'Then resume your actions anew.'\"",
+        "heading": "Chapter: Should you say, \"Where have you come from?\"",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "47",
+        "arabic": "كتاب تعامل الناس",
+        "english": "Behaviour with people"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 1158",
+      "inBookRef": "Book 47, Hadith 5",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1162,
+      "hadithNumber": "1159",
+      "chapterId": "47",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُسَدَّدٌ، قَالَ‏:‏ حَدَّثَنَا إِسْمَاعِيلُ، قَالَ‏:‏ حَدَّثَنَا أَيُّوبُ، عَنْ عِكْرِمَةَ، عَنِ ابْنِ عَبَّاسٍ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ‏:‏ مَنْ صَوَّرَ صُورَةً كُلِّفَ أَنْ يَنْفُخَ فِيهِ وَعُذِّبَ، وَلَنْ يَنْفُخَ فِيهِ‏.‏ وَمَنْ تَحَلَّمَ كُلِّفَ أَنْ يَعْقِدَ بَيْنَ شَعِيرَتَيْنِ وَعُذِّبَ، وَلَنْ يَعْقِدَ بَيْنَهُمَا، وَمَنِ اسْتَمَعَ إِلَى حَدِيثِ قَوْمٍ يَفِرُّونَ مِنْهُ، صُبَّ فِي أُذُنَيْهِ الآنُكُ‏.‏",
+        "heading": "بَابُ مَنِ اسْتَمَعَ إِلَى حَدِيثِ قَوْمٍ وَهُمْ لَهُ كَارِهُونَ"
+      },
+      "english": {
+        "hadith": "Ibn 'Abbas reported that the Prophet, may Allah bless him and grant him peace, said, \"Whoever fashions an image will have to breathe life into it and he will be punished since he will not be able to breathe life into it. Anyone who claims to have seen a vision in a dream will have to string two beads of barely together and he will be punished because he will not be able to string them together. Anyone who listens to people's conversation when they move away from him will have molten lead poured into his ears.\"",
+        "heading": "Chapter: Someone who listens to people's conversation when they dislike for him to do that",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "47",
+        "arabic": "كتاب تعامل الناس",
+        "english": "Behaviour with people"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 1159",
+      "inBookRef": "Book 47, Hadith 6",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1163,
+      "hadithNumber": "1160",
+      "chapterId": "47",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا سُلَيْمَانُ بْنُ حَرْبٍ، قَالَ‏:‏ حَدَّثَنَا الأَسْوَدُ بْنُ شَيْبَانَ، قَالَ‏:‏ حَدَّثَنَا عَبْدُ اللهِ بْنُ مُضَارِبٍ، عَنِ الْعُرْيَانِ بْنِ الْهَيْثَمِ قَالَ‏:‏ وَفَدَ أَبِي إِلَى مُعَاوِيَةَ، وَأَنَا غُلاَمٌ، فَلَمَّا دَخَلَ عَلَيْهِ قَالَ‏:‏ مَرْحَبًا مَرْحَبًا، وَرَجُلٌ قَاعِدٌ مَعَهُ عَلَى السَّرِيرِ، قَالَ‏:‏ يَا أَمِيرَ الْمُؤْمِنِينَ، مَنْ هَذَا الَّذِي تُرَحِّبُ بِهِ‏؟‏ قَالَ‏:‏ هَذَا سَيِّدُ أَهْلِ الْمَشْرِقِ، وَهَذَا الْهَيْثَمُ بْنُ الأَسْوَدِ، قُلْتُ‏:‏ مَنْ هَذَا‏؟‏ قَالُوا‏:‏ هَذَا عَبْدُ اللهِ بْنُ عَمْرِو بْنِ الْعَاصِ، قُلْتُ لَهُ‏:‏ يَا أَبَا فُلاَنٍ، مِنْ أَيْنَ يَخْرُجُ الدَّجَّالُ‏؟‏ قَالَ‏:‏ مَا رَأَيْتُ أَهْلَ بَلَدٍ أَسْأَلَ عَنْ بَعِيدٍ، وَلاَ أَتْرَكَ لِلْقَرِيبِ مِنْ أَهْلِ بَلَدٍ أَنْتَ مِنْهُ، ثُمَّ قَالَ‏:‏ يَخْرُجُ مِنْ أَرْضِ الْعِرَاقِ، ذَاتِ شَجَرٍ وَنَخْلٍ‏.‏",
+        "heading": "بَابُ الْجُلُوسِ عَلَى السَّرِيرِ"
+      },
+      "english": {
+        "hadith": "Al-'Iryan ibn al-Haytham said, \"My father came to Mu'awiya when I was a body. When he reached him, he said, 'Welcome, welcome.' A man was sitting with him on the elevated seat. He said, 'Amir al-Mu'minin, who is this you are welcoming?' He said, 'This is the master of the people of the east. This is al-Haytham ibn al-Aswad.' I asked, 'Who is this?' They replied, 'This is 'Abdullah ibn 'Amr ibn al-'As.' I said to him, 'Abu so-and-so. From where will the Dajjal emerge?' He said, 'I have not seen the people of a town who asked about what is far nor left what is near. You are from the people of a town.' Then he said, 'He will emerge from the land of Iraq with the trees and palm trees.'\"",
+        "heading": "Chapter: Sitting on an elevated seat",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "47",
+        "arabic": "كتاب تعامل الناس",
+        "english": "Behaviour with people"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 1160",
+      "inBookRef": "Book 47, Hadith 7",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1164,
+      "hadithNumber": "1161",
+      "chapterId": "47",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا يَحْيَى، قَالَ‏:‏ حَدَّثَنَا وَكِيعٌ، قَالَ‏:‏ حَدَّثَنَا خَالِدُ بْنُ دِينَارٍ، عَنْ أَبِي الْعَالِيَةِ قَالَ‏:‏ جَلَسْتُ مَعَ ابْنِ عَبَّاسٍ عَلَى سَرِيرٍ‏.‏- حَدَّثَنَا عَلِيُّ بْنُ الْجَعْدِ، قَالَ‏:‏ حَدَّثَنَا شُعْبَةُ، عَنْ أَبِي جَمْرَةَ قَالَ‏:‏ كُنْتُ أَقْعُدُ مَعَ ابْنِ عَبَّاسٍ، فَكَانَ يُقْعِدُنِي عَلَى سَرِيرِهِ، فَقَالَ لِي‏:‏ أَقِمْ عِنْدِي حَتَّى أَجْعَلَ لَكَ سَهْمًا مِنْ مَالِي، فَأَقَمْتُ عِنْدَهُ شَهْرَيْنِ",
+        "heading": "بَابُ الْجُلُوسِ عَلَى السَّرِيرِ"
+      },
+      "english": {
+        "hadith": "Abu al-Aaliyah said that he sat on the chair of state with Ibn Abbas (ra).\nIn another version, Abu Jamrah stated, \"I used to sit with Ibn Abbas (ra) and he made me sit on his chair of state. Once, he asked me to stay behind with him so that he may aportion a share for me in his property. So, I stayed with him for two months\".",
+        "heading": "Chapter: Sitting on an elevated seat",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "47",
+        "arabic": "كتاب تعامل الناس",
+        "english": "Behaviour with people"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 1161",
+      "inBookRef": "Book 47, Hadith 8",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1165,
+      "hadithNumber": "1162",
+      "chapterId": "47",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عُبَيْدٌ، قَالَ‏:‏ حَدَّثَنَا يُونُسُ بْنُ بُكَيْرٍ، قَالَ‏:‏ حَدَّثَنَا خَالِدُ بْنُ دِينَارٍ أَبُو خَلْدَةَ قَالَ‏:‏ سَمِعْتُ أَنَسَ بْنَ مَالِكٍ، وَهُوَ مَعَ الْحَكَمِ أَمِيرٌ بِالْبَصْرَةِ عَلَى السَّرِيرِ، يَقُولُ‏:‏ كَانَ النَّبِيُّ صلى الله عليه وسلم إِذَا كَانَ الْحَرُّ أَبْرَدَ بِالصَّلاَةِ، وَإِذَا كَانَ الْبَرْدُ بَكَّرَ بِالصَّلاةِ‏.‏",
+        "heading": "بَابُ الْجُلُوسِ عَلَى السَّرِيرِ"
+      },
+      "english": {
+        "hadith": "Abu Khulda reported that he heard Anas ibn Malik when he was with al-Hakam, the amir of Basra, on a seat. He said, \"When the Prophet, may Allah bless him and grant him peace, was hot, he delayed the prayer until a cooler time of the day. When it was cold, he made the prayer early.\"",
+        "heading": "Chapter: Sitting on an elevated seat",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "47",
+        "arabic": "كتاب تعامل الناس",
+        "english": "Behaviour with people"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 1162",
+      "inBookRef": "Book 47, Hadith 9",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1166,
+      "hadithNumber": "1163",
+      "chapterId": "47",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَمْرُو بْنُ مَنْصُورٍ، قَالَ‏:‏ حَدَّثَنَا مُبَارَكٌ، قَالَ‏:‏ حَدَّثَنَا الْحَسَنُ، قَالَ‏:‏ حَدَّثَنَا أَنَسُ بْنُ مَالِكٍ قَالَ‏:‏ دَخَلْتُ عَلَى النَّبِيِّ صلى الله عليه وسلم وَهُوَ عَلَى سَرِيرٍ مَرْمُولٍ بِشَرِيطٍ، تَحْتَ رَأْسِهِ وِسَادَةٌ مِنْ أَدَمٍ حَشْوُهَا لِيفٌ، مَا بَيْنَ جِلْدِهِ وَبَيْنَ السَّرِيرِ ثَوْبٌ، فَدَخَلَ عَلَيْهِ عُمَرُ فَبَكَى، فَقَالَ لَهُ النَّبِيُّ صلى الله عليه وسلم‏:‏ مَا يُبْكِيكَ يَا عُمَرُ‏؟‏ قَالَ‏:‏ أَمَا وَاللَّهِ مَا أَبْكِي يَا رَسُولَ اللهِ، أَلاَّ أَكُونَ أَعْلَمُ أَنَّكَ أَكْرَمُ عَلَى اللهِ مِنْ كِسْرَى وَقَيْصَرَ، فَهُمَا يَعِيثَانِ فِيمَا يَعِيثَانِ فِيهِ مِنَ الدُّنْيَا، وَأَنْتَ يَا رَسُولَ اللهِ بِالْمَكَانِ الَّذِي أَرَى، فَقَالَ النَّبِيُّ صلى الله عليه وسلم‏:‏ أَمَا تَرْضَى يَا عُمَرُ أَنْ تَكُونَ لَهُمُ الدُّنْيَا وَلَنَا الْآخِرَةُ‏؟‏ قُلْتُ‏:‏ بَلَى يَا رَسُولَ اللهِ، قَالَ‏:‏ فَإِنَّهُ كَذَلِكَ‏.‏",
+        "heading": "بَابُ الْجُلُوسِ عَلَى السَّرِيرِ"
+      },
+      "english": {
+        "hadith": "Anas ibn Malik said, \"I came to the Prophet, may Allah bless him and grant him peace, while he was on a seat with a bad woven on it. He had a pillow under his head made of skin stuffed with fibre. There was a cloth between his skin and the seat. 'Umar visited him and wept. The Prophet, may Allah bless him and grant him peace, said, 'What made you weep, 'Umar?' He said, 'By Allah, Messenger of Allah, I am only weeping since I know that you are more noble with Allah than Chosroes and Caesar. They both live in what they live of this world while you, Messenger of Allah, are in the place I see.' The Prophet, may Allah bless him and grant him peace, said, 'Are you not content, 'Umar, that they have this world while we have the Next?' I replied, 'Yes, Messenger of Allah.' He said, 'That is the way of it.'\"",
+        "heading": "Chapter: Sitting on an elevated seat",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "47",
+        "arabic": "كتاب تعامل الناس",
+        "english": "Behaviour with people"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 1163",
+      "inBookRef": "Book 47, Hadith 10",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1167,
+      "hadithNumber": "1164",
+      "chapterId": "47",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ اللهِ بْنُ يَزِيدَ، قَالَ‏:‏ حَدَّثَنَا سُلَيْمَانُ بْنُ الْمُغِيرَةِ، عَنْ حُمَيْدِ بْنِ هِلاَلٍ، عَنْ أَبِي رِفَاعَةَ الْعَدَوِيِّ قَالَ‏:‏ انْتَهَيْتُ إِلَى النَّبِيِّ صلى الله عليه وسلم وَهُوَ يَخْطُبُ، فَقُلْتُ‏:‏ يَا رَسُولَ اللهِ، رَجُلٌ غَرِيبٌ جَاءَ يَسْأَلُ عَنْ دِينِهِ، لاَ يَدْرِي مَا دِينُهُ، فَأَقْبَلَ إِلَيَّ وَتَرَكَ خُطْبَتَهُ، فَأَتَى بِكُرْسِيٍّ خِلْتُ قَوَائِمَهُ حَدِيدًا، قَالَ حُمَيْدٌ‏:‏ أُرَاهُ خَشَبًا أَسْوَدَ حَسَبُهُ حَدِيدًا، فَقَعَدَ عَلَيْهِ، فَجَعَلَ يُعَلِّمُنِي مِمَّا عَلَّمَهُ اللَّهُ، ثُمَّ أَتَمَّ خُطْبَتَهُ، آخِرَهَا‏.‏",
+        "heading": "بَابُ الْجُلُوسِ عَلَى السَّرِيرِ"
+      },
+      "english": {
+        "hadith": "Abu Rifa'a al-'Adawi said, \"I came to the Messenger of Allah, may Allah bless him and grant him peace, while he was speaking [i.e. on Jumu'a]. I said, 'Messenger, a stranger man has come to ask about his deen. He does not know what his deen is.' He turned to me and stopped speaking. He was brought a chair which I think had iron legs. (Hamid [one of the transmitters] said, 'I think that it was black wood like iron).'] He sat down on it and began to teach me what Allah had taught him. Then he finished his speech.\"",
+        "heading": "Chapter: Sitting on an elevated seat",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "47",
+        "arabic": "كتاب تعامل الناس",
+        "english": "Behaviour with people"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 1164",
+      "inBookRef": "Book 47, Hadith 11",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1168,
+      "hadithNumber": "1165",
+      "chapterId": "47",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا يَحْيَى، قَالَ‏:‏ حَدَّثَنَا وَكِيعٌ، عَنْ مُوسَى بْنِ دِهْقَانَ قَالَ‏:‏ رَأَيْتُ ابْنَ عُمَرَ جَالِسًا عَلَى سَرِيرِ عَرُوسٍ، عَلَيْهِ ثِيَابٌ حُمْرُ‏.‏\nوَعَنْ أَبِيهِ، عَنْ عِمْرَانَ بْنِ مُسْلِمٍ قَالَ‏:‏ رَأَيْتُ أَنَسًا جَالِسًا عَلَى سَرِيرٍ وَاضِعًا إِحْدَى رِجْلَيْهِ عَلَى الأخْرَى‏.‏",
+        "heading": "بَابُ الْجُلُوسِ عَلَى السَّرِيرِ"
+      },
+      "english": {
+        "hadith": "Musa ibn Dihqan said, \"I saw Ibn 'Umar sitting on a bridal seat wearing a red garment.\"\n'Imran ibn Muslim said, \"I saw Anas sitting on a bed, placing one foot over another.\"",
+        "heading": "Chapter: Sitting on an elevated seat",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "47",
+        "arabic": "كتاب تعامل الناس",
+        "english": "Behaviour with people"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 1165",
+      "inBookRef": "Book 47, Hadith 12",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1169,
+      "hadithNumber": "1166",
+      "chapterId": "47",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدٌ، قَالَ‏:‏ أَخْبَرَنَا عَبْدُ اللهِ، قَالَ‏:‏ أَخْبَرَنَا دَاوُدُ بْنُ قَيْسٍ قَالَ‏:‏ سَمِعْتُ سَعِيدًا الْمَقْبُرِيَّ يَقُولُ‏:‏ مَرَرْتُ عَلَى ابْنِ عُمَرَ، وَمَعَهُ رَجُلٌ يَتَحَدَّثُ، فَقُمْتُ إِلَيْهِمَا، فَلَطَمَ فِي صَدْرِي فَقَالَ‏:‏ إِذَا وَجَدْتَ اثْنَيْنِ يَتَحَدَّثَانِ فَلاَ تَقُمُّ مَعَهُمَا، وَلاَ تَجْلِسْ مَعَهُمَا، حَتَّى تَسْتَأْذِنَهُمَا، فَقُلْتُ‏:‏ أَصْلَحَكَ اللَّهُ يَا أَبَا عَبْدِ الرَّحْمَنِ، إِنَّمَا رَجَوْتُ أَنْ أَسْمَعَ مِنْكُمَا خَيْرًا‏.‏",
+        "heading": "بَابُ إِذَا رَأَى قَوْمًا يَتَنَاجَوْنَ فَلا يَدْخُلْ مَعَهُمْ"
+      },
+      "english": {
+        "hadith": "Sa'id al-Maqburi said, \"I passed by Ibn 'Umar who had a man with him with whom he was conversing. I went to them, and he struck me on the chest and said, 'When you find two men conversing, do not go up to them nor sit with them until they give you permission.' I said. 'May Allah make you prosper, Abu 'Abdu'r-Rahman. I hoped that I would hear something good from you.'\"",
+        "heading": "Chapter: When someone sees people conversing secretly, he should not enter where they are",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "47",
+        "arabic": "كتاب تعامل الناس",
+        "english": "Behaviour with people"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 1166",
+      "inBookRef": "Book 47, Hadith 13",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1170,
+      "hadithNumber": "1167",
+      "chapterId": "47",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ سَلاَمٍ، قَالَ‏:‏ أَخْبَرَنَا عَبْدُ الْوَهَّابِ الثَّقَفِيُّ، قَالَ‏:‏ حَدَّثَنَا خَالِدٌ، عَنْ عِكْرِمَةَ، عَنِ ابْنِ عَبَّاسٍ قَالَ‏:‏ مَنْ تَسَمَّعَ إِلَى حَدِيثِ قَوْمٍ وَهُمْ لَهُ كَارِهُونَ، صُبَّ فِي أُذُنِهِ الْآنُكُ‏.‏ وَمَنْ تَحَلَّمَ بِحُلْمٍ كُلِّفَ أَنْ يَعْقِدَ شَعِيرَةً‏.‏",
+        "heading": "بَابُ إِذَا رَأَى قَوْمًا يَتَنَاجَوْنَ فَلا يَدْخُلْ مَعَهُمْ"
+      },
+      "english": {
+        "hadith": "Ibn 'Abbas said, \"Whoever listens to people's conversations when they do not want him to do so will have molten lead poured into his ears. Anyone who lies about a dram will be obliged to string a barley bead.\"",
+        "heading": "Chapter: When someone sees people conversing secretly, he should not enter where they are",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "47",
+        "arabic": "كتاب تعامل الناس",
+        "english": "Behaviour with people"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 1167",
+      "inBookRef": "Book 47, Hadith 14",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1171,
+      "hadithNumber": "1168",
+      "chapterId": "47",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا إِسْمَاعِيلُ قَالَ‏:‏ حَدَّثَنِي مَالِكٌ، عَنْ نَافِعٍ، عَنْ عَبْدِ اللهِ، أَنَّ رَسُولَ اللهِ صلى الله عليه وسلم قَالَ‏:‏ إِذَا كَانُوا ثَلاَثَةً، فَلاَ يَتَنَاجَى اثْنَانِ دُونَ الثَّالِثِ‏.‏",
+        "heading": "بَابُ لا يَتَنَاجَى اثْنَانِ دُونَ الثَّالِثِ"
+      },
+      "english": {
+        "hadith": "'Abdullah reported that the Messenger of Allah, may Allah bless him and grant him peace, said, \"When there are three people, two should not converse together to the exclusion of the third.\"",
+        "heading": "Chapter: Two should not converse to the exclusion of a third",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "47",
+        "arabic": "كتاب تعامل الناس",
+        "english": "Behaviour with people"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 1168",
+      "inBookRef": "Book 47, Hadith 15",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1172,
+      "hadithNumber": "1169",
+      "chapterId": "47",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عُمَرُ بْنُ حَفْصٍ قَالَ‏:‏ حَدَّثَنِي أَبِي، قَالَ‏:‏ حَدَّثَنَا الأَعْمَشُ قَالَ‏:‏ حَدَّثَنِي شَقِيقٌ، عَنْ عَبْدِ اللهِ قَالَ‏:‏ قَالَ النَّبِيُّ صلى الله عليه وسلم‏:‏ إِذَا كُنْتُمْ ثَلاَثَةً فَلاَ يَتَنَاجَى اثْنَانِ دُونَ الثَّالِثِ، فَإِنَّهُ يُحْزِنُهُ ذَلِكَ‏.‏",
+        "heading": "بَابُ إِذَا كَانُوا أَرْبَعَةً"
+      },
+      "english": {
+        "hadith": "'Abdullah reported that the Prophet, may Allah bless him and grant him peace, said, \"When there are three people, two should not converse together to the exclusion of the third for that would grieve him.\"",
+        "heading": "Chapter: When there are four people",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "47",
+        "arabic": "كتاب تعامل الناس",
+        "english": "Behaviour with people"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 1169",
+      "inBookRef": "Book 47, Hadith 16",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1173,
+      "hadithNumber": "1170",
+      "chapterId": "47",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي أَبُو صَالِحٍ، عَنِ ابْنِ عُمَرَ، عَنِ النَّبِيِّ صلى الله عليه وسلم مِثْلَهُ، قُلْنَا‏:‏ فَإِنْ كَانُوا أَرْبَعَةً‏؟‏ قَالَ‏:‏ لا يَضُرُّهُ‏.‏",
+        "heading": "بَابُ إِذَا كَانُوا أَرْبَعَةً"
+      },
+      "english": {
+        "hadith": "Ibn 'Umar reported something similar from the Prophet, may Allah bless him and grant him peace. He stated, \"We said, 'If there are four?' He said, 'Then it will not harm him.'\"",
+        "heading": "Chapter: When there are four people",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "47",
+        "arabic": "كتاب تعامل الناس",
+        "english": "Behaviour with people"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 1170",
+      "inBookRef": "Book 47, Hadith 17",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1174,
+      "hadithNumber": "1171",
+      "chapterId": "47",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عُثْمَانُ، قَالَ‏:‏ حَدَّثَنَا جَرِيرٌ، عَنْ مَنْصُورٍ، عَنْ أَبِي وَائِلٍ، عَنْ عَبْدِ اللهِ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ‏:‏ لاَ يَتَنَاجَى اثْنَانِ دُونَ الْآخَرِ حَتَّى يَخْتَلِطُوا بِالنَّاسِ، مِنْ أَجْلِ أَنَّ ذَلِكَ يُحْزِنُهُ‏.‏",
+        "heading": "بَابُ إِذَا كَانُوا أَرْبَعَةً"
+      },
+      "english": {
+        "hadith": "'Abdullah reported that the Prophet, may Allah bless him and grant him peace, said, \"Two should not converse to the exclusion of another until they are mixing with people since that would distress him.\"",
+        "heading": "Chapter: When there are four people",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "47",
+        "arabic": "كتاب تعامل الناس",
+        "english": "Behaviour with people"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 1171",
+      "inBookRef": "Book 47, Hadith 18",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1175,
+      "hadithNumber": "1172",
+      "chapterId": "47",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا قَبِيصَةُ، قَالَ‏:‏ حَدَّثَنَا سُفْيَانُ، عَنِ الأَعْمَشِ، عَنْ أَبِي صَالِحٍ، عَنِ ابْنِ عُمَرَ قَالَ‏:‏ إِذَا كَانُوا أَرْبَعَةً فَلا بَأْسَ‏.‏",
+        "heading": "بَابُ إِذَا كَانُوا أَرْبَعَةً"
+      },
+      "english": {
+        "hadith": "Ibn 'Umar said, \"When there are four, there is no harm.\"",
+        "heading": "Chapter: When there are four people",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "47",
+        "arabic": "كتاب تعامل الناس",
+        "english": "Behaviour with people"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 1172",
+      "inBookRef": "Book 47, Hadith 19",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1176,
+      "hadithNumber": "1173",
+      "chapterId": "47",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عِمْرَانُ بْنُ مَيْسَرَةَ، عَنْ حَفْصِ بْنِ غِيَاثٍ، عَنْ أَشْعَثَ، عَنْ أَبِي بُرْدَةَ بْنِ أَبِي مُوسَى قَالَ‏:‏ جَلَسْتُ إِلَى عَبْدِ اللهِ بْنِ سَلاَّمٍ، فَقَالَ‏:‏ إِنَّكَ جَلَسْتَ إِلَيْنَا، وَقَدْ حَانَ مِنَّا قِيَامٌ، فَقُلْتُ‏:‏ فَإِذَا شِئْتَ، فَقَامَ، فَاتَّبَعْتُهُ حَتَّى بَلَغَ الْبَابَ‏.‏",
+        "heading": "بَابُ إِذَا جَلَسَ الرَّجُلُ إِلَى الرَّجُلِ يَسْتَأْذِنُهُ فِي الْقِيَامِ"
+      },
+      "english": {
+        "hadith": "Abu Burda ibn Abi Musa said, \"I sat with 'Abdullah ibn Sallam. He said, 'You have sat down with us, but now it is time for us to leave.' I said, 'If you like.' He got up and I followed him to the door.\"",
+        "heading": "Chapter: When someone sits without someone else, he should ask his permission to leave",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "47",
+        "arabic": "كتاب تعامل الناس",
+        "english": "Behaviour with people"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 1173",
+      "inBookRef": "Book 47, Hadith 20",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1177,
+      "hadithNumber": "1174",
+      "chapterId": "47",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُسَدَّدٌ، قَالَ‏:‏ حَدَّثَنَا يَحْيَى، قَالَ‏:‏ حَدَّثَنَا إِسْمَاعِيلُ بْنُ أَبِي خَالِدٍ قَالَ‏:‏ حَدَّثَنِي قَيْسٌ، عَنْ أَبِيهِ، أَنَّهُ جَاءَ وَرَسُولُ اللهِ صلى الله عليه وسلم يَخْطُبُ، فَقَامَ فِي الشَّمْسِ، فَأَمَرَهُ فَتَحَوَّلَ إِلَى الظِّلِّ‏.‏",
+        "heading": "بَابُ لا يَجْلِسُ عَلَى حَرْفِ الشَّمْسِ"
+      },
+      "english": {
+        "hadith": "Qays related that his father arrived while the Messenger of Allah, may Allah bless him and grant him peace, was speaking. He stood in the sun and the Prophet told him to move to the shade.",
+        "heading": "Chapter: Do not sit in the edge of the sunlight",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "47",
+        "arabic": "كتاب تعامل الناس",
+        "english": "Behaviour with people"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 1174",
+      "inBookRef": "Book 47, Hadith 21",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1178,
+      "hadithNumber": "1175",
+      "chapterId": "48",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ اللهِ بْنُ صَالِحٍ قَالَ‏:‏ حَدَّثَنِي اللَّيْثُ قَالَ‏:‏ حَدَّثَنِي يُونُسُ، عَنِ ابْنِ شِهَابٍ قَالَ‏:‏ أَخْبَرَنِي عَامِرُ بْنُ سَعْدٍ، أَنَّ أَبَا سَعِيدٍ الْخُدْرِيَّ قَالَ‏:‏ نَهَى رَسُولُ اللهِ صلى الله عليه وسلم عَنْ لِبْسَتَيْنِ وَبَيْعَتَيْنِ‏:‏ نَهَى عَنِ الْمُلاَمَسَةِ، وَالْمُنَابَذَةِ فِي الْبَيْعِ، الْمُلاَمَسَةُ‏:‏ أَنْ يَمَسَّ الرَّجُلُ ثَوْبَهُ، وَالْمُنَابَذَةُ‏:‏ يَنْبُذُ الْآخَرُ إِلَيْهِ ثَوْبَهُ، وَيَكُونُ ذَلِكَ بَيْعَهُمْ عَنْ غَيْرِ نَظَرٍ‏.‏ وَاللِّبْسَتَيْنِ اشْتِمَالُ الصَّمَّاءِ، وَالصَّمَّاءُ‏:‏ أَنْ يَجْعَلَ طَرَفَ ثَوْبِهِ عَلَى إِحْدَى عَاتِقَيْهِ، فَيَبْدُو أَحَدُ شِقَّيْهِ لَيْسَ عَلَيْهِ شَيْءٌ، وَاللِّبْسَةُ الأُخْرَى احْتِبَاؤُهُ بِثَوْبِهِ وَهُوَ جَالِسٌ، لَيْسَ عَلَى فَرْجِهِ مِنْهُ شَيْءٌ‏.‏",
+        "heading": "بَابُ الاحْتِبَاءِ فِي الثَّوْبِ"
+      },
+      "english": {
+        "hadith": "Abu Sa'id al-Khudri said, \"The Messenger of Allah, may Allah bless him and grant him peace, forbade two types of dress and two sales transactions. He forbade the sales transactions called mulamasa and munabadha.* The two types of dress are samma' ** and wrapping oneself up in garment while sitting down [with the legs drawn up] without anything covering the private parts.\"",
+        "heading": "Chapter: Sitting wrapped up in a garment",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "48",
+        "arabic": "باب الجلوس والاستلقاء",
+        "english": "Sitting and lying down"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 1175",
+      "inBookRef": "Book 48, Hadith 1",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1179,
+      "hadithNumber": "1176",
+      "chapterId": "48",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ اللهِ بْنُ مُحَمَّدٍ، قَالَ‏:‏ حَدَّثَنَا عَمْرُو بْنُ عَوْفٍ، قَالَ‏:‏ حَدَّثَنَا خَالِدُ بْنُ عَبْدِ اللهِ، عَنْ خَالِدٍ عَنْ أَبِي قِلاَبَةَ قَالَ‏:‏ أَخْبَرَنِي أَبُو الْمَلِيحِ قَالَ‏:‏ دَخَلْتُ مَعَ أَبِيكَ زَيْدٍ عَلَى عَبْدِ اللهِ بْنِ عَمْرٍو، فَحَدَّثَنَا أَنَّ النَّبِيَّ صلى الله عليه وسلم ذُكِرَ لَهُ صَوْمِي، فَدَخَلَ عَلَيَّ، فَأَلْقَيْتُ لَهُ وِسَادَةً مِنْ أَدَمٍ حَشْوُهَا لِيفٌ، فَجَلَسَ عَلَى الأَرْضِ، وَصَارَتِ الْوِسَادَةُ بَيْنِي وَبَيْنَهُ، فَقَالَ لِي‏:‏ أَمَا يَكْفِيكَ مِنْ كُلِّ شَهْرٍ ثَلاَثَةُ أَيَّامٍ‏؟‏ قَالَ‏:‏ قُلْتُ‏:‏ يَا رَسُولَ اللهِ، قَالَ‏:‏ خَمْسًا، قُلْتُ‏:‏ يَا رَسُولَ اللهِ، قَالَ‏:‏ سَبْعًا، قُلْتُ‏:‏ يَا رَسُولَ اللهِ، قَالَ‏:‏ تِسْعًا، قُلْتُ‏:‏ يَا رَسُولَ اللهِ، قَالَ‏:‏ إِحْدَى عَشْرَةَ، قُلْتُ‏:‏ يَا رَسُولَ اللهِ، قَالَ‏:‏ لاَ صَوْمَ فَوْقَ صَوْمِ دَاوُدَ شَطْرَ الدَّهْرِ، صِيَامُ يَوْمٍ وَإِفْطَارُ يَوْمٍ‏.‏",
+        "heading": "بَابُ مَنْ أُلْقِيَ لَهُ وِسَادَةٌ"
+      },
+      "english": {
+        "hadith": "'Abdullah ibn 'Amr reported his fasting was mentioned to the Messenger of Allah, may Allah bless him and grant him peace. He said, \"The Prophet, may Allah bless him and grant him peace, came to visit me and I threw him a leather cushion stuffed with palm fibre, but he sat on the ground. The cushion remained between me and him. He asked me, 'Are three days every month enough for you?' I said, 'Messenger of Allah!' He said, 'Five?' I said, 'Messenger of Allah!' He said, Eleven?' I said, 'Messenger of Allah!' Then he said, 'Do not exceed the fast of Da'ud. Half of the time. Fast one day and break the fast the next.'\"",
+        "heading": "Chapter: Someone who has a cushion thrown to him",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "48",
+        "arabic": "باب الجلوس والاستلقاء",
+        "english": "Sitting and lying down"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 1176",
+      "inBookRef": "Book 48, Hadith 2",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1180,
+      "hadithNumber": "1177",
+      "chapterId": "48",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُسْلِمُ بْنُ إِبْرَاهِيمَ، قَالَ‏:‏ حَدَّثَنَا شُعْبَةُ، عَنْ يَزِيدَ بْنِ خُمَيْرٍ، عَنْ عَبْدِ اللهِ بْنِ بُسْرٍ، أَنَّ النَّبِيَّ صلى الله عليه وسلم مَرَّ عَلَى أَبِيهِ، فَأَلْقَى لَهُ قَطِيفَةً فَجَلَسَ عَلَيْهَا‏.‏",
+        "heading": "بَابُ مَنْ أُلْقِيَ لَهُ وِسَادَةٌ"
+      },
+      "english": {
+        "hadith": "'Abdullah ibn Busr reported that the Prophet, may Allah bless him and grant him peace, passed by 'Abdullah's father who threw the Prophet a rug on which he sat.",
+        "heading": "Chapter: Someone who has a cushion thrown to him",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "48",
+        "arabic": "باب الجلوس والاستلقاء",
+        "english": "Sitting and lying down"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 1177",
+      "inBookRef": "Book 48, Hadith 3",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1181,
+      "hadithNumber": "1178",
+      "chapterId": "48",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُوسَى، قَالَ‏:‏ حَدَّثَنَا عَبْدُ اللهِ بْنُ حَسَّانَ الْعَنْبَرِيُّ قَالَ‏:‏ حَدَّثَتْنِي جَدَّتَايَ صَفِيَّةُ بِنْتُ عُلَيْبَةَ، وَدُحَيْبَةُ بِنْتُ عُلَيْبَةَ، وَكَانَتَا رَبِيبَتَيْ قَيْلَةَ، أَنَّهُمَا أَخْبَرَتْهُمَا قَيْلَةُ قَالَتْ‏:‏ رَأَيْتُ النَّبِيَّ صلى الله عليه وسلم قَاعِدًا الْقُرْفُصَاءَ، فَلَمَّا رَأَيْتُ النَّبِيَّ الْمُتَخَشِّعَ فِي الْجِلْسَةِ أُرْعِدْتُ مِنَ الْفَرَقِ‏.‏",
+        "heading": "بَابُ الْقُرْفُصَاءِ"
+      },
+      "english": {
+        "hadith": "Qayla related, \"I saw the Prophet, may Allah bless him and grant him peace, sitting squatting. When I saw the Prophet, may Allah bless him and grant him peace, humble in his form of sitting, I trembled from fear.\"",
+        "heading": "Chapter: Squatting",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "48",
+        "arabic": "باب الجلوس والاستلقاء",
+        "english": "Sitting and lying down"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 1178",
+      "inBookRef": "Book 48, Hadith 4",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1182,
+      "hadithNumber": "1179",
+      "chapterId": "48",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ أَبِي بَكْرٍ، قَالَ‏:‏ حَدَّثَنَا مُحَمَّدُ بْنُ عُثْمَانَ الْقُرَشِيُّ، قَالَ‏:‏ حَدَّثَنَا ذَيَّالُ بْنُ عُبَيْدِ بْنِ حَنْظَلَةَ، حَدَّثَنِي جَدِّي حَنْظَلَةُ بْنُ حِذْيَمٍ قَالَ‏:‏ أَتَيْتُ النَّبِيَّ صلى الله عليه وسلم فَرَأَيْتُهُ جَالِسًا مُتَرَبِّعًا‏.‏",
+        "heading": "بَابُ التَّرَبُّعِ"
+      },
+      "english": {
+        "hadith": "Dhayyal ibn Hanzala said, \"I visited the Prophet, may Allah bless him and grant him peace, and I saw him sitting cross-legged.\"",
+        "heading": "Chapter: Sitting cross-legged",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "48",
+        "arabic": "باب الجلوس والاستلقاء",
+        "english": "Sitting and lying down"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 1179",
+      "inBookRef": "Book 48, Hadith 5",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1183,
+      "hadithNumber": "1180",
+      "chapterId": "48",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا إِبْرَاهِيمُ بْنُ الْمُنْذِرِ قَالَ‏:‏ حَدَّثَنِي مَعْنٌ قَالَ‏:‏ حَدَّثَنِي أَبُو رُزَيْقٍ، أَنَّهُ رَأَى عَلِيَّ بْنَ عَبْدِ اللهِ بْنِ عَبَّاسٍ، جَالِسًا مُتَرَبِّعًا، وَاضِعًا إِحْدَى رِجْلَيْهِ عَلَى الأُخْرَى، الْيُمْنَى عَلَى الْيُسْرَى‏.‏",
+        "heading": "بَابُ التَّرَبُّعِ"
+      },
+      "english": {
+        "hadith": "Abu Ruzayq related that he saw 'Ali ibn 'Abdullah ibn 'Abbas sitting cross-legged with one foot crossed over the other, the right on the left.",
+        "heading": "Chapter: Sitting cross-legged",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "48",
+        "arabic": "باب الجلوس والاستلقاء",
+        "english": "Sitting and lying down"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 1180",
+      "inBookRef": "Book 48, Hadith 6",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1184,
+      "hadithNumber": "1181",
+      "chapterId": "48",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ يُوسُفَ، قَالَ‏:‏ حَدَّثَنَا سُفْيَانُ، عَنْ عِمْرَانَ بْنِ مُسْلِمٍ قَالَ‏:‏ رَأَيْتُ أَنَسَ بْنَ مَالِكٍ يَجْلِسُ هَكَذَا مُتَرَبِّعًا، وَيَضَعُ إِحْدَى قَدَمَيْهِ عَلَى الأخْرَى‏.‏",
+        "heading": "بَابُ التَّرَبُّعِ"
+      },
+      "english": {
+        "hadith": "'Imran ibn Muslim said, \"I saw Anas ibn Malik sitting like that - cross-legged, with one of his feet over the other one.\"",
+        "heading": "Chapter: Sitting cross-legged",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "48",
+        "arabic": "باب الجلوس والاستلقاء",
+        "english": "Sitting and lying down"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 1181",
+      "inBookRef": "Book 48, Hadith 7",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1185,
+      "hadithNumber": "1182",
+      "chapterId": "48",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ اللهِ بْنُ مُحَمَّدٍ، قَالَ‏:‏ حَدَّثَنَا وَهْبُ بْنُ جَرِيرٍ، قَالَ‏:‏ حَدَّثَنَا قُرَّةُ بْنُ خَالِدٍ قَالَ‏:‏ حَدَّثَنِي قُرَّةُ بْنُ مُوسَى الْهُجَيْمِيُّ، عَنْ سُلَيْمِ بْنِ جَابِرٍ الْهُجَيْمِيِّ قَالَ‏:‏ أَتَيْتُ النَّبِيَّ صلى الله عليه وسلم وَهُوَ مُحْتَبٍ فِي بُرْدَةٍ، وَإِنَّ هُدَّابَهَا لَعَلَى قَدَمَيْهِ، فَقُلْتُ‏:‏ يَا رَسُولَ اللهِ، أَوْصِنِي، قَالَ‏:‏ عَلَيْكَ بِاتِّقَاءِ اللهِ، وَلاَ تَحْقِرَنَّ مِنَ الْمَعْرُوفِ شَيْئًا، وَلَوْ أَنْ تُفْرِغَ لِلْمُسْتَسْقِي مِنْ دَلْوِكَ فِي إِنَائِهِ، أَوْ تُكَلِّمَ أَخَاكَ وَوَجْهُكَ مُنْبَسِطٌ، وَإِيَّاكَ وَإِسْبَالَ الإِزَارِ، فَإِنَّهَا مِنَ الْمَخِيلَةِ، وَلاَ يُحِبُّهَا اللَّهُ، وَإِنِ امْرُؤٌ عَيَّرَكَ بِشَيْءٍ يَعْلَمُهُ مِنْكَ فَلاَ تُعَيِّرْهُ بِشَيْءٍ تَعْلَمُهُ مِنْهُ، دَعْهُ يَكُونُ وَبَالُهُ عَلَيْهِ، وَأَجْرُهُ لَكَ، وَلاَ تَسُبَّنَّ شَيْئًا‏.‏ قال: فما سببت بعد دابة ولا إنساناً.",
+        "heading": "بَابُ الاحْتِبَاءِ"
+      },
+      "english": {
+        "hadith": "Salim ibn Jabir al-Hujaymi said, \"I came up to the Prophet, may Allah bless him and grant him peace, when he was wrapped up in a cloak whose edges were cover his feet. I said, 'Messenger of Allah, advise me.' He said, 'You must have fearful awareness of Allah. Do not scorn anything correct, even pouring water from your bucket into the bucket of someone else who asks you for water or talking to your brother with a happy face. Beware of dragging your waist-wrapper - it is part of arrogance and Allah does not like it. If a man blames you for something he knows about you, do not blame him for anything you know of him. Leave him to his own evil. You will have your reward. Do not abuse anything.'\"",
+        "heading": "Chapter: Wrapping oneself up",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "48",
+        "arabic": "باب الجلوس والاستلقاء",
+        "english": "Sitting and lying down"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 1182",
+      "inBookRef": "Book 48, Hadith 8",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1186,
+      "hadithNumber": "1183",
+      "chapterId": "48",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا إِبْرَاهِيمُ بْنُ الْمُنْذِرِ قَالَ‏:‏ حَدَّثَنِي ابْنُ أَبِي فُدَيْكٍ قَالَ‏:‏ حَدَّثَنِي هِشَامُ بْنُ سَعْدٍ، عَنْ نُعَيْمِ بْنِ الْمُجْمِرِ، عَنْ أَبِي هُرَيْرَةَ قَالَ‏:‏ مَا رَأَيْتُ حَسَنًا قَطُّ إِلاَّ فَاضَتْ عَيْنَايَ دُمُوعًا، وَذَلِكَ أَنَّ النَّبِيَّ صلى الله عليه وسلم خَرَجَ يَوْمًا، فَوَجَدَنِي فِي الْمَسْجِدِ، فَأَخَذَ بِيَدِي، فَانْطَلَقْتُ مَعَهُ، فَمَا كَلَّمَنِي حَتَّى جِئْنَا سُوقَ بَنِي قَيْنُقَاعٍ، فَطَافَ فِيهِ وَنَظَرَ، ثُمَّ انْصَرَفَ وَأَنَا مَعَهُ، حَتَّى جِئْنَا الْمَسْجِدَ، فَجَلَسَ فَاحْتَبَى ثُمَّ قَالَ‏:‏ أَيْنَ لَكَاعٌ‏؟‏ ادْعُ لِي لَكَاعًا، فَجَاءَ حَسَنٌ يَشْتَدُّ فَوَقَعَ فِي حِجْرِهِ، ثُمَّ أَدْخَلَ يَدَهُ فِي لِحْيَتِهِ، ثُمَّ جَعَلَ النَّبِيُّ صلى الله عليه وسلم يَفْتَحُ فَاهُ فَيُدْخِلُ فَاهُ فِي فِيهِ، ثُمَّ قَالَ‏:‏ اللَّهُمَّ إِنِّي أُحِبُّهُ، فَأَحْبِبْهُ، وَأَحِبَّ مَنْ يُحِبُّهُ‏.‏",
+        "heading": "بَابُ الاحْتِبَاءِ"
+      },
+      "english": {
+        "hadith": "It is related that Abu Hurayra said, \"I never sae al-Hasan without my eyes overflowing with tears. That is because the Prophet, may Allah bless him and grant him peace, went out one day and he found me in the mosque. He took my hand and I went along with him. He did not speak to me until we reached the market of Banu Qaynuqa'. He walked around it and looked. Then he left and I left with him until we reached the mosque. He sat down and wrapped himself in his garment. Then he said, 'Where is the little one? Call the little one to me.' Hasan came running and jumped into his lap. Then he put his hand in his beard. Then the Prophet, may Allah bless him and grant him peace, opened his mouth and put his mouth in his mouth. Then he said, O Allah, I love him, so love him and the one who loves him!'\"",
+        "heading": "Chapter: Wrapping oneself up",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "48",
+        "arabic": "باب الجلوس والاستلقاء",
+        "english": "Sitting and lying down"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 1183",
+      "inBookRef": "Book 48, Hadith 9",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1187,
+      "hadithNumber": "1184",
+      "chapterId": "48",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا يَحْيَى بْنُ صَالِحٍ، قَالَ‏:‏ حَدَّثَنَا إِسْحَاقُ بْنُ يَحْيَى الْكَلْبِيُّ، قَالَ‏:‏ حَدَّثَنَا الزُّهْرِيُّ، قَالَ‏:‏ حَدَّثَنَا أَنَسُ بْنُ مَالِكٍ، أَنَّ النَّبِيَّ صلى الله عليه وسلم صَلَّى بِهِمُ الظُّهْرَ، فَلَمَّا سَلَّمَ قَامَ عَلَى الْمِنْبَرِ فَذَكَرَ السَّاعَةَ، وَذَكَرَ أَنَّ فِيهَا أُمُورًا عِظَامًا، ثُمَّ قَالَ‏:‏ مَنْ أَحَبَّ أَنْ يَسْأَلَ عَنْ شَيْءٍ فَلْيَسْأَلْ عَنْهُ، فَوَاللَّهِ لاَ تَسْأَلُونِي عَنْ شَيْءٍ إِلاَّ أَخْبَرْتُكُمْ مَا دُمْتُ فِي مَقَامِي هَذَا، قَالَ أَنَسٌ‏:‏ فَأَكْثَرَ النَّاسُ الْبُكَاءَ حِينَ سَمِعُوا ذَلِكَ مِنْ رَسُولِ اللهِ صلى الله عليه وسلم، وَأَكْثَرَ رَسُولُ اللهِ صلى الله عليه وسلم أَنْ يَقُولَ‏:‏ سَلُوا، فَبَرَكَ عُمَرُ عَلَى رُكْبَتَيْهِ وَقَالَ‏:‏ رَضِينَا بِاللَّهِ رَبًّا، وَبِالإِسْلاَمِ دِينًا، وَبِمُحَمَّدٍ رَسُولاً، فَسَكَتَ رَسُولُ اللهِ صلى الله عليه وسلم حِينَ قَالَ ذَلِكَ عُمَرُ، ثُمَّ قَالَ رَسُولُ اللهِ صلى الله عليه وسلم‏:‏ أَوْلَى، أَمَا وَالَّذِي نَفْسُ مُحَمَّدٍ بِيَدِهِ، لَقَدْ عُرِضَتْ عَلَيَّ الْجَنَّةُ وَالنَّارُ فِي عُرْضِ هَذَا الْحَائِطِ، وَأَنَا أُصَلِّي، فَلَمْ أَرَ كَالْيَوْمِ فِي الْخَيْرِ وَالشَّرِّ‏.‏",
+        "heading": "بَابُ مَنْ بَرَكَ عَلَى رُكْبَتَيْهِ"
+      },
+      "english": {
+        "hadith": "Anas ibn Malik related that the Prophet, may Allah bless him and grant him peace, prayed Dhuhr with them. When he said the taslim, he stood on the minbar and talked about the Final Hour. He mentioned terrible things about it. Then he said, 'Whoever wants to ask about something should ask about it. By Allah, whatever you ask me about, I will tell you as long as I am in this place.' People wept a great deal when they heard the Messenger of Allah, may Allah bless him and grant him peace, say that. The Messenger of Allah, may Allah bless him and grant him peace, repeated frequently, 'Ask.' 'Umar knelt on knees and said, 'We are content with Allah as Lord, with Islam as (the) deen, and with Muhammad as Messenger.' The Prophet, may Allah bless him and grant him peace, was silent when 'Umar said that. Then the Messenger of Allah, may Allah bless him and grant him peace, said, 'Better! By the One in Whose hand the soul of Muhammad is, I have been shown the Garden and the Fire inside this garden while I was praying. I have not seen any good and evil such as I have seen this day.'\"",
+        "heading": "Chapter: Someone who kneels",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "48",
+        "arabic": "باب الجلوس والاستلقاء",
+        "english": "Sitting and lying down"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 1184",
+      "inBookRef": "Book 48, Hadith 10",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1188,
+      "hadithNumber": "1185",
+      "chapterId": "48",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مَالِكُ بْنُ إِسْمَاعِيلَ، قَالَ‏:‏ حَدَّثَنَا ابْنُ عُيَيْنَةَ قَالَ‏:‏ سَمِعْتُ الزُّهْرِيَّ يُحَدِّثُهُ، عَنْ عَبَّادِ بْنِ تَمِيمٍ، عَنْ عَمِّهِ قَالَ‏:‏ رَأَيْتُهُ، قُلْتُ لِابْنِ عُيَيْنَةَ‏:‏ النَّبِيُّ صلى الله عليه وسلم‏؟‏ قَالَ‏:‏ نَعَمْ مُسْتَلْقِيًا، وَاضِعًا إِحْدَى رِجْلَيْهِ عَلَى الأُخْرَى‏.‏",
+        "heading": "بَابُ الاسْتِلْقَاءِ"
+      },
+      "english": {
+        "hadith": "'Abdullah ibn Zayd ibn 'Asim al-Mazini said, \"I saw him.\" Malik ibn Isma'il asked Ibn 'Uyayna (who had transmitted this to him), \"The Prophet, may Allah bless him and grant him peace?\" He replied, \"Yes, lying down with one of his feet over the other.\"",
+        "heading": "Chapter: Lying down",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "48",
+        "arabic": "باب الجلوس والاستلقاء",
+        "english": "Sitting and lying down"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 1185",
+      "inBookRef": "Book 48, Hadith 11",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1189,
+      "hadithNumber": "1186",
+      "chapterId": "48",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا إِسْحَاقُ بْنُ مُحَمَّدٍ، قَالَ‏:‏ حَدَّثَنَا عَبْدُ اللهِ بْنُ جَعْفَرٍ، عَنْ أُمِّ بَكْرٍ بِنْتِ الْمِسْوَرِ، عَنْ أَبِيهَا قَالَ‏:‏ رَأَيْتُ عَبْدَ الرَّحْمَنِ بْنَ عَوْفٍ مُسْتَلْقِيًا، رَافِعًا إِحْدَى رِجْلَيْهِ عَلَى الأخْرَى‏.‏",
+        "heading": "بَابُ الاسْتِلْقَاءِ"
+      },
+      "english": {
+        "hadith": "Al-Miswar said, \"I saw 'Abdu'r-Rahman ibn 'Awf lying down with one of his feet over the other.\"",
+        "heading": "Chapter: Lying down",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "48",
+        "arabic": "باب الجلوس والاستلقاء",
+        "english": "Sitting and lying down"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 1186",
+      "inBookRef": "Book 48, Hadith 12",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1190,
+      "hadithNumber": "1187",
+      "chapterId": "48",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا خَلَفُ بْنُ مُوسَى بْنِ خَلَفٍ، قَالَ‏:‏ حَدَّثَنَا أَبِي، عَنْ يَحْيَى بْنِ أَبِي كَثِيرٍ، عَنْ أَبِي سَلَمَةَ بْنِ عَبْدِ الرَّحْمَنِ بْنِ عَوْفٍ، عَنِ ابْنِ طِخْفَةَ الْغِفَارِيِّ، أَنَّ أَبَاهُ أَخْبَرَهُ، أَنَّهُ كَانَ مِنْ أَصْحَابِ الصُّفَّةِ، قَالَ‏:‏ بَيْنَا أَنَا نَائِمٌ فِي الْمَسْجِدِ مِنْ آخِرِ اللَّيْلِ، أَتَانِي آتٍ وَأَنَا نَائِمٌ عَلَى بَطْنِي، فَحَرَّكَنِي بِرِجْلِهِ فَقَالَ‏:‏ قُمْ، هَذِهِ ضَجْعَةٌ يُبْغِضُهَا اللَّهُ، فَرَفَعْتُ رَأْسِي، فَإِذَا النَّبِيُّ صلى الله عليه وسلم قَائِمٌ عَلَى رَأْسِي‏.‏",
+        "heading": "بَابُ الضَّجْعَةِ عَلَى وَجْهِهِ"
+      },
+      "english": {
+        "hadith": "Ibn Tikhfa al-Ghifari reported that his father told him that he had been one of the People of the Bench. He told him, \"I was sleeping in the mosque during the last part of the night, lying on my stomach. Someone came to me and moved me with his foot, saying, 'Get up. This is a manner of lying down which Allah hates.' I raised my head and the Prophet, may Allah bless him and grant him peace, was standing by my head.\"",
+        "heading": "Chapter: Lying on one's face",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "48",
+        "arabic": "باب الجلوس والاستلقاء",
+        "english": "Sitting and lying down"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 1187",
+      "inBookRef": "Book 48, Hadith 13",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1191,
+      "hadithNumber": "1188",
+      "chapterId": "48",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مَحْمُودٌ، قَالَ‏:‏ حَدَّثَنَا يَزِيدُ بْنُ هَارُونَ، قَالَ‏:‏ أَخْبَرَنَا الْوَلِيدُ بْنُ جَمِيلٍ الْكِنْدِيُّ، مِنْ أَهْلِ فِلَسْطِينَ، عَنِ الْقَاسِمِ بْنِ عَبْدِ الرَّحْمَنِ، عَنْ أَبِي أُمَامَةَ، أَنَّ رَسُولَ اللهِ صلى الله عليه وسلم مَرَّ بِرَجُلٍ فِي الْمَسْجِدِ مُنْبَطِحًا لِوَجْهِهِ، فَضَرَبَهُ بِرِجْلِهِ وَقَالَ‏:‏ قُمْ، نَوْمَةٌ جَهَنَّمِيَّةٌ‏.‏",
+        "heading": "بَابُ الضَّجْعَةِ عَلَى وَجْهِهِ"
+      },
+      "english": {
+        "hadith": "Abu Umama reported that the Messenger of Allah, may Allah bless him and grant him peace, passed by a man in the mosque who was lying on his front. He kicked him with his foot and said, \"Get up. It is the sleep of Jahannam.\"",
+        "heading": "Chapter: Lying on one's face",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "48",
+        "arabic": "باب الجلوس والاستلقاء",
+        "english": "Sitting and lying down"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 1188",
+      "inBookRef": "Book 48, Hadith 14",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1192,
+      "hadithNumber": "1189",
+      "chapterId": "48",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا يَحْيَى بْنُ سُلَيْمَانَ، قَالَ‏:‏ حَدَّثَنَا ابْنُ وَهْبٍ قَالَ‏:‏ حَدَّثَنِي عُمَرُ بْنُ مُحَمَّدٍ قَالَ‏:‏ حَدَّثَنِي الْقَاسِمُ بْنُ عُبَيْدِ اللهِ بْنِ عَبْدِ اللهِ بْنِ عُمَرَ، عَنْ سَالِمٍ، عَنْ أَبِيهِ قَالَ‏:‏ قَالَ النَّبِيُّ صلى الله عليه وسلم‏:‏ لاَ يَأْكُلُ أَحَدُكُمْ بِشِمَالِهِ، وَلاَ يَشْرَبَنَّ بِشِمَالِهِ، فَإِنَّ الشَّيْطَانَ يَأْكُلُ بِشِمَالِهِ، وَيَشْرَبُ بِشِمَالِهِ‏.‏ قال: كان نافع يزيد فيها: ((ولا يأخذ بها، ولا يعطي بها))",
+        "heading": "بَابُ لا يَأْخُذُ وَلا يُعْطِي إِلا بِالْيُمْنَى"
+      },
+      "english": {
+        "hadith": "Ibn 'Umar said, \"the Prophet, may Allah bless him and grant him peace, said, 'None of you should eat with his left hand nor drink with his left hand. Shaytan eats and drinks with his left hand.'\"",
+        "heading": "Chapter: Only give or take things with the right hand",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "48",
+        "arabic": "باب الجلوس والاستلقاء",
+        "english": "Sitting and lying down"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 1189",
+      "inBookRef": "Book 48, Hadith 15",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1193,
+      "hadithNumber": "1190",
+      "chapterId": "48",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا قُتَيْبَةُ، قَالَ‏:‏ حَدَّثَنَا صَفْوَانُ بْنُ عِيسَى، قَالَ‏:‏ حَدَّثَنَا عَبْدُ اللهِ بْنُ هَارُونَ، عَنْ زِيَادِ بْنِ سَعْدٍ، عَنِ ابْنِ نَهِيكٍ، عَنِ ابْنِ عَبَّاسٍ قَالَ‏:‏ مِنَ السُّنَّةِ إِذَا جَلَسَ الرَّجُلُ أَنْ يَخْلَعَ نَعْلَيْهِ، فَيَضَعُهُمَا إِلَى جَنْبِهِ‏.‏",
+        "heading": "بَابُ‏:‏ أَيْنَ يَضَعُ نَعْلَيْهِ إِذَا جَلَسَ‏؟‏"
+      },
+      "english": {
+        "hadith": "Ibn 'Abbas said, \"Part of the sunna is that when a man sits down, he removes his sandals and puts them at his side.\"",
+        "heading": "Chapter: Where you should place your sandals when you sit",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "48",
+        "arabic": "باب الجلوس والاستلقاء",
+        "english": "Sitting and lying down"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 1190",
+      "inBookRef": "Book 48, Hadith 16",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1194,
+      "hadithNumber": "1191",
+      "chapterId": "48",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ اللهِ بْنُ صَالِحٍ قَالَ‏:‏ حَدَّثَنِي مُعَاوِيَةُ، عَنْ أَزْهَرَ بْنِ سَعِيدٍ قَالَ‏:‏ سَمِعْتُ أَبَا أُمَامَةَ يَقُولُ‏:‏ إِنَّ الشَّيْطَانَ يَأْتِي إِلَى فِرَاشِ أَحَدِكُمْ بَعْدَ مَا يَفْرِشُهُ أَهْلُهُ وَيُهَيِّئُونَهُ، فَيُلْقِي عَلَيْهِ الْعُودَ أَوِ الْحَجَرَ أَوِ الشَّيْءَ، لِيُغْضِبَهُ عَلَى أَهْلِهِ، فَإِذَا وَجَدَ ذَلِكَ فَلاَ يَغْضَبْ عَلَى أَهْلِهِ، قَالَ‏:‏ لأَنَّهُ مِنْ عَمَلِ الشَّيْطَانِ‏.‏",
+        "heading": "بَابُ الشَّيْطَانُ يَجِيءُ بِالْعُودِ وَالشَّيْءِ يَطْرَحُهُ عَلَى الْفِرَاشِ"
+      },
+      "english": {
+        "hadith": "Abu Umama said, \"Shaytan comes to one of you in bed after his family has covered him and wished him good night. He throws sticks, stones or other things on him to make him angry with his family. When he feels that, he should not get angry with his family.' He said, 'It is part of the work of Shaytan.'\"",
+        "heading": "Chapter: Shaytan comes with a stick or something to chase",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "48",
+        "arabic": "باب الجلوس والاستلقاء",
+        "english": "Sitting and lying down"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 1191",
+      "inBookRef": "Book 48, Hadith 17",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1195,
+      "hadithNumber": "1192",
+      "chapterId": "48",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، قَالَ‏:‏ حَدَّثَنَا سَالِمُ بْنُ نُوحٍ، قَالَ‏:‏ أَخْبَرَنَا عُمَرُ، رَجُلٌ مِنْ بَنِي حَنِيفَةَ هُوَ ابْنُ جَابِرٍ، عَنْ وَعْلَةَ بْنِ عَبْدِ الرَّحْمَنِ بْنِ وَثَّابٍ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ عَلِيٍّ، عَنْ أَبِيهِ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ‏:‏ مَنْ بَاتَ عَلَى ظَهْرِ بَيْتٍ لَيْسَ عَلَيْهِ حِجَابٌ فَقَدْ بَرِئَتْ مِنْهُ الذِّمَّةُ‏.‏ قال: أبو عبد الله: في إسناده نظر.",
+        "heading": "بَابُ مَنْ بَاتَ عَلَى سَطْحٍ لَيْسَ لَهُ سُتْرَةٌ"
+      },
+      "english": {
+        "hadith": "'Ali reported that the Prophet, may Allah bless him and grant him peace, said, \"If anyone spends the night on the top of his house without protection, Allah has no responsibility for (protecting) him.\"",
+        "heading": "Chapter: Someone who spends the night on a roof without",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "48",
+        "arabic": "باب الجلوس والاستلقاء",
+        "english": "Sitting and lying down"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 1192",
+      "inBookRef": "Book 48, Hadith 18",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1196,
+      "hadithNumber": "1193",
+      "chapterId": "48",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ كَثِيرٍ، قَالَ‏:‏ أَخْبَرَنَا سُفْيَانُ، عَنْ عِمْرَانَ بْنِ مُسْلِمِ بْنِ رِيَاحٍ الثَّقَفِيِّ، عَنْ عَلِيِّ بْنِ عُمَارَةَ قَالَ‏:‏ جَاءَ أَبُو أَيُّوبَ الأَنْصَارِيُّ، فَصَعِدْتُ بِهِ عَلَى سَطْحٍ أَجْلَحَ، فَنَزَلَ وَقَالَ‏:‏ كِدْتُ أَنْ أَبِيتَ اللَّيْلَةَ وَلاَ ذِمَّةَ لِي‏.‏",
+        "heading": "بَابُ مَنْ بَاتَ عَلَى سَطْحٍ لَيْسَ لَهُ سُتْرَةٌ"
+      },
+      "english": {
+        "hadith": "'Ali ibn 'Umara said, \"Abu Ayyub al-Ansari came and went up on the flat roof. He came down and said, 'I almost spent the night with no protection.'\"",
+        "heading": "Chapter: Someone who spends the night on a roof without",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "48",
+        "arabic": "باب الجلوس والاستلقاء",
+        "english": "Sitting and lying down"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 1193",
+      "inBookRef": "Book 48, Hadith 19",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1197,
+      "hadithNumber": "1194",
+      "chapterId": "48",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُوسَى بْنُ إِسْمَاعِيلَ، قَالَ‏:‏ حَدَّثَنَا الْحَارِثُ بْنُ عُبَيْدٍ قَالَ‏:‏ حَدَّثَنِي أَبُو عِمْرَانَ، عَنْ زُهَيْرٍ، عَنْ رَجُلٍ مِنْ أَصْحَابِ النَّبِيِّ صلى الله عليه وسلم، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ‏:‏ مَنْ بَاتَ عَلَى إِنْجَارٍ فَوَقَعَ مِنْهُ فَمَاتَ، بَرِئَتْ مِنْهُ الذِّمَّةُ، وَمَنْ رَكِبَ الْبَحْرَ حِينَ يَرْتَجُّ، يَعْنِي‏:‏ يَغْتَلِمُ، فَهَلَكَ بَرِئَتْ مِنْهُ الذِّمَّةُ‏.‏",
+        "heading": "بَابُ مَنْ بَاتَ عَلَى سَطْحٍ لَيْسَ لَهُ سُتْرَةٌ"
+      },
+      "english": {
+        "hadith": "Zuhayr reported that one of the Companions of the Prophet, may Allah bless him and grant him peace, said, \"If anyone spends the night on a flat roof (without walls) and then falls off of it and dies, no one bears any responsibility for him. If anyone embarks on the sea when it is fierce (i.e. stormy) and is destroyed, no one bears any responsibility for him.\"",
+        "heading": "Chapter: Someone who spends the night on a roof without",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "48",
+        "arabic": "باب الجلوس والاستلقاء",
+        "english": "Sitting and lying down"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 1194",
+      "inBookRef": "Book 48, Hadith 20",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1198,
+      "hadithNumber": "1195",
+      "chapterId": "48",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا إِسْمَاعِيلُ قَالَ‏:‏ حَدَّثَنِي عَبْدُ الرَّحْمَنِ بْنُ أَبِي الزِّنَادِ، عَنْ أَبِيهِ قَالَ‏:‏ شَهِدَ عِنْدِي أَبُو سَلَمَةَ بْنُ عَبْدِ الرَّحْمَنِ، أَخْبَرَهُ عَبْدُ الرَّحْمَنِ بْنُ نَافِعِ بْنِ عَبْدِ الْحَارِثِ الْخُزَاعِيُّ، أَنَّ أَبَا مُوسَى الأَشْعَرِيَّ أَخْبَرَهُ، أَنَّ النَّبِيَّ صلى الله عليه وسلم كَانَ فِي حَائِطٍ عَلَى قُفِّ الْبِئْرِ، مُدَلِّيًا رِجْلَيْهِ فِي الْبِئْرِ‏.‏",
+        "heading": "بَابُ‏:‏ هَلْ يُدْلِي رِجْلَيْهِ إِذَا جَلَسَ‏؟‏"
+      },
+      "english": {
+        "hadith": "Abu Musa al-Ash'ari related that the Prophet, may Allah bless him and grant him peace, was sitting in a walled garden on the rim of a well, dangling his feet into the well.",
+        "heading": "Chapter: Should you let your feet dangle while you are",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "48",
+        "arabic": "باب الجلوس والاستلقاء",
+        "english": "Sitting and lying down"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 1195",
+      "inBookRef": "Book 48, Hadith 21",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1199,
+      "hadithNumber": "1196",
+      "chapterId": "48",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدٌ، قَالَ‏:‏ أَخْبَرَنَا عَبْدُ اللهِ، قَالَ‏:‏ أَخْبَرَنَا مُحَمَّدُ بْنُ إِبْرَاهِيمَ قَالَ‏:‏ حَدَّثَنِي مُسْلِمُ بْنُ أَبِي مَرْيَمَ، أَنَّ ابْنَ عُمَرَ كَانَ إِذَا خَرَجَ مِنْ بَيْتِهِ قَالَ‏:‏ اللَّهُمَّ سَلِّمْنِي وَسَلِّمْ مِنِّي‏.‏",
+        "heading": "بَابُ مَا يَقُولُ إِذَا خَرَجَ لِحَاجَتِهِ"
+      },
+      "english": {
+        "hadith": "When Ibn 'Umar left his house, he used to say, \"O Allah, keep me and those with me safe!\"",
+        "heading": "Chapter: What to say when you go out for something",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "48",
+        "arabic": "باب الجلوس والاستلقاء",
+        "english": "Sitting and lying down"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 1196",
+      "inBookRef": "Book 48, Hadith 22",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1200,
+      "hadithNumber": "1197",
+      "chapterId": "48",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الصَّلْتِ أَبُو يَعْلَى، قَالَ‏:‏ حَدَّثَنَا حَاتِمُ بْنُ إِسْمَاعِيلَ، عَنْ عَبْدِ اللهِ بْنِ حُسَيْنِ بْنِ عَطَاءٍ، عَنْ سُهَيْلِ بْنِ أَبِي صَالِحٍ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ صلى الله عليه وسلم أَنَّهُ كَانَ إِذَا خَرَجَ مِنْ بَيْتِهِ قَالَ‏:‏ بِسْمِ اللهِ، التُّكْلاَنُ عَلَى اللهِ، لا حَوْلَ وَلا قُوَّةَ إِلا بِاللَّهِ‏.‏",
+        "heading": "بَابُ مَا يَقُولُ إِذَا خَرَجَ لِحَاجَتِهِ"
+      },
+      "english": {
+        "hadith": "Abu Hurayra reported that the Prophet, may Allah bless him and grant him peace, used to say when he left his house, \"In the Name of Allah. Reliance is on Allah. There is no power nor strength except by Allah.\"",
+        "heading": "Chapter: What to say when you go out for something",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "48",
+        "arabic": "باب الجلوس والاستلقاء",
+        "english": "Sitting and lying down"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 1197",
+      "inBookRef": "Book 48, Hadith 23",
+      "gradeArabic": ""
+    }
+  ]
+}

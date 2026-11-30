@@ -1,0 +1,1265 @@
+{
+  "book": {
+    "slug": "riyadussalihin",
+    "name": "Riyad as-Salihin",
+    "arabicName": "رياض الصالحين",
+    "languagePair": "arabic_english",
+    "hadithCount": 1896
+  },
+  "page": 13,
+  "perPage": 50,
+  "total": 1896,
+  "totalPages": 38,
+  "hadiths": [
+    {
+      "id": 601,
+      "hadithNumber": "601",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عياض بن حمار رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ “إن الله أوحى إلي أن تواضعوا حتى لا يفخر أحد على أحد، ولا يبغي أحد على أحد” ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب التواضع وخفض الجناح للمؤمنين"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"Allah has revealed to me that you should humble yourselves to one another. One should neither hold himself above another nor transgress against another.\"\n[Muslim].",
+        "heading": "Chapter: Modesty and Courtesy towards the Believers",
+        "narrator": "'Iyad bin Himar (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 601",
+      "inBookRef": "Introduction, Hadith 601",
+      "gradeArabic": ""
+    },
+    {
+      "id": 602,
+      "hadithNumber": "602",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ “ما نقصت صدقة من مال، و ما زادالله عبداً بعفو إلا عزاً، وما تواضع أحد لله إلا رفعه الله” ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب التواضع وخفض الجناح للمؤمنين"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"Wealth does not diminish by giving Sadaqah (charity). Allah augments the honour of one who forgives; and one who serves another seeking the pleasure of Allah, Allah will exalt him in ranks.\"\n[Muslim].",
+        "heading": "Chapter: Modesty and Courtesy towards the Believers",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 602",
+      "inBookRef": "Introduction, Hadith 602",
+      "gradeArabic": ""
+    },
+    {
+      "id": 603,
+      "hadithNumber": "603",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أنس رضي الله عنه أنه مر على صبيان فسلم عليهم وقال‏:‏ كان النبي صلى الله عليه وسلم يفعله‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏",
+        "heading": "- باب التواضع وخفض الجناح للمؤمنين"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) used to do the same.\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Modesty and Courtesy towards the Believers",
+        "narrator": "Anas (May Allah be pleased with him) passed by some children and greeted them (by saying As-salamu 'alaikum to them). Then he said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 603",
+      "inBookRef": "Introduction, Hadith 603",
+      "gradeArabic": ""
+    },
+    {
+      "id": 604,
+      "hadithNumber": "604",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عنه قال‏:‏ إن كانت الأمة من إماء المدينة لتأخذ بيد النبي صلى الله عليه وسلم، فتنطلق به حيث شاءت‏.‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب التواضع وخفض الجناح للمؤمنين"
+      },
+      "english": {
+        "hadith": "A slave-girl of Al-Madinah would take hold of the hand of the Prophet (ﷺ) and take him wherever she desired.\n[Al- Bukhari].",
+        "heading": "Chapter: Modesty and Courtesy towards the Believers",
+        "narrator": "Anas bin Malik (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 604",
+      "inBookRef": "Introduction, Hadith 604",
+      "gradeArabic": ""
+    },
+    {
+      "id": 605,
+      "hadithNumber": "605",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن الأسود بن يزيد قال‏:‏ سئلت عائشة رضي الله عنها‏:‏ ما كان النبي صلى الله عليه وسلم يصنع فى بيته‏؟‏ قالت‏:‏ كان يكون فى مهنة أهله -يعنى‏:‏ خدمة أهله- فإذا حضرت الصلاة، خرج إلى الصلاة” ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب التواضع وخفض الجناح للمؤمنين"
+      },
+      "english": {
+        "hadith": "'Aishah (May Allah be pleased with her) was asked: \"What did Messenger of Allah (ﷺ) used to do inside his house?\" She answered: \"He used to keep himself busy helping members of his family, and when it was the time for Salat (the prayer), he would get up for prayer.\"\n[Al-Bukhari].",
+        "heading": "Chapter: Modesty and Courtesy towards the Believers",
+        "narrator": "Al-Aswad bin Yazid (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 605",
+      "inBookRef": "Introduction, Hadith 605",
+      "gradeArabic": ""
+    },
+    {
+      "id": 606,
+      "hadithNumber": "606",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي رفاعة تميم بن أسيد رضي الله عنه قال‏:‏ انتهيت إلى رسول الله صلى الله عليه وسلم وهو يخطب، فقلت‏:‏ يا رسول الله رجل غريب جاء يسأل عن دينه لا يدرى ما دينه‏؟‏ فأقبل علي رسول الله صلى الله عليه وسلم، وترك خطبته حتى انتهى إلى فأتى بكرسي، فقعد عليه وجعل يعلمني مما علمه الله ثم أتى خطبته فأتم آخرها”‏.‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب التواضع وخفض الجناح للمؤمنين"
+      },
+      "english": {
+        "hadith": "I came to Messenger of Allah (ﷺ) while he was delivering a Khutbah and said: \"O Messenger of Allah, a stranger (meaning himself) has come to inquire about his Deen. He is quite ignorant about his Deen.\" Messenger of Allah (ﷺ) interrupted his Khutbah and turned to me. Then a chair was brought for him and he sat on it. He started instructing me what Allah had taught him. Then he resumed his Khutbah and completed it.\n[Muslim].",
+        "heading": "Chapter: Modesty and Courtesy towards the Believers",
+        "narrator": "Tamim bin Usaid (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 606",
+      "inBookRef": "Introduction, Hadith 606",
+      "gradeArabic": ""
+    },
+    {
+      "id": 607,
+      "hadithNumber": "607",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أنس رضي الله عنه أن رسول الله صلى الله عليه وسلم كان إذا أكل طعاماً لعق أصابعه الثلاث قال‏:‏ وقال‏:‏ “إذا سقطت لقمة أحدكم، فليمط عنها الأذى، وليأكلها، ولا يدعها للشيطان” وأمر أن تسلت القصعة قال‏:‏ فإنكم لا تدرون فى أى طعامكم البركة” ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب التواضع وخفض الجناح للمؤمنين"
+      },
+      "english": {
+        "hadith": "When the Messenger of Allah (ﷺ) finished eating his food, he would lick his three fingers (i.e., the forefinger, the middle finger and the thumb). He (ﷺ) said, \"If anyone of you drops a morsel, he should remove anything harmful from it and then eat it. He should not leave it for Shaitan.\" He commanded us to clean out the dish saying, \"You do not know in what portion of your food the blessing lies.\"\n[Muslim].",
+        "heading": "Chapter: Modesty and Courtesy towards the Believers",
+        "narrator": "Anas (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 607",
+      "inBookRef": "Introduction, Hadith 607",
+      "gradeArabic": ""
+    },
+    {
+      "id": 608,
+      "hadithNumber": "608",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه عن النبي صلى الله عليه وسلم قال‏:‏ “ما بعث الله نبياً إلا رعى الغنم” قال أصحابه‏:‏ وأنت‏؟‏ فقال‏:‏ نعم كنت أرعاها على قراريط لأهل مكة” ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب التواضع وخفض الجناح للمؤمنين"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"Every Prophet has tended sheep.\" He was asked: \"And did you?\" He replied: \"Yes, I tended them for a few carats for the Makkans.\"\n[Al-Bukhari].",
+        "heading": "Chapter: Modesty and Courtesy towards the Believers",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 608",
+      "inBookRef": "Introduction, Hadith 608",
+      "gradeArabic": ""
+    },
+    {
+      "id": 609,
+      "hadithNumber": "609",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه عن النبي صلى الله عليه وسلم قال‏:‏ لو دعيت إلى كراع أو ذراع لأجبت ولو أهدى إلى ذراع أو كراع لقبلت”‏.‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب التواضع وخفض الجناح للمؤمنين"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said: \"If I am invited to a meal consisting of a sheep's foot or shoulder, I would respond and I would accept as a gift a shoulder or a foot of a sheep.\"\n[Al-Bukhari].",
+        "heading": "Chapter: Modesty and Courtesy towards the Believers",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 609",
+      "inBookRef": "Introduction, Hadith 609",
+      "gradeArabic": ""
+    },
+    {
+      "id": 610,
+      "hadithNumber": "610",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أنس رضي الله عنه قال‏:‏ كانت ناقة رسول الله صلى الله عليه وسلم‏:‏ العضباء لا تسبق، أو لا تكاد تسبق فجاء أعرابي على قعود له، فسبقها، فشق ذلك على المسلمين حتى عرفه، النبي صلى الله عليه وسلم فقال‏:‏ “حق على الله أن لا يرتفع شئ من الدنيا إلا وضعه” ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب التواضع وخفض الجناح للمؤمنين"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) had a she-camel called Al-'Adba' which would not allow any other camel to surpass her. A bedouin came riding his camel which outstripped it. The Muslims were much grieved at this. Messenger of Allah (ﷺ) perceived it and said, \"It is Allah's Way that he lowers whatever raises itself in the world.\"\n[Al- Bukhari].",
+        "heading": "Chapter: Modesty and Courtesy towards the Believers",
+        "narrator": "Anas bin Malik (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 610",
+      "inBookRef": "Introduction, Hadith 610",
+      "gradeArabic": ""
+    },
+    {
+      "id": 611,
+      "hadithNumber": "611",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عبد الله بن مسعود رضي الله عنه عن النبى صلى الله عليه وسلم قال‏:‏ “لا يدخل الجنة من كان في قلبه مثقال ذرة من كبر” فقال رجل” إن الرجل يحب أن يكون ثوبه حسناً ونعله حسناً‏؟‏ قال‏:‏ “إن الله جميل يحب الجمال الكبر بطر الحق وغمط الناس” ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب تحريم الكبر والإعجاب"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"He who has, in his heart, an ant's weight of arrogance will not enter Jannah.\" Someone said: \"A man likes to wear beautiful clothes and shoes?\" Messenger of Allah (ﷺ) said, \"Allah is Beautiful, He loves beauty. Arrogance means ridiculing and rejecting the Truth and despising people.\"\n[Muslim].",
+        "heading": "Chapter: Condemnation of Pride and Self-Conceit",
+        "narrator": "'Abdullah bin Mas'ud (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 611",
+      "inBookRef": "Introduction, Hadith 611",
+      "gradeArabic": ""
+    },
+    {
+      "id": 612,
+      "hadithNumber": "612",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن سلمه بن الأكوع رضي الله عنه أن رجلاً أكل عند رسول الله صلى الله عليه وسلم بشماله، فقال‏:‏ “كل بيمينك” قال‏:‏ لا أستطيع‏!‏ قال‏:‏ “لا اتسطعت” ما منعه إلا الكبر‏.‏ قال‏:‏ فما رفعه إلى فيه”‏.‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب تحريم الكبر والإعجاب"
+      },
+      "english": {
+        "hadith": "A man ate in the presence of Messenger of Allah (ﷺ) with his left hand. He (ﷺ) said, \"Eat with your right hand.\" He said: \"I cannot.\" Thereupon he (the Prophet (ﷺ)) said, \"May you never be able to do that.\" It was arrogance that prevented him from doing it, and he could not raise it (the right hand) up to his mouth afterwards.\n[Muslim].",
+        "heading": "Chapter: Condemnation of Pride and Self-Conceit",
+        "narrator": "Salamah bin Al-Akwa' (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 612",
+      "inBookRef": "Introduction, Hadith 612",
+      "gradeArabic": ""
+    },
+    {
+      "id": 613,
+      "hadithNumber": "613",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن حارثة بن وهب رضي الله عنه قال‏:‏ سمعت رسول الله صلى الله عليه وسلم يقول‏:‏ ألا أخبركم بأهل النار‏؟‏‏:‏ كل عتل جواظ مستكبر” ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏ وتقدم شرحه في باب ضعفة المسلمين‏.‏",
+        "heading": "- باب تحريم الكبر والإعجاب"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"Shall I not inform you about the inmates of Hell? It is every violent, impertinent and proud person.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Condemnation of Pride and Self-Conceit",
+        "narrator": "Harithah bin Wahab (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 613",
+      "inBookRef": "Introduction, Hadith 613",
+      "gradeArabic": ""
+    },
+    {
+      "id": 614,
+      "hadithNumber": "614",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبى سعيد رضي الله عنه، عن النبى صلى الله عليه وسلم قال‏:‏ “احتجت الجنة والنار، فقالت النار‏:‏ في الجبارون والمتكبرون، وقالت الجنة‏:‏ في ضعفاء الناس ومساكينهم‏.‏ فقضى الله بينهما‏:‏ إنك الجنة رحمتي، أرحم بك من أشاء، وإنك النار عذابي أعذب بك من أشاء ولكليكما علي ملؤها” ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب تحريم الكبر والإعجاب"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"There was a dispute between Hell and Jannah, and Hell said: 'The haughty and proud are in me.' The Jannah said: 'In me are the weak and the humble.' Thereupon Allah, the Exalted, judged between them saying: 'You the Jannah are My Mercy, and through you I shall show mercy to those whom I wish.' (And addressing the Hell) He said: 'You are My punishment to punish whom I wish amongst My slaves, and each one of you will have its fill.\"'\n[Muslim].",
+        "heading": "Chapter: Condemnation of Pride and Self-Conceit",
+        "narrator": "Abu Sa'id Al-Khudri (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 614",
+      "inBookRef": "Introduction, Hadith 614",
+      "gradeArabic": ""
+    },
+    {
+      "id": 615,
+      "hadithNumber": "615",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبى هريرة رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ “لا ينظر الله يوم القيامة إلى من جر إزاره بطراً” ‏(‏‏(‏متفق عليه‏)‏‏)‏",
+        "heading": "- باب تحريم الكبر والإعجاب"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"On the Day of Resurrection, Allah will not look at him who trails his lower garment out of pride.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Condemnation of Pride and Self-Conceit",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 615",
+      "inBookRef": "Introduction, Hadith 615",
+      "gradeArabic": ""
+    },
+    {
+      "id": 616,
+      "hadithNumber": "616",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ “ثلاثة لا يكلمهم الله يوم القيامة، ولايزكيهم، ولا ينظر إليهم ، ولهم عذاب أليم‏:‏ شيخ زان وملك كذاب، وعائل مستكبر” ‏(‏‏(‏رواه مسلم‏)‏‏)",
+        "heading": "- باب تحريم الكبر والإعجاب"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"There are three (types of) people to whom Allah will not speak on the Day of Resurrection, nor will He purify them, nor look at them, and they will have a painful punishment. These are: An aged man who commits Zina (illicit sexual act), a ruler who lies, and a proud poor person.\"\n[Muslim].",
+        "heading": "Chapter: Condemnation of Pride and Self-Conceit",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 616",
+      "inBookRef": "Introduction, Hadith 616",
+      "gradeArabic": ""
+    },
+    {
+      "id": 617,
+      "hadithNumber": "617",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ “قال الله عز وجل‏:‏ العز إزاري والكبرياء ردائي، فمن ينازعني في واحد منهما فقد عذبته” ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب تحريم الكبر والإعجاب"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"Allah, the Exalted, says: 'Honour is My Izar and Pride is My Cloak. Whoever vies with Me regarding one of them, shall be tormented.\"'\n[Muslim].",
+        "heading": "Chapter: Condemnation of Pride and Self-Conceit",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 617",
+      "inBookRef": "Introduction, Hadith 617",
+      "gradeArabic": ""
+    },
+    {
+      "id": 618,
+      "hadithNumber": "618",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه أن رسول الله صلى الله عليه وسلم قال‏:‏‏\"‏بينما رجل يمشى في حلة تعجبه نفسه، مرجل رأسه، يختال في مشيته، إذ خسف الله به، فهو يتجلجل في الأرض إلى يوم القيامة” ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب تحريم الكبر والإعجاب"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"While a man was walking, dressed in clothes admiring himself, his hair combed, walking haughtily when Allah caused the earth to swallow him. Now he will continue to go down in it (as a punishment) until the Day of Resurrection.\"\n[Muslim].",
+        "heading": "Chapter: Condemnation of Pride and Self-Conceit",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 618",
+      "inBookRef": "Introduction, Hadith 618",
+      "gradeArabic": ""
+    },
+    {
+      "id": 619,
+      "hadithNumber": "619",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن سلمه بن الأكوع رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ “لا يزال الرجل يذهب بنفسه حتى يكتب في الجبارين، فيصيبه ما أصابهم” ‏(‏‏(‏رواه الترمذي وقال‏:‏ حديث حسن‏.‏\n‏(‏‏(‏“يذهب بنفسه” أى‏:‏ يرتفع ويتكبر)‏‏)‏‏.‏",
+        "heading": "- باب تحريم الكبر والإعجاب"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"Man continues to display haughtiness and arrogance until he is recorded among the arrogant and will be therefore afflicted with what afflicts them.\"\n[At- Tirmidhi, who classified it as Hadith Hasan].",
+        "heading": "Chapter: Condemnation of Pride and Self-Conceit",
+        "narrator": "Salamah bin Al-Akwa' (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 619",
+      "inBookRef": "Introduction, Hadith 619",
+      "gradeArabic": ""
+    },
+    {
+      "id": 620,
+      "hadithNumber": "620",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أنس رضي الله عنه قال‏:‏ كان رسول الله صلى الله عليه وسلم أحسن الناس خلقاً ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب حسن الخلق"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) was the best of all the people in behaviour.\n[Al- Bukhari and Muslim].",
+        "heading": "Chapter: Good Conduct",
+        "narrator": "Anas (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 620",
+      "inBookRef": "Introduction, Hadith 620",
+      "gradeArabic": ""
+    },
+    {
+      "id": 621,
+      "hadithNumber": "621",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه قال‏:‏ ما مسست ديباجاً ولاحريراً ألين من كف رسول الله صلى الله عليه وسلم، ولا شممت رائحة قط أطيب من رائحة رسول الله صلى الله عليه وسلم ولقد خدمت رسول الله صلى الله عليه وسلم عشر سنين، فما قال لي قط ‏:‏أف، ولا قال لشئ فعلته‏:‏ لم فعلته‏؟‏ ولا لشئ لم أفعله‏:‏ ألا فعلت كذا‏؟‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب حسن الخلق"
+      },
+      "english": {
+        "hadith": "I never felt any piece of velvet or silk softer than the palm of the Messenger of Allah (ﷺ), nor did I smell any fragrance more pleasant than the smell of Messenger of Allah (ﷺ). I served him for ten years, and he never said 'Uff' (an expression of disgust) to me. He never said 'why did you do that?' for something I had done, nor did he ever say 'why did you not do such and such' for something I had not done.\n[Al- Bukhari and Muslim].",
+        "heading": "Chapter: Good Conduct",
+        "narrator": "Anas (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 621",
+      "inBookRef": "Introduction, Hadith 621",
+      "gradeArabic": ""
+    },
+    {
+      "id": 622,
+      "hadithNumber": "622",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن الصعب بن جثامة رضي الله عنه قال‏:‏ أهديت رسول الله صلى الله عليه وسلم حماراً وحشياً فرده علي، فلما رأى ما في وجهي قال‏:‏ “إنا لم نرده عليك إلا لأنا حرم” ‏(‏‏(‏متفق عليه‏)‏‏)‏",
+        "heading": "- باب حسن الخلق"
+      },
+      "english": {
+        "hadith": "I presented a wild ass to Messenger of Allah (ﷺ) as a gift but he returned it to me. When he perceived signs of despair on my face, he said, \"I have declined to accept it because I am in the state of Ihram.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Good Conduct",
+        "narrator": "Sa'b bin Jaththamah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 622",
+      "inBookRef": "Introduction, Hadith 622",
+      "gradeArabic": ""
+    },
+    {
+      "id": 623,
+      "hadithNumber": "623",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن النواس بن سمعان رضي الله عنه قال‏:‏ سألت رسول الله صلى الله عليه وسلم عن البر والإثم فقال‏:‏ “البر حسن الخلق، والإثم‏:‏ ما حاك في نفسك وكرهت أن يطلع عليه الناس” ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب حسن الخلق"
+      },
+      "english": {
+        "hadith": "I asked Messenger of Allah (ﷺ) about virtue and sin, and he said, \"Virtue is noble behaviour, and sin is that which creates doubt and you do not like people to know about it.\"\n[Muslim].",
+        "heading": "Chapter: Good Conduct",
+        "narrator": "Nawwas bin Sam'an (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 623",
+      "inBookRef": "Introduction, Hadith 623",
+      "gradeArabic": ""
+    },
+    {
+      "id": 624,
+      "hadithNumber": "624",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عبد الله بن عمرو بن العاص رضي الله عنهما قال‏:‏ لم يكن رسول الله صلى الله عليه وسلم فاحشاً ولا متفحشاً‏.‏ وكان يقول‏:‏ “إن من خياركم أحسنكم أخلاقاً” ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب حسن الخلق"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) did not indulge in loose talk nor did he like to listen to it. He used to say, \"The best of you is the best among you in conduct.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Good Conduct",
+        "narrator": "'Abdullah bin 'Amr bin Al-'as (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 624",
+      "inBookRef": "Introduction, Hadith 624",
+      "gradeArabic": ""
+    },
+    {
+      "id": 625,
+      "hadithNumber": "625",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبى الدرداء رضي الله عنه‏:‏ أن النبى صلى الله عليه وسلم قال‏:‏ “ما من شئ أثقل في ميزان المؤمن يوم القيامة من حسن الخلق، وإن الله يبغض الفاحش البذي” ‏(‏‏(‏رواه الترمذي وقال‏:‏ حديث حسن صحيح‏.‏",
+        "heading": "- باب حسن الخلق"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"Nothing will be heavier on the Day of Resurrection in the Scale of the believer than good manners. Allah hates one who utters foul or coarse language.\"\n[At- Tirmidhi, who classified it as Hadith Hasan Sahih].",
+        "heading": "Chapter: Good Conduct",
+        "narrator": "Abud-Darda (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 625",
+      "inBookRef": "Introduction, Hadith 625",
+      "gradeArabic": ""
+    },
+    {
+      "id": 626,
+      "hadithNumber": "626",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبى هريرة رضي الله عنه قال‏:‏ سئل رسول الله صلى الله عليه وسلم عن أكثر ما يدخل الناس الجنة‏؟‏ قال‏:‏ “تقوى الله وحسن الخلق” وسئل عن أكثر ما يدخل الناس النار، قال‏:‏ “الفم والفرج”‏.‏ ‏(‏‏(‏رواه الترمذي وقال‏:‏ حديث حسن صحيح‏)‏‏)‏‏.‏",
+        "heading": "- باب حسن الخلق"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) was asked about the deed which will be foremost to lead a man to Jannah. He replied, \"Fear of Allah and the good conduct.\" Then he was asked about indulgence which will admit a man to Hell (Fire) and he answered, \"The tongue and the genitals.\"\n[At- Tirmidhi, who classified it as Hadith Hasan Sahih].",
+        "heading": "Chapter: Good Conduct",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 626",
+      "inBookRef": "Introduction, Hadith 626",
+      "gradeArabic": ""
+    },
+    {
+      "id": 627,
+      "hadithNumber": "627",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه قال رسول الله صلى الله عليه وسلم‏:‏ “أكمل المؤمنين إيماناً أحسنهم خلقاً وخياركم خياركم لنسائهم”‏.‏ ‏(‏‏(‏رواه الترمذي وقال‏:‏ حديث حسن صحيح‏)‏‏)‏‏.‏",
+        "heading": "- باب حسن الخلق"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"The most perfect man in his faith among the believers is the one whose behaviour is most excellent; and the best of you are those who are the best to their wives.\"\n[At- Tirmidhi, who classified it as Hadith Hasan Sahih].",
+        "heading": "Chapter: Good Conduct",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 627",
+      "inBookRef": "Introduction, Hadith 627",
+      "gradeArabic": ""
+    },
+    {
+      "id": 628,
+      "hadithNumber": "628",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عائشة رضي الله عنها، قالت‏:‏ سمعت رسول الله صلى الله عليه وسلم يقول‏:‏ “ إن المؤمن ليدرك بحسن خلقه درجة الصائم القائم” ‏(‏‏(‏رواه أبو داود‏)‏‏)‏‏.‏",
+        "heading": "- باب حسن الخلق"
+      },
+      "english": {
+        "hadith": "I heard Messenger of Allah (ﷺ) saying: \"A believer will attain by his good behaviour the rank of one who prays during the night and observes fasting during the day.\"\n[Abu Dawud].",
+        "heading": "Chapter: Good Conduct",
+        "narrator": "'Aishah (May Allah be pleased with her) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 628",
+      "inBookRef": "Introduction, Hadith 628",
+      "gradeArabic": ""
+    },
+    {
+      "id": 629,
+      "hadithNumber": "629",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبى أمامه الباهلى رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ “أنا زعيم ببيت في ربض الجنة لمن ترك المراء، وإن كان محقاً، وببيت في وسط الجنة لمن ترك الكذب، وإن كان مازحاً، وببيت في أعلى الجنة لمن حسن خلقه” ‏(‏‏(‏حديث صحيح رواه أبو داود بإسناد صحيح‏)‏‏)‏‏.‏",
+        "heading": "- باب حسن الخلق"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"I guarantee a house in Jannah for one who gives up arguing, even if he is in the right; and I guarantee a home in the middle of Jannah for one who abandons lying even for the sake of fun; and I guarantee a house in the highest part of Jannah for one who has good manners.\"\n[Abu Dawud].",
+        "heading": "Chapter: Good Conduct",
+        "narrator": "Abu Umamah Al-Bahili (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 629",
+      "inBookRef": "Introduction, Hadith 629",
+      "gradeArabic": ""
+    },
+    {
+      "id": 630,
+      "hadithNumber": "630",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن جابر رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ “إن من أحبكم إلي، وأقربكم منى مجلساً يوم القيامة أحاسنكم أخلاقاً، وإن أبغضكم إلي وأبعدكم مني يوم القيامة، الثرثارون والمتشدقون والمتفيهقون” قالوا‏:‏ يا رسول الله قد علمنا “الثرثارون والمتشدون” فما المتفيهقون‏؟‏ قال‏:‏ “المتكبرون” ‏(‏‏(‏رواه الترمذي وقال‏:‏ حديث حسن‏)‏‏)‏‏.‏\n‏\"‏الثرثار‏\"‏‏:‏ هو كثير الكلام تكلفاً‏.‏ ‏\"‏والمتشدق‏\"‏‏:‏ المتطاول على الناس بكلامه، ويتكلم بملء فيه تصافحاً وتعظيماً لكلامه؛ “والمتفيهق” ‏:‏أصله من الفهق، وهو الامتلاء، وهو الذى يملأ فمه بالكلام، ويتوسع فيه ويغرب به تكبراً واتفاعاً، وإظهاراً للفضيلة على غيره‏.‏\nوروى الترمذي عن عبد الله بن المبارك رحمه الله في تفسير حسن الخلق قال‏:‏ هو طلاقة الوجه، وبذل المعروف، وكف الأذى‏.‏",
+        "heading": "- باب حسن الخلق"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"The dearest and nearest among you to me on the Day of Resurrection will be one who is the best of you in manners; and the most abhorrent among you to me and the farthest of you from me will be the pompous, the garrulous, and Al-Mutafaihiqun.\" The Companions asked him: \"O Messenger of Allah! We know about the pompous and the garrulous, but we do not know who Al-Mutafaihiqun are.\" He replied: \"The arrogant people.\"\n[At-Tirmidhi, who classified it as Hadith Hasan].",
+        "heading": "Chapter: Good Conduct",
+        "narrator": "Jabir (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 630",
+      "inBookRef": "Introduction, Hadith 630",
+      "gradeArabic": ""
+    },
+    {
+      "id": 631,
+      "hadithNumber": "631",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن عباس رضي الله عنهما قال‏:‏ قال رسول الله صلى الله عليه وسلم لأشج عبد القيس‏:‏ “إن فيك خصلتين يحبهما الله‏:‏ الحلم والأناة”‏.‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب الحلم والأناة والرفق"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said to Ashaj Abdul-Qais (May Allah be pleased with him), \"You possess two qualities that Allah loves. These are clemency and tolerance.\"\n[Muslim].",
+        "heading": "Chapter: Clemency, Tolerance and Gentleness",
+        "narrator": "Ibn 'Abbas (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 631",
+      "inBookRef": "Introduction, Hadith 631",
+      "gradeArabic": ""
+    },
+    {
+      "id": 632,
+      "hadithNumber": "632",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عائشة رضي الله عنها قالت‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ “ إن الله رفيق يحب الرفق في الأمر كله” ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب الحلم والأناة والرفق"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Allah is Forbearer and loves forbearance in all matters.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Clemency, Tolerance and Gentleness",
+        "narrator": "'Aishah (May Allah be pleased with her) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 632",
+      "inBookRef": "Introduction, Hadith 632",
+      "gradeArabic": ""
+    },
+    {
+      "id": 633,
+      "hadithNumber": "633",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنها أن النبى صلى الله عليه وسلم قال‏:‏ ‏ \"‏ إن الله رفيق يحب الرفق، ويعطى على الرفق ما لا يعطى على العنف ومالا يعطى على ما سواه‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب الحلم والأناة والرفق"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"Allah is Forbearer and He loves forbearance, and rewards for forbearance while He does not reward severity, and does not give for any thing besides it (forbearance).\"\n[Muslim]",
+        "heading": "Chapter: Clemency, Tolerance and Gentleness",
+        "narrator": "'Aishah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 633",
+      "inBookRef": "Introduction, Hadith 633",
+      "gradeArabic": ""
+    },
+    {
+      "id": 634,
+      "hadithNumber": "634",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنها أن النبى صلى الله عليه وسلم قال‏:‏ “إن الرفق لا يكون في شئ إلا زانه، ولا ينزع من شئ إلا شانه” ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب الحلم والأناة والرفق"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"Whenever forbearance is added to something, it adorns it; and whenever it is withdrawn from something, it leaves it defective.\"\n[Muslim].",
+        "heading": "Chapter: Clemency, Tolerance and Gentleness",
+        "narrator": "'Aishah (May Allah be pleased with her) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 634",
+      "inBookRef": "Introduction, Hadith 634",
+      "gradeArabic": ""
+    },
+    {
+      "id": 635,
+      "hadithNumber": "635",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبى هريرة رضي الله عنه قال‏:‏ بال أعرابى في المسجد فقام الناس إليه ليقعوا فيه، فقال النبى صلى الله عليه وسلم‏:‏ “دعوه وأريقوا على بوله سجلاً من ماء، أو ذنوباً من ماء، فإنما بعثتم ميسرين ولم تبعثوا معسرين” ‏(‏‏(‏رواه البخارى‏)‏‏)‏‏.‏",
+        "heading": "- باب الحلم والأناة والرفق"
+      },
+      "english": {
+        "hadith": "A bedouin urinated in the mosque and some people rushed to beat him up. The Prophet (ﷺ) said: \"Leave him alone and pour a bucket of water over it. You have been sent to make things easy and not to make them difficult.\"\n[Al-Bukhari].",
+        "heading": "Chapter: Clemency, Tolerance and Gentleness",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 635",
+      "inBookRef": "Introduction, Hadith 635",
+      "gradeArabic": ""
+    },
+    {
+      "id": 636,
+      "hadithNumber": "636",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أنس رضي الله عنه عن النبى صلى الله عليه وسلم قال‏:‏ “يسروا ولا تعسروا وبشروا ولا تنفروا ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب الحلم والأناة والرفق"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"Make things easy and do not make them difficult, cheer the people up by conveying glad tidings to them and do not repulse (them).\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Clemency, Tolerance and Gentleness",
+        "narrator": "Anas (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 636",
+      "inBookRef": "Introduction, Hadith 636",
+      "gradeArabic": ""
+    },
+    {
+      "id": 637,
+      "hadithNumber": "637",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن جرير بن عبد الله رضي الله عنه قال‏:‏ سمعت رسول الله صلى الله عليه وسلم يقول‏:‏ “من يحرم الرفق يحرم الخير كله” ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب الحلم والأناة والرفق"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"He who is deprived of forbearance and gentleness is, in fact, deprived of all good.\"\n[Muslim].",
+        "heading": "Chapter: Clemency, Tolerance and Gentleness",
+        "narrator": "Jarir bin 'Abdullah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 637",
+      "inBookRef": "Introduction, Hadith 637",
+      "gradeArabic": ""
+    },
+    {
+      "id": 638,
+      "hadithNumber": "638",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبى هريرة رضي الله عنه أن رجلاً قال للنبى صلى الله عليه وسلم‏:‏ أوصنى قال‏:‏ “لا تغضب” فردد مراراً، قال‏:‏ “لا تغضب”‏.‏ ‏(‏‏(‏رواه البخارى‏)‏‏)‏‏.‏",
+        "heading": "- باب الحلم والأناة والرفق"
+      },
+      "english": {
+        "hadith": "A man asked the Prophet (ﷺ) to give him advice, and he (ﷺ) said, \"Do not get angry.\" The man repeated that several times and he (ﷺ) replied (every time), \"Do not get angry.\"\n[Al- Bukhari].",
+        "heading": "Chapter: Clemency, Tolerance and Gentleness",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 638",
+      "inBookRef": "Introduction, Hadith 638",
+      "gradeArabic": ""
+    },
+    {
+      "id": 639,
+      "hadithNumber": "639",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبى يعلى شداد بن أوس رضي الله عنه، عن رسول الله صلى الله عليه وسلم قال‏:‏ “إن الله كتب الإحسان على كل شئ، فإذا قتلتم فأحسنوا القتلة وإذا ذبحتم فأحسنوا الذبحة، وليحد أحدكم شفرته وليرح ذبيحته” ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب الحلم والأناة والرفق"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"Verily Allah has prescribed Ihsan (kindness) for everything. So when you kill, you must make the killing in the best manner; when you slaughter, make your slaughter in the best manner. Let one of you sharpen his knife and give ease to his animal (in order to reduce his pain).\"\n[Muslim].",
+        "heading": "Chapter: Clemency, Tolerance and Gentleness",
+        "narrator": "Abu Ya'la Shaddad bin 'Aus (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 639",
+      "inBookRef": "Introduction, Hadith 639",
+      "gradeArabic": ""
+    },
+    {
+      "id": 640,
+      "hadithNumber": "640",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن عائشة رضي الله عنها قالت‏:‏ ما خير رسول الله صلى الله عليه وسلم بين أمرين قط إلا أخذ أيسرهما، ما لم يكن إثماً، فإن كان إثماً، كان أبعد الناس منه، وما انتقم رسول الله صلى الله عليه وسلم لنفسه في شئ قط، إلا أن تنتهك حرمة الله، فينتقم لله تعالى‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏",
+        "heading": "- باب الحلم والأناة والرفق"
+      },
+      "english": {
+        "hadith": "Whenever the Prophet (ﷺ) was given a choice between two matters, he would (always) choose the easier as long as it was not sinful to do so; but if it was sinful he was most strict in avoiding it. He never took revenge upon anybody for his own sake; but when Allah's Legal Bindings were outraged, he would take revenge for Allah's sake.\n[Al- Bukhari and Muslim].",
+        "heading": "Chapter: Clemency, Tolerance and Gentleness",
+        "narrator": "'Aishah (May Allah be pleased with her) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 640",
+      "inBookRef": "Introduction, Hadith 640",
+      "gradeArabic": ""
+    },
+    {
+      "id": 641,
+      "hadithNumber": "641",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن مسعود رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ “ألا أخبركم بمن يحرم على النار -أو بمن تحرم عليه النار‏؟‏- تحرم على كل قريب هين لين سهل”‏.‏ ‏(‏‏(‏رواه الترمذي وقال‏:‏ حديث حسن‏)‏‏)‏‏.‏",
+        "heading": "- باب الحلم والأناة والرفق"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"Shall I not tell you whom the (Hell) Fire is forbidden to touch? It is forbidden to touch a man who is always accessible, having polite and tender nature.\"\n[At- Tirmidhi, who classified it as Hadith Hasan].",
+        "heading": "Chapter: Clemency, Tolerance and Gentleness",
+        "narrator": "Ibn Mas'ud (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 641",
+      "inBookRef": "Introduction, Hadith 641",
+      "gradeArabic": ""
+    },
+    {
+      "id": 642,
+      "hadithNumber": "642",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عائشة رضي الله عنها أنها قالت للنبى صلى الله عليه وسلم‏:‏ هل أتى عليك يوم كان أشد من يوم أحد‏؟‏ قال‏:‏ “لقد لقيت من قومك، وكان أشد ما لقيته منهم يوم العقبة، إذ عرضت نفسي على ابن عبد ياليل بن عبد كلال فلم يجبنى إلى ما أردت، فانطلقت وأنا مهموم على وجهى، فلم أستفق إلا وأنا بقرن الثعالب، فرفعت رأسى، فإذا أنا بسحابة قد أظلتنى، فنظرت فإذا فيها جبريل عليه السلام، فنادانى فقال‏:‏ إن الله تعالى قد سمع قول قومك لك، وما ردوا عليك، وقد بعث إليك ملك الجبال لتأمره بما شئت فيهم فنادانى ملك الجبال، فسلم على ثم قال‏:‏ يا محمد إن الله قد سمع قول قومك لك، وأنا ملك الجبال، وقد بعثنى ربى إليك لتأمرنى بأمرك،فما شئت‏:‏ إن شئت أطبقت عليهم الأخشبين” فقال النبى صلى الله عليه وسلم‏:‏ ‏ \"‏بل أرجو أن يخرج من أصلابهم من يعبد الله وحده لا يشرك به شيئاً‏\"‏‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏",
+        "heading": "- باب العفو والإعراض عن الجاهلين"
+      },
+      "english": {
+        "hadith": "I asked the Prophet (ﷺ) \"Have you ever experienced a day harder than the day of the battle of Uhud?\" He replied, \"Indeed, I experienced them (dangers) at the hands of your people (i.e., the disbelievers from amongst the Quraish tribe). The hardest treatment I met from them was on the Day of 'Aqabah when I went to Ibn 'Abd Yalil bin 'Abd Kulal (who was one of the chiefs of Ta'if) with the purpose of inviting him to Islam, but he made no response (to my call). So I departed with deep distress. I did not recover until I arrived at Qarn ath-Tha'alib. There, I raised my head and saw a cloud which had cast its shadow on me. I saw in it Jibril (Gabriel) (ﷺ) who called me and said: 'Indeed, Allah, the Exalted, heard what your people said to you and the response they made to you. And He has sent you the angel in charge of the mountains to order him to do to them what you wish.' Then the angel of the mountains called me, greeted me and said: 'O Muhammad, Allah listened to what your people had said to you. I am the angel of the mountains, and my Rubb has sent me to you so that you may give me your orders. (I will carry out your orders). If you wish I will bring together the two mountains that stand opposite to each other at the extremities of Makkah to crush them in between.\"' But Messenger of Allah (ﷺ) said, \"I rather hope that Allah will raise from among their descendants people as will worship Allah the One, and will not ascribe partners to Him (in worship).\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Forgiveness of the Ignorant",
+        "narrator": "'Aishah (May Allah be pleased with her) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 642",
+      "inBookRef": "Introduction, Hadith 642",
+      "gradeArabic": ""
+    },
+    {
+      "id": 643,
+      "hadithNumber": "643",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنها قالت‏:‏ ما ضرب رسول الله صلى الله عليه وسلم شيئاً قط بيده، ولا امرأة ولا خادماً، إلا أن يجاهد في سبيل الله، وما نيل منه شئ قط فينتقم من صاحبه، إلا أن ينتهك شئ من محارم الله تعالى، فينتقم لله تعالى‏.‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب العفو والإعراض عن الجاهلين"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) never hit anything with his hand neither a servant nor a woman but of course, he did fight in the Cause of Allah. He never took revenge upon anyone for the wrong done to him, but of course, he exacted retribution for the sake of Allah in case the Injunctions of Allah about unlawful acts were violated.\n[Muslim].",
+        "heading": "Chapter: Forgiveness of the Ignorant",
+        "narrator": "'Aishah (May Allah be pleased with her) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 643",
+      "inBookRef": "Introduction, Hadith 643",
+      "gradeArabic": ""
+    },
+    {
+      "id": 644,
+      "hadithNumber": "644",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أنس رضي الله عنه قال‏:‏ كنت أمشى مع رسول الله صلى الله عليه وسلم، وعليه برد نجرانى غليظ الحاشية، فأدركه أعرابى، فجبذه بردائه جبذة شديدة، فنظرت إلى صفحة عاتق النبى صلى الله عليه وسلم، وقد أثرت بها حاشية البرد من شدة فضحك، ثم قال‏:‏ يا محمد مر لى من مال الله الذى عندك، فالتفت إليه فضحك ثم أمر له بعطاء‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏",
+        "heading": "- باب العفو والإعراض عن الجاهلين"
+      },
+      "english": {
+        "hadith": "I was walking with Messenger of Allah (ﷺ) who was wearing a Najrani cloak with a very thick border when a bedouin happened to meet him. He took hold of the side of his cloak and drew it violently. I noticed that the violence of jerk had bruised the neck of Messenger of Allah (ﷺ). The bedouin said: \"O Muhammad! Give me out of Allah's wealth that you possess.\" Messenger of Allah (ﷺ) turned to him and smiled and directed that he should be given something.\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Forgiveness of the Ignorant",
+        "narrator": "Anas (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 644",
+      "inBookRef": "Introduction, Hadith 644",
+      "gradeArabic": ""
+    },
+    {
+      "id": 645,
+      "hadithNumber": "645",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن مسعود رضي الله عنه قال‏:‏ كأنى أنظر إلى رسول الله صلى الله عليه وسلم يحكى نبياً من الأنبياء، صلوات الله وسلامه عليهم، ضربه قومه فأدموه وهو يمسح الدم عن وجهه، ويقول‏:‏ “اللهم اغفر لقومى فإنهم لا يعملون” ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب العفو والإعراض عن الجاهلين"
+      },
+      "english": {
+        "hadith": "I can see the Messenger of Allah (ﷺ) look like one of the Prophets of Allah whose people beat and made him bleed while he was wiping the blood from his face and supplicating: \"O Allah, forgive my people because they know not.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Forgiveness of the Ignorant",
+        "narrator": "Ibn Mas'ud (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 645",
+      "inBookRef": "Introduction, Hadith 645",
+      "gradeArabic": ""
+    },
+    {
+      "id": 646,
+      "hadithNumber": "646",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبى هريرة رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ليس الشديد بالصرعة، إنما الشديد الذى يملك نفسه عند الغضب” ‏(‏‏(‏متفق عليه‏)‏‏)‏",
+        "heading": "- باب العفو والإعراض عن الجاهلين"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"The strong man is not the one who wrestles, but the strong man is in fact the one who controls himself in a fit of rage.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Forgiveness of the Ignorant",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 646",
+      "inBookRef": "Introduction, Hadith 646",
+      "gradeArabic": ""
+    },
+    {
+      "id": 647,
+      "hadithNumber": "647",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبى هريرة رضي الله عنه أن رجلاً قال‏:‏ يا رسول الله إن لى قرابة أصلهم ويقطعونى، وأحسن إليهم ويسيئون إلى، وأحلم عنهم ويجهلون على‏!‏ فقال‏:‏ “لئن كنت كما قلت فكأنما تسفهم المل ولا يزال معك من الله تعالى ظهير عليهم ما دمت على ذلك” ‏(‏‏(‏رواه مسلم‏)‏‏)‏ وقد سبق شرحه في “باب صلة الأرحام”‏.‏",
+        "heading": "- باب احتمال الأذى"
+      },
+      "english": {
+        "hadith": "A man said to Messenger of Allah (ﷺ): \"I have relatives with whom I try to maintain good relationship but they sever relations with me; whom I treat kindly but they treat me badly, with whom I am gentle but they are rough to me.\" He (ﷺ) replied, \"If you are as you have said, then it is as though you are feeding them hot ashes and you will not be without a supporter against them from Allah, as long as you do so.\"\n[Muslim].",
+        "heading": "Chapter: Endurance of Afflictions",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 647",
+      "inBookRef": "Introduction, Hadith 647",
+      "gradeArabic": ""
+    },
+    {
+      "id": 648,
+      "hadithNumber": "648",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبى مسعود عقبة بن عمرو البدرى رضي الله عنه قال‏:‏ جاء رجل إلى النبى صلى الله عليه وسلم، فقال‏:‏ إنى لأتأخر عن صلاة الصبح من أجل فلان مما يطيل بنا‏!‏ فما رأيت النبى صلى الله عليه وسلم غضب في موعظة قط أشد مما غضب يومئذ، فقال‏:‏ “يا أيها الناس‏:‏ إن منكم منفرين، فأيكم أم الناس فليوجز، فإن من ورائه الكبير والصغير وذا الحاجة” ‏(‏‏(‏متفق عليه‏)‏‏)‏",
+        "heading": "- باب الغضب إذا انتهكت حرمات الشرع والانتصار لدين الله تعالى"
+      },
+      "english": {
+        "hadith": "A man came to the Prophet (ﷺ) and said: \"I join the morning Salat late because of so-and-so who leads it and prolongs it.\" (Abu Mas'ud said): I have never seen the Prophet (ﷺ) so angry while giving a speech as he was on that day. He (ﷺ) said, \"Some of you create hatred among the people against faith. Whoever leads Salat (the prayer), should make it brief because the congregation includes old men and youngsters and those who have some urgent work to do.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Indignation against the Transgression of Divine Laws",
+        "narrator": "Abu Mas'ud 'Uqbah bin 'Amr Al-Badri (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 648",
+      "inBookRef": "Introduction, Hadith 648",
+      "gradeArabic": ""
+    },
+    {
+      "id": 649,
+      "hadithNumber": "649",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عائشة رضي الله عنها قالت‏:‏ قدم رسول الله صلى الله عليه وسلم من سفر وقد سترت سهوة لى بقرام فيه تماثيل، فلما رآه رسول الله صلى الله عليه وسلم هتكه وتلون وجهه وقال‏:‏ “يا عائشة‏:‏ أشد الناس عذابا عند الله يوم القيامة الذين يضاهون بخلق الله” ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب الغضب إذا انتهكت حرمات الشرع والانتصار لدين الله تعالى"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) returned once from a journey, and saw a curtain which I had hung along a platform with some pictures on it. The colour of his face changed. He tore it up and said, \"O 'Aishah, the most tormented people on the Day of Resurrection are those who contend with Allah in terms of creation.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Indignation against the Transgression of Divine Laws",
+        "narrator": "'Aishah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 649",
+      "inBookRef": "Introduction, Hadith 649",
+      "gradeArabic": ""
+    },
+    {
+      "id": 650,
+      "hadithNumber": "650",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنها أن قريشاً أهمهم شأن المرأة المخزومية التى سرقت فقالوا‏:‏ من يكلم فيها رسول الله صلى الله عليه وسلم‏؟‏ فقالوا‏:‏ من يجترئ عليه إلا أسامة بن زيد حب رسول الله صلى الله عليه وسلم‏؟‏ فكلمة أسامة، فقال رسول الله صلى الله عليه وسلم‏:‏ “أتشفع في حد من حدود الله تعالى‏؟‏‏!‏” ثم قام فاختطب ثم قال‏:‏ “إنما أهلك من قبلكم أنهم كانوا إذا سرق فيهم الشريف تركوه، وإذا سرق فيهم الضعيف أقاموا عليه الحد‏!‏ وايم الله، لو أن فاطمة بنت محمد سرقت لقطعت يدها” ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب الغضب إذا انتهكت حرمات الشرع والانتصار لدين الله تعالى"
+      },
+      "english": {
+        "hadith": "The Quraish were much worried about the case of a Makhzumiyah woman who had committed theft and wondered who should intercede for her with Messenger of Allah (ﷺ) (so that she would not get punished for her crime). Some said Usamah bin Zaid (May Allah be pleased with him) was his beloved and so he may dare do so. So Usamah(May Allah be pleased with him) spoke to him about that matter and the Prophet (ﷺ) said to him, \"Do you intercede when one of the legal punishments ordained by Allah has been voilated?\" Then he got up and addressed the people saying, \"The people before you were ruined because when a noble person amongst them committed theft, they would leave him, but if a weak person amongst them committed theft, they would execute the legal punishment on him. By Allah, were Fatimah, the daughter of Muhammad, to commit the theft, I would have cut off her hand.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Indignation against the Transgression of Divine Laws",
+        "narrator": "'Aishah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 650",
+      "inBookRef": "Introduction, Hadith 650",
+      "gradeArabic": ""
+    }
+  ]
+}

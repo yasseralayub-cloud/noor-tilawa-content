@@ -1,0 +1,1265 @@
+{
+  "book": {
+    "slug": "malik",
+    "name": "Muwatta Malik",
+    "arabicName": "موطأ مالك",
+    "languagePair": "arabic_english",
+    "hadithCount": 1985
+  },
+  "page": 12,
+  "perPage": 50,
+  "total": 1985,
+  "totalPages": 40,
+  "hadiths": [
+    {
+      "id": 551,
+      "hadithNumber": "544",
+      "chapterId": "16",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ أَبِي النَّضْرِ، مَوْلَى عُمَرَ بْنِ عُبَيْدِ اللَّهِ عَنْ عَائِشَةَ، زَوْجِ النَّبِيِّ صلى الله عليه وسلم أَنَّهَا أَمَرَتْ أَنْ يُمَرَّ عَلَيْهَا بِسَعْدِ بْنِ أَبِي وَقَّاصٍ فِي الْمَسْجِدِ حِينَ مَاتَ لِتَدْعُوَ لَهُ فَأَنْكَرَ ذَلِكَ النَّاسُ عَلَيْهَا فَقَالَتْ عَائِشَةُ مَا أَسْرَعَ النَّاسَ مَا صَلَّى رَسُولُ اللَّهِ صلى الله عليه وسلم عَلَى سُهَيْلِ ابْنِ بَيْضَاءَ إِلاَّ فِي الْمَسْجِدِ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Abu'n Nadr, the mawla of Umar ibn Ubaydullah that A'isha, the wife of the Prophet, may Allah bless him and grant him peace, ordered that the body of Sad ibn Abi Waqqas be brought past her in the mosque so that she could make dua for him. Some people disapproved of her doing that, and she said, \"How hasty people are! The Messenger of Allah, may Allah bless him and grant him peace, only prayed over Suhayl ibn Bayda in the mosque.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الجنائز",
+        "english": "Burials"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 16, Hadith 544",
+      "inBookRef": "Book 16, Hadith 22",
+      "gradeArabic": ""
+    },
+    {
+      "id": 552,
+      "hadithNumber": "545",
+      "chapterId": "16",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ نَافِعٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ، أَنَّهُ قَالَ صُلِّيَ عَلَى عُمَرَ بْنِ الْخَطَّابِ فِي الْمَسْجِدِ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Nafi that Abdullah ibn Umar said, \"The prayer over Umar ibn al-Khattab was done in the mosque.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الجنائز",
+        "english": "Burials"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 16, Hadith 545",
+      "inBookRef": "Book 16, Hadith 23",
+      "gradeArabic": ""
+    },
+    {
+      "id": 553,
+      "hadithNumber": "546",
+      "chapterId": "16",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، أَنَّهُ بَلَغَهُ أَنَّ عُثْمَانَ بْنَ عَفَّانَ، وَعَبْدَ اللَّهِ بْنَ عُمَرَ، وَأَبَا، هُرَيْرَةَ كَانُوا يُصَلُّونَ عَلَى الْجَنَائِزِ بِالْمَدِينَةِ الرِّجَالِ وَالنِّسَاءِ فَيَجْعَلُونَ الرِّجَالَ مِمَّا يَلِي الإِمَامَ وَالنِّسَاءَ مِمَّا يَلِي الْقِبْلَةَ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that he had heard that Uthman ibn Affan and Abdullah ibn Umar and Abu Hurayra used to pray over the dead, both men and women, in Madina. They would put the men nearer to the imam and the women nearer to the qibla.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الجنائز",
+        "english": "Burials"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 16, Hadith 546",
+      "inBookRef": "Book 16, Hadith 24",
+      "gradeArabic": ""
+    },
+    {
+      "id": 554,
+      "hadithNumber": "547",
+      "chapterId": "16",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ نَافِعٍ، أَنَّ عَبْدَ اللَّهِ بْنَ عُمَرَ، كَانَ إِذَا صَلَّى عَلَى الْجَنَائِزِ يُسَلِّمُ حَتَّى يُسْمِعَ مَنْ يَلِيهِ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Nafi that Abdullah ibn Umar, when he prayed over the dead, would say, \"Peace be upon you\" loud enough for whoever was near to him to hear.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الجنائز",
+        "english": "Burials"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 16, Hadith 547",
+      "inBookRef": "Book 16, Hadith 25",
+      "gradeArabic": ""
+    },
+    {
+      "id": 555,
+      "hadithNumber": "548",
+      "chapterId": "16",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ نَافِعٍ، أَنَّ عَبْدَ اللَّهِ بْنَ عُمَرَ، كَانَ يَقُولُ لاَ يُصَلِّي الرَّجُلُ عَلَى الْجَنَازَةِ إِلاَّ وَهُوَ طَاهِرٌ ‏.‏ قَالَ يَحْيَى سَمِعْتُ مَالِكًا يَقُولُ لَمْ أَرَ أَحَدًا مِنْ أَهْلِ الْعِلْمِ يَكْرَهُ أَنْ يُصَلَّى عَلَى وَلَدِ الزِّنَا وَأُمِّهِ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Nafi that Abdullah ibn Umar used to say, \"No-one should pray over a dead person unless he is in wudu.\"\nYahya said that he heard Malik say, \"I have not seen any person of knowledge disapproving of praying over either a child born of adultery or its mother.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الجنائز",
+        "english": "Burials"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 16, Hadith 548",
+      "inBookRef": "Book 16, Hadith 26",
+      "gradeArabic": ""
+    },
+    {
+      "id": 556,
+      "hadithNumber": "549",
+      "chapterId": "16",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، أَنَّهُ بَلَغَهُ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم تُوُفِّيَ يَوْمَ الاِثْنَيْنِ وَدُفِنَ يَوْمَ الثُّلاَثَاءِ وَصَلَّى النَّاسُ عَلَيْهِ أَفْذَاذًا لاَ يَؤُمُّهُمْ أَحَدٌ ‏.‏ فَقَالَ نَاسٌ يُدْفَنُ عِنْدَ الْمِنْبَرِ ‏.‏ وَقَالَ آخَرُونَ يُدْفَنُ بِالْبَقِيعِ ‏.‏ فَجَاءَ أَبُو بَكْرٍ الصِّدِّيقُ فَقَالَ سَمِعْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ ‏ \"‏ مَا دُفِنَ نَبِيٌّ قَطُّ إِلاَّ فِي مَكَانِهِ الَّذِي تُوُفِّيَ فِيهِ ‏\"‏ ‏.‏ فَحُفِرَ لَهُ فِيهِ فَلَمَّا كَانَ عِنْدَ غُسْلِهِ أَرَادُوا نَزْعَ قَمِيصِهِ فَسَمِعُوا صَوْتًا يَقُولُ لاَ تَنْزِعُوا الْقَمِيصَ فَلَمْ يُنْزَعِ الْقَمِيصُ وَغُسِّلَ وَهُوَ عَلَيْهِ صلى الله عليه وسلم ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that he had heard that the Messenger of Allah, may Allah bless him and grant him peace, died on Monday and was buried on Tuesday and people prayed over him individually with no one leading them. Some people said that he would be buried near the mimbar, and others said that he would be buried in al-Baqi. Abu Bakr as-Siddiq came and said, \"I heard the Messenger of Allah, may Allah bless him and grant him peace, say, 'No prophet was ever buried except in the place where he died.' \"So a grave was dug for him there. When he was about to be washed they wished to take off his shirt but they heard a voice saying \"Don't take off his shirt,\" so they did not take off his shirt and he was washed with it on, may Allah bless him and grant him peace.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الجنائز",
+        "english": "Burials"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 16, Hadith 549",
+      "inBookRef": "Book 16, Hadith 27",
+      "gradeArabic": ""
+    },
+    {
+      "id": 557,
+      "hadithNumber": "550",
+      "chapterId": "16",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، أَنَّهُ قَالَ كَانَ بِالْمَدِينَةِ رَجُلاَنِ أَحَدُهُمَا يَلْحَدُ وَالآخَرُ لاَ يَلْحَدُ فَقَالُوا أَيُّهُمَا جَاءَ أَوَّلُ عَمِلَ عَمَلَهُ ‏.‏ فَجَاءَ الَّذِي يَلْحَدُ فَلَحَدَ لِرَسُولِ اللَّهِ صلى الله عليه وسلم ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Hisham ibn Urwa that his father said, \"There were two men in Madina, one of whom dug graves with a niche in the side wall for the body, and the other who did not, and they said, 'Whichever one comes first can do the job,' and the one who dug graves with a niche came first and dug the Messenger of Allah's grave, may Allah bless him and grant him peace.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الجنائز",
+        "english": "Burials"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 16, Hadith 550",
+      "inBookRef": "Book 16, Hadith 28",
+      "gradeArabic": ""
+    },
+    {
+      "id": 558,
+      "hadithNumber": "551",
+      "chapterId": "16",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، أَنَّهُ بَلَغَهُ أَنَّ أُمَّ سَلَمَةَ، زَوْجَ النَّبِيِّ صلى الله عليه وسلم كَانَتْ تَقُولُ مَا صَدَّقْتُ بِمَوْتِ النَّبِيِّ صلى الله عليه وسلم حَتَّى سَمِعْتُ وَقْعَ الْكَرَازِينِ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that he had heard that Umm Salama, the wife of the Prophet, may Allah bless him and grant him peace, used to say, \"I did not believe that the Messenger of Allah, may Allah bless him and grant him peace, had died until I heard the pickaxes fall.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الجنائز",
+        "english": "Burials"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 16, Hadith 551",
+      "inBookRef": "Book 16, Hadith 29",
+      "gradeArabic": ""
+    },
+    {
+      "id": 559,
+      "hadithNumber": "552",
+      "chapterId": "16",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، أَنَّ عَائِشَةَ، زَوْجَ النَّبِيِّ صلى الله عليه وسلم قَالَتْ رَأَيْتُ ثَلاَثَةَ أَقْمَارٍ سَقَطْنَ فِي حُجْرَتِي فَقَصَصْتُ رُؤْيَاىَ عَلَى أَبِي بَكْرٍ الصِّدِّيقِ قَالَتْ فَلَمَّا تُوُفِّيَ رَسُولُ اللَّهِ صلى الله عليه وسلم وَدُفِنَ فِي بَيْتِهَا قَالَ لَهَا أَبُو بَكْرٍ هَذَا أَحَدُ أَقْمَارِكِ وَهُوَ خَيْرُهَا ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Yahya ibn Said that A'isha, the wife of the Prophet, may Allah bless him and grant him peace, said, \"I saw three moons fall into my room, and I related my vision to Abu Bakr as-Siddiq. Then, when the Messenger of Allah died, may Allah bless him and grant him peace, and was buried in my house, Abu Bakr said to me, 'This is one of your moons, and he is the best of them.' \"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الجنائز",
+        "english": "Burials"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 16, Hadith 552",
+      "inBookRef": "Book 16, Hadith 30",
+      "gradeArabic": ""
+    },
+    {
+      "id": 560,
+      "hadithNumber": "553",
+      "chapterId": "16",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ غَيْرِ، وَاحِدٍ، مِمَّنْ يَثِقُ بِهِ أَنَّ سَعْدَ بْنَ أَبِي وَقَّاصٍ وَسَعِيدَ بْنَ زَيْدِ بْنِ عَمْرِو بْنِ نُفَيْلٍ تُوُفِّيَا بِالْعَقِيقِ وَحُمِلاَ إِلَى الْمَدِينَةِ وَدُفِنَا بِهَا ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from more than one reliable source that Sad ibn Abi Waqqas and Said ibn Zayd ibn Amr ibn Nufayl died at al-Aqiq and were carried to Madina and buried there.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الجنائز",
+        "english": "Burials"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 16, Hadith 553",
+      "inBookRef": "Book 16, Hadith 31",
+      "gradeArabic": ""
+    },
+    {
+      "id": 561,
+      "hadithNumber": "554",
+      "chapterId": "16",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، أَنَّهُ قَالَ مَا أُحِبُّ أَنْ أُدْفَنَ، بِالْبَقِيعِ لأَنْ أُدْفَنَ بِغَيْرِهِ أَحَبُّ إِلَىَّ مِنْ أَنْ أُدْفَنَ بِهِ إِنَّمَا هُوَ أَحَدُ رَجُلَيْنِ إِمَّا ظَالِمٌ فَلاَ أُحِبُّ أَنْ أُدْفَنَ مَعَهُ وَإِمَّا صَالِحٌ فَلاَ أُحِبُّ أَنْ تُنْبَشَ لِي عِظَامُهُ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Hisham ibn Urwa that his father said, \"I would not want to be buried in al-Baqi. I would prefer to be buried elsewhere. The one who is buried in al-Baqi is one of two people. Either he is unjust (dhalim), and I would not like to be buried with him, or he is salih, and I would not like his bones to be disturbed for me.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الجنائز",
+        "english": "Burials"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 16, Hadith 554",
+      "inBookRef": "Book 16, Hadith 32",
+      "gradeArabic": ""
+    },
+    {
+      "id": 562,
+      "hadithNumber": "555",
+      "chapterId": "16",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ وَاقِدِ بْنِ عَمْرِو بْنِ سَعْدِ بْنِ مُعَاذٍ، عَنْ نَافِعِ بْنِ جُبَيْرِ بْنِ مُطْعِمٍ، عَنْ مَسْعُودِ بْنِ الْحَكَمِ، عَنْ عَلِيِّ بْنِ أَبِي طَالِبٍ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم كَانَ يَقُومُ فِي الْجَنَائِزِ ثُمَّ جَلَسَ بَعْدُ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Yahya ibn Said from Wafid ibn Amr ibn Said ibn Muadh from Nafi ibn Jubayr ibn Mutim from Masud ibn al-Hakam from AIi ibn Abi Talib that the Messenger of Allah, may Allah bless him and grant him peace, used to stand up when a funeral procession passed by, and then sit down again afterwards.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الجنائز",
+        "english": "Burials"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 16, Hadith 555",
+      "inBookRef": "Book 16, Hadith 33",
+      "gradeArabic": ""
+    },
+    {
+      "id": 563,
+      "hadithNumber": "556",
+      "chapterId": "16",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، أَنَّهُ بَلَغَهُ أَنَّ عَلِيَّ بْنَ أَبِي طَالِبٍ، كَانَ يَتَوَسَّدُ الْقُبُورَ وَيَضْطَجِعُ عَلَيْهَا ‏.‏ قَالَ مَالِكٌ وَإِنَّمَا نُهِيَ عَنِ الْقُعُودِ عَلَى الْقُبُورِ فِيمَا نُرَى لِلْمَذَاهِبِ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "ahya related to me from Malik that he had heard that AIi ibn Abi Talib used to rest his head on graves and lie on them.\nMalik said, \"As far as we can see ,it is only forbidden to sit on graves to relieve oneself.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الجنائز",
+        "english": "Burials"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 16, Hadith 556",
+      "inBookRef": "Book 16, Hadith 34",
+      "gradeArabic": ""
+    },
+    {
+      "id": 564,
+      "hadithNumber": "557",
+      "chapterId": "16",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ أَبِي بَكْرِ بْنِ عُثْمَانَ بْنِ سَهْلِ بْنِ حُنَيْفٍ، أَنَّهُ سَمِعَ أَبَا أُمَامَةَ بْنَ سَهْلِ بْنِ حُنَيْفٍ، يَقُولُ كُنَّا نَشْهَدُ الْجَنَائِزَ فَمَا يَجْلِسُ آخِرُ النَّاسِ حَتَّى يُؤْذَنُوا ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Abu Bakr ibn Uthman ibn Sahl ibn Hunayf that he had heard Abu Umama ibn Sahl ibn Hunayf say, \"We used to attend funeral processions, and the last of the people would not sit until they had been given permission .\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الجنائز",
+        "english": "Burials"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 16, Hadith 557",
+      "inBookRef": "Book 16, Hadith 35",
+      "gradeArabic": ""
+    },
+    {
+      "id": 565,
+      "hadithNumber": "558",
+      "chapterId": "16",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ عَبْدِ اللَّهِ بْنِ عَبْدِ اللَّهِ بْنِ جَابِرِ بْنِ عَتِيكٍ، عَنْ عَتِيكِ بْنِ الْحَارِثِ، - وَهُوَ جَدُّ عَبْدِ اللَّهِ بْنِ عَبْدِ اللَّهِ بْنِ جَابِرٍ أَبُو أُمِّهِ - أَنَّهُ أَخْبَرَهُ أَنَّ جَابِرَ بْنَ عَتِيكٍ أَخْبَرَهُ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم جَاءَ يَعُودُ عَبْدَ اللَّهِ بْنَ ثَابِتٍ فَوَجَدَهُ قَدْ غُلِبَ عَلَيْهِ فَصَاحَ بِهِ فَلَمْ يُجِبْهُ فَاسْتَرْجَعَ رَسُولُ اللَّهِ صلى الله عليه وسلم وَقَالَ ‏\"‏ غُلِبْنَا عَلَيْكَ يَا أَبَا الرَّبِيعِ ‏\"‏ ‏.‏ فَصَاحَ النِّسْوَةُ وَبَكَيْنَ فَجَعَلَ جَابِرٌ يُسَكِّتُهُنَّ ‏.‏ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏\"‏ دَعْهُنَّ فَإِذَا وَجَبَ فَلاَ تَبْكِيَنَّ بَاكِيَةٌ ‏\"‏ ‏.‏ قَالُوا يَا رَسُولَ اللَّهِ وَمَا الْوُجُوبُ قَالَ ‏\"‏ إِذَا مَاتَ ‏\"‏ ‏.‏ فَقَالَتِ ابْنَتُهُ وَاللَّهِ إِنْ كُنْتُ لأَرْجُو أَنْ تَكُونَ شَهِيدًا فَإِنَّكَ كُنْتَ قَدْ قَضَيْتَ جِهَازَكَ ‏.‏ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏\"‏ إِنَّ اللَّهَ قَدْ أَوْقَعَ أَجْرَهُ عَلَى قَدْرِ نِيَّتِهِ وَمَا تَعُدُّونَ الشَّهَادَةَ ‏\"‏ ‏.‏ قَالُوا الْقَتْلُ فِي سَبِيلِ اللَّهِ ‏.‏ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏\"‏ الشُّهَدَاءُ سَبْعَةٌ سِوَى الْقَتْلِ فِي سَبِيلِ اللَّهِ الْمَطْعُونُ شَهِيدٌ وَالْغَرِقُ شَهِيدٌ وَصَاحِبُ ذَاتِ الْجَنْبِ شَهِيدٌ وَالْمَبْطُونُ شَهِيدٌ وَالْحَرِقُ شَهِيدٌ وَالَّذِي يَمُوتُ تَحْتَ الْهَدْمِ شَهِيدٌ وَالْمَرْأَةُ تَمُوتُ بِجُمْعٍ شَهِيدٌ ‏\"‏ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Abdullah ibn Abdullah ibn Jabir ibn Atik that Atik ibn al-Harith, the grandfather of Abdullah ibn Abdullah ibn Jabir on his mother's side, told him that Jabir ibn Atik had told him that the Messenger of Allah, may Allah bless him and grant him peace, came to visit Abdullah ibn Thabit and found him in his death-throes. He called to him but he did not reply. The Messenger of Allah, may Allah bless him and grant him peace, said, \"We belong to Allah, and to Him we are returning,\" and added, \"You are being taken from us, Abur-Rabi`.\" The women cried out and wept, and Jabir began to silence them. The Messenger of Allah, may Allah bless him and grant him peace, said, \"Leave them, and when the necessary time comes, none of the women should cry.\" They said, \"Messenger of Allah, what is the necessary time?\" and he replied, \"When he dies.\" The dying man's daughter said, \"By Allah, I hope that you will be a martyr, for you have completed your preparations for battle,\" and the Messenger of Allah, may Allah bless him and grant him peace, said, \"Allah has made his reward fall according to his intention. What do you consider dying a martyr to be?\" They said, \"Death in the way of Allah.\" The Messenger of Allah, may Allah bless him and grant him peace, said, \"There are seven kinds of martyr other than those killed in the way of Allah. Someone who is killed by the plague is a martyr, someone who drowns is a martyr, someone who dies of pleurisy is a martyr, someone who dies of a disease of the belly is a martyr, someone who dies by fire is a martyr, someone who dies under a falling building is a martyr and a woman who dies in childbirth is a martyr.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الجنائز",
+        "english": "Burials"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 16, Hadith 558",
+      "inBookRef": "Book 16, Hadith 36",
+      "gradeArabic": ""
+    },
+    {
+      "id": 566,
+      "hadithNumber": "559",
+      "chapterId": "16",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ عَبْدِ اللَّهِ بْنِ أَبِي بَكْرٍ، عَنْ أَبِيهِ، عَنْ عَمْرَةَ بِنْتِ عَبْدِ الرَّحْمَنِ، أَنَّهَا أَخْبَرَتْهُ أَنَّهَا، سَمِعَتْ عَائِشَةَ أُمَّ الْمُؤْمِنِينَ، تَقُولُ وَذُكِرَ لَهَا أَنَّ عَبْدَ اللَّهِ بْنَ عُمَرَ يَقُولُ إِنَّ الْمَيِّتَ لَيُعَذَّبُ بِبُكَاءِ الْحَىِّ ‏.‏ فَقَالَتْ عَائِشَةُ يَغْفِرُ اللَّهُ لأَبِي عَبْدِ الرَّحْمَنِ أَمَا إِنَّهُ لَمْ يَكْذِبْ وَلَكِنَّهُ نَسِيَ أَوْ أَخْطَأَ إِنَّمَا مَرَّ رَسُولُ اللَّهِ صلى الله عليه وسلم بِيَهُودِيَّةٍ يَبْكِي عَلَيْهَا أَهْلُهَا فَقَالَ ‏ \"‏ إِنَّكُمْ لَتَبْكُونَ عَلَيْهَا وَإِنَّهَا لَتُعَذَّبُ فِي قَبْرِهَا ‏\"‏ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Abdullah ibn Abi Bakr from his father that Amra bint Abd ar-Rahman told him that she had heard A'isha, the umm al-muminin, say (when it was mentioned to her that Abdullah ibn Umar used to say, \"The dead are tormented by the weeping of the living\"), \"May Allah forgive Abu Abd ar-Rahman. Of course he has not lied, but he has forgotten, or made a mistake. The Messenger of Allah, may Allah bless him and grant him peace, passed by a jewish woman whose family were crying over her and he said, 'You are crying over her, and she is being tormented in her grave. ' \"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الجنائز",
+        "english": "Burials"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 16, Hadith 559",
+      "inBookRef": "Book 16, Hadith 37",
+      "gradeArabic": ""
+    },
+    {
+      "id": 567,
+      "hadithNumber": "560",
+      "chapterId": "16",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ لاَ يَمُوتُ لأَحَدٍ مِنَ الْمُسْلِمِينَ ثَلاَثَةٌ مِنَ الْوَلَدِ فَتَمَسَّهُ النَّارُ إِلاَّ تَحِلَّةَ الْقَسَمِ ‏\"‏ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Ibn Shihab from Said ibn al- Musayyab from Abu Hurayra that the Messenger of Allah, may Allah bless him and grant him peace, said, \"No muslim who has three children die will be touched by the Fire except to fulfil Allah's oath.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الجنائز",
+        "english": "Burials"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 16, Hadith 560",
+      "inBookRef": "Book 16, Hadith 38",
+      "gradeArabic": ""
+    },
+    {
+      "id": 568,
+      "hadithNumber": "561",
+      "chapterId": "16",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ مُحَمَّدِ بْنِ أَبِي بَكْرِ بْنِ عَمْرِو بْنِ حَزْمٍ، عَنْ أَبِيهِ، عَنْ أَبِي النَّضْرِ السَّلَمِيِّ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏\"‏ لاَ يَمُوتُ لأَحَدٍ مِنَ الْمُسْلِمِينَ ثَلاَثَةٌ مِنَ الْوَلَدِ فَيَحْتَسِبُهُمْ إِلاَّ كَانُوا جُنَّةً مِنَ النَّارِ ‏\"‏ ‏.‏ فَقَالَتِ امْرَأَةٌ عِنْدَ رَسُولِ اللَّهِ صلى الله عليه وسلم يَا رَسُولَ اللَّهِ أَوِ اثْنَانِ قَالَ ‏\"‏ أَوِ اثْنَانِ ‏\"‏ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Muhammad ibn Abi Bakr ibn Amr ibn Hazm from his father from Abu'n-Nadr as-Salami that the Messenger of Allah, may Allah bless him and grant him peace, said, \"If three of a muslim's children die, and he remains content with that, they will be a protection for him from the Fire.\" A woman who was with the Messenger of Allah, may Allah bless him and grant him peace, said, \"Or two, Messengerof Allah?\", and he said, \"Or two.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الجنائز",
+        "english": "Burials"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 16, Hadith 561",
+      "inBookRef": "Book 16, Hadith 39",
+      "gradeArabic": ""
+    },
+    {
+      "id": 569,
+      "hadithNumber": "562",
+      "chapterId": "16",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، أَنَّهُ بَلَغَهُ عَنْ أَبِي الْحُبَابِ، سَعِيدِ بْنِ يَسَارٍ عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ مَا يَزَالُ الْمُؤْمِنُ يُصَابُ فِي وَلَدِهِ وَحَامَّتِهِ حَتَّى يَلْقَى اللَّهَ وَلَيْسَتْ لَهُ خَطِيئَةٌ ‏\"‏ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that he had heard from Abu'l-Hubab Said ibn Yasar from Abu Hurayra that the Messenger of Allah, may Allah bless him and grant him peace, said, \"The mumin continues to be struck by misfortune in his children and close friends until he meets Allah with no wrong actions.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الجنائز",
+        "english": "Burials"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 16, Hadith 562",
+      "inBookRef": "Book 16, Hadith 40",
+      "gradeArabic": ""
+    },
+    {
+      "id": 570,
+      "hadithNumber": "563",
+      "chapterId": "16",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ الْقَاسِمِ بْنِ مُحَمَّدِ بْنِ أَبِي بَكْرٍ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ لِيُعَزِّ الْمُسْلِمِينَ فِي مَصَائِبِهِمُ الْمُصِيبَةُ بِي ‏\"‏ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Abd ar-Rahman ibn al-Qasim ibn Muhammad ibn Abi Bakr that the Messenger of Allah, may Allah bless him and grant him peace, said, \"Let the misfortune that befalls me be a comfort to the Muslims in their misfortunes.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الجنائز",
+        "english": "Burials"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 16, Hadith 563",
+      "inBookRef": "Book 16, Hadith 41",
+      "gradeArabic": ""
+    },
+    {
+      "id": 571,
+      "hadithNumber": "564",
+      "chapterId": "16",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ رَبِيعَةَ بْنِ أَبِي عَبْدِ الرَّحْمَنِ، عَنْ أُمِّ سَلَمَةَ، زَوْجِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ مَنْ أَصَابَتْهُ مُصِيبَةٌ فَقَالَ كَمَا أَمَرَ اللَّهُ (إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ) اللَّهُمَّ أْجُرْنِي فِي مُصِيبَتِي وَأَعْقِبْنِي خَيْرًا مِنْهَا إِلَّا فَعَلَ اللَّهُ ذَلِكَ بِهِ قَالَتْ أُمُّ سَلَمَةَ فَلَمَّا تُوُفِّيَ أَبُو سَلَمَةَ قُلْتُ ذَلِكَ ثُمَّ قُلْتُ وَمَنْ خَيْرٌ مِنْ أَبِي سَلَمَةَ فَأَعْقَبَهَا اللَّهُ رَسُولَهُ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَتَزَوَّجَهَا",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Rabia ibn Abi Abd ar-Rahman from Umm Salama, the wife of the Prophet may Allah bless him and grant him peace, that the Messenger of Allah, may Allah bless him and grant him peace, said, \"If a misfortune befalls some one and he says, as Allah has ordered, 'We belong to Allah and to Him we are returning. O Allah, reward me in my misfortune and give me better than it afterwards,' Allah will do that for him\" (Inna lillahi wa inna ilayhi rajiun. Allahumma' jurniy fi musiybatiy, wa a qibhiy khayran minha, illa faala 'llahu dhalika bihi.).\nUmm Salama said, \"When Abu Salama died I said that, and then I said, 'Who is better than Abu Salama?' \" And then Allah left her the Messenger of Allah, may Allah bless him and grant him peace, and he married her.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الجنائز",
+        "english": "Burials"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 16, Hadith 564",
+      "inBookRef": "Book 16, Hadith 42",
+      "gradeArabic": ""
+    },
+    {
+      "id": 572,
+      "hadithNumber": "565",
+      "chapterId": "16",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنِ الْقَاسِمِ بْنِ مُحَمَّدٍ، أَنَّهُ قَالَ هَلَكَتِ امْرَأَةٌ لِي فَأَتَانِي مُحَمَّدُ بْنُ كَعْبٍ الْقُرَظِيُّ يُعَزِّينِي بِهَا فَقَالَ إِنَّهُ كَانَ فِي بَنِي إِسْرَائِيلَ رَجُلٌ فَقِيهٌ عَالِمٌ عَابِدٌ مُجْتَهِدٌ وَكَانَتْ لَهُ امْرَأَةٌ - وَكَانَ بِهَا مُعْجَبًا وَلَهَا مُحِبًّا - فَمَاتَتْ فَوَجَدَ عَلَيْهَا وَجْدًا شَدِيدًا وَلَقِيَ عَلَيْهَا أَسَفًا حَتَّى خَلاَ فِي بَيْتٍ وَغَلَّقَ عَلَى نَفْسِهِ وَاحْتَجَبَ مِنَ النَّاسِ فَلَمْ يَكُنْ يَدْخُلُ عَلَيْهِ أَحَدٌ وَإِنَّ امْرَأَةً سَمِعَتْ بِهِ فَجَاءَتْهُ فَقَالَتْ إِنَّ لِي إِلَيْهِ حَاجَةً أَسْتَفْتِيهِ فِيهَا لَيْسَ يُجْزِينِي فِيهَا إِلاَّ مُشَافَهَتُهُ فَذَهَبَ النَّاسُ وَلَزِمَتْ بَابَهُ وَقَالَتْ مَا لِي مِنْهُ بُدٌّ ‏.‏ فَقَالَ لَهُ قَائِلٌ إِنَّ هَا هُنَا امْرَأَةً أَرَادَتْ أَنْ تَسْتَفْتِيَكَ وَقَالَتْ إِنْ أَرَدْتُ إِلاَّ مُشَافَهَتَهُ وَقَدْ ذَهَبَ النَّاسُ وَهِيَ لاَ تُفَارِقُ الْبَابَ ‏.‏ فَقَالَ ائْذَنُوا لَهَا ‏.‏ فَدَخَلَتْ عَلَيْهِ فَقَالَتْ إِنِّي جِئْتُكَ أَسْتَفْتِيكَ فِي أَمْرٍ ‏.‏ قَالَ وَمَا هُوَ قَالَتْ إِنِّي اسْتَعَرْتُ مِنْ جَارَةٍ لِي حَلْيًا فَكُنْتُ أَلْبَسُهُ وَأُعِيرُهُ زَمَانًا ثُمَّ إِنَّهُمْ أَرْسَلُوا إِلَىَّ فِيهِ أَفَأُؤَدِّيهِ إِلَيْهِمْ فَقَالَ نَعَمْ وَاللَّهِ ‏.‏ فَقَالَتْ إِنَّهُ قَدْ مَكَثَ عِنْدِي زَمَانًا ‏.‏ فَقَالَ ذَلِكَ أَحَقُّ لِرَدِّكِ إِيَّاهُ إِلَيْهِمْ حِينَ أَعَارُوكِيهِ زَمَانًا ‏.‏ فَقَالَتْ أَىْ يَرْحَمُكَ اللَّهُ أَفَتَأْسَفُ عَلَى مَا أَعَارَكَ اللَّهُ ثُمَّ أَخَذَهُ مِنْكَ وَهُوَ أَحَقُّ بِهِ مِنْكَ فَأَبْصَرَ مَا كَانَ فِيهِ وَنَفَعَهُ اللَّهُ بِقَوْلِهَا ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Yahya ibn Said that al-Qasim ibn Muhammad said, \"One of my wives died and Muhammad ibn Kab al Quradhi came to console me about her. He told me of one among the Bani Israil who was a diligent, worshipping, knowing and understanding man who had a wife that he admired and loved, and she died. He grieved over her intensely and lamented her until he withdrew into a house and locked himself in, hidden from everyone, and no-one visited him. A woman heard about him and went to him, saying, 'I need him to give me an opinion. Nothing will satisfy me except what he says about it.' Everyone went away, but she stuck to his door and said, 'I must see him.' Someone said to him, 'There is a woman who wishes to ask your opinion about something,' and she insisted, 'I will only talk to him about it.' When everyone had gone away, and she still had not left his door, he said, 'Let her in.' So she went in and saw him and said, 'I have come to ask your opinion about something.' He said, 'What is it?' She said, 'I borrowed a piece of jewellery from a neighbour of mine, and I have worn it and used it for a long time. Then they sent to me for it. Should I let them have it back?' He said, 'Yes, by Allah.' She said, 'I have had it for a long time.' He said, 'It is more correct for you to return it to them, since they have lent it to you for such a long time.' She said, 'Yes. May Allah have mercy on you. Do you then grieve over what Allah has lent you and then taken from you, when He has a greater right to it than you?' Then he saw the situation he was in, and Allah helped him by her words.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الجنائز",
+        "english": "Burials"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 16, Hadith 565",
+      "inBookRef": "Book 16, Hadith 43",
+      "gradeArabic": ""
+    },
+    {
+      "id": 573,
+      "hadithNumber": "566",
+      "chapterId": "16",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ أَبِي الرِّجَالِ، مُحَمَّدِ بْنِ عَبْدِ الرَّحْمَنِ عَنْ أُمِّهِ، عَمْرَةَ بِنْتِ عَبْدِ الرَّحْمَنِ أَنَّهُ سَمِعَهَا تَقُولُ، لَعَنَ رَسُولُ اللَّهِ صلى الله عليه وسلم الْمُخْتَفِيَ وَالْمُخْتَفِيَةَ يَعْنِي نَبَّاشَ الْقُبُورِ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that Abu'r-Rijal Muhammad ibn Abd ar-Rahman heard his mother Amra bint Abd ar-Rahman say, \"The Messenger of Allah, may Allah bless him and grant him peace, cursed both men and women who dug up,\" meaning those who dug up graves.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الجنائز",
+        "english": "Burials"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 16, Hadith 566",
+      "inBookRef": "Book 16, Hadith 44",
+      "gradeArabic": ""
+    },
+    {
+      "id": 574,
+      "hadithNumber": "567",
+      "chapterId": "16",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، أَنَّهُ بَلَغَهُ أَنَّ عَائِشَةَ، زَوْجَ النَّبِيِّ صلى الله عليه وسلم كَانَتْ تَقُولُ كَسْرُ عَظْمِ الْمُسْلِمِ مَيْتًا كَكَسْرِهِ وَهُوَ حَىٌّ ‏.‏ تَعْنِي فِي الإِثْمِ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that he had heard that A'isha, the wife of the Prophet, may Allah bless him and grant him peace, used to say, \"Breaking the bone of a muslim when he is dead is like breaking it when he is alive.\" She meant if done in wrong action.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الجنائز",
+        "english": "Burials"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 16, Hadith 567",
+      "inBookRef": "Book 16, Hadith 45",
+      "gradeArabic": ""
+    },
+    {
+      "id": 575,
+      "hadithNumber": "568",
+      "chapterId": "16",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ عَبَّادِ بْنِ عَبْدِ اللَّهِ بْنِ الزُّبَيْرِ، أَنَّ عَائِشَةَ، زَوْجَ النَّبِيِّ صلى الله عليه وسلم أَخْبَرَتْهُ أَنَّهَا سَمِعَتْ رَسُولَ اللَّهِ صلى الله عليه وسلم قَبْلَ أَنْ يَمُوتَ وَهُوَ مُسْتَنِدٌ إِلَى صَدْرِهَا وَأَصْغَتْ إِلَيْهِ يَقُولُ ‏ \"‏ اللَّهُمَّ اغْفِرْ لِي وَارْحَمْنِي وَأَلْحِقْنِي بِالرَّفِيقِ الأَعْلَى ‏\"‏ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Hisham ibn Urwa from Abbad ibn Abdullah ibn az-Zubayr that A'isha, the wife of the Prophet, may Allah bless him and grant him peace, told him that she had heard the Messenger of Allah, may Allah bless him and grant him peace, say before he died, while he was leaning on her breast and she was listening to him, \"O Allah, forgive me and have mercy on me and join me with the highest company.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الجنائز",
+        "english": "Burials"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 16, Hadith 568",
+      "inBookRef": "Book 16, Hadith 46",
+      "gradeArabic": ""
+    },
+    {
+      "id": 576,
+      "hadithNumber": "569",
+      "chapterId": "16",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، أَنَّهُ بَلَغَهُ أَنَّ عَائِشَةَ، قَالَتْ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏\"‏ مَا مِنْ نَبِيٍّ يَمُوتُ حَتَّى يُخَيَّرَ ‏\"‏ ‏.‏ قَالَتْ فَسَمِعْتُهُ يَقُولُ ‏\"‏ اللَّهُمَّ الرَّفِيقَ الأَعْلَى ‏\"‏ ‏.‏ فَعَرَفْتُ أَنَّهُ ذَاهِبٌ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that he heard that A'isha said, \"The Messenger of Allah, may Allah bless him and grant him peace, said, 'No prophet dies until he is given the choice.' \" She continued, \"I heard him say ,'O Allah, the highest company,' and I knew that he was going.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الجنائز",
+        "english": "Burials"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 16, Hadith 569",
+      "inBookRef": "Book 16, Hadith 47",
+      "gradeArabic": ""
+    },
+    {
+      "id": 577,
+      "hadithNumber": "570",
+      "chapterId": "16",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ نَافِعٍ، أَنَّ عَبْدَ اللَّهِ بْنَ عُمَرَ، قَالَ إِنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ إِنَّ أَحَدَكُمْ إِذَا مَاتَ عُرِضَ عَلَيْهِ مَقْعَدُهُ بِالْغَدَاةِ وَالْعَشِيِّ إِنْ كَانَ مِنْ أَهْلِ الْجَنَّةِ فَمِنْ أَهْلِ الْجَنَّةِ وَإِنْ كَانَ مِنْ أَهْلِ النَّارِ فَمِنْ أَهْلِ النَّارِ يُقَالُ لَهُ هَذَا مَقْعَدُكَ حَتَّى يَبْعَثَكَ اللَّهُ إِلَى يَوْمِ الْقِيَامَةِ ‏\"‏ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Nafi that Abdullah ibn Umar said that the Messenger of Allah, may Allah bless him and grant him peace, said, \"When you die, your place will be shown to you in the morning and the evening. If you are one of the people of the Garden, then you will be with the people of the Garden, and if you are one of the people of the Fire, then you will be with the people of the Fire. You will be told, 'This is your place of waiting until Allah raises you on the day of rising.' \"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الجنائز",
+        "english": "Burials"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 16, Hadith 570",
+      "inBookRef": "Book 16, Hadith 48",
+      "gradeArabic": ""
+    },
+    {
+      "id": 578,
+      "hadithNumber": "571",
+      "chapterId": "16",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ أَبِي الزِّنَادِ، عَنِ الأَعْرَجِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ كُلُّ ابْنِ آدَمَ تَأْكُلُهُ الأَرْضُ إِلاَّ عَجْبَ الذَّنَبِ مِنْهُ خُلِقَ وَفِيهِ يُرَكَّبُ ‏\"‏ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Abu'z Zinad from al-Araj from Abu Hurayra that the Messenger of Allah, may Allah bless him and grant him peace, said, \"The earth eats all of the son of Adam except the coccyx. He was created from it, and on it he is built.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الجنائز",
+        "english": "Burials"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 16, Hadith 571",
+      "inBookRef": "Book 16, Hadith 49",
+      "gradeArabic": ""
+    },
+    {
+      "id": 579,
+      "hadithNumber": "572",
+      "chapterId": "16",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِك عَنْ ابْنِ شِهَابٍ عَنْ عَبْدِ الرَّحْمَنِ بْنِ كَعْبِ بْنِ مَالِكٍ الْأَنْصَارِيِّ أَنَّهُ أَخْبَرَهُ أَنَّ أَبَاهُ كَعْبَ بْنَ مَالِكٍ كَانَ يُحَدِّثُ أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ إِنَّمَا نَسَمَةُ الْمُؤْمِنِ طَيْرٌ يَعْلَقُ فِي شَجَرِ الْجَنَّةِ حَتَّى يَرْجِعَهُ اللَّهُ إِلَى جَسَدِهِ يَوْمَ يَبْعَثُهُ",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Ibn Shihab that Abd ar-Rahman ibn Kab ibn Malik al-Ansari told him that his father, Kab ibn Malik, used to relate that the Messenger of Allah, may Allah bless him and grant him peace, said, \"The ruh of the mumin is a bird that sits in the trees of the Garden until Allah returns it to his body on the day He raises him .\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الجنائز",
+        "english": "Burials"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 16, Hadith 572",
+      "inBookRef": "Book 16, Hadith 50",
+      "gradeArabic": ""
+    },
+    {
+      "id": 580,
+      "hadithNumber": "573",
+      "chapterId": "16",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ أَبِي الزِّنَادِ، عَنِ الأَعْرَجِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ قَالَ اللَّهُ تَبَارَكَ وَتَعَالَى إِذَا أَحَبَّ عَبْدِي لِقَائِي أَحْبَبْتُ لِقَاءَهُ وَإِذَا كَرِهَ لِقَائِي كَرِهْتُ لِقَاءَهُ ‏\"‏ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Abu'z Zinad from al-Araj from Abu Hurayra that the Messenger of Allah, may Allah bless him and grant him peace, said, \"Allah, the Blessed and Exalted, said, 'If My slave longs to meet Me, I long to meet him, and if he is averse to meeting Me, I am averse to meeting him.' \"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الجنائز",
+        "english": "Burials"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 16, Hadith 573",
+      "inBookRef": "Book 16, Hadith 51",
+      "gradeArabic": ""
+    },
+    {
+      "id": 581,
+      "hadithNumber": "574",
+      "chapterId": "16",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ أَبِي الزِّنَادِ، عَنِ الأَعْرَجِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ قَالَ رَجُلٌ لَمْ يَعْمَلْ حَسَنَةً قَطُّ لأَهْلِهِ إِذَا مَاتَ فَحَرِّقُوهُ ثُمَّ اذْرُوا نِصْفَهُ فِي الْبَرِّ وَنِصْفَهُ فِي الْبَحْرِ فَوَاللَّهِ لَئِنْ قَدَرَ اللَّهُ عَلَيْهِ لَيُعَذِّبَنَّهُ عَذَابًا لاَ يُعَذِّبُهُ أَحَدًا مِنَ الْعَالَمِينَ ‏.‏ فَلَمَّا مَاتَ الرَّجُلُ فَعَلُوا مَا أَمَرَهُمْ بِهِ فَأَمَرَ اللَّهُ الْبَرَّ فَجَمَعَ مَا فِيهِ وَأَمَرَ الْبَحْرَ فَجَمَعَ مَا فِيهِ ثُمَّ قَالَ لِمَ فَعَلْتَ هَذَا قَالَ مِنْ خَشْيَتِكَ يَا رَبِّ وَأَنْتَ أَعْلَمُ ‏.‏ قَالَ فَغَفَرَ لَهُ ‏\"‏ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Abu'z Zinad from al-Araj from Abu Hurayra that the Messenger of Allah, may Allah bless him and grant him peace, said, \"A man said to his family that he had never done a good action, and that when he died they were to burn him and then scatter half of him on the land and half of him on the sea, and by Allah, if Allah destined it for him He would punish him with a punishment which He had not punished anyone else with in all the worlds. When the man died, they did as he had told them. Then Allah told the land to collect everything that was in it, and told the sea to collect everything that was in it, and then He said to the man, 'Why did you do this?' and he said, 'From fear of You, Lord, and You know best.' \"\nAbu Hurayra added, \"And He forgave him.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الجنائز",
+        "english": "Burials"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 16, Hadith 574",
+      "inBookRef": "Book 16, Hadith 52",
+      "gradeArabic": ""
+    },
+    {
+      "id": 582,
+      "hadithNumber": "575",
+      "chapterId": "16",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ أَبِي الزِّنَادِ، عَنِ الأَعْرَجِ، عَنِ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏:‏ ‏\"‏ كُلُّ مَوْلُودٍ يُولَدُ عَلَى الْفِطْرَةِ فَأَبَوَاهُ يُهَوِّدَانِهِ أَوْ يُنَصِّرَانِهِ، كَمَا تُنَاتَجُ الإِبِلُ مِنْ بَهِيمَةٍ جَمْعَاءَ هَلْ تُحِسُّ فِيهَا مِنْ جَدْعَاءَ ‏\"‏ ‏.‏ قَالُوا ‏:‏ يَا رَسُولَ اللَّهِ أَرَأَيْتَ الَّذِي يَمُوتُ وَهُوَ صَغِيرٌ قَالَ ‏:‏ ‏\"‏ اللَّهُ أَعْلَمُ بِمَا كَانُوا عَامِلِينَ ‏\"‏ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Abu'z Zinad from al-Araj from Abu Hurayra that the Messenger of Allah, may Allah bless him and grant him peace, said, \"Every child is born on the fitra and it is his parents who make him a jew or a christian. Just as a camel is born whole - do you perceive any defect?\" They said, \"Messenger of Allah, what happens to people who die when they are (very) young?\" He said, \"Allah knows best what they used to do.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الجنائز",
+        "english": "Burials"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 16, Hadith 575",
+      "inBookRef": "Book 16, Hadith 53",
+      "gradeArabic": ""
+    },
+    {
+      "id": 583,
+      "hadithNumber": "576",
+      "chapterId": "16",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ أَبِي الزِّنَادِ، عَنِ الأَعْرَجِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏:‏ ‏ \"‏ لاَ تَقُومُ السَّاعَةُ حَتَّى يَمُرَّ الرَّجُلُ بِقَبْرِ الرَّجُلِ فَيَقُولُ يَا لَيْتَنِي مَكَانَهُ ‏\"‏ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Abu'z Zinad from al-Araj from Abu Hurayra that the Messenger of Allah, may Allah bless him and grant him peace, said, \"The Hour will not come until a man passes by the grave of another and says, 'If only I were in his place.' \"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الجنائز",
+        "english": "Burials"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 16, Hadith 576",
+      "inBookRef": "Book 16, Hadith 54",
+      "gradeArabic": ""
+    },
+    {
+      "id": 584,
+      "hadithNumber": "577",
+      "chapterId": "16",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ مُحَمَّدِ بْنِ عَمْرِو بْنِ حَلْحَلَةَ الدِّيلِيِّ، عَنْ مَعْبَدِ بْنِ كَعْبِ بْنِ مَالِكٍ، عَنْ أَبِي قَتَادَةَ بْنِ رِبْعِيٍّ، أَنَّهُ كَانَ يُحَدِّثُ ‏:‏ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم مُرَّ عَلَيْهِ بِجَنَازَةٍ فَقَالَ ‏:‏ ‏\"‏ مُسْتَرِيحٌ وَمُسْتَرَاحٌ مِنْهُ ‏\"‏ ‏.‏ قَالُوا ‏:‏ يَا رَسُولَ اللَّهِ مَا الْمُسْتَرِيحُ وَالْمُسْتَرَاحُ مِنْهُ قَالَ ‏:‏ ‏\"‏ الْعَبْدُ الْمُؤْمِنُ يَسْتَرِيحُ مِنْ نَصَبِ الدُّنْيَا وَأَذَاهَا إِلَى رَحْمَةِ اللَّهِ، وَالْعَبْدُ الْفَاجِرُ يَسْتَرِيحُ مِنْهُ الْعِبَادُ وَالْبِلاَدُ وَالشَّجَرُ وَالدَّوَابُّ ‏\"‏ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Muhammad ibn Amr ibn Halhalaad-Dili from Mabad ibn Kab ibn Malik that Abu Qatada ibn Ribi used to relate that a funeral procession passed by the Messenger of Allah, may Allah bless him and grant him peace, and he said, \"One is relieved and another others are relieved from.\" They said, \"Who is the one relieved and the one from whom others are relieved?\" He said, \"A slave who is mumin is the one who is relieved from the exhaustion and suffering of this world to the mercy of Allah, and a wrong-acting slave is the one from whom people, towns, trees and animals are relieved.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الجنائز",
+        "english": "Burials"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 16, Hadith 577",
+      "inBookRef": "Book 16, Hadith 55",
+      "gradeArabic": ""
+    },
+    {
+      "id": 585,
+      "hadithNumber": "578",
+      "chapterId": "16",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ أَبِي النَّضْرِ، مَوْلَى عُمَرَ بْنِ عُبَيْدِ اللَّهِ أَنَّهُ قَالَ ‏:‏ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم لَمَّا مَاتَ عُثْمَانُ بْنُ مَظْعُونٍ وَمُرَّ بِجَنَازَتِهِ ‏:‏ ‏ \"‏ ذَهَبْتَ وَلَمْ تَلَبَّسْ مِنْهَا بِشَىْءٍ ‏\"‏ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that Abu'n Nadr, the mawla of Umar ibn Ubaydullah, said that the Messenger of Allah, may Allah bless him and grant him peace, said, when Uthman ibn Madhun's funeral procession passed by him, \"You have gone and you were not involved in any of it.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الجنائز",
+        "english": "Burials"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 16, Hadith 578",
+      "inBookRef": "Book 16, Hadith 56",
+      "gradeArabic": ""
+    },
+    {
+      "id": 586,
+      "hadithNumber": "579",
+      "chapterId": "16",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي مَالِكٌ، عَنْ عَلْقَمَةَ بْنِ أَبِي عَلْقَمَةَ، عَنْ أُمِّهِ، أَنَّهَا قَالَتْ سَمِعْتُ عَائِشَةَ، زَوْجَ النَّبِيِّ صلى الله عليه وسلم تَقُولُ ‏:‏ قَامَ رَسُولُ اللَّهِ صلى الله عليه وسلم ذَاتَ لَيْلَةٍ فَلَبِسَ ثِيَابَهُ ثُمَّ خَرَجَ - قَالَتْ - فَأَمَرْتُ جَارِيَتِي بَرِيرَةَ تَتْبَعُهُ، فَتَبِعَتْهُ حَتَّى جَاءَ الْبَقِيعَ، فَوَقَفَ فِي أَدْنَاهُ مَا شَاءَ اللَّهُ أَنْ يَقِفَ، ثُمَّ انْصَرَفَ فَسَبَقَتْهُ بَرِيرَةُ فَأَخْبَرَتْنِي، فَلَمْ أَذْكُرْ لَهُ شَيْئًا حَتَّى أَصْبَحَ ثُمَّ ذَكَرْتُ ذَلِكَ لَهُ فَقَالَ ‏:‏ ‏ \"‏ إِنِّي بُعِثْتُ إِلَى أَهْلِ الْبَقِيعِ لأُصَلِّيَ عَلَيْهِمْ ‏\"‏ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Malik related to me from AIqama ibn Abi Alqama that his mother said that she had heard A'isha, the wife of the Prophet, may Allah bless him and grant him peace, say, \"The Messenger of Allah, may Allah bless him and grant him peace, rose one night and put on his clothes and then went out. I ordered my slave-girl, Barira, to follow him, and she followed him until he got to al-Baqi. He stood near it as long as Allah willed and then he left. Barira arrived back before him and told me and I did not say anything to him until morning, and then I mentioned it to him and he explained, 'I was sent out to the people of al-Baqi to pray for them.' \"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الجنائز",
+        "english": "Burials"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 16, Hadith 579",
+      "inBookRef": "Book 16, Hadith 57",
+      "gradeArabic": ""
+    },
+    {
+      "id": 587,
+      "hadithNumber": "580",
+      "chapterId": "16",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ نَافِعٍ، أَنَّ أَبَا هُرَيْرَةَ، قَالَ ‏:‏ أَسْرِعُوا بِجَنَائِزِكُمْ، فَإِنَّمَا هُوَ خَيْرٌ تُقَدِّمُونَهُ إِلَيْهِ أَوْ شَرٌّ تَضَعُونَهُ عَنْ رِقَابِكُمْ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Nafi that Abu Hurayra said, \"Make your funerals speedy, for it is only good that you are advancing him towards, or evil that you are taking off your necks.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الجنائز",
+        "english": "Burials"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 16, Hadith 580",
+      "inBookRef": "Book 16, Hadith 58",
+      "gradeArabic": ""
+    },
+    {
+      "id": 588,
+      "hadithNumber": "581",
+      "chapterId": "17",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي عَنْ مَالِكٍ، عَنْ عَمْرِو بْنِ يَحْيَى الْمَازِنِيِّ، عَنْ أَبِيهِ، أَنَّهُ قَالَ سَمِعْتُ أَبَا سَعِيدٍ الْخُدْرِيَّ، يَقُولُ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏:‏ ‏ \"‏ لَيْسَ فِيمَا دُونَ خَمْسِ ذَوْدٍ صَدَقَةٌ، وَلَيْسَ فِيمَا دُونَ خَمْسِ أَوَاقٍ صَدَقَةٌ، وَلَيْسَ فِيمَا دُونَ خَمْسَةِ أَوْسُقٍ صَدَقَةٌ ‏\"‏ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Amr ibn Yahya al-Mazini that his father said that he had heard Abu Said al-Khudri say that the Messenger of Allah, may Allah bless him and grant him peace, said, \"There is no zakat on less than five camels, there is no zakat on less than five awaq (two hundred dirhams of pure silver) and there is no zakat on less than five awsuq (three hundred sa).\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الزكاة",
+        "english": "Zakat"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 17, Hadith 581",
+      "inBookRef": "Book 17, Hadith 1",
+      "gradeArabic": ""
+    },
+    {
+      "id": 589,
+      "hadithNumber": "582",
+      "chapterId": "17",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ مُحَمَّدِ بْنِ عَبْدِ اللَّهِ بْنِ عَبْدِ الرَّحْمَنِ بْنِ أَبِي صَعْصَعَةَ الأَنْصَارِيِّ، ثُمَّ الْمَازِنِيِّ عَنْ أَبِيهِ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏:‏ ‏ \"‏ لَيْسَ فِيمَا دُونَ خَمْسَةِ أَوْسُقٍ مِنَ التَّمْرِ صَدَقَةٌ، وَلَيْسَ فِيمَا دُونَ خَمْسِ أَوَاقِيَّ مِنَ الْوَرِقِ صَدَقَةٌ، وَلَيْسَ فِيمَا دُونَ خَمْسِ ذَوْدٍ مِنَ الإِبِلِ صَدَقَةٌ ‏\"‏ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Muhammad ibn Abdullah ibn Abd arRahman ibn Abi Sasaca al-Ansari from al-Mazini from his father from Abu Said al-Khudri that the Messenger of Allah, may Allah bless him and grant him peace, said, \"There is no zakat on less than five awsuq of dates, there is no zakat on less than five awaq of silver and there is no zakat on less than five camels.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الزكاة",
+        "english": "Zakat"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 17, Hadith 582",
+      "inBookRef": "Book 17, Hadith 2",
+      "gradeArabic": ""
+    },
+    {
+      "id": 590,
+      "hadithNumber": "583",
+      "chapterId": "17",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، أَنَّهُ بَلَغَهُ ‏:‏ أَنَّ عُمَرَ بْنَ عَبْدِ الْعَزِيزِ، كَتَبَ إِلَى عَامِلِهِ عَلَى دِمَشْقَ فِي الصَّدَقَةِ ‏:‏ إِنَّمَا الصَّدَقَةُ فِي الْحَرْثِ وَالْعَيْنِ وَالْمَاشِيَةِ ‏.‏ قَالَ مَالِكٌ ‏:‏ وَلاَ تَكُونُ الصَّدَقَةُ إِلاَّ فِي ثَلاَثَةِ أَشْيَاءَ ‏:‏ فِي الْحَرْثِ وَالْعَيْنِ وَالْمَاشِيَةِ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "the produce of ploughed land, gold and silver, and livestock.\"",
+        "heading": "",
+        "narrator": "Yahya related to me from Malik that he had heard that Umar ibn Abd al-Aziz wrote to his governor in Damascus about zakat saying, \"Zakat is paid on the produce of ploughed land, on gold and silver, and on livestock.\" Malik said, \"Zakat is only paid on three things:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الزكاة",
+        "english": "Zakat"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 17, Hadith 583",
+      "inBookRef": "Book 17, Hadith 3",
+      "gradeArabic": ""
+    },
+    {
+      "id": 591,
+      "hadithNumber": "584",
+      "chapterId": "17",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ مُحَمَّدِ بْنِ عُقْبَةَ، مَوْلَى الزُّبَيْرِ ‏:‏ أَنَّهُ سَأَلَ الْقَاسِمَ بْنَ مُحَمَّدٍ عَنْ مُكَاتَبٍ، لَهُ قَاطَعَهُ بِمَالٍ عَظِيمٍ هَلْ عَلَيْهِ فِيهِ زَكَاةٌ فَقَالَ الْقَاسِمُ ‏:‏ إِنَّ أَبَا بَكْرٍ الصِّدِّيقَ لَمْ يَكُنْ يَأْخُذُ مِنْ مَالٍ زَكَاةً حَتَّى يَحُولَ عَلَيْهِ الْحَوْلُ ‏.‏ قَالَ الْقَاسِمُ بْنُ مُحَمَّدٍ ‏:‏ وَكَانَ أَبُو بَكْرٍ إِذَا أَعْطَى النَّاسَ أَعْطِيَاتِهِمْ يَسْأَلُ الرَّجُلَ هَلْ عِنْدَكَ مِنْ مَالٍ وَجَبَتْ عَلَيْكَ فِيهِ الزَّكَاةُ فَإِذَا قَالَ ‏:‏ نَعَمْ، أَخَذَ مِنْ عَطَائِهِ زَكَاةَ ذَلِكَ الْمَالِ، وَإِنْ قَالَ ‏:‏ لاَ، أَسْلَمَ إِلَيْهِ عَطَاءَهُ وَلَمْ يَأْخُذْ مِنْهُ شَيْئًا ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that Muhammad ibn Uqba, the mawla of az Zubayr, asked al-Qasim ibn Muhammad whether he had to pay any zakat on a large sum given to him by his slave to buy his freedom. Al- Qasim said, \"Abu Bakr as-Siddiq did not take zakat from anyone's property until it had been in his possession for a year.\"\nAl- Qasim ibn Muhammad continued, \"When Abu Bakr gave men their allowances he would ask them, 'Do you have any property on which zakat is due?' If they said, 'Yes,' he would take the zakat on that property out of their allowances. If they said, 'No,' he would hand over their allowances to them without deducting anything from them.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الزكاة",
+        "english": "Zakat"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 17, Hadith 584",
+      "inBookRef": "Book 17, Hadith 4",
+      "gradeArabic": ""
+    },
+    {
+      "id": 592,
+      "hadithNumber": "585",
+      "chapterId": "17",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ عُمَرَ بْنِ حُسَيْنٍ، عَنْ عَائِشَةَ بِنْتِ قُدَامَةَ، عَنْ أَبِيهَا، أَنَّهُ قَالَ ‏:‏ كُنْتُ إِذَا جِئْتُ عُثْمَانَ بْنَ عَفَّانَ أَقْبِضُ عَطَائِي سَأَلَنِي ‏:‏ هَلْ عِنْدَكَ مِنْ مَالٍ وَجَبَتْ عَلَيْكَ فِيهِ الزَّكَاةُ قَالَ فَإِنْ قُلْتُ ‏:‏ نَعَمْ أَخَذَ مِنْ عَطَائِي زَكَاةَ ذَلِكَ الْمَالِ، وَإِنْ قُلْتُ ‏:‏ لاَ، دَفَعَ إِلَىَّ عَطَائِي ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Urwa ibn Husayn from A'isha bint Qudama that her father said, \"When I used to come to Uthman ibn Affan to collect my allowance he would ask me, 'Do you have any property on which zakat is due? 'If I said, 'Yes,' he would deduct the zakat on that property from my allowance, and if I said, 'No,' he would pay me my allowance (in full).\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الزكاة",
+        "english": "Zakat"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 17, Hadith 585",
+      "inBookRef": "Book 17, Hadith 5",
+      "gradeArabic": ""
+    },
+    {
+      "id": 593,
+      "hadithNumber": "586",
+      "chapterId": "17",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ نَافِعٍ، أَنَّ عَبْدَ اللَّهِ بْنَ عُمَرَ، كَانَ يَقُولُ ‏:‏ لاَ تَجِبُ فِي مَالٍ زَكَاةٌ حَتَّى يَحُولَ عَلَيْهِ الْحَوْلُ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Nafi that Abdullah ibn Umar used to say, \"Zakat does not have to be paid on property until a year has elapsed over it.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الزكاة",
+        "english": "Zakat"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 17, Hadith 586",
+      "inBookRef": "Book 17, Hadith 6",
+      "gradeArabic": ""
+    },
+    {
+      "id": 594,
+      "hadithNumber": "587",
+      "chapterId": "17",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، أَنَّهُ قَالَ ‏:‏ أَوَّلُ مَنْ أَخَذَ مِنَ الأَعْطِيَةِ الزَّكَاةَ مُعَاوِيَةُ بْنُ أَبِي سُفْيَانَ ‏.‏ قَالَ مَالِكٌ ‏:‏ السُّنَّةُ الَّتِي لاَ اخْتِلاَفَ فِيهَا عِنْدَنَا أَنَّ الزَّكَاةَ تَجِبُ فِي عِشْرِينَ دِينَارًا عَيْنًا كَمَا تَجِبُ فِي مِائَتَىْ دِرْهَمٍ ‏.‏ قَالَ مَالِكٌ ‏:‏ لَيْسَ فِي عِشْرِينَ دِينَارًا نَاقِصَةً بَيِّنَةَ النُّقْصَانِ زَكَاةٌ، فَإِنْ زَادَتْ حَتَّى تَبْلُغَ بِزِيَادَتِهَا عِشْرِينَ دِينَارًا وَازِنَةً فَفِيهَا الزَّكَاةُ، وَلَيْسَ فِيمَا دُونَ عِشْرِينَ دِينَارًا عَيْنًا الزَّكَاةُ، وَلَيْسَ فِي مِائَتَىْ دِرْهَمٍ نَاقِصَةً بَيِّنَةَ النُّقْصَانِ زَكَاةٌ، فَإِنْ زَادَتْ حَتَّى تَبْلُغَ بِزِيَادَتِهَا مِائَتَىْ دِرْهَمٍ وَافِيةً فَفِيهَا الزَّكَاةُ، فَإِنْ كَانَتْ تَجُوزُ بِجَوَازِ الْوَازِنَةِ رَأَيْتُ فِيهَا الزَّكَاةَ دَنَانِيرَ كَانَتْ أَوْ دَرَاهِمَ ‏.‏ قَالَ مَالِكٌ فِي رَجُلٍ كَانَتْ عِنْدَهُ سِتُّونَ وَمِائَةُ دِرْهَمٍ وَازِنَةً وَصَرْفُ الدَّرَاهِمِ بِبَلَدِهِ ثَمَانِيَةُ دَرَاهِمَ بِدِينَارٍ ‏:‏ أَنَّهَا لاَ تَجِبُ فِيهَا الزَّكَاةُ، وَإِنَّمَا تَجِبُ الزَّكَاةُ فِي عِشْرِينَ دِينَارًا عَيْنًا أَوْ مِائَتَىْ دِرْهَمٍ ‏.‏ قَالَ مَالِكٌ فِي رَجُلٍ كَانَتْ لَهُ خَمْسَةُ دَنَانِيرَ مِنْ فَائِدَةٍ أَوْ غَيْرِهَا، فَتَجَرَ فِيهَا فَلَمْ يَأْتِ الْحَوْلُ حَتَّى بَلَغَتْ مَا تَجِبُ فِيهِ الزَّكَاةُ ‏:‏ أَنَّهُ يُزَكِّيهَا وَإِنْ لَمْ تَتِمَّ إِلاَّ قَبْلَ أَنْ يَحُولَ عَلَيْهَا الْحَوْلُ بِيَوْمٍ وَاحِدٍ، أَوْ بَعْدَ مَا يَحُولُ عَلَيْهَا الْحَوْلُ بِيَوْمٍ وَاحِدٍ، ثُمَّ لاَ زَكَاةَ فِيهَا حَتَّى يَحُولَ عَلَيْهَا الْحَوْلُ مِنْ يَوْمَ زُكِّيَتْ ‏.‏ وَقَالَ مَالِكٌ فِي رَجُلٍ كَانَتْ لَهُ عَشَرَةُ دَنَانِيرَ فَتَجَرَ فِيهَا فَحَالَ عَلَيْهَا الْحَوْلُ وَقَدْ بَلَغَتْ عِشْرِينَ دِينَارًا ‏:‏ أَنَّهُ يُزَكِّيهَا مَكَانَهَا وَلاَ يَنْتَظِرُ بِهَا أَنْ يَحُولَ عَلَيْهَا الْحَوْلُ مِنْ يَوْمَ بَلَغَتْ مَا تَجِبُ فِيهِ الزَّكَاةُ لِأَنَّ الْحَوْلَ قَدْ حَالَ عَلَيْهَا وَهِيَ عِنْدَهُ عِشْرُونَ ثُمَّ لَا زَكَاةَ فِيهَا حَتَّى يَحُولَ عَلَيْهَا الْحَوْلُ مِنْ يَوْمَ زُكِّيَتْ قَالَ مَالِك الْأَمْرُ الْمُجْتَمَعُ عَلَيْهِ عِنْدَنَا فِي إِجَارَةِ الْعَبِيدِ وَخَرَاجِهِمْ وَكِرَاءِ الْمَسَاكِينِ وَكِتَابَةِ الْمُكَاتَبِ أَنَّهُ لَا تَجِبُ فِي شَيْءٍ مِنْ ذَلِكَ الزَّكَاةُ قَلَّ ذَلِكَ أَوْ كَثُرَ حَتَّى يَحُولَ عَلَيْهِ الْحَوْلُ مِنْ يَوْمِ يَقْبِضُهُ صَاحِبُهُ. وَقَالَ مَالِك فِي الذَّهَبِ وَالْوَرِقِ يَكُونُ بَيْنَ الشُّرَكَاءِ إِنَّ مَنْ بَلَغَتْ حِصَّتُهُ مِنْهُمْ عِشْرِينَ دِينَارًا عَيْنًا أَوْ مِائَتَيْ دِرْهَمٍ فَعَلَيْهِ فِيهَا الزَّكَاةُ وَمَنْ نَقَصَتْ حِصَّتُهُ عَمَّا تَجِبُ فِيهِ الزَّكَاةُ فَلَا زَكَاةَ عَلَيْهِ وَإِنْ بَلَغَتْ حِصَصُهُمْ جَمِيعًا مَا تَجِبُ فِيهِ الزَّكَاةُ وَكَانَ بَعْضُهُمْ فِي ذَلِكَ أَفْضَلَ نَصِيبًا مِنْ بَعْضٍ أُخِذَ مِنْ كُلِّ إِنْسَانٍ مِنْهُمْ بِقَدْرِ حِصَّتِهِ إِذَا كَانَ فِي حِصَّةِ كُلِّ إِنْسَانٍ مِنْهُمْ مَا تَجِبُ فِيهِ الزَّكَاةُ وَذَلِكَ أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ لَيْسَ فِيمَا دُونَ خَمْسِ أَوَاقٍ مِنْ الْوَرِقِ صَدَقَةٌ قَالَ مَالِك وَهَذَا أَحَبُّ مَا سَمِعْتُ إِلَيَّ فِي ذَلِكَ قَالَ مَالِك وَإِذَا كَانَتْ لِرَجُلٍ ذَهَبٌ أَوْ وَرِقٌ مُتَفَرِّقَةٌ بِأَيْدِي أُنَاسٍ شَتَّى فَإِنَّهُ يَنْبَغِي لَهُ أَنْ يُحْصِيَهَا جَمِيعًا ثُمَّ يُخْرِجَ مَا وَجَبَ عَلَيْهِ مِنْ زَكَاتِهَا كُلِّهَا قَالَ مَالِك وَمَنْ أَفَادَ ذَهَبًا أَوْ وَرِقًا إِنَّهُ لَا زَكَاةَ عَلَيْهِ فِيهَا حَتَّى يَحُولَ عَلَيْهَا الْحَوْلُ مِنْ يَوْمَ أَفَادَهَا",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that Ibn Shihab said, \"The first person to deduct zakat from allowances was Muawiya ibn Abi Sufyan.\" (i.e. the deduction being made automatically) .\nMalik said, \"The agreed sunna with us is that zakat has to be paid on twenty dinars (of gold coin), in the same way as it has to be paid on two hundred dirhams (of silver).\"\nMalik said, \"There is no zakat to pay on (gold) that is clearly less than twenty dinars (in weight) but if it increases so that by the increase the amount reaches a full twenty dinars in weight then zakat has to be paid. Similarly, there is no zakat to pay on (silver) that is clearly less than two hundred dirhams (in weight), but if it increases so that by the increase the amount reaches a full two hundred dirhams in weight then zakat has to be paid. If it passes the full weight then I think there is zakat to pay, whether it be dinars or dirhams.\" (i.e. the zakat is assessed by the weight and not the number of the coins.)\nMalik said, about a man who had one hundred and sixty dirhams by weight, and the exchange rate in his town was eight dirhams to a dinar, that he did not have to pay any zakat. Zakat had only to be paid on twenty dinars of gold or two hundred dirhams.\nMalik said, in the case of a man who acquired five dinars from a transaction or in some other way which he then invested in trade, that, as soon as it increased to a zakatable amount and then a year elapsed, he had to pay zakat on it, even if the zakatable amount was reached one day before or one day after the passing of a year. There was then no zakat to pay on it from the day the zakat was taken until a year had elapsed over it.\nMalik said, in the similar case of a man who had in his possession ten dinars which he invested in trade and which reached twenty dinars by the time one year had elapsed over them, that he paid zakat on them right then and did not wait until a year had elapsed over them, (counting) from the day when they actually reached the zakatable amount. This was because a year had elapsed over the original dinars and there were now twenty of them in his possession. After that there was no zakat to pay on them from the day the zakat was paid until another year had elapsed over them.\nMalik said, \"What we are agreed upon (here in Madina) regarding income from hiring out slaves, rent from property, and the sums received when a slave buys his freedom, is that no zakat is due on any of it, whether great or small, from the day the owner takes possession of it until a year has elapsed over it from the day when the owner takes possession of it.\"\nMalik said, in the case of gold and silver which was shared between two co-owners, that zakat was due from any one whose share reached twenty dinars of gold, or two hundred dirhams of silver, and that no zakat was due from anyone whose share fell short of this zakatable amount. If all the shares reached the zakatable amount and the shares were not equally divided, zakat was taken from each man according to the measure of his share. This applied only when the share of each man among them reached the zakatable amount, because the Messenger of Allah, may Allah bless him and grant him peace, had said, \"There is no zakat to pay on less than five awaq of silver.\"\nMalik commented, \"This is what I prefer most out of what I have heard about the matter.\"\nMalik said, \"When a man has gold and silver dispersed among various people he must add it all up together and then take out the zakat due on the total sum .\"\nMalik said, \"No zakat is due from some one who acquires gold or silver until a year has elapsed over his acquisition from the day it became his.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الزكاة",
+        "english": "Zakat"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 17, Hadith 587",
+      "inBookRef": "Book 17, Hadith 7",
+      "gradeArabic": ""
+    },
+    {
+      "id": 595,
+      "hadithNumber": "588",
+      "chapterId": "17",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ رَبِيعَةَ بْنِ أَبِي عَبْدِ الرَّحْمَنِ، عَنْ غَيْرِ، وَاحِدٍ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَطَعَ لِبِلاَلِ بْنِ الْحَارِثِ الْمُزَنِيِّ مَعَادِنَ الْقَبَلِيَّةِ - وَهِيَ مِنْ نَاحِيَةِ الْفُرْعِ - فَتِلْكَ الْمَعَادِنُ لاَ يُؤْخَذُ مِنْهَا إِلَى الْيَوْمِ إِلاَّ الزَّكَاةُ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Rabia ibn Abi Abd ar-Rahman from more than one source that the Messenger of Allah, may Allah bless him and grant him peace, assigned the mines of al Qabaliyya, which is in the direction of al-Fur, to Bilal ibn Harith al-Mazini, and nothing has been taken from them up to this day except zakat.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الزكاة",
+        "english": "Zakat"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 17, Hadith 588",
+      "inBookRef": "Book 17, Hadith 8",
+      "gradeArabic": ""
+    },
+    {
+      "id": 596,
+      "hadithNumber": "",
+      "chapterId": "17",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Malik said, \"In my opinion, and Allah knows best, nothing is taken from what comes out of mines until what comes out of them reaches a value of twenty gold dinars or two hundred silver dirhams. When it reaches that amount there is zakat to pay on it where it is on the spot. Zakat is levied on anything over that, according to how much of it there is as long as there continues to be a supply from the mine. If the vein runs out, and then after a while more becomes obtainable, the new supply is dealt with in the same way as the first, and payment of zakat on it is begun on it as it was begun on the first.\nMalik said, \"Mines are dealt with like crops, and the same procedure is applied to both. Zakat is deducted from what comes out of a mine on the day it comes out, without waiting for a year, just as a tenth is taken from a crop at the time it is harvested, without waiting for a year to elapse over it.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الزكاة",
+        "english": "Zakat"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 17, Hadith 8",
+      "inBookRef": "Book 17, Hadith 8",
+      "gradeArabic": ""
+    },
+    {
+      "id": 597,
+      "hadithNumber": "589",
+      "chapterId": "17",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، وَعَنْ أَبِي سَلَمَةَ بْنِ عَبْدِ الرَّحْمَنِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ فِي الرِّكَازِ الْخُمُسُ ‏\"‏ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Ibn Shihab from Said ibn al- Musayyab and from Abu Salama ibn Abd ar-Rahman from Abu Hurayra that the Messenger of Allah, may Allah bless him and grant him peace ,said, \"There is a tax of a fifth on buried treasure.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الزكاة",
+        "english": "Zakat"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 17, Hadith 589",
+      "inBookRef": "Book 17, Hadith 9",
+      "gradeArabic": ""
+    },
+    {
+      "id": 598,
+      "hadithNumber": "",
+      "chapterId": "17",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Malik said, \"The position which we are agreed upon, and which I have heard the people of knowledge mentioning, is that rikaz refers to treasure which has been found which was buried during the jahiliyya, as long as neither capital is required, nor expense, great labour or inconvenience incurred in recovering it. If capital is required or great labour is incurred, or on one occasion the mark is hit and on another it is missed, then it is not rikaz.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الزكاة",
+        "english": "Zakat"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 17, Hadith 9",
+      "inBookRef": "Book 17, Hadith 9",
+      "gradeArabic": ""
+    },
+    {
+      "id": 599,
+      "hadithNumber": "590",
+      "chapterId": "17",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ الْقَاسِمِ، عَنْ أَبِيهِ، أَنَّ عَائِشَةَ، زَوْجَ النَّبِيِّ صلى الله عليه وسلم كَانَتْ تَلِي بَنَاتِ أَخِيهَا يَتَامَى فِي حَجْرِهَا لَهُنَّ الْحَلْىُ فَلاَ تُخْرِجُ مِنْ حُلِيِّهِنَّ الزَّكَاةَ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Abd ar-Rahman ibn al-Qasim from his father that A'isha, the wife of the Prophet, may Allah bless him and grant him peace, used to look after the orphaned daughters of her brother in her house. They had jewellery (which they wore) and she did not take zakat from this jewellery of theirs.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الزكاة",
+        "english": "Zakat"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 17, Hadith 590",
+      "inBookRef": "Book 17, Hadith 10",
+      "gradeArabic": ""
+    },
+    {
+      "id": 600,
+      "hadithNumber": "591",
+      "chapterId": "17",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ نَافِعٍ، أَنَّ عَبْدَ اللَّهِ بْنَ عُمَرَ، كَانَ يُحَلِّي بَنَاتِهُ وَجَوَارِيَهُ الذَّهَبَ ثُمَّ لاَ يُخْرِجُ مِنْ حُلِيِّهِنَّ الزَّكَاةَ ‏.‏ قَالَ مَالِكٌ مَنْ كَانَ عِنْدَهُ تِبْرٌ أَوْ حَلْىٌ مِنْ ذَهَبٍ أَوْ فِضَّةٍ لاَ يُنْتَفَعُ بِهِ لِلُبْسٍ فَإِنَّ عَلَيْهِ فِيهِ الزَّكَاةَ فِي كُلِّ عَامٍ يُوزَنُ فَيُؤْخَذُ رُبُعُ عُشْرِهِ إِلاَّ أَنْ يَنْقُصَ مِنْ وَزْنِ عِشْرِينَ دِينَارًا عَيْنًا أَوْ مِائَتَىْ دِرْهَمٍ فَإِنْ نَقَصَ مِنْ ذَلِكَ فَلَيْسَ فِيهِ زَكَاةٌ وَإِنَّمَا تَكُونُ فِيهِ الزَّكَاةُ إِذَا كَانَ إِنَّمَا يُمْسِكُهُ لِغَيْرِ اللُّبْسِ فَأَمَّا التِّبْرُ وَالْحُلِيُّ الْمَكْسُورُ الَّذِي يُرِيدُ أَهْلُهُ إِصْلاَحَهُ وَلُبْسَهُ فَإِنَّمَا هُوَ بِمَنْزِلَةِ الْمَتَاعِ الَّذِي يَكُونُ عِنْدَ أَهْلِهِ فَلَيْسَ عَلَى أَهْلِهِ فِيهِ زَكَاةٌ ‏.‏ قَالَ مَالِكٌ لَيْسَ فِي اللُّؤْلُؤِ وَلاَ فِي الْمِسْكِ وَلاَ الْعَنْبَرِ زَكَاةٌ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Nafi that Abdullah ibn Umar used to adorn his daughters and slave-girls with gold jewellery and he did not take any zakat from their jewellery.\nMalik said, \"Anyone who has unminted gold or silver, or gold and silver jewellery which is not used for wearing, must pay zakat on it every year. It is weighed and one-fortieth is taken, unless it falls short of twenty dinars of gold or two hundred dirhams of silver, in which case there is no zakat to pay. Zakat is paid only when jewellery is kept for purposes other than wearing. Bits of gold and silver or broken jewellery which the owner intends to mend to wear are in the same position as goods which are worn by their owner - no zakat has to be paid on them by the owner.\"\nMalik said, \"There is no zakat (to pay) on pearls, musk or amber.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الزكاة",
+        "english": "Zakat"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 17, Hadith 591",
+      "inBookRef": "Book 17, Hadith 11",
+      "gradeArabic": ""
+    }
+  ]
+}

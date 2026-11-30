@@ -1,0 +1,1265 @@
+{
+  "book": {
+    "slug": "malik",
+    "name": "Muwatta Malik",
+    "arabicName": "موطأ مالك",
+    "languagePair": "arabic_english",
+    "hadithCount": 1985
+  },
+  "page": 22,
+  "perPage": 50,
+  "total": 1985,
+  "totalPages": 40,
+  "hadiths": [
+    {
+      "id": 1051,
+      "hadithNumber": "1008",
+      "chapterId": "21",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ حُمَيْدٍ الطَّوِيلِ، عَنْ أَنَسِ بْنِ مَالِكٍ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم حِينَ خَرَجَ إِلَى خَيْبَرَ أَتَاهَا لَيْلاً وَكَانَ إِذَا أَتَى قَوْمًا بِلَيْلٍ لَمْ يُغِرْ حَتَّى يُصْبِحَ فَخَرَجَتْ يَهُودُ بِمَسَاحِيهِمْ وَمَكَاتِلِهِمْ فَلَمَّا رَأَوْهُ قَالُوا مُحَمَّدٌ وَاللَّهِ مُحَمَّدٌ وَالْخَمِيسُ ‏.‏ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ اللَّهُ أَكْبَرُ خَرِبَتْ خَيْبَرُ إِنَّا إِذَا نَزَلْنَا بِسَاحَةِ قَوْمٍ فَسَاءَ صَبَاحُ الْمُنْذَرِينَ ‏\"‏ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Humayd at-Tawil from Anas ibn Malik that when the Messenger of Allah, may Allah bless him and grant him peace, went out to Khaybar, he arrived there at night, and when he came upon a people by night, he did not attack until morning. In the morning, the jews came out with their spades and baskets. When they saw him, they said, \"Muhammad! By Allah, Muhammad and his army!\" The Messenger of Allah, may Allah bless him and grant him peace, said \"Allah is greater! Khaybar is destroyed. When we come to a people, it is an evil morning for those who have been warned . \"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "21",
+        "arabic": "كتاب الجهاد",
+        "english": "Jihad"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 21, Hadith 1008",
+      "inBookRef": "Book 21, Hadith 48",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1052,
+      "hadithNumber": "1009",
+      "chapterId": "21",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، عَنْ حُمَيْدِ بْنِ عَبْدِ الرَّحْمَنِ بْنِ عَوْفٍ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏\"‏ مَنْ أَنْفَقَ زَوْجَيْنِ فِي سَبِيلِ اللَّهِ نُودِيَ فِي الْجَنَّةِ يَا عَبْدَ اللَّهِ هَذَا خَيْرٌ فَمَنْ كَانَ مِنْ أَهْلِ الصَّلاَةِ دُعِيَ مِنْ بَابِ الصَّلاَةِ وَمَنْ كَانَ مِنْ أَهْلِ الْجِهَادِ دُعِيَ مِنْ بَابِ الْجِهَادِ وَمَنْ كَانَ مِنْ أَهْلِ الصَّدَقَةِ دُعِيَ مِنْ بَابِ الصَّدَقَةِ وَمَنْ كَانَ مِنْ أَهْلِ الصِّيَامِ دُعِيَ مِنْ بَابِ الرَّيَّانِ ‏\"‏ ‏.‏ فَقَالَ أَبُو بَكْرٍ الصِّدِّيقُ يَا رَسُولَ اللَّهِ مَا عَلَى مَنْ يُدْعَى مِنْ هَذِهِ الأَبْوَابِ مِنْ ضَرُورَةٍ فَهَلْ يُدْعَى أَحَدٌ مِنْ هَذِهِ الأَبْوَابِ كُلِّهَا قَالَ ‏\"‏ نَعَمْ وَأَرْجُو أَنْ تَكُونَ مِنْهُمْ ‏\"‏ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Ibn Shihab from Humayd ibn Abd ar-Rahman ibn Awf from Abu Hurayra that the Messenger of Allah, may Allah bless him and grant him peace, said, \"Whoever hands over two of any type of property in the way of Allah is called to the Garden, with the words 'O slave of Allah! This is good!' Whoever is among the people of prayer, is called from the gate of prayer. Whoever is among the people of jihad is called from the gate of jihad. Whoever is among the people of sadaqa, is called from the gate of sadaqa. Whoever is among the people of fasting, is called from the gate of the well- watered. (Bab ar-Rayyan).\"\nAbu Bakr as-Siddiq said, \"Messenger of Allah! Is it absolutely necessary that one be called from one of these gates? Can someone be called from all of these gates?\" He said, \"Yes, and I hope you are among them .\"\n21.20 Acquisition of the Land of Those who Surrender from the People of Dhimma",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "21",
+        "arabic": "كتاب الجهاد",
+        "english": "Jihad"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 21, Hadith 1009",
+      "inBookRef": "Book 21, Hadith 49",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1053,
+      "hadithNumber": "",
+      "chapterId": "21",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Malik was asked whether, when an imam had accepted jizya from a people and they gave it, he thought that the land of one of them who surrendered belonged to him or whether his land and property belonged to the Muslims. Malik said, \"That varies. As for the people of peace, if one of them surrenders, then he is entitled to his land and property. As for the people of force who use force, if one of them surrenders, his land and property belong to the Muslims because the people of force are overcome in their towns, and it becomes booty for the Muslims. As for the people of peace, their property and selves are protected so that they make peace for them. Only what they have made peace for is obliged of them.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "21",
+        "arabic": "كتاب الجهاد",
+        "english": "Jihad"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 21, Hadith 49",
+      "inBookRef": "Book 21, Hadith 49",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1054,
+      "hadithNumber": "1010",
+      "chapterId": "21",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ أَبِي صَعْصَعَةَ، أَنَّهُ بَلَغَهُ أَنَّ عَمْرَو بْنَ الْجَمُوحِ، وَعَبْدَ اللَّهِ بْنَ عَمْرٍو الأَنْصَارِيَّيْنِ، ثُمَّ السَّلَمِيَّيْنِ كَانَا قَدْ حَفَرَ السَّيْلُ قَبْرَهُمَا وَكَانَ قَبْرُهُمَا مِمَّا يَلِي السَّيْلَ وَكَانَا فِي قَبْرٍ وَاحِدٍ وَهُمَا مِمَّنِ اسْتُشْهِدَ يَوْمَ أُحُدٍ فَحُفِرَ عَنْهُمَا لِيُغَيَّرَا مِنْ مَكَانِهِمَا فَوُجِدَا لَمْ يَتَغَيَّرَا كَأَنَّهُمَا مَاتَا بِالأَمْسِ وَكَانَ أَحَدُهُمَا قَدْ جُرِحَ فَوَضَعَ يَدَهُ عَلَى جُرْحِهِ فَدُفِنَ وَهُوَ كَذَلِكَ فَأُمِيطَتْ يَدُهُ عَنْ جُرْحِهِ ثُمَّ أُرْسِلَتْ فَرَجَعَتْ كَمَا كَانَتْ وَكَانَ بَيْنَ أُحُدٍ وَبَيْنَ يَوْمَ حُفِرَ عَنْهُمَا سِتٌّ وَأَرْبَعُونَ سَنَةً ‏.‏ قَالَ مَالِكٌ لاَ بَأْسَ أَنْ يُدْفَنَ الرَّجُلاَنِ وَالثَّلاَثَةُ فِي قَبْرٍ وَاحِدٍ مِنْ ضَرُورَةٍ وَيُجْعَلَ الأَكْبَرُ مِمَّا يَلِي الْقِبْلَةَ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Abd ar-Rahman ibn Abi Sasaca that he had heard that Amr ibn al-Jamuh al-Ansari and Abdullah ibn Umar al-Ansari, both of the tribe of Banu Salami, had their grave uncovered by a flood. Their grave was part of what was left after the flood. They were in the same grave, and they were among those martyred at Uhud. They were dug up so that they might be moved. They were found unchanged. It was as if they had died only the day before. One of them had been wounded, and he had put his hand over his wound and had been buried like that. His hand was pulled away from his wound and released, and it returned to where it had been. It was forty-six years between Uhud and the day they were dug up.\nMalik said, \"There is no harm in burying two or three men in the same grave due to necessity. The oldest one is put next to the qibla.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "21",
+        "arabic": "كتاب الجهاد",
+        "english": "Jihad"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 21, Hadith 1010",
+      "inBookRef": "Book 21, Hadith 50",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1055,
+      "hadithNumber": "1011",
+      "chapterId": "21",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي عَنْ مَالِكٍ، عَنْ رَبِيعَةَ بْنِ أَبِي عَبْدِ الرَّحْمَنِ، أَنَّهُ قَالَ قَدِمَ عَلَى أَبِي بَكْرٍ الصِّدِّيقِ مَالٌ مِنَ الْبَحْرَيْنِ فَقَالَ مَنْ كَانَ لَهُ عِنْدَ رَسُولِ اللَّهِ صلى الله عليه وسلم وَأْىٌ أَوْ عِدَةٌ فَلْيَأْتِنِي فَجَاءَهُ جَابِرُ بْنُ عَبْدِ اللَّهِ فَحَفَنَ لَهُ ثَلاَثَ حَفَنَاتٍ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that Rabia ibn Abi Abd ar-Rahman said, \"Property was sent to Abu Bakr as-Siddiq from Bahrayn. He said, 'If someone had a promise or a pledge with the Messenger of Allah, may Allah bless him and grant him peace, let him come to me.' So Jabir ibn Abdullah came to him, and he gave him three times as much of it as would fill both hands.''",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "21",
+        "arabic": "كتاب الجهاد",
+        "english": "Jihad"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 21, Hadith 1011",
+      "inBookRef": "Book 21, Hadith 51",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1056,
+      "hadithNumber": "1012",
+      "chapterId": "22",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، عَنْ عُبَيْدِ اللَّهِ بْنِ عَبْدِ اللَّهِ بْنِ عُتْبَةَ بْنِ مَسْعُودٍ، عَنْ عَبْدِ اللَّهِ بْنِ عَبَّاسٍ، أَنَّ سَعْدَ بْنَ عُبَادَةَ، اسْتَفْتَى رَسُولَ اللَّهِ صلى الله عليه وسلم فَقَالَ إِنَّ أُمِّي مَاتَتْ وَعَلَيْهَا نَذْرٌ وَلَمْ تَقْضِهِ ‏.‏ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ اقْضِهِ عَنْهَا ‏\"‏ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Ibn Shihab from Ubaydullah ibn Abdullah ibn Utba ibn Masud from Abdullah ibn Abbas that Sad ibn Ubada questioned the Messenger of Allah, may Allah bless him and grant him peace, and said,\"My mother died while she still had a vow which she had not fulfilled.\" The Messenger of Allah, may Allah bless him and grant him peace, said, \"Fulfill it for her.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "22",
+        "arabic": "كتاب النذور والأيمان",
+        "english": "Vows and Oaths"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 22, Hadith 1012",
+      "inBookRef": "Book 22, Hadith 1",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1057,
+      "hadithNumber": "1013",
+      "chapterId": "22",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ عَبْدِ اللَّهِ بْنِ أَبِي بَكْرٍ، عَنْ عَمَّتِهِ، أَنَّهَا حَدَّثَتْهُ عَنْ جَدَّتِهِ، أَنَّهَا كَانَتْ جَعَلَتْ عَلَى نَفْسِهَا مَشْيًا إِلَى مَسْجِدِ قُبَاءٍ فَمَاتَتْ وَلَمْ تَقْضِهِ فَأَفْتَى عَبْدُ اللَّهِ بْنُ عَبَّاسٍ ابْنَتَهَا أَنْ تَمْشِيَ عَنْهَا ‏.‏ قَالَ يَحْيَى وَسَمِعْتُ مَالِكًا يَقُولُ لاَ يَمْشِي أَحَدٌ عَنْ أَحَدٍ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from\nAbdullah ibn Abi Bakr that his paternal aunt related that her grandmother made a vow to walk to the Quba mosque. She died, and did not fulfill it, so Abdullah ibn Abbas asked her daughter to walk for her.\nYahya said that he had heard Malik say, \"No one walks for anyone else.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "22",
+        "arabic": "كتاب النذور والأيمان",
+        "english": "Vows and Oaths"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 22, Hadith 1013",
+      "inBookRef": "Book 22, Hadith 2",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1058,
+      "hadithNumber": "1014",
+      "chapterId": "22",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ عَبْدِ اللَّهِ بْنِ أَبِي حَبِيبَةَ، قَالَ قُلْتُ لِرَجُلٍ وَأَنَا حَدِيثُ السِّنِّ، مَا عَلَى الرَّجُلِ أَنْ يَقُولَ عَلَىَّ مَشْىٌ إِلَى بَيْتِ اللَّهِ وَلَمْ يَقُلْ عَلَىَّ نَذْرُ مَشْىٍ ‏.‏ فَقَالَ لِي رَجُلٌ هَلْ لَكَ أَنْ أُعْطِيَكَ هَذَا الْجِرْوَ - لِجِرْوِ قِثَّاءٍ فِي يَدِهِ - وَتَقُولُ عَلَىَّ مَشْىٌ إِلَى بَيْتِ اللَّهِ قَالَ فَقُلْتُ نَعَمْ فَقُلْتُهُ وَأَنَا يَوْمَئِذٍ حَدِيثُ السِّنِّ ثُمَّ مَكَثْتُ حَتَّى عَقَلْتُ فَقِيلَ لِي إِنَّ عَلَيْكَ مَشْيًا فَجِئْتُ سَعِيدَ بْنَ الْمُسَيَّبِ فَسَأَلْتُهُ عَنْ ذَلِكَ فَقَالَ لِي عَلَيْكَ مَشْىٌ ‏.‏ فَمَشَيْتُ ‏.‏ قَالَ مَالِكٌ وَهَذَا الأَمْرُ عِنْدَنَا ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that Abdullah ibn Abi Habiba said, \"I said to a man, when I was young, 'A man who only says that he must walk to the House of Allah and does not say that he has vowed to walk, does not have to walk.' A man said, 'Shall I give you this small cucumber?' and he had a small cucumber in his hand and you will say, 'I must walk to the house of Allah?' I said, 'Yes' and I said it, for at that time I was still immature. Then, when I came of age, some one said to me that I had to fulfill my vow. I went and asked Said ibn al- Musayyab about it, and he said to me, 'You must walk.' So I walked.\"\nMalik said, \"That is the custom among us.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "22",
+        "arabic": "كتاب النذور والأيمان",
+        "english": "Vows and Oaths"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 22, Hadith 1014",
+      "inBookRef": "Book 22, Hadith 3",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1059,
+      "hadithNumber": "1015",
+      "chapterId": "22",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ عُرْوَةَ بْنِ أُذَيْنَةَ اللَّيْثِيِّ، أَنَّهُ قَالَ خَرَجْتُ مَعَ جَدَّةٍ لِي عَلَيْهَا مَشْىٌ إِلَى بَيْتِ اللَّهِ حَتَّى إِذَا كُنَّا بِبَعْضِ الطَّرِيقِ عَجَزَتْ فَأَرْسَلَتْ مَوْلًى لَهَا يَسْأَلُ عَبْدَ اللَّهِ بْنَ عُمَرَ فَخَرَجْتُ مَعَهُ فَسَأَلَ عَبْدَ اللَّهِ بْنَ عُمَرَ فَقَالَ لَهُ عَبْدُ اللَّهِ بْنُ عُمَرَ مُرْهَا فَلْتَرْكَبْ ثُمَّ لْتَمْشِي مِنْ حَيْثُ عَجَزَتْ ‏.‏ قَالَ يَحْيَى وَسَمِعْتُ مَالِكًا يَقُولُ وَنَرَى عَلَيْهَا مَعَ ذَلِكَ الْهَدْىَ ‏.‏ وَحَدَّثَنِي عَنْ مَالِكٍ، أَنَّهُ بَلَغَهُ أَنَّ سَعِيدَ بْنَ الْمُسَيَّبِ، وَأَبَا، سَلَمَةَ بْنَ عَبْدِ الرَّحْمَنِ كَانَا يَقُولاَنِ مِثْلَ قَوْلِ عَبْدِ اللَّهِ بْنِ عُمَرَ ‏.",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that Urwa ibn Udhayna al-Laythi said, \"I went out with my grandmother who had vowed to walk to the House of Allah. When we had gone part of the way, she could not go on. I sent one of her mawlas to question Abdullah ibn Umar and I went with him. He asked Abdullah ibn Umar, and Abdullah ibn Umar said to him, 'Take her and let her ride, and when she has the strength let her ride back, and start to walk from the place from which she was unable to go on.'~\nYahya said that he had heard Malik say, \"I think that she must sacrifice an animal.\"\nYahya related to me from Malik that he had heard that Said ibn al-Musayyab and Abu Salama ibn Abd ar- Rahman said the same as Abdullah ibn Umar.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "22",
+        "arabic": "كتاب النذور والأيمان",
+        "english": "Vows and Oaths"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 22, Hadith 1015",
+      "inBookRef": "Book 22, Hadith 4",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1060,
+      "hadithNumber": "1017",
+      "chapterId": "22",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، أَنَّهُ قَالَ كَانَ عَلَىَّ مَشْىٌ فَأَصَابَتْنِي خَاصِرَةٌ فَرَكِبْتُ حَتَّى أَتَيْتُ مَكَّةَ فَسَأَلْتُ عَطَاءَ بْنَ أَبِي رَبَاحٍ وَغَيْرَهُ فَقَالُوا عَلَيْكَ هَدْىٌ ‏.‏ فَلَمَّا قَدِمْتُ الْمَدِينَةَ سَأَلْتُ عُلَمَاءَهَا فَأَمَرُونِي أَنْ أَمْشِيَ مَرَّةً أُخْرَى مِنْ حَيْثُ عَجَزْتُ فَمَشَيْتُ ‏.‏ قَالَ يَحْيَى وَسَمِعْتُ مَالِكًا يَقُولُ فَالأَمْرُ عِنْدَنَا فِيمَنْ يَقُولُ عَلَىَّ مَشْىٌ إِلَى بَيْتِ اللَّهِ أَنَّهُ إِذَا عَجَزَ رَكِبَ ثُمَّ عَادَ فَمَشَى مِنْ حَيْثُ عَجَزَ فَإِنْ كَانَ لاَ يَسْتَطِيعُ الْمَشْىَ فَلْيَمْشِ مَا قَدَرَ عَلَيْهِ ثُمَّ لْيَرْكَبْ وَعَلَيْهِ هَدْىُ بَدَنَةٍ أَوْ بَقَرَةٍ أَوْ شَاةٍ إِنْ لَمْ يَجِدْ إِلاَّ هِيَ ‏.‏ وَسُئِلَ مَالِكٌ عَنِ الرَّجُلِ يَقُولُ لِلرَّجُلِ أَنَا أَحْمِلُكَ إِلَى بَيْتِ اللَّهِ فَقَالَ مَالِكٌ إِنْ نَوَى أَنْ يَحْمِلَهُ عَلَى رَقَبَتِهِ يُرِيدُ بِذَلِكَ الْمَشَقَّةَ وَتَعَبَ نَفْسِهِ فَلَيْسَ ذَلِكَ عَلَيْهِ وَلْيَمْشِ عَلَى رِجْلَيْهِ وَلْيُهْدِ وَإِنْ لَمْ يَكُنْ نَوَى شَيْئًا فَلْيَحْجُجْ وَلْيَرْكَبْ وَلْيَحْجُجْ بِذَلِكَ الرَّجُلِ مَعَهُ وَذَلِكَ أَنَّهُ قَالَ أَنَا أَحْمِلُكَ إِلَى بَيْتِ اللَّهِ فَإِنْ أَبَى أَنْ يَحُجَّ مَعَهُ فَلَيْسَ عَلَيْهِ شَىْءٌ وَقَدْ قَضَى مَا عَلَيْهِ ‏.‏ قَالَ يَحْيَى سُئِلَ مَالِكٌ عَنِ الرَّجُلِ يَحْلِفُ بِنُذُورٍ مُسَمَّاةٍ مَشْيًا إِلَى بَيْتِ اللَّهِ أَنْ لاَ يُكَلِّمَ أَخَاهُ أَوْ أَبَاهُ بِكَذَا وَكَذَا نَذْرًا لِشَىْءٍ لاَ يَقْوَى عَلَيْهِ وَلَوْ تَكَلَّفَ ذَلِكَ كُلَّ عَامٍ لَعُرِفَ أَنَّهُ لاَ يَبْلُغُ عُمْرُهُ مَا جَعَلَ عَلَى نَفْسِهِ مِنْ ذَلِكَ فَقِيلَ لَهُ هَلْ يُجْزِيهِ مِنْ ذَلِكَ نَذْرٌ وَاحِدٌ أَوْ نُذُورٌ مُسَمَّاةٌ فَقَالَ مَالِكٌ مَا أَعْلَمُهُ يُجْزِئُهُ مِنْ ذَلِكَ إِلاَّ الْوَفَاءُ بِمَا جَعَلَ عَلَى نَفْسِهِ فَلْيَمْشِ مَا قَدَرَ عَلَيْهِ مِنَ الزَّمَانِ وَلْيَتَقَرَّبْ إِلَى اللَّهِ تَعَالَى بِمَا اسْتَطَاعَ مِنَ الْخَيْرِ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that Yahya ibn Said said, \"I vowed to walk, but I was struck by a pain in the kidney, so I rode until I came to Makka. I questioned Ata ibn Abi Rabah and others, and they said, 'You must sacrifice an animal.' When I came to Madina I questioned the ulama there, and they ordered me to walk again from the place from which I was unable to go on. So I walked.\"\nYahya said that he had heard Malik say, \"What is done among us regarding someone who makes a vow to walk to the House of Allah, and then cannot do it and so rides, is that he must return and walk from the place from which he was unable to go on. If he cannot walk, he should walk what he can and then ride, and he must sacrifice a camel, a cow, or a sheep if that is all that he can find.\"\nMalik, when asked about a man who said to another, \"I will carry you to the House of Allah\", answered, \"If he intended to carry him on his shoulder, by that he meant hardship and exhaustion to himself, and he does not have to do that. Let him walk by foot and make sacrifice. If he did not intend anything, let him do hajj and ride, and take the man on hajj with him. That is because he said, 'I will carry you to the house of Allah.' If the man refuses to do hajj with him, then there is nothing against him, and what is demanded of him is cancelled.\"\nYahya said that Malik was asked whether it was enough for a man who had made a vow that he would walk to the House of Allah a certain (large) number of times, or who had forbidden himself from talking to his father and brother, if he did not fulfil a certain vow, and he had taken upon himself, by the oath, something which he was incapable of fulfilling in his lifetime, even though he were to try every year, to fulfil only one or a (smaller) number of vows by Allah? Malik said, \"The only satisfaction for that that I know is fulfilling what he has obliged himself to do. Let him walk for as long as he is able and draw near Allah the Exalted by what he can of good.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "22",
+        "arabic": "كتاب النذور والأيمان",
+        "english": "Vows and Oaths"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 22, Hadith 1017",
+      "inBookRef": "Book 22, Hadith 5",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1061,
+      "hadithNumber": "",
+      "chapterId": "22",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that what he preferred of what he had heard from the people of knowledge about a man or woman who vowed to walk to the House of Allah, was that they fulfilled the oath when performing umra, by walking until they had done say between Safa and Marwa. When they had done say it was finished. If they vowed to walk in the hajj, they walked until they came to Makka, then they walked until they had finished all the rites.\nMalik said, \"Walking is only for hajj or umra.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "22",
+        "arabic": "كتاب النذور والأيمان",
+        "english": "Vows and Oaths"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 22, Hadith 5",
+      "inBookRef": "Book 22, Hadith 5",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1062,
+      "hadithNumber": "1018",
+      "chapterId": "22",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ حُمَيْدِ بْنِ قَيْسٍ، وَثَوْرِ بْنِ زَيْدٍ الدِّيلِيِّ، أَنَّهُمَا أَخْبَرَاهُ عَنْ رَسُولِ اللَّهِ صلى الله عليه وسلم وَأَحَدُهُمَا يَزِيدُ فِي الْحَدِيثِ عَلَى صَاحِبِهِ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم رَأَى رَجُلاً قَائِمًا فِي الشَّمْسِ فَقَالَ ‏\"‏ مَا بَالُ هَذَا ‏\"‏ ‏.‏ فَقَالُوا نَذَرَ أَنْ لاَ يَتَكَلَّمَ وَلاَ يَسْتَظِلَّ مِنَ الشَّمْسِ وَلاَ يَجْلِسَ وَيَصُومَ ‏.‏ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏\"‏ مُرُوهُ فَلْيَتَكَلَّمْ وَلْيَسْتَظِلَّ وَلْيَجْلِسْ وَلْيُتِمَّ صِيَامَهُ ‏\"‏ ‏.‏ قَالَ مَالِكٌ وَلَمْ أَسْمَعْ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم أَمَرَهُ بِكَفَّارَةٍ وَقَدْ أَمَرَهُ رَسُولُ اللَّهِ صلى الله عليه وسلم أَنْ يُتِمَّ مَا كَانَ لِلَّهِ طَاعَةً وَيَتْرُكَ مَا كَانَ لِلَّهِ مَعْصِيَةً ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that Humayd ibn Qays and Thawr ibn Zayd adDili both informed him that the Messenger of Allah, may Allah bless him and grant him peace, (and one of them gave more detail than the other),saw a man standing in the sun. The Messenger asked, \"What's wrong with him?\" The people said, \"He has vowed not to speak or to seek shade from the sun or to sit and to fast.\" The Messenger of Allah, may Allah bless him and grant him peace, said, \"Go and tell him to speak, seek shade, and sit, but let him complete his fast.\"\nMalik said, \"I have not heard that the Messenger of Allah, may Allah bless him and grant him peace, ordered the man in question to do any kaffara. The Messenger of Allah, may Allah bless him and grant him peace, only ordered him to complete that in which there was obedience to Allah and to abandon that in which there was disobedience to Allah.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "22",
+        "arabic": "كتاب النذور والأيمان",
+        "english": "Vows and Oaths"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 22, Hadith 1018",
+      "inBookRef": "Book 22, Hadith 6",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1063,
+      "hadithNumber": "1019",
+      "chapterId": "22",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنِ الْقَاسِمِ بْنِ مُحَمَّدٍ، أَنَّهُ سَمِعَهُ يَقُولُ أَتَتِ امْرَأَةٌ إِلَى عَبْدِ اللَّهِ بْنِ عَبَّاسٍ فَقَالَتْ إِنِّي نَذَرْتُ أَنْ أَنْحَرَ ابْنِي ‏.‏ فَقَالَ ابْنُ عَبَّاسٍ لاَ تَنْحَرِي ابْنَكِ وَكَفِّرِي عَنْ يَمِينِكِ، ‏.‏ فَقَالَ شَيْخٌ عِنْدَ ابْنِ عَبَّاسٍ وَكَيْفَ يَكُونُ فِي هَذَا كَفَّارَةٌ فَقَالَ ابْنُ عَبَّاسٍ إِنَّ اللَّهَ تَعَالَى قَالَ وَ ‏{‏الَّذِينَ يُظَاهِرُونَ مِنْكُمْ مِنْ نِسَائِهِمْ‏}‏ ثُمَّ جَعَلَ فِيهِ مِنَ الْكَفَّارَةِ مَا قَدْ رَأَيْتَ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that Yahya ibn Said heard al-Qasim ibn Muhammad say, \"A woman came to Abdullah ibn Abbas and said, 'I have vowed to sacrifice my son.' Ibn Abbas said, 'Do not sacrifice your son. Do kaffara for your oath.' An old man with Ibn Abbas said, 'What kaffara is there for this?' Ibn Abbas said, 'Allah the Exalted said, \"Those of you who say, regarding their wives.'Be as my mother's back' (Sura58 ayat 2) and then He went on to oblige the kaffara for it as you have seen.' \"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "22",
+        "arabic": "كتاب النذور والأيمان",
+        "english": "Vows and Oaths"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 22, Hadith 1019",
+      "inBookRef": "Book 22, Hadith 7",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1064,
+      "hadithNumber": "1020",
+      "chapterId": "22",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ طَلْحَةَ بْنِ عَبْدِ الْمَلِكِ الأَيْلِيِّ، عَنِ الْقَاسِمِ بْنِ مُحَمَّدِ بْنِ الصِّدِّيقِ، عَنْ عَائِشَةَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ مَنْ نَذَرَ أَنْ يُطِيعَ اللَّهَ فَلْيُطِعْهُ وَمَنْ نَذَرَ أَنْ يَعْصِيَ اللَّهَ فَلاَ يَعْصِهِ ‏\"‏ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Talha ibn Abi al-Malik al- Ayli from al-Qasim ibn Muhammad ibn as-Siddiq from A'isha that the Messenger of Allah, may Allah bless him and grant him peace, said, \"Whoever vows to obey Allah, let him obey Him. Whoever vows to disobey Allah, let him not disobey Him.\"\nYahya said that he had heard Malik say, \"The meaning of the statement of the Prophet, may Allah bless him and grant him peace, 'Whoever vows to disobey Allah, let him not disobey Him' is that for instance a man who vows that, if he speaks to such-and-such a person, he will walk to Syria, Egypt, or any other such things which are not considered as ibada, is not under any obligation by any of that, even if he did speak to the man or did break whatever it was he swore, because Allah does not demand obedience in such things. He should only fulfill those things in which there is obedience to Allah.\"\n22.5 Rashness in Oaths",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "22",
+        "arabic": "كتاب النذور والأيمان",
+        "english": "Vows and Oaths"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 22, Hadith 1020",
+      "inBookRef": "Book 22, Hadith 8",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1065,
+      "hadithNumber": "1021",
+      "chapterId": "22",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ أُمِّ الْمُؤْمِنِينَ، أَنَّهَا كَانَتْ تَقُولُ لَغْوُ الْيَمِينِ قَوْلُ الإِنْسَانِ لاَ وَاللَّهِ بَلَى وَاللَّهِ ‏.‏ قَالَ مَالِكٌ أَحْسَنُ مَا سَمِعْتُ فِي هَذَا أَنَّ اللَّغْوَ حَلِفُ الإِنْسَانِ عَلَى الشَّىْءِ يَسْتَيْقِنُ أَنَّهُ كَذَلِكَ ثُمَّ يُوجَدُ عَلَى غَيْرِ ذَلِكَ فَهُوَ اللَّغْوُ ‏.‏ قَالَ مَالِكٌ وَعَقْدُ الْيَمِينِ أَنْ يَحْلِفَ الرَّجُلُ أَنْ لاَ يَبِيعَ ثَوْبَهُ بِعَشَرَةِ دَنَانِيرَ ثُمَّ يَبِيعَهُ بِذَلِكَ أَوْ يَحْلِفَ لَيَضْرِبَنَّ غُلاَمَهُ ثُمَّ لاَ يَضْرِبُهُ وَنَحْوَ هَذَا فَهَذَا الَّذِي يُكَفِّرُ صَاحِبُهُ عَنْ يَمِينِهِ وَلَيْسَ فِي اللَّغْوِ كَفَّارَةٌ ‏.‏ قَالَ مَالِكٌ فَأَمَّا الَّذِي يَحْلِفُ عَلَى الشَّىْءِ وَهُوَ يَعْلَمُ أَنَّهُ آثِمٌ وَيَحْلِفُ عَلَى الْكَذِبِ وَهُوَ يَعْلَمُ لِيُرْضِيَ بِهِ أَحَدًا أَوْ لِيَعْتَذِرَ بِهِ إِلَى مُعْتَذَرٍ إِلَيْهِ أَوْ لِيَقْطَعَ بِهِ مَالاً فَهَذَا أَعْظَمُ مِنْ أَنْ تَكُونَ فِيهِ كَفَّارَةٌ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Hisham ibn Urwa from his father that A'isha, umm al-muminin said, \"Rashness in oaths is that a man says, 'By Allah, No! by Allah!' \" i.e. out of habit.\nMalik said, \"The best of what I have heard on the matter is that rashness in oaths is that a man take an oath on something to show that he is certain that it is like he said, only to find that it is other than what he said. This is rashness.\"\nMalik said, \"The binding oath is for example, that a man says that he will not sell his garment for ten dinars, and then he sells it for that, or that he will beat his young slave and then does not beat him, and so on. One does kaffara for making such an oath, and there is no kaffara in rashness.\"\nMalik said, \"As for the one who swears to a thing which he knows is wicked, and he swears to a lie he knows to be a lie, in order to please someone with it or to excuse himself to someone by it or to gain money by it, no kaffara that he does for it can cover it.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "22",
+        "arabic": "كتاب النذور والأيمان",
+        "english": "Vows and Oaths"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 22, Hadith 1021",
+      "inBookRef": "Book 22, Hadith 9",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1066,
+      "hadithNumber": "1022",
+      "chapterId": "22",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ نَافِعٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ، أَنَّهُ كَانَ يَقُولُ مَنْ قَالَ وَاللَّهِ ثُمَّ قَالَ إِنْ شَاءَ اللَّهُ ثُمَّ لَمْ يَفْعَلِ الَّذِي حَلَفَ عَلَيْهِ لَمْ يَحْنَثْ ‏.‏ قَالَ مَالِكٌ أَحْسَنُ مَا سَمِعْتُ فِي الثُّنْيَا أَنَّهَا لِصَاحِبِهَا مَا لَمْ يَقْطَعْ كَلاَمَهُ وَمَا كَانَ مِنْ ذَلِكَ نَسَقًا يَتْبَعُ بَعْضُهُ بَعْضًا قَبْلَ أَنْ يَسْكُتَ فَإِذَا سَكَتَ وَقَطَعَ كَلاَمَهُ فَلاَ ثُنْيَا لَهُ ‏.‏ قَالَ يَحْيَى وَقَالَ مَالِكٌ فِي الرَّجُلِ يَقُولُ كَفَرَ بِاللَّهِ أَوْ أَشْرَكَ بِاللَّهِ ثُمَّ يَحْنَثُ إِنَّهُ لَيْسَ عَلَيْهِ كَفَّارَةٌ وَلَيْسَ بِكَافِرٍ وَلاَ مُشْرِكٍ حَتَّى يَكُونَ قَلْبُهُ مُضْمِرًا عَلَى الشِّرْكِ وَالْكُفْرِ وَلْيَسْتَغْفِرِ اللَّهَ وَلاَ يَعُدْ إِلَى شَىْءٍ مِنْ ذَلِكَ وَبِئْسَ مَا صَنَعَ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Nafi that Abdullah ibn Umar said, \"Whoever swears by Allah and then says, 'Allah willing' and then does not do what he has sworn to, has not broken his oath.\"\nMalik said, \"The best I have heard on this reservation is that it belongs to the statement made if the speaker does not break the normal flow of speech before he is silent. If he is silent and breaks the flow of speech, he has no exception.\"\nYahya said, \"Malik said that a man who said that he had disbelieved or associated something with Allah and then he broke his oath, had no kaffara, and he was not a disbeliever or one who associated something with Allah unless his heart concealed something of either of those. He should ask forgiveness of Allah and not return to it - for what he did was evil.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "22",
+        "arabic": "كتاب النذور والأيمان",
+        "english": "Vows and Oaths"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 22, Hadith 1022",
+      "inBookRef": "Book 22, Hadith 10",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1067,
+      "hadithNumber": "1023",
+      "chapterId": "22",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ سُهَيْلِ بْنِ أَبِي صَالِحٍ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ مَنْ حَلَفَ بِيَمِينٍ فَرَأَى غَيْرَهَا خَيْرًا مِنْهَا فَلْيُكَفِّرْ عَنْ يَمِينِهِ وَلْيَفْعَلِ الَّذِي هُوَ خَيْرٌ ‏\"‏ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Suhayl ibn Abi Salih from his father from Abu Hurayra that the Messenger of Allah, may Allah bless him and grant him peace, said, \"Whoever makes an oath and then sees that something else would be better than it, should do kaffara for his oath and do what is better.\"\nYahya said that he heard Malik say, \"Anyone who says that he has a vow but does not mention the name of Allah, is still obliged to make the kaffara for an oath (if he breaks it)\".\nMalik said, \"Emphasis is when a man swears one thing several times, repeating the oath in his speech time after time. For instance, the statement, 'By Allah, I will not decrease it from such-and-such,' sworn three times or more. The kaffara of that is like the kaffara of one oath. If a man swears, 'I will not eat this food or wear these clothes or enter this house,' that is all in one oath, and he is only obliged to do one kaffara. It is the same for a man who says to his wife, 'You are divorced if I clothe you in this garment or let you go to the mosque,' and it is one entire statement in the normal pattern of speech. If he breaks any of that oath, divorce is necessary, and there is no breaking of oath after that in whatever he does. There is only one oath to be broken in that.\"\nMalik said, \"What we do about a woman who makes a vow without her husband's permission is that she is allowed to do so and she must fulfill it, if it only concerns her own person and will not harm her husband. If, however, it will harm her husband, he may forbid her to fulfill it, but it remains an obligation against her until she has the opportunity to complete it.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "22",
+        "arabic": "كتاب النذور والأيمان",
+        "english": "Vows and Oaths"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 22, Hadith 1023",
+      "inBookRef": "Book 22, Hadith 11",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1068,
+      "hadithNumber": "1024",
+      "chapterId": "22",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ نَافِعٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ، أَنَّهُ كَانَ يَقُولُ مَنْ حَلَفَ بِيَمِينٍ فَوَكَّدَهَا ثُمَّ حَنِثَ فَعَلَيْهِ عِتْقُ رَقَبَةٍ أَوْ كِسْوَةُ عَشَرَةِ مَسَاكِينَ وَمَنْ حَلَفَ بِيَمِينٍ فَلَمْ يُؤَكِّدْهَا ثُمَّ حَنِثَ فَعَلَيْهِ إِطْعَامُ عَشَرَةِ مَسَاكِينَ لِكُلِّ مِسْكِينٍ مُدٌّ مِنْ حِنْطَةٍ فَمَنْ لَمْ يَجِدْ فَصِيَامُ ثَلاَثَةِ أَيَّامٍ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Nafi that Abdullah ibn Umar said, \"If someone breaks an oath which he has stressed, he has to free a slave, or clothe ten poor people. If someone breaks an oath, but has not stressed it, he only has to feed ten poor people and each poor person is fed a mudd of wheat. Some one who does not have the means for that, should fast for three days.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "22",
+        "arabic": "كتاب النذور والأيمان",
+        "english": "Vows and Oaths"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 22, Hadith 1024",
+      "inBookRef": "Book 22, Hadith 12",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1069,
+      "hadithNumber": "1025",
+      "chapterId": "22",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ نَافِعٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ، أَنَّهُ كَانَ يُكَفِّرُ عَنْ يَمِينِهِ، بِإِطْعَامِ عَشَرَةِ مَسَاكِينَ لِكُلِّ مِسْكِينٍ مُدٌّ مِنْ حِنْطَةٍ وَكَانَ يَعْتِقُ الْمِرَارَ إِذَا وَكَّدَ الْيَمِينَ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Nafi that Abdullah ibn Umar used to do kaffara for a broken oath by feeding ten poor people. Each person got a mudd of wheat. He sometimes freed a slave if he had repeated the oath.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "22",
+        "arabic": "كتاب النذور والأيمان",
+        "english": "Vows and Oaths"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 22, Hadith 1025",
+      "inBookRef": "Book 22, Hadith 13",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1070,
+      "hadithNumber": "1026",
+      "chapterId": "22",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ سُلَيْمَانَ بْنِ يَسَارٍ، أَنَّهُ قَالَ أَدْرَكْتُ النَّاسَ وَهُمْ إِذَا أَعْطَوْا فِي كَفَّارَةِ الْيَمِينِ أَعْطَوْا مُدًّا مِنْ حِنْطَةٍ بِالْمُدِّ الأَصْغَرِ وَرَأَوْا ذَلِكَ مُجْزِئًا عَنْهُمْ ‏.‏ قَالَ مَالِكٌ أَحْسَنُ مَا سَمِعْتُ فِي الَّذِي يُكَفِّرُ عَنْ يَمِينِهِ بِالْكِسْوَةِ أَنَّهُ إِنْ كَسَا الرِّجَالَ كَسَاهُمْ ثَوْبًا ثَوْبًا وَإِنْ كَسَا النِّسَاءَ كَسَاهُنَّ ثَوْبَيْنِ ثَوْبَيْنِ دِرْعًا وَخِمَارًا وَذَلِكَ أَدْنَى مَا يُجْزِي كُلاًّ فِي صَلاَتِهِ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Yahya ibn Said that Sulayman ibn Yasar said, \"I understood from people that when they made the kaffara for a broken oath, they gave a mudd of wheat according to the smaller mudd. They thought that that would compensate for them.\"\nMalik said, \"The best of what I have heard about the one who does kaffara for breaking his oath by clothing people is that if he clothes men he clothes them each in one garment. If he clothes women, he clothes them each in two garments, a long shift and a long scarf, because that is what is satisfactory for each of them in the prayer.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "22",
+        "arabic": "كتاب النذور والأيمان",
+        "english": "Vows and Oaths"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 22, Hadith 1026",
+      "inBookRef": "Book 22, Hadith 13",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1071,
+      "hadithNumber": "1027",
+      "chapterId": "22",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ نَافِعٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم أَدْرَكَ عُمَرَ بْنَ الْخَطَّابِ - رضى الله عنه - وَهُوَ يَسِيرُ فِي رَكْبٍ وَهُوَ يَحْلِفُ بِأَبِيهِ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ إِنَّ اللَّهَ يَنْهَاكُمْ أَنْ تَحْلِفُوا بِآبَائِكُمْ فَمَنْ كَانَ حَالِفًا فَلْيَحْلِفْ بِاللَّهِ أَوْ لِيَصْمُتْ ‏\"‏ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Nafi from Abdullah ibn Umar that one time the Messenger of Allah, may Allah bless him and grant him peace, was speaking to Umar ibn al-Khattab while he was travelling with a troop and Umar swore by his father and he (the Messenger) said, \"Allah forbids you to swear by your fathers. If anyone swears, let him swear by Allah or keep silent.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "22",
+        "arabic": "كتاب النذور والأيمان",
+        "english": "Vows and Oaths"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 22, Hadith 1027",
+      "inBookRef": "Book 22, Hadith 14",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1072,
+      "hadithNumber": "1028",
+      "chapterId": "22",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، أَنَّهُ بَلَغَهُ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم كَانَ يَقُولُ ‏ \"‏ لاَ وَمُقَلِّبِ الْقُلُوبِ ‏\"‏ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that he had heard that the Messenger of Allah, may Allah bless him and grant him peace, used tosay, \"No, by the Overturner of hearts.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "22",
+        "arabic": "كتاب النذور والأيمان",
+        "english": "Vows and Oaths"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 22, Hadith 1028",
+      "inBookRef": "Book 22, Hadith 15",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1073,
+      "hadithNumber": "1029",
+      "chapterId": "22",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ عُثْمَانَ بْنِ حَفْصِ بْنِ عُمَرَ بْنِ خَلْدَةَ، عَنِ ابْنِ شِهَابٍ، أَنَّهُ بَلَغَهُ أَنَّ أَبَا لُبَابَةَ بْنَ عَبْدِ الْمُنْذِرِ، حِينَ تَابَ اللَّهُ عَلَيْهِ قَالَ يَا رَسُولَ اللَّهِ أَهْجُرُ دَارَ قَوْمِي الَّتِي أَصَبْتُ فِيهَا الذَّنْبَ وَأُجَاوِرُكَ وَأَنْخَلِعُ مِنْ مَالِي صَدَقَةً إِلَى اللَّهِ وَإِلَى رَسُولِهِ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ يُجْزِيكَ مِنْ ذَلِكَ الثُّلُثُ ‏\"‏ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Uthman ibn Hafs ibn Umar ibn Khalda that Ibn Shihab had heard that Abu Lubaba ibn Abd al-Mundhir, when Allah turned to him said, \"Messenger of Allah, should I leave my people's house in which I committed wrong action and keep your company, and give away all my property as sadaqa for Allah and His Messenger? \"The Messenger of Allah, may Allah bless him and grant him peace, said, \"Giving away a third of it is enough for you.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "22",
+        "arabic": "كتاب النذور والأيمان",
+        "english": "Vows and Oaths"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 22, Hadith 1029",
+      "inBookRef": "Book 22, Hadith 16",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1074,
+      "hadithNumber": "1030",
+      "chapterId": "22",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ أَيُّوبَ بْنِ مُوسَى، عَنْ مَنْصُورِ بْنِ عَبْدِ الرَّحْمَنِ الْحَجَبِيِّ، عَنْ أُمِّهِ، عَنْ عَائِشَةَ أُمِّ الْمُؤْمِنِينَ، - رضى الله عنها أَنَّهَا سُئِلَتْ عَنْ رَجُلٍ قَالَ مَالِي فِي رِتَاجِ الْكَعْبَةِ ‏.‏ فَقَالَتْ عَائِشَةُ يُكَفِّرُهُ مَا يُكَفِّرُ الْيَمِينَ ‏.‏ قَالَ مَالِكٌ فِي الَّذِي يَقُولُ مَالِي فِي سَبِيلِ اللَّهِ ثُمَّ يَحْنَثُ قَالَ يَجْعَلُ ثُلُثَ مَالِهِ فِي سَبِيلِ اللَّهِ وَذَلِكَ لِلَّذِي جَاءَ عَنْ رَسُولِ اللَّهِ صلى الله عليه وسلم فِي أَمْرِ أَبِي لُبَابَةَ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Ayyub ibn Musa from Mansur ibn Abd ar-Rahman al-Hajabi from his mother that A'isha, umm al- muminin, may Allah be pleased with her, was asked about a man who devoted his property to the door of Kaba. She said, \"Let him do kaffara for it with the kaffara of the oath.\"\nMalik said, that someone who devoted all his property in the way of Allah, and then broke his oath, should put a third of his property in the way of Allah, as that was what the Messenger of Allah, may Allah bless him and grant him peace, did in the case of Abu Lubaba.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "22",
+        "arabic": "كتاب النذور والأيمان",
+        "english": "Vows and Oaths"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 22, Hadith 1030",
+      "inBookRef": "Book 22, Hadith 17",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1075,
+      "hadithNumber": "1031",
+      "chapterId": "23",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ عَمْرِو بْنِ الْحَارِثِ، عَنْ عُبَيْدِ بْنِ فَيْرُوزَ، عَنِ الْبَرَاءِ بْنِ عَازِبٍ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم سُئِلَ مَاذَا يُتَّقَى مِنَ الضَّحَايَا فَأَشَارَ بِيَدِهِ وَقَالَ ‏\"‏ أَرْبَعًا ‏\"‏ ‏.‏ وَكَانَ الْبَرَاءُ يُشِيرُ بِيَدِهِ وَيَقُولُ يَدِي أَقْصَرُ مِنْ يَدِ رَسُولِ اللَّهِ صلى الله عليه وسلم ‏\"‏ الْعَرْجَاءُ الْبَيِّنُ ظَلْعُهَا وَالْعَوْرَاءُ الْبَيِّنُ عَوَرُهَا وَالْمَرِيضَةُ الْبَيِّنُ مَرَضُهَا وَالْعَجْفَاءُ الَّتِي لاَ تُنْقِي ‏\"‏ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Amr ibn al-Harith from Ubayd ibn Fayruz from al-Bara ibn Azib that the Messenger of Allah, may Allah bless him and grant him peace, was asked what animals should be avoided as sacrifices. He indicated with his hand and said, \"Four.\" Al-Bara pointed with his hand and said, \"My hand is shorter than the hand of the Messenger of Allah, may Allah bless him and grant him peace. A lame animal whose lameness is evident, a one-eyed animal which is clearly one-eyed, an animal which is clearly ill, and an emaciated animal with no fat on it.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "23",
+        "arabic": "كتاب الضحايا",
+        "english": "Sacrificial Animals"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 23, Hadith 1",
+      "inBookRef": "Book 23, Hadith 1",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1076,
+      "hadithNumber": "1032",
+      "chapterId": "23",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ نَافِعٍ، أَنَّ عَبْدَ اللَّهِ بْنَ عُمَرَ، كَانَ يَتَّقِي مِنَ الضَّحَايَا وَالْبُدْنِ الَّتِي لَمْ تُسِنَّ وَالَّتِي نَقَصَ مِنْ خَلْقِهَا ‏.‏ قَالَ مَالِكٌ وَهَذَا أَحَبُّ مَا سَمِعْتُ إِلَىَّ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Nafi that Abdullah ibn Umar would guard against animals and camels which were young or had physical defects as sacrifices.\nMalik said, \"That is what I like best of what I have heard .\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "23",
+        "arabic": "كتاب الضحايا",
+        "english": "Sacrificial Animals"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 23, Hadith 2",
+      "inBookRef": "Book 23, Hadith 2",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1077,
+      "hadithNumber": "1033",
+      "chapterId": "23",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ نَافِعٍ، أَنَّ عَبْدَ اللَّهِ بْنَ عُمَرَ، ضَحَّى مَرَّةً بِالْمَدِينَةِ ‏.‏ قَالَ نَافِعٌ فَأَمَرَنِي أَنْ أَشْتَرِيَ لَهُ كَبْشًا فَحِيلاً أَقْرَنَ ثُمَّ أَذْبَحَهُ يَوْمَ الأَضْحَى فِي مُصَلَّى النَّاسِ ‏.‏ قَالَ نَافِعٌ فَفَعَلْتُ ثُمَّ حُمِلَ إِلَى عَبْدِ اللَّهِ بْنِ عُمَرَ فَحَلَقَ رَأْسَهُ حِينَ ذُبِحَ الْكَبْشُ وَكَانَ مَرِيضًا لَمْ يَشْهَدِ الْعِيدَ مَعَ النَّاسِ ‏.‏ قَالَ نَافِعٌ وَكَانَ عَبْدُ اللَّهِ بْنُ عُمَرَ يَقُولُ لَيْسَ حِلاَقُ الرَّأْسِ بِوَاجِبٍ عَلَى مَنْ ضَحَّى ‏.‏ وَقَدْ فَعَلَهُ ابْنُ عُمَرَ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Nafi that one time Abdullah ibn Umar wanted to sacrifice an animal at Madina. Nafi said, \"He told me to buy him an excellent horned ram, then to sacrifice it on the Day of Sacrifice in the place where the people prayed.\" Nafi continued, \"I did so and when the ram was sacrificed, it was carried to Abdullah ibn Umar who shaved his head. He was ill, and did not attend the Id with the people.\" Nafi added, \"Abdullah ibn Umar used to say, 'Shaving the head is not obligatory for someone who sacrifices an animal.' Ibn Umar would do so however.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "23",
+        "arabic": "كتاب الضحايا",
+        "english": "Sacrificial Animals"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 23, Hadith 3",
+      "inBookRef": "Book 23, Hadith 3",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1078,
+      "hadithNumber": "1034",
+      "chapterId": "23",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ بُشَيْرِ بْنِ يَسَارٍ، أَنَّ أَبَا بُرْدَةَ بْنَ نِيَارٍ، ذَبَحَ ضَحِيَّتَهُ قَبْلَ أَنْ يَذْبَحَ، رَسُولُ اللَّهِ صلى الله عليه وسلم يَوْمَ الأَضْحَى فَزَعَمَ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم أَمَرَهُ أَنْ يَعُودَ بِضَحِيَّةٍ أُخْرَى ‏.‏ قَالَ أَبُو بُرْدَةَ لاَ أَجِدُ إِلاَّ جَذَعًا يَا رَسُولَ اللَّهِ ‏.‏ قَالَ ‏ \"‏ وَإِنْ لَمْ تَجِدْ إِلاَّ جَذَعًا فَاذْبَحْ ‏\"‏ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "ahya related to me from Malik from Yahya ibn Said from Bushayr ibn Yasar that Abu Burda ibn Niyar sacrificed an animal before the Messenger of Allah, may Allah bless him and grant him peace, sacrificed on the Day of Sacrifice. He asserted that the Messenger of Allah, may Allah bless him and grant him peace, ordered him to sacrifice another animal, and he, Abu Burda, said, \"What if I can only find an animal less than one year old, Messenger of Allah?\" He had said, \"If you can only find a young animal, then sacrifice it.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "23",
+        "arabic": "كتاب الضحايا",
+        "english": "Sacrificial Animals"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 23, Hadith 4",
+      "inBookRef": "Book 23, Hadith 4",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1079,
+      "hadithNumber": "1035",
+      "chapterId": "23",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ عَبَّادِ بْنِ تَمِيمٍ، أَنَّ عُوَيْمِرَ بْنَ أَشْقَرَ، ذَبَحَ ضَحِيَّتَهُ قَبْلَ أَنْ يَغْدُوَ، يَوْمَ الأَضْحَى وَأَنَّهُ ذَكَرَ ذَلِكَ لِرَسُولِ اللَّهِ صلى الله عليه وسلم فَأَمَرَهُ أَنْ يَعُودَ بِضَحِيَّةٍ أُخْرَى ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Yahya ibn Said from Abbad ibn Tamin that one time Uwaymir ibn Ashqar sacrificed his animal before the prayer on the morning of the Day of Sacrifice, and he mentioned that the Messenger of Allah, may Allah bless him and grant him peace, had ordered him to sacrifice another animal.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "23",
+        "arabic": "كتاب الضحايا",
+        "english": "Sacrificial Animals"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 23, Hadith 5",
+      "inBookRef": "Book 23, Hadith 5",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1080,
+      "hadithNumber": "1036",
+      "chapterId": "23",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ أَبِي الزُّبَيْرِ الْمَكِّيِّ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم نَهَى عَنْ أَكْلِ لُحُومِ الضَّحَايَا بَعْدَ ثَلاَثَةِ أَيَّامٍ ثُمَّ قَالَ بَعْدُ ‏ \"‏ كُلُوا وَتَصَدَّقُوا وَتَزَوَّدُوا وَادَّخِرُوا ‏\"‏ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Abu'z-Zubayr al-Makki from Jabir ibn Abdullah that the Messenger of Allah, may Allah bless him and grant him peace, forbade that the meat from sacrificial animals be eaten after three days. Then later he said, \"Eat, give sadaqa, provide for yourselves and store up.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "23",
+        "arabic": "كتاب الضحايا",
+        "english": "Sacrificial Animals"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 23, Hadith 6",
+      "inBookRef": "Book 23, Hadith 6",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1081,
+      "hadithNumber": "1037",
+      "chapterId": "23",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ عَبْدِ اللَّهِ بْنِ أَبِي بَكْرٍ، عَنْ عَبْدِ اللَّهِ بْنِ وَاقِدٍ، أَنَّهُ قَالَ نَهَى رَسُولُ اللَّهِ صلى الله عليه وسلم عَنْ أَكْلِ لُحُومِ الضَّحَايَا بَعْدَ ثَلاَثَةِ أَيَّامٍ ‏.‏ قَالَ عَبْدُ اللَّهِ بْنُ أَبِي بَكْرٍ فَذَكَرْتُ ذَلِكَ لِعَمْرَةَ بِنْتِ عَبْدِ الرَّحْمَنِ فَقَالَتْ صَدَقَ سَمِعْتُ عَائِشَةَ زَوْجَ النَّبِيِّ صلى الله عليه وسلم تَقُولُ دَفَّ نَاسٌ مِنْ أَهْلِ الْبَادِيَةِ حَضْرَةَ الأَضْحَى فِي زَمَانِ رَسُولِ اللَّهِ صلى الله عليه وسلم فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏\"‏ ادَّخِرُوا لِثَلاَثٍ وَتَصَدَّقُوا بِمَا بَقِيَ ‏\"‏ ‏.‏ قَالَتْ فَلَمَّا كَانَ بَعْدَ ذَلِكَ قِيلَ لِرَسُولِ اللَّهِ صلى الله عليه وسلم لَقَدْ كَانَ النَّاسُ يَنْتَفِعُونَ بِضَحَايَاهُمْ وَيَجْمِلُونَ مِنْهَا الْوَدَكَ وَيَتَّخِذُونَ مِنْهَا الأَسْقِيَةَ فَقَالَ رَسُولُ اللَّهِ ‏\"‏ وَمَا ذَلِكَ ‏\"‏ ‏.‏ أَوْ كَمَا قَالَ ‏.‏ قَالُوا نَهَيْتَ عَنْ لُحُومِ الضَّحَايَا بَعْدَ ثَلاَثٍ ‏.‏ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏\"‏ إِنَّمَا نَهَيْتُكُمْ مِنْ أَجْلِ الدَّافَّةِ الَّتِي دَفَّتْ عَلَيْكُمْ فَكُلُوا وَتَصَدَّقُوا وَادَّخِرُوا ‏\"‏ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Abdullah ibn Abi Bakr that Abdullah ibn Waqid said, \"The Messengerof Allah, may Allah bless him and grant him peace, forbade eating the meat from sacrificial animals after three days.\"\nAbdullah ibn Abi Bakr said, \"I mentioned that to Amra bint Abd ar-Rahman, and she affirmed that he had spoken the truth as she had heard A'isha, the wife of the Prophet, may Allah bless him and grant him peace, say, 'Some people from the desert came at the time of the sacrifice in the time of the Messenger of Allah, may Allah bless him and grant him peace, so the Messenger of Allah, may Allah bless him and grant him peace, said, 'Store up for three days, and give what is left over as sadaqa.' \"\nShe said that afterwards some one said to the Messenger of Allah, may Allah bless him and grant him peace, that people had been accustomed to make use of their sacrificial animals, melting the fat and curing the skins. The Messenger of Allah, may Allah bless him and grant him peace, said, \"What about that?\" They said, \"You have forbidden the meat of sacrificial animals after three days.\" The Messenger of Allah, may Allah bless him and grant him peace, said, \"I only forbade you for the sake of the people who were coming to you. Eat, give sadaqa and store up.\"\nBy these people, he meant the poor people who were coming to Madina.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "23",
+        "arabic": "كتاب الضحايا",
+        "english": "Sacrificial Animals"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 23, Hadith 7",
+      "inBookRef": "Book 23, Hadith 7",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1082,
+      "hadithNumber": "1038",
+      "chapterId": "23",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ رَبِيعَةَ بْنِ أَبِي عَبْدِ الرَّحْمَنِ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، أَنَّهُ قَدِمَ مِنْ سَفَرٍ فَقَدَّمَ إِلَيْهِ أَهْلُهُ لَحْمًا ‏.‏ فَقَالَ انْظُرُوا أَنْ يَكُونَ هَذَا مِنْ لُحُومِ الأَضْحَى ‏.‏ فَقَالُوا هُوَ مِنْهَا ‏.‏ فَقَالَ أَبُو سَعِيدٍ أَلَمْ يَكُنْ رَسُولُ اللَّهِ صلى الله عليه وسلم نَهَى عَنْهَا فَقَالُوا إِنَّهُ قَدْ كَانَ مِنْ رَسُولِ اللَّهِ صلى الله عليه وسلم بَعْدَكَ أَمْرٌ ‏.‏ فَخَرَجَ أَبُو سَعِيدٍ فَسَأَلَ عَنْ ذَلِكَ فَأُخْبِرَ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ نَهَيْتُكُمْ عَنْ لُحُومِ الأَضْحَى بَعْدَ ثَلاَثٍ فَكُلُوا وَتَصَدَّقُوا وَادَّخِرُوا وَنَهَيْتُكُمْ عَنْ الاِنْتِبَاذِ فَانْتَبِذُوا وَكُلُّ مُسْكِرٍ حَرَامٌ وَنَهَيْتُكُمْ عَنْ زِيَارَةِ الْقُبُورِ فَزُورُوهَا وَلاَ تَقُولُوا هُجْرًا ‏\"‏ ‏.‏ يَعْنِي لاَ تَقُولُوا سُوءًا ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Rabia ibn Abi Abd ar-Rahman that Abu Said alKhudri returned from a journey and his family gave him some meat. He asked whether it was meat from the sacrifice. They replied that it was. Abu Said said, \"Didn't the Messenger of Allah, may Allah bless him and grant him peace, forbid that?\" They said, \"There has been a new command from the Messenger of Allah, may Allah bless him and grant him peace, since you went away.\" Abu Said went out and made enquiries about it and was told that the Messenger of Allah, may Allah bless him and grant him peace, had said,\"I forbade you before to eat meat of the sacrifice after three days, but now eat, give sadaqa and store up. I forbade you before to make nabidh (by soaking raisins or dates in water), but now make nabidh, but remember every intoxicant is haram .I forbade you to visit graves, but now visit them, and do not use bad language.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "23",
+        "arabic": "كتاب الضحايا",
+        "english": "Sacrificial Animals"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 23, Hadith 8",
+      "inBookRef": "Book 23, Hadith 8",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1083,
+      "hadithNumber": "1039",
+      "chapterId": "23",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ أَبِي الزُّبَيْرِ الْمَكِّيِّ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، أَنَّهُ قَالَ نَحَرْنَا مَعَ رَسُولِ اللَّهِ صلى الله عليه وسلم عَامَ الْحُدَيْبِيَةِ الْبَدَنَةَ عَنْ سَبْعَةٍ وَالْبَقَرَةَ عَنْ سَبْعَةٍ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Abu'z-Zubayr al-Makki that Jabir ibn Abdullah said, \"We sacrificed with the Messenger of Allah, may Allah bless him and grant him peace, in the year of Hudaybiya, a camel between seven people, and a cow between seven people.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "23",
+        "arabic": "كتاب الضحايا",
+        "english": "Sacrificial Animals"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 23, Hadith 9",
+      "inBookRef": "Book 23, Hadith 9",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1084,
+      "hadithNumber": "1040",
+      "chapterId": "23",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ عُمَارَةَ بْنِ صَيَّادٍ، أَنَّ عَطَاءَ بْنَ يَسَارٍ، أَخْبَرَهُ أَنَّ أَبَا أَيُّوبَ الأَنْصَارِيَّ أَخْبَرَهُ قَالَ كُنَّا نُضَحِّي بِالشَّاةِ الْوَاحِدَةِ يَذْبَحُهَا الرَّجُلُ عَنْهُ وَعَنْ أَهْلِ بَيْتِهِ ثُمَّ تَبَاهَى النَّاسُ بَعْدُ فَصَارَتْ مُبَاهَاةً ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Umara ibn Yasar that Ata ibn Yasar told him that Abu Ayyub al-Ansari had told him, \"We used to sacrifice one sheep, and a man sacrificed for himself and his family. Then later on people began to compete with each other and it became boasting.\"\nMalik said, \"The best that I have heard about a single camel, cow or sheep, is that a man should sacrifice a camel for himself and his family. He sacrifices a cow or sheep which he owns for his family, and shares with them in it. It is disapproved for a group of people to buy a camel, cow or sheep, to share for the ritual and sacrifices, each man giving a share of its price, and taking a share of its meat. We have heard the tradition that people do not share in the ritual. However, it may be that the people of one household can share.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "23",
+        "arabic": "كتاب الضحايا",
+        "english": "Sacrificial Animals"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 23, Hadith 10",
+      "inBookRef": "Book 23, Hadith 10",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1085,
+      "hadithNumber": "1041",
+      "chapterId": "23",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، أَنَّهُ قَالَ مَا نَحَرَ رَسُولُ اللَّهِ صلى الله عليه وسلم عَنْهُ وَعَنْ أَهْلِ بَيْتِهِ إِلاَّ بَدَنَةً وَاحِدَةً أَوْ بَقَرَةً وَاحِدَةً ‏.‏ قَالَ مَالِكٌ لاَ أَدْرِي أَيَّتَهُمَا قَالَ ابْنُ شِهَابٍ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that Ibn Shihab said, \"The Messenger of Allah, may Allah bless him and grant him peace, only sacrificed one camel or one cow for himself and his family.\"\nMalik said, \"I do not know which of them Ibn Shihab said.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "23",
+        "arabic": "كتاب الضحايا",
+        "english": "Sacrificial Animals"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 23, Hadith 11",
+      "inBookRef": "Book 23, Hadith 11",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1086,
+      "hadithNumber": "1042",
+      "chapterId": "23",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ نَافِعٍ، أَنَّ عَبْدَ اللَّهِ بْنَ عُمَرَ، قَالَ الأَضْحَى يَوْمَانِ بَعْدَ يَوْمِ الأَضْحَى ‏.‏ وَحَدَّثَنِي عَنْ مَالِكٍ، أَنَّهُ بَلَغَهُ عَنْ عَلِيِّ بْنِ أَبِي طَالِبٍ، مِثْلُ ذَلِكَ ‏.",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Nafi that Abdullah ibn Umar said, \"The sacrifice can be done up to two days after the Day of Sacrifice.\"\nYahya related to me from Malik that he had heard the same from Ali ibn Abi Talib.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "23",
+        "arabic": "كتاب الضحايا",
+        "english": "Sacrificial Animals"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 23, Hadith 12",
+      "inBookRef": "Book 23, Hadith 12",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1087,
+      "hadithNumber": "1044",
+      "chapterId": "23",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ نَافِعٍ، أَنَّ عَبْدَ اللَّهِ بْنَ عُمَرَ، لَمْ يَكُنْ يُضَحِّي عَمَّا فِي بَطْنِ الْمَرْأَةِ ‏.‏ قَالَ مَالِكٌ الضَّحِيَّةُ سُنَّةٌ وَلَيْسَتْ بِوَاجِبَةٍ وَلاَ أُحِبُّ لأَحَدٍ مِمَّنْ قَوِيَ عَلَى ثَمَنِهَا أَنْ يَتْرُكَهَا ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Nafi that Abdullah ibn Umar did not sacrifice for the child in the womb.\nMalik said, \"The sacrifice is sunna, and it is not obligatory. I prefer that anyone who has the price of the animal should not abandon it.''",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "23",
+        "arabic": "كتاب الضحايا",
+        "english": "Sacrificial Animals"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 23, Hadith 13",
+      "inBookRef": "Book 23, Hadith 13",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1088,
+      "hadithNumber": "1045",
+      "chapterId": "24",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، أَنَّهُ قَالَ سُئِلَ رَسُولُ اللَّهِ صلى الله عليه وسلم فَقِيلَ لَهُ يَا رَسُولَ اللَّهِ إِنَّ نَاسًا مِنْ أَهْلِ الْبَادِيَةِ يَأْتُونَنَا بِلُحْمَانٍ وَلاَ نَدْرِي هَلْ سَمَّوُا اللَّهَ عَلَيْهَا أَمْ لاَ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ سَمُّوا اللَّهَ عَلَيْهَا ثُمَّ كُلُوهَا ‏\"‏ ‏.‏ قَالَ مَالِكٌ وَذَلِكَ فِي أَوَّلِ الإِسْلاَمِ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Hisham ibn Urwa that his father said, \"The Messenger of Allah, may Allah bless him and grant him peace, was asked, 'Messenger of Allah! Some people from the desert bring us meat, and we do not know whether the name of Allah has been mentioned over it or not.' The Messenger of Allah, may Allah bless him and grant him peace, said, 'Mention the name of Allah over it and eat.' \"\nMalik said, \"That was in the beginning of Islam.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "24",
+        "arabic": "كتاب الذبائح",
+        "english": "Slaughtering Animals"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 24, Hadith 1",
+      "inBookRef": "Book 24, Hadith 1",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1089,
+      "hadithNumber": "1046",
+      "chapterId": "24",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، أَنَّ عَبْدَ اللَّهِ بْنَ عَيَّاشِ بْنِ أَبِي رَبِيعَةَ الْمَخْزُومِيَّ، أَمَرَ غُلاَمًا لَهُ أَنْ يَذْبَحَ ذَبِيحَةً فَلَمَّا أَرَادَ أَنْ يَذْبَحَهَا قَالَ لَهُ سَمِّ اللَّهَ ‏.‏ فَقَالَ لَهُ الْغُلاَمُ قَدْ سَمَّيْتُ ‏.‏ فَقَالَ لَهُ سَمِّ اللَّهَ وَيْحَكَ ‏.‏ قَالَ لَهُ قَدْ سَمَّيْتُ اللَّهَ ‏.‏ فَقَالَ لَهُ عَبْدُ اللَّهِ بْنُ عَيَّاشٍ وَاللَّهِ لاَ أَطْعَمُهَا أَبَدًا ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Yahya ibn Said that Abdullah ibn Ayyash ibn Abi Rabia al-Makhzumi ordered one of his slaves to slaughter an animal. When he wanted to slaughter it, he said to him, \"Mention Allah's name.\" The slave said to him, \"I have mentioned the name!\" He said to him, \"Mention the name of Allah, bother you!\" He said to him, \"I have mentioned the name of Allah \" Abdullah ibn Ayyash said, \"By Allah, I shall never eat it!\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "24",
+        "arabic": "كتاب الذبائح",
+        "english": "Slaughtering Animals"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 24, Hadith 2",
+      "inBookRef": "Book 24, Hadith 2",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1090,
+      "hadithNumber": "1047",
+      "chapterId": "24",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ زَيْدِ بْنِ أَسْلَمَ، عَنْ عَطَاءِ بْنِ يَسَارٍ، أَنَّ رَجُلاً، مِنَ الأَنْصَارِ مِنْ بَنِي حَارِثَةَ كَانَ يَرْعَى لِقْحَةً لَهُ بِأُحُدٍ فَأَصَابَهَا الْمَوْتُ فَذَكَّاهَا بِشِظَاظٍ فَسُئِلَ رَسُولُ اللَّهِ صلى الله عليه وسلم عَنْ ذَلِكَ فَقَالَ ‏ \"‏ لَيْسَ بِهَا بَأْسٌ فَكُلُوهَا ‏\"‏ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Zayd ibn Aslam from Ata ibn Yasar that a man from the Ansar of the tribe of Banu Haritha was herding a pregnant she-camel at Uhud. It was about to die, so he slaughtered it with a sharp stake. The Messenger of Allah was asked about that, and he said, \"There is no harm in it, eat it.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "24",
+        "arabic": "كتاب الذبائح",
+        "english": "Slaughtering Animals"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 24, Hadith 3",
+      "inBookRef": "Book 24, Hadith 3",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1091,
+      "hadithNumber": "1048",
+      "chapterId": "24",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ نَافِعٍ، عَنْ رَجُلٍ، مِنَ الأَنْصَارِ عَنْ مُعَاذِ بْنِ سَعْدٍ، أَوْ سَعْدِ بْنِ مُعَاذٍ أَنَّ جَارِيَةً، لِكَعْبِ بْنِ مَالِكٍ كَانَتْ تَرْعَى غَنَمًا لَهَا بِسَلْعٍ فَأُصِيبَتْ شَاةٌ مِنْهَا فَأَدْرَكَتْهَا فَذَكَّتْهَا بِحَجَرٍ فَسُئِلَ رَسُولُ اللَّهِ صلى الله عليه وسلم عَنْ ذَلِكَ فَقَالَ ‏ \"‏ لاَ بَأْسَ بِهَا فَكُلُوهَا ‏\"‏ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Nafi from a man of the Ansar from Muadh ibn Sad or Sad ibn Muadh that a slave-girl of Kab ibn Malik was herding some sheep at Sal (a mountain near Madina). One of the sheep was about to die, so she went over to it and slaughtered it with a stone. The Messenger of Allah, may Allah bless him and grant him peace, was asked about that, and he said, \"There is no harm in it, so eat it.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "24",
+        "arabic": "كتاب الذبائح",
+        "english": "Slaughtering Animals"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 24, Hadith 4",
+      "inBookRef": "Book 24, Hadith 4",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1092,
+      "hadithNumber": "1049",
+      "chapterId": "24",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ ثَوْرِ بْنِ زَيْدٍ الدِّيلِيِّ، عَنْ عَبْدِ اللَّهِ بْنِ عَبَّاسٍ، أَنَّهُ سُئِلَ عَنْ ذَبَائِحِ، نَصَارَى الْعَرَبِ فَقَالَ لاَ بَأْسَ بِهَا وَتَلاَ هَذِهِ الآيَةَ ‏{‏وَمَنْ يَتَوَلَّهُمْ مِنْكُمْ فَإِنَّهُ مِنْهُمْ ‏}‏‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Thawr ibn Zayd ad-Dili that Abdullah ibn Abbas was asked about animals slaughtered by the\nChristian Arabs. He said, \"There is no harm in them,\" but he recited this ayat, \"Whoever takes them as friends is from them.\" (Sura 5 ayat 54).",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "24",
+        "arabic": "كتاب الذبائح",
+        "english": "Slaughtering Animals"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 24, Hadith 5",
+      "inBookRef": "Book 24, Hadith 5",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1093,
+      "hadithNumber": "1050",
+      "chapterId": "24",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، أَنَّهُ بَلَغَهُ أَنَّ عَبْدَ اللَّهِ بْنَ عَبَّاسٍ، كَانَ يَقُولُ مَا فَرَى الأَوْدَاجَ فَكُلُوهُ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that Abdullah ibn Abbas used to say, \"You can eat anything that has had its jugular vein cut.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "24",
+        "arabic": "كتاب الذبائح",
+        "english": "Slaughtering Animals"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 24, Hadith 6",
+      "inBookRef": "Book 24, Hadith 6",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1094,
+      "hadithNumber": "1051",
+      "chapterId": "24",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، أَنَّهُ كَانَ يَقُولُ مَا ذُبِحَ بِهِ إِذَا بَضَعَ فَلاَ بَأْسَ بِهِ إِذَا اضْطُرِرْتَ إِلَيْهِ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Yahya ibn Said that Said ibn al-Musayyab said, \"There is no harm in whatever you slaughter with a cutting edge, as long as you are forced to do it by necessity.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "24",
+        "arabic": "كتاب الذبائح",
+        "english": "Slaughtering Animals"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 24, Hadith 7",
+      "inBookRef": "Book 24, Hadith 7",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1095,
+      "hadithNumber": "1052",
+      "chapterId": "24",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ أَبِي مُرَّةَ، مَوْلَى عَقِيلِ بْنِ أَبِي طَالِبٍ أَنَّهُ سَأَلَ أَبَا هُرَيْرَةَ عَنْ شَاةٍ، ذُبِحَتْ فَتَحَرَّكَ بَعْضُهَا فَأَمَرَهُ أَنْ يَأْكُلَهَا ثُمَّ سَأَلَ عَنْ ذَلِكَ زَيْدَ بْنَ ثَابِتٍ فَقَالَ إِنَّ الْمَيْتَةَ لَتَتَحَرَّكُ وَنَهَاهُ عَنْ ذَلِكَ ‏.‏ وَسُئِلَ مَالِكٌ عَنْ شَاةٍ تَرَدَّتْ فَتَكَسَّرَتْ فَأَدْرَكَهَا صَاحِبُهَا فَذَبَحَهَا فَسَالَ الدَّمُ مِنْهَا وَلَمْ تَتَحَرَّكْ فَقَالَ مَالِكٌ إِذَا كَانَ ذَبَحَهَا وَنَفَسُهَا يَجْرِي وَهِيَ تَطْرِفُ فَلْيَأْكُلْهَا ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Yahya ibn Said that Abu Murra, the mawla of Aqil ibn Abi Talib asked Abu Hurayra about a sheep which was slaughtered and then part of it moved. He ordered him to eat it. Then he asked Zayd ibn Thabit about it, and he said, \"Does a corpse move?\" and he forbade eating its meat.\nMalik was asked about a sheep which fell down and injured itself badly and then its master reached it and slaughtered it. Blood flowed from it but it did not move. Malik said, \"If he kills it and blood flows from it and its eyes blink, he should eat it.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "24",
+        "arabic": "كتاب الذبائح",
+        "english": "Slaughtering Animals"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 24, Hadith 8",
+      "inBookRef": "Book 24, Hadith 8",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1096,
+      "hadithNumber": "1053",
+      "chapterId": "24",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ نَافِعٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ، أَنَّهُ كَانَ يَقُولُ إِذَا نُحِرَتِ النَّاقَةُ فَذَكَاةُ مَا فِي بَطْنِهَا فِي ذَكَاتِهَا إِذَا كَانَ قَدْ تَمَّ خَلْقُهُ وَنَبَتَ شَعَرُهُ فَإِذَا خَرَجَ مِنْ بَطْنِ أُمِّهِ ذُبِحَ حَتَّى يَخْرُجَ الدَّمُ مِنْ جَوْفِهِ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Nafi that Abdullah ibn Umar said, \"When a she-camel is slaughtered, what is in its womb is included in the slaughter if it is perfectly formed and its hair has begun to grow. If it comes out of its mother's womb, it is slaughtered so that blood flows from its heart.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "24",
+        "arabic": "كتاب الذبائح",
+        "english": "Slaughtering Animals"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 24, Hadith 9",
+      "inBookRef": "Book 24, Hadith 9",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1097,
+      "hadithNumber": "1054",
+      "chapterId": "24",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ يَزِيدَ بْنِ عَبْدِ اللَّهِ بْنِ قُسَيْطٍ اللَّيْثِيِّ، عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، أَنَّهُ كَانَ يَقُولُ ذَكَاةُ مَا فِي بَطْنِ الذَّبِيحَةِ فِي ذَكَاةِ أُمِّهِ إِذَا كَانَ قَدْ تَمَّ خَلْقُهُ وَنَبَتَ شَعَرُهُ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Yazid ibn Abdullah ibn Qusayt al-Laythi that Said ibn al- Musayyab said, \"The slaughter of what is in the womb is included in the slaughter of the mother if it is perfectly formed and its hair has begun to grow.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "24",
+        "arabic": "كتاب الذبائح",
+        "english": "Slaughtering Animals"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 24, Hadith 10",
+      "inBookRef": "Book 24, Hadith 10",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1098,
+      "hadithNumber": "1055",
+      "chapterId": "25",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ نَافِعٍ، أَنَّهُ قَالَ رَمَيْتُ طَائِرَيْنِ بِحَجَرٍ وَأَنَا بِالْجُرْفِ، فَأَصَبْتُهُمَا فَأَمَّا أَحَدُهُمَا فَمَاتَ فَطَرَحَهُ عَبْدُ اللَّهِ بْنُ عُمَرَ وَأَمَّا الآخَرُ فَذَهَبَ عَبْدُ اللَّهِ بْنُ عُمَرَ يُذَكِّيهِ بِقَدُومٍ فَمَاتَ قَبْلَ أَنْ يُذَكِّيَهُ فَطَرَحَهُ عَبْدُ اللَّهِ أَيْضًا ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "ahya related to me from Malik that Nafi said, \"I was at al-Juruf (near Madina) and threw a stone at two birds, and hit them. One of them died, and Abdullah ibn Umar threw it away, and then went to slaughter the other one with an adze. It died before he could slaughter it, so Abdullah threw that one away as well.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب الصيد",
+        "english": "Game"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 25, Hadith 1055",
+      "inBookRef": "Book 25, Hadith 1",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1099,
+      "hadithNumber": "1056",
+      "chapterId": "25",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، أَنَّهُ بَلَغَهُ أَنَّ الْقَاسِمَ بْنَ مُحَمَّدٍ، كَانَ يَكْرَهُ مَا قَتَلَ الْمِعْرَاضُ وَالْبُنْدُقَةُ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that he had heard that al-Qasim ibn Muhammad disapproved of eating game that had been killed with throwing sticks and by clay pellets.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب الصيد",
+        "english": "Game"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 25, Hadith 1056",
+      "inBookRef": "Book 25, Hadith 2",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1100,
+      "hadithNumber": "1057",
+      "chapterId": "25",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "سَعِيدَ بْنَ الْمُسَيَّبِ، كَانَ يَكْرَهُ أَنْ تُقْتَلَ الإِنْسِيَّةُ، بِمَا يُقْتَلُ بِهِ الصَّيْدُ مِنَ الرَّمْىِ وَأَشْبَاهِهِ ‏.‏ قَالَ مَالِكٌ وَلاَ أَرَى بَأْسًا بِمَا أَصَابَ الْمِعْرَاضُ إِذَا خَسَقَ وَبَلَغَ الْمَقَاتِلَ أَنْ يُؤْكَلَ قَالَ اللَّهُ تَبَارَكَ وَتَعَالَى ‏{‏يَا أَيُّهَا الَّذِينَ آمَنُوا لَيَبْلُوَنَّكُمُ اللَّهُ بِشَىْءٍ مِنَ الصَّيْدِ تَنَالُهُ أَيْدِيكُمْ وَرِمَاحُكُمْ ‏}‏ قَالَ فَكُلُّ شَىْءٍ نَالَهُ الإِنْسَانُ بِيَدِهِ أَوْ رُمْحِهِ أَوْ بِشَىْءٍ مِنْ سِلاَحِهِ فَأَنْفَذَهُ وَبَلَغَ مَقَاتِلَهُ فَهُوَ صَيْدٌ كَمَا قَالَ اللَّهُ تَعَالَى",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that he had heard that Said ibn al-Musayyab disapproved of killing domestic animals that had become wild by any means that game was slain such as arrows and the like.\nMalik said, \"I do not see any harm in eating game which is pierced by a throwing stick in a vital organ.\nAllah, the Blessed, the Exalted! said, 'Oh you who believe! Allah will surely try you with something of the game that your hands and spears attain.' \" (Sura 5 ayat 97).\nYahya said, \"Any game that man obtains by his hand or by his spear or by any weapon which pierces it and reaches a vital organ, is acceptable as Allah, the Exalted, has said.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "25",
+        "arabic": "كتاب الصيد",
+        "english": "Game"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 25, Hadith 1057",
+      "inBookRef": "Book 25, Hadith 3",
+      "gradeArabic": ""
+    }
+  ]
+}

@@ -1,0 +1,1265 @@
+{
+  "book": {
+    "slug": "ibnmajah",
+    "name": "Sunan Ibn Majah",
+    "arabicName": "سنن ابن ماجه",
+    "languagePair": "arabic_english",
+    "hadithCount": 4345
+  },
+  "page": 48,
+  "perPage": 50,
+  "total": 4345,
+  "totalPages": 87,
+  "hadiths": [
+    {
+      "id": 26705,
+      "hadithNumber": "2351",
+      "chapterId": "13",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ زِيَادِ بْنِ سَعْدٍ، عَنْ هِلاَلِ بْنِ أَبِي مَيْمُونَةَ، عَنْ أَبِي مَيْمُونَةَ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ النَّبِيَّ صلى الله عليه وسلم خَيَّرَ غُلاَمًا بَيْنَ أَبِيهِ وَأُمِّهِ وَقَالَ ‏ \"‏ يَا غُلاَمُ هَذِهِ أُمُّكَ وَهَذَا أَبُوكَ ‏\"‏ ‏.‏",
+        "heading": "باب تَخْيِيرِ الصَّبِيِّ بَيْنَ أَبَوَيْهِ"
+      },
+      "english": {
+        "hadith": "the Prophet (ﷺ) gave a child the choice between his father and his mother (i.e., which parent to live with). He said: “O boy, this is your mother and this is your father.”",
+        "heading": "Chapter: Giving A Child The Choice Between His The Parents",
+        "narrator": "It was narrated from Abu Hurairah that :"
+      },
+      "chapter": {
+        "number": "13",
+        "arabic": "كتاب الأحكام",
+        "english": "The Chapters on Rulings"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2351",
+      "inBookRef": "Book 13, Hadith 44",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26706,
+      "hadithNumber": "2352",
+      "chapterId": "13",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا إِسْمَاعِيلُ ابْنُ عُلَيَّةَ، عَنْ عُثْمَانَ الْبَتِّيِّ، عَنْ عَبْدِ الْحَمِيدِ بْنِ سَلَمَةَ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، أَنَّ أَبَوَيْهِ، اخْتَصَمَا إِلَى النَّبِيِّ صلى الله عليه وسلم أَحَدُهُمَا كَافِرٌ وَالآخَرُ مُسْلِمٌ فَخَيَّرَهُ فَتَوَجَّهَ إِلَى الْكَافِرِ فَقَالَ ‏ \"‏ اللَّهُمَّ اهْدِهِ ‏\"‏ ‏.‏ فَتَوَجَّهَ إِلَى الْمُسْلِمِ فَقَضَى لَهُ بِهِ ‏.‏",
+        "heading": "باب تَخْيِيرِ الصَّبِيِّ بَيْنَ أَبَوَيْهِ"
+      },
+      "english": {
+        "hadith": "his parents referred their dispute to the Prophet (ﷺ), and one of them was a disbeliever. He (the Prophet (ﷺ)) said: “O Allah, guide him,” and he turned towards the Muslim, and he ruled that he should go with that parent.",
+        "heading": "Chapter: Giving A Child The Choice Between His The Parents",
+        "narrator": "It was narrated from 'Abdul-Hamid bin Salamah, from his father, from his grandfather, that :"
+      },
+      "chapter": {
+        "number": "13",
+        "arabic": "كتاب الأحكام",
+        "english": "The Chapters on Rulings"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2352",
+      "inBookRef": "Book 13, Hadith 45",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26707,
+      "hadithNumber": "2353",
+      "chapterId": "13",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا خَالِدُ بْنُ مَخْلَدٍ، حَدَّثَنَا كَثِيرُ بْنُ عَبْدِ اللَّهِ بْنِ عَمْرِو بْنِ عَوْفٍ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، قَالَ سَمِعْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ ‏ \"‏ الصُّلْحُ جَائِزٌ بَيْنَ الْمُسْلِمِينَ إِلاَّ صُلْحًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا ‏\"‏ ‏.‏",
+        "heading": "باب الصُّلْحِ"
+      },
+      "english": {
+        "hadith": "“I heard the Messenger of Allah (ﷺ) say: 'Reconciling between Muslims is permissible, except reconciliation that forbids something that is allowed, or allows something that is forbidden.'”",
+        "heading": "Chapter: Reconciliation",
+        "narrator": "Kathir bin 'Abdullah bin 'Amr bin 'Awf narrated from his father that his grandfather said:"
+      },
+      "chapter": {
+        "number": "13",
+        "arabic": "كتاب الأحكام",
+        "english": "The Chapters on Rulings"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2353",
+      "inBookRef": "Book 13, Hadith 46",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26708,
+      "hadithNumber": "2354",
+      "chapterId": "13",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَزْهَرُ بْنُ مَرْوَانَ، حَدَّثَنَا عَبْدُ الأَعْلَى، حَدَّثَنَا سَعِيدٌ، عَنْ قَتَادَةَ، عَنْ أَنَسِ بْنِ مَالِكٍ، أَنَّ رَجُلاً، كَانَ فِي عَهْدِ رَسُولِ اللَّهِ صلى الله عليه وسلم فِي عُقْدَتِهِ ضَعْفٌ وَكَانَ يُبَايِعُ وَأَنَّ أَهْلَهُ أَتَوُا النَّبِيَّ صلى الله عليه وسلم فَقَالُوا يَا رَسُولَ اللَّهِ احْجُرْ عَلَيْهِ ‏.‏ فَدَعَاهُ النَّبِيُّ صلى الله عليه وسلم فَنَهَاهُ عَنْ ذَلِكَ فَقَالَ يَا رَسُولَ اللَّهِ إِنِّي لاَ أَصْبِرُ عَنِ الْبَيْعِ ‏.‏ فَقَالَ ‏ \"‏ إِذَا بَايَعْتَ فَقُلْ هَا وَلاَ خِلاَبَةَ ‏\"‏ ‏.‏",
+        "heading": "باب الْحَجْرِ عَلَى مَنْ يُفْسِدُ مَالَهُ"
+      },
+      "english": {
+        "hadith": "there was a man at the time of the Messenger of Allah (ﷺ) whose mental faculties were lacking, and he used to buy and sell. His family came to the Prophet (ﷺ) and said, “O Messenger of Allah, stop him.” So The Prophet (ﷺ) called him, and told him not to do that. He said: “O Messenger of Allah (ﷺ), I cannot bear to be away from business.” He said, “If you engage in a transaction then say: “Take it (i.e., the goods) and don't cheat (me).' ”",
+        "heading": "Chapter: Preventing One Who Will Mishandle His Wealth",
+        "narrator": "It was narrated from Anas bin Malik that :"
+      },
+      "chapter": {
+        "number": "13",
+        "arabic": "كتاب الأحكام",
+        "english": "The Chapters on Rulings"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2354",
+      "inBookRef": "Book 13, Hadith 47",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26709,
+      "hadithNumber": "2355",
+      "chapterId": "13",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَبْدُ الأَعْلَى، عَنْ مُحَمَّدِ بْنِ إِسْحَاقَ، عَنْ مُحَمَّدِ بْنِ يَحْيَى بْنِ حَبَّانٍ، قَالَ هُوَ جَدِّي مُنْقِذُ بْنُ عَمْرٍو وَكَانَ رَجُلاً قَدْ أَصَابَتْهُ آمَّةٌ فِي رَأْسِهِ فَكَسَرَتْ لِسَانَهُ وَكَانَ لاَ يَدَعُ عَلَى ذَلِكَ التِّجَارَةَ وَكَانَ لاَ يَزَالُ يُغْبَنُ فَأَتَى النَّبِيَّ صلى الله عليه وسلم فَذَكَرَ ذَلِكَ لَهُ فَقَالَ لَهُ ‏ \"‏ إِذَا أَنْتَ بَايَعْتَ فَقُلْ لاَ خِلاَبَةَ ‏.‏ ثُمَّ أَنْتَ فِي كُلِّ سِلْعَةٍ ابْتَعْتَهَا بِالْخِيَارِ ثَلاَثَ لَيَالٍ فَإِنْ رَضِيتَ فَأَمْسِكْ وَإِنْ سَخِطْتَ فَارْدُدْهَا عَلَى صَاحِبِهَا ‏\"‏ ‏.‏",
+        "heading": "باب الْحَجْرِ عَلَى مَنْ يُفْسِدُ مَالَهُ"
+      },
+      "english": {
+        "hadith": "“My grandfather was Munqidh bin 'Amr. He was a man who had suffered a head wound and lost the power of speech, but that did not stop him from engaging in trade. He was always being cheated, so he went to the Prophet (ﷺ) and told him about that. He said to him: 'When you buy something, say: “There should be no intention of cheating,” and for every product you buy, you have the choice for three nights. If you are pleased with it, keep it, and if you are displeased then return it.'”",
+        "heading": "Chapter: Preventing One Who Will Mishandle His Wealth",
+        "narrator": "It was narrated that Muhammad bin Yahya bin Habban said:"
+      },
+      "chapter": {
+        "number": "13",
+        "arabic": "كتاب الأحكام",
+        "english": "The Chapters on Rulings"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2355",
+      "inBookRef": "Book 13, Hadith 48",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26710,
+      "hadithNumber": "2356",
+      "chapterId": "13",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا شَبَابَةُ، حَدَّثَنَا اللَّيْثُ بْنُ سَعْدٍ، عَنْ بُكَيْرِ بْنِ عَبْدِ اللَّهِ بْنِ الأَشَجِّ، عَنْ عِيَاضِ بْنِ عَبْدِ اللَّهِ بْنِ سَعْدٍ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، قَالَ أُصِيبَ رَجُلٌ فِي عَهْدِ رَسُولِ اللَّهِ صلى الله عليه وسلم فِي ثِمَارٍ ابْتَاعَهَا فَكَثُرَ دَيْنُهُ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ تَصَدَّقُوا عَلَيْهِ ‏\"‏ ‏.‏ فَتَصَدَّقَ النَّاسُ عَلَيْهِ فَلَمْ يَبْلُغْ ذَلِكَ وَفَاءَ دَيْنِهِ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏\"‏ خُذُوا مَا وَجَدْتُمْ وَلَيْسَ لَكُمْ إِلاَّ ذَلِكَ ‏\" ‏ ‏.‏ يَعْنِي الْغُرَمَاءَ ‏.‏",
+        "heading": "باب تَفْلِيسِ الْمُعْدَمِ وَالْبَيْعِ عَلَيْهِ لِغُرَمَائِهِ"
+      },
+      "english": {
+        "hadith": "“At the time of the Messenger of Allah (ﷺ), a man suffered loss of some fruit that he had purchase, and his debts increased. The Messenger of Allah (ﷺ) said: 'Give him charity.' So the people gave him charity, but that was not enough to pay off his debts. The Messenger of Allah (ﷺ) said: “Take what you find, but you have no right to more than that, meaning his creditors.”",
+        "heading": "Chapter: Bankruptcy Of A Poor Man, And Selling His Assets To Pay Off His Creditors",
+        "narrator": "It was narrated that Abu Sa'eed Al-Khudri said:"
+      },
+      "chapter": {
+        "number": "13",
+        "arabic": "كتاب الأحكام",
+        "english": "The Chapters on Rulings"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2356",
+      "inBookRef": "Book 13, Hadith 49",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26711,
+      "hadithNumber": "2357",
+      "chapterId": "13",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا أَبُو عَاصِمٍ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ مُسْلِمِ بْنِ هُرْمُزٍ، عَنْ سَلَمَةَ الْمَكِّيِّ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم خَلَعَ مُعَاذَ بْنَ جَبَلٍ مِنْ غُرَمَائِهِ ثُمَّ اسْتَعْمَلَهُ عَلَى الْيَمَنِ فَقَالَ مُعَاذٌ إِنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم اسْتَخْلَصَنِي بِمَالِي ثُمَّ اسْتَعْمَلَنِي ‏.‏",
+        "heading": "باب تَفْلِيسِ الْمُعْدَمِ وَالْبَيْعِ عَلَيْهِ لِغُرَمَائِهِ"
+      },
+      "english": {
+        "hadith": "the Messenger of Allah (ﷺ) rid Mu'adh bin Jabal of his creditors, then he appointed him governor of Yemen. Mu'adh said: “The Messenger of Allah (ﷺ) settled my debts with my creditors using what wealth I had, then he appointed me as governor.”",
+        "heading": "Chapter: Bankruptcy Of A Poor Man, And Selling His Assets To Pay Off His Creditors",
+        "narrator": "It was narrated from Jabir bin 'Abdullah that :"
+      },
+      "chapter": {
+        "number": "13",
+        "arabic": "كتاب الأحكام",
+        "english": "The Chapters on Rulings"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2357",
+      "inBookRef": "Book 13, Hadith 50",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26712,
+      "hadithNumber": "2358",
+      "chapterId": "13",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، ح وَحَدَّثَنَا مُحَمَّدُ بْنُ رُمْحٍ، أَنْبَأَنَا اللَّيْثُ بْنُ سَعْدٍ، جَمِيعًا عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ أَبِي بَكْرِ بْنِ مُحَمَّدِ بْنِ عَمْرِو بْنِ حَزْمٍ، عَنْ عُمَرَ بْنِ عَبْدِ الْعَزِيزِ، عَنْ أَبِي بَكْرِ بْنِ عَبْدِ الرَّحْمَنِ بْنِ الْحَارِثِ بْنِ هِشَامٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ مَنْ وَجَدَ مَتَاعَهُ بِعَيْنِهِ عِنْدَ رَجُلٍ قَدْ أَفْلَسَ فَهُوَ أَحَقُّ بِهِ مِنْ غَيْرِهِ ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ وَجَدَ مَتَاعَهُ بِعَيْنِهِ عِنْدَ رَجُلٍ قَدْ أَفْلَسَ"
+      },
+      "english": {
+        "hadith": "“Whoever finds his exact property with a man who has become bankrupt, and then he has more right to it than anyone else.”",
+        "heading": "Chapter: One Who finds His Exact Property With A Man Who Has Become Bankrupt",
+        "narrator": "It was narrated from Abu Hurairah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "13",
+        "arabic": "كتاب الأحكام",
+        "english": "The Chapters on Rulings"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2358",
+      "inBookRef": "Book 13, Hadith 51",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26713,
+      "hadithNumber": "2359",
+      "chapterId": "13",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا إِسْمَاعِيلُ بْنُ عَيَّاشٍ، عَنْ مُوسَى بْنِ عُقْبَةَ، عَنِ الزُّهْرِيِّ، عَنْ أَبِي بَكْرِ بْنِ عَبْدِ الرَّحْمَنِ بْنِ الْحَارِثِ بْنِ هِشَامٍ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ النَّبِيَّ صلى الله عليه وسلم قَالَ ‏ \"‏ أَيُّمَا رَجُلٍ بَاعَ سِلْعَةً فَأَدْرَكَ سِلْعَتَهُ بِعَيْنِهَا عِنْدَ رَجُلٍ وَقَدْ أَفْلَسَ وَلَمْ يَكُنْ قَبَضَ مِنْ ثَمَنِهَا شَيْئًا فَهِيَ لَهُ ‏.‏ وَإِنْ كَانَ قَبَضَ مِنْ ثَمَنِهَا شَيْئًا فَهُوَ أُسْوَةُ الْغُرَمَاءِ ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ وَجَدَ مَتَاعَهُ بِعَيْنِهِ عِنْدَ رَجُلٍ قَدْ أَفْلَسَ"
+      },
+      "english": {
+        "hadith": "“Any man who sells a product with the man who has become bankrupt, and he has not taken any of its price, it belongs to him, but if he had taken any of its price, then he is like any other creditor.”",
+        "heading": "Chapter: One Who finds His Exact Property With A Man Who Has Become Bankrupt",
+        "narrator": "It was narrated from Abu Hurairah that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "13",
+        "arabic": "كتاب الأحكام",
+        "english": "The Chapters on Rulings"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2359",
+      "inBookRef": "Book 13, Hadith 52",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26714,
+      "hadithNumber": "2360",
+      "chapterId": "13",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا إِبْرَاهِيمُ بْنُ الْمُنْذِرِ الْحِزَامِيُّ، وَعَبْدُ الرَّحْمَنِ بْنُ إِبْرَاهِيمَ الدِّمَشْقِيُّ، قَالاَ حَدَّثَنَا ابْنُ أَبِي فُدَيْكٍ، عَنِ ابْنِ أَبِي ذِئْبٍ، عَنْ أَبِي الْمُعْتَمِرِ بْنِ عَمْرِو بْنِ رَافِعٍ، عَنِ ابْنِ خَلْدَةَ الزُّرَقِيِّ، وَكَانَ، قَاضِيًا بِالْمَدِينَةِ قَالَ جِئْنَا أَبَا هُرَيْرَةَ فِي صَاحِبٍ لَنَا قَدْ أَفْلَسَ فَقَالَ هَذَا الَّذِي قَضَى فِيهِ النَّبِيُّ صلى الله عليه وسلم ‏ \"‏ أَيُّمَا رَجُلٍ مَاتَ أَوْ أَفْلَسَ فَصَاحِبُ الْمَتَاعِ أَحَقُّ بِمَتَاعِهِ إِذَا وَجَدَهُ بِعَيْنِهِ ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ وَجَدَ مَتَاعَهُ بِعَيْنِهِ عِنْدَ رَجُلٍ قَدْ أَفْلَسَ"
+      },
+      "english": {
+        "hadith": "We came to Abu Hurairah and asked him about a companion of ours who had become bankrupt. He said: “This is what the Prophet (ﷺ) ruled: 'Any man who dies or becomes bankrupt, the owner of the product has more right to it, if he finds the exact thing.”",
+        "heading": "Chapter: One Who finds His Exact Property With A Man Who Has Become Bankrupt",
+        "narrator": "It was narrated that Ibn Khaldah, who was a judge in Al-Madinah, said:"
+      },
+      "chapter": {
+        "number": "13",
+        "arabic": "كتاب الأحكام",
+        "english": "The Chapters on Rulings"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2360",
+      "inBookRef": "Book 13, Hadith 53",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48207,
+      "hadithNumber": "2361",
+      "chapterId": "13",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَمْرُو بْنُ عُثْمَانَ بْنِ سَعِيدِ بْنِ كَثِيرِ بْنِ دِينَارٍ الْحِمْصِيُّ، حَدَّثَنَا الْيَمَانُ بْنُ عَدِيٍّ، حَدَّثَنِي الزَّبِيدِيُّ، مُحَمَّدُ بْنُ عَبْدِ الرَّحْمَنِ عَنِ الزُّهْرِيِّ، عَنْ أَبِي سَلَمَةَ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ أَيُّمَا امْرِئٍ مَاتَ وَعِنْدَهُ مَالُ امْرِئٍ بِعَيْنِهِ اقْتَضَى مِنْهُ شَيْئًا أَوْ لَمْ يَقْتَضِ فَهُوَ أُسْوَةُ الْغُرَمَاءِ ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ وَجَدَ مَتَاعَهُ بِعَيْنِهِ عِنْدَ رَجُلٍ قَدْ أَفْلَسَ"
+      },
+      "english": {
+        "hadith": "“Any man who dies and has the property of another man, whether he paid something towards it or not, (the owner of those goods) is like any other creditor.”",
+        "heading": "Chapter: One Who finds His Exact Property With A Man Who Has Become Bankrupt",
+        "narrator": "It was narrated from Abu Hurairah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "13",
+        "arabic": "كتاب الأحكام",
+        "english": "The Chapters on Rulings"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2361",
+      "inBookRef": "Book 13, Hadith 54",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48208,
+      "hadithNumber": "2362",
+      "chapterId": "13",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عُثْمَانُ بْنُ أَبِي شَيْبَةَ، وَعَمْرُو بْنُ رَافِعٍ، قَالاَ حَدَّثَنَا جَرِيرٌ، عَنْ مَنْصُورٍ، عَنْ إِبْرَاهِيمَ، عَنْ عَبِيدَةَ السَّلْمَانِيِّ، قَالَ قَالَ عَبْدُ اللَّهِ بْنُ مَسْعُودٍ سُئِلَ رَسُولُ اللَّهِ صلى الله عليه وسلم أَىُّ النَّاسِ خَيْرٌ قَالَ ‏ \"‏ قَرْنِي ثُمَّ الَّذِينَ يَلُونَهُمْ ثُمَّ الَّذِينَ يَلُونَهُمْ ثُمَّ يَجِيءُ قَوْمٌ تَبْدُرُ شَهَادَةُ أَحَدِهِمْ يَمِينَهُ وَيَمِينُهُ شَهَادَتَهُ ‏\"‏ ‏.‏",
+        "heading": "باب كَرَاهِيَةِ الشَّهَادَةِ لِمَنْ لَمْ يُسْتَشْهَدْ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) was asked, 'Which of the people are best?' He said: 'My generation, then those that follow them, then those that follow them. Then there will come people whose testimony precedes their oath and whose oath precedes their testimony.”",
+        "heading": "Chapter: To Give Testimony When One Has Not been Asked To Do Is Disliked",
+        "narrator": "'Abdullah bin Mas'ud said:"
+      },
+      "chapter": {
+        "number": "13",
+        "arabic": "كتاب الأحكام",
+        "english": "The Chapters on Rulings"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2362",
+      "inBookRef": "Book 13, Hadith 55",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26717,
+      "hadithNumber": "2363",
+      "chapterId": "13",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ الْجَرَّاحِ، حَدَّثَنَا جَرِيرٌ، عَنْ عَبْدِ الْمَلِكِ بْنِ عُمَيْرٍ، عَنْ جَابِرِ بْنِ سَمُرَةَ، قَالَ خَطَبَنَا عُمَرُ بْنُ الْخَطَّابِ بِالْجَابِيَةِ فَقَالَ إِنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَامَ فِينَا مِثْلَ مُقَامِي فِيكُمْ فَقَالَ ‏ \"‏ احْفَظُونِي فِي أَصْحَابِي ثُمَّ الَّذِينَ يَلُونَهُمْ ثُمَّ الَّذِينَ يَلُونَهُمْ ثُمَّ يَفْشُو الْكَذِبُ حَتَّى يَشْهَدَ الرَّجُلُ وَمَا يُسْتَشْهَدُ وَيَحْلِفَ وَمَا يُسْتَحْلَفُ ‏\"‏ ‏.‏",
+        "heading": "باب كَرَاهِيَةِ الشَّهَادَةِ لِمَنْ لَمْ يُسْتَشْهَدْ"
+      },
+      "english": {
+        "hadith": "'Umar bin Khattab addressed us at Jabiyah and said: “The Messenger of Allah (ﷺ) stood up among us as I stand among you, and said: 'Honor my Companions for my sake, then those who come after them, then those who come after them. Then lying will prevail until a man will give testimony without being asked to do so, and he will swear an oath without being asked to do so.' ”",
+        "heading": "Chapter: To Give Testimony When One Has Not been Asked To Do Is Disliked",
+        "narrator": "It was narrated that Jabir bin Samurah said:"
+      },
+      "chapter": {
+        "number": "13",
+        "arabic": "كتاب الأحكام",
+        "english": "The Chapters on Rulings"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2363",
+      "inBookRef": "Book 13, Hadith 56",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48209,
+      "hadithNumber": "2364",
+      "chapterId": "13",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، وَمُحَمَّدُ بْنُ عَبْدِ الرَّحْمَنِ الْجُعْفِيُّ، قَالاَ حَدَّثَنَا زَيْدُ بْنُ الْحُبَابِ الْعُكْلِيُّ، أَخْبَرَنِي أُبَىُّ بْنُ عَبَّاسِ بْنِ سَهْلِ بْنِ سَعْدٍ السَّاعِدِيِّ، حَدَّثَنِي أَبُو بَكْرِ بْنُ عَمْرِو بْنِ حَزْمٍ، حَدَّثَنِي مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ عَمْرِو بْنِ عُثْمَانَ بْنِ عَفَّانَ، حَدَّثَنِي خَارِجَةُ بْنُ زَيْدِ بْنِ ثَابِتٍ، أَخْبَرَنِي عَبْدُ الرَّحْمَنِ بْنُ أَبِي عَمْرَةَ الأَنْصَارِيُّ، أَنَّهُ سَمِعَ زَيْدَ بْنَ خَالِدٍ الْجُهَنِيَّ، يَقُولُ إِنَّهُ سَمِعَ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ ‏ \"‏ خَيْرُ الشُّهُودِ مَنْ أَدَّى شَهَادَتَهُ قَبْلَ أَنْ يُسْأَلَهَا ‏\"‏ ‏.‏",
+        "heading": "باب الرَّجُلِ عِنْدَهُ الشَّهَادَةُ لاَ يَعْلَمُ بِهَا صَاحِبُهَا"
+      },
+      "english": {
+        "hadith": "“The best of witnesses is the one who gives his testimony before he is asked for it.”",
+        "heading": "Chapter: A Man Who Has Testimony To Give, When The Person To Whom It Pertains Is Unaware Of That",
+        "narrator": "Zaid bin Khalid Al-Juhani said that he heard the Messenger of Allah (ﷺ) say:"
+      },
+      "chapter": {
+        "number": "13",
+        "arabic": "كتاب الأحكام",
+        "english": "The Chapters on Rulings"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2364",
+      "inBookRef": "Book 13, Hadith 57",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48210,
+      "hadithNumber": "2365",
+      "chapterId": "13",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عُبَيْدُ اللَّهِ بْنُ يُوسُفَ الْجُبَيْرِيُّ، وَجَمِيلُ بْنُ الْحَسَنِ الْعَتَكِيُّ، قَالاَ حَدَّثَنَا مُحَمَّدُ بْنُ مَرْوَانَ الْعِجْلِيُّ، حَدَّثَنَا عَبْدُ الْمَلِكِ بْنُ أَبِي نَضْرَةَ، عَنْ أَبِيهِ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، قَالَ تَلاَ هَذِهِ الآيَةَ ‏‏{‏يَا أَيُّهَا الَّذِينَ آمَنُوا إِذَا تَدَايَنْتُمْ بِدَيْنٍ إِلَى أَجَلٍ مُسَمًّى ‏}‏ حَتَّى بَلَغَ ‏‏{‏فَإِنْ أَمِنَ بَعْضُكُمْ بَعْضًا‏}‏ فَقَالَ هَذِهِ نَسَخَتْ مَا قَبْلَهَا ‏.‏",
+        "heading": "باب الإِشْهَادِ عَلَى الدُّيُونِ"
+      },
+      "english": {
+        "hadith": "Abu Sa'eed Al-Khudri recited this Verse: “O you who believe! When you contract a debt for a fixed period...” until: “then if one of you entrusts the other.” Then he said: “This abrogates what came before.”",
+        "heading": "Chapter: Witnessing Loans",
+        "narrator": "It was narrated that :"
+      },
+      "chapter": {
+        "number": "13",
+        "arabic": "كتاب الأحكام",
+        "english": "The Chapters on Rulings"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2365",
+      "inBookRef": "Book 13, Hadith 58",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26720,
+      "hadithNumber": "2366",
+      "chapterId": "13",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَيُّوبُ بْنُ مُحَمَّدٍ الرَّقِّيُّ، حَدَّثَنَا مَعْمَرُ بْنُ سُلَيْمَانَ، ح وَحَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا يَزِيدُ بْنُ هَارُونَ، قَالاَ حَدَّثَنَا حَجَّاجُ بْنُ أَرْطَاةَ، عَنْ عَمْرِو بْنِ شُعَيْبٍ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ لاَ تَجُوزُ شَهَادَةُ خَائِنٍ وَلاَ خَائِنَةٍ وَلاَ مَحْدُودٍ فِي الإِسْلاَمِ وَلاَ ذِي غِمْرٍ عَلَى أَخِيهِ ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ لاَ تَجُوزُ شَهَادَتُهُ"
+      },
+      "english": {
+        "hadith": "“The Testimony of a man or woman who is treacherous, or of one who has been subjected to one of the Haad punishments of Islam, or of one who bears a grudge against his brother, is not permissible.”",
+        "heading": "Chapter: The One Whose Testimony Permitted",
+        "narrator": "It was narrated from 'Amr bin Shuaib from his father that his grandfather said:"
+      },
+      "chapter": {
+        "number": "13",
+        "arabic": "كتاب الأحكام",
+        "english": "The Chapters on Rulings"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2366",
+      "inBookRef": "Book 13, Hadith 59",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26721,
+      "hadithNumber": "2367",
+      "chapterId": "13",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا حَرْمَلَةُ بْنُ يَحْيَى، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ وَهْبٍ، أَخْبَرَنِي نَافِعُ بْنُ يَزِيدَ، عَنِ ابْنِ الْهَادِ، عَنْ مُحَمَّدِ بْنِ عَمْرِو بْنِ عَطَاءٍ، عَنْ عَطَاءِ بْنِ يَسَارٍ، عَنْ أَبِي هُرَيْرَةَ، أَنَّهُ سَمِعَ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ ‏ \"‏ لاَ تَجُوزُ شَهَادَةُ بَدَوِيٍّ عَلَى صَاحِبِ قَرْيَةٍ ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ لاَ تَجُوزُ شَهَادَتُهُ"
+      },
+      "english": {
+        "hadith": "“The testimony of a Bedouin against a town-dweller is not permissible.”",
+        "heading": "Chapter: The One Whose Testimony Permitted",
+        "narrator": "It was narrated from Abu Hurairah that the Messenger of Allah (ﷺ) say:"
+      },
+      "chapter": {
+        "number": "13",
+        "arabic": "كتاب الأحكام",
+        "english": "The Chapters on Rulings"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2367",
+      "inBookRef": "Book 13, Hadith 60",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26722,
+      "hadithNumber": "2368",
+      "chapterId": "13",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو مُصْعَبٍ الْمَدِينِيُّ، أَحْمَدُ بْنُ عَبْدِ اللَّهِ الزُّهْرِيُّ وَيَعْقُوبُ بْنُ إِبْرَاهِيمَ الدَّوْرَقِيُّ قَالاَ حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ مُحَمَّدٍ الدَّرَاوَرْدِيُّ، عَنْ رَبِيعَةَ بْنِ أَبِي عَبْدِ الرَّحْمَنِ، عَنْ سُهَيْلِ بْنِ أَبِي صَالِحٍ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَضَى بِالْيَمِينِ مَعَ الشَّاهِدِ ‏.‏",
+        "heading": "باب الْقَضَاءِ بِالشَّاهِدِ وَالْيَمِينِ"
+      },
+      "english": {
+        "hadith": "the Messenger of Allah (ﷺ) passed judgment on the basis of an oath (from the claimant) along with a (single) witness. [This is in the absence of two witnesses.]",
+        "heading": "Chapter: Passing Judgement On The Basis Of A Witness And An Oath",
+        "narrator": "It was narrated from Abu Hurairah that:"
+      },
+      "chapter": {
+        "number": "13",
+        "arabic": "كتاب الأحكام",
+        "english": "The Chapters on Rulings"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2368",
+      "inBookRef": "Book 13, Hadith 61",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26723,
+      "hadithNumber": "2369",
+      "chapterId": "13",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا عَبْدُ الْوَهَّابِ، حَدَّثَنَا جَعْفَرُ بْنُ مُحَمَّدٍ، عَنْ أَبِيهِ، عَنْ جَابِرٍ، أَنَّ النَّبِيَّ صلى الله عليه وسلم قَضَى بِالْيَمِينِ مَعَ الشَّاهِدِ ‏.‏",
+        "heading": "باب الْقَضَاءِ بِالشَّاهِدِ وَالْيَمِينِ"
+      },
+      "english": {
+        "hadith": "the Prophet (ﷺ) passed judgement on the basis of an oath (from the claimant) along with a (single) witness.",
+        "heading": "Chapter: Passing Judgement On The Basis Of A Witness And An Oath",
+        "narrator": "It was narrated from Jabir that:"
+      },
+      "chapter": {
+        "number": "13",
+        "arabic": "كتاب الأحكام",
+        "english": "The Chapters on Rulings"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2369",
+      "inBookRef": "Book 13, Hadith 62",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26724,
+      "hadithNumber": "2370",
+      "chapterId": "13",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو إِسْحَاقَ الْهَرَوِيُّ، إِبْرَاهِيمُ بْنُ عَبْدِ اللَّهِ بْنِ حَاتِمٍ حَدَّثَنَا عَبْدُ اللَّهِ بْنُ الْحَارِثِ الْمَخْزُومِيُّ، حَدَّثَنَا سَيْفُ بْنُ سُلَيْمَانَ الْمَكِّيُّ، أَخْبَرَنِي قَيْسُ بْنُ سَعْدٍ، عَنْ عَمْرِو بْنِ دِينَارٍ، عَنِ ابْنِ عَبَّاسٍ، قَالَ قَضَى رَسُولُ اللَّهِ صلى الله عليه وسلم بِالشَّاهِدِ وَالْيَمِينِ ‏.‏",
+        "heading": "باب الْقَضَاءِ بِالشَّاهِدِ وَالْيَمِينِ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) passed judgement on the basis of a witness along with an oath by the claimant.",
+        "heading": "Chapter: Passing Judgement On The Basis Of A Witness And An Oath",
+        "narrator": "It was narrated that Ibn 'Abbas said:"
+      },
+      "chapter": {
+        "number": "13",
+        "arabic": "كتاب الأحكام",
+        "english": "The Chapters on Rulings"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2370",
+      "inBookRef": "Book 13, Hadith 63",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26725,
+      "hadithNumber": "2371",
+      "chapterId": "13",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا يَزِيدُ بْنُ هَارُونَ، أَنْبَأَنَا جُوَيْرِيَةُ بْنُ أَسْمَاءَ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يَزِيدَ، - مَوْلَى الْمُنْبَعِثِ - عَنْ رَجُلٍ، مِنْ أَهْلِ مِصْرَ عَنْ سُرَّقٍ، أَنَّ النَّبِيَّ صلى الله عليه وسلم أَجَازَ شَهَادَةَ الرَّجُلِ وَيَمِينَ الطَّالِبِ ‏.‏",
+        "heading": "باب الْقَضَاءِ بِالشَّاهِدِ وَالْيَمِينِ"
+      },
+      "english": {
+        "hadith": "the Prophet (ﷺ) allowed the testimony of a man along with the oath of the claimant.",
+        "heading": "Chapter: Passing Judgement On The Basis Of A Witness And An Oath",
+        "narrator": "It was narrated from Surraq that :"
+      },
+      "chapter": {
+        "number": "13",
+        "arabic": "كتاب الأحكام",
+        "english": "The Chapters on Rulings"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2371",
+      "inBookRef": "Book 13, Hadith 64",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26726,
+      "hadithNumber": "2372",
+      "chapterId": "13",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا مُحَمَّدُ بْنُ عُبَيْدٍ، حَدَّثَنَا سُفْيَانُ الْعُصْفُرِيُّ، عَنْ أَبِيهِ، عَنْ حَبِيبِ بْنِ النُّعْمَانِ الأَسَدِيِّ، عَنْ خُرَيْمِ بْنِ فَاتِكٍ الأَسَدِيِّ، قَالَ صَلَّى النَّبِيُّ صلى الله عليه وسلم الصُّبْحَ فَلَمَّا انْصَرَفَ قَامَ قَائِمًا فَقَالَ ‏ \"‏ عُدِلَتْ شَهَادَةُ الزُّورِ بِالإِشْرَاكِ بِاللَّهِ ‏\"‏ ‏.‏ ثَلاَثَ مَرَّاتٍ ثُمَّ تَلاَ هَذِهِ الآيَةَ ‏‏{‏وَاجْتَنِبُوا قَوْلَ الزُّورِ حُنَفَاءَ لِلَّهِ غَيْرَ مُشْرِكِينَ بِه‏}‏‏.‏",
+        "heading": "باب شَهَادَةِ الزُّورِ"
+      },
+      "english": {
+        "hadith": "the Prophet(ﷺ) prayed the Morning prayer, and when he had finished, he stood up and said: “Bearing false witness is equivalent to associating others with Allah,” three times. Then he recited this Verse: “And shun lying speech (false statements), Hunafa' Lillah (i.e., worshiping none but Allah), not associating partners (in worship) to Him.”",
+        "heading": "Chapter: False Witness",
+        "narrator": "It was narrated that Khuraim bin Fatik Al-Asadi said that :"
+      },
+      "chapter": {
+        "number": "13",
+        "arabic": "كتاب الأحكام",
+        "english": "The Chapters on Rulings"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2372",
+      "inBookRef": "Book 13, Hadith 65",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26727,
+      "hadithNumber": "2373",
+      "chapterId": "13",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا سُوَيْدُ بْنُ سَعِيدٍ، حَدَّثَنَا مُحَمَّدُ بْنُ الْفُرَاتِ، عَنْ مُحَارِبِ بْنِ دِثَارٍ، عَنِ ابْنِ عُمَرَ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏{‏لَنْ تَزُولَ قَدَمُ شَاهِدِ الزُّورِ حَتَّى يُوجِبَ اللَّهُ لَهُ النَّارَ‏}‏‏.‏",
+        "heading": "باب شَهَادَةِ الزُّورِ"
+      },
+      "english": {
+        "hadith": "'The one who bears false witness will not move away (on the Day of Resurrection) until Allah condemns him to Hell.' ”",
+        "heading": "Chapter: False Witness",
+        "narrator": "It was narrated from Ibn 'Umar that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "13",
+        "arabic": "كتاب الأحكام",
+        "english": "The Chapters on Rulings"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2373",
+      "inBookRef": "Book 13, Hadith 66",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26728,
+      "hadithNumber": "2374",
+      "chapterId": "13",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ طَرِيفٍ، حَدَّثَنَا أَبُو خَالِدٍ الأَحْمَرُ، عَنْ مُجَالِدٍ، عَنْ عَامِرٍ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم أَجَازَ شَهَادَةَ أَهْلِ الْكِتَابِ بَعْضِهِمْ عَلَى بَعْضٍ ‏.‏ ‏",
+        "heading": "باب شَهَادَةِ أَهْلِ الْكِتَابِ بَعْضُهُمْ عَلَى بَعْضٍ"
+      },
+      "english": {
+        "hadith": "the Messenger of Allah (ﷺ) allowed the People of the Book to testify against one another.",
+        "heading": "Chapter: The Testimony Of The People Of The Book Against One Another",
+        "narrator": "It was narrated from Jabir bin 'Abdullah that :"
+      },
+      "chapter": {
+        "number": "13",
+        "arabic": "كتاب الأحكام",
+        "english": "The Chapters on Rulings"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2374",
+      "inBookRef": "Book 13, Hadith 67",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26729,
+      "hadithNumber": "2375",
+      "chapterId": "14",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بِشْرٍ، بَكْرُ بْنُ خَلَفٍ حَدَّثَنَا يَزِيدُ بْنُ زُرَيْعٍ، عَنْ دَاوُدَ بْنِ أَبِي هِنْدٍ، عَنِ الشَّعْبِيِّ، عَنِ النُّعْمَانِ بْنِ بَشِيرٍ، قَالَ انْطَلَقَ بِهِ أَبُوهُ يَحْمِلُهُ إِلَى النَّبِيِّ صلى الله عليه وسلم فَقَالَ اشْهَدْ أَنِّي قَدْ نَحَلْتُ النُّعْمَانَ مِنْ مَالِي كَذَا وَكَذَا ‏.‏ قَالَ ‏ \"‏ فَكُلَّ بَنِيكَ نَحَلْتَ مِثْلَ الَّذِي نَحَلْتَ النُّعْمَانَ ‏\"‏ ‏.‏ قَالَ لاَ ‏.‏ قَالَ ‏\"‏ فَأَشْهِدْ عَلَى هَذَا غَيْرِي ‏\"‏ ‏.‏ قَالَ ‏\"‏ أَلَيْسَ يَسُرُّكَ أَنْ يَكُونُوا لَكَ فِي الْبِرِّ سَوَاءً ‏\"‏ ‏.‏ قَالَ بَلَى ‏.‏ قَالَ ‏\"‏ فَلاَ إِذًا ‏\"‏ ‏.‏",
+        "heading": "باب الرَّجُلِ يَنْحَلُ وَلَدَهُ"
+      },
+      "english": {
+        "hadith": "“Bear witness that I have given Nu'man such and such from my wealth.” He said: “Have you given all your children something like that which you have given to Nu'man?” He said: “No.” He said: “Then let someone other than me bear witness to that.” And he said: “Would you not like all your children to honor you equally?” He said: “Of course.” He said: “Then do not do this.”",
+        "heading": "Chapter: A Man Giving A Gift To His Son",
+        "narrator": "It was narrated that Nu'man bin Bashir said that his father took him to the Prophet (ﷺ) and said:"
+      },
+      "chapter": {
+        "number": "14",
+        "arabic": "كتاب الهبات",
+        "english": "The Chapters on Gifts"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2375",
+      "inBookRef": "Book 14, Hadith 1",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48211,
+      "hadithNumber": "2376",
+      "chapterId": "14",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا سُفْيَانُ، عَنِ الزُّهْرِيِّ، عَنْ حُمَيْدِ بْنِ عَبْدِ الرَّحْمَنِ، وَمُحَمَّدِ بْنِ النُّعْمَانِ بْنِ بَشِيرٍ، أَخْبَرَاهُ عَنِ النُّعْمَانِ بْنِ بَشِيرٍ، أَنَّ أَبَاهُ، نَحَلَهُ غُلاَمًا وَأَنَّهُ جَاءَ إِلَى النَّبِيِّ صلى الله عليه وسلم يُشْهِدُهُ فَقَالَ ‏ \"‏ أَكُلَّ وَلَدِكَ نَحَلْتَ ‏\"‏ ‏.‏ قَالَ لاَ ‏.‏ قَالَ ‏\"‏ فَارْدُدْهُ ‏\"‏ ‏.‏",
+        "heading": "باب الرَّجُلِ يَنْحَلُ وَلَدَهُ"
+      },
+      "english": {
+        "hadith": "his father gave him a gift of a slave, and he came to the Prophet (ﷺ) so that he could witness the gift. He said: “Have you given something to all of your children?” He said: “No.” He said: “Then take back (your gift).”",
+        "heading": "Chapter: A Man Giving A Gift To His Son",
+        "narrator": "It was narrated from Nu'man bin Bashir that:"
+      },
+      "chapter": {
+        "number": "14",
+        "arabic": "كتاب الهبات",
+        "english": "The Chapters on Gifts"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2376",
+      "inBookRef": "Book 14, Hadith 2",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26731,
+      "hadithNumber": "2377",
+      "chapterId": "14",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، وَأَبُو بَكْرِ بْنُ خَلاَّدٍ الْبَاهِلِيُّ قَالاَ حَدَّثَنَا ابْنُ أَبِي عَدِيٍّ، عَنْ حُسَيْنٍ الْمُعَلِّمِ، عَنْ عَمْرِو بْنِ شُعَيْبٍ، عَنْ طَاوُسٍ، عَنِ ابْنِ عَبَّاسٍ، وَابْنِ، عُمَرَ يَرْفَعَانِ الْحَدِيثَ إِلَى النَّبِيِّ صلى الله عليه وسلم قَالَ ‏ \"‏ لاَ يَحِلُّ لِلرَّجُلِ أَنْ يُعْطِيَ الْعَطِيَّةَ ثُمَّ يَرْجِعَ فِيهَا إِلاَّ الْوَالِدَ فِيمَا يُعْطِي وَلَدَهُ ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ أَعْطَى وَلَدَهُ ثُمَّ رَجَعَ فِيهِ"
+      },
+      "english": {
+        "hadith": "“It is not permissible for a man to give a gift then take it back, except what a father gives to his child.”",
+        "heading": "Chapter: One Who Gives His Child A Gift Then Takes It Back",
+        "narrator": "It was narrated from Ibn 'Abbas and Ibn 'Umar, who attributed the Hadith to the Prophet (ﷺ) that he said:"
+      },
+      "chapter": {
+        "number": "14",
+        "arabic": "كتاب الهبات",
+        "english": "The Chapters on Gifts"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2377",
+      "inBookRef": "Book 14, Hadith 3",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26732,
+      "hadithNumber": "2378",
+      "chapterId": "14",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا جَمِيلُ بْنُ الْحَسَنِ، حَدَّثَنَا عَبْدُ الأَعْلَى، حَدَّثَنَا سَعِيدٌ، عَنْ عَامِرٍ الأَحْوَلِ، عَنْ عَمْرِو بْنِ شُعَيْبٍ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، أَنَّ نَبِيَّ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ لاَ يَرْجِعْ أَحَدُكُمْ فِي هِبَتِهِ إِلاَّ الْوَالِدَ مِنْ وَلَدِهِ ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ أَعْطَى وَلَدَهُ ثُمَّ رَجَعَ فِيهِ"
+      },
+      "english": {
+        "hadith": "“None of you should take back his gift, except a father (taking it back) from his son.”",
+        "heading": "Chapter: One Who Gives His Child A Gift Then Takes It Back",
+        "narrator": "It was narrated from Amr bin Shu'aib, from his father, from, his Grandfather, that the Prophet (ﷺ) of Allah (SWT) said:"
+      },
+      "chapter": {
+        "number": "14",
+        "arabic": "كتاب الهبات",
+        "english": "The Chapters on Gifts"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2378",
+      "inBookRef": "Book 14, Hadith 4",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26733,
+      "hadithNumber": "2379",
+      "chapterId": "14",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا يَحْيَى بْنُ زَكَرِيَّا بْنِ أَبِي زَائِدَةَ، عَنْ مُحَمَّدِ بْنِ عَمْرٍو، عَنْ أَبِي سَلَمَةَ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ لاَ عُمْرَى فَمَنْ أُعْمِرَ شَيْئًا فَهُوَ لَهُ ‏\"‏ ‏.‏",
+        "heading": "باب الْعُمْرَى"
+      },
+      "english": {
+        "hadith": "“There is no lifelong grant. Whoever is given something as a lifelong grant, it is his.' ”",
+        "heading": "Chapter: Lifelong Grant",
+        "narrator": "It was narrated from Abu Hurairah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "14",
+        "arabic": "كتاب الهبات",
+        "english": "The Chapters on Gifts"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2379",
+      "inBookRef": "Book 14, Hadith 5",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26734,
+      "hadithNumber": "2380",
+      "chapterId": "14",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ رُمْحٍ، أَنْبَأَنَا اللَّيْثُ بْنُ سَعْدٍ، عَنِ ابْنِ شِهَابٍ، عَنْ أَبِي سَلَمَةَ، عَنْ جَابِرٍ، قَالَ سَمِعْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ ‏ \"‏ مَنْ أَعْمَرَ رَجُلاً عُمْرَى لَهُ وَلِعَقِبِهِ فَقَدْ قَطَعَ قَوْلُهُ حَقَّهُ فِيهَا فَهِيَ لِمَنْ أُعْمِرَ وَلِعَقِبِهِ ‏\"‏ ‏.‏",
+        "heading": "باب الْعُمْرَى"
+      },
+      "english": {
+        "hadith": "“I heard the Messenger of Allah (ﷺ) say: 'Whoever gives a lifelong grant to a man, it belongs to him (the recipient) and to his heirs. His (the giver's) words put an end to his right to it, and it belongs to the one to whom it was given for life and to his heirs.”",
+        "heading": "Chapter: Lifelong Grant",
+        "narrator": "It was narrated that Jabir said:"
+      },
+      "chapter": {
+        "number": "14",
+        "arabic": "كتاب الهبات",
+        "english": "The Chapters on Gifts"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2380",
+      "inBookRef": "Book 14, Hadith 6",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26735,
+      "hadithNumber": "2381",
+      "chapterId": "14",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا سُفْيَانُ، عَنْ عَمْرِو بْنِ دِينَارٍ، عَنْ طَاوُسٍ، عَنْ حُجْرٍ الْمَدَرِيِّ، عَنْ زَيْدِ بْنِ ثَابِتٍ، أَنَّ النَّبِيَّ صلى الله عليه وسلم جَعَلَ الْعُمْرَى لِلْوَارِثِ ‏.‏",
+        "heading": "باب الْعُمْرَى"
+      },
+      "english": {
+        "hadith": "the Prophet (ﷺ) ruled that a gift given for life belongs to the heirs (of the recipient).",
+        "heading": "Chapter: Lifelong Grant",
+        "narrator": "It was narrated from Zaid bin Thabit that :"
+      },
+      "chapter": {
+        "number": "14",
+        "arabic": "كتاب الهبات",
+        "english": "The Chapters on Gifts"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2381",
+      "inBookRef": "Book 14, Hadith 7",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26736,
+      "hadithNumber": "2382",
+      "chapterId": "14",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا إِسْحَاقُ بْنُ مَنْصُورٍ، أَنْبَأَنَا عَبْدُ الرَّزَّاقِ، أَنْبَأَنَا ابْنُ جُرَيْجٍ، عَنْ عَطَاءٍ، عَنْ حَبِيبِ بْنِ أَبِي ثَابِتٍ، عَنِ ابْنِ عُمَرَ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ لاَ رُقْبَى فَمَنْ أُرْقِبَ شَيْئًا فَهُوَ لَهُ حَيَاتَهُ وَمَمَاتَهُ ‏\" ‏ ‏.‏ قَالَ وَالرُّقْبَى أَنْ يَقُولَ هُوَ لِلآخَرِ مِنِّي وَمِنْكَ مَوْتًا ‏.‏",
+        "heading": "باب الرُّقْبَى"
+      },
+      "english": {
+        "hadith": "“There is no Ruqba. Whoever is given a gift on the basis of Ruqba, it belongs to him, whether he lives or dies.”",
+        "heading": "Chapter: The Ruqba",
+        "narrator": "It was narrated from Ibn 'Umar that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "14",
+        "arabic": "كتاب الهبات",
+        "english": "The Chapters on Gifts"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2382",
+      "inBookRef": "Book 14, Hadith 8",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26737,
+      "hadithNumber": "2383",
+      "chapterId": "14",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَمْرُو بْنُ رَافِعٍ، حَدَّثَنَا هُشَيْمٌ، ح وَحَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، قَالاَ حَدَّثَنَا دَاوُدُ، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ الْعُمْرَى جَائِزَةٌ لِمَنْ أُعْمِرَهَا وَالرُّقْبَى جَائِزَةٌ لِمَنْ أُرْقِبَهَا ‏\"‏ ‏.‏",
+        "heading": "باب الرُّقْبَى"
+      },
+      "english": {
+        "hadith": "“Umra belongs to the one to whom it is given, and Ruqba belongs to the one to whom it is given.”",
+        "heading": "Chapter: The Ruqba",
+        "narrator": "It was narrated from Jabir bin 'Abdullah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "14",
+        "arabic": "كتاب الهبات",
+        "english": "The Chapters on Gifts"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2383",
+      "inBookRef": "Book 14, Hadith 9",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26738,
+      "hadithNumber": "2384",
+      "chapterId": "14",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَبُو أُسَامَةَ، عَنْ عَوْفٍ، عَنْ خِلاَسٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ إِنَّ مَثَلَ الَّذِي يَعُودُ فِي عَطِيَّتِهِ كَمَثَلِ الْكَلْبِ أَكَلَ حَتَّى إِذَا شَبِعَ قَاءَ ثُمَّ عَادَ فِي قَيْئِهِ فَأَكَلَهُ ‏\"‏ ‏.‏",
+        "heading": "باب الرُّجُوعِ فِي الْهِبَةِ"
+      },
+      "english": {
+        "hadith": "“The likeness of one who takes back his gift is that of a dog that eats until it is full and vomits; then it goes back to its vomit and eats it again.”",
+        "heading": "Chapter: Taking Back A Gift",
+        "narrator": "It was narrated from Abu Hurairah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "14",
+        "arabic": "كتاب الهبات",
+        "english": "The Chapters on Gifts"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2384",
+      "inBookRef": "Book 14, Hadith 10",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26739,
+      "hadithNumber": "2385",
+      "chapterId": "14",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، وَمُحَمَّدُ بْنُ الْمُثَنَّى، قَالاَ حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، حَدَّثَنَا شُعْبَةُ، قَالَ سَمِعْتُ قَتَادَةَ، يُحَدِّثُ عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، عَنِ ابْنِ عَبَّاسٍ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ الْعَائِدُ فِي هِبَتِهِ كَالْعَائِدِ فِي قَيْئِهِ ‏\"‏ ‏.‏",
+        "heading": "باب الرُّجُوعِ فِي الْهِبَةِ"
+      },
+      "english": {
+        "hadith": "“The one who takes back his gift is like the one who goes back to his vomit.”",
+        "heading": "Chapter: Taking Back A Gift",
+        "narrator": "It was narrated from Ibn 'Abbas that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "14",
+        "arabic": "كتاب الهبات",
+        "english": "The Chapters on Gifts"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2385",
+      "inBookRef": "Book 14, Hadith 11",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26740,
+      "hadithNumber": "2386",
+      "chapterId": "14",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَحْمَدُ بْنُ عَبْدِ اللَّهِ بْنِ يُوسُفَ الْعَرْعَرِيُّ، حَدَّثَنَا يَزِيدُ بْنُ أَبِي حَكِيمٍ، حَدَّثَنَا الْعُمَرِيُّ، عَنْ زَيْدِ بْنِ أَسْلَمَ، عَنِ ابْنِ عُمَرَ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏ \"‏ الْعَائِدُ فِي هِبَتِهِ كَالْكَلْبِ يَعُودُ فِي قَيْئِهِ ‏\"‏ ‏.‏",
+        "heading": "باب الرُّجُوعِ فِي الْهِبَةِ"
+      },
+      "english": {
+        "hadith": "“The one who takes back his gift is like the dog that goes back to its vomit.”",
+        "heading": "Chapter: Taking Back A Gift",
+        "narrator": "It was narrated from Ibn`Umar that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "14",
+        "arabic": "كتاب الهبات",
+        "english": "The Chapters on Gifts"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2386",
+      "inBookRef": "Book 14, Hadith 12",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26741,
+      "hadithNumber": "2387",
+      "chapterId": "14",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، وَمُحَمَّدُ بْنُ إِسْمَاعِيلَ، قَالاَ حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا إِبْرَاهِيمُ بْنُ إِسْمَاعِيلَ بْنِ مُجَمِّعِ بْنِ جَارِيَةَ الأَنْصَارِيُّ، عَنْ عَمْرِو بْنِ دِينَارٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ الرَّجُلُ أَحَقُّ بِهِبَتِهِ مَا لَمْ يُثَبْ مِنْهَا ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ وَهَبَ هِبَةً رَجَاءَ ثَوَابِهَا"
+      },
+      "english": {
+        "hadith": "“A man has more right to his gift so long as he has not gotten something in return for it.”",
+        "heading": "Chapter: One Who Gives A Gift Hoping To Get Something Back In Return",
+        "narrator": "It was narrated from Abu Hurairah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "14",
+        "arabic": "كتاب الهبات",
+        "english": "The Chapters on Gifts"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2387",
+      "inBookRef": "Book 14, Hadith 13",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26742,
+      "hadithNumber": "2388",
+      "chapterId": "14",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو يُوسُفَ الرَّقِّيُّ، مُحَمَّدُ بْنُ أَحْمَدَ الصَّيْدَلاَنِيُّ حَدَّثَنَا مُحَمَّدُ بْنُ سَلَمَةَ، عَنِ الْمُثَنَّى بْنِ الصَّبَّاحِ، عَنْ عَمْرِو بْنِ شُعَيْبٍ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ فِي خُطْبَةٍ خَطَبَهَا ‏ \"‏ لاَ يَجُوزُ لاِمْرَأَةٍ فِي مَالِهَا إِلاَّ بِإِذْنِ زَوْجِهَا إِذَا هُوَ مَلَكَ عِصْمَتَهَا ‏\"‏ ‏.‏",
+        "heading": "باب عَطِيَّةِ الْمَرْأَةِ بِغَيْرِ إِذْنِ زَوْجِهَا"
+      },
+      "english": {
+        "hadith": "“It is not permissible for a woman to dispose of her wealth except with her husband's permission, once he has married her.”",
+        "heading": "Chapter: A Woman Giving Something without Her Husband's Permission",
+        "narrator": "It was narrated from 'Amr bin Shu'aib, from his father that he delivered:"
+      },
+      "chapter": {
+        "number": "14",
+        "arabic": "كتاب الهبات",
+        "english": "The Chapters on Gifts"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2388",
+      "inBookRef": "Book 14, Hadith 14",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26743,
+      "hadithNumber": "2389",
+      "chapterId": "14",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا حَرْمَلَةُ بْنُ يَحْيَى، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ وَهْبٍ، أَخْبَرَنِي اللَّيْثُ بْنُ سَعْدٍ، عَنْ عَبْدِ اللَّهِ بْنِ يَحْيَى، - رَجُلٌ مِنْ وَلَدِ كَعْبِ بْنِ مَالِكٍ - عَنْ أَبِيهِ، عَنْ جَدِّهِ، أَنَّ جَدَّتَهُ، خَيْرَةَ - امْرَأَةَ كَعْبِ بْنِ مَالِكٍ - أَتَتْ رَسُولَ اللَّهِ صلى الله عليه وسلم بِحُلِيٍّ لَهَا فَقَالَتْ إِنِّي تَصَدَّقْتُ بِهَذَا فَقَالَ لَهَا رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ لاَ يَجُوزُ لِلْمَرْأَةِ فِي مَالِهَا إِلاَّ بِإِذْنِ زَوْجِهَا فَهَلِ اسْتَأْذَنْتِ كَعْبًا ‏\"‏ ‏.‏ قَالَتْ نَعَمْ ‏.‏ فَبَعَثَ رَسُولُ اللَّهِ صلى الله عليه وسلم إِلَى كَعْبِ بْنِ مَالِكٍ زَوْجِهَا فَقَالَ ‏\"‏ هَلْ أَذِنْتَ لِخَيْرَةَ أَنْ تَتَصَدَّقَ بِحُلِيِّهَا ‏\"‏ ‏.‏ فَقَالَ نَعَمْ ‏.‏ فَقَبِلَهُ رَسُولُ اللَّهِ صلى الله عليه وسلم مِنْهَا ‏.",
+        "heading": "باب عَطِيَّةِ الْمَرْأَةِ بِغَيْرِ إِذْنِ زَوْجِهَا"
+      },
+      "english": {
+        "hadith": "his grandmother Khairah, the wife of Ka'b bin Malik, came to the Messenger of Allah (ﷺ) with some jewelry belonging to her and said, I am giving this in charity. The Messenger of Allah (ﷺ) said to her: “It is not permissible for a woman to dispose of her wealth without her husband's permission. Did you ask Ka'b's permission?” She said: “Yes.” So the Messenger of Allah (ﷺ) sent for Ka'b bin Malik, her husband, and said, “Did you give Khairah permission to give her jewelry in charity?” He said: “Yes.” So the Messenger of Allah (ﷺ) accepted it from her.",
+        "heading": "Chapter: A Woman Giving Something without Her Husband's Permission",
+        "narrator": "It was narrated from 'Abdullah bin Yahya, one of the sons of Ka'b bin Malik, from his grandfather, that :"
+      },
+      "chapter": {
+        "number": "14",
+        "arabic": "كتاب الهبات",
+        "english": "The Chapters on Gifts"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2389",
+      "inBookRef": "Book 14, Hadith 15",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26744,
+      "hadithNumber": "2390",
+      "chapterId": "15",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا هِشَامُ بْنُ سَعْدٍ، عَنْ زَيْدِ بْنِ أَسْلَمَ، عَنْ أَبِيهِ، عَنْ عُمَرَ بْنِ الْخَطَّابِ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ لاَ تَعُدْ فِي صَدَقَتِكَ ‏\"‏ ‏.‏",
+        "heading": "باب الرُّجُوعِ فِي الصَّدَقَةِ"
+      },
+      "english": {
+        "hadith": "the Messenger of Allah (ﷺ) said: “Do not take back your charity.”",
+        "heading": "Chapter: Taking Back One's Charity",
+        "narrator": "It was narrated from 'Umar bin Khattab that:"
+      },
+      "chapter": {
+        "number": "15",
+        "arabic": "كتاب الصدقات",
+        "english": "The Chapters on Charity"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2390",
+      "inBookRef": "Book 15, Hadith 1",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26745,
+      "hadithNumber": "2391",
+      "chapterId": "15",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ إِبْرَاهِيمَ الدِّمَشْقِيُّ، حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ، حَدَّثَنَا الأَوْزَاعِيُّ، حَدَّثَنِي أَبُو جَعْفَرٍ، مُحَمَّدُ بْنُ عَلِيٍّ حَدَّثَنِي سَعِيدُ بْنُ الْمُسَيَّبِ، حَدَّثَنِي عَبْدُ اللَّهِ بْنُ الْعَبَّاسِ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ مَثَلُ الَّذِي يَتَصَدَّقُ ثُمَّ يَرْجِعُ فِي صَدَقَتِهِ مَثَلُ الْكَلْبِ يَقِيءُ ثُمَّ يَرْجِعُ فَيَأْكُلُ قَيْئَهُ ‏\"‏ ‏.‏",
+        "heading": "باب الرُّجُوعِ فِي الصَّدَقَةِ"
+      },
+      "english": {
+        "hadith": "“The likeness of the one who gives charity then takes it back is that of a dog who vomits then goes back and eats its vomit.”",
+        "heading": "Chapter: Taking Back One's Charity",
+        "narrator": "'Abdullah bin 'Abbas narrated that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "15",
+        "arabic": "كتاب الصدقات",
+        "english": "The Chapters on Charity"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2391",
+      "inBookRef": "Book 15, Hadith 2",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26746,
+      "hadithNumber": "2392",
+      "chapterId": "15",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا تَمِيمُ بْنُ الْمُنْتَصِرِ الْوَاسِطِيُّ، حَدَّثَنَا إِسْحَاقُ بْنُ يُوسُفَ، عَنْ شَرِيكٍ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ عُمَرَ بْنِ عَبْدِ اللَّهِ بْنِ عُمَرَ يَعْنِي، عَنْ أَبِيهِ، عَنْ جَدِّهِ، عُمَرَ أَنَّهُ تَصَدَّقَ بِفَرَسٍ عَلَى عَهْدِ رَسُولِ اللَّهِ صلى الله عليه وسلم فَأَبْصَرَ صَاحِبَهَا يَبِيعُهَا بِكَسْرٍ فَأَتَى النَّبِيَّ صلى الله عليه وسلم فَسَأَلَهُ عَنْ ذَلِكَ فَقَالَ ‏ \"‏ لاَ تَبْتَعْ صَدَقَتَكَ ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ تَصَدَّقَ بِصَدَقَةٍ فَوَجَدَهَا تُبَاعُ هَلْ يَشْتَرِيهَا"
+      },
+      "english": {
+        "hadith": "he gave a horse in charity at the time of the Messenger of Allah (ﷺ), then he saw its owner selling it for a low price. He went to the Prophet (ﷺ) and asked him about that, and he said: “Do not buy what you gave in charity.”",
+        "heading": "Chapter: One Who Gives Charity Then Finds His Gift Being Sold - Should He Buy It ?",
+        "narrator": "It was narrated from 'Umar, meaning, from his father, his grandfather 'Umar, that :"
+      },
+      "chapter": {
+        "number": "15",
+        "arabic": "كتاب الصدقات",
+        "english": "The Chapters on Charity"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2392",
+      "inBookRef": "Book 15, Hadith 3",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26747,
+      "hadithNumber": "2393",
+      "chapterId": "15",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا يَحْيَى بْنُ حَكِيمٍ، حَدَّثَنَا يَزِيدُ بْنُ هَارُونَ، حَدَّثَنَا سُلَيْمَانُ التَّيْمِيُّ، عَنْ أَبِي عُثْمَانَ النَّهْدِيِّ، عَنْ عَبْدِ اللَّهِ بْنِ عَامِرٍ، عَنِ الزُّبَيْرِ بْنِ الْعَوَّامِ، أَنَّهُ حَمَلَ عَلَى فَرَسٍ يُقَالُ لَهُ غَمْرٌ أَوْ غَمْرَةٌ فَرَأَى مُهْرًا أَوْ مُهْرَةً مِنْ أَفْلاَئِهَا يُبَاعُ يُنْسَبُ إِلَى فَرَسِهِ فَنَهَى عَنْهَا ‏.‏",
+        "heading": "باب مَنْ تَصَدَّقَ بِصَدَقَةٍ فَوَجَدَهَا تُبَاعُ هَلْ يَشْتَرِيهَا"
+      },
+      "english": {
+        "hadith": "he gave a horse called Ghamr or Ghamrah to someone, then he saw one of its colts or fillies attributed to his horse being sold, but he refrained from (buging) it.",
+        "heading": "Chapter: One Who Gives Charity Then Finds His Gift Being Sold - Should He Buy It ?",
+        "narrator": "It was narrated from Zubair bin 'Awwam that :"
+      },
+      "chapter": {
+        "number": "15",
+        "arabic": "كتاب الصدقات",
+        "english": "The Chapters on Charity"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2393",
+      "inBookRef": "Book 15, Hadith 4",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26748,
+      "hadithNumber": "2394",
+      "chapterId": "15",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، عَنْ سُفْيَانَ، عَنْ عَبْدِ اللَّهِ بْنِ عَطَاءٍ، عَنْ عَبْدِ اللَّهِ بْنِ بُرَيْدَةَ، عَنْ أَبِيهِ، قَالَ جَاءَتِ امْرَأَةٌ إِلَى النَّبِيِّ صلى الله عليه وسلم فَقَالَتْ يَا رَسُولَ اللَّهِ إِنِّي تَصَدَّقْتُ عَلَى أُمِّي بِجَارِيَةٍ وَإِنَّهَا مَاتَتْ ‏.‏ فَقَالَ ‏ \"‏ آجَرَكِ اللَّهُ وَرَدَّ عَلَيْكِ الْمِيرَاثَ ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ تَصَدَّقَ بِصَدَقَةٍ ثُمَّ وَرِثَهَا"
+      },
+      "english": {
+        "hadith": "“A woman came to-the Prophet (ﷺ) and said: 'O Messenger of Allah (ﷺ), I gave my mother a slave girl of mine, and she has died.' The Messenger of Allah (ﷺ) said: 'Allah (SWT) has rewarded you, and returned to you your inheritance (without your seeking that.' ”",
+        "heading": "Chapter: One Who Gives Something In Charity Then Inherits It",
+        "narrator": "It was narrated from 'Abdullah bin Buraidah that his father said:"
+      },
+      "chapter": {
+        "number": "15",
+        "arabic": "كتاب الصدقات",
+        "english": "The Chapters on Charity"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2394",
+      "inBookRef": "Book 15, Hadith 5",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26749,
+      "hadithNumber": "2395",
+      "chapterId": "15",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ جَعْفَرٍ الرَّقِّيُّ، حَدَّثَنَا عُبَيْدُ اللَّهِ، عَنْ عَبْدِ الْكَرِيمِ، عَنْ عَمْرِو بْنِ شُعَيْبٍ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، قَالَ جَاءَ رَجُلٌ إِلَى النَّبِيِّ صلى الله عليه وسلم فَقَالَ إِنِّي أَعْطَيْتُ أُمِّي حَدِيقَةً لِي وَإِنَّهَا مَاتَتْ وَلَمْ تَتْرُكْ وَارِثًا غَيْرِي فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ وَجَبَتْ صَدَقَتُكَ وَرَجَعَتْ إِلَيْكَ حَدِيقَتُكَ ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ تَصَدَّقَ بِصَدَقَةٍ ثُمَّ وَرِثَهَا"
+      },
+      "english": {
+        "hadith": "“A man came to the Prophet (ﷺ) and said: 'I gave my mother a garden of mine, and she has died and has no other heir but me.' The Messenger of Allah(ﷺ) said: 'Your charity is valid and your garden has been returned to you.' ”",
+        "heading": "Chapter: One Who Gives Something In Charity Then Inherits It",
+        "narrator": "It was narrated from 'Amr bin Shu'aib, from his father, that his grandfather said:"
+      },
+      "chapter": {
+        "number": "15",
+        "arabic": "كتاب الصدقات",
+        "english": "The Chapters on Charity"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2395",
+      "inBookRef": "Book 15, Hadith 6",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26750,
+      "hadithNumber": "2396",
+      "chapterId": "15",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا نَصْرُ بْنُ عَلِيٍّ الْجَهْضَمِيُّ، حَدَّثَنَا مُعْتَمِرُ بْنُ سُلَيْمَانَ، عَنِ ابْنِ عَوْنٍ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، قَالَ أَصَابَ عُمَرُ بْنُ الْخَطَّابِ أَرْضًا بِخَيْبَرَ فَأَتَى النَّبِيَّ صلى الله عليه وسلم فَاسْتَأْمَرَهُ فَقَالَ يَا رَسُولَ اللَّهِ إِنِّي أَصَبْتُ مَالاً بِخَيْبَرَ لَمْ أُصِبْ مَالاً قَطُّ هُوَ أَنْفَسُ عِنْدِي مِنْهُ فَمَا تَأْمُرُنِي بِهِ فَقَالَ ‏ \"‏ إِنْ شِئْتَ حَبَسْتَ أَصْلَهَا وَتَصَدَّقْتَ بِهَا ‏\"‏ ‏.‏ قَالَ فَعَمِلَ بِهَا عُمَرُ عَلَى أَنْ لاَ يُبَاعَ أَصْلُهَا وَلاَ يُوهَبَ وَلاَ يُورَثَ تَصَدَّقَ بِهَا لِلْفُقَرَاءِ وَفِي الْقُرْبَى وَفِي الرِّقَابِ وَفِي سَبِيلِ اللَّهِ وَابْنِ السَّبِيلِ وَالضَّيْفِ لاَ جُنَاحَ عَلَى مَنْ وَلِيَهَا أَنْ يَأْكُلَ مِنْهَا بِالْمَعْرُوفِ أَوْ يُطْعِمَ صَدِيقًا غَيْرَ مُتَمَوِّلٍ ‏.‏",
+        "heading": "باب مَنْ وَقَفَ"
+      },
+      "english": {
+        "hadith": "“Umar bin Khattab acquired some land at Khaibar, and he came to the Prophet (ﷺ) and consulted him. He said: 'O Messenger of Allah(ﷺ), I have been given some wealth at Khaibar and I have never been given any wealth that is more precious to me than it. What do you command me to do with it? He said: 'If you wish, you can make it an endowment and give (its produce) in charity.' So 'Umar gave it on the basis that it would not be sold, given away or inherited, and (its produce) was to be given to the poor, to relatives, for freeing slaves, in the cause of Allah, to way fares and to guests; and there was nothing wrong if a person appointed to be in charge of it consumed from it on a reasonable basis or feeding a fried, without accumulating it for himself.”",
+        "heading": "Chapter: One Who Establishes A Waqf (An Endowment)",
+        "narrator": "It was narrated that Ibn 'Umar said:"
+      },
+      "chapter": {
+        "number": "15",
+        "arabic": "كتاب الصدقات",
+        "english": "The Chapters on Charity"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2396",
+      "inBookRef": "Book 15, Hadith 7",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48212,
+      "hadithNumber": "2397",
+      "chapterId": "15",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ أَبِي عُمَرَ الْعَدَنِيُّ، حَدَّثَنَا سُفْيَانُ، عَنْ عُبَيْدِ اللَّهِ بْنِ عُمَرَ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، قَالَ قَالَ عُمَرُ بْنُ الْخَطَّابِ يَا رَسُولَ اللَّهِ إِنَّ الْمِائَةَ سَهْمٍ الَّتِي بِخَيْبَرَ لَمْ أُصِبْ مَالاً قَطُّ هُوَ أَحَبُّ إِلَىَّ مِنْهَا وَقَدْ أَرَدْتُ أَنْ أَتَصَدَّقَ بِهَا فَقَالَ النَّبِيُّ صلى الله عليه وسلم ‏ \"‏ احْبِسْ أَصْلَهَا وَسَبِّلْ ثَمَرَتَهَا ‏\" ‏ ‏.‏\nقَالَ ابْنُ أَبِي عُمَرَ فَوَجَدْتُ هَذَا الْحَدِيثَ فِي مَوْضِعٍ آخَرَ فِي كِتَابِي عَنْ سُفْيَانَ عَنْ عَبْدِ اللَّهِ عَنْ نَافِعٍ عَنِ ابْنِ عُمَرَ قَالَ قَالَ عُمَرُ فَذَكَرَ نَحْوَهُ ‏.‏",
+        "heading": "باب مَنْ وَقَفَ"
+      },
+      "english": {
+        "hadith": "“Umar bin Khattab said: 'O Messenger of Allah (ﷺ), the one hundred shares of the Khaibar I have never been given any wealth that is more beloved to me than them, and I wanted to give them in charity.' The Prophet (ﷺ) said: 'Make it an endowment and give its produce in the cause of Allah (SWT).”",
+        "heading": "Chapter: One Who Establishes A Waqf (An Endowment)",
+        "narrator": "It was narrated that Ibn 'Umar said:"
+      },
+      "chapter": {
+        "number": "15",
+        "arabic": "كتاب الصدقات",
+        "english": "The Chapters on Charity"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2397",
+      "inBookRef": "Book 15, Hadith 8",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26752,
+      "hadithNumber": "2398",
+      "chapterId": "15",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا إِسْمَاعِيلُ بْنُ عَيَّاشٍ، حَدَّثَنَا شُرَحْبِيلُ بْنُ مُسْلِمٍ، قَالَ سَمِعْتُ أَبَا أُمَامَةَ، يَقُولُ سَمِعْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ ‏ \"‏ الْعَارِيَةُ مُؤَدَّاةٌ وَالْمِنْحَةُ مَرْدُودَةٌ ‏\"‏ ‏.‏",
+        "heading": "باب الْعَارِيَةِ"
+      },
+      "english": {
+        "hadith": "I heard Abu Umamah say: “I heard the Messenger of Allah (ﷺ) say: 'Borrowed items are to be returned and an animal borrowed for milking is to be returned.”",
+        "heading": "Chapter: Borrowed Items",
+        "narrator": "Shurahbil Muslim said:"
+      },
+      "chapter": {
+        "number": "15",
+        "arabic": "كتاب الصدقات",
+        "english": "The Chapters on Charity"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2398",
+      "inBookRef": "Book 15, Hadith 9",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26753,
+      "hadithNumber": "2399",
+      "chapterId": "15",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، وَعَبْدُ الرَّحْمَنِ بْنُ إِبْرَاهِيمَ الدِّمَشْقِيَّانِ، قَالاَ حَدَّثَنَا مُحَمَّدُ بْنُ شُعَيْبٍ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ يَزِيدَ، عَنْ سَعِيدِ بْنِ أَبِي سَعِيدٍ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ سَمِعْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ ‏ \"‏ الْعَارِيَةُ مُؤَدَّاةٌ وَالْمِنْحَةُ مَرْدُودَةٌ ‏\"‏ ‏.‏",
+        "heading": "باب الْعَارِيَةِ"
+      },
+      "english": {
+        "hadith": "“I heard the Messenger of Allah (ﷺ) say: 'Borrowed items are to be returned and an animal borrowed for milking is to be returned.' ”",
+        "heading": "Chapter: Borrowed Items",
+        "narrator": "It was narrated that Anas bin Malik said:"
+      },
+      "chapter": {
+        "number": "15",
+        "arabic": "كتاب الصدقات",
+        "english": "The Chapters on Charity"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2399",
+      "inBookRef": "Book 15, Hadith 10",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26754,
+      "hadithNumber": "2400",
+      "chapterId": "15",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا إِبْرَاهِيمُ بْنُ الْمُسْتَمِرِّ، حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ، ح وَحَدَّثَنَا يَحْيَى بْنُ حَكِيمٍ، حَدَّثَنَا ابْنُ أَبِي عَدِيٍّ، جَمِيعًا عَنْ سَعِيدٍ، عَنْ قَتَادَةَ، عَنِ الْحَسَنِ، عَنْ سَمُرَةَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ عَلَى الْيَدِ مَا أَخَذَتْ حَتَّى تُؤَدِّيَهُ ‏\"‏ ‏.‏",
+        "heading": "باب الْعَارِيَةِ"
+      },
+      "english": {
+        "hadith": "“The hand that takes is responsible for what it has taken until it returns it.”",
+        "heading": "Chapter: Borrowed Items",
+        "narrator": "It was narrated from Samurah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "15",
+        "arabic": "كتاب الصدقات",
+        "english": "The Chapters on Charity"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2400",
+      "inBookRef": "Book 15, Hadith 11",
+      "gradeArabic": ""
+    }
+  ]
+}

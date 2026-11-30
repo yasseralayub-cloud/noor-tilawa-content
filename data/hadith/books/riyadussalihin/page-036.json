@@ -1,0 +1,1265 @@
+{
+  "book": {
+    "slug": "riyadussalihin",
+    "name": "Riyad as-Salihin",
+    "arabicName": "رياض الصالحين",
+    "languagePair": "arabic_english",
+    "hadithCount": 1896
+  },
+  "page": 36,
+  "perPage": 50,
+  "total": 1896,
+  "totalPages": 38,
+  "hadiths": [
+    {
+      "id": 1751,
+      "hadithNumber": "1751",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن أبي هريرة رضي الله عنه أن النبي صلى الله عليه وسلم قال‏:‏ ‏ \"‏أما يخشى أحدكم إذا رفع رأسه قبل الإمام أن يجعل الله رأسه رأس حمار‏!‏ أو يجعل الله صورته صورة حمار‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب تحريم رفع المأموم رأسه من الركوع أو السجود قبل الإمام"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"Does he who raises up his head before the Imam not fear that Allah will make his head that of a donkey or make his appearance similar to that of donkey?\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Prohibition of raising one's Head before the Imam",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1751",
+      "inBookRef": "Book 17, Hadith 241",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1752,
+      "hadithNumber": "1752",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن أبي هريرة رضي الله عنه أن رسول الله صلى الله عليه وسلم‏:‏ نهى عن الخصر في الصلاة‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب كراهة وضع اليد على الخاصرة في الصلاة"
+      },
+      "english": {
+        "hadith": "We are prohibited from placing the hand on the side during As-Salat (the prayer).\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Prohibition of Placing the hands on the sides during As-Salat (The Prayer)",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1752",
+      "inBookRef": "Book 17, Hadith 242",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1753,
+      "hadithNumber": "1753",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن عائشة رَضِيَ اللهُ عنها، قالت: سَمِعْتُ رسولَ الله - صلى الله عليه وسلم - يقولُ: \"لا صَلاَةَ بِحَضْرَةِ طَعَامٍ، وَلاَ وَهُوَ يُدَافِعُهُ الأَخْبَثَانِ\". ((رواه مسلم‏)) ‏",
+        "heading": "- باب كراهة الصلاة بحضرة الطعام ونفسه تتوق إليه أو مع مدافعة الأخبثين‏:‏ وهما البول والغائط"
+      },
+      "english": {
+        "hadith": "I heard the Messenger of Allah (ﷺ) saying, \"No Salat (prayer) should be performed when the food has been served, nor should it be performed when a person is in need of relieving himself.\"\n[Muslim].",
+        "heading": "Chapter: Abomination of Joining As-Salat (The Prayer) when the Food is ready or when one is in desperate need to answer the call of Nature",
+        "narrator": "'Aishah (May Allah be pleased with her) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1753",
+      "inBookRef": "Book 17, Hadith 243",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1754,
+      "hadithNumber": "1754",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن أنس بن مالك قَالَ : قَالَ رسولُ اللهِ : « مَا بَالُ أقْوامٍ يَرْفَعُونَ أبْصَارَهُمْ إِلَى السَّمَاءِ في صَلاَتِهِمْ » ! فَاشْتَدَّ قَولُهُ في ذَلِكَ حَتَّى قَالَ : « لَيَنْتَهُنَّ عَنْ ذَلِكَ ، أَوْ لَتُخطفَنَّ أَبْصَارُهُمْ » ! . رواه البخاري",
+        "heading": "باب النهي عن رفع البَصَر إِلَى السماء في الصلاة"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"How is it that some people raise their eyes towards the sky during As-Salat (the prayer)?\" He stressed (this point) and added, \"People must refrain from raising their eyes towards heaven in Salat (prayer), or else their sights will certainly be snatched away.\"\n[Al-Bukhari].",
+        "heading": "Chapter: Prohibition of raising one's Eyes towards the sky during As-Salat (The Prayer)",
+        "narrator": "Anas bin Malik (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1754",
+      "inBookRef": "Book 17, Hadith 244",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1755,
+      "hadithNumber": "1755",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن عائشة رضي الله عنها قالت‏:‏ سألت رسول الله صلى الله عليه وسلم عن الالتفات في الصلاة فقال‏:‏ ‏ \"‏هو اختلاس يختلسه الشيطان من صلاة العبد‏\"‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب كراهة الالتفات في الصلاة لغير عذر"
+      },
+      "english": {
+        "hadith": "I asked the Messenger of Allah (ﷺ) about random looks in Salat (prayer), and he replied, \"It is something which Satan snatches from the slave's Salat.\"\n[Al-Bukhari].",
+        "heading": "Chapter: Undesirability of Glancing in one Direction of the other during Prayer",
+        "narrator": "'Aishah (May Allah be pleased with her) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1755",
+      "inBookRef": "Book 17, Hadith 245",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1756,
+      "hadithNumber": "1756",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أنس رضي الله عنه قال‏:‏ قال لي رسول الله صلى الله عليه وسلم ‏:‏ ‏ \"‏إياك والالتفات في الصلاة، فإن الالتفات في الصلاة هلكة، فإن كان لابد، ففي التطوع لا في الفريضة‏\"‏‏.‏‏(‏‏(‏رواه الترمذي وقال حديث حسن صحيح‏)‏‏)‏‏.‏",
+        "heading": "- باب كراهة الالتفات في الصلاة لغير عذر"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said to me, \"Beware of looking around in Salat (prayer), because random looks in Salat are a cause of destruction. If there should be no help from it, it is permissible in the voluntary and not in obligatory Salat.\"\n[At-Tirmidhi].",
+        "heading": "Chapter: Undesirability of Glancing in one Direction of the other during Prayer",
+        "narrator": "Anas (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1756",
+      "inBookRef": "Book 17, Hadith 246",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1757,
+      "hadithNumber": "1757",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن أبي مرثد كناز بن الحصين رضي الله عنه قال‏:‏ سمعت رسول الله صلى الله عليه وسلم يقول‏:‏ ‏ \"‏لا تصلوا إلى القبور، ولا تجلسوا عليها‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب النهي عن الصلاة إلى القبور"
+      },
+      "english": {
+        "hadith": "I heard the Messenger of Allah (ﷺ) saying: \"Do not offer Salat (prayer) facing the graves and do not sit on them.\"\n[Muslim].",
+        "heading": "Chapter: Prohibition of facing the Graves during Salat (Prayer)",
+        "narrator": "Abu Marthad Kannaz bin Husain (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1757",
+      "inBookRef": "Book 17, Hadith 247",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1758,
+      "hadithNumber": "1758",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن أبي الجهيم عبد الله بن الحارث بن الصمة الأنصاري رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏ \"‏لو يعلم المار بين المصلي ماذا عليه لكان أن يقف أربعين خيرًا له من أن يمر بين يديه‏\"‏ ‏(‏‏(‏قال الراوي‏:‏ لا أدري قال أربعين يومًا، أو أربعين شهرًا، أو أربعين سنة‏)‏‏)‏‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب تحريم المرور بين يدي المصلي"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"If the person who passes in front of a praying person, realizes the enormity of the sinfulness of this act, it will have been better for him to wait forty than to pass in front of him.\"\n[Al-Bukhari and Muslim].\n[The narrator was not sure whether the Prophet (ﷺ) said forty days, months or years.]",
+        "heading": "Chapter: Prohibition of passing in front of a Worshipper while he is offering Salat (Prayer)",
+        "narrator": "Abul-Juhaim 'Abdullah bin Al-Harith (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1758",
+      "inBookRef": "Book 17, Hadith 248",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1759,
+      "hadithNumber": "1759",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن أبي هريرة رضي الله عنه عن النبي صلى الله عليه وسلم قال‏:‏ ‏ \"‏إذا أقيمت الصلاة، فلا صلاة إلا المكتوبة‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب كراهة شروع المأموم في نافلة بعد شروع المؤذن في إقامة الصلاة سواء كانت النافلة سنة تلك الصلاة أو غيرها"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"When the Iqamah is called, no prayer should be performed except the obligatory prayer.\"\n[Muslim].",
+        "heading": "Chapter: Undesirability of offering optional Prayer after the announcement of Iqamah",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1759",
+      "inBookRef": "Book 17, Hadith 249",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1760,
+      "hadithNumber": "1760",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن أبي هريرة رضي الله عنه عن النبي صلى الله عليه وسلم قال‏:‏ ‏ \"‏لا تخصوا ليلة الجمعة بقيام من بين الليالي، ولا تخصوا يوم الجمعة بصيام من بين الأيام إلا أن يكون في صوم يصومه أحدكم‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب كراهة تخصيص يوم الجمعة بصيام أو ليلته بصلاة من بين الليالي"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"Do not choose the Friday night among all other nights for standing in (Tahajjud) prayer, and do not choose Friday among all other days for Saum (fasting) except that one you have accustomed to.\"\n[Muslim].",
+        "heading": "Chapter: Abomination of Selecting Friday for Fasting",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1760",
+      "inBookRef": "Book 17, Hadith 250",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1761,
+      "hadithNumber": "1761",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه قال‏:‏ سمعت رسول الله صلى الله عليه وسلم يقول‏:‏ ‏ \"‏لا يصومن أحدكم يوم الجمعة إلا يومًا قبله أو بعده‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب كراهة تخصيص يوم الجمعة بصيام أو ليلته بصلاة من بين الليالي"
+      },
+      "english": {
+        "hadith": "I heard the Messenger of Allah (ﷺ) as saying: \"None of you should observe fast on Friday except that he should observe fast either one day before it or one day after it.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Abomination of Selecting Friday for Fasting",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1761",
+      "inBookRef": "Book 17, Hadith 251",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1762,
+      "hadithNumber": "1762",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن محمد بن عباد قال‏:‏ سألت جابرًا رضي الله عنه‏:‏ أنهى النبي صلى الله عليه وسلم عن صوم يوم الجمعة‏؟‏ قال‏:‏ نعم ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب كراهة تخصيص يوم الجمعة بصيام أو ليلته بصلاة من بين الليالي"
+      },
+      "english": {
+        "hadith": "I asked Jabir (May Allah be pleased with him). Did the Prophet (ﷺ) prohibit fasting on Friday?\" He said, \"Yes.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Abomination of Selecting Friday for Fasting",
+        "narrator": "Muhammad bin 'Abbad (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1762",
+      "inBookRef": "Book 17, Hadith 252",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1763,
+      "hadithNumber": "1763",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أم المؤمنين جويرة بنت الحارس رضي الله عنها أن النبي صلى الله عليه وسلم دخل عليها يوم الجمعة وهي صائمة، فقال‏:‏ ‏\"‏ أصمت أمس‏؟‏‏\"‏ قالت‏:‏ لا، قال‏:‏ ‏\"‏ تريدين أن تصومي غدا ‏\"‏ قالت‏:‏ لا، قال ‏:‏ ‏\"‏فأفطري‏\"‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏",
+        "heading": "- باب كراهة تخصيص يوم الجمعة بصيام أو ليلته بصلاة من بين الليالي"
+      },
+      "english": {
+        "hadith": "Juwairiyah bint Al-Harith (May Allah be pleased with her), the Mother of the Believers, said that the Prophet (ﷺ) visited her on a Friday and she was observing fast. He asked, \"Did you observe fast yesterday?\" She said, \"No.\" He asked, \"Do you intend to observe fast tomorrow?\" She said, \"No.\" He said, \"In that case, give up your fast today.\"\n[Al-Bukhari].",
+        "heading": "Chapter: Abomination of Selecting Friday for Fasting",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1763",
+      "inBookRef": "Book 17, Hadith 253",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1764,
+      "hadithNumber": "1764",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن أبي هريرة وعائشة رضي الله عنهما أن النبي صلى الله عليه وسلم نهى عن الوصال‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب تحريم الوصال في الصوم وهو أن يصوم يومين أو أكثر، ولا يأكل ولا يشرب بينهما"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) prohibited observing continuous voluntary fasts beyond one day.\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Prohibition of Extending Fast beyond one Day",
+        "narrator": "Abu Hurairah and 'Aishah (May Allah be pleased with them) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1764",
+      "inBookRef": "Book 17, Hadith 254",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1765,
+      "hadithNumber": "1765",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن عمر رضي الله عنهما قال‏:‏ نهى رسول الله صلى الله عليه وسلم عن الوصال‏.‏ قالوا ‏:‏إنك تواصل‏؟‏ قال‏:‏ ‏ \"‏إني لست مثلكم، إني أُطعم وأُسقى‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏ ، وهذا لفظ البخاري‏.‏",
+        "heading": "- باب تحريم الوصال في الصوم وهو أن يصوم يومين أو أكثر، ولا يأكل ولا يشرب بينهما"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) prohibited observing continuous fasts beyond one day. The Companions submitted: \"But you do it.\" He replied, \"I am not like you. I am given to eat and to drink (from Allah).\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Prohibition of Extending Fast beyond one Day",
+        "narrator": "Ibn 'Umar (May Allah be pleased with them) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1765",
+      "inBookRef": "Book 17, Hadith 255",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1766,
+      "hadithNumber": "1766",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن أبي هريرة رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏‏ \"‏ لأن يجلس أحدكم على جمرة، فتحرق ثيابه، فتخلص على جلده خير له من أن يجلس على قبر‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏",
+        "heading": "- باب تحريم الجلوس على قبر"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"It is much better for one of you to sit on a live coal, which will burn his clothes and get to his skin than to sit on a grave.\"\n[Muslim].",
+        "heading": "Chapter: Prohibition of Sitting on the Graves",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1766",
+      "inBookRef": "Book 17, Hadith 256",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1767,
+      "hadithNumber": "1767",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن جابر رضي الله عنه قال‏:‏ نهى رسول الله صلى الله عليه وسلم أن يجصص القبر، وأن يقعد عليه، وأن يبنى عليه‏.‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏",
+        "heading": "- باب النهي عن تجصيص القبر والبناء عليه"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) forbade that the graves should be plastered (made into permanent structures), used as sitting places (for the people) or building over them.\n[Muslim].",
+        "heading": "Chapter: Prohibition of Plastering and Building over the Graves",
+        "narrator": "Jabir (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1767",
+      "inBookRef": "Book 17, Hadith 257",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1768,
+      "hadithNumber": "1768",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن جرير بن عبد الله رضي الله عنه قال ‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏‏ \"‏أيما عبد أبق، فقد برئت منه الذمة ‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏",
+        "heading": "- باب تغليظ تحريم إباق العبد من سيده"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"If a slave runs away from his master, his responsibility to him is absolved.\"\n[Muslim].",
+        "heading": "Chapter: Prohibition for a Slave to run away from his Master",
+        "narrator": "Jarir bin Abdullah (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1768",
+      "inBookRef": "Book 17, Hadith 258",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1769,
+      "hadithNumber": "1769",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه عن النبي صلى الله عليه وسلم ‏:‏ ‏\"‏إذا أبق العبد، لم تقبل له صلاة ‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏ ‏.‏ وفي رواية‏:‏ ‏\"‏فقد كفر ‏\"‏ ‏.‏",
+        "heading": "- باب تغليظ تحريم إباق العبد من سيده"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"When the slave runs away from his master, his Salat (prayer) will not be accepted.\"\n[Muslim].\nAnother narration is: \"He is guilty of disbelief (i.e., in case he believes in the lawfulness of doing so).\"",
+        "heading": "Chapter: Prohibition for a Slave to run away from his Master",
+        "narrator": "Jarir bin Abdullah (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1769",
+      "inBookRef": "Book 17, Hadith 259",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1770,
+      "hadithNumber": "1770",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عائشة رضي الله عنها، أن قريشًا أهمهم شأن المرأة المخزومية التي سرقت فقالوا‏:‏ من يكلم فيها رسول الله صلى الله عليه وسلم ‏؟‏ فقالوا‏:‏ ومن يجترئ عليه إلا أسامة بن زيد، حب رسول الله صلى الله عليه وسلم ‏:‏، فكلمه أسامة فقال صلى الله عليه وسلم ‏:‏“أتشفع في حد من حدود الله تعالى‏؟‏ “ثم قام فاختطب، ثم قال‏:‏ “إنما أهلك الذين قبلكم أنهم كانوا إذا سرق فيهم الشريف تركوه، وإذا سرق فيهم الضعيف، أقاموا عليه الحد، وايم الله لو أن فاطمة بنت محمد سرقت لقطعت يدها” ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏\nوفي رواية فتلون وجه رسول الله صلى الله عليه وسلم ‏\"‏ فقال‏:‏ ‏\"‏أتشفع في حد من حدود الله‏؟‏‏\"‏ قال أسامة‏:‏ استغفر لي يا رسول الله قال‏:‏ ثم أمر بتلك المرأة فقطعت يدها‏.‏",
+        "heading": "- باب تحريم الشفاعة في الحدود"
+      },
+      "english": {
+        "hadith": "The Quraish were anxious about a woman from Banu Makhzum who had committed theft and asked : \"Who will speak to the Messenger of Allah (ﷺ) about her?\" Then they said: \"No one will be bold enough to do so except Usamah bin Zaid, the (Companion who was) dearly loved by the Messenger of Allah (ﷺ).\" So Usamah (May Allah be pleased with him) spoke to him and the Messenger of Allah (ﷺ) (angrily) said, \"Are you interceding regarding one of the punishments prescribed by Allah?\" He then got up and delivered an address in which he said, \"Indeed what destroyed the people before you was just that when a person of high rank among them committed a theft, they spared him; but if the same crime was done by a poor person they inflicted the prescribed punishment on him. I swear by Allah that if Fatimah daughter of Muhammad should steal, I would have her hand cut off.\"\n[Al-Bukhari and Muslim].\nIn another narration 'Aishah (May Allah be pleased with her) said: (Upon hearing the intercession of Usamah), the face of the Messenger of Allah (ﷺ) changed color (because of anger) and he said, \"Do you dare to intercede in matters prescribed by Allah?\" Usamah pleaded: \"O Messenger of Allah! Pray for my forgiveness.\" 'Aishah (May Allah be pleased with her) added: Thereafter the Messenger of Allah (ﷺ) gave orders to have that woman's hand cut off.",
+        "heading": "Chapter: Undesirability of Intercession in Hudud",
+        "narrator": "'Aishah (May Allah be pleased with her) reported:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1770",
+      "inBookRef": "Book 17, Hadith 260",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1771,
+      "hadithNumber": "1771",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ “اتقوا اللاعنين” قالوا‏:‏ وما اللاعنان‏؟‏ قال‏:‏ ‏ \"‏الذي يتخلى في طريق الناس أو في ظلهم‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب النهي عن التغوط في طريق الناس وظلهم وموارد الماء ونحوها"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Avoid two habits which provoke cursing.\" The Companions said: \"What are those things which provoke cursing?\" He said, \"Relieving on the thoroughfares or under the shades where people take shelter and rest.\"\n[Muslim].",
+        "heading": "Chapter: Prohibition of Relieving Nature on the Paths",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1771",
+      "inBookRef": "Book 17, Hadith 261",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1772,
+      "hadithNumber": "1772",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن جابر رضي الله عنه ‏:‏ أن رسول الله صلى الله عليه وسلم نهى أن يبال في الماء الراكد‏.‏‏ رواه مسلم‏",
+        "heading": "- باب النهي عن البول ونحوه في الماء الراكد"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) forbade urinating into stagnant water.\n[Muslim].",
+        "heading": "Chapter: Prohibition of Urinating into Stagnant Water",
+        "narrator": "Jabir (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1772",
+      "inBookRef": "Book 17, Hadith 262",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1773,
+      "hadithNumber": "1773",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن النعمان بن بشير رضي الله عنهما أن أبًا له أتي به رسول الله صلى الله عليه وسلم فقال‏:‏ إني نحلت ابني هذا غلامًا كان لي، فقال رسول الله صلى الله عليه وسلم ‏:‏ ‏\"‏أكل ولدك نحلته مثل هذا‏؟‏‏\"‏ فقال‏:‏ لا، فقال رسول الله صلى الله عليه وسلم فأرجعه‏\"‏‏.‏\nوفي رواية‏:‏ فقال رسول الله صلى الله عليه وسلم ‏:‏ ‏\"‏أفعلت هذا بولدك كلهم‏؟‏‏\"‏ قال‏:‏ لا، قال‏:‏ ‏\"‏اتقوا الله واعدلوا بين أولادكم‏\"‏ فرجع أبي، فرد تلك الصدقة‏.‏\nوفي رواية‏:‏ فقال رسول الله صلى الله عليه وسلم ‏:‏ “يا بشير ألك ولد سوى هذا‏؟‏” قال‏:‏ نعم، قال‏:‏ “أكلهم وهبت له مثل هذا‏؟‏‏\"‏ قال‏:‏ لا، قال‏:‏ ‏\"‏فلا تشهدني إذًا فإني لا أشهد على جور‏\"‏ وفي رواية ‏\"‏لا تشهدني على جور‏\"‏\nوفي رواية‏:‏ ‏\"‏أشهد على هذا غيري‏\"‏ ثم قال‏:‏ ‏\"‏أيسرك أن يكونوا إليك في البر سواء‏؟‏‏\"‏ قال‏\"‏ بلى، قال‏:‏ ‏\"‏فلا إذًا‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب كراهة تفضيل الوالد بعض أولاده على بعض في الهبة"
+      },
+      "english": {
+        "hadith": "My father took me to the Messenger of Allah (ﷺ) and said to him: \"I have gifted one of my slaves to this son of mine.\" The Messenger of Allah (ﷺ) said, \"Have you given such gift to every son of yours?\" He replied, \"No.\" Thereupon he said, \"Take this gift back.\"\nAnother narration is: The Messenger of Allah (ﷺ) said, \"Be mindful of your obligation to Allah and do justice in respect of your children.\" My father came back and revoked his gift.\nAnother narration is: The Messenger of Allah (ﷺ) asked, \"Have you other children besides this one?\" He said, \"Yes.\" The Messenger of Allah (ﷺ) asked, \"Have you awarded a gift like this to all of them.\" He said, \"No.\" The Messenger of Allah (ﷺ) said, \"I am not going to bear witness to this act of injustice.\"\nAnother narration is: The Messenger of Allah (ﷺ) asked, \"Do you not except goodness from all of them as you except from him?\" He said, \"Yes, of course.\" The Messenger of Allah (ﷺ) said, \"Then don't do this (i.e., do not give a gift to one son only).\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Prohibition of giving preference to Children over one another in giving Gifts, etc.",
+        "narrator": "An-Nu'man bin Bashir (May Allah be pleased with them) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1773",
+      "inBookRef": "Book 17, Hadith 263",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1774,
+      "hadithNumber": "1774",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن زينب بنت أبي سلمة رضي الله عنهما قالت‏:‏ دخلت على أم حبيبة رضي الله عنه زوج النبي صلى الله عليه وسلم حين توفي أبوها أبو سفيان بن حرب رضي الله عنه، فدعت بطيب فيه صفرة خلوق أو غيره، فدهنت منه جارية، ثم مست بعارضيها‏.‏ ثم قالت‏:‏ والله مالي بالطيب من حاجة، غير أني سمعت رسول الله صلى الله عليه وسلم يقول على المنبر‏:‏ ‏ \"‏لا يحل لامرأة تؤمن بالله واليوم الآخر أن تحد على ميت فوق ثلاث ليال، إلا على زوج أربعة أشهر وعشرا‏\"‏ قالت زينب‏:‏ ثم دخلت على زينب بنت جحش رضي الله عنها حين توفي أخوها، فدعت بطيب، فمست منه، ثم قالت‏:‏ أما والله مالي بالطيب من حاجة، غير أني سمعت رسول الله صلى الله عليه وسلم يقول على المنبر‏:‏ “لا يحل لامرأة تؤمن بالله واليوم الآخر أن تحد على ميت فوق ثلاث إلا على زوج أربعة أشهر وعشرًا” ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب تحريم إحداد المرأة على ميت فوق ثلاثة أيام إلا على زوج أربعة أشهر وعشرة أيام"
+      },
+      "english": {
+        "hadith": "I went to Umm Habibah (May Allah be pleased with her) the wife of the Prophet (ﷺ), when her father Abu Sufyan bin Harb (May Allah be pleased with him) died. Umm Habibah (May Allah be pleased with her) sent for a yellow coloured perfume or something else like it, and she applied it to a slave-girl and then rubbed it on her own cheeks and said: \"By Allah, I have no need for perfume, I heard the Messenger of Allah (ﷺ) saying from the pulpit, 'It is not permissible for a woman who believes in Allah and the Last Day to mourn for the dead beyond three days, except for the death of her husband; in which case the period of mourning is of four months and ten days.\"' Zainab said: I then visited Zainab, daughter of Jahsh (May Allah be pleased with her) when her brother died; she sent for perfume and applied it and then said: \"Beware! By Allah, I don't feel any need of perfume but I heard the Messenger of Allah (ﷺ) saying from the pulpit, 'It is not permissible for a woman who believes in Allah and the Last Day to mourn the dead beyond three days except in case of her husband (for whom the period is) four months and ten days.\"'\n[Al-Bukhari and Muslim]",
+        "heading": "Chapter: Prohibition of Mourning beyond Three Days (For Women)",
+        "narrator": "Zainab bint Abu Salamah (May Allah be pleased with them) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1774",
+      "inBookRef": "Book 17, Hadith 264",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1775,
+      "hadithNumber": "1775",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن أنس رضي الله عنه قال‏:‏ نهى رسول الله صلى الله عليه وسلم أن يبيع حاضر لباد وإن كان أخاه لأبيه وأمه‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب تحريم بيع الحاضر للبادي وتلقي الركبان والبيع على بيع أخيه والخطبة على خطبته إلا أن يأذن أو يرد"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) forbade that a person in the city should make a deal on behalf of a villager on commission even if he is his real brother.\"\n[Al-Bukhari and Muslim]",
+        "heading": "Chapter: Prohibition of Malpractices in Commerce",
+        "narrator": "Anas bin Malik (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1775",
+      "inBookRef": "Book 17, Hadith 265",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1776,
+      "hadithNumber": "1776",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن عمر قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏”لا تتلقوا السلع حتى يهبط بها إلى الأسواق‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب تحريم بيع الحاضر للبادي وتلقي الركبان والبيع على بيع أخيه والخطبة على خطبته إلا أن يأذن أو يرد"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Do not meet the merchandise till they arrive in the market.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Prohibition of Malpractices in Commerce",
+        "narrator": "Ibn 'Umar (May Allah be pleased with them) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1776",
+      "inBookRef": "Book 17, Hadith 266",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1777,
+      "hadithNumber": "1777",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن عباس رضي الله عنهما قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ “لا تتلقوا الركبان، ولا يبع حاضر لباد‏\"‏ فقال له طاوس‏:‏ ما قوله‏:‏ لا بيع حاضر لباد‏؟‏ قال‏:‏ لا يكون له سمسارًا‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب تحريم بيع الحاضر للبادي وتلقي الركبان والبيع على بيع أخيه والخطبة على خطبته إلا أن يأذن أو يرد"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"The caravans carrying merchandise should not be met on the way to purchase from them; a man in the city should not sell for a man of the desert.\"\nTawus asked him (Ibn 'Abbas): \"What do these words really imply?\" He said: \"He should not work as an agent on his behalf.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Prohibition of Malpractices in Commerce",
+        "narrator": "Ibn 'Abbas (May Allah be pleased with them) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1777",
+      "inBookRef": "Book 17, Hadith 267",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1778,
+      "hadithNumber": "1778",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه قال‏:‏ نهى رسول الله صلى الله عليه وسلم أن يبيع حاضر لباد، ولا تناجشوا ولا يبيع الرجل على بيع أخيه، ولا يخطب على خطبة أخيه، ولا تسأل المرأة طلاق أختها لتكفأ ما في إنائها‏.‏\nوفي رواية قال‏:‏ نهى رسول الله صلى الله عليه وسلم عن التلقي وأن يبتاع المهاجر للأعرابي، وأن تشترط المرأة طلاق أختها، وأن يستام الرجل على سوم أخيه، ونهى عن النجش والتصرية‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب تحريم بيع الحاضر للبادي وتلقي الركبان والبيع على بيع أخيه والخطبة على خطبته إلا أن يأذن أو يرد"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) forbade that a man in the city should be the commission agent of a man from the desert and prohibited the practice of Najsh (i.e., offering a high price for something in order to allure another customer who is interested in the thing); and that a man should make an offer while the offer of his brother is pending; or that he should make a proposal of marriage while that of his brother is pending; or that a woman should try that a sister of hers might be divorced so that she might take her place.\nAnother narration is: The Messenger of Allah (ﷺ) forbade the people from meeting the caravan on the way for entering into business transaction with them; and the selling of the goods by a dweller of the city on behalf of a man of the desert; and the seeking by a woman the divorce of her sister (from her husband); and the practice of Najsh and leaving the animals unmilked (for sometime for the purpose of accumulation of milk to deceive the buyer).\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Prohibition of Malpractices in Commerce",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1778",
+      "inBookRef": "Book 17, Hadith 268",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1779,
+      "hadithNumber": "1779",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن عمر رضي الله عنهما، أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏لا يبع بعضكم على بيع بعض، ولا يخطب على خطبة أخيه إلا أن يأذن له‏\"‏ ‏(‏‏(‏متفق عليه، وهذا لفظ مسلم‏)‏‏)‏",
+        "heading": "- باب تحريم بيع الحاضر للبادي وتلقي الركبان والبيع على بيع أخيه والخطبة على خطبته إلا أن يأذن أو يرد"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"A person should not enter into a transaction when his (Muslim) brother has already negotiated, nor should he make a proposal of marriage when that of his brother is pending, except with the permission of the latter.\"\n[Al-Bukhari and Muslim]",
+        "heading": "Chapter: Prohibition of Malpractices in Commerce",
+        "narrator": "Ibn 'Umar (May Allah be pleased with them) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1779",
+      "inBookRef": "Book 17, Hadith 269",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1780,
+      "hadithNumber": "1780",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عقبة بن عامر أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏المؤمن أخو المؤمن، فلا يحل لمؤمن أن يبتاع على بيع أخيه ولا يخطب على خطبة أخيه حتى يذر‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب تحريم بيع الحاضر للبادي وتلقي الركبان والبيع على بيع أخيه والخطبة على خطبته إلا أن يأذن أو يرد"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"A Mu'min is the brother of another Mu'min; and thus it is not permissible for a Mu'min to make an offer while the offer of his brother is pending, nor should he make a proposal of marriage while that of his brother is pending till he withdraws his proposal.\"\n[Muslim].",
+        "heading": "Chapter: Prohibition of Malpractices in Commerce",
+        "narrator": "'Uqbah bin 'Amir (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1780",
+      "inBookRef": "Book 17, Hadith 270",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1781,
+      "hadithNumber": "1781",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن أبي هريرة رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏ \"‏إن الله تعالى يرضى لكم ثلاثا، ويكره لكم ثلاثًا‏:‏ فيرضى لكم أن تعبدوه، ولا تشركوا به شيئًا، وأن تعتصموا بحبل الله جميعًا ولا تفرقوا، ويكره لكم‏:‏ قيل وقال، وكثرة السؤال، وإضاعة المال‏\"‏ ‏(‏‏(‏رواه مسلم، وتقدم شرحه‏)‏‏)‏‏.‏",
+        "heading": "- باب النهي عن إضاعة المال في غير وجوهه التي أذن الشرع فيها"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Verily, Allah likes three things for you and disapproves three things for you. He likes that you should worship Him Alone, not to associate anything with Him (in worship) and to hold fast to the Rope of Allah and not to be divided among yourselves; and He disapproves for you irrelevant talk, persistent questioning and the squandering of the wealth.\"\n[Muslim].",
+        "heading": "Chapter: Prohibition of Squandering Wealth",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1781",
+      "inBookRef": "Book 17, Hadith 271",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1782,
+      "hadithNumber": "1782",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن وراد كاتب المغيرة شعبة قال‏:‏ أملى على المغيرة بن شعبة في كتاب إلى معاوية رضي الله عنه ، أن النبي صلى الله عليه وسلم أن يقول في دبر كل صلاة مكتوبة‏:‏ ‏\"‏لا إله إلا الله وحده لا شريك له، له الملك وله الحمد وهو على كل شيء قدير، اللهم لا مانع لما أعطيت، ولا معطي لما منعت، ولا ينفع ذا الجد منك الجد‏\"‏ وكتب إليه أنه ‏\"‏كان ينهى عن قيل وقال، وإضاعة المال، وكثرة السؤال، وكان ينهى عن عقوق الأمهات، ووأد البنات، ومنع وهات” ‏(‏‏(‏متفق عليه وسبق شرحه‏)‏‏)‏‏.‏",
+        "heading": "- باب النهي عن إضاعة المال في غير وجوهه التي أذن الشرع فيها"
+      },
+      "english": {
+        "hadith": "Al-Mughirah bin Shu'bah dictated a letter to me addressed to Mu'awiyah (May Allah be pleased with him) that the Prophet (ﷺ) used to supplicate at the end of each obligatory Salat (prescribed prayer): \"La ilaha illallahu, wahadahu la sharika lahu, lahul-mulku, wa lahul-hamdu, wa Huwa 'ala kulli shai'in Qadir. Allahumma la mani'a lima a'taita, wa la mu'tiya lima mana'ta, wa la yanfa'u dhal-jaddi mink-al-jaddu. (There is no true god except Allah, the One, Who has no partner. His is the sovereignty and His is the praise, and He is Able to do everything. O Allah! Nobody can withhold what You give; and nobody can give what You withhold; and the high status of a person is of no avail against Your Will).\" He also wrote to him that the Prophet (ﷺ) used to forbid irrelevant talk, wasteful expenditure, persistent questioning, disobedience of parents (especially mothers), infanticide of daughters by burying them alive, depriving others of their rights and acquisition of property wrongfully.\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Prohibition of Squandering Wealth",
+        "narrator": "Warrad, the scribe of Al-Mughirah bin Shu'bah (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1782",
+      "inBookRef": "Book 17, Hadith 272",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1783,
+      "hadithNumber": "1783",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن أبي هريرة رضي الله عنه عن رسول الله صلى الله عليه وسلم قال‏:‏ “لا يُشر أحدكم إلى أخيه بالسلاح، فإنه لا يدري لعل الشيطان ينزع في يده، فيقع في حفرة من النار‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏\nوفي رواية لمسلم قال‏:‏ قال أبو القاسم صلى الله عليه وسلم ‏:‏ “من أشار إلى أخيه بحديدة، فإن الملائكة تلعنه، حتى ينزع وإن كان أخاه لأبيه وأمه‏\"‏‏.‏\nقوله صلى الله عليه وسلم ‏:‏ ‏\"‏ينزِع‏\"‏ ضبط بالعين المهملة مع كسر الزاي، وبالغين المعجمة مع فتحها، ومعناهما متقارب، ومعناه بالمهملة يرمي، وبالمعجمة أيضًا يرمي ويفسد، وأصل النزع الطعن والفساد‏.‏",
+        "heading": "- باب النهي عن الإشارة إلى مسلم بسلاح ونحوه سواء كان جادًا أو مازحًا، والنهي عن تعاطي السيف مسلولا"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"None of you should point at his brother with a weapon because he does not know that Satan may make it lose from his hand and, as a result, he may fall into a pit of Hell-fire (by accidentally killing him).\"\n[Al-Bukhari and Muslim].\nThe narration in Muslim is: Abul-Qasim (i.e., the Messenger of Allah) (ﷺ) said, \"He who points at his (Muslim) brother with a weapon is cursed by the angels even if the other person should be his real brother.\"",
+        "heading": "Chapter: Prohibition of Pointing with a Weapon at another Brother in Faith",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1783",
+      "inBookRef": "Book 17, Hadith 273",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1784,
+      "hadithNumber": "1784",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن جابر رضي الله عنه قال‏:‏ ‏ \"‏نهى رسول الله صلى الله عليه وسلم أن يتعاطى السيف مسلولا‏\"‏‏.‏‏(‏‏(‏رواه أبو داود والترمذي وقال حديث حسن‏)‏‏)‏",
+        "heading": "- باب النهي عن الإشارة إلى مسلم بسلاح ونحوه سواء كان جادًا أو مازحًا، والنهي عن تعاطي السيف مسلولا"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) prohibited from presenting a drawn sword to another.\"\n[Abu Dawud and At- Tirmidhi].",
+        "heading": "Chapter: Prohibition of Pointing with a Weapon at another Brother in Faith",
+        "narrator": "Jabir (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1784",
+      "inBookRef": "Book 17, Hadith 274",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1785,
+      "hadithNumber": "1785",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن أبي الشعثاء قال‏:‏ كنا قعودًا مع أبي هريرة رضي الله عنه في المسجد فأذن المؤذن، فقام رجل من المسجد يمشي، فأتبعه أبو هريرة بصره حتى خرج من المسجد فقال أبو هريرة‏:‏ أما هذا فقد عصى أبا القاسم صلى الله عليه وسلم ‏\"‏ ‏(‏‏(‏‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب كراهة الخروج من المسجد بعد الأذان إلا لعذر حتى يصلي المكتوبة"
+      },
+      "english": {
+        "hadith": "We were sitting with Abu Hurairah (May Allah be pleased with him) in the mosque when the Mu'adhdhin proclaimed the Adhan. A man stood up in the mosque and started walking out. Abu Hurairah (May Allah be pleased with him) stared at him till he went out of the mosque. Upon this Abu Hurairah (May Allah be pleased with him) said: Indeed, this man has disobeyed Abul-Qasim (ﷺ).\n[Muslim].",
+        "heading": "Chapter: Undesirability of Leaving the Mosque without offering Salat (Prayer) after the Adhan has been Proclaimed",
+        "narrator": "Abu Sha'tha' said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1785",
+      "inBookRef": "Book 17, Hadith 275",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1786,
+      "hadithNumber": "1786",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن أبي هريرة رضي الله عنه، قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ “من عرض عليه ريحان، فلا يرده، فإنه خفيف المحمل طيب الريح‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب كراهة رد الريحان لغير عذر"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"He who is presented with a flower of sweet basil should not reject it, because it is light in weight and pleasant in odour.\"\n[Muslim].",
+        "heading": "Chapter: Undesirability of Rejecting the Gift of Perfume",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1786",
+      "inBookRef": "Book 17, Hadith 276",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1787,
+      "hadithNumber": "1787",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أنس بن مالك رضي الله عنه أن النبي صلى الله عليه وسلم كان لا يرد الطيب” ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب كراهة رد الريحان لغير عذر"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) never refused a gift of perfume.\n[Al- Bukhari].",
+        "heading": "Chapter: Undesirability of Rejecting the Gift of Perfume",
+        "narrator": "Anas bin Malik (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1787",
+      "inBookRef": "Book 17, Hadith 277",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1788,
+      "hadithNumber": "1788",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي موسى الأشعري رضي الله عنه قال‏:‏ سمع رسول الله صلى الله عليه وسلم رجلا يُثني على رجل ويُطريه في المدحة، فقال‏:‏ ‏\"‏أهلكتم، أو قطعتم ظهر الرجل‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏ (23).‏",
+        "heading": "- باب كراهة المدح في الوجه لمن خيف عليه مفسدة من إعجاب ونحوه، وجوازه لمن أمن ذلك في حقه"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) heard a person lauding another person or praising him too much. Thereupon he said, \"You killed the man,\" or he said, \"You ruined the man.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Undesirability of Praising a Person in his Presence",
+        "narrator": "Abu Musa Al-Ash'ari (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1788",
+      "inBookRef": "Book 17, Hadith 278",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1789,
+      "hadithNumber": "1789",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي بكر رضي الله عنه أن رجلا ذُكر عند النبي صلى الله عليه وسلم ، فأثنى عليه رجل خيرًا، فقال النبي صلى الله عليه وسلم ‏:‏ ‏\"‏ويحك‏!‏ قطعت عنق صاحبك‏\"‏ يقوله مرارًا ‏\"‏وإن كان أحدكم مادحًا لا محالة، فليقل‏:‏ أحسب كذا وكذا إن كان يرى أنه كذلك وحسيبه الله، ولا يزكي على الله أحدًا‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب كراهة المدح في الوجه لمن خيف عليه مفسدة من إعجاب ونحوه، وجوازه لمن أمن ذلك في حقه"
+      },
+      "english": {
+        "hadith": "Mention of a man was made to the Prophet (ﷺ) and someone praised him whereupon he (ﷺ) said, \"Woe be to you! You have broken the neck of your friend!\" He repeated this several times and added, \"If one of you has to praise his friend at all, he should say: 'I reckon him to be such and such and Allah knows him well', if you think him to be so-and-so, you will be accountable to Allah because no one can testify the purity of others against Allah.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Undesirability of Praising a Person in his Presence",
+        "narrator": "Abu Bakrah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1789",
+      "inBookRef": "Book 17, Hadith 279",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1790,
+      "hadithNumber": "1790",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن همام بن الحارث، عن المقداد، رضي الله عنه أم رجلا جعل يمدح عثمان رضي الله عنه ، فعمد المقداد، فجثا على ركبتيه، فجعل يحثو في وجهه الحصباء، فقال له عثمان‏:‏ ما شأنك‏؟‏ فقال‏:‏ إن رسول الله صلى الله عليه وسلم قال‏:‏ “إذا رأيتم المادحين، فاحثوا في وجوههم التراب‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏\nفهذه الأحاديث في النهي، وجاء في الإباحة أحاديث كثيرة صحيحة‏.‏\nقال العلماء‏:‏ وطريق الجمع بين الأحاديث أن يقال‏:‏ إن كان الممدوح عنده كمال إيمان ويقين، ورياضة نفس، ومعرفة تامة بحيث لا يفتن، ولا يغتر بذلك، ولا تلعب به نفسه، فليس بحرام ولا مكروه، وإن خيف عليه شيء من هذه الأمور، كره مدحه في وجهه كراهة شديدة، وعلى هذا التفصيل تنزل الأحاديث المختلفة في ذلك‏.‏ ومما جاء في الإباحة قوله صلى الله عليه وسلم لأبي بكر رضي الله عنه‏:‏ “أرجو أن تكون منهم‏\"‏ أي من الذين يُدعون من جميع أبواب الجنة لدخولها، وفي الحديث الآخر‏:‏ ‏\"‏لست منهم‏\"‏ أي‏:‏ لست من الذين يُسبلون أُزرهم خيلاء‏.‏ وقال صلى الله عليه وسلم لعمر رضي الله عنه‏:‏ “ما رآك الشيطان سالكًا فجًا إلا سلك فجًا غير فجك” والأحاديث في الإباحة كثيرة، وقد ذكرت جملة من أطرافها في كتاب‏:‏ ‏\"‏الأذكار‏\"‏‏.‏",
+        "heading": "- باب كراهة المدح في الوجه لمن خيف عليه مفسدة من إعجاب ونحوه، وجوازه لمن أمن ذلك في حقه"
+      },
+      "english": {
+        "hadith": "A person began to praise 'Uthman (May Allah be pleased with him), and Al-Miqdad (May Allah be pleased with him) sat upon his knees and began to throw pebbles upon the flatterer's face. 'Uthman (May Allah be pleased with him) said: \"What is the matter with you?\" He said: \"Verily, the Messenger of Allah (ﷺ) said, 'When you see those who shower undue praises upon others throw dust upon their faces.\"'\n[Muslim].",
+        "heading": "Chapter: Undesirability of Praising a Person in his Presence",
+        "narrator": "Hammam bin Al- Harith (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1790",
+      "inBookRef": "Book 17, Hadith 280",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1791,
+      "hadithNumber": "1791",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن عباس رضي الله عنه أن عمر بن الخطاب رضي الله عنه خرج إلى الشام حتى إذا كان بسرغ لقيه أمراء الأجناد -أبو عبيدة بن الجراح وأصحابه- فأخبروه أن الوباء قد وقع بالشام، قال بن عباس‏:‏ فقال عمر‏:‏ ادع لي المهاجرين الأولين، فدعوتهم، فاستشارهم، وأخبرهم أن الوباء قد وقع بالشام، فاختلفوا، فقال بعضهم‏:‏ خرجت لأمر، ولا نرى أن ترجع عنه‏.‏ وقال بعضهم‏:‏ معك بقية الناس وأصحاب رسول الله صلى الله عليه وسلم ، ولا نرى أن تقدمهم على هذا الوباء‏.‏ فقال‏:‏ ارتفعوا عني، ثم قال‏:‏ ادع لي الأنصار، فدعوتهم، فاستشارهم، فسلكوا سبيل المهاجرين، واختلفوا كاختلافهم، فقال‏:‏ ارتفعوا عني، ثم قال‏:‏ ادع لي من كان ها هنا من مشيخة قريش من مهاجرة الفتح، فدعوتهم، فلم يختلف عليه منهم رجلان، فقالوا‏:‏ نرى أن ترجع بالناس، ولا تقدمهم على هذا الوباء، فنادى عمر رضي الله عنه في الناس‏:‏ إني مصبح على ظهر، فأصبحوا عليه فقال أبو عبيدة بن الجراح رضي الله عنه ‏:‏ أفرار من قدر الله‏؟‏ فقال عمر رضي الله عنه ‏:‏ لو غيرك قالها يا أبا عبيدة‏!‏ -وكان عمر يكره خلافه- نعم نفر من قدر الله إلى قدر الله، أرأيت لو كان لك إبل، فهبطت وادياً له عدوتان، إحداهما خصبة، والأخرى جدبة، أليس إن رعيت الخصبة رعيتها بقدر الله، وإن رعيت الجدبة رعيتها بقدر الله‏؟‏ قال‏:‏ فجاء عبد الرحمن بن عوف رضي الله عنه ، وكان متغيباً في بعض حاجته، فقال‏:‏ إن عندي من هذا علما، سمعت رسول الله صلى الله عليه وسلم يقول‏:‏ “إذا سمعتم به بأرض، فلا تقدموا عليه، وإذا وقع بأرض وأنتم بها، فلا تخرجوا فرارا منه‏\"‏ فحمد الله تعالى عمر رضي الله عنه وانصرف‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏\nوالعدوة‏:‏ جانب الوادي‏‏‏.‏",
+        "heading": "باب كراهة الخروج من بلد وقع فيها الوباء فرارًا منه وكراهة القدوم عليه"
+      },
+      "english": {
+        "hadith": "'Umar bin Al- Khattab (May Allah be pleased with him) set out for Ash-Sham (the region comprising Syria, Palestine, Lebanon and Jordan). As he reached at Sargh (a town by the side of Hijaz) he came across the governor of Al-Ajnad, Abu 'Ubaidah bin Al-Jarrah (May Allah be pleased with him) and his companions. They informed him that an had broken out in Syria. Ibn 'Abbas relates: 'Umar (May Allah be pleased with him) said to me: \"Call to me the earliest Muhajirun (Emigrants).\" So I called them. He sought their advice and told them that an epidemic had broken out in Ash-Sham. There was a difference of opinion whether they should proceed further or retreat to their homes in such a situation. Some of them said: \"You have set forth to fight the enemy, and therefore you should not go back;\" whereas some of them said: \"As you have along with you many eminent Companions of Messenger of Allah (ﷺ), we would not advice you to set forth to the place of the plague (and thus expose them deliberately to a danger).\" 'Umar (May Allah be pleased with him) said: \"You can now go away.\" He said: \"Call to me the Ansar (the Helpers).\" So I called them to him, and he consulted them and they differed in their opinions as well. He said: \"Now, you may go.\" He again said: \"Call the old (wise people) of the Quraish who had emigrated before the conquest of Makkah.\" I called them. 'Umar (May Allah be pleased with him) consulted them in this issue and not even two persons among them differed in the opinions. They said: \"We think that you should go back along with the people and do not take them to this scourge. 'Umar (May Allah be pleased with him) made an announcement to the people, saying: \"In the morning I intend to go back, and I want you to do the same.\" Abu 'Ubaidah bin Al-Jarrah (May Allah be pleased with him) said: \"Are you going to run away from the Divine Decree?\" Thereupon 'Umar (May Allah be pleased with him) said: \"O Abu 'Ubaidah ! Had it been someone else to say this.\" ('Umar (May Allah be pleased with him) did not like to differ with him). He said: \"Yes, we are running from the Divine Decree to the Divine Decree. What do you think if you have camels and you happen to get down a valley having two sides, one of them covered with foliage and the other being barren, will you not act according to the Divine Decree if you graze them in vegetative land? In case you graze them in the barren land, even then you will be doing so according to the Divine Decree.\nThere happened to come 'Abdur-Rahman bin 'Auf who had been absent for some of his needs. He said: I have knowledge about it. I heard the Messenger of Allah (ﷺ) saying, \"If you get wind of the outbreak of plague in a land, you should not enter it; but if it spreads in the land where you are, you should not depart from it.\" Thereupon 'Umar bin Khattab (May Allah be pleased with him) praised Allah and went back.\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Undesirability of departing from or coming to a Place stricken by a Epidemic",
+        "narrator": "Ibn 'Abbas (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1791",
+      "inBookRef": "Book 17, Hadith 281",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1792,
+      "hadithNumber": "1792",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أسامة بن زيد رضي الله عنه عن النبي صلى الله عليه وسلم قال‏:‏ ‏ \"‏إذا سمعتم الطاعون بأرض، فلا تدخلوها، وإذا وقع بأرض، وأنتم فيها، فلا تخرجوا منها‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "باب كراهة الخروج من بلد وقع فيها الوباء فرارًا منه وكراهة القدوم عليه"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"If you get wind of the outbreak of plague in a land, do not enter it; and if it breaks out in a land in which you are, do not leave it.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Undesirability of departing from or coming to a Place stricken by a Epidemic",
+        "narrator": "Usamah bin Zaid (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1792",
+      "inBookRef": "Book 17, Hadith 282",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1793,
+      "hadithNumber": "1793",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن أبي هريرة رضي الله عنه عن النبي صلى الله عليه وسلم قال‏:‏ “أجتنبوا السبع الموبقات” قالوا‏:‏ يا رسول الله وما هن‏؟‏ قال‏:‏ ‏\"‏الشرك بالله، والسحر، وقتل النفس التى حرم الله إلا بالحق، وأكل الربا، وأكل مال اليتيم، والتولي يوم الزحف، وقذف المحصنات الغافلات” ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب التغليظ في تحريم السحر"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"Avoid the seven destructive things.\" It was asked: (by those present): \"What are they, O Messenger of Allah?\" He replied, \"Associating anyone or anything with Allah in worship; practising sorcery, killing of someone without a just cause whom Allah has forbidden, devouring the property of an orphan, eating of usury, fleeing from the battlefield and slandering chaste women who never even think of anything touching chastity and are good believers.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Prohibition of Magic",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1793",
+      "inBookRef": "Book 17, Hadith 283",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1794,
+      "hadithNumber": "1794",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن ابن عمر رضي الله عنهما قال‏:‏ ‏ \"‏نهى رسول الله صلى الله عليه وسلم أن يسافر بالقرآن إلى أرض العدو‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب النهي عن المسافرة بالمصحف إلى بلاد الكفار إذا خيف وقوعه بأيدي العدو"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) forbade travelling to the land of the enemy carrying the Qur'an.\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Prohibition of Carrying the Qur'an into the Land of Enemy",
+        "narrator": "Ibn 'Umar (May Allah be pleased with them) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1794",
+      "inBookRef": "Book 17, Hadith 284",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1795,
+      "hadithNumber": "1795",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن أم سلمة رضي الله عنها أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏\"‏الذي يشرب في آنية الفضة إنما يجرجر في بطنه نار جهنم‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏\nوفي رواية لمسلم‏:‏ ‏\"‏أن الذي يأكل أو يشرب في آنية الفضة والذهب‏\"‏",
+        "heading": "- باب تحريم استعمال إناء الذهب وإناء الفضة في الأكل والشرب والطهارة وسائر وجوه الاستعمال"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Whosoever drinks in utensils of silver, in fact, kindles in his belly the fire of Hell.\"\n[Al-Bukhari and Muslim].\nThe narration of Muslim is: \"Verily, the person who eats or drinks in utensils made of gold and silver.\"",
+        "heading": "Chapter: Prohibition of using Utensils made of Gold and Silver",
+        "narrator": "Umm Salamah (May Allah be pleased with her) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1795",
+      "inBookRef": "Book 17, Hadith 285",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1796,
+      "hadithNumber": "1796",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن حذيفة رضي الله عنه، قال‏:‏ إن النبي صلى الله عليه وسلم نهانا عن الحرير، والديباج والشرب في آنية الذهب والفضة، وقال‏:‏ ‏\"‏هن لهم في الدنيا وهم لكم في الاخرة‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏\nوفي رواية في الصحيحين عن حذيفة رضي الله عنه، قال‏:‏ سمعت رسول الله صلى الله عليه وسلم يقول‏:‏ ‏\"‏لا تلبسوا الحرير ولا الديباج، ولا تشربوا في آنية الذهب والفضة ولا تأكلوا في صحافها‏\"‏‏.‏",
+        "heading": "- باب تحريم استعمال إناء الذهب وإناء الفضة في الأكل والشرب والطهارة وسائر وجوه الاستعمال"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) prohibited us from wearing silk or Dibaj and from drinking out of gold and silver vessels and said, \"These are meant for them (non- Muslims) in this world and for you in the Hereafter.\"\nIn another narration Hudhaifah (May Allah be pleased with him) said: The Messenger of Allah (ﷺ) said, \"Do not wear silk and Dibaj, nor eat or drink from utensils made of gold and silver.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Prohibition of using Utensils made of Gold and Silver",
+        "narrator": "Hudhaifah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1796",
+      "inBookRef": "Book 17, Hadith 286",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1797,
+      "hadithNumber": "1797",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أنس بن سيرين قال‏:‏ كنت مع أنس بن مالك رضي الله عنه عند نفر من المجوس، فجيء بفالوذج على إناء من فضة، فلم يأكله، فقيل له‏:‏ حوله، فحوله على إناء من خلنج، وجيء به فأكله‏.‏ ‏(‏‏(‏رواه البيهقي بإسناد حسن‏)‏‏)‏‏.الخلنج الجفنة ‏",
+        "heading": "- باب تحريم استعمال إناء الذهب وإناء الفضة في الأكل والشرب والطهارة وسائر وجوه الاستعمال"
+      },
+      "english": {
+        "hadith": "I was with Anas bin Malik (May Allah be pleased with him) in the company of some Magians when Faludhaj (a sweet made of flour and honey) was brought in a silver utensil, and Anas did not take it. The man was told to change the utensil. So he changed the utensil and when he brought it to Anas, he took it.\n[Al-Baihaqi].",
+        "heading": "Chapter: Prohibition of using Utensils made of Gold and Silver",
+        "narrator": "Anas bin Sirin (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1797",
+      "inBookRef": "Book 17, Hadith 287",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1798,
+      "hadithNumber": "1798",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن أنس رضي الله عنه قال‏:‏ نهى النبي صلى الله عليه وسلم أن يتزعفر الرجل‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب تحريم لبس الرجل ثوباً مزعفراً"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) prohibited men from wearing saffron-dyed clothes.\n[Al- Bukhari and Muslim].",
+        "heading": "Chapter: Prohibition of Wearing Saffron-Colored Dress",
+        "narrator": "Anas (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1798",
+      "inBookRef": "Book 17, Hadith 288",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1799,
+      "hadithNumber": "1799",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عبد الله بن عمرو بن العاص رضي الله عنه قال‏:‏ رأى النبي صلى الله عليه وسلم علي ثوبين معصفرين فقال‏:‏ ‏\"‏أمك أمرتك بهذا‏؟‏‏\"‏ قلت‏:‏ أغسلهما‏؟‏ قال‏:‏ ‏\"‏بل احرقهما‏\"‏‏.‏\nوفي رواية فقال‏:‏ ‏\"‏إن هذا من ثياب الكفار فلا تلبسها‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب تحريم لبس الرجل ثوباً مزعفراً"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) saw me dressed in two saffron-coloured garments and asked, \"Has your mother commanded you to wear these?\" I asked him, \"Shall I wash them out?\" He replied, \"You had better set them to fire.\"\nAnother narration is: \"These are garments of the disbelievers. So do not wear them.\"\n[Muslim].",
+        "heading": "Chapter: Prohibition of Wearing Saffron-Colored Dress",
+        "narrator": "'Abdullah bin 'Amr bin Al-'As (May Allah be pleased with them) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1799",
+      "inBookRef": "Book 17, Hadith 289",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1800,
+      "hadithNumber": "1800",
+      "chapterId": "17",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن عليّ رضي الله عنه قال‏:‏ حفظت عن رسول الله صلى الله عليه وسلم ‏:‏ ‏ \"‏لا يتم بعد احتلام، ولا صمات يوم إلى الليل‏\"‏‏.‏\nقال الخطابي في تفسير هذا الحديث‏:‏ كان من نسك الجاهلية الصمات، فنهوا في الإسلام عن ذلك، وأمروا بالذكر والحديث بالخير‏.‏",
+        "heading": "- باب النهي عن صمت يوم إلى الليل"
+      },
+      "english": {
+        "hadith": "I have retained in my memory the saying of the Messenger of Allah (ﷺ) that: \"No one is considered an orphan after he has attained the age of maturity; and it is unlawful to remain silent from dawn till night.\"\n[Abu Dawud with Hasan (good) Isnad].",
+        "heading": "Chapter: Prohibition of observing silence from Dawn till Night",
+        "narrator": "'Ali (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "17",
+        "arabic": "كتاب الأمور المنهي عنها",
+        "english": "The Book of the Prohibited actions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1800",
+      "inBookRef": "Book 17, Hadith 290",
+      "gradeArabic": ""
+    }
+  ]
+}

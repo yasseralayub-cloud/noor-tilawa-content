@@ -1,0 +1,1265 @@
+{
+  "book": {
+    "slug": "ibnmajah",
+    "name": "Sunan Ibn Majah",
+    "arabicName": "سنن ابن ماجه",
+    "languagePair": "arabic_english",
+    "hadithCount": 4345
+  },
+  "page": 9,
+  "perPage": 50,
+  "total": 4345,
+  "totalPages": 87,
+  "hadiths": [
+    {
+      "id": 46527,
+      "hadithNumber": "401",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هَنَّادُ بْنُ السَّرِيِّ، حَدَّثَنَا أَبُو الأَحْوَصِ، عَنْ أَشْعَثَ بْنِ أَبِي الشَّعْثَاءِ، ح وَحَدَّثَنَا سُفْيَانُ بْنُ وَكِيعٍ، حَدَّثَنَا عُمَرُ بْنُ عُبَيْدٍ الطَّنَافِسِيُّ، عَنْ أَشْعَثَ بْنِ أَبِي الشَّعْثَاءِ، عَنْ أَبِيهِ، عَنْ مَسْرُوقٍ، عَنْ عَائِشَةَ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ كَانَ يُحِبُّ التَّيَمُّنَ فِي الطُّهُورِ إِذَا تَطَهَّرَ وَفِي تَرَجُّلِهِ إِذَا تَرَجَّلَ وَفِي انْتِعَالِهِ إِذَا انْتَعَلَ ‏.‏",
+        "heading": "باب التَّيَمُّنِ فِي الْوُضُوءِ"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah liked to start on the right when purifying himself, when combing his hair and when putting on his footwear.",
+        "heading": "Chapter: Starting on the right in ablution",
+        "narrator": "It was narrated from 'Aishah that:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 401",
+      "inBookRef": "Book 1, Hadith 135",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46528,
+      "hadithNumber": "402",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا أَبُو جَعْفَرٍ النُّفَيْلِيُّ، حَدَّثَنَا زُهَيْرُ بْنُ مُعَاوِيَةَ، عَنِ الأَعْمَشِ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِذَا تَوَضَّأْتُمْ فَابْدَءُوا بِمَيَامِنِكُمْ ‏\" ‏ ‏.‏\nقَالَ أَبُو الْحَسَنِ بْنُ سَلَمَةَ حَدَّثَنَا أَبُو حَاتِمٍ، حَدَّثَنَا يَحْيَى بْنُ صَالِحٍ، وَابْنُ، نُفَيْلٍ وَغَيْرُهُمَا قَالُوا حَدَّثَنَا زُهَيْرٌ، فَذَكَرَ نَحْوَهُ ‏.‏",
+        "heading": "باب التَّيَمُّنِ فِي الْوُضُوءِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah said: 'When you perform ablution, start on the right.'\" (Da'if) Another chain with similar wording.",
+        "heading": "Chapter: Starting on the right in ablution",
+        "narrator": "It was narrated that Abu Hurairah said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 402",
+      "inBookRef": "Book 1, Hadith 136",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46529,
+      "hadithNumber": "403",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ الْجَرَّاحِ، وَأَبُو بَكْرِ بْنُ خَلاَّدٍ الْبَاهِلِيُّ حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ مُحَمَّدٍ، عَنْ زَيْدِ بْنِ أَسْلَمَ، عَنْ عَطَاءِ بْنِ يَسَارٍ، عَنِ ابْنِ عَبَّاسٍ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ مَضْمَضَ وَاسْتَنْشَقَ مِنْ غَرْفَةٍ وَاحِدَةٍ ‏.‏",
+        "heading": "باب الْمَضْمَضَةِ وَالاِسْتِنْشَاقِ مِنْ كَفٍّ وَاحِدٍ"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah rinsed his mouth and sniffed water up into his nostrils from one scoop of water.",
+        "heading": "Chapter: Rinsing the mouth and sniffing up water into the nostrils with one handful of water",
+        "narrator": "It was narrated from Ibn 'Abbas that:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 403",
+      "inBookRef": "Book 1, Hadith 137",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46530,
+      "hadithNumber": "404",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا شَرِيكٌ، عَنْ خَالِدِ بْنِ عَلْقَمَةَ، عَنْ عَبْدِ خَيْرٍ، عَنْ عَلِيٍّ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ تَوَضَّأَ فَمَضْمَضَ ثَلاَثًا وَاسْتَنْشَقَ ثَلاَثًا مِنْ كَفٍّ وَاحِدٍ ‏.‏",
+        "heading": "باب الْمَضْمَضَةِ وَالاِسْتِنْشَاقِ مِنْ كَفٍّ وَاحِدٍ"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah performed ablution and he rinsed his mouth three times, and sniffed water up into his nose three times from one handful.",
+        "heading": "Chapter: Rinsing the mouth and sniffing up water into the nostrils with one handful of water",
+        "narrator": "It was narrated from 'Ali that:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 404",
+      "inBookRef": "Book 1, Hadith 138",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46531,
+      "hadithNumber": "405",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا أَبُو الْحُسَيْنِ الْعُكْلِيُّ، عَنْ خَالِدِ بْنِ عَبْدِ اللَّهِ، عَنْ عَمْرِو بْنِ يَحْيَى، عَنْ أَبِيهِ، عَنْ عَبْدِ اللَّهِ بْنِ زَيْدٍ الأَنْصَارِيِّ، قَالَ أَتَانَا رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ فَسَأَلَنَا وَضُوءًا فَأَتَيْتُهُ بِمَاءٍ فَمَضْمَضَ وَاسْتَنْشَقَ مِنْ كَفٍّ وَاحِدٍ ‏.‏",
+        "heading": "باب الْمَضْمَضَةِ وَالاِسْتِنْشَاقِ مِنْ كَفٍّ وَاحِدٍ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah came to us and asked us for water for ablution. I brought water to him and he rinsed his mouth and sniffed water up into his nostrils from one handful.\"",
+        "heading": "Chapter: Rinsing the mouth and sniffing up water into the nostrils with one handful of water",
+        "narrator": "It was narrated that 'Abdullah bin Zaid Al-Ansari said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 405",
+      "inBookRef": "Book 1, Hadith 139",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46532,
+      "hadithNumber": "406",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَحْمَدُ بْنُ عَبْدَةَ، حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ، عَنْ مَنْصُورٍ، ح وَحَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَبُو الأَحْوَصِ، عَنْ مَنْصُورٍ، عَنْ هِلاَلِ بْنِ يِسَافٍ، عَنْ سَلَمَةَ بْنِ قَيْسٍ، قَالَ قَالَ لِي رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِذَا تَوَضَّأْتَ فَانْثُرْ وَإِذَا اسْتَجْمَرْتَ فَأَوْتِرْ ‏\"‏ ‏.‏",
+        "heading": "باب الْمُبَالَغَةِ فِي الاِسْتِنْشَاقِ وَالاِسْتِنْثَارِ"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah said to me: 'When you perform ablution, clean your nose, and when you use pebbles to clean yourself after defecating, use an odd number.'\"",
+        "heading": "Chapter: Going to extremes in sniffing water up into the nostrils and blowing it out",
+        "narrator": "It was narrated that Salamah bin Qais said to me:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 406",
+      "inBookRef": "Book 1, Hadith 140",
+      "gradeArabic": ""
+    },
+    {
+      "id": 24761,
+      "hadithNumber": "407",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا يَحْيَى بْنُ سُلَيْمٍ الطَّائِفِيُّ، عَنْ إِسْمَاعِيلَ بْنِ كَثِيرٍ، عَنْ عَاصِمِ بْنِ لَقِيطِ بْنِ صَبِرَةَ، عَنْ أَبِيهِ، قَالَ قُلْتُ يَا رَسُولَ اللَّهِ أَخْبِرْنِي عَنِ الْوُضُوءِ، ‏.‏ قَالَ ‏ \"‏ أَسْبِغِ الْوُضُوءَ وَبَالِغْ فِي الاِسْتِنْشَاقِ إِلاَّ أَنْ تَكُونَ صَائِمًا ‏\"‏ ‏.‏",
+        "heading": "باب الْمُبَالَغَةِ فِي الاِسْتِنْشَاقِ وَالاِسْتِنْثَارِ"
+      },
+      "english": {
+        "hadith": "\"I said: 'O Messenger of Allah! Tell me about ablution.' He said: 'Perform ablution properly and sniff water up into your nostrils, thoroughly, unless you are fasting.'\"",
+        "heading": "Chapter: Going to extremes in sniffing water up into the nostrils and blowing it out",
+        "narrator": "It was narrated from 'Asim bin Laqit bin Sabrah that his father said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 407",
+      "inBookRef": "Book 1, Hadith 141",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46533,
+      "hadithNumber": "408",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا إِسْحَاقُ بْنُ سُلَيْمَانَ، ح وَحَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، عَنِ ابْنِ أَبِي ذِئْبٍ، عَنْ قَارِظِ بْنِ شَيْبَةَ، عَنْ أَبِي غَطَفَانَ الْمُرِّيِّ، عَنِ ابْنِ عَبَّاسٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ اسْتَنْثِرُوا مَرَّتَيْنِ بَالِغَتَيْنِ أَوْ ثَلاَثًا ‏\"‏ ‏.‏",
+        "heading": "باب الْمُبَالَغَةِ فِي الاِسْتِنْشَاقِ وَالاِسْتِنْثَارِ"
+      },
+      "english": {
+        "hadith": "'Sniff up water into the nostrils thoroughly, two or three times.'\"",
+        "heading": "Chapter: Going to extremes in sniffing water up into the nostrils and blowing it out",
+        "narrator": "It was narrated that Ibn 'Abbas said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 408",
+      "inBookRef": "Book 1, Hadith 142",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46534,
+      "hadithNumber": "409",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا زَيْدُ بْنُ الْحُبَابِ، وَدَاوُدُ بْنُ عَبْدِ اللَّهِ، قَالاَ حَدَّثَنَا مَالِكُ بْنُ أَنَسٍ، عَنِ ابْنِ شِهَابٍ، عَنْ أَبِي إِدْرِيسَ الْخَوْلاَنِيِّ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ مَنْ تَوَضَّأَ فَلْيَسْتَنْثِرْ وَمَنِ اسْتَجْمَرَ فَلْيُوتِرْ ‏\"‏ ‏.‏",
+        "heading": "باب الْمُبَالَغَةِ فِي الاِسْتِنْشَاقِ وَالاِسْتِنْثَارِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah said: 'Whoever performs ablution, let him clean his nose, and whoever uses pebbles to clean himself after defecating, let him use an odd number.'\"",
+        "heading": "Chapter: Going to extremes in sniffing water up into the nostrils and blowing it out",
+        "narrator": "It was narrated that Abu Hurairah said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 409",
+      "inBookRef": "Book 1, Hadith 143",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46535,
+      "hadithNumber": "410",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ عَامِرِ بْنِ زُرَارَةَ، حَدَّثَنَا شَرِيكُ بْنُ عَبْدِ اللَّهِ النَّخَعِيُّ، عَنْ ثَابِتِ بْنِ أَبِي صَفِيَّةَ الثُّمَالِيِّ، قَالَ سَأَلْتُ أَبَا جَعْفَرٍ قُلْتُ لَهُ حُدِّثْتَ عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ تَوَضَّأَ مَرَّةً مَرَّةً قَالَ نَعَمْ ‏.‏ قُلْتُ وَمَرَّتَيْنِ مَرَّتَيْنِ وَثَلاَثًا ثَلاَثًا قَالَ نَعَمْ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْوُضُوءِ مَرَّةً مَرَّةً"
+      },
+      "english": {
+        "hadith": "\"I asked Abu Ja'far: Was it narrated to you from Jabir bin 'Abdullah that the Prophet performed ablution washing each part once?' He said: 'Yes.' I said: 'And each part twice, and each part thrice?' He said: 'Yes.'\"",
+        "heading": "Chapter: Concerning ablution washing (each limb) once",
+        "narrator": "It was narrated that Thabit bin Abi Safiyyah Ath-Thumali said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 410",
+      "inBookRef": "Book 1, Hadith 144",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46536,
+      "hadithNumber": "411",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ خَلاَّدٍ الْبَاهِلِيُّ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ الْقَطَّانُ، عَنْ سُفْيَانَ، عَنْ زَيْدِ بْنِ أَسْلَمَ، عَنْ عَطَاءِ بْنِ يَسَارٍ، عَنِ ابْنِ عَبَّاسٍ، قَالَ رَأَيْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ تَوَضَّأَ غُرْفَةً غُرْفَةً ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْوُضُوءِ مَرَّةً مَرَّةً"
+      },
+      "english": {
+        "hadith": "\"I saw the Messenger of Allah performing ablution, taking one handful (of water) at a time.'\"",
+        "heading": "Chapter: Concerning ablution washing (each limb) once",
+        "narrator": "It was narrated that Ibn 'Abbas said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 411",
+      "inBookRef": "Book 1, Hadith 145",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46537,
+      "hadithNumber": "412",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا رِشْدِينُ بْنُ سَعْدٍ، أَنْبَأَنَا الضَّحَّاكُ بْنُ شُرَحْبِيلَ، عَنْ زَيْدِ بْنِ أَسْلَمَ، عَنْ أَبِيهِ، عَنْ عُمَرَ، قَالَ رَأَيْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ فِي غَزْوَةِ تَبُوكَ تَوَضَّأَ وَاحِدَةً وَاحِدَةً ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْوُضُوءِ مَرَّةً مَرَّةً"
+      },
+      "english": {
+        "hadith": "\"I saw the Messenger of Allah during the campaign of Tabuk performing ablution, washing each part once.\"",
+        "heading": "Chapter: Concerning ablution washing (each limb) once",
+        "narrator": "It was narrated that 'Umar said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 412",
+      "inBookRef": "Book 1, Hadith 146",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46538,
+      "hadithNumber": "413",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مَحْمُودُ بْنُ خَالِدٍ الدِّمَشْقِيُّ، حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ الدِّمَشْقِيُّ، عَنِ ابْنِ ثَوْبَانَ، عَنْ عَبْدَةَ بْنِ أَبِي لُبَابَةَ، عَنْ شَقِيقِ بْنِ سَلَمَةَ، قَالَ رَأَيْتُ عُثْمَانَ وَعَلِيًّا يَتَوَضَّآنِ ثَلاَثًا ثَلاَثًا وَيَقُولاَنِ هَكَذَا كَانَ وُضُوءُ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ ‏.‏\nقَالَ أَبُو الْحَسَنِ بْنُ سَلَمَةَ حَدَّثَنَاهُ أَبُو حَاتِمٍ، حَدَّثَنَا أَبُو نُعَيْمٍ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ ثَابِتِ بْنِ ثَوْبَانَ، فَذَكَرَ نَحْوَهُ ‏.‏",
+        "heading": "باب الْوُضُوءِ ثَلاَثًا ثَلاَثًا"
+      },
+      "english": {
+        "hadith": "\"I saw `Uthman and `Ali performing ablution, washing each part three times, and they said: 'This is how the Messenger of Allah used to perform ablution.'\" (Hasan) Another chain with similar wording.",
+        "heading": "Chapter: Performing ablution by washing three times",
+        "narrator": "It was narrated that Shaqiq bin Salamah said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 413",
+      "inBookRef": "Book 1, Hadith 147",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46539,
+      "hadithNumber": "414",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ إِبْرَاهِيمَ الدِّمَشْقِيُّ، حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ، حَدَّثَنَا الأَوْزَاعِيُّ، عَنِ الْمُطَّلِبِ بْنِ عَبْدِ اللَّهِ بْنِ حَنْطَبٍ، عَنِ ابْنِ عُمَرَ، أَنَّهُ تَوَضَّأَ ثَلاَثًا ثَلاَثًا وَرَفَعَ ذَلِكَ إِلَى النَّبِيِّ ـ صلى الله عليه وسلم ـ ‏.‏",
+        "heading": "باب الْوُضُوءِ ثَلاَثًا ثَلاَثًا"
+      },
+      "english": {
+        "hadith": "Performed ablution washing each part three times, and he attributed that to the Prophet.",
+        "heading": "Chapter: Performing ablution by washing three times",
+        "narrator": "It was narrated that Ibn 'Umar:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 414",
+      "inBookRef": "Book 1, Hadith 148",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46540,
+      "hadithNumber": "415",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا خَالِدُ بْنُ حَيَّانَ، عَنْ سَالِمٍ أَبِي الْمُهَاجِرِ، عَنْ مَيْمُونِ بْنِ مِهْرَانَ، عَنْ عَائِشَةَ، وَأَبِي، هُرَيْرَةَ أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ تَوَضَّأَ ثَلاَثًا ثَلاَثًا ‏.‏",
+        "heading": "باب الْوُضُوءِ ثَلاَثًا ثَلاَثًا"
+      },
+      "english": {
+        "hadith": "The Prophet did ablution washing each part three times.",
+        "heading": "Chapter: Performing ablution by washing three times",
+        "narrator": "It was narrated from 'Aishah and Abu Hurairah that:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 415",
+      "inBookRef": "Book 1, Hadith 149",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46541,
+      "hadithNumber": "416",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا سُفْيَانُ بْنُ وَكِيعٍ، حَدَّثَنَا عِيسَى بْنُ يُونُسَ، عَنْ فَائِدٍ أَبِي الْوَرْقَاءِ بْنِ عَبْدِ الرَّحْمَنِ، عَنْ عَبْدِ اللَّهِ بْنِ أَبِي أَوْفَى، قَالَ رَأَيْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ تَوَضَّأَ ثَلاَثًا ثَلاَثًا وَمَسَحَ رَأْسَهُ مَرَّةً ‏.‏",
+        "heading": "باب الْوُضُوءِ ثَلاَثًا ثَلاَثًا"
+      },
+      "english": {
+        "hadith": "\"I saw the Messenger of Allah performing ablution, washing each part three times, and wiping his head once.\"",
+        "heading": "Chapter: Performing ablution by washing three times",
+        "narrator": "It was narrated that 'Abdullah bin Awfa said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 416",
+      "inBookRef": "Book 1, Hadith 150",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46542,
+      "hadithNumber": "417",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا مُحَمَّدُ بْنُ يُوسُفَ، عَنْ سُفْيَانَ، عَنْ لَيْثٍ، عَنْ شَهْرِ بْنِ حَوْشَبٍ، عَنْ أَبِي مَالِكٍ الأَشْعَرِيِّ، قَالَ كَانَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ يَتَوَضَّأُ ثَلاَثًا ثَلاَثًا ‏.‏",
+        "heading": "باب الْوُضُوءِ ثَلاَثًا ثَلاَثًا"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah used to perform ablution washing each part three times.\"",
+        "heading": "Chapter: Performing ablution by washing three times",
+        "narrator": "It was narrated that Abu Malik Ash'ari said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 417",
+      "inBookRef": "Book 1, Hadith 151",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46543,
+      "hadithNumber": "418",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَعَلِيُّ بْنُ مُحَمَّدٍ، قَالاَ حَدَّثَنَا وَكِيعٌ، عَنْ سُفْيَانَ، عَنْ عَبْدِ اللَّهِ بْنِ مُحَمَّدِ بْنِ عَقِيلٍ، عَنِ الرُّبَيِّعِ بِنْتِ مُعَوِّذِ بْنِ عَفْرَاءَ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ تَوَضَّأَ ثَلاَثًا ثَلاَثًا ‏.‏",
+        "heading": "باب الْوُضُوءِ ثَلاَثًا ثَلاَثًا"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah performed ablution washing each part three times.",
+        "heading": "Chapter: Performing ablution by washing three times",
+        "narrator": "It was narrated from Rabi' bint Mu'awwidh bin 'Afra' that:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 418",
+      "inBookRef": "Book 1, Hadith 152",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46544,
+      "hadithNumber": "419",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ خَلاَّدٍ الْبَاهِلِيُّ، حَدَّثَنِي مَرْحُومُ بْنُ عَبْدِ الْعَزِيزِ الْعَطَّارُ، حَدَّثَنِي عَبْدُ الرَّحِيمِ بْنُ زَيْدٍ الْعَمِّيُّ، عَنْ أَبِيهِ، عَنْ مُعَاوِيَةَ بْنِ قُرَّةَ، عَنِ ابْنِ عُمَرَ، قَالَ تَوَضَّأَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ وَاحِدَةً وَاحِدَةً فَقَالَ ‏ \"‏ هَذَا وُضُوءُ مَنْ لاَ يَقْبَلُ اللَّهُ مِنْهُ صَلاَةً إِلاَّ بِهِ ‏\"‏ ‏.‏ ثُمَّ تَوَضَّأَ ثِنْتَيْنِ ثِنْتَيْنِ فَقَالَ ‏\"‏ هَذَا وُضُوءُ الْقَدْرِ مِنَ الْوُضُوءِ ‏\"‏ ‏.‏ وَتَوَضَّأَ ثَلاَثًا ثَلاَثًا وَقَالَ ‏\"‏ هَذَا أَسْبَغُ الْوُضُوءِ وَهُوَ وُضُوئِي وَوُضُوءُ خَلِيلِ اللَّهِ إِبْرَاهِيمَ وَمَنْ تَوَضَّأَ هَكَذَا ثُمَّ قَالَ عِنْدَ فَرَاغِهِ أَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ فُتِحَ لَهُ ثَمَانِيَةُ أَبْوَابِ الْجَنَّةِ يَدْخُلُ مِنْ أَيِّهَا شَاءَ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْوُضُوءِ مَرَّةً وَمَرَّتَيْنِ وَثَلاَثًا"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah performed ablution washing each part once. He said: 'This is the ablution of the person from whom Allah will not accept his prayer without it.' Then he performed ablution washing each part twice, and he said: 'This is the ablution that Allah appreciates.' Then he performed ablution washing each part three times, and said: 'This is how ablution is performed properly, and this is my ablution and the ablution of the Close Friend of Allah, Ibrahim. Whoever performs ablution like this, then on completing it says: 'Ashhadu an la ilaha illallah, wa ashhadu anna Muhammadan 'abduhu wa rasuluhu' (I bear witness that none has the right to be worshipped but Allah, and I bear witness that Muhammed is His servant and His Messenger), eight gates of Paradise will be opened to him and he may enter through whichever one he wants.'\"",
+        "heading": "Chapter: What was narrated concerning ablution by washing once, twice or thrice",
+        "narrator": "It was narrated that Ibn 'Umar said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 419",
+      "inBookRef": "Book 1, Hadith 153",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46545,
+      "hadithNumber": "420",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا جَعْفَرُ بْنُ مُسَافِرٍ، حَدَّثَنَا إِسْمَاعِيلُ بْنُ قَعْنَبٍ أَبُو بِشْرٍ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ عَرَادَةَ الشَّيْبَانِيُّ، عَنْ زَيْدِ بْنِ الْحَوَارِيِّ، عَنْ مُعَاوِيَةَ بْنِ قُرَّةَ، عَنْ عُبَيْدِ بْنِ عُمَيْرٍ، عَنْ أُبَىِّ بْنِ كَعْبٍ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ دَعَا بِمَاءٍ فَتَوَضَّأَ مَرَّةً مَرَّةً فَقَالَ ‏ \"‏ هَذَا وَظِيفَةُ الْوُضُوءِ ‏\"‏ ‏.‏ أَوْ قَالَ ‏\"‏ وُضُوءٌ مَنْ لَمْ يَتَوَضَّأْهُ لَمْ يَقْبَلِ اللَّهُ لَهُ صَلاَةً ‏\"‏ ‏.‏ ثُمَّ تَوَضَّأَ مَرَّتَيْنِ مَرَّتَيْنِ ثُمَّ قَالَ ‏\"‏ هَذَا وُضُوءٌ مَنْ تَوَضَّأَهُ أَعْطَاهُ اللَّهُ كِفْلَيْنِ مِنَ الأَجْرِ ‏\"‏ ‏.‏ ثُمَّ تَوَضَّأَ ثَلاَثًا ثَلاَثًا فَقَالَ ‏\"‏ هَذَا وُضُوئِي وَوُضُوءُ الْمُرْسَلِينَ مِنْ قَبْلِي ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْوُضُوءِ مَرَّةً وَمَرَّتَيْنِ وَثَلاَثًا"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah called for water and performed ablution once. He said: \"This is the minimum requirement of ablution' or he said: 'The ablution of one who, if he does not perform this ablution, Allah will not accept his prayer.\" Then he performed ablution washing each part twice, and he said: 'This is the ablution of one who, if he performs it, Allah will give him two shares of reward.\" Then he performed ablution washing each part three times, and said: 'This is my ablution and the ablution of the Messengers who were sent before me.\"",
+        "heading": "Chapter: What was narrated concerning ablution by washing once, twice or thrice",
+        "narrator": "It was narrated from Ubayy bin Ka'b that:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 420",
+      "inBookRef": "Book 1, Hadith 154",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46546,
+      "hadithNumber": "421",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا أَبُو دَاوُدَ، حَدَّثَنَا خَارِجَةُ بْنُ مُصْعَبٍ، عَنْ يُونُسَ بْنِ عُبَيْدٍ، عَنِ الْحَسَنِ، عَنْ عُتَىِّ بْنِ ضَمْرَةَ السَّعْدِيِّ، عَنْ أُبَىِّ بْنِ كَعْبٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِنَّ لِلْوُضُوءِ شَيْطَانًا يُقَالُ لَهُ وَلَهَانُ فَاتَّقُوا وَسْوَاسَ الْمَاءِ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْقَصْدِ فِي الْوَضُوءِ وَكَرَاهِيَةِ التَّعَدِّي فِيهِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah said: 'There is a devil for ablution who is called Walahan, so be on guard against the insinuating thoughts (Waswas) about water.'\"",
+        "heading": "Chapter: Concerning moderation in ablution and avoiding extravagance",
+        "narrator": "It was narrated that Ubayy bin Ka'b said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 421",
+      "inBookRef": "Book 1, Hadith 155",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46547,
+      "hadithNumber": "422",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا خَالِي، يَعْلَى عَنْ سُفْيَانَ، عَنْ مُوسَى بْنِ أَبِي عَائِشَةَ، عَنْ عَمْرِو بْنِ شُعَيْبٍ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، قَالَ جَاءَ أَعْرَابِيٌّ إِلَى النَّبِيِّ ـ صلى الله عليه وسلم ـ فَسَأَلَهُ عَنِ الْوُضُوءِ فَأَرَاهُ ثَلاَثًا ثَلاَثًا ثُمَّ قَالَ ‏ \"‏ هَذَا الْوُضُوءُ فَمَنْ زَادَ عَلَى هَذَا فَقَدْ أَسَاءَ وَتَعَدَّى أَوْ ظَلَمَ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْقَصْدِ فِي الْوَضُوءِ وَكَرَاهِيَةِ التَّعَدِّي فِيهِ"
+      },
+      "english": {
+        "hadith": "A Bedouin came to the Prophet and asked him about ablution. He showed him how to perform it washing each part of the body three times. Then he said: 'This is the ablution, and whoever does more than this, has done evil, transgressed the limits and wronged himself.'\"",
+        "heading": "Chapter: Concerning moderation in ablution and avoiding extravagance",
+        "narrator": "It was narrated from 'Amr bin Shu'aib from his father, from his grandfather, that:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 422",
+      "inBookRef": "Book 1, Hadith 156",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46548,
+      "hadithNumber": "423",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو إِسْحَاقَ الشَّافِعِيُّ، إِبْرَاهِيمُ بْنُ مُحَمَّدِ بْنِ الْعَبَّاسِ حَدَّثَنَا سُفْيَانُ، عَنْ عَمْرٍو، سَمِعَ كُرَيْبًا، يَقُولُ سَمِعْتُ ابْنَ عَبَّاسٍ، يَقُولُ بِتُّ عِنْدَ خَالَتِي مَيْمُونَةَ فَقَامَ النَّبِيُّ ـ صلى الله عليه وسلم ـ فَتَوَضَّأَ مِنْ شَنَّةٍ وُضُوءًا يُقَلِّلُهُ فَقُمْتُ فَصَنَعْتُ كَمَا صَنَعَ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْقَصْدِ فِي الْوَضُوءِ وَكَرَاهِيَةِ التَّعَدِّي فِيهِ"
+      },
+      "english": {
+        "hadith": "\"I heard Ibn 'Abbas say: 'I stayed overnight with my maternal aunt Maimunah, and the Prophet got up and performed ablution from an old water skin, and he did a brief ablution. Then I got up and did the same as he had done.\"",
+        "heading": "Chapter: Concerning moderation in ablution and avoiding extravagance",
+        "narrator": "It was narrated that 'Amr heard Kuraib saying:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 423",
+      "inBookRef": "Book 1, Hadith 157",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46549,
+      "hadithNumber": "424",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الْمُصَفَّى الْحِمْصِيُّ، حَدَّثَنَا بَقِيَّةُ، عَنْ مُحَمَّدِ بْنِ الْفَضْلِ، عَنْ أَبِيهِ، عَنْ سَالِمٍ، عَنِ ابْنِ عُمَرَ، قَالَ رَأَى رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ رَجُلاً يَتَوَضَّأُ فَقَالَ ‏\"‏ لاَ تُسْرِفْ لاَ تُسْرِفْ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْقَصْدِ فِي الْوَضُوءِ وَكَرَاهِيَةِ التَّعَدِّي فِيهِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah saw a man performing ablution, and he said: 'Do not be extravagant, do not be extravagant (in using water).'\" (Maudu')",
+        "heading": "Chapter: Concerning moderation in ablution and avoiding extravagance",
+        "narrator": "It is narrated that Ibn 'Umar said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 424",
+      "inBookRef": "Book 1, Hadith 158",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46550,
+      "hadithNumber": "425",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا ابْنُ لَهِيعَةَ، عَنْ حُيَىِّ بْنِ عَبْدِ اللَّهِ الْمَعَافِرِيِّ، عَنْ أَبِي عَبْدِ الرَّحْمَنِ الْحُبُلِيِّ، عَنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ مَرَّ بِسَعْدٍ وَهُوَ يَتَوَضَّأُ فَقَالَ ‏ \"‏ مَا هَذَا السَّرَفُ ‏\"‏ ‏.‏ فَقَالَ أَفِي الْوُضُوءِ إِسْرَافٌ قَالَ ‏\"‏ نَعَمْ وَإِنْ كُنْتَ عَلَى نَهَرٍ جَارٍ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْقَصْدِ فِي الْوَضُوءِ وَكَرَاهِيَةِ التَّعَدِّي فِيهِ"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah passed by Sa'd when he was performing ablution, and he said: 'What is this extravagance?' He said: 'Can there be any extravagance in ablution?' He said: 'Yes, even if you are on the bank of a flowing river.'\"",
+        "heading": "Chapter: Concerning moderation in ablution and avoiding extravagance",
+        "narrator": "It was narrated from 'Abdullah bin 'Amr that:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 425",
+      "inBookRef": "Book 1, Hadith 159",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46551,
+      "hadithNumber": "426",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَحْمَدُ بْنُ عَبْدَةَ، حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ، حَدَّثَنَا مُوسَى بْنُ سَالِمٍ أَبُو جَهْضَمٍ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ عُبَيْدِ اللَّهِ بْنِ عَبَّاسٍ، عَنِ ابْنِ عَبَّاسٍ، قَالَ أَمَرَنَا رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ بِإِسْبَاغِ الْوُضُوءِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي إِسْبَاغِ الْوُضُوءِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah commanded us to perform ablution properly.\"",
+        "heading": "Chapter: What was narrated concerning performing ablution properly",
+        "narrator": "It was narrated that Ibn 'Abbas said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 426",
+      "inBookRef": "Book 1, Hadith 160",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46552,
+      "hadithNumber": "427",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا يَحْيَى بْنُ أَبِي بُكَيْرٍ، حَدَّثَنَا زُهَيْرُ بْنُ مُحَمَّدٍ، عَنْ عَبْدِ اللَّهِ بْنِ مُحَمَّدِ بْنِ عَقِيلٍ، عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، أَنَّهُ سَمِعَ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ أَلاَ أَدُلُّكُمْ عَلَى مَا يُكَفِّرُ اللَّهُ بِهِ الْخَطَايَا وَيَزِيدُ بِهِ فِي الْحَسَنَاتِ ‏\"‏ ‏.‏ قَالُوا بَلَى يَا رَسُولَ اللَّهِ ‏.‏ قَالَ ‏\"‏ إِسْبَاغُ الْوُضُوءِ عَلَى الْمَكَارِهِ وَكَثْرَةُ الْخُطَا إِلَى الْمَسَاجِدِ وَانْتِظَارُ الصَّلاَةِ بَعْدَ الصَّلاَةِ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي إِسْبَاغِ الْوُضُوءِ"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah say: \"Shall I not tell you of something by means of which Allah expiates for sins and increases good deeds?\" They said: \"Yes, O Messenger of Allah.\" He said: \"Perform ablution properly despite difficulties, increasing the number of steps one takes towards the mosque and waiting for the next prayer after prayer.'\"",
+        "heading": "Chapter: What was narrated concerning performing ablution properly",
+        "narrator": "It was narrated from Abu Sa'eed Khudri that he heard :"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 427",
+      "inBookRef": "Book 1, Hadith 161",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46553,
+      "hadithNumber": "428",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا يَعْقُوبُ بْنُ حُمَيْدِ بْنِ كَاسِبٍ، حَدَّثَنَا سُفْيَانُ بْنُ حَمْزَةَ، عَنْ كَثِيرِ بْنِ زَيْدٍ، عَنِ الْوَلِيدِ بْنِ رَبَاحٍ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ كَفَّارَاتُ الْخَطَايَا إِسْبَاغُ الْوُضُوءِ عَلَى الْمَكَارِهِ وَإِعْمَالُ الأَقْدَامِ إِلَى الْمَسَاجِدِ وَانْتِظَارُ الصَّلاَةِ بَعْدَ الصَّلاَةِ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي إِسْبَاغِ الْوُضُوءِ"
+      },
+      "english": {
+        "hadith": "The Prophet said: \"Sins are expiated by well-performed ablution despite difficulties, increasing the number of steps one takes towards the mosque, (and waiting for the next prayer after prayer).\"",
+        "heading": "Chapter: What was narrated concerning performing ablution properly",
+        "narrator": "It was narrated from Abu Hurairah that:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 428",
+      "inBookRef": "Book 1, Hadith 162",
+      "gradeArabic": ""
+    },
+    {
+      "id": 24783,
+      "hadithNumber": "429",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ أَبِي عُمَرَ الْعَدَنِيُّ، حَدَّثَنَا سُفْيَانُ، عَنْ عَبْدِ الْكَرِيمِ أَبِي أُمَيَّةَ، عَنْ حَسَّانِ بْنِ بِلاَلٍ، عَنْ عَمَّارِ بْنِ يَاسِرٍ، ح وَحَدَّثَنَا ابْنُ أَبِي عُمَرَ، قَالَ حَدَّثَنَا سُفْيَانُ، عَنْ سَعِيدِ بْنِ أَبِي عَرُوبَةَ، عَنْ قَتَادَةَ، عَنْ حَسَّانِ بْنِ بِلاَلٍ، عَنْ عَمَّارِ بْنِ يَاسِرٍ، قَالَ رَأَيْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يُخَلِّلُ لِحْيَتَهُ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي تَخْلِيلِ اللِّحْيَةِ"
+      },
+      "english": {
+        "hadith": "\"I saw the Messenger of Allah running his fingers through his beard.\"",
+        "heading": "Chapter: Concerning running the fingers through the beard (when performing ablution)",
+        "narrator": "It was narrated that 'Ammar bin Yasir said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 429",
+      "inBookRef": "Book 1, Hadith 163",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46554,
+      "hadithNumber": "430",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ أَبِي خَالِدٍ الْقَزْوِينِيُّ، حَدَّثَنَا عَبْدُ الرَّزَّاقِ، عَنْ إِسْرَائِيلَ، عَنْ عَامِرِ بْنِ شَقِيقٍ الأَسَدِيِّ، عَنْ أَبِي وَائِلٍ، عَنْ عُثْمَانَ ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ تَوَضَّأَ فَخَلَّلَ لِحْيَتَهُ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي تَخْلِيلِ اللِّحْيَةِ"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah performed ablution and ran his fingers through his beard.",
+        "heading": "Chapter: Concerning running the fingers through the beard (when performing ablution)",
+        "narrator": "It was narrated from 'Uthman that:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 430",
+      "inBookRef": "Book 1, Hadith 164",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46555,
+      "hadithNumber": "431",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ حَفْصِ بْنِ هِشَامِ بْنِ زَيْدِ بْنِ أَنَسِ بْنِ مَالِكٍ، حَدَّثَنَا يَحْيَى بْنُ كَثِيرٍ أَبُو النَّضْرِ، صَاحِبُ الْبَصْرِيِّ عَنْ يَزِيدَ الرَّقَاشِيِّ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ كَانَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ إِذَا تَوَضَّأَ خَلَّلَ لِحْيَتَهُ وَفَرَّجَ أَصَابِعَهُ مَرَّتَيْنِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي تَخْلِيلِ اللِّحْيَةِ"
+      },
+      "english": {
+        "hadith": "\"When the Messenger of Allah performed ablution, he ran his fingers through his beard and separated his fingers (to let water run through them) twice.\"",
+        "heading": "Chapter: Concerning running the fingers through the beard (when performing ablution)",
+        "narrator": "It was narrated that Anas bin Malik said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 431",
+      "inBookRef": "Book 1, Hadith 165",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46556,
+      "hadithNumber": "432",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا عَبْدُ الْحَمِيدِ بْنُ حَبِيبٍ، حَدَّثَنَا الأَوْزَاعِيُّ، حَدَّثَنَا عَبْدُ الْوَاحِدِ بْنُ قَيْسٍ، حَدَّثَنِي نَافِعٌ، عَنِ ابْنِ عُمَرَ، قَالَ كَانَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ إِذَا تَوَضَّأَ عَرَكَ عَارِضَيْهِ بَعْضَ الْعَرْكِ ثُمَّ شَبَكَ لِحْيَتَهُ بِأَصَابِعِهِ مِنْ تَحْتِهَا ‏.‏",
+        "heading": "باب مَا جَاءَ فِي تَخْلِيلِ اللِّحْيَةِ"
+      },
+      "english": {
+        "hadith": "\"Whenever the Messenger of Allah performed ablution, he rubbed the sides of his face then run his fingers through his beard from beneath.\"",
+        "heading": "Chapter: Concerning running the fingers through the beard (when performing ablution)",
+        "narrator": "It was narrated that Ibn 'Umar said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 432",
+      "inBookRef": "Book 1, Hadith 166",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46557,
+      "hadithNumber": "433",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا إِسْمَاعِيلُ بْنُ عَبْدِ اللَّهِ الرَّقِّيُّ، حَدَّثَنَا مُحَمَّدُ بْنُ رَبِيعَةَ الْكِلاَبِيُّ، حَدَّثَنَا وَاصِلُ بْنُ السَّائِبِ الرَّقَاشِيُّ، عَنْ أَبِي سَوْرَةَ، عَنْ أَبِي أَيُّوبَ الأَنْصَارِيِّ، قَالَ رَأَيْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ تَوَضَّأَ فَخَلَّلَ لِحْيَتَهُ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي تَخْلِيلِ اللِّحْيَةِ"
+      },
+      "english": {
+        "hadith": "\"I saw the Messenger of Allah performing ablution and he ran his fingers through his beard.\"",
+        "heading": "Chapter: Concerning running the fingers through the beard (when performing ablution)",
+        "narrator": "It was narrated that Abu Ayyub Al-Ansari said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 433",
+      "inBookRef": "Book 1, Hadith 167",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46558,
+      "hadithNumber": "434",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا الرَّبِيعُ بْنُ سُلَيْمَانَ، وَحَرْمَلَةُ بْنُ يَحْيَى، قَالاَ أَخْبَرَنَا مُحَمَّدُ بْنُ إِدْرِيسَ الشَّافِعِيُّ، قَالَ أَنْبَأَنَا مَالِكُ بْنُ أَنَسٍ، عَنْ عَمْرِو بْنِ يَحْيَى، عَنْ أَبِيهِ، أَنَّهُ قَالَ لِعَبْدِ اللَّهِ بْنِ زَيْدٍ - وَهُوَ جَدُّ عَمْرِو بْنِ يَحْيَى - هَلْ تَسْتَطِيعُ أَنْ تُرِيَنِي، كَيْفَ كَانَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ يَتَوَضَّأُ فَقَالَ عَبْدُ اللَّهِ بْنُ زَيْدٍ نَعَمْ ‏.‏ فَدَعَا بِوَضُوءٍ فَأَفْرَغَ عَلَى يَدَيْهِ فَغَسَلَ يَدَيْهِ مَرَّتَيْنِ ثُمَّ تَمَضْمَضَ وَاسْتَنْثَرَ ثَلاَثًا ثُمَّ غَسَلَ وَجْهَهُ ثَلاَثًا ثُمَّ غَسَلَ يَدَيْهِ مَرَّتَيْنِ مَرَّتَيْنِ إِلَى الْمِرْفَقَيْنِ ثُمَّ مَسَحَ رَأْسَهُ بِيَدَيْهِ فَأَقْبَلَ بِهِمَا وَأَدْبَرَ بَدَأَ بِمُقَدَّمِ رَأْسِهِ ثُمَّ ذَهَبَ بِهِمَا إِلَى قَفَاهُ ثُمَّ رَدَّهُمَا حَتَّى رَجَعَ إِلَى الْمَكَانِ الَّذِي بَدَأَ مِنْهُ ثُمَّ غَسَلَ رِجْلَيْهِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي مَسْحِ الرَّأْسِ"
+      },
+      "english": {
+        "hadith": "\"Can you show me how the Messenger of Allah used to perform ablution?\" 'Abdullah bin Zaid said: \"Yes,\" So he called for water, poured it over his hands and washed his hands twice. Then he raised his mouth and sniffed water up into his nostrils three times. Then he washed his face three times and his arms up to his elbows twice. Then he wiped his head with his hands, from front to back. He started at the front of his head, then went with them to the nape of his neck, then he brought them back, returning them to the place he started, then he washed his feet.\"",
+        "heading": "Chapter: What was narrated concerning wiping the head",
+        "narrator": "'Amr bin Yahya narrated that his father said to 'Abdullah bin Zaid who was the grandfather of 'Amr bin Yahya:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 434",
+      "inBookRef": "Book 1, Hadith 168",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46559,
+      "hadithNumber": "435",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَبَّادُ بْنُ الْعَوَّامِ، عَنْ حَجَّاجٍ، عَنْ عَطَاءٍ، عَنْ عُثْمَانَ بْنِ عَفَّانَ، قَالَ رَأَيْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ تَوَضَّأَ فَمَسَحَ رَأْسَهُ مَرَّةً ‏.‏",
+        "heading": "باب مَا جَاءَ فِي مَسْحِ الرَّأْسِ"
+      },
+      "english": {
+        "hadith": "\"I saw the Messenger of Allah performing ablution and he wiped his head once.\"",
+        "heading": "Chapter: What was narrated concerning wiping the head",
+        "narrator": "It was narrated that 'Uthman bin 'Affan said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 435",
+      "inBookRef": "Book 1, Hadith 169",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46560,
+      "hadithNumber": "436",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هَنَّادُ بْنُ السَّرِيِّ، حَدَّثَنَا أَبُو الأَحْوَصِ، عَنْ أَبِي إِسْحَاقَ، عَنْ أَبِي حَيَّةَ، عَنْ عَلِيٍّ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ مَسَحَ رَأْسَهُ مَرَّةً ‏.‏",
+        "heading": "باب مَا جَاءَ فِي مَسْحِ الرَّأْسِ"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah wiped his head once.",
+        "heading": "Chapter: What was narrated concerning wiping the head",
+        "narrator": "It was narrated from 'Ali that:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 436",
+      "inBookRef": "Book 1, Hadith 170",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46561,
+      "hadithNumber": "437",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الْحَارِثِ الْمِصْرِيُّ، حَدَّثَنَا يَحْيَى بْنُ رَاشِدٍ الْبَصْرِيُّ، عَنْ يَزِيدَ، مَوْلَى سَلَمَةَ عَنْ سَلَمَةَ بْنِ الأَكْوَعِ، قَالَ رَأَيْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ تَوَضَّأَ فَمَسَحَ رَأْسَهُ مَرَّةً ‏.‏",
+        "heading": "باب مَا جَاءَ فِي مَسْحِ الرَّأْسِ"
+      },
+      "english": {
+        "hadith": "\"I saw the Messenger of Allah performing ablution, and he wiped his head once.\"",
+        "heading": "Chapter: What was narrated concerning wiping the head",
+        "narrator": "It was narrated that Salamah bin Akwa' said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 437",
+      "inBookRef": "Book 1, Hadith 171",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46562,
+      "hadithNumber": "438",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَعَلِيُّ بْنُ مُحَمَّدٍ، قَالاَ حَدَّثَنَا وَكِيعٌ، عَنْ سُفْيَانَ، عَنْ عَبْدِ اللَّهِ بْنِ مُحَمَّدِ بْنِ عَقِيلٍ، عَنِ الرُّبَيِّعِ بِنْتِ مُعَوِّذِ ابْنِ عَفْرَاءَ، قَالَتْ تَوَضَّأَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ فَمَسَحَ رَأْسَهُ مَرَّتَيْنِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي مَسْحِ الرَّأْسِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah performed ablution and wiped his head twice.\"",
+        "heading": "Chapter: What was narrated concerning wiping the head",
+        "narrator": "It was narrated that Ar-Rubai' bint Mu'awwidh bin 'Afra' said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 438",
+      "inBookRef": "Book 1, Hadith 172",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46563,
+      "hadithNumber": "439",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ إِدْرِيسَ، عَنِ ابْنِ عَجْلاَنَ، عَنْ زَيْدِ بْنِ أَسْلَمَ، عَنْ عَطَاءِ بْنِ يَسَارٍ، عَنِ ابْنِ عَبَّاسٍ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ مَسَحَ أُذُنَيْهِ دَاخِلَهُمَا بِالسَّبَّابَتَيْنِ وَخَالَفَ إِبْهَامَيْهِ إِلَى ظَاهِرِ أُذُنَيْهِ فَمَسَحَ ظَاهِرَهُمَا وَبَاطِنَهُمَا ‏.‏",
+        "heading": "باب مَا جَاءَ فِي مَسْحِ الأُذُنَيْنِ"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah wiped his ears, putting his forefingers in his ears and wiping the back of them with his thumbs, so he wiped them inside and out.",
+        "heading": "Chapter: Concerning wiping the ears",
+        "narrator": "It was narrated from Ibn 'Abbas that:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 439",
+      "inBookRef": "Book 1, Hadith 173",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46564,
+      "hadithNumber": "440",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا شَرِيكٌ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ مُحَمَّدِ بْنِ عَقِيلٍ، عَنِ الرُّبَيِّعِ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ تَوَضَّأَ فَمَسَحَ ظَاهِرَ أُذُنَيْهِ وَبَاطِنَهُمَا ‏.‏",
+        "heading": "باب مَا جَاءَ فِي مَسْحِ الأُذُنَيْنِ"
+      },
+      "english": {
+        "hadith": "The prophet performed ablution and wiped his ears inside and out.",
+        "heading": "Chapter: Concerning wiping the ears",
+        "narrator": "It was narrated from Rubai' that:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 440",
+      "inBookRef": "Book 1, Hadith 174",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46565,
+      "hadithNumber": "441",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَعَلِيُّ بْنُ مُحَمَّدٍ، قَالاَ حَدَّثَنَا وَكِيعٌ، عَنِ الْحَسَنِ بْنِ صَالِحٍ، عَنْ عَبْدِ اللَّهِ بْنِ مُحَمَّدِ بْنِ عَقِيلٍ، عَنِ الرُّبَيِّعِ بِنْتِ مُعَوِّذِ ابْنِ عَفْرَاءَ، قَالَتْ تَوَضَّأَ النَّبِيُّ ـ صلى الله عليه وسلم ـ فَأَدْخَلَ إِصْبَعَيْهِ فِي جُحْرَىْ أُذُنَيْهِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي مَسْحِ الأُذُنَيْنِ"
+      },
+      "english": {
+        "hadith": "\"The Prophet performed ablution, and he put his fingers in the (holes) inside of his ears.\"",
+        "heading": "Chapter: Concerning wiping the ears",
+        "narrator": "It was narrated that Rubai' bint Mu'awwidh bin 'Afra' said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 441",
+      "inBookRef": "Book 1, Hadith 175",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46566,
+      "hadithNumber": "442",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا الْوَلِيدُ، حَدَّثَنَا حَرِيزُ بْنُ عُثْمَانَ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ مَيْسَرَةَ، عَنِ الْمِقْدَامِ بْنِ مَعْدِيكَرِبَ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ تَوَضَّأَ فَمَسَحَ بِرَأْسِهِ وَأُذُنَيْهِ ظَاهِرَهُمَا وَبَاطِنَهُمَا ‏.‏",
+        "heading": "باب مَا جَاءَ فِي مَسْحِ الأُذُنَيْنِ"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah performed ablution and he wiped his head and his ears, inside and out.",
+        "heading": "Chapter: Concerning wiping the ears",
+        "narrator": "It was narrated from Miqdam bin Ma'dikarib that:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 442",
+      "inBookRef": "Book 1, Hadith 176",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46567,
+      "hadithNumber": "443",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا سُوَيْدُ بْنُ سَعِيدٍ، حَدَّثَنَا يَحْيَى بْنُ زَكَرِيَّا بْنِ أَبِي زَائِدَةَ، عَنْ شُعْبَةَ، عَنْ حَبِيبِ بْنِ زَيْدٍ، عَنْ عَبَّادِ بْنِ تَمِيمٍ، عَنْ عَبْدِ اللَّهِ بْنِ زَيْدٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ الأُذُنَانِ مِنَ الرَّأْسِ ‏\"‏ ‏.‏",
+        "heading": "باب الأُذُنَانِ مِنَ الرَّأْسِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah said: 'The ears are part of the head.'\"",
+        "heading": "Chapter: The ears are part of the head",
+        "narrator": "It was narrated that 'Abdullah bin Zaid said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 443",
+      "inBookRef": "Book 1, Hadith 177",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46568,
+      "hadithNumber": "444",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ زِيَادٍ، أَنْبَأَنَا حَمَّادُ بْنُ زَيْدٍ، عَنْ سِنَانِ بْنِ رَبِيعَةَ، عَنْ شَهْرِ بْنِ حَوْشَبٍ، عَنْ أَبِي أُمَامَةَ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ الأُذُنَانِ مِنَ الرَّأْسِ ‏\"‏ ‏.‏ وَكَانَ يَمْسَحُ رَأْسَهُ مَرَّةً وَكَانَ يَمْسَحُ الْمَأْقَيْنِ ‏.‏",
+        "heading": "باب الأُذُنَانِ مِنَ الرَّأْسِ"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah said: \"The ears are part of the head.\" He used to wipe his head once, and he used to wipe over the inner corners of the eyes (that are close to the nose).",
+        "heading": "Chapter: The ears are part of the head",
+        "narrator": "It was narrated from Abu Umamah that:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 444",
+      "inBookRef": "Book 1, Hadith 178",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46569,
+      "hadithNumber": "445",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا عَمْرُو بْنُ الْحُصَيْنِ، حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ عُلاَثَةَ، عَنْ عَبْدِ الْكَرِيمِ الْجَزَرِيِّ، عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ الأُذُنَانِ مِنَ الرَّأْسِ ‏\"‏ ‏.‏",
+        "heading": "باب الأُذُنَانِ مِنَ الرَّأْسِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah said: 'The ears are part of the head.'\"",
+        "heading": "Chapter: The ears are part of the head",
+        "narrator": "It was narrated that Abu Hurairah said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 445",
+      "inBookRef": "Book 1, Hadith 179",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46570,
+      "hadithNumber": "446",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الْمُصَفَّى الْحِمْصِيُّ، حَدَّثَنَا مُحَمَّدُ بْنُ حِمْيَرَ، عَنِ ابْنِ لَهِيعَةَ، حَدَّثَنِي يَزِيدُ بْنُ عَمْرٍو الْمَعَافِرِيُّ، عَنْ أَبِي عَبْدِ الرَّحْمَنِ الْحُبُلِيِّ، عَنِ الْمُسْتَوْرِدِ بْنِ شَدَّادٍ، قَالَ رَأَيْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ تَوَضَّأَ فَخَلَّلَ أَصَابِعَ رِجْلَيْهِ بِخِنْصِرِهِ ‏.‏\nقَالَ أَبُو الْحَسَنِ بْنُ سَلَمَةَ حَدَّثَنَا خَازِمُ بْنُ يَحْيَى الْحُلْوَانِيُّ، حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا ابْنُ لَهِيعَةَ، فَذَكَرَ نَحْوَهُ ‏.‏",
+        "heading": "باب تَخْلِيلِ الأَصَابِعِ"
+      },
+      "english": {
+        "hadith": "\"I saw the Messenger of Allah performing ablution, and he ran his little finger between his toes.\" (Sahih) Another chain with similar wording.",
+        "heading": "Chapter: Running the fingers of one hand between the finger of the other (and the toes)",
+        "narrator": "It was narrated that Mustawarid bin Shaddad said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 446",
+      "inBookRef": "Book 1, Hadith 180",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46571,
+      "hadithNumber": "447",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا إِبْرَاهِيمُ بْنُ سَعِيدٍ الْجَوْهَرِيُّ، حَدَّثَنَا سَعْدُ بْنُ عَبْدِ الْحَمِيدِ بْنِ جَعْفَرٍ، عَنِ ابْنِ أَبِي الزِّنَادِ، عَنْ مُوسَى بْنِ عُقْبَةَ، عَنْ صَالِحٍ، مَوْلَى التَّوْأَمَةِ عَنِ ابْنِ عَبَّاسٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِذَا قُمْتَ إِلَى الصَّلاَةِ فَأَسْبِغِ الْوُضُوءَ وَاجْعَلِ الْمَاءَ بَيْنَ أَصَابِعِ يَدَيْكَ وَرِجْلَيْكَ ‏\"‏ ‏.‏",
+        "heading": "باب تَخْلِيلِ الأَصَابِعِ"
+      },
+      "english": {
+        "hadith": "'The Messenger of Allah said: 'When you get up for prayer, perform ablution properly and make the water run between your toes and your fingers.'\"",
+        "heading": "Chapter: Running the fingers of one hand between the finger of the other (and the toes)",
+        "narrator": "It was narrated that Ibn 'Abbas said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 447",
+      "inBookRef": "Book 1, Hadith 181",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46572,
+      "hadithNumber": "448",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا يَحْيَى بْنُ سُلَيْمٍ الطَّائِفِيُّ، عَنْ إِسْمَاعِيلَ بْنِ كَثِيرٍ، عَنْ عَاصِمِ بْنِ لَقِيطِ بْنِ صَبِرَةَ، عَنْ أَبِيهِ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ أَسْبِغِ الْوُضُوءَ وَخَلِّلْ بَيْنَ الأَصَابِعِ ‏\"‏ ‏.‏",
+        "heading": "باب تَخْلِيلِ الأَصَابِعِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah said: perform ablution properly and let the water run between your fingers.\"",
+        "heading": "Chapter: Running the fingers of one hand between the finger of the other (and the toes)",
+        "narrator": "'Asim bin Laqit bin Saabirah narrated that his father said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 448",
+      "inBookRef": "Book 1, Hadith 182",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46573,
+      "hadithNumber": "449",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ الْمَلِكِ بْنُ مُحَمَّدٍ الرَّقَاشِيُّ، حَدَّثَنَا مَعْمَرُ بْنُ مُحَمَّدِ بْنِ عُبَيْدِ اللَّهِ بْنِ أَبِي رَافِعٍ، حَدَّثَنِي أَبِي، عَنْ عُبَيْدِ اللَّهِ بْنِ أَبِي رَافِعٍ، عَنْ أَبِيهِ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ كَانَ إِذَا تَوَضَّأَ حَرَّكَ خَاتَمَهُ ‏.‏",
+        "heading": "باب تَخْلِيلِ الأَصَابِعِ"
+      },
+      "english": {
+        "hadith": "Whenever the Messenger of Allah performed ablution, he moved his ring.",
+        "heading": "Chapter: Running the fingers of one hand between the finger of the other (and the toes)",
+        "narrator": "'Ubaidullah bin Abu Rafi' narrated from his father that:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 449",
+      "inBookRef": "Book 1, Hadith 183",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46574,
+      "hadithNumber": "450",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَعَلِيُّ بْنُ مُحَمَّدٍ، قَالاَ حَدَّثَنَا وَكِيعٌ، عَنْ سُفْيَانَ، عَنْ مَنْصُورٍ، عَنْ هِلاَلِ بْنِ يِسَافٍ، عَنْ أَبِي يَحْيَى، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ، قَالَ رَأَى رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ قَوْمًا يَتَوَضَّئُونَ وَأَعْقَابُهُمْ تَلُوحُ فَقَالَ ‏ \"‏ وَيْلٌ لِلأَعْقَابِ مِنَ النَّارِ أَسْبِغُوا الْوُضُوءَ ‏\" ‏ ‏.‏",
+        "heading": "باب غَسْلِ الْعَرَاقِيبِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah saw some people performing ablution, and their heels were dry. He said: 'Woe to the heels because of Hell-fire, perform ablution properly!'\"",
+        "heading": "Chapter: Washing the (heels and) Achilles tendon",
+        "narrator": "'Abdullah bin 'Amr said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 450",
+      "inBookRef": "Book 1, Hadith 184",
+      "gradeArabic": ""
+    }
+  ]
+}

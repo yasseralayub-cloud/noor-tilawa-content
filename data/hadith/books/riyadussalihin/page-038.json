@@ -1,0 +1,1165 @@
+{
+  "book": {
+    "slug": "riyadussalihin",
+    "name": "Riyad as-Salihin",
+    "arabicName": "رياض الصالحين",
+    "languagePair": "arabic_english",
+    "hadithCount": 1896
+  },
+  "page": 38,
+  "perPage": 50,
+  "total": 1896,
+  "totalPages": 38,
+  "hadiths": [
+    {
+      "id": 1851,
+      "hadithNumber": "1851",
+      "chapterId": "18",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏ \"‏يا أيها الناس إن الله طيب لا يقبل إلا طيباً، وإن الله أمر المؤمنين بما أمر به المرسلين، فقال تعالى‏:‏ ‏{‏يا أيها الرسل كلوا من الطيباب واعلموا صالحاً‏}‏، وقال تعالى‏:‏ ‏{‏يا أيها الذين آمنوا كلوا من طيبات ما رزقناكم‏}‏ ثم ذكر الرجل يطيل السفر أشعث أغبر يمد يديه إلى السماء ‏:‏ يا رب يارب، ومطعمه حرام، ومشربه حرام، وملبسه حرام، وغذي بالحرام فأنى يستجاب لذلك‏!‏‏؟‏‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "باب أحاديث الدجال وأشراط الساعة وغيرها"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"O people! Allah is Pure and, therefore, accepts only that which is pure. Allah has commanded the believers as He has commanded His Messengers by saying: 'O Messengers! Eat of the good things, and do good deeds.' (23:51) And He said: 'O you who believe (in the Oneness of Allah - Islamic Monotheism)! Eat of the lawful things that We have provided you...\"' (2:172). Then he (ﷺ) made a mention of the person who travels for a long period of time, his hair are dishevelled and covered with dust. He lifts his hand towards the sky and thus makes the supplication: 'My Rubb! My Rubb!' But his food is unlawful, his drink is unlawful, his clothes are unlawful and his nourishment is unlawful, how can, then his supplication be accepted?\"\n[Muslim].",
+        "heading": "Chapter: Ahadith about Dajjal and Portents of the Hour",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "18",
+        "arabic": "كتاب المنثورات والملح",
+        "english": "The Book of Miscellaneous ahadith of Significant Values"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1851",
+      "inBookRef": "Book 18, Hadith 44",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1852,
+      "hadithNumber": "1852",
+      "chapterId": "18",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏\"‏ثلاثة لا يكلمهم الله يوم القيامة، ولا يزكيهم، ولا ينظر إليهم ، ولهم عذاب أليم‏:‏ شيخ زان، وملك كذاب، وعائل مستكبر‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏ (4)",
+        "heading": "باب أحاديث الدجال وأشراط الساعة وغيرها"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"There are three (types of) people whom Allah will neither speak to on the Day of Resurrection nor will He purify them (i.e., from their sins), nor will look upon them; and they will have a painful chastisement. These are: An old man who commits fornication; a king who is a great liar and a poor man who is proud.\"\n[Muslim]",
+        "heading": "Chapter: Ahadith about Dajjal and Portents of the Hour",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "18",
+        "arabic": "كتاب المنثورات والملح",
+        "english": "The Book of Miscellaneous ahadith of Significant Values"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1852",
+      "inBookRef": "Book 18, Hadith 45",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1853,
+      "hadithNumber": "1853",
+      "chapterId": "18",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏ \"‏سيحان وجيحان والفرات والنيل كل من أنهار الجنة‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "باب أحاديث الدجال وأشراط الساعة وغيرها"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Saihan (Oxus), Jaihan (Jaxartes), Al-Furat (Euphrates) and An-Nil (Nile) are all from the rivers of Jannah.\"\n[Muslim].",
+        "heading": "Chapter: Ahadith about Dajjal and Portents of the Hour",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "18",
+        "arabic": "كتاب المنثورات والملح",
+        "english": "The Book of Miscellaneous ahadith of Significant Values"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1853",
+      "inBookRef": "Book 18, Hadith 46",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1854,
+      "hadithNumber": "1854",
+      "chapterId": "18",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه قال‏:‏ أخذ رسول الله صلى الله عليه وسلم بيدي فقال‏:‏ ‏ \"‏خلق الله التربة يوم السبت، وخلق فيها الجبال يوم الأحد، وخلق الشجر يوم الأثنين وخلق المكروه يوم الثلاثاء، وخلق النور يوم الأربعاء، وبث فيها الدواب يوم الخميس، وخلق آدم صلى الله عليه وسلم بعد العصر من يوم الجمعة في آخر الخلق في آخر ساعة من النهار فيما بين العصر إلى الليل‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "باب أحاديث الدجال وأشراط الساعة وغيرها"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) took hold of my hand and said, \"Allah, the Exalted and Glorious, created the earth on Saturday, the mountains on Sunday, the trees on Monday, the things entailing labour on Tuesday, light on Wednesday, He spread out animals of all kinds on Thursday, and created Adam in the afternoon on Friday, and it was the last hour of Friday between the afternoon and the night.\"\n[Muslim].",
+        "heading": "Chapter: Ahadith about Dajjal and Portents of the Hour",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "18",
+        "arabic": "كتاب المنثورات والملح",
+        "english": "The Book of Miscellaneous ahadith of Significant Values"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1854",
+      "inBookRef": "Book 18, Hadith 47",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1855,
+      "hadithNumber": "1855",
+      "chapterId": "18",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي سليمان خالد بن الوليد رضي الله عنه قال‏:‏ “لقد انقطعت في يدي يوم مؤته تسعة أسياف، فما بقي في يدي إلا صفيحة يمانية‏\"‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "باب أحاديث الدجال وأشراط الساعة وغيرها"
+      },
+      "english": {
+        "hadith": "In the battle of Mu'tah, seven swords were broken in my hand, and all that remained with me was a Yemeni sword.\n[Al- Bukhari].",
+        "heading": "Chapter: Ahadith about Dajjal and Portents of the Hour",
+        "narrator": "Abu Sulaiman Khalid bin Al-Walid (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "18",
+        "arabic": "كتاب المنثورات والملح",
+        "english": "The Book of Miscellaneous ahadith of Significant Values"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1855",
+      "inBookRef": "Book 18, Hadith 48",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1856,
+      "hadithNumber": "1856",
+      "chapterId": "18",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عمرو بن العاص رضي الله عنه سمع رسول الله صلى الله عليه وسلم يقول‏:‏ ‏ \"‏إذا حكم الحاكم، فاجتهد، ثم أصاب، فله أجران، وإن حكم واجتهد، فأخطأ، فله أجر‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "باب أحاديث الدجال وأشراط الساعة وغيرها"
+      },
+      "english": {
+        "hadith": "I heard the Messenger of Allah (ﷺ) saying, \"When a judge utilizes his skill of judgement and comes to a right decision, he will have a double reward, but when he uses his judgement and commits a mistake, he will have a single reward.\"\n[Al-Bukhari and Muslim]",
+        "heading": "Chapter: Ahadith about Dajjal and Portents of the Hour",
+        "narrator": "'Amr bin 'Al-'As (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "18",
+        "arabic": "كتاب المنثورات والملح",
+        "english": "The Book of Miscellaneous ahadith of Significant Values"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1856",
+      "inBookRef": "Book 18, Hadith 49",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1857,
+      "hadithNumber": "1857",
+      "chapterId": "18",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عائشة رضي الله عنها أن النبي صلى الله عليه وسلم قال‏:‏ ‏ \"‏الحمى فيح جهنم فأبردوها بالماء‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "باب أحاديث الدجال وأشراط الساعة وغيرها"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"Fever comes from the vehement raging of Hell, so cool it with water.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Ahadith about Dajjal and Portents of the Hour",
+        "narrator": "'Aishah (May Allah be pleased with her) said:"
+      },
+      "chapter": {
+        "number": "18",
+        "arabic": "كتاب المنثورات والملح",
+        "english": "The Book of Miscellaneous ahadith of Significant Values"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1857",
+      "inBookRef": "Book 18, Hadith 50",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1858,
+      "hadithNumber": "1858",
+      "chapterId": "18",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنها رضي الله عنها عن النبي صلى الله عليه وسلم قال‏:‏ ‏ \"‏من مات وعليه صوم، صام عنه وليه‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "باب أحاديث الدجال وأشراط الساعة وغيرها"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"If a person dies without observing Saum (fasts), his Wali should make it up on his behalf.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Ahadith about Dajjal and Portents of the Hour",
+        "narrator": "'Aishah (May Allah be pleased with her) said:"
+      },
+      "chapter": {
+        "number": "18",
+        "arabic": "كتاب المنثورات والملح",
+        "english": "The Book of Miscellaneous ahadith of Significant Values"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1858",
+      "inBookRef": "Book 18, Hadith 51",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1859,
+      "hadithNumber": "1859",
+      "chapterId": "18",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عوف بن مالك بن الطفيل أن عائشة رضي الله عنها حدثت أن عبد الله بن الزبير رضي الله عنهما قال في بيع أو عطاء أعطته عائشة رضي الله عنها‏:‏ والله لتنتهين عائشة، أو لأحجرن عليها، قالت أهو قال هذا ‏؟‏ قالو‏:‏ نعم، قالت‏:‏ هو لله علي نذر أن لا أكلم ابن الزبير أبدا، فاستشفع بن الزبير إليها حين طالت الهجرة، فقالت‏:‏ لا والله لا أشفع فيه أبداً، ولا أتحنث إلى نذري فلما طال ذلك على ابن الزبير كلم المسور ابن مخرمة، وعبد الرحمن بن الأسود بن عبد يغوث وقال لهما‏:‏ أنشدكما الله لما أدخلتماني على عائشة رضي الله عنها، فإنها لا يحل لها أن تنذر قطيعتى، فأقبل به المسور، وعبد الرحمن حتى استأذنا على عائشة، فقالا‏:‏ السلام عليك ورحمة الله وبركاته، أندخل‏؟‏ قالت عائشة‏:‏ ادخلوا، قالوا‏:‏ كلنا‏؟‏ قالت‏:‏ نعم ادخلوا كلكم، ولا تعلم أن معهما ابن الزبير، فلما دخلوا ، دخل ابن الزبير الحجاب، فاعتنق عائشة رضي الله عنها، وطفق يناشدها ويبكي، وطفق المسور، وعبد الرحمن يناشدانها إلا كلمته وقبلت منه، ويقولان ‏:‏ إن النبي صلى الله عليه وسلم نها عما قد علمت من الهجرة، ولا يحل لمسلم أن يهجر أخاه فوق ثلاث ليال، فلما أكثروا على عائشة من التذكرة والتحريج، طفقت تذكرهما وتبكي ، وتقول‏:‏ إني نذرت والنذر شديد ، فلم يزالا بها حتى كلمت ابن الزبير، وأعتقت في نذرها ذلك أربعين رقبة، وكانت تذكر نذرها بعد ذلك فتبكي حتى تبل دموعها خمارها‏.‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "باب أحاديث الدجال وأشراط الساعة وغيرها"
+      },
+      "english": {
+        "hadith": "'Aishah (May Allah be pleased with her) as told that 'Abdullah bin Az-Zubair (May Allah be pleased with them) had said in respect of selling of a gift which was presented to her: \"By Allah! If 'Aishah does not stop this kind of thing, I will declare her incompetent to administer her property.\" 'Aishah (May Allah be pleased with her) asked: \"Did He ('Abdullah bin Az-Zubair) say so?\" The people said: \"Yes.\" 'Aishah (May Allah be pleased with her) said: \"I vow it before Allah that I will never speak to Ibn Az-Zubair.\" When this desertion lasted long, 'Abdullah bin Az-Zubair sought intercession with her, but she said: \"By Allah I will not accept the intercession of anyone for him, and I will not commit a sin of breaking my vow.\" When this state of affairs was prolonged, Ibn Az-Zubair felt it hard on him. He said to Al-Miswar bin Makhramah and 'Abdur-Rahman bin Al-Aswad bin Yaghut: \"I beseech you in the Name of Allah that you should take me to 'Aishah because it is unlawful for her to vow to sever relations with me.\" So Al-Miswar and 'Abdur-Rahman took him with them. They sought her permission, saying: \"As-salamu 'alaika wa rahmatullahi wa barakatuhu! Shall we come in?\" 'Aishah (May Allah be pleased with her) said: \"Come in,\" They asked: \"All of us?\" She said: \"All of you,\" not knowing that Ibn Az-Zubair was also with them. So, when they entered, Ibn Az-Zubair entered the screened place and got hold of 'Aishah (May Allah be pleased with her), his aunt. He was requesting her to forgive him and wept. Al-Miswar and 'Abdur-Rahman also pleaded on his behalf and requested her to speak to him and to accept his repentance. They said to her: \"The Prophet (ﷺ) forbade to cut off relationship because it is unlawful for any Muslim not to talk to his (Muslim) brother (or sister, for that matter) for more than three (days).\" So when they persisted in urging and reminding her of the superiority of having good relation with kith and kin, she began to weep, saying: \"I have made a vow which is a matter of very serious nature.\" They persisted in their appeal till she spoke with 'Abdullah bin Az-Zubair, and she freed forty slaves as an expiation for breaking her vow. Later on, whenever she remembered her vow, she would weep so much that her veil would become wet with tears.\n[Al- Bukhari].",
+        "heading": "Chapter: Ahadith about Dajjal and Portents of the Hour",
+        "narrator": "'Auf bin Malik (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "18",
+        "arabic": "كتاب المنثورات والملح",
+        "english": "The Book of Miscellaneous ahadith of Significant Values"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1859",
+      "inBookRef": "Book 18, Hadith 52",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1860,
+      "hadithNumber": "1860",
+      "chapterId": "18",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عقبة بن عامر رضي الله عنه أن رسول الله صلى الله عليه وسلم خرج إلى قتلى أحد، فصلى عليهم بعد ثمان سنين كالمودع للأحياء والأموات، ثم طلع إلى المنبر ، فقال‏:‏ إني بين أيديكم فرط وأنا شهيد عليكم، وإن موعدكم الحوض ، وإني لأنظر إليه من مقامي هذا، وإني لست أخشى عليكم أن تشركوا، ولكن أخشى عليكم الدنيا أن تنافسوها‏\"‏ قال‏:‏ فكانت آخر نظرة نظرتها إلى رسول الله صلى الله عليه وسلم ‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏ وفي رواية ‏:‏ ‏\"‏ولكني أخشى عليكم الدنيا أن تنافسوا فيها ، وتقتتلوا فتهلكوا كملا هلك من كان قبلكم‏\"‏ قال عقبة‏:‏ فكان آخر ما رأيت رسول الله صلى الله عليه وسلم على المنبر‏. وفي رواية قال: «إني فرط لكم وأنا شهيد عليكم وإني والله لأنظر إلى حوضي الآن، وإني أعطيت مفاتيح خزائن الأرض، أو مفاتيح الأرض، وإني والله ما أخاف عليكم أن تشركوا بعدي، ولكن أخاف عليكم أن تنافسوا فيها» . والمراد بالصلاة على قتلى أحد: الدعاء لهم، لا الصلاة المعروفة.‏",
+        "heading": "باب أحاديث الدجال وأشراط الساعة وغيرها"
+      },
+      "english": {
+        "hadith": "One day the Messenger of Allah (ﷺ) went out and asked Allah's forgiveness for the martyrs of the battle of Uhud after eight years. It seemed that by so doing, he bid farewell to the living and the dead. He then came back, rose to the pulpit and said, \"I shall be your precursor; I am a witness for you (before Allah), and I will be present before you at the River (Haud Al-Kauthar). By Allah I can see with my own eyes the Haud from this place. I am not afraid that you will associate anything with Allah in worship after (my demise), but I apprehend that you will vie with one another for the life of the world.\" The narrator said: It was the last time that I saw the Messenger of Allah (ﷺ).\n[Al-Bukhari and Muslim].\nThere are some more narrations with very minor changes in its wording.",
+        "heading": "Chapter: Ahadith about Dajjal and Portents of the Hour",
+        "narrator": "'Uqbah bin 'Amir (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "18",
+        "arabic": "كتاب المنثورات والملح",
+        "english": "The Book of Miscellaneous ahadith of Significant Values"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1860",
+      "inBookRef": "Book 18, Hadith 53",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1861,
+      "hadithNumber": "1861",
+      "chapterId": "18",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي زيد عمرو بن أخطب الأنصاري رضي الله عنه قال‏:‏ صلى بنا رسول الله صلى الله عليه وسلم الفجر، وصعد المنبر، فخطبنا حتى حضرت الظهر، فنزل فصلى، ثم صعد المنبر حتى حضرت العصر، ثم نزل فصلى، ثم صعد المنبر حتى غربت الشمس، فأخبرنا ما كان هو كائن، فأعلمنا أحفظنا‏.‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "باب أحاديث الدجال وأشراط الساعة وغيرها"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) led us in the morning (Fajr) prayer and he ascended the pulpit and addressed us until it was the time for the Zuhr prayer. He then came down the pulpit and led us in Salat (prayer). Again he ascended the pulpit and addressed until it was the time for the 'Asr prayer. He then again came down, led us in Salat and again ascended the pulpit and addressed us until sunset. He informed us of everything that lay hidden in the past and what will happen in the future; and the most learned amongst us is the one who has preserved it in his memory.\n[Muslim].",
+        "heading": "Chapter: Ahadith about Dajjal and Portents of the Hour",
+        "narrator": "Abu Zaid 'Amr bin Akhtab Al-Ansari (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "18",
+        "arabic": "كتاب المنثورات والملح",
+        "english": "The Book of Miscellaneous ahadith of Significant Values"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1861",
+      "inBookRef": "Book 18, Hadith 54",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1862,
+      "hadithNumber": "1862",
+      "chapterId": "18",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عائشة رضي الله عنها قالت‏:‏ قال النبي صلى الله عليه وسلم ‏:‏ من نذر أن يطيع الله فليطعه ومن نذر أن يعصي الله فلا يعصه‏\"‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "باب أحاديث الدجال وأشراط الساعة وغيرها"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"He who vows to obey Allah, should obey Him. But he who vows to disobey Allah, should not disobey Him.\"\n[Al- Bukhari].",
+        "heading": "Chapter: Ahadith about Dajjal and Portents of the Hour",
+        "narrator": "'Aishah (May Allah be pleased with her) said:"
+      },
+      "chapter": {
+        "number": "18",
+        "arabic": "كتاب المنثورات والملح",
+        "english": "The Book of Miscellaneous ahadith of Significant Values"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1862",
+      "inBookRef": "Book 18, Hadith 55",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1863,
+      "hadithNumber": "1863",
+      "chapterId": "18",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "-وعن أم شريك رضي الله عنها أن رسول الله صلى الله عليه وسلم أمرها بقتل الأوزاغ وقال‏:‏ “كان ينفخ على إبراهيم‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "باب أحاديث الدجال وأشراط الساعة وغيرها"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) ordered me to kill chameleon. He also said, \"It blew (fire) on Prophet Ibrahim.\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Ahadith about Dajjal and Portents of the Hour",
+        "narrator": "Umm Sharik (May Allah be pleased with her) said:"
+      },
+      "chapter": {
+        "number": "18",
+        "arabic": "كتاب المنثورات والملح",
+        "english": "The Book of Miscellaneous ahadith of Significant Values"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1863",
+      "inBookRef": "Book 18, Hadith 56",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1864,
+      "hadithNumber": "1864",
+      "chapterId": "18",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ “من قتل وزغة في أول ضربة فله كذا وكذا حسنة،ومن قتلها في الضربة الثانية، فله كذا وكذا حسنة، ودون الأول وإن قتلها في الضربة الثالثة، فله كذا وكذا حسنة” ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏ وفي رواية‏:‏ ‏ \"‏من قتل وزغاً في أول ضربة، كتب له مائة حسنة، وفى الثانية دون ذلك، وفى الثالثة دون ذلك‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏ قال أهل اللغة: «الوزغ» العظام من سام أبرص.",
+        "heading": "باب أحاديث الدجال وأشراط الساعة وغيرها"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"He who kills a chameleon at the first blow, such and such number of good deeds will be awarded to him; whoever kills it at the second blow, such and such number of merits will be recorded for him. And if he kills it at the third blow, he will get such and such merits.\"\nAnother narration is: The Messenger of Allah (ﷺ) said, \"If anyone kills a chameleon with the first blow, a hundred good deeds will be recorded for him; less than that will be recorded for him if he kills it at the second blow, and still less rewards will be recorded for him if he kills it at the third blow.\"\n[Muslim].",
+        "heading": "Chapter: Ahadith about Dajjal and Portents of the Hour",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "18",
+        "arabic": "كتاب المنثورات والملح",
+        "english": "The Book of Miscellaneous ahadith of Significant Values"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1864",
+      "inBookRef": "Book 18, Hadith 57",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1865,
+      "hadithNumber": "1865",
+      "chapterId": "18",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏ قال رجل لأتصدقن بصدقة، فخرج بصدقته، فوضعها في يد سارق، فأصبحوا يتحدثون‏:‏ تصدق على سارق‏!‏ فقال‏:‏ اللهم لك الحمد لأتصدقن بصدقة، فخرج بصدقته، فوضعها في يد زانية‏؟‏‏!‏ فأصبحوا يتحدثون‏:‏ تصدق على زانية فقال‏:‏ اللهم لك الحمد على زانية، لأتصدقن بصدقة، فخرج بصدقته، فوضعها في يد غني‏,‏ فأصبحوا يتحدثون‏!‏ تصدق الليلة على غني‏,‏ فقال‏:‏ اللهم لك الحمد على سارق ، وعلى زانية، وعلى غني‏!‏ فأتى فقيل له‏:‏ أما صدقتك على سارق، فلعله أن يستعف عن سرقته، وأما الزانية فلعلها تستعف عن زناها، وأما الغني فلعله أن يعتبر، فينفق مما آتاه الله‏\"‏ ‏(‏‏(‏رواه البخاري بلفظه، ومسلم بمعناه‏)‏‏)‏‏.‏",
+        "heading": "باب أحاديث الدجال وأشراط الساعة وغيرها"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said: \"A man (from amongst the people before you) said: 'Indeed! I will give in charity.' So he took his Sadaqah out and placed it in a thief's hand. In the morning the people were talking (about this incident) and saying: 'Sadaqah was given to a thief last night.' The man said: 'O Allah! Praise be to You. I have given Sadaqah to a thief. Indeed, I will give in charity!' So he took his Sadaqah out and he placed it in a prostitute's hand. In the morning the people were talking (about this incident) and saying: 'Sadaqah was given to a prostitute last night.' On hearing this, the man said: 'Praise be to You, O Allah! I gave Sadaqah to a prostitute. Indeed, I will give in charity!' So he took his Sadaqah out and placed it in a rich man's hand. In the morning the people were talking (about this incident) and saying: 'Sadaqah was given to a rich man last night.' The man said: 'O Allah! Praise be to You (for helping me) give charity to a thief, a prostitute and a rich man.' Then he had a dream in which he was told that his Sadaqah to the thief might result in his refraining from his theft, his Sadaqah to the prostitute might help her abstain from her immorality, and his Sadaqah to the rich man might help him pay heed and spend from what Allah had bestowed upon him.\"\n[Al- Bukhari].",
+        "heading": "Chapter: Ahadith about Dajjal and Portents of the Hour",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "18",
+        "arabic": "كتاب المنثورات والملح",
+        "english": "The Book of Miscellaneous ahadith of Significant Values"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1865",
+      "inBookRef": "Book 18, Hadith 58",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1866,
+      "hadithNumber": "1866",
+      "chapterId": "18",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه قال‏:‏ كنا مع رسول الله صلى الله عليه وسلم في دعوة، فرفع إليه الذراع، وكانت تعجبه، فنهس منها نهسة وقال‏:‏ أنا سيد الناس يوم القيامة، هل تدرون مم ذاك‏؟‏ يجمع الله الأولين والآخرين في صعيد واحد، فيبصرهم الناظر، ويسمعهم الداعي، وتدنوا منهم الشمس، فيبلغ الناس من الغم والكرب ما لا يطيقون ولا يحتملون ، فيقول الناس‏:‏ ألا ترون إلى ما أنتم فيه إلى ما بلغكم، ألا تنظرون من يشفع لكم إلى ربكم‏؟‏ فيقول بعض الناس لبعض‏:‏ أبوكم آدم، ويأتونه فيقولون‏:‏ يا آدم أنت أبو البشر، خلقك الله بيده، ونفخ فيك من روحه، وأمر الملائكة، فسجدوا لك وأسكنك الجنة، ألا تشفع لنا إلى ربك‏؟‏ ألا ترى ما نحن فيه، وما بلغنا‏؟‏ فقال‏:‏ إن ربي غضب غضباً لم يغضب قبله مثله، ولا يغضب بعده مثله، وإنه نهاني عن الشجرة، فعصيت، نفسي نفسي نفسي، اذهبوا إلى غيري، إذهبوا إلى نوح، فيأتون نوحا فيقولون‏:‏ يا نوح ، أنت أول الرسل إلى أهل الأرض، وقد سماك الله عبداً شكوراً، ألا ترى ما نحن فيه، ألا ترى ما بلغنا ألا تشفع لنا إلى ربك‏؟‏ فيقول‏:‏ إن ربي غضب اليوم غضباً لم يغضب قبله مثله، ولن يغضب بعده مثله، وإنه قد كانت لي دعوة دعوت بها على قومي، نفسي نفسي نفسي، اذهبوا إلى غيري، اذهبوا إلى إبراهيم فيأتون إبراهيم فيقولون‏:‏ يا إبراهيم أنت نبي الله وخليله من أهل الأرض اشفع لنا إلى ربك، ألا ترى ما نحن فيه‏؟‏ فيقول لهم‏:‏ إن ربي غضب اليوم غضباً لم يغضب قبله مثله، ولن يغضب بعده مثله، وإني كنت كذبت ثلاث كذبات، نفسي نفسي نفسي، اذهبوا إلى غيري، اذهبوا إلى موسى، فيأتون موسى، فيقولون‏:‏ يا موسى أنت رسول الله فضلك الله برسالاته وبكلامه على الناس، اشفع لنا إلى ربك ألا ترى ما نحن فيه‏؟‏ فيقول‏:‏ إن ربي قد غضب اليوم غضباً لم يغضب قبله مثله، ولن يغضب بعده مثله، وإني قد قتلت نفساً لم أومر بقتلها، نفسي نفسي نفسي، اذهبوا إلى غيري، اذهبوا إلى عيسى، فيأتون عيسى، فيقولون‏:‏ يا عيسى أنت رسول الله وكلمته ألقاها إلى مريم وروح منه ، وكلمت الناس في المهد ‎، اشفع لنا إلى ربك، ألا ترى ما نحن فيه‏؟‏ فيقول عيسى‏:‏ إن ربي غضب اليوم غضباً لم يغضب قبله مثله، ولن يغضب بعده مثله ولم يذكر ذنباً، نفسي نفسي نفسي، اذهبوا إلى غيري، اذهبوا إلى محمد صلى الله عليه وسلم ‏\"‏‏.‏ وفي رواية‏:‏ ‏\"‏فيأتوني فيقولون‏:‏ يا محمد أنت رسول الله وخاتم الأنبياء، وقد غفر لك ما تقدم من ذنبك وما تأخر، اشفع لنا إلى ربك، ألا ترى ما نحن فيه‏؟‏ فأنطلق، فأتي تحت العرش، فأقع ساجداً لربي، ثم يفتح الله علي من محامده، وحسن الثناء عليه شيئاً لم يفتح على أحد قبلي ثم يقال‏:‏ يا محمد ارفع رأسك، سل تعطه، واشفع تشفع، فأرفع رأسي، فأقول أمتي يارب، أمتي يا رب، فيقال‏:‏ يا محمد أدخل من أمتك من لا حساب عليهم من الباب الأيمن من أبواب الجنة وهم شركاء الناس فيما سوى ذلك من الأبواب‏\"‏ ثم قال‏:‏‏\"‏ والذي نفسي بيده إن ما بين المصراعين من مصاريع الجنة كما بين مكة وهجر، أو كما بين مكة وبصرى‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "باب أحاديث الدجال وأشراط الساعة وغيرها"
+      },
+      "english": {
+        "hadith": "Meat was one day brought to the Messenger of Allah (ﷺ) and a foreleg was offered to him, a part which he liked. He sliced with his teeth a piece out of it and said: I shall be the leader of mankind on the Day of Resurrection. Do you know why? Allah would gather in one plain the earlier and the later (of the human race) on the Day of Resurrection. Then the voice of the proclaimer would be heard by all of them and the eyesight would penetrate through all of them and the sun would come near. People would then experience a degree of anguish, anxiety and agony which they shall not be able to bear and they shall not be able to stand. Some people would say to the others: Don you see in which trouble you are? Don't you see what (misfortune) has overtaken you? Why don't you find one who should intercede for you with your Lord? Some would say to the others: Go to Adam. And they would go to Adam and say: O Adam, thou art the father of mankind. Allah created thee by His own Hand and breathed in thee of His spirit and ordered the angels to prostrate before thee. Intercede for us with thy Lord Don't you see in what (trouble) we are? Don't you see what (misfortune) has overtaken us? Adam would say: Verily, my Lord is angry, to an extent to which He had never been angry before nor would He be angry afterward. Verily, He forbade me (to go near) that tree and I disobeyed Him. I am concerned with my own self. Go to someone else; go to Noah. They would come to Noah and would say: O Noah, thou art the first of the Messengers (sent) on the earth (after Adam), and Allah named thee as a\" Grateful Servant,\" intercede for us with thy Lord. Don't you see in what (trouble) we are? Don't you see what (misfortune) has overtaken us? He would say: Verily, my Lord is angry today as He had never been angry before, and would never be angry afterwards. There had emanated a curse from me with which I cursed my people. I am concerned with only myself, I am concerned only with myself; you better go to Ibrahim (peace be upon him). They would go to Ibrahim and say: Thou art the apostle of Allah and His Friend amongst the inhabitants of the earth; intercede for us with thy Lord. Don't you see in which (trouble) we are? Don't you see what (misfortune) has overtaken us? Ibrahim would say to them: Verily, my Lord is today angry as He had never been angry before and would never be angry afterwards. and (Ibrahim) would mention his lies (and then say): I am concerned only with myself, I am concerned only with myself. You better go to someone else: go to Moses. They would come to Moses (peace be upon him) and say: O Moses, thou art Allah's messenger, Allah blessed thee with His messengership and His conversation amongst people. Intercede for us with thy Lord. Don't you see in what (trouble) we are? Don't you see what (misfortune) has overtaken us? Moses (peace be upon him) would say to them: Verily. my Lord is angry as He had never been angry before and would never be angry afterwards. I, in fact, killed a person whom I had not been ordered to kill. I am concerned with myself, I am concerned with myself. You better go to Jesus (peace be upon him). They would come to Jesus and would say: O Jesus, thou art the messenger of Allah and thou conversed with people in the cradle, (thou art) His Word which I-Ie sent down upon Mary. and (thou art) the Spirit from Him; so intercede for us with thy Lord. Don't you see (the trouble) in which we are? Don't you see (the misfortune) that has overtaken us? Jesus (peace be upon him) would say: Verily, my Lord is angry today as He had never been angry before or would ever be angry afterwards. He mentioned no sin of his. (He simply said: ) I am concerned with myself, I am concerned with myself; you go to someone else: better go to Muhammad (ﷺ). They would come to me and say: O Mahammad, thou art the messenger of Allah and the last of the apostles. Allah has pardoned thee all thy previous and later sins. Intercede for us with thy Lord; don't you see in which (trouble) we are? Don't you see what (misfortune) has overtaken us? I shall then set off and come below the Throne and fall down prostrate before my Lord; then Allah would reveal to me and inspire me with some of His Praises and Glorifications which He had not revealed to anyone before me. He would then say: Muhammad, raise thy head; ask and it would be granted; intercede and intercession would be accepted I would then raise my head and say: O my Lord, my people, my people. It would be said: O Muhammad, bring in by the right gate of Paradise those of your people who would have no account to render. They would share with the people some other door besides this door. The Prophet then said: By Him in Whose Hand is the life of Muhammad, verify the distance between two door leaves of the Paradise is as great as between Mecca and Hajar, or as between Mecca and Busra.\n[Al-Bukhari and Muslim]",
+        "heading": "Chapter: Ahadith about Dajjal and Portents of the Hour",
+        "narrator": "Abu Huraira reported:"
+      },
+      "chapter": {
+        "number": "18",
+        "arabic": "كتاب المنثورات والملح",
+        "english": "The Book of Miscellaneous ahadith of Significant Values"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1866",
+      "inBookRef": "Book 18, Hadith 59",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1867,
+      "hadithNumber": "1867",
+      "chapterId": "18",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن بن عباس رضي الله عنهما قال‏:‏ جاء إبراهيم صلى الله عليه وسلم بأم إسماعيل وبابنها إسماعيل وهي ترضعه حتى وضعها عند البيت عند دوحة فوق زمزم في أعلى المسجد وليس بمكة يومئذ أحد وليس بها ماء، فوضعهما هناك، ووضع عندهما جراباً فيه تمر، وسقاء فيه ماء، ثم قفى إبراهيم منطلقاً، فتبعته أم إسماعيل فقالت‏:‏ يا إبراهيم أين تذهب وتتركنا بهذا الوادي الذي ليس فيه أنيس ولا شيء‏؟‏ فقالت له ذلك مراراً، وجعل لا يلتفت إليها، قالت له‏:‏ آلله أمرك بهذا‏؟‏ قال‏:‏ نعم ، قالت‏:‏ إذا لا يضيعنا، ثم رجعت، فانطلق إبراهيم صلى الله عليه وسلم ، حتى إذا كان عند الثنية حيث يرونه استقبل بوجهه البيت ، ثم دعا بهؤلاء الدعوات ، فرفع يديه فقال‏:‏ ‏{‏ربنا إني أسكنت من ذريتي بواد غير ذي زرع‏}‏ حتى بلغ ‏{‏يشكرون‏}‏ وجعلت أم إسماعيل ترضع إسماعيل، وتشرب من ذلك الماء، حتى إذا نفد ما في السقاء عطشت، وعطش ابنها، وجعلت تنظر إليه يتلوى -أوقال‏:‏ يتلبط- فانطلقت كراهية أن تنظر إليه ، فوجدت الصفا أقرب جبل في الأرض يليها، فقامت عليه، ثم استقبلت الوادي تنظر هل ترى أحداً‏؟‏ فلم تر أحداً، فهبطت من الصفا حتى إذا بلغت الوادي، رفعت طرف درعها، ثم سعت سعي الإنسان المجهود حتى جاوزت الوادي، ثم أتت المروة، فقامت عليها، فنظرت هل ترى أحداً‏؟‏ فلم تر أحداً، ففعلت ذلك سبع مرات، قال ابن عباس رضي الله عنهما‏:‏ قال النبي صلى الله عليه وسلم ‏\"‏فذلك سعي الناس بينها‏\"‏ فلما أشرفت على المروة سمعت صوتاً، فقالت‏:‏ صه-تريد نفسها- ثم تسمّعت ، فسمعت أيضاً فقالت‏:‏ قد أسمعت إن كان عندك غواث فأغث، فإذا هى بالملك عند موضع زمزم، فبحث بعقبه -أو قال بجناحه- حتى ظهر الماء، فجعلت تحوضه وتقول بيدها هكذا، وجعلت تغرف الماء في سقائها وهو يفور بعدما تغرف، وفي رواية ‏:‏ بقدر ما تغرف، قال ابن عباس رضي الله عنهما ‏:‏ قال النبي صلى الله عليه وسلم ‏:‏ ‏\"‏رحم الله أم إسماعيل لو تركت زمزم -أو قال‏:‏ لو لم تغرف من الماء، لكان زمزم عينا معينا” قال‏:‏ فشربت ، وأرضعت ولدها، فقال لها الملك‏:‏ لا تخافوا الضيعة فإن ههنا بيتا لله يبنيه هذا الغلام وأبوه، وإن الله لا يضيع أهله، وكان البيت مرتفعاً من الأرض كالرابية تأتيه السيول، فتأخذ عن يمينه وعن شماله، فكانت كذلك حتى مرت بهم رفقة من جرهم، أو أهل بيت من جرهم مقبلين من طريق كداء، فنزلوا في أسفل مكة، فرأوا طائراً عائفاً فقالوا‏:‏ إن هذا الطائر ليدور على ماء لعهدنا بهذا الوادي وما فيه ماء، فأرسلوا جرياً أو جريين، فإذا هم بالماء، فرجعوا، فأخبروهم، فأقبلوا وأم إسماعيل عند الماء، فقالوا‏:‏ أتأذنين لنا أن ننزل عندك‏؟‏ قالت‏:‏ نعم، ولكن لا حق لكم في الماء، قالوا‏:‏ نعم، قال ابن عباس‏:‏ قال النبي صلى الله عليه وسلم ‏:‏ ‏\"‏فألفى ذلك أم إسماعيل، وهي تحب الأنس، فنزلوا، فأرسلوا إلى أهليهم فنزلوا معهم، حتى إذا كانوا بها أهل أبيات، وشب الغلام وتعلم العربيه منهم وأنفسهم وأعجبهم حين شب ، فلما أدرك، زوجوه امرأة منهم، وماتت أم إسماعيل، فجاء إبراهيم بعد ما تزوج إسماعيل يطالع تركته فلم يجد إسماعيل، فسأل امرأته عنه فقالت‏:‏ خرج يبتغي لنا- وفي رواية‏:‏ يصيد لنا - ثم سألها عن عيشهم وهيئتهم فقالت‏:‏ نحن بشر ، نحن في ضيق وشدة، وشكت إليه ، قال‏:‏ فإذا جاء زوجك، أقرئي عليه السلام وقولي‏:‏ غير عتبة بابك، قال‏:‏ ذاك أبي وقد أمرني أن أفارقك، الحقي بأهلك‏.‏ فطلقها ، وتزوج منهم أخرى، فلبث عنهم إبراهيم ما شاء الله ثم أتاهم بعد، فلم يجده ، فدخل على امرأته، فسأله عنه، قالت‏:‏ خرج يبتغي لنا، قال‏:‏ كيف أنتم‏؟‏ وسألها عن عيشهم وهيئتهم، فقالت‏:‏ نحن بخير وسعة وأثنت على الله تعالى، فقال‏:‏ ما طعامكم‏؟‏ قالت‏:‏ اللحم قال‏:‏ فما شرابكم‏؟‏ قالت الماء‏.‏ قال‏:‏ اللهم بارك لهم في اللحم والماء، قال النبي صلى الله عليه وسلم ‏:‏ ‏\"‏ولم يكن لهم يؤمئذ حب ولو كان لهم دعا لهم فيه” قال‏:‏ فهما لا يخلو عليهما أحد بغير مكة إلا لم يوافقاه‏.‏ وفي رواية فجاء فقال‏:‏ أين إسماعيل‏؟‏ فقالت امرأته‏:‏ ذهب يصيد، فقالت امرأته‏:‏ ألا تنزل، فتطعم وتشرب‏؟‏ قال‏:‏ وما طعامكم وما شرابكم‏؟‏ قالت‏:‏ طعامنا اللحم، وشرابنا الماء، قال‏:‏ اللهم بارك لهم في طعامهم وشرابهم- قال، فقال أبوالقاسم صلى الله عليه وسلم ‏:‏ “بركة دعوة إبراهيم صلى الله عليه وسلم ‏\"‏ قال‏:‏ فإذا جاء زوجك ، فاقرئي عليه السلام ومريه يثبت عتبة بابه، فلما جاء إسماعيل، قال‏:‏ هل أتاكم من أحد‏؟‏ قالت‏:‏ نعم، أتانا شيخ حسن الهيئة، وأثنت عليه فسألني عنك، فأخبرته ،فسألني كيف عيشنا، فأخبرته، أنّا بخير، قال‏:‏ فأوصاك بشيء‏؟‏ قالت‏:‏ نعم، يقرأ عليك السلام، ويأمرك أن تثبت عبتة بابك، قال‏:‏ ذاك أبي وأنت العتبة أمرني أن أمسكك، ثم لبث عنهم ما شاء الله، ثم جاء بعد ذلك وإسماعيل يبري نبلاً له تحت دوحة قريباً من زمزم، فلما رآه، قام إليه ، فصنع كما يصنع الوالد بالولد، والولد بالوالد قال يا إسماعيل إن الله أمرني بأمر ، قال‏:‏ فاصنع ما أراك ربك‏؟‏ قال‏:‏ وتعينني، قال‏:‏ وأعينك، قال‏:‏ فإن الله أمرني أن أبني بيتا ههنا، وأشار إلى أكمة مرتفعة على ما حولها، فعند ذلك رفع القواعد من البيت، فجعل إسماعيل يأتي بالحجارة وإبراهيم يبني حتى إذا ارتفع البناء، جاء بهذا الحجر فوضعه له فقام عليه، وهو يبني وإسماعيل يناوله الحجارة وهما يقولان ‏:‏ ربنا تقبل منا إنك أنت السميع العليم‏.‏ وفي رواية‏:‏ إن إبراهيم خرج بإسماعيل وأم إسماعيل، معهم شنة فيها ماء، فجعلت أم إسماعيل تشرب من الشنة، فيدر لبنها على صبيها حتى قدم مكة، فوضعها تحت دوحة، ثم رجع إبراهيم إلى أهله، فاتبعته أم إسماعيل حتى لما بلغوا كداء، نادته من ورائه‏:‏ يا إبراهيم إلى من تتركنا‏؟‏ قال‏:‏ إلى الله ، قالت‏:‏ رضيت بالله، فرجعت، وجعلت تشرب من الشنة، ويدر لبنها على صبيها حتى لما فني الماء قالت‏:‏ لو ذهبت ، فنظرت لعلي أحس أحداً، قال‏:‏ فذهبت فصعدت الصفا، فنظرت ونظرت هل تحس أحداً، فلما بلغت الوادي، سمعت، وأتت المروة، وفعلت ذلك أشواطا، ثم قالت‏:‏ لو ذهبت فنظرت ما فعل الصبي، فذهبت ونظرت، فإذا هو على حاله كأنه ينشغ للموت، فلم تقرها نفسها ، فقالت‏:‏ لو ذهبت ، فنظرت لعلي أحس أحداً، فذهبت فصعدت الصفا، فنظرت ونظرت، فلم تحس أحداً حتى أتمت سبعاً، ثم قالت‏:‏ لو ذهبت ، فنظرت ما فعل، فإذا هي بصوت فقال‏:‏ أغث إن كان عندك خير، فإذا جبريل صلى الله عليه وسلم فقال بعقبه هكذا، وغمز بعقبه على الأرض فانبثق الماء فدهشت أم إسماعيل، فجعلت تحفن، وذكر الحديث بطوله‏.‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏ بهذه الروايات كلها‏.‏ «الدوحة» الشجرة الكبيرة. قوله: «قفى» : أي: ولى. ... «والجري» : الرسول. «وألفى» : معناه وجد. قوله: «ينشغ» : أي: يشهق.",
+        "heading": "باب أحاديث الدجال وأشراط الساعة وغيرها"
+      },
+      "english": {
+        "hadith": "Ibrahim (ﷺ) brought his wife and her son Isma'il (ﷺ), while she was suckling him, to a place near the Ka'bah under a tree on the spot of Zamzam, at the highest place in the mosque. In those days, there was no human being in Makkah, nor was there any water. So he made them sit over there and placed near them a leather bag containing some dates, and a small water-skin containing some water, and set out homeward. Isma'il's mother followed him saying: \"O Ibrahim! Where are you going, leaving us in this valley where there is no person whose company we may enjoy, nor is there anything (to enjoy)?\" She repeated that to him many times, but he did not look back at her. Then she asked him: \"Has Allah commanded you to do so?\" He said: \"Yes.\" She said: \"Then He will not neglect us.\" She returned while Ibrahim proceeded onwards. Having reached the Thaniya, where they could not see him, he faced Ka'bah, raised his both hands and supplicated: \"O our Rubb! I have made some of my offspring to dwell in an uncultivable valley by Your Sacred House (the Ka'bah at Makkah) in order, O our Rubb, that they may perform As-Salat (Iqamat-as-Salat). So fill some hearts among men with love towards them, and (O Allah) provide them with fruits so that they may give thanks.\" (14:37).\nIsma'il's mother went on suckling Isma'il and drinking from the water which she had. When the water in the water-skin had all been used up, she became thirsty and her child also became thirsty. She started looking at Isma'il, tossing in agony. She left him, for she could not endure looking at him, and found that the mountain of As-Safa was the nearest mountain to her on that land. She stood on it and started looking at the valley keenly so that she might see somebody, but she could not see anybody. Then she descended from As-Safa, and when she reached the valley, she tucked up her robe and ran in the valley like a person in distress and trouble till she crossed the valley and reached Al-Marwah mountain where she stood and started looking, expecting to see somebody, but she could not see anybody. She repeated that (running between As-Safa and Al-Marwah) seven times.\" Ibn 'Abbas further related: The Prophet (ﷺ) said, \"This is the source of the tradition of the Sa'y - i.e., the going of people between the two mountains. When she reached Al-Marwah (for the last time), she heard a voice and she exclaimed: 'Shshs!' (Silencing herself) and listened attentively. She heard the voice again and said: 'O (whoever you may be) You have made me hear your voice; have you any succour for me?' And behold! She saw an angel at the place of Zamzam, digging the earth with his heel (or with his wing), till water flowed out from that place. She started to make something like of a basin around it, using her hands in this way and began to fill her water- skin with water with her hands, and the water was flowing out until she had scooped some of it.\" The Prophet (ﷺ) further said, \"May Allah bestow mercy on Isma'il's mother! Had she let the Zamzam flow without trying to control it (or had she not scooped in that water) while filling her water-skin, Zamzam would have been a stream flowing on the surface of the earth.\" The Prophet (ﷺ) further added, \"Then she drank (water) and suckled her child. The angel said to her: 'Do not be afraid of being neglected, for this is the site on which the House of Allah will be built by this boy and his father, and Allah will never let neglected His people.' The House of Allah (the Ka'bah) at that time was on a high place resembling a hillock, and when torrents came, they flowed to its right and left. She continued living in that way till some people from the tribe of Jurhum passed by her and her child. As they were coming from through the way of Kada', in the lower part of Makkah where they saw a bird that had a habit of flying around water and not leaving it. They said: 'This bird must be flying over water, though we know that there is no water in this valley.' They sent one or two messengers who discovered the source of water, and returned to inform them of the water. So, they all came towards the water.\" The Prophet (ﷺ) added, \"Isma'il's mother was sitting near the water. They asked her: 'Do you allow us to stay with you?' She replied: 'Yes, but you will have no right to possess the water.' They agreed to that.\" The Prophet (ﷺ) further said, \"Isma'il's mother was pleased with the whole situation as she used to love the company of the people. So, they settled there, and later on they sent for their families who came and settled with them. The child (i.e., Isma'il) grew up and learnt Arabic from them (his virtues) caused them to love and admire him as he grew up, and when he reached the age of puberty, they gave him one of their daughters in marriage. After Isma'il's mother had died, Ibrahim came after Isma'il's marriage in order to see his family that he had left before, but he did not find Isma'il there. When he asked Isma'il's wife about him, she replied: 'He has gone in search of our livelihood.' Then he asked her about their way of living and their condition, and she replied complaining to him: 'We are living in hardship, misery and destitution.' He said: 'When your husband returns, convey my salutations to him and tell him to change the threshold of the door of his house.' When Isma'il came, he seemed to have perceived something unusual. He asked his wife: 'Did anyone visit you?' She replied: 'Yes, an old man of such and such description came and asked me about you and I informed him, and he asked about our state of living, and, I told him that we were living in hardship and poverty.' Thereupon Isma'il said: 'Did he advise you anything?' She replied: 'Yes, he told me to convey his salutations to you and to change the threshold of your door.' Isma'il said: 'That was my father, and he has ordered me to divorce you. Go back to your family.' So Isma'il divorced her and married another woman from amongst them (Jurhum). Then Ibrahim stayed away from them for a period as long as Allah wished, and called on them again but did not find Isma'il. So he came to Isma'il's wife and asked her about him. She said: 'He has gone in search of our livelihood.' Ibrahim asked her about their sustenance and living: 'How are you getting on?' She replied: 'We are prosperous and well off.' Then she praised Allah, the Exalted. Ibrahim asked: 'What kind of food do you eat?' She said: 'Meat.' He said: 'What do you drink?' She said: 'Water.' He said, 'O Allah! Bless their meat and water!\"' The Prophet (ﷺ) added, \"At that time they did not have grain, and if they had grain, he would have also invoked Allah to bless it.\" The Prophet (ﷺ) further said, \"If somebody has only these two things as his sustenance, his health and disposition will be badly affected because these things do not suit him unless he lives in Makkah.\" The Prophet (ﷺ) added, \"Then Ibrahim said to Isma'il's wife, 'When your husband comes, give my regards to him and tell him that he should keep firm the threshold of his door.' When Isma'il came back, he asked his wife: 'Did anyone call on you?' She replied: 'Yes, a good looking old man came to me.' She praised him and added: 'He asked about you, and I informed him, and he asked about our livelihood and I told him that we were in good condition.' Isma'il asked her: 'Did he give you a piece of advice?' She said: 'Yes, he told me to convey his regards to you and ordered that you should keep firm the threshold of your door.' On that Isma'il said: 'He was my father and you are the threshold of the door. He has ordered me to keep you with me.' Then Ibrahim stayed away from them for a period as long as Allah wished and called on them afterwards. He saw Isma'il under a tree near Zamzam, sharpening his arrows. When he saw Ibrahim, he rose up to welcome him, and they greeted each other as a father does with his son or a son does with his father. Ibrahim said: 'O Isma'il! Allah has given me an order.' Isma'il said: 'Do what your Rubb has commanded you to do.' Ibrahim asked: 'Will you help me?' Isma'il said: 'I will help you.' Ibrahim said: 'Allah has ordered me to build a house here, pointing to a hillock higher than the land surrounding it.\"' The Messenger of Allah (ﷺ) added, \"Then they raised the foundations of the House (i.e., Ka'bah). Isma'il brought the stones and Ibrahim was building (the house). When the walls became high, Isma'il brought stone and placed it for Ibrahim who stood over it and carried on building the House, while Isma'il was handing over the stones to him, both of them prayed: 'O our Rubb! Accept this service from us! Verily, You are the All- Hearer and the All-Knower.\"'\n[Al-Bukhari].\nThere are some more narrations about this incident, some adding details and some with minor variations in the wordings.",
+        "heading": "Chapter: Ahadith about Dajjal and Portents of the Hour",
+        "narrator": "Ibn 'Abbas (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "18",
+        "arabic": "كتاب المنثورات والملح",
+        "english": "The Book of Miscellaneous ahadith of Significant Values"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1867",
+      "inBookRef": "Book 18, Hadith 60",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1868,
+      "hadithNumber": "1868",
+      "chapterId": "18",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن سعيد بن زيد رضي الله عنه قال‏:‏ سمعت رسول الله صلى الله عليه وسلم يقول‏:‏ ‏ \"‏الكمأة من المن، وماؤها شفاء للعين‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "باب أحاديث الدجال وأشراط الساعة وغيرها"
+      },
+      "english": {
+        "hadith": "I heard the Messenger of Allah (ﷺ) saying, \"Truffle (edible fungus) is a species of Al-Manna and their water cures eye diseases.\"\n[Al-Bukhari and Muslim]",
+        "heading": "Chapter: Ahadith about Dajjal and Portents of the Hour",
+        "narrator": "Sa'id bin Zaid (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "18",
+        "arabic": "كتاب المنثورات والملح",
+        "english": "The Book of Miscellaneous ahadith of Significant Values"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1868",
+      "inBookRef": "Book 18, Hadith 61",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1869,
+      "hadithNumber": "1869",
+      "chapterId": "19",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن الأغر المزني رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏إنه ليغان على قلبي، وإني لأستغفر الله في اليوم مائة مرة‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب الأمر بالاستغفار وفضله"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Sometimes I perceive a veil over my heart, and I supplicate Allah for forgiveness a hundred times in a day.\"\n[Muslim].",
+        "heading": "Chapter: Seeking Forgiveness",
+        "narrator": "Al-Agharr Al-Muzani (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "19",
+        "arabic": "كتاب الاستغفار",
+        "english": "The Book of Forgiveness"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1869",
+      "inBookRef": "Book 19, Hadith 1",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1870,
+      "hadithNumber": "1870",
+      "chapterId": "19",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه قال‏:‏ سمعت رسول الله صلى الله عليه وسلم يقول “والله إني لأستغفر الله وأتوب إليه في اليوم أكثر من سبعين مرة‏\"‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب الأمر بالاستغفار وفضله"
+      },
+      "english": {
+        "hadith": "I heard the Messenger of Allah (ﷺ) saying, \"I swear by Allah that I seek Allah's Pardon and turn to Him in repentance more than seventy times a day.\"\n[Al-Bukhari].",
+        "heading": "Chapter: Seeking Forgiveness",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "19",
+        "arabic": "كتاب الاستغفار",
+        "english": "The Book of Forgiveness"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1870",
+      "inBookRef": "Book 19, Hadith 2",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1871,
+      "hadithNumber": "1871",
+      "chapterId": "19",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏ \"‏والذي نفسي بيده لو لم تذنبوا، لذهب الله تعالى بكم، ولجاء بقوم يذنبون فيستغفرون الله تعالى فيغفر لهم‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب الأمر بالاستغفار وفضله"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"By the One in Whose Hand my soul is! If you do not commit sins, Allah would replace you with a people who would commit sins and seek forgiveness from Allah; and Allah will certainly forgive them.\"\n[Muslim].",
+        "heading": "Chapter: Seeking Forgiveness",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "19",
+        "arabic": "كتاب الاستغفار",
+        "english": "The Book of Forgiveness"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1871",
+      "inBookRef": "Book 19, Hadith 3",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1872,
+      "hadithNumber": "1872",
+      "chapterId": "19",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن بن عمر رضي الله عنه قال‏:‏ كنا نعد لرسول الله صلى الله عليه وسلم في المجلس الواحد مائة مرة‏:‏ ‏ \"‏رب اغفر لي، وتب على إنك أنت التواب الرحيم‏\"‏ ‏(‏‏(‏رواه أبوداود والترمذي‏)‏‏)‏‏.‏ وقال : (( حديث حسن صحيح غريب )) .",
+        "heading": "- باب الأمر بالاستغفار وفضله"
+      },
+      "english": {
+        "hadith": "We counted Messenger's saying a hundred times during one single sitting: Rabb- ighfir li, wa tubb 'alayya, innaka Antat-Tawwabur-Rahim. (My Rubb! Forgive me and pardon me. Indeed, You are the Oft-Returning with compassion and Ever Merciful.\"\n[Abu Dawud and At- Tirmidhi].",
+        "heading": "Chapter: Seeking Forgiveness",
+        "narrator": "Ibn 'Umar (May Allah be pleased with them) said:"
+      },
+      "chapter": {
+        "number": "19",
+        "arabic": "كتاب الاستغفار",
+        "english": "The Book of Forgiveness"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1872",
+      "inBookRef": "Book 19, Hadith 4",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1873,
+      "hadithNumber": "1873",
+      "chapterId": "19",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن عباس رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ “من لزم الاستغفار ، جعل الله له من كل ضيق مخرجاً ومن كل هم فرجاً، ورزقه من حيث لا يحتسب‏\"‏ رواه أبو داود‏‏.‏",
+        "heading": "- باب الأمر بالاستغفار وفضله"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"If anyone constantly seeks pardon (from Allah), Allah will appoint for him a way out of every distress and a relief from every anxiety, and will provide sustenance for him from where he expects not.\"\n[Abu Dawud].",
+        "heading": "Chapter: Seeking Forgiveness",
+        "narrator": "Ibn 'Abbas (May Allah be pleased with them) said:"
+      },
+      "chapter": {
+        "number": "19",
+        "arabic": "كتاب الاستغفار",
+        "english": "The Book of Forgiveness"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1873",
+      "inBookRef": "Book 19, Hadith 5",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1874,
+      "hadithNumber": "1874",
+      "chapterId": "19",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن مسعود رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏ \"‏من قال‏:‏ أستغفر الله الذي لا إله إلا هو الحي القيوم وأتوب إليه ، غفرت ذنوبه ، وإن كان قد فر من الزحف‏\"‏ ‏(‏‏(‏رواه أبو داود والترمذي والحاكم، وقال‏:‏ حديث صحيح على شرط البخاري ومسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب الأمر بالاستغفار وفضله"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"He who says: 'Astaghfir ullah-alladhi la ilaha illa Huwal-Haiyul-Qayyumu, wa atubu ilaihi (I seek the forgiveness of Allah, there is no true god except Allah, the Ever-Living, the Self- Subsisting, and I turn to Him in repentance),' his sins will be forgiven even if he should have run away from the battlefield (while he was engaged in fighting for the Cause of Allah).\"\n[Abu Dawud, At-Tirmidhi and Al-Hakim (on conditions of Al-Bukhari and Muslim for accepting Hadith)].",
+        "heading": "Chapter: Seeking Forgiveness",
+        "narrator": "Ibn Mas'ud (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "19",
+        "arabic": "كتاب الاستغفار",
+        "english": "The Book of Forgiveness"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1874",
+      "inBookRef": "Book 19, Hadith 6",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1875,
+      "hadithNumber": "1875",
+      "chapterId": "19",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن شداد بن أوس رضي الله عنه عن النبي صلى الله عليه وسلم قال‏:‏ ‏\"‏سيد الإستغفار أن يقول العبد ‏:‏ اللهم أنت ربي، لا إله إلا أنت ، خلقتني وأنا عبدك، وأنا على عهدك ووعدك ما استطعت أعوذ بك من شر ما صنعت أبوء لك بنعمتك علي، وأبوء بذنبي، فاغفر لي فإنه لا يغفر الذنوب إلا أنت، من قالها من النهار موقنا بها، فمات من يومه قبل أن يمسي، فهو من أهل الجنة، ومن قالها من الليل وهو موقن بها فمات قبل أن يصبح، فهو من أهل الجنة” ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏ (1)",
+        "heading": "- باب الأمر بالاستغفار وفضله"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"The best supplication for seeking forgiveness (Syed-ul- Istighfar) is to say: 'Allahumma Anta Rabbi, la ilaha illa Anta, khalaqtani wa ana 'abduka, wa ana 'ala 'ahdika wa wa'dika mastata'tu, a'udhu bika min sharri ma sana'tu, abu'u laka bini'matika 'alayya, wa abu'u bidhanbi faghfir li, fa innahu la yaghfirudh-dhunuba illa Anta. (O Allah! You are my Rubb. There is no true god except You. You have created me, and I am Your slave, and I hold to Your Covenant as far as I can. I seek refuge in You from the evil of what I have done. I acknowledge the favours that You have bestowed upon me, and I confess my sins. Pardon me, for none but You has the power to pardon).' He who supplicates in these terms during the day with firm belief in it and dies on the same day (before the evening), he will be one of the dwellers of Jannah; and if anyone supplicates in these terms during the night with firm belief in it and dies before the morning, he will be one of the dwellers of Jannah.\"\n[Al-Bukhari].",
+        "heading": "Chapter: Seeking Forgiveness",
+        "narrator": "Shaddad bin Aus (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "19",
+        "arabic": "كتاب الاستغفار",
+        "english": "The Book of Forgiveness"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1875",
+      "inBookRef": "Book 19, Hadith 7",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1876,
+      "hadithNumber": "1876",
+      "chapterId": "19",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "- وعن ثوبان رضي الله عنه قال‏:‏ كان رسول الله صلى الله عليه وسلم إذا انصرف من صلاته ، استغفر الله ثلاثاً وقال‏:‏ ‏\"‏اللهم أنت السلام، ومنك السلام، تباركت يا ياذا الجلال والإكرام‏\"‏ قيل للأوزاعي- وهو أحد رواته‏:‏ كيف الإستغفار‏؟‏ قال‏:‏ يقول‏:‏ ‏\"‏أستغفر الله ، أستغفر الله‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب الأمر بالاستغفار وفضله"
+      },
+      "english": {
+        "hadith": "Whenever the Messenger of Allah (ﷺ) finished his Salat (prayer), he would beg forgiveness three times [by saying, 'Astaghfirullah' (3 times)] and then he would say: \"Allahumma Antas-Salamu, wa minkas-Salamu, tabarakta ya Dhal-Jalali wal-Ikram. (O Allah! You are the Bestower of security and security comes from You; Blessed are You. O Possessor of glory and honour).\" Imam Al-Auza'i (one of the subnarrators) of this Hadith was asked: \"How forgiveness should be sought?\" He replied: \"I say: Astaghfirullah, Astaghfirullah (I seek forgiveness from Allah. I seek forgiveness from Allah).\"\n[Muslim].",
+        "heading": "Chapter: Seeking Forgiveness",
+        "narrator": "Thauban (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "19",
+        "arabic": "كتاب الاستغفار",
+        "english": "The Book of Forgiveness"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1876",
+      "inBookRef": "Book 19, Hadith 8",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1877,
+      "hadithNumber": "1877",
+      "chapterId": "19",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عائشة رضي الله عنها قالت‏:‏ كان رسول الله صلى الله عليه وسلم يكثر أن يقول قبل موته ‏ \"‏سبحان الله وبحمده، أستغفر الله، وأتوب إليه‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب الأمر بالاستغفار وفضله"
+      },
+      "english": {
+        "hadith": "Prior to his demise, the Messenger of Allah (ﷺ) used to supplicate frequently: Subhan Allahi wa bihamdihi; Astaghfirullaha wa atubu ilaihi (Allah is free from imperfection, and I begin with praising Him. I beg forgiveness from Allah and I turn to Him in repentance.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Seeking Forgiveness",
+        "narrator": "'Aishah (May Allah be pleased with her) reported:"
+      },
+      "chapter": {
+        "number": "19",
+        "arabic": "كتاب الاستغفار",
+        "english": "The Book of Forgiveness"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1877",
+      "inBookRef": "Book 19, Hadith 9",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1878,
+      "hadithNumber": "1878",
+      "chapterId": "19",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أنس رضي الله عنه قال‏:‏ سمعت رسول الله صلى الله عليه وسلم يقول‏:‏ “قال الله تعالى‏:‏ يا ابن آدم إنك ما دعوتني ورجوتني غفرت لك ما كان منك ولا أبالي، يا ابن آدم لو بلغت ذنوبك عنان السماء، ثم استغفرتني ، غفرت لك ولا أبالي، يا ابن آدم إنك لو أتيتني بقراب الأرض خطايا، ثم لقيتني لا تشرك بي شيئاً، لأتيتك بقرابها مغفرة‏\"‏ ‏.‏ (2)",
+        "heading": "- باب الأمر بالاستغفار وفضله"
+      },
+      "english": {
+        "hadith": "I heard the Messenger of Allah (ﷺ) saying, \"Allah, the Exalted, has said: 'O son of Adam! I shall go on forgiving you so long as you pray to Me and aspire for My forgiveness whatever may be your sins. O son of Adam! I do not care even if your sins should pile up to the sky and should you beg pardon of Me, I would forgive you. O son of Adam! If you come to Me with an earthful of sins and meet Me, not associating anything with Me in worship, I will certainly grant you as much pardon as will fill the earth.\"'\n[At-Tirmidhi].",
+        "heading": "Chapter: Seeking Forgiveness",
+        "narrator": "Anas (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "19",
+        "arabic": "كتاب الاستغفار",
+        "english": "The Book of Forgiveness"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1878",
+      "inBookRef": "Book 19, Hadith 10",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1879,
+      "hadithNumber": "1879",
+      "chapterId": "19",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن عمر رضي الله عنهما أن النبي صلى الله عليه وسلم قال‏:‏ ‏\"‏يا معشر النساء تصدقن، وأكثرن من الاستغفار، فإني رأيتكن أكثر أهل النار‏\"‏ قالت امرأة منهن‏:‏ مالنا أكثر أهل النار‏؟‏ قال‏:‏ ‏\"‏تكثرن اللعن، وتكفرن العشير مارأيت من ناقصات عقل ودين أغلب لذي لب منكن‏\"‏ قالت‏:‏ ما نقصان العقل والدين‏؟‏ قال‏\"‏ ‏\"‏شهادة امرأتين بشهادة رجل، وتمكث الأيام لا تصلي‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب الأمر بالاستغفار وفضله"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"O women folk! You should give charity and be diligent in seeking Allah's forgiveness because I have seen (i.e., on the Night of the Ascension to the highest heavens) that dwellers of the Hell are women.\" A woman amongst them said: \"Why is it that the majority of the dwellers of Hell are women?\" The Prophet (ﷺ) replied, \"You curse frequently and are ungrateful to your husbands. In spite of your lacking in wisdom and failing in religion, you are depriving the wisest of men of their intelligence.\" Upon this the woman asked: \"What is the deficiency in our wisdom and in our religion?\" He (ﷺ) replied, \"Your lack of wisdom can be well judged from the fact that the evidence of two women is equal to that one man. You do not offer Salat (prayer) for some days and you do not fast (the whole of) Ramadan sometimes, it is a deficiency in religion.\"\n[Muslim].",
+        "heading": "Chapter: Seeking Forgiveness",
+        "narrator": "Ibn 'Umar (May Allah be pleased with them) said:"
+      },
+      "chapter": {
+        "number": "19",
+        "arabic": "كتاب الاستغفار",
+        "english": "The Book of Forgiveness"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1879",
+      "inBookRef": "Book 19, Hadith 11",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1880,
+      "hadithNumber": "1880",
+      "chapterId": "19",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن جابر رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ “يأكل أهل الجنة فيها ، ويشربون ، ولا يتغوطون، ولا يتمخطون، ولا يبولون، ولكن طعامهم ذلك جشاء كرشح المسك، يلهمون التسبيح والتكبير، كما يلهمون النفس‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "باب بيان ما أعد الله للمؤمنين في الجنة"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"The inhabitants of Jannah will eat and drink therein, but they will not have to pass excrement, to blow their noses or to urinate. Their food will be digested producing belch which will give out a smell like that of musk. They will be inspired to declare the freedom of Allah from imperfection and proclaim His Greatness as easily as you breathe.\"\n[Muslim].",
+        "heading": "Chapter: Some of the Bounties which Allah has prepared for the Believers in Paradise",
+        "narrator": "Jabir (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "19",
+        "arabic": "كتاب الاستغفار",
+        "english": "The Book of Forgiveness"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1880",
+      "inBookRef": "Book 19, Hadith 12",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1881,
+      "hadithNumber": "1881",
+      "chapterId": "19",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏\"‏قال الله تعالى أعددت لعبادي الصالحين ما لا عين رأت ولا أذن سمعت ولا خطر على قلب بشر، واقرؤوا إن شئتم‏:‏ ‏{‏فلا تعلم نفس ما أخفي لهم من قرة أعين جزاء بما كانوا يعملون‏}‏ ‏(‏‏(‏السجدة‏:‏17‏)‏‏)‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "باب بيان ما أعد الله للمؤمنين في الجنة"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Allah, the Exalted, has said: 'I have prepared for my righteous slaves what no eye has seen, no ear has heard, and the mind of no man has conceived.' If you wish, recite:\n'No person knows what is kept hidden for them of joy as a reward for what they used to do.\"' (32:17)\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Some of the Bounties which Allah has prepared for the Believers in Paradise",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "19",
+        "arabic": "كتاب الاستغفار",
+        "english": "The Book of Forgiveness"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1881",
+      "inBookRef": "Book 19, Hadith 13",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1882,
+      "hadithNumber": "1882",
+      "chapterId": "19",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏ \"‏أول زمرة يدخلون الجنة على صورة القمر ليلة البدر، ثم الذين يلونهم على أشد كوكب دري في السماء إضاءة، لا يبولون ولا يتغوطون، ولا يتفلون، ولا يتمخطون، أمشاطهم الذهب، وريحهم المسك، ومجامرهم الألوة -عود الطيب- أزواجهم الحورالعين، على خلق رجل واحد، على صورة أبيهم آدم ستون ذراعاً في السماء‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏\nوفي رواية للبخاري ومسلم‏:‏ آنيتهم فيها الذهب، ورشحهم المسك، ولكل واحد منهم زوجتان يرى مخ ساقهما من وراء اللحم من الحسن، لا اختلاف بينهم ، ولا تباغض‏:‏ قلوبهم قلب رجل واحد، يسبحون الله بكرة وعشياً‏. قوله: (على خلق رجل واحد). رواه بعضهم بفتح الخاء واسكان اللام وبعضهم بضمهما وكلاهما صحيح.",
+        "heading": "باب بيان ما أعد الله للمؤمنين في الجنة"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"The first group (of people) to enter Jannah will be shining like the moon on a full-moon night. Then will come those who follow them who will be like the most shining planet in the sky. They will not stand in need of urinating or relieving of nature or of spitting or blowing their noses. Their combs will be of gold and their sweat will smell like musk; in their censers the aloes-wood will be used. Their wives will be large eyed maidens. All men will be alike in the form of their father 'Adam, sixty cubits tall.\"\nAnother narration is: The Messenger of Allah (ﷺ) said, \"Their utensils will be of gold, their perspiration will smell like musk; everyone of them will have two wives; the marrow of the bones of the wives' legs will be seen through the flesh out of excessive beauty. They (i.e., the people of Jannah) will neither have difference, nor enmity (hatred) amongst themselves; their hearts will be as if one heart, and they will be glorifying Allah in the morning and in the afternoon.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Some of the Bounties which Allah has prepared for the Believers in Paradise",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "19",
+        "arabic": "كتاب الاستغفار",
+        "english": "The Book of Forgiveness"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1882",
+      "inBookRef": "Book 19, Hadith 14",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1883,
+      "hadithNumber": "1883",
+      "chapterId": "19",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن المغيرة بن شعبة رضي الله عنه عن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏سأل موسى صلى الله عليه وسلم ربه، ما أدنى أهل الجنة منزلة ‏؟‏ قال‏:‏ هو رجل يجيء بعد ما أدخل أهل الجنة-الجنة، فيقال له ‏:‏ ادخل الجنة، فيقول‏:‏ أي رب كيف وقد نزل الناس منازلهم، وأخذوا أخذاتهم‏؟‏ فيقول له‏:‏ أترضى أن يكون لك مثل ملك ملك من ملوك الدنيا‏؟‏ فيقول‏:‏ رضيت رب فيقول‏:‏ لك ذلك ومثله ومثله ومثله ومثله، فيقول في الخامسة‏:‏ رضيت يا رب فيقول‏:‏ هذا لك وعشرة أمثاله، ولك ما اشتهيت نفسك، ولذت عينك، فيقول‏:‏ رضيت رب، قال رب فأعلاهم منزلة‏؟‏ قال‏:‏ أولئك الذين أردت؛ غرست كرامتهم بيدي، وختمت عليها، فلم تر عين، ولم تسمع أذن، ولم يخطر على قلب بشر‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "باب بيان ما أعد الله للمؤمنين في الجنة"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Musa (Moses) (ﷺ) asked his Rubb: 'Who amongst the inhabitants of Jannah will be the lowest in rank?' He said: 'It will be a person who will be admitted into Jannah last of all when all the dwellers of Jannah have entered Jannah. It will be said to him: Enter Jannah. But he will say: O my Rubb! How should I enter while the people have settled in their apartments and taken their shares? It will be said to him: Will you be satisfied and pleased if you have a kingdom like that of a monarch of the world? He will say: I will be content, my Rubb. Allah will say: For you is that, and like that and like that and like that and like that. He will say at the fifth time: I am well-pleased, my Rubb. Allah will say: It is for you and ten times more like it. You will have whatever your soul desires and whatever your eyes could delight in. He will say: I am well-pleased, my Rubb.' Musa (ﷺ) said: 'Who will be of the highest rank in Jannah.' Allah said: 'They are those whom I chose and I established their honour with My Own Hand. I attest with My Seal that they will be blessed with such bounties as no eye has seen, no ear has heard and no human mind has perceived.\"'\n[Muslim].",
+        "heading": "Chapter: Some of the Bounties which Allah has prepared for the Believers in Paradise",
+        "narrator": "Al-Mughirah bin Shu'bah (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "19",
+        "arabic": "كتاب الاستغفار",
+        "english": "The Book of Forgiveness"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1883",
+      "inBookRef": "Book 19, Hadith 15",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1884,
+      "hadithNumber": "1884",
+      "chapterId": "19",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن مسعود رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏\"‏إني لأعلم آخر النار خروجاً منها، وآخر أهل الجنة دخولاً الجنة، رجل يخرج من النار حبوا؛ فيقول الله عز وجل له‏:‏ اذهب فادخل الجنة، فيأتيها، فيخيل إليه أنها ملأى، فيرجع فيقول‏:‏ يا رب وجدتها ملأى، فيقول الله عز وجل له‏:‏ اذهب فادخل الجنة، فيرجع ، فيقول‏:‏ يا رب وجدتها ملأى، في سورة يقول الله عز وجل له ‏:‏ اذهب فادخل الجنة ، فيأتيها، فيخيل إليه أنها ملأى، فيرجع، فيقول‏:‏ يا رب وجدتها ملأى‏!‏ فيقول الله عز وجل له‏:‏ اذهب فادخل الجنة، فإن لك مثل الدنيا وعشرة أمثالها أو إن لك مثل عشرة أمثال الدنيا، فيقول‏:‏ أتسخر بي، أو تضحك بي وأنت الملك” قال‏:‏ فلقد رأيت رسول الله صلى الله عليه وسلم ضحك حتى بدت نواجذه فكان يقول‏:‏ ‏\"‏ذلك أدنى أهل الجنة منزلة‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "باب بيان ما أعد الله للمؤمنين في الجنة"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"I know of the last of the inhabitants of the Hell to be taken out from there and the last one to enter Jannah. He is a man who will come out of the Fire, crawling on all fours. Allah, the Rubb of glory and honour will say to him: 'Go and enter Jannah.' He will go to it and think that it is full up. He will then come back and say: 'O my Rubb, it is full up.' Allah will say to him: 'Go and enter Jannah.' He will again go to it and think that it is full up. So he will turn back. Allah will again say: 'Go and enter Jannah. For you have what is equal to ten times the world.' He will say: 'Are You making fun of me while You are the King?\" At this I (i.e., the narrator) saw the Messenger of Allah (ﷺ) laugh till his premolars were visible and he said, \"Such man will be the last dweller of Jannah in its lowest rank.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Some of the Bounties which Allah has prepared for the Believers in Paradise",
+        "narrator": "'Abdullah bin Mas'ud (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "19",
+        "arabic": "كتاب الاستغفار",
+        "english": "The Book of Forgiveness"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1884",
+      "inBookRef": "Book 19, Hadith 16",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1885,
+      "hadithNumber": "1885",
+      "chapterId": "19",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي موسى رضي الله عنه أن النبي صلى الله عليه وسلم قال‏:‏ ‏\"‏إن للمؤمن في الجنة لخيمة من لؤلؤة واحدة مجوفة طولها في السماء ستون ميلاً، للمؤمن فيها أهلون، يطوف عليهم المؤمن فلا يرى بعضهم بعضاً، ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏«الميل» : ستة آلاف ذراع",
+        "heading": "باب بيان ما أعد الله للمؤمنين في الجنة"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"In Jannah the believer will have a tent made of a single hollowed pearl of which the length will be sixty miles in the sky. The believer will have his wives with him and he will visit them and they will not be able to see one another.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Some of the Bounties which Allah has prepared for the Believers in Paradise",
+        "narrator": "Abu Musa (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "19",
+        "arabic": "كتاب الاستغفار",
+        "english": "The Book of Forgiveness"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1885",
+      "inBookRef": "Book 19, Hadith 17",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1886,
+      "hadithNumber": "1886",
+      "chapterId": "19",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي سعيد الخدري رضي الله عنه عن النبي صلى الله عليه وسلم قال‏:‏ ‏\"‏إن في الجنة لشجرة يسير الراكب الجواد المضمر السريع مائة سنة ما يقطعها ‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏\nوروياه في ‏\"‏الصحيحين‏\"‏ أيضاً من رواية أبي هريرة رضي الله عنه قال‏:‏ ‏\"‏يسير الراكب في سورة في ظلها سنة ما يقطعها‏\"‏‏.‏",
+        "heading": "باب بيان ما أعد الله للمؤمنين في الجنة"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"There is a tree in Jannah that is so huge that if a rider of a swift horse has to cover its distance from one end to another in one hundred years, he will not be able to do so.\"\nAnother narration from Abu Hurairah (May Allah be pleased with him) is: The Messenger of Allah (ﷺ) said, \"A rider will not be able to cross its (the tree's) shade even after travelling for one hundred years.\"\n[Al-Bukhari and Muslim]",
+        "heading": "Chapter: Some of the Bounties which Allah has prepared for the Believers in Paradise",
+        "narrator": "Abu Sa'id Al-Khudri (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "19",
+        "arabic": "كتاب الاستغفار",
+        "english": "The Book of Forgiveness"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1886",
+      "inBookRef": "Book 19, Hadith 18",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1887,
+      "hadithNumber": "1887",
+      "chapterId": "19",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه عن النبي صلى الله عليه وسلم قال‏:‏ ‏\"‏إن أهل الجنة ليتراءون أهل الغرف من فوقهم كما تراءون الكوكب الدري الغابر في الأفق من المشرق أو المغرب لتفاضل ملا بينهم‏\"‏ قالوا‏:‏ يا رسول الله، تلك منازل الأنبياء لا يبلغها غيرهم‏؟‏ قال‏:‏ “بلى والذي نفسي بيده رجال آمنوا بالله وصدقوا المرسلين‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "باب بيان ما أعد الله للمؤمنين في الجنة"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"The dwellers of Jannah will look at those in the upper abodes above them as you look at a shining star which remains in the eastern or western horizon; such will be the difference in superiority which some of them have over others.\" The Messenger of Allah (ﷺ) was asked: \"Will those be the dwellings of the Prophets which no one else will be able to reach?\" He (ﷺ) replied, \"Yes, but by Him in Whose Hand my soul is! men who believed in Allah and acknowledged the truthfulness of the Messengers will reach them.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Some of the Bounties which Allah has prepared for the Believers in Paradise",
+        "narrator": "Abu Sa'id Al-Khudri (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "19",
+        "arabic": "كتاب الاستغفار",
+        "english": "The Book of Forgiveness"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1887",
+      "inBookRef": "Book 19, Hadith 19",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1888,
+      "hadithNumber": "1888",
+      "chapterId": "19",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏لقاب قوس في الجنة خير مما تطلع عليه الشمس أو تغرب‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "باب بيان ما أعد الله للمؤمنين في الجنة"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"A space in Jannah equal to the distance between the middle and the end of a bow will be better than all that upon which the sun rises and sets.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Some of the Bounties which Allah has prepared for the Believers in Paradise",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "19",
+        "arabic": "كتاب الاستغفار",
+        "english": "The Book of Forgiveness"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1888",
+      "inBookRef": "Book 19, Hadith 20",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1889,
+      "hadithNumber": "1889",
+      "chapterId": "19",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أنس رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏إن في الجنة سوقاً يأتونها كل جمعة‏.‏ فتهب ريح الشمال، فتحثوا في وجوههم وثيابهم، فيزدادون حسناً وجمالاً فيرجعون إلى أهليهم، وقد ازدادوا حسناً وجمالاً، فيقول لهم أهلوهم‏:‏ والله لقد ازددتم حسناً وجمالاً‏!‏ فيقولون‏:‏ وأنتم والله لقد ازددتم بعدنا حسناً وجمالاً‏!‏‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "باب بيان ما أعد الله للمؤمنين في الجنة"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"In Jannah there is a market to which the people will come every Friday. The northern wind will blow and shower fragrance on their faces and clothes and, consequently, it will enhance their beauty and loveliness. They will then return to their wives who will also have increased in their beauty and loveliness, and their families will say to them: 'We swear by Allah that you have been increased in beauty and loveliness since leaving us.' Thereupon they will reply: 'We swear by Allah that you have also been increased in beauty and loveliness since we left you.\"'\n[Muslim].",
+        "heading": "Chapter: Some of the Bounties which Allah has prepared for the Believers in Paradise",
+        "narrator": "Anas (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "19",
+        "arabic": "كتاب الاستغفار",
+        "english": "The Book of Forgiveness"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1889",
+      "inBookRef": "Book 19, Hadith 21",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1890,
+      "hadithNumber": "1890",
+      "chapterId": "19",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن سهل بن سعد رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏إن أهل الجنة ليتراءون الغرف في الجنة كما تتراءون الكوكب في السماء‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "باب بيان ما أعد الله للمؤمنين في الجنة"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"The dwellers of Jannah will see the upper abodes of Jannah as you see the stars in the sky.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Some of the Bounties which Allah has prepared for the Believers in Paradise",
+        "narrator": "Sahl bin Sa'd (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "19",
+        "arabic": "كتاب الاستغفار",
+        "english": "The Book of Forgiveness"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1890",
+      "inBookRef": "Book 19, Hadith 22",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1891,
+      "hadithNumber": "1891",
+      "chapterId": "19",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه رضي الله عنه قال‏:‏ شهدت من النبي صلى الله عليه وسلم مجلساً وصف فيه الجنة حتى انتهى، ثم قال في آخر حديثه‏:‏ ‏ \"‏فيها مالا عين رأت، ولا أذن سمعت، ولا خطر على قلب بشر‏\"‏ ثم قرأ ‏{‏تتجافى جنوبهم عن المضاجع‏}‏ إلى قوله تعالى‏:‏ ‏{‏فلا تعلم نفس ما أخفي لهم من قرة أعين‏}‏‏.‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "باب بيان ما أعد الله للمؤمنين في الجنة"
+      },
+      "english": {
+        "hadith": "I was in the company of the Prophet (ﷺ). He gave a description of Jannah and concluded with these words, \"There will be bounties which no eye has seen, no ear has heard and no human heart has ever perceived.\" He (ﷺ) then recited this Verse:\n\"Their sides forsake their beds, to invoke their Rubb in fear and hope, and they spend (in charity in Allah's Cause) out of what We have bestowed on them. No person knows what is kept hidden for them of joy...\" (32:16,17)\n[Al-Bukhari].",
+        "heading": "Chapter: Some of the Bounties which Allah has prepared for the Believers in Paradise",
+        "narrator": "Sahl bin Sa'd (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "19",
+        "arabic": "كتاب الاستغفار",
+        "english": "The Book of Forgiveness"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1891",
+      "inBookRef": "Book 19, Hadith 23",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1892,
+      "hadithNumber": "1892",
+      "chapterId": "19",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي سعيد وأبي هريرة رضي الله عنهما أن رسول الله صلى الله عليه وسلم قال‏:‏ “إذا دخل أهل الجنة - الجنة- ينادي مناد‏:‏ إن لكم أن تحيوا، فلا تموتوا أبداً، وإن لكم أن تصحوا، فلا تسقموا أبداً، وإن لكم أن تشبوا فلا تهرموا أبداً، وإن لكم أن تنعموا، فلا تبأسوا أبداً‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "باب بيان ما أعد الله للمؤمنين في الجنة"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"When the dwellers of Jannah enter Jannah, an announcer will call: (You have a promise from Allah that) you will live therein and you will never die; you will stay healthy therein and you will never fall ill; you will stay young and you will never become old; you will be under a constant bliss and you will never feel miserable.\"\n[Muslim].",
+        "heading": "Chapter: Some of the Bounties which Allah has prepared for the Believers in Paradise",
+        "narrator": "Abu Sa'id and Abu Hurairah (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "19",
+        "arabic": "كتاب الاستغفار",
+        "english": "The Book of Forgiveness"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1892",
+      "inBookRef": "Book 19, Hadith 24",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1893,
+      "hadithNumber": "1893",
+      "chapterId": "19",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏إن أدنى مقعد أحدكم من الجنة أن يقول له‏:‏ تمن فيتمنى ويتمنى، فيقول له‏:‏ هل تمنيت‏؟‏ فيقول‏:‏ نعم، فيقول له‏:‏ فإن لك ما تمنيت ومثله معه‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "باب بيان ما أعد الله للمؤمنين في الجنة"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"The lowest place of any of you in Jannah will be that Allah will tell him to express his wish. He will wish and wish again. Allah will then ask him: 'Have you expressed your wish?' He will answer: 'Yes, I have.' Allah will say: 'You will have what you have wished for and the like thereof along with it.\"'\n[Muslim].",
+        "heading": "Chapter: Some of the Bounties which Allah has prepared for the Believers in Paradise",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "19",
+        "arabic": "كتاب الاستغفار",
+        "english": "The Book of Forgiveness"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1893",
+      "inBookRef": "Book 19, Hadith 25",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1894,
+      "hadithNumber": "1894",
+      "chapterId": "19",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي سعيد الخدري رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏إن الله عز وجل يقول لأهل الجنة‏:‏ يا أهل الجنة، فيقولون ‏:‏ لبيك ربنا وسعديك، والخير في يديك فيقول‏:‏ هل رضيتم‏؟‏ فيقولون‏:‏ وما لنا لا نرضى يا ربنا وقد أعطيتنا مالم تعط أحداً من خلقك‏!‏ فيقول‏:‏ ألا أعطيكم أفضل من ذلك فيقولون‏:‏ وأي شيء أفضل من ذلك‏؟‏ فيقول‏:‏ أحل عليكم رضواني، فلا أسخط عليكم بعده أبداً‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "باب بيان ما أعد الله للمؤمنين في الجنة"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Allah, the Rubb of honour and glory, will say to the inhabitants of Jannah: 'O inhabitants of Jannah!' They will respond: 'Here we are! At Your service, O our Rubb. All good is in Your Hand!' He will ask them: 'Are you pleased?' They will reply: 'Why should we not be pleased, O Rubb, when You have given us what You have not given to any of Your creatures?' Allah will say: 'Shall I not give you something better than that?' They will ask: 'O Rubb! What can be better than that?' Allah will say: 'I shall bestow My Pleasure upon you and I shall never be displeased with you.\"'\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Some of the Bounties which Allah has prepared for the Believers in Paradise",
+        "narrator": "Abu Sa'id Al-Khudri (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "19",
+        "arabic": "كتاب الاستغفار",
+        "english": "The Book of Forgiveness"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1894",
+      "inBookRef": "Book 19, Hadith 26",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1895,
+      "hadithNumber": "1895",
+      "chapterId": "19",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن جرير بن عبد الله رضي الله عنه قال‏:‏ كنا عند رسول الله صلى الله عليه وسلم فنظر إلى القمر ليلة البدر، وقال‏:‏ ‏ \"‏إنكم سترون ربكم عياناً كما ترون هذا القمر، لا تضامون في رؤيته‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏ ‏.‏",
+        "heading": "باب بيان ما أعد الله للمؤمنين في الجنة"
+      },
+      "english": {
+        "hadith": "We were sitting with the Messenger of Allah (ﷺ) when he looked at the full moon and observed, \"You shall see your Rubb in the Hereafter as you are seeing this moon; and you will not feel the slightest inconvenience in seeing Him.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Some of the Bounties which Allah has prepared for the Believers in Paradise",
+        "narrator": "Jarir bin 'Abdullah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "19",
+        "arabic": "كتاب الاستغفار",
+        "english": "The Book of Forgiveness"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1895",
+      "inBookRef": "Book 19, Hadith 27",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1896,
+      "hadithNumber": "1896",
+      "chapterId": "19",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن صهيب رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏\"‏إذا دخل أهل الجنة -الجنة- يقول الله تبارك وتعالى‏:‏ تريدون شيئاً أزيدكم‏؟‏ فيقولون‏:‏ ألم تبيض وجوهنا‏؟‏ ألم تدخلنا الجنة وتنجنا من النار‏؟‏ فيكشف الحجاب، فما أعطو شيئاً أحب إليهم من النظر إلى ربهم‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏\nقال الله تعالى‏:‏ ‏{‏إن الذين آمنوا وعملوا الصالحات يهديهم ربهم بإيمانهم تجري من تحتهم الأنهار في جنات النعيم* دعواهم فيها سبحانك اللهم وتحيتهم فيها سلام وآخر دعواهم أن الحمد لله رب العالمين‏}‏ ‏(‏‏(‏يونس‏:‏9،10‏)‏‏)‏‏.‏\nالحمد لله الذي هدانا لهذا وما كنا لنهتدى لولا أن هدانا الله‏.‏ اللهم صل على محمد وعلى آل محمد، كما صليت على إبراهيم وعلى آل إبراهيم ، وبارك على محمد، وعلى آل محمد، كما باركت على إبراهيم وعلى آل إبراهيم ، إنك حميد مجيد‏.‏\nقال مؤلفه رضي الله عنه ‏:‏ ‏\"‏ فرغت منه يوم الاثنين رابع شهر رمضان سنة سبعين وستمائة‏\"‏‏.‏",
+        "heading": "باب بيان ما أعد الله للمؤمنين في الجنة"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"When the inhabitants of Jannah enter Jannah, Allah, the Glorious and Exalted, will say to them: 'Do you wish me to give you anything more?' They will reply: 'Have You not made our faces bright? Have You not brought us into Jannah and delivered us from the Hell?' And Allah will remove the Veil. The (dwellers of Jannah) will feel that they have not been awarded anything dearer to them than looking at their Rubb.\"\n[Muslim].\nAllah, the Exalted, says:\n\"Verily, those who believe and do deeds of righteousness, their Rubb will guide them through their Faith; under them will flow rivers in the Gardens of Delight (Jannah). Their way of request therein will be Subhanaka Allahumma (Glory to You, O Allah!) and Salam (peace, safety from evil) will be their greetings therein (Jannah)! and the close of their request will be: Al-hamdu lillahi Rabbil-'Alamin [All the praises and thanks are to Allah, the Rubb of 'Alamin (mankind, jinn and all that exists)].\" (10:9,10)",
+        "heading": "Chapter: Some of the Bounties which Allah has prepared for the Believers in Paradise",
+        "narrator": "Suhaib (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "19",
+        "arabic": "كتاب الاستغفار",
+        "english": "The Book of Forgiveness"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1896",
+      "inBookRef": "Book 19, Hadith 28",
+      "gradeArabic": ""
+    }
+  ]
+}

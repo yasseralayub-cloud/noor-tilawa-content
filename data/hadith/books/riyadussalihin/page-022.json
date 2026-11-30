@@ -1,0 +1,1265 @@
+{
+  "book": {
+    "slug": "riyadussalihin",
+    "name": "Riyad as-Salihin",
+    "arabicName": "رياض الصالحين",
+    "languagePair": "arabic_english",
+    "hadithCount": 1896
+  },
+  "page": 22,
+  "perPage": 50,
+  "total": 1896,
+  "totalPages": 38,
+  "hadiths": [
+    {
+      "id": 1051,
+      "hadithNumber": "1051",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "- وعن جرير بن عبد الله البجلي رضي الله عنه قال‏:‏ كنا عند النبي صلى الله عليه وسلم، فنظر إلى القمر ليلة البدر فقال‏:‏ ‏\"‏إنكم سترون ربكم كما ترون هذا القمر، لاتضامون في رؤيته، فإن استطعتم أن لا تغلبو على صلاة قبل طلوع الشمس، وقبل غروبها فافعلوا‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏ ‏(‏‏(‏وفي رواية‏:‏ ‏\"‏فنظر إلى القمر ليلة أربع عشرة‏\"‏‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل صلاة الصبح والعصر"
+      },
+      "english": {
+        "hadith": "We were sitting with the Messenger of Allah (ﷺ) when he looked at the full moon and observed, \"You will see your Rubb in the Hereafter as you see this moon having no difficulty in seeing it. So try your best to perform the prayers before the rising of the sun and that before its setting.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Excellence of the Morning (Fajr) and 'Asr Prayers",
+        "narrator": "Jarir bin 'Abdullah Al-Bajali (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1051",
+      "inBookRef": "Book 8, Hadith 61",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1052,
+      "hadithNumber": "1052",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن بريدة رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏‏ \"‏من ترك صلاة العصر فقد حبط عمله‏\"‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل صلاة الصبح والعصر"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"He who misses the 'Asr Salat (deliberately), his deeds will be rendered nul and void.\"\n[Al- Bukhari].",
+        "heading": "Chapter: Excellence of the Morning (Fajr) and 'Asr Prayers",
+        "narrator": "Buraidah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1052",
+      "inBookRef": "Book 8, Hadith 62",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1053,
+      "hadithNumber": "1053",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن أبي هريرة رضي الله عنه أن النبي صلى الله عليه وسلم قال‏:‏ ‏ \"‏ من غدا إلى المسجد أو راح، أعد الله له في الجنة نزلا كلما غدا أو راح‏\"‏‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل المشي إلى المساجد‏:‏"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"He who goes to the mosque in the morning or in the evening, Allah prepares for him a place in Jannah whenever he goes to the mosque in the morning and returns from it in the evening.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: The Excellence of Proceeding towards the Mosque Walking",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1053",
+      "inBookRef": "Book 8, Hadith 63",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1054,
+      "hadithNumber": "1054",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه أن النبي صلى الله عليه وسلم قال‏:‏‏ \"‏من تطهر في بيته، ثم مضى إلى بيت من بيوت الله، ليقضي فريضة من فرائض الله كانت خطواته، إحداها تحط خطيئة، والأخرى ترفع درجة‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل المشي إلى المساجد‏:‏"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"He who purifies (performs Wudu') himself in his house and then walks to one of the houses of Allah (mosque) for performing an obligatory Salat, one step of his will wipe out his sins and another step will elevate his rank (in Jannah).\"\n[Muslim].",
+        "heading": "Chapter: The Excellence of Proceeding towards the Mosque Walking",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1054",
+      "inBookRef": "Book 8, Hadith 64",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1055,
+      "hadithNumber": "1055",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "-وعن أبي بن كعب رضي الله عنه قال‏:‏ كان رجل من الأنصار لا أعلم أحدًا أبعد من المسجد منه، وكانت لا تخطئه صلاة‏!‏ فقيل له‏:‏ لو اشتريت حمارًا تركبه في الظلماء وفي الرمضاء قال‏:‏ ما يسرني أن منزلي إلى جنب المسجد إني أريد أن يكتب لي ممشاي إلى المسجد، ورجوعي إذا رجعت إلى أهلي، فقال رسول الله صلى الله عليه وسلم‏:‏ ‏ \"‏قد جمع الله لك ذلك كله‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل المشي إلى المساجد‏:‏"
+      },
+      "english": {
+        "hadith": "There was a man of the Ansar whose house was the farthest from the mosque. As far as I know, he never missed Salat (in congregation). It was said to him: \"If you buy a donkey, you may ride upon it in the dark nights and in the hot days.\" He said: \"I do not like that my house should be situated close to the mosque. I desire that my walking towards the mosque and returning home be recorded to my credit.\" Upon this the Messenger of Allah (ﷺ) said, \"Allah has gathered all (rewards) for you.\"\n[Muslim].",
+        "heading": "Chapter: The Excellence of Proceeding towards the Mosque Walking",
+        "narrator": "Ubayy bin Ka'b (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1055",
+      "inBookRef": "Book 8, Hadith 65",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1056,
+      "hadithNumber": "1056",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن جابر رضي الله عنه قال‏:‏ خلت البقاع حول المسجد فأراد بنو سلمة أن ينتقلوا قرب المسجد، فبلغ ذلك النبي صلى الله عليه وسلم فقال لهم‏:‏ ‏\"‏بلغني أنكم تريدون أن تنتقلوا قرب المسجد‏؟‏ قالوا‏:‏ نعم يا رسول الله قد أردنا ذلك، فقال‏:‏ ‏\"‏ بني سلمة دياركم تكتب آثاركم، دياركم تكتب آثاركم‏\"‏ فقالوا‏:‏ ما يسرنا أنا كنا تحولنا‏\"‏ ‏(‏‏(‏رواه مسلم، وروى البخاري معناه من رواية أنس‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل المشي إلى المساجد‏:‏"
+      },
+      "english": {
+        "hadith": "There were some plots of land lying vacant around the mosque. The people of Banu Salamah decided to move to this land and come nearer to the mosque. The Messenger of Allah (ﷺ) heard about it and said to them, \"I have heard that you intend to move near the mosque.\" They said: \"Yes, O Messenger of Allah! We have decided to do that.\" Thereupon the Messenger of Allah (ﷺ) said, \"O Banu Salamah! Stay in your houses, because your footprints (when you come to the mosque) will be recorded.\" He said this twice. They said: \"We would not have liked it, had we moved near the mosque.\"\n[Muslim].",
+        "heading": "Chapter: The Excellence of Proceeding towards the Mosque Walking",
+        "narrator": "Jabir (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1056",
+      "inBookRef": "Book 8, Hadith 66",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1057,
+      "hadithNumber": "1057",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي موسى الأشعري رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ ‏ \"‏إن أعظم الناس أجرًا في الصلاة أبعدهم إليها ممشى، فأبعدهم، والذي ينتظر الصلاة حتى يصليها مع الإمام أعظم أجرًا من الذي يصليها ثم ينام‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل المشي إلى المساجد‏:‏"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"The person who will receive the highest reward for Salat (prayer) is the one who comes to perform it in the mosque from the farthest distance. And he who waits for Salat to perform it with the Imam (in congregation) will have a greater reward than the one who observes it alone and then goes to sleep.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: The Excellence of Proceeding towards the Mosque Walking",
+        "narrator": "Abu Musa (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1057",
+      "inBookRef": "Book 8, Hadith 67",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1058,
+      "hadithNumber": "1058",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن بريدة رضي الله عنه عن النبي صلى الله عليه وسلم ‏:‏ ‏ \"‏بشروا المشائين في الظلم إلى المساجد بالنور التام يوم القيامة‏\"‏ ‏(‏‏(‏رواه أبو داود والترمذي‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل المشي إلى المساجد‏:‏"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Convey glad tidings to those who walk to the mosque in the darkness. For they will be given full light on the Day of Resurrection.\"\n[At-Tirmidhi and Abu Dawud].",
+        "heading": "Chapter: The Excellence of Proceeding towards the Mosque Walking",
+        "narrator": "Buraidah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1058",
+      "inBookRef": "Book 8, Hadith 68",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1059,
+      "hadithNumber": "1059",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏\"‏ألا أدلكم على ما يمحو الله به الخطايا، ويرفع به الدرجات‏؟‏ ‏\"‏ قالوا بلى يا رسول الله‏.‏ قال‏:‏ ‏\"‏إسباغ الوضوء على المكاره، وكثرة الخطا إلى المساجد، وانتظار الصلاة بعد الصلاة، فذلكم الرباط، فذلكم الرباط‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل المشي إلى المساجد‏:‏"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Shall I not tell you something by which Allah effaces the sins and elevates the ranks (in Jannah).\" The Companions said: \"Yes (please tell us), O Messenger of Allah.\" He said, \"Performing the Wudu' properly in spite of difficult circumstances, walking with more paces to the mosque, and waiting for the next Salat (prayer) after a observing Salat; and that is Ar-Ribat, and that is Ar-Ribat.\"\n[Muslim].",
+        "heading": "Chapter: The Excellence of Proceeding towards the Mosque Walking",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1059",
+      "inBookRef": "Book 8, Hadith 69",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1060,
+      "hadithNumber": "1060",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي سعيد الخدري رضي الله عنه عن النبي صلى الله عليه وسلم قال‏:‏ ‏\"‏إذا رأيتم الرجل يعتاد المساجد فاشهدوا له بالإيمان، قال الله عز وجل ‏{‏إنما يعمر مساجد الله من آمن بالله واليوم الآخر‏}‏ ‏(‏‏(‏الآية‏.‏ رواه الترمذي وقال حديث حسن‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل المشي إلى المساجد‏:‏"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"When you see a man frequenting the mosque, testify that he is a believer because Allah says: 'Allah's mosques are visited only by those who believe in Allah and the Last Day.\"'\n[At-Tirmidhi].",
+        "heading": "Chapter: The Excellence of Proceeding towards the Mosque Walking",
+        "narrator": "Abu Sa'id Al-Khudri (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1060",
+      "inBookRef": "Book 8, Hadith 70",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1061,
+      "hadithNumber": "1061",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏لا يزال أحدكم في صلاة مادامت الصلاة تحبسه لا يمنعه أن ينقلب إلى أهله إلا الصلاة‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏",
+        "heading": "- باب فضل انتظار الصلاة‏:‏"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Everyone among you will be deemed to be occupied in Salat (prayer) constantly so long as Salat (the prayer) detains him (from worldly concerns), and nothing prevents him from returning to his family but Salat.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: The Excellence of waiting for As-Salat (The Prayer)",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1061",
+      "inBookRef": "Book 8, Hadith 71",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1062,
+      "hadithNumber": "1062",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه أن رسول الله صلى الله عليه وسلم قال‏:‏ الملائكة تصلي على أحدكم ما دام في مصلاه الذي صلى فيه ما لم يحدث تقول اللهم اغفر له اللهم ارحمه‏\"‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏",
+        "heading": "- باب فضل انتظار الصلاة‏:‏"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"The angels supplicate in favour of one of you so long as he remains in the place where he has performed Salat (prayer) in a state of Wudu'. They (the angels) say: 'O Allah! Forgive him, O Allah! Have mercy on him.\"'\n[Al- Bukhari].",
+        "heading": "Chapter: The Excellence of waiting for As-Salat (The Prayer)",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1062",
+      "inBookRef": "Book 8, Hadith 72",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1063,
+      "hadithNumber": "1063",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أنس رضي الله عنه أن رسول الله صلى الله عليه وسلم أخر ليلة صلاة العشاء إلى شطر الليل ثم أقبل علينا بوجهه بعدما صلى فقال‏:‏ ‏ \"‏صلى الناس ورقدوا ولم تزالوا في صلاة منذ انتظرتموها‏\"‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏",
+        "heading": "- باب فضل انتظار الصلاة‏:‏"
+      },
+      "english": {
+        "hadith": "Once the Messenger of Allah (ﷺ) delayed the night prayer ('Isha') till midnight. He (ﷺ) turned to us after Salat (prayer) and said, \"The people slept after performing their Salat, but you who waited, will be accounted as engaged in Salat throughout the period of your waiting.\"\n[Al-Bukhari].",
+        "heading": "Chapter: The Excellence of waiting for As-Salat (The Prayer)",
+        "narrator": "Anas (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1063",
+      "inBookRef": "Book 8, Hadith 73",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1064,
+      "hadithNumber": "1064",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن عمر رضي الله عنهما أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏\"‏صلاة الجماعة أفضل من صلاة الفذ بسبع وعشرين درجة‏)‏‏)‏‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏",
+        "heading": "- باب فضل صلاة الجماعة"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Salat in congregation is twenty-seven times more meritorious than a Salat performed individually.\"\n[Al- Bukhari and Muslim].",
+        "heading": "Chapter: The Excellence of Performing Salat (Prayers) in Congregation",
+        "narrator": "Ibn 'Umar (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1064",
+      "inBookRef": "Book 8, Hadith 74",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1065,
+      "hadithNumber": "1065",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏ \"‏صلاة الرجل في جماعة تُضعَّف على صلاته في بيته وفي سوقه خمسًا وعشرين ضعفًا، وذلك أنه إذا توضأ فأحسن الوضوء، ثم خرج إلى المسجد، لا يخرجه إلا الصلاة، لم يخطُ خطوة إلا رفعت له بها درجة، وحطت عنه بها خطيئة، فإذا صلى لم تزل الملائكة تصلي عليه ما دام في مصلاه، ما لم يحدث، تقول اللهم صلِّ عليه، اللهم ارحمه‏.‏ ولا يزال في صلاة ما انتظر الصلاة‏\"‏ ‏(‏‏(‏متفق عليه‏.‏ وهذا لفظ البخاري‏)‏‏)‏",
+        "heading": "- باب فضل صلاة الجماعة"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"A man's Salat in congregation is twenty-five times more rewarding than his Salat at home or in his shop, and that is because when he performs his Wudu' properly and proceeds towards the mosque with the purpose of performing Salat in congregation, he does not take a step without being raised a degree (in rank) for it and having a sin remitted for it, till he enters the mosque. When he is performing Salat, the angels continue to invoke Blessings of Allah on him as long as he is in his place of worship in a state of Wudu'. They say: 'O Allah! Have mercy on him! O Allah! Forgive him.' He is deemed to be engaged in Salat as long as he waits for it.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: The Excellence of Performing Salat (Prayers) in Congregation",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1065",
+      "inBookRef": "Book 8, Hadith 75",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1066,
+      "hadithNumber": "1066",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه قال‏:‏ أتى النبي صلى الله عليه وسلم رجل أعمي، فقال‏:‏ يا رسول الله، ليس لي قائد يقودني إلى المسجد، فسأل رسول الله صلى الله عليه وسلم أن يرخص له فيصلي في بيته، فرخص له، فلما ولى دعاه فقال له‏:‏ ‏\"‏هل تسمع النداء بالصلاة‏؟‏ ‏\"‏ قال نعم، قال‏:‏ ‏\"‏فأجب‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل صلاة الجماعة"
+      },
+      "english": {
+        "hadith": "A blind man came to the Messenger of Allah (ﷺ) and said: \"O Messenger of Allah! I have no one to guide me to the mosque.\" He, therefore, sought his permission to perform Salat (prayer) in his house. He (ﷺ) granted him permission. When the man turned away, he called him back, and said, \"Do you hear the Adhan (call to prayer)?\" He replied in the affirmative. The Messenger of Allah (ﷺ) then directed him to respond to it.\n[Muslim].",
+        "heading": "Chapter: The Excellence of Performing Salat (Prayers) in Congregation",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1066",
+      "inBookRef": "Book 8, Hadith 76",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1067,
+      "hadithNumber": "1067",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عبد الله- وقيل‏:‏ عمرو بن قيس المعروف بابن أم مكتوم المؤذن رضي الله عنه أنه قال‏:‏ يا رسول الله إن المدينة كثيرة الهوام والسباع‏.‏ فقال رسول الله صلى الله عليه وسلم ‏:‏ ‏\"‏تسمع حي على الصلاة، حي على الفلاح، فحيهلا‏\"‏ ‏(‏‏(‏رواه أبو داود بإسناد حسن‏.‏ (12)",
+        "heading": "- باب فضل صلاة الجماعة"
+      },
+      "english": {
+        "hadith": "I said to the Messenger of Allah (ﷺ): \"There are many poisonous insects and wild beasts in Al-Madinah, and I am blind. Please grant me permission to perform Salat at home.\" He (ﷺ) enquired whether he could hear the call: Hayya 'alas-Salah; Hayya 'alal-Falah (Come to the prayer, come to the salvation). When he replied in affirmative, the Messenger of Allah (ﷺ) directed him to come (to mosque) for prayer.\"\n[Abu Dawud].",
+        "heading": "Chapter: The Excellence of Performing Salat (Prayers) in Congregation",
+        "narrator": "'Abdullah bin Umm Maktum, the Mu'adhdhin (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1067",
+      "inBookRef": "Book 8, Hadith 77",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1068,
+      "hadithNumber": "1068",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏والذي نفسي بيده، لقد هممت أن آمر بحطب فيحتطب، ثم آمر بالصلاة فيؤذن لها، ثم آمر رجلا فيؤم الناس، ثم أخالف إلى رجال فأحرق عليهم بيوتهم‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏",
+        "heading": "- باب فضل صلاة الجماعة"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"By Him in Whose Hand my life is, I sometimes thought of giving orders for firewood to be collected, then for proclaiming the Adhan for Salat. Then I would appoint an Imam to lead Salat, and then go to the houses of those who do not come to perform Salat in congregation, and set fire to their houses on them.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: The Excellence of Performing Salat (Prayers) in Congregation",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1068",
+      "inBookRef": "Book 8, Hadith 78",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1069,
+      "hadithNumber": "1069",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن مسعود رضي الله عنه قال‏:‏ من سره أن يلقى الله تعالى غدًا مسلمًا، فليحافظ على هؤلاء الصلوات، حيث ينادى بهن، فإن الله شرع لنبيكم صلى الله عليه وسلم سنن الهدى، وإنهن من سنن الهدى، ولو أنكم صليتم في بيوتكم كما يصلي هذا المتخلف في بيته لتركتم سنة نبيكم، ولو تركتم سنة نبيكم لضللتم، ولقد رأيتنا وما يتخلف عنها إلا منافق معلوم النفاق، ولقد كان الرجل يؤتى به، يهادى بين الرجلين حتى يقام في الصف‏.‏ ‏(‏‏(‏رواه مسلم وفي رواية له قال‏:‏ إن رسول الله صلى الله عليه وسلم علمنا سنن الهدى، وإن من الهدى الصلاة في المسجد الذي يؤذن فيه‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل صلاة الجماعة"
+      },
+      "english": {
+        "hadith": "He who likes to meet Allah tomorrow (i.e., on the Day of Requital) as a Muslim, should take care and observe the Salat when the Adhan is announced for them. Allah has expounded to your Prophet (ﷺ) the ways of right guidance, and these (the prayers) are part of the right guidance. If you have to perform Salat in your houses, as this man who stays away (from the mosque) and performs Salat in his house, you will abandon the Sunnah (practice) of your Prophet (ﷺ), and the departure from the Sunnah of your Prophet (ﷺ) will lead you astray. I have seen the time when no one stayed behind except a well-known hypocrite. I also saw that a man was brought swaying (on account of weakness) between two men till he was set up in a row (in the mosque).\n[Muslim].",
+        "heading": "Chapter: The Excellence of Performing Salat (Prayers) in Congregation",
+        "narrator": "Ibn Mas'ud (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1069",
+      "inBookRef": "Book 8, Hadith 79",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1070,
+      "hadithNumber": "1070",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي الدرداء رضي الله عنه قال‏:‏ سمعت رسول الله صلى الله عليه وسلم يقول‏:‏ ‏ \"‏ما من ثلاثة في قرية ولا بدو لا تقام فيهم الصلاة إلا قد استحوذ عليهم الشيطان‏.‏ فعليكم بالجماعة، فإنما يأكل الذئب من الغنم القاصية‏\"‏ ‏(‏‏(‏رواه أبو داود بإسناد حسن‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل صلاة الجماعة"
+      },
+      "english": {
+        "hadith": "I heard the Messenger of Allah (ﷺ) saying, \"If three men in a village or in the desert, make no arrangement for Salat in congregation, Satan must have certainly overcome them. So observe Salat in congregation, for the wolf eats up a solitary sheep that stays far from the flock.\"\n[Abu Dawud].",
+        "heading": "Chapter: The Excellence of Performing Salat (Prayers) in Congregation",
+        "narrator": "Abud-Darda' (May Allah be pleased with him)reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1070",
+      "inBookRef": "Book 8, Hadith 80",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1071,
+      "hadithNumber": "1071",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن عثمان بن عفان رضي الله عنه قال‏:‏ سمعت رسول الله صلى الله عليه وسلم يقول‏:‏ ‏\"‏من صلى العشاء في جماعة، فكأنما قام نصف الليل ومن صلى الصبح في جماعة، فكانما صلى الليل كله‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏\nوفي رواية الترمذي عن عثمان بن عفان رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏\"‏من شهد العشاء في جماعة كان له قيام نصف ليلة، ومن شهد العشاء والفجر في جماعة، كان له كقيام ليلة‏\"‏ ‏(‏‏(‏قال الترمذي حديث حسن صحيح‏)‏‏)‏",
+        "heading": "- باب الحث على حضور الجماعة في الصبح والعشاء"
+      },
+      "english": {
+        "hadith": "I heard the Messenger of Allah (ﷺ) saying: \"One who performs 'Isha' prayer in congregation, is as if he has performed Salat for half of the night. And one who performs the Fajr prayer in congregation, is as if he has performed Salat the whole night.\"\n[Muslim]\nThe narration of At-Tirmidhi says: 'Uthman bin Affan (May Allah be pleased with him) narrated that he had heard the Messenger of Allah (ﷺ) saying: \"He who attends 'Isha' in congregation, is as if he has performed Salat for half of the night; and he who attends 'Isha' and Fajr prayers in congregation, is as if he has performed Salat for the whole night.\"",
+        "heading": "Chapter: Urging to Observe 'Isha' and Fajr Prayers in Congregation",
+        "narrator": "'Uthman bin 'Affan (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1071",
+      "inBookRef": "Book 8, Hadith 81",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1072,
+      "hadithNumber": "1072",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏ولو يعلمون ما في العتمة والصبح لأتوهما ولو حبوًا‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏ وقد سبق بطوله‏.‏",
+        "heading": "- باب الحث على حضور الجماعة في الصبح والعشاء"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"If they knew the merits of Salat after nightfall ('Isha') and the morning (Fajr) Salat, they would come to them even if they had to crawl to do so.\"\n[Al-Bukhari and Muslim]\nThis is part of a long Hadith which has already been mentioned. See Hadith No. 1033.",
+        "heading": "Chapter: Urging to Observe 'Isha' and Fajr Prayers in Congregation",
+        "narrator": "Abu Hurairah (May Allah be pleased with him)reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1072",
+      "inBookRef": "Book 8, Hadith 82",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1073,
+      "hadithNumber": "1073",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏ \"‏ليس صلاة أثقل على المنافقين من صلاة الفجر والعشاء ولو يعلمون ما فيهما لأتوهما ولو حبوًا‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب الحث على حضور الجماعة في الصبح والعشاء"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"No Salat is more burdensome to the hypocrites than the Fajr (dawn) prayer and the 'Isha' (night) prayer; and if they knew their merits, they would come to them even if they had to crawl to do so.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Urging to Observe 'Isha' and Fajr Prayers in Congregation",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1073",
+      "inBookRef": "Book 8, Hadith 83",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1074,
+      "hadithNumber": "1074",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن مسعود رضي الله عنه قال‏:‏ سألت رسول الله صلى الله عليه وسلم ‏:‏ أي الأعمال أفضل‏؟‏ قال‏:‏ ‏\"‏الصلاة على أوقتها‏\"‏ قلت‏:‏ ثم أي‏؟‏ قال‏:‏ ‏\"‏بر الوالدين‏\"‏ قلت ثم أي‏؟‏ قال‏:‏ ‏\"‏ الجهاد في سبيل الله‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏",
+        "heading": "- باب الأمر بالمحافظة على الصلوات المكتوبات والنهي الأكيد والوعيد الشديد في تركهن‏:‏"
+      },
+      "english": {
+        "hadith": "I asked the Messenger of Allah (ﷺ): \"Which act is the best?\" He (ﷺ) said, \"As-Salat at their fixed times.\" I asked, \"What next?\" He (ﷺ) said, \"Being dutiful to parents.\" I asked, \"What next?\" He (ﷺ) said, \"Striving (Jihad) in the way of Allah.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Strict Orders for Observance of Obligatory Salat",
+        "narrator": "Ibn Mas'ud (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1074",
+      "inBookRef": "Book 8, Hadith 84",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1075,
+      "hadithNumber": "1075",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن عمر رضي الله عنهما قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ ‏ \"‏ بني الإسلام على خمس‏:‏ شهادة أن لا إله إلا الله وأن محمدًا رسول الله، وإقام الصلاة، وإيتاء الزكاة، وحج البيت، وصوم رمضان‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب الأمر بالمحافظة على الصلوات المكتوبات والنهي الأكيد والوعيد الشديد في تركهن‏:‏"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Islam is based on five (pillars): testifying that there is no true god except Allah and that Muhammad (ﷺ) is His slave and Messenger; performing of Salat (Iqamat-as-Salat); the payment of Zakat; performing Hajj (pilgrimage) to the House [of Allah (Ka'bah)]; and Saum (fasting) during the month of Ramadan.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Strict Orders for Observance of Obligatory Salat",
+        "narrator": "Ibn 'Umar (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1075",
+      "inBookRef": "Book 8, Hadith 85",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1076,
+      "hadithNumber": "1076",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏ \"‏أمرت أن أقاتل الناس حتى يشهدوا أن لا إله إلا الله وأن محمدًا رسول الله، ويقيموا الصلاة ويؤتوا الزكاة، فإذا فعلوا ذلك، عصموا مني دماءهم وأموالهم إلا بحق الإسلام، وحسابهم على الله‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب الأمر بالمحافظة على الصلوات المكتوبات والنهي الأكيد والوعيد الشديد في تركهن‏:‏"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"I have been commanded to fight against the people till they testify La ilaha illAllah (There is no true god except Allah) and that Muhammad (ﷺ) is His slave and Messenger, and to establish As-Salat (Iqamat-as-Salat), and to pay Zakat; and if they do this, then their blood and property are secured except by the rights of Islam, and their accountability is left to Allah.\"\n[Al- Bukhari and Muslim].",
+        "heading": "Chapter: Strict Orders for Observance of Obligatory Salat",
+        "narrator": "Ibn 'Umar (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1076",
+      "inBookRef": "Book 8, Hadith 86",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1077,
+      "hadithNumber": "1077",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن معاذ رضي الله عنه قال‏:‏ بعثني رسول الله صلى الله عليه وسلم إلى اليمن فقال‏:‏ ‏ \"‏إنك تأتي قومًا من أهل الكتاب، فادعهم إلى شهادة أن لا إله إلا الله وأني رسول الله، فإن هم أطاعوا لذلك، فأعلمهم أن الله تعالى افترض عليهم خمس صلوات في كل يوم وليلة، فإن هم أطاعوا لذلك، فأعلمهم أن الله تعالى افترض عليهم صدقة تؤخذ من أغنيائهم فترد على فقرائهم، فإن هم اطاعوا لذلك، فإياك وكرائم أموالهم واتقِ دعوة المظلوم فإنه ليس بينها وبين الله حجاب‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب الأمر بالمحافظة على الصلوات المكتوبات والنهي الأكيد والوعيد الشديد في تركهن‏:‏"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) sent me as a governor to Yemen and (at the time of departure) he instructed me thus: \"You will go to people of the Scripture (i.e., the Jews and the Christians). First of all invite them to testify that La ilaha ill Allah (There is no true god except Allah) and that Muhammad (ﷺ) is His slave and Messenger; and if they accept this, then tell them that Allah has enjoined upon them five Salat (prayers) during the day and night; and if they accept it, then tell them that Allah has made the payment of Zakat obligatory upon them. It should be collected from their rich and distributed among their poor; and if they agree to it, don't take (as a share of Zakat) the best of their properties. Beware of the supplications of the oppressed, for there is no barrier between it and Allah.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Strict Orders for Observance of Obligatory Salat",
+        "narrator": "Mu'adh (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1077",
+      "inBookRef": "Book 8, Hadith 87",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1078,
+      "hadithNumber": "1078",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن جابر رضي الله عنه قال‏:‏ سمعت رسول الله صلى الله عليه وسلم يقول‏:‏ ‏ \"‏إن بين الرجل وبين الشرك والكفر ترك الصلاة‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب الأمر بالمحافظة على الصلوات المكتوبات والنهي الأكيد والوعيد الشديد في تركهن‏:‏"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Between a man and disbelief and paganism is the abandonment of Salat (prayer).\"\n[Muslim].",
+        "heading": "Chapter: Strict Orders for Observance of Obligatory Salat",
+        "narrator": "Jabir (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1078",
+      "inBookRef": "Book 8, Hadith 88",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1079,
+      "hadithNumber": "1079",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن بريدة رضي الله عنه عن النبي صلى الله عليه وسلم قال‏:‏ ‏ \"‏العهد الذي بيننا وبينهم الصلاة، فمن تركها فقد كفر‏\"‏ ‏(‏‏(‏رواه الترمذي وقال‏:‏ حديث حسن صحيح‏)‏‏)‏‏.‏",
+        "heading": "- باب الأمر بالمحافظة على الصلوات المكتوبات والنهي الأكيد والوعيد الشديد في تركهن‏:‏"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"That which differentiates us from the disbelievers and hypocrites is our performance of Salat. He who abandons it, becomes a disbeliever.\"\n[At-Tirmidhi].",
+        "heading": "Chapter: Strict Orders for Observance of Obligatory Salat",
+        "narrator": "Buraidah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1079",
+      "inBookRef": "Book 8, Hadith 89",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1080,
+      "hadithNumber": "1080",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن شقيق بن عبد الله التابعي المتفق على جلالته رحمه الله قال‏:‏ كان أصحاب محمد صلى الله عليه وسلم لا يرون شيئًا من الأعمال تركه كفر غير الصلاة‏.‏ ‏(‏‏(‏رواه الترمذي في كتاب الإيمان بإسناد صحيح‏)‏‏)‏‏.‏",
+        "heading": "- باب الأمر بالمحافظة على الصلوات المكتوبات والنهي الأكيد والوعيد الشديد في تركهن‏:‏"
+      },
+      "english": {
+        "hadith": "The Companions of the Messenger of Allah (ﷺ) did not consider the abandonment of any action as disbelief except neglecting Salat.\n[At- Tirmidhi].",
+        "heading": "Chapter: Strict Orders for Observance of Obligatory Salat",
+        "narrator": "Shaqiq bin 'Abdullah reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1080",
+      "inBookRef": "Book 8, Hadith 90",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1081,
+      "hadithNumber": "1081",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ ‏ \"‏إن أول ما يحاسب به العبد يوم القيامة من عمله صلاته، فإن صلحت، فقد أفلح وأنجح، وإن فسدت، فقد خاب وخسر، فإن انتقص من فريضته شيئًا، قال الرب، عز وجل‏:‏ انظروا هل لعبدي من تطوع، فيكمل منها ما انتقص من الفريضة‏؟‏ ثم يكون سائر أعماله على هذا‏\"‏ ‏(‏‏(‏رواه الترمذي وقال حديث حسن‏)‏‏)‏‏.‏",
+        "heading": "- باب الأمر بالمحافظة على الصلوات المكتوبات والنهي الأكيد والوعيد الشديد في تركهن‏:‏"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"The first of man's deeds for which he will be called to account on the Day of Resurrection will be Salat. If it is found to be perfect, he will be safe and successful; but if it is incomplete, he will be unfortunate and a loser. If any shortcoming is found in the obligatory Salat, the Glorious and Exalted Rubb will command to see whether His slave has offered any voluntary Salat so that the obligatory Salat may be made up by it. Then the rest of his actions will be treated in the same manner.\"\n[At- Tirmidhi].",
+        "heading": "Chapter: Strict Orders for Observance of Obligatory Salat",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1081",
+      "inBookRef": "Book 8, Hadith 91",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1082,
+      "hadithNumber": "1082",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن جابر بن سمرة، رضي الله عنهما، قال‏:‏ خرج علينا رسول الله صلى الله عليه وسلم فقال‏:‏ ‏\"‏ألا تصفون كما تصف الملائكة عند ربها‏؟‏‏\"‏ فقلنا‏:‏ يا رسول الله وكيف تصف الملائكة عند ربها‏؟‏ قال‏:‏ ‏\"‏يتمون الصفوف الأُول، ويتراصون في الصف‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل الصف الأول والأمر بإتمام الصفوف الأُول، وتسويتها والتراص فيها"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) came out to us (once) and said, \"Why do you not stand in rows as the angels do before their Rubb?\" We asked: \"O Messenger of Allah! how do the angels stand in rows before their Rubb?\" He (ﷺ) replied, \"They complete each row beginning with the first and filling all the gaps.\"\n[Muslim].",
+        "heading": "Chapter: The Excellence of Standing in the First Row (In Salat)",
+        "narrator": "Jabir bin Samurah (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1082",
+      "inBookRef": "Book 8, Hadith 92",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1083,
+      "hadithNumber": "1083",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏لو يعلم الناس ما في النداء والصف الأول، ثم لم يجدوا إلا أن يستهموا عليه لاستهموا‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب فضل الصف الأول والأمر بإتمام الصفوف الأُول، وتسويتها والتراص فيها"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"If people came to know the blessing of calling Adhan and the standing in the first row, they could do nothing but would draw lots to secure these privileges.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: The Excellence of Standing in the First Row (In Salat)",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1083",
+      "inBookRef": "Book 8, Hadith 93",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1084,
+      "hadithNumber": "1084",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ ‏ \"‏خير صفوف الرجال أولها، وشرها آخرها، وخير صفوف النساء آخرها، وشرها أولها‏\"‏‏.‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل الصف الأول والأمر بإتمام الصفوف الأُول، وتسويتها والتراص فيها"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"The best of the men's rows (in Salat) is the first row and the worst is the last; but the best of the woman's row is the last and the worst of their rows is the first.\"\n[Muslim].",
+        "heading": "Chapter: The Excellence of Standing in the First Row (In Salat)",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1084",
+      "inBookRef": "Book 8, Hadith 94",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1085,
+      "hadithNumber": "1085",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي سعيد الخدري، رضي الله عنه أن رسول الله صلى الله عليه وسلم رأي في أصحابه تأخرًا، فقال لهم‏:‏ ‏ \"‏تقدموا فَأتموا بي وليأتم بكم مَن بعدكم، لا يزال قوم يتأخرون حتى يؤخرهم الله‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل الصف الأول والأمر بإتمام الصفوف الأُول، وتسويتها والتراص فيها"
+      },
+      "english": {
+        "hadith": "When the Messenger of Allah (ﷺ) perceived a tendency among his Companions to stand in the back rows, he said to them, \"Come forward and be close to me and let those who come after you, follow your lead. If people continue to fall behind (i.e., in acquiring virtues), Allah puts them behind.\"\n[Muslim].",
+        "heading": "Chapter: The Excellence of Standing in the First Row (In Salat)",
+        "narrator": "Abu Sa'id Al-Khudri (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1085",
+      "inBookRef": "Book 8, Hadith 95",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1086,
+      "hadithNumber": "1086",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي مسعود رضي الله عنه قال‏:‏ كان رسول الله صلى الله عليه وسلم يمسح مناكبنا في الصلاة، ويقول‏:‏ ‏ \"‏استووا ولا تختلفوا فتختلف قلوبكم، ليلني منكم أولو الأحلام والنهى، ثم الذين يلونهم ثم الذين يلونهم‏\"‏‏.‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل الصف الأول والأمر بإتمام الصفوف الأُول، وتسويتها والتراص فيها"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) used to gently pat our shoulders when we were standing in rows at the time of Salat and say, \"Keep (the rows) straight; do not differ from each other lest your hearts should suffer from discord. Let those of you who are mature and prudent be nearer to me, and then those who are next to them.\"\n[Muslim].",
+        "heading": "Chapter: The Excellence of Standing in the First Row (In Salat)",
+        "narrator": "Abu Mas'ud (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1086",
+      "inBookRef": "Book 8, Hadith 96",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1087,
+      "hadithNumber": "1087",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أنس، رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ ‏\"‏سووا صفوفكم، فإن تسوية الصف من تمام الصلاة‏\"‏‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏\nوفي رواية البخاري‏:‏ ‏\"‏فإن تسوية الصفوف من إقامة الصلاة‏\"‏‏.‏",
+        "heading": "- باب فضل الصف الأول والأمر بإتمام الصفوف الأُول، وتسويتها والتراص فيها"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Keep your rows straight (during Salat in congregation), for keeping the rows straight is part of the perfection of Salat.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: The Excellence of Standing in the First Row (In Salat)",
+        "narrator": "Anas (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1087",
+      "inBookRef": "Book 8, Hadith 97",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1088,
+      "hadithNumber": "1088",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه قال‏:‏ أقيمت الصلاة، فأقبل علينا رسول الله صلى الله عليه وسلم بوجهه فقال‏:‏ ‏\"‏أقيموا صفوفكم وتراصوا، فإني أراكم من وراء ظهري‏\"‏ ‏(‏‏(‏رواه البخاري بلفظه، ومسلم بمعناه‏)‏‏)‏‏.‏\nوفي رواية للبخاري‏:‏ وكان أحدنا يلزق منكبه بمنكب صاحبه وقدمه بقدمه‏\"‏‏.‏",
+        "heading": "- باب فضل الصف الأول والأمر بإتمام الصفوف الأُول، وتسويتها والتراص فيها"
+      },
+      "english": {
+        "hadith": "When the Iqamah had been announced, the Messenger of Allah (ﷺ) turned his face towards us and said: \"Make your rows straight and stand close together, for I can see you from behind my back.\"\n[Al- Bukhari].",
+        "heading": "Chapter: The Excellence of Standing in the First Row (In Salat)",
+        "narrator": "Anas (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1088",
+      "inBookRef": "Book 8, Hadith 98",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1089,
+      "hadithNumber": "1089",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن النعمان بن بشير رضي الله عنهما، قال‏:‏ سمعت رسول الله صلى الله عليه وسلم يقول‏:‏ ‏\"‏لتسون صفوفكم، أو ليخالفن الله بين وجوهكم‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏\nوفي رواية لمسلم‏:‏ أن رسول الله صلى الله عليه وسلم كان يسوي صفوفنا حتى كأنما يسوي بها القداح، حتى رأى أنا قد عقلنا عنه‏.‏ ثم خرج يومًا فقام حتى كاد يكبر، فرأى رجلا باديا صدره من الصف، فقال ‏\"‏عباد الله لتسون صفوفكم، أو ليخالفن الله بين وجوهكم‏\"‏‏.‏",
+        "heading": "- باب فضل الصف الأول والأمر بإتمام الصفوف الأُول، وتسويتها والتراص فيها"
+      },
+      "english": {
+        "hadith": "I heard the Messenger of Allah (ﷺ) saying, \"Straighten your rows; otherwise, Allah will create dissension among you.\"\n[Al- Bukhari and Muslim].\nThe narration in Muslim is: An-Nu'man bin Bashir (May Allah be pleased with them) said: The Messenger of Allah (ﷺ) directed us to keep our rows as straight as arrows. He continued stressing this until he realized that we had learnt it from him (recognized its significance). One day he came into the mosque and stood up. He was just about to say Takbir (Allah is Greater) when he noticed a man whose chest was projected from the row, so he said, \"O slaves of Allah, you must straighten your rows or Allah will certainly put your faces in opposite directions.\"",
+        "heading": "Chapter: The Excellence of Standing in the First Row (In Salat)",
+        "narrator": "An-Nu'man bin Bashir (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1089",
+      "inBookRef": "Book 8, Hadith 99",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1090,
+      "hadithNumber": "1090",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن البراء بن عازب رضي الله عنهما، قال كان رسول الله صلى الله عليه وسلم يتخلل من ناحية إلى ناحية، يمسح صدورنا ومناكبنا ويقول،‏:‏ ‏\"‏لا تختلفوا فتختلف قلوبكم‏\"‏ وكان يقول‏:‏ ‏\"‏إن الله وملائكته يصلون على الصفوف الأُول‏\"‏ ‏(‏‏(‏رواه أبو داود بإسناد حسن‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل الصف الأول والأمر بإتمام الصفوف الأُول، وتسويتها والتراص فيها"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) used to pass between the rows from one end to the other, touching our chest and shoulders (i.e., arranging the rows) in line and saying, \"Do not be out of line; otherwise your hearts will be in disagreement\". He would add, \"Allah and His angels invoke blessings upon the first rows.\"\n[Abu Dawud].",
+        "heading": "Chapter: The Excellence of Standing in the First Row (In Salat)",
+        "narrator": "Al-Bara' bin 'Azib (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1090",
+      "inBookRef": "Book 8, Hadith 100",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1091,
+      "hadithNumber": "1091",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن عمر رضي الله عنهما، أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏أقيموا الصفوف، وحاذوا المناكب، وسدوا الخلل، ولينوا بأيدي إخوانكم، ولا تذروا فرجات للشيطان، ومن وصل صفًا وصله الله، ومن قطع صفًا قطعه الله‏\"‏‏.‏ ‏(‏‏(‏رواه أبو داود بإسناد صحيح‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل الصف الأول والأمر بإتمام الصفوف الأُول، وتسويتها والتراص فيها"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Arrange the rows in order, stand shoulder to shoulder, close the gaps, be accommodating to your brothers, and do not leave gaps for Satan. Whoever joins up a row, he will be joined to Allah (i.e., to the Mercy of Allah); and whoever cuts off a row, he will be cut off from Allah (i.e., from His Mercy).\"\n[Abu Dawud].",
+        "heading": "Chapter: The Excellence of Standing in the First Row (In Salat)",
+        "narrator": "Ibn 'Umar (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1091",
+      "inBookRef": "Book 8, Hadith 101",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1092,
+      "hadithNumber": "1092",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أنس، رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏رصوا صفوفكم، وقاربوا بينها وحاذوا الأعناق فوالذي نفسي بيده إني لأرى الشيطان يدخل من خلل الصف، كأنها الحذف‏\"‏ ‏(‏‏(‏حديث صحيح رواه أبو داود بإسناد على شرط مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل الصف الأول والأمر بإتمام الصفوف الأُول، وتسويتها والتراص فيها"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Stand close together in your rows, keep nearer to one another, and put your necks in line, for by Him in Whose Hands my soul is, I see the Satan entering through the opening in the row like Al- hadhaf (i.e., a type of small black sheep found in Yemen).\"\n[Abu Dawud].",
+        "heading": "Chapter: The Excellence of Standing in the First Row (In Salat)",
+        "narrator": "Anas (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1092",
+      "inBookRef": "Book 8, Hadith 102",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1093,
+      "hadithNumber": "1093",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏أتموا الصف المقدم، ثم الذي يليه، فما كان من نقص فليكن في الصف المؤخر‏\"‏‏.‏ ‏(‏‏(‏رواه أبو داود بإسناد حسن‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل الصف الأول والأمر بإتمام الصفوف الأُول، وتسويتها والتراص فيها"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Fill (complete) the first row, then the one next to it; and if there is any deficiency (incompleteness), it should be in the last row.\"\n[Abu Dawud].",
+        "heading": "Chapter: The Excellence of Standing in the First Row (In Salat)",
+        "narrator": "Anas (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1093",
+      "inBookRef": "Book 8, Hadith 103",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1094,
+      "hadithNumber": "1094",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عائشة رضي الله عنها، قالت‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ ‏ \"‏إن الله وملائكته يصلون على ميامن الصفوف‏\"‏ ‏(‏‏(‏رواه أبو داود بإسناد على شرط مسلم، وفيه رجل مختلف في توثيقه‏.‏ ‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل الصف الأول والأمر بإتمام الصفوف الأُول، وتسويتها والتراص فيها"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Allah and His angels invoke blessings upon those who are on the right side of the rows.\"\n[Abu Dawud].",
+        "heading": "Chapter: The Excellence of Standing in the First Row (In Salat)",
+        "narrator": "'Aishah (May Allah be pleased with her) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1094",
+      "inBookRef": "Book 8, Hadith 104",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1095,
+      "hadithNumber": "1095",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن البراء، رضي الله عنه قال‏:‏ ‏\"‏كنا إذا صلينا خلف رسول الله صلى الله عليه وسلم ، أحببنا أن نكون عن يمينه، يقبل علينا بوجهه، فسمعته يقول‏:‏ ‏\"‏رب قني عذابك يوم تبعث - أو تجمع- عبادك‏\"‏‏.‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل الصف الأول والأمر بإتمام الصفوف الأُول، وتسويتها والتراص فيها"
+      },
+      "english": {
+        "hadith": "Whenever we performed Salat behind the Messenger of Allah (ﷺ), we liked to be on his right side so that his face might turn towards us (at the end of the Salat). One day, I heard Messenger of Allah (ﷺ) supplicating, \"O my Rubb! Shield me from Your Torment on the Day when You will gather (or said, 'resurrect') Your slaves.\"\n[Muslim].",
+        "heading": "Chapter: The Excellence of Standing in the First Row (In Salat)",
+        "narrator": "Al-Bara' (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1095",
+      "inBookRef": "Book 8, Hadith 105",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1096,
+      "hadithNumber": "1096",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه قال قال رسول الله صلى الله عليه وسلم‏:‏ ‏ \"‏وسطوا الإمام، وسدوا الخلل‏\"‏ ‏(‏‏(‏رواه أبو داود‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل الصف الأول والأمر بإتمام الصفوف الأُول، وتسويتها والتراص فيها"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Let the Imam stand in the middle (so that those praying behind him should be standing both on his right and his left) and close the gaps.\"\n[Abu Dawud].",
+        "heading": "Chapter: The Excellence of Standing in the First Row (In Salat)",
+        "narrator": "Abu Hurairah (May Allah be pleased with him)reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1096",
+      "inBookRef": "Book 8, Hadith 106",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1097,
+      "hadithNumber": "1097",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن أم المؤمنين أم حبيبة رملة بنت أبي سفيان، رضي الله عنهما، قالت سمعت رسول الله صلى الله عليه وسلم، يقول‏:‏ ما من عبد مسلم يصلي لله تعالى كل يوم ثنتي عشرة ركعة تطوعًا غير الفريضة، إلا بنى الله له بيتًا في الجنة أو‏:‏ إلا بني له بيت في الجنة‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل السنن الراتبة مع الفرائض وبيان أقلها وأكملها وما بينهما"
+      },
+      "english": {
+        "hadith": "I heard the Messenger of Allah (ﷺ) saying, \"A house will be built in Jannah for every Muslim who offers twelve Rak'ah of optional Salat other than the obligatory Salat in a day and a night (to seek the Pleasure of Allah).\"\n[Muslim].",
+        "heading": "Chapter: The Excellence of Optional Prayers (Sunnah Mu'akkadah) along with the Obligatory Prayers",
+        "narrator": "Umm Habibah (May Allah be pleased with her) the Mother of the Believers reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1097",
+      "inBookRef": "Book 8, Hadith 107",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1098,
+      "hadithNumber": "1098",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن عمر رضي الله عنهما، قال‏:‏ صليت مع رسول الله صلى الله عليه وسلم، ركعتين قبل الظهر وركعتين بعدها، وركعتين بعد الجمعة، وركعتين بعد المغرب، وركعتين بعد العشاء‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل السنن الراتبة مع الفرائض وبيان أقلها وأكملها وما بينهما"
+      },
+      "english": {
+        "hadith": "I performed along with the Messenger of Allah (ﷺ) two Rak'ah of optional prayers before Zuhr and two after the Zuhr (noon prayer), and two after the Friday prayer, and two after the Maghrib (evening) prayer, and two after the 'Isha' (night) prayer.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: The Excellence of Optional Prayers (Sunnah Mu'akkadah) along with the Obligatory Prayers",
+        "narrator": "Ibn 'Umar (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1098",
+      "inBookRef": "Book 8, Hadith 108",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1099,
+      "hadithNumber": "1099",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عبد الله بن مغفل، رضي الله عنه، قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ ‏\"‏بين كل أذانين صلاة، بين كل أذانين صلاة، بين كل أذانين صلاة‏\"‏ وقال في الثالثة‏:‏ ‏\"‏لمن شاء‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل السنن الراتبة مع الفرائض وبيان أقلها وأكملها وما بينهما"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"There is a Salat (prayer) between every Adhan and Iqamah; there is a Salat between every Adhan and Iqamah.\" (While saying the same for the) third time (he (ﷺ) added), \"It is for him who desires (to perform it).\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: The Excellence of Optional Prayers (Sunnah Mu'akkadah) along with the Obligatory Prayers",
+        "narrator": "'Abdullah bin Mughaffal (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1099",
+      "inBookRef": "Book 8, Hadith 109",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1100,
+      "hadithNumber": "1100",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن عائشة رضي الله عنها، أن النبي صلى الله عليه وسلم كان لا يدع أربعًا قبل الظهر، وركعتين قبل الغداة ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب تأكيد ركعتي سنة الصبح‏:‏"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) never omitted four Rak'ah prayer before the Zuhr prayer and two Rak'ah prayers before dawn (Fajr) prayer.\n[Al- Bukhari].",
+        "heading": "Chapter: Emphasis on Performing two Rak'ah Sunnah before Dawn (Fajr) Prayer",
+        "narrator": "'Aishah (May Allah be pleased with her) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1100",
+      "inBookRef": "Book 8, Hadith 110",
+      "gradeArabic": ""
+    }
+  ]
+}

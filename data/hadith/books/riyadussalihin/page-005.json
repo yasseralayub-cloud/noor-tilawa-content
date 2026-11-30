@@ -1,0 +1,1265 @@
+{
+  "book": {
+    "slug": "riyadussalihin",
+    "name": "Riyad as-Salihin",
+    "arabicName": "رياض الصالحين",
+    "languagePair": "arabic_english",
+    "hadithCount": 1896
+  },
+  "page": 5,
+  "perPage": 50,
+  "total": 1896,
+  "totalPages": 38,
+  "hadiths": [
+    {
+      "id": 201,
+      "hadithNumber": "201",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن حذيفة، وأبي هريرة، رضي الله عنهما ، قالا‏:‏ قال رسول الله، صلى الله عليه وسلم‏:‏ ‏\"‏يجمع الله، تبارك وتعالى الناس، فيقوم المؤمنون حتى تزلف لهم الجنة، فيأتون آدم، صلوات الله عليه، فيقولون‏:‏ يا أبانا استفتح لنا الجنة، فيقول‏:‏ وهل أخرجكم من الجنة إلا خطيئة أبيكم ‏!‏ لست بصاحب ذلك، اذهبوا إلى ابني إبراهيم خليل الله، قال‏:‏ فيأتون إبراهيم، فيقول إبراهيم‏:‏ لست بصاحب ذلك ، اذهبوا إلى موسى الذي كلمه الله تكليمًا، فيأتون موسى، فيقول‏:‏ لست بصاحب ذلك؛ اذهبوا إلى عيسى كلمة الله وروحه‏.‏ فيقول عيسى‏:‏ لست بصاحب ذلك‏.‏ فيأتون محمدًا صلى الله عليه وسلم، فيقوم فيؤذن له، وترسل الأمانة والرحم فتقومان جنبتي الصراط يمينًا وشمالاً، فيمر أولكم كبالبرق‏\"‏ قلت‏:‏ بأبي وأمي، أي شيء كمر البرق‏؟‏ قال‏:‏ “ألم تروا كيف يمر ويرجع في طرفة عين‏؟‏ ثم كمر الريح، ثم كمر الطير، وأشد الرجال تجري بهم أعمالهم، ونبيكم قائم على الصراط يقول‏:‏‏\"‏ رب سلم سلم، حتى تعدز أعمال العباد، حتى يجيء الرجل لا يستطيع السير إلا زحفاً، وفي حافتي الصراط كلاليب معلقة مأمورة بأخذ من أمرت به، فمخدوش ناج، ومكردس في النار‏\"‏ والذي نفس أبي هريرة بيده إن قعر جهنم لسبعون خريفًا‏.‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب الأمر بأداء الأمانة"
+      },
+      "english": {
+        "hadith": "`There was nothing that put you out of Jannah except your father's sin. I am not the one to do that, go to my son Ibrahim (Abraham), the beloved man of Allah.' Then Ibrahim (ﷺ) when approached, will say: `I am not the one to do that, for I was only a friend; and that is not a lofty status but ask Musa (Moses) to whom Allah spoke.' They will then go to Musa (ﷺ) but he will say: `I am not the one to do that; go to `Isa (Jesus), Allah's Word and spirit.' `Isa (ﷺ) will say: `I am not the one to do that.' So they will come to me; and I will stand and be given permission. Amanah and ties of relationship will be sent forth and will stand on the sides of the Sirat (that is, the Bridge set over Hell-fire) right and left, and the first of you will pass like lightning.'' I said (that is Abu Hurairah (May Allah be pleased with him)\" :I ransom you with my father and mother, what is like the movement of lightning?'' The Messenger of Allah replied, \"Have you not seen how the lightning goes and returns in the twinkling of an eye? Next (group will pass) like the passing of the breeze, next like the passing of a bird, and the next with the speed of a running man, according to the quality of their deeds. (During all this time) your Prophet (ﷺ) will remain standing on the Bridge saying: `O my Rubb, keep (them) safe, keep (them) safe,' till men's deeds are so weak that a man comes who will be able only to crawl. On both sides of the Bridge pronged flesh hooks, placed under command will be hung and will seize those about whom they receive command, some people being lacerated and escaping and others being thrown violently into Hell.'' Abu Hurairah added: By Him in Whose Hand Abu Hurairah's soul is, the pit of Jahannam (Hell) is seventy years in depth.\n[Muslim].",
+        "heading": "Chapter: Discharging the Trusts",
+        "narrator": "Hudhaifah and Abu Hurairah (May Allah be pleased with them) reported that they heard Messenger of Allah (ﷺ) saying, \"Allah will assemble mankind, and the believers will stand till Jannah will be brought near them. They will then go to Adam (ﷺ) and say, `O our father, ask (Allah (SWT), that Jannah may be opened for us, but he will reply:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 201",
+      "inBookRef": "Introduction, Hadith 201",
+      "gradeArabic": ""
+    },
+    {
+      "id": 202,
+      "hadithNumber": "202",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي خُبيب -بضم الخاء المعجمة- عبد الله بن الزبير، رضي الله عنهما، قال‏:‏ لما وقف الزبير يوم الجمل دعاني فقمت إلى جنبه، فقال‏:‏ يا بني إنه لا يقتل اليوم إلا ظالم أو مظلوم ،وإني لا أرانى إلا سأقتل اليوم مظلوما، وإن من أكبر همي لديني، أفترى ديننا يبقي من مالنا شيئًا‏؟‏ ثم قال‏:‏ يا بني بع مالنا واقض ديني، وأوصى بالثلث وثلثه لبنيه، يعني لبني عبد الله بن الزبير ثلث الثلث‏.‏ قال فإن فضل من مالنا بعد قضاء الدين شيء فثلثه لبنيك ، قال هشام ‏:‏ وكان بعض ولد عبد الله قد وازى بعض بني الزبير خبيب وعباد، وله يومئذ تسعة بنين وتسع بنات‏.‏ قال عبد الله ‏:‏ فجعل يوصيني بدينه ويقول‏:‏ يا بنى إن عجزت عن شيء منه فاستعن عليه بمولاي‏.‏ قال فوالله ما دريت ما أراد حتى قلت‏:‏ يا أبت من مولاك‏؟‏ قال‏:‏ الله‏.‏ قال‏:‏ فوالله ما وقعت في كربةٍ من دينه إلا قلت‏:‏ يا مولى الزبير اقض عنه دينه، فيقضيه‏.‏ قال‏:‏ فقتل الزبير ولم يدع دينارًا ولا درهمًا إلا أرضين، منهما الغابة وإحدى عشرة دارًا بالمدينة، ودارين بالبصرة، ودارًا بالكوفة ودارًا بمصر‏.‏ قال‏:‏ وإنما كان دينه الذي كان عليه أن الرجل كان يأتيه بالمال، فيستودعه إياه، فيقول الزبير‏:‏ لا ولكن هو سلف إني أخشى عليه الضيعة‏.‏ وما ولي إمارة قط ولا جباية ولا خراجًا ولا شيئًا إلا أن يكون في غزو مع رسول الله صلى الله عليه وسلم، أو مع أبي بكر وعمر وعثمان رضي الله عنهم، قال عبد الله‏:‏ فحسبت ما كان عليه من الدين فوجدته ألفي ألف ومائتي ألف‏!‏ فلقى حكيم بن حزام عبد الله بن الزبير فقال‏:‏ يا ابن أخي كم على أخي من الدين‏؟‏ فكتمته وقلت ‏:‏ مائة ألف‏.‏ فقال حكيم‏:‏ والله ما أرى أموالكم تسع هذه ‏!‏ فقال عبد الله‏:‏ أرأيتك إن كانت ألف ألف‏؟‏ ومائتي ألف‏؟‏ قال‏:‏ ما أراكم تطيقون هذا، فإن عجزتم عن شيء منه فاستعينوا بي‏.‏ قال‏:‏ وكان الزبير قد اشترى الغابة بسبعين ومائة ألف، فباعها عبد الله بألف ألف وستمائة ألف ، ثم قام فقال‏:‏ من كان له على الزبير شيء فليوافنا بالغابة، فأتاه عبد الله بن جعفر، وكان له على الزبير أربعمائة ألف، فقال لعبد الله‏:‏ إن شئتم تركتها لكم‏؟‏ قال عبد الله‏:‏ لا، قال‏:‏ فإن شئتم جعلتموها فيما تؤخرون إن أخرتم، فقال عبد الله‏:‏ لا قال‏:‏ فاقطعوا لي قطعة، قال عبد الله‏:‏ لك من ههنا إلى ههنا‏.‏ فباع عبد الله منها، فقضى عنه دينه، وأوفاه وبقي منها أربعة أسهم ونصف، فقدم على معاوية وعنده عمرو بن عثمان، والمنذر بن الزبير، وابن زمعة فقال له معاوية‏:‏ كم قومت الغابة‏؟‏ قال ‏:‏ كل سهم بمائة ألف قال‏:‏ كم بقي منها‏؟‏ قال‏:‏ أربعة أسهم ونصف، فقال المنذر ابن الزبير‏:‏ قد أخذت منها سهمًا بمائة ألف، قال عمرو بن عثمان‏:‏ قد أخذت منها سهمًا بمائة ألف‏.‏ وقال ابن زمعة‏:‏ قد أخذت سهمًا بمائة ألف، فقال معاوية‏:‏ كم بقي منها‏؟‏ قال‏:‏ سهم ونصف سهم، قال‏:‏ قد أخذته بخمسين ومائة ألف ‏.‏ قال‏:‏ وباع عبد الله بن جعفر نصيبه من معاوية بستمائة ألف‏.‏ فلما فرغ ابن الزبير من قضاء دينه قال بنو الزبير ‏:‏ اقسم بيننا ميراثنا‏.‏ قال‏:‏ ‏:‏ والله لا أقسم بينكم حتى أنادي بالموسم أربع سنين ‏:‏ ألا من كان له على الزبير دين فليأتنا فلنقضه‏.‏ فجعل كل سنة ينادي في الموسم، فلما مضى أربع سنين قسم بينهم ودفع الثلث‏.‏ وكان للزبير أربع نسوة، فأصاب كل امراةٍ ألف ألف ومائتا ألف، فجميع ماله خمسون ألف ألف ومائتا ألف، رواه البخاري‏.‏",
+        "heading": "- باب الأمر بأداء الأمانة"
+      },
+      "english": {
+        "hadith": "When Az-Zubair, got ready to fight in the battle of Al- Jamal, he called me and said: \"My son, whoever is killed today will be either a wrongdoer or a wronged one. I expect that I shall be the the wronged one today. I am much worried about my debt. Do you think that anything will be left over from our property after the payment of my debt? My son, sell our property and pay off my debt.\" Az-Zubair then willed one-third of that portion to his sons; namely 'Abdullah's sons. He said, \"One-third of the one-third. If any property is left after the payment of debts, one-third (of the one-third of what is left is to be given to your sons.\" (Hisham, a subnarrator added: \"Some of the sons of 'Abdullah were equal in age to the sons of Az-Zubair, e.g., Khubaib and Abbad. 'Abdullah had nine sons and nine daughters at that time)\". (The narrator 'Abdullah added:) He kept on instructing me about his debts and then said: \"My son, should you find yourself unable to pay any portion of my debt then beseech my Master for His help.\" By Allah, I did not understand what he meant and asked: \"Father, who is your Master?\" He said: \"Allah.\" By Allah! Whenever I faced a difficulty in discharging any portion of his debt; I would pray: \"O Master of Zubair, discharge his debt,\" and He discharged it. Zubair was martyred. He left no money, but he left certain lands, one of them in Al-Ghabah, eleven houses in Al-Madinah, two in Basrah, one in Kufah and one in Egypt. The cause of his indebtedness was that a person would come to him asking him to keep some money of his in trust for him. Zubair would refuse to accept it as a trust, fearing it might be lost, but would take it as a loan. He never accepted a governorship, or revenue office, or any public office. He fought along with Messenger of Allah (ﷺ) and Abu Bakr, 'Umar and 'Uthman (May Allah be pleased with them).\n'Abdullah added: I prepared a statement of his debts and they amounted to two million and two hundred thousand! Hakim bin Hizam met me and asked me: \"Nephew, how much is due from my brother as debt?\" I kept it as secret and said: \"A hundred thousand.\" Hakim said: \"By Allah! I do not think your assets are sufficient for the payment of these debts.\" I said: \"What would you think if the amount were two million and two hundred thousand?\" He said: \"I do not think that you would be able to clear off the debts. If you find it difficult let me know.\"\nAz-Zubair (May Allah bepleased with him) had purchased the land in Al-Ghabah for a hundred and seventy thousand. 'Abdullah sold it for a million and six hundred thousand, and declared that whosoever had a claim against Az-Zubair (May Allah bepleased with him) should see him in Al-Ghabah. 'Abdullah bin Ja'far (May Allah bepleased with him) came to him and said: \"Az- Zubair (May Allah bepleased with him) owed me four hundred thousand, but I would remit the debt if you wish.\" 'Abdullah (May Allah bepleased with him) said: \"No.\" Ibn Ja'far said: ''If you would desire for postponement I would postpone the recovery of it.\" 'Abdullah said: \"No.\" Ibn Ja'far then said: \"In that case, measure out a plot for me.\" 'Abdullah marked out a plot. Thus he sold the land and discharged his father's debt. There remained out of the land four and a half shares. He then visited Mu'awiyah who had with him at the time 'Amr bin 'Uthman, Al-Mundhir bin Az-Zubair and Ibn Zam'ah (May Allah bepleased with them). Mu'awiyah (May Allah bepleased with him) said: \"What price did you put on the land in Al-Ghabah?\" He said: \"One hundred thousand for a each share. Mu'awiyah inquired: \"How much of it is left?\" 'Abdullah said: \"Four and a half shares.\" Al-Mundhir bin Az-Zubair said: \"I will buy one share for a hundred thousand\". 'Amr bin 'Uthman said: \"I will buy one share for a hundred thousand\". Ibn Zam'ah said: \"I will buy one share for a hundred thousand.\" Then Mu'awiyah asked: \"How much of it is now left?\" 'Abdullah said: \"One and a half share. Mu'awiyah said: \"I will take it for one hundred and fifty thousand.\" Later 'Abdullah bin Ja'far sold his share to Mu'awiyah for six hundred thousand.\nWhen 'Abdullah bin Az-Zubair (May Allah bepleased with him) finished the debts, the heirs of Az-Zubair (May Allah bepleased with him) asked him to distribute the inheritance among them. He said: \"I will not do that until I announce during four successive Hajj seasons: 'Let he who has a claim against Az-Zubair come forward and we shall discharge it.\"' He made this declaration on four Hajj seasons and then distributed the inheritance among the heirs of Az-Zubair (May Allah bepleased with him) according to his will. Az- Zubair (May Allah bepleased with him) had four wives. Each of them received a million and two hundred thousand. Thus Az-Zubair's total property was amounted to fifty million and two hundred thousand.\n[Al-Bukhari]",
+        "heading": "Chapter: Discharging the Trusts",
+        "narrator": "Abu Khubaib 'Abdullah bin Az-Zubair (May Allah bepleased with them) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 202",
+      "inBookRef": "Introduction, Hadith 202",
+      "gradeArabic": ""
+    },
+    {
+      "id": 203,
+      "hadithNumber": "203",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن جابر رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏اتقوا الظلم، فإن الظلم ظلمات يوم القيامة، واتقوا الشح فإن الشح أهلك من كان قبلكم، حملهم على أن سفكوا دماءهم واستحلوا محارمهم‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب تحريم الظلم والأمر برد المظالم"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"Beware of injustice, for oppression will be darkness on the Day of Resurrection; and beware of stinginess because it doomed those who were before you. It incited them to shed blood and treat the unlawful as lawful.\"\n[Muslim]",
+        "heading": "Chapter: Unlawfulness of Oppression and Restoring Others Rights",
+        "narrator": "Jabir bin 'Abdullah (May Allah bepleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 203",
+      "inBookRef": "Introduction, Hadith 203",
+      "gradeArabic": ""
+    },
+    {
+      "id": 204,
+      "hadithNumber": "204",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏لتؤدن الحقوق إلى أهلها يوم القيامة حتى يقاد للشاة الجلحاء من الشاة القرناء‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب تحريم الظلم والأمر برد المظالم"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"On the Resurrection Day, the rights will be paid to those to whom they are due so much so that a hornless sheep will be retaliated for by punishing the horned sheep which broke its horns\".\n[Muslim].",
+        "heading": "Chapter: Unlawfulness of Oppression and Restoring Others Rights",
+        "narrator": "Abu Hurairah (May Allah bepleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 204",
+      "inBookRef": "Introduction, Hadith 204",
+      "gradeArabic": ""
+    },
+    {
+      "id": 205,
+      "hadithNumber": "205",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن عمر رضي الله عنهما قال‏:‏ كنا نتحدث عن حجة الوداع، والنبي صلى الله عليه وسلم بين أظهرنا، ولا ندري ما حجة الوداع، حتى حمد الله رسول الله صلى الله عليه وسلم، وأثنى عليه، ثم ذكر المسيح الدجال فأطنب في ذكره، وقال‏:‏ “ ما بعث الله من نبي إلا أنذره أمته‏:‏ أنذره نوح والنبيون من بعده، وإنه إن يخرج فيكم فما خفي عليكم من شأنه فليس يخفى عليكم، إن ربكم ليس بأعور، وإنه أعور عين اليمنى، كأن عينه عنبة طافية‏.‏ ألا إن الله حرم عليكم دماءكم وأموالكم ، كحرمة يومكم هذا، في بلدكم هذا، في شهركم هذا، ألا هل بلغت‏؟‏” قالوا‏:‏ نعم، قال‏:‏ “اللهم اشهد -ثلاثًا- ويلكم، أو ويحكم، انظروا، لا ترجعوا بعدي كفارًا يضرب بعضكم رقاب بعض‏\"‏ ‏(‏‏(‏رواه البخاري ، وروي مسلم بعضه‏)‏‏)‏‏.‏",
+        "heading": "- باب تحريم الظلم والأمر برد المظالم"
+      },
+      "english": {
+        "hadith": "We were talking about the Farewell Pilgrimage without knowing what was it when Messenger of Allah (ﷺ) was also present. He (ﷺ) stood up and recited the Praise and Glorification of Allah. He then gave a detailed account of Ad-Dajjal and said, 'Every Prophet sent by Allah had warned his people against his mischief. Nuh (ﷺ) )warned his nation and so did all the Prophets after him. If he (i.e., Ad-Dajjal) appears among you, his condition will not remain hidden from you. Your Rubb is not one-eyed, but Ad-Dajjal is. His right eye is protruding like a swollen grape. Listen, Allah has made your blood, and your properties as inviolable as of this day of yours (i.e., the Day of Sacrifice), in this city of yours (i.e., Makkah), in this month of yours (i.e., Dhul -Hijjah). Listen, have I conveyed Allah's Message to you?'' The people replied in affirmative. There upon he said, \"O Allah, bear witness.'' And he repeated it thrice. He (ﷺ) concluded: \"Do not revert after me as infidels killing one another\".\n[Al-Bukhari].",
+        "heading": "Chapter: Unlawfulness of Oppression and Restoring Others Rights",
+        "narrator": "Ibn `Umar (May Allah bepleased with them) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 205",
+      "inBookRef": "Introduction, Hadith 205",
+      "gradeArabic": ""
+    },
+    {
+      "id": 206,
+      "hadithNumber": "206",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عائشة رضي الله عنها أن رسول الله صلى الله عليه وسلم قال‏:‏ “من ظلم قيد شبر من الأرض طوقه من سبع أرضين” ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب تحريم الظلم والأمر برد المظالم"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"Whoever usurps unlawfully even a hand span of land a collar measuring seven times (this) land will be placed around his neck on the Day of Resurrection\".\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Unlawfulness of Oppression and Restoring Others Rights",
+        "narrator": "'Aishah (May Allah bepleased with her) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 206",
+      "inBookRef": "Introduction, Hadith 206",
+      "gradeArabic": ""
+    },
+    {
+      "id": 207,
+      "hadithNumber": "207",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي موسى رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ “إن الله ليملي للظالم فإذا أخذه لم يفلته ثم قرأ‏:‏ ‏{‏وكذلك أخذ ربك إذا أخذ القرى وهي ظالمة إن أخذه أليم شديد‏}‏ ‏(‏‏(‏هود ‏:‏ 102‏)‏‏)‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب تحريم الظلم والأمر برد المظالم"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"Verily, Allah gives respite to the oppressor. But when He seizes him, He does not let him escape.\" Then he (ﷺ)) recited, \"Such is the Seizure of your Rubb when He seizes the (population of) towns while they are doing wrong. Verily, His Seizure is painful (and) severe\". (11:102).\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Unlawfulness of Oppression and Restoring Others Rights",
+        "narrator": "Abu Musa (May Allah bepleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 207",
+      "inBookRef": "Introduction, Hadith 207",
+      "gradeArabic": ""
+    },
+    {
+      "id": 208,
+      "hadithNumber": "208",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن معاذ رضي الله عنه قال ‏:‏ بعثني رسول الله صلى الله عليه وسلم فقال‏:‏ ‏ \"‏إنك تأتي قومًا من أهل الكتاب، فادعهم إلى شهادة أن لا إله إلا الله، وأني رسول الله ، فإن هم أطاعوا لذلك، فأعلمهم أن الله قد افترض عليهم خمس صلوات في كل يوم وليلة، فإن هم أطاعوا لذلك، فإياك وكرائم أموالهم‏.‏ واتق دعوة المظلوم فإنه ليس بينها وبين الله حجاب‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب تحريم الظلم والأمر برد المظالم"
+      },
+      "english": {
+        "hadith": "\"You will go to the people of the Book. First call them to testify that 'there is no true god except Allah, that I am (Muhammad (ﷺ)) the Messenger of Allah.' If they obey you, tell them that Allah has enjoined upon them five Salat (prayers) during the day and night; and if they obey you, inform them that Allah has made Zakat obligatory upon them; that it should be collected from their rich and distributed among their poor; and if they obey you refrain from picking up (as a share of Zakat) the best of their wealth. Beware of the supplication of the oppressed, for there is no barrier between it and Allah\".\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Unlawfulness of Oppression and Restoring Others Rights",
+        "narrator": "Mu'adh (May Allah bepleased with him) reported that Messenger of Allah (ﷺ) sent me (as a governor of Yemen) and instructed me thus:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 208",
+      "inBookRef": "Introduction, Hadith 208",
+      "gradeArabic": ""
+    },
+    {
+      "id": 209,
+      "hadithNumber": "209",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي حميد عبد الرحمن بن سعد الساعدي رضي الله عنه قال‏:‏ استعمل النبي رجلاً من الأزد يقال له‏:‏ ابن اللتبية على الصدقة، فلما قدم قال ‏:‏ هذا لكم، وهذا أهدي إلي، فقام رسول الله صلى الله عليه وسلم على المنبر، فحمد الله وأثنى عليه، ثم قال‏:‏ “أما بعد فإني أستعمل الرجل منكم على العمل مما ولاني الله، فيأتي فيقول‏:‏ هذا لكم، وهذا هدية أهديت إلي، أفلا جلس في بيت أبيه وأمه حتى تأتيه هديته إن كان صادقًا، والله لا يأخذ أحد منكم شيئًا بغير حقه إلا لقى الله تعالى، يحمله يوم القيامة، فلا أعرفن أحدًا منكم لقي الله يحمل بعيرًا له رغاء، أو بقرة لها خوار، أو شاة تيعر” ثم رفع يديه حتى رؤي بياض إبطيه فقال ‏:‏ ‏ \"‏اللهم هل بلغت‏\"‏ ثلاثا ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب تحريم الظلم والأمر برد المظالم"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) employed a man from the tribe of Al-Azd named Ibn Lutbiyyah as collector of Zakat. When the employee returned (with the collections) he said: \"(O Prophet (ﷺ)!) This is for you and this is mine because it was presented to me as gift.\" Messenger of Allah (ﷺ) rose to the pulpit and praised Allah and extolled Him. Then he said, \"I employ a man to do a job and he comes and says: 'This is for you and this has been presented to me as gift'? Why did he not remain in the house of his father or the house of his mother and see whether gifts will be given to him or not? By Allah in Whose Hand is the life of Muhammad, if any one of you took anything wrongfully, he will bring it on the Day of Resurrection, carrying it on (his back), I will not recognize anyone of you, on the Day of Resurrection with a grunting camel, or a bellowing cow, or a bleating ewe.\" Then he raised his hands till we could see the whiteness of his armpits. Then he said thrice, ''O Allah ! have I conveyed (Your Commandments)\".\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Unlawfulness of Oppression and Restoring Others Rights",
+        "narrator": "Abu Humaid bin Sa'd As-Sa'idi (May Allah bepleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 209",
+      "inBookRef": "Introduction, Hadith 209",
+      "gradeArabic": ""
+    },
+    {
+      "id": 210,
+      "hadithNumber": "210",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه عن النبي صلى الله عليه وسلم قال‏:‏ ‏ \"‏ من كانت عنده مظلمة لأخيه، من عرضه أو من شيء، فليتحلله منه اليوم قبل أن لا يكون دينار ولا درهم ، إن كان له عمل صالح أخذ منه بقدر مظلمته، وإن لم يكن له حسنات أخذ من سيئات صاحبه فحمل عليه‏\"‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب تحريم الظلم والأمر برد المظالم"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"He who has done a wrong affecting his brother's honour or anything else, let him ask his forgiveness today before the time (i.e., the Day of Resurrection) when he will have neither a dinar nor a dirham. If he has done some good deeds, a portion equal to his wrong doings will be subtracted from them; but if he has no good deeds, he will be burdened with the evil deeds of the one he had wronged in the same proportion\".\n[Al-Bukhari].",
+        "heading": "Chapter: Unlawfulness of Oppression and Restoring Others Rights",
+        "narrator": "Abu Hurairah (May Allah bepleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 210",
+      "inBookRef": "Introduction, Hadith 210",
+      "gradeArabic": ""
+    },
+    {
+      "id": 211,
+      "hadithNumber": "211",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عبد الله بن عمرو بن العاص رضي الله عنهما عن النبي صلى الله عليه وسلم قال‏:‏ “المسلم من سلم المسلمون من لسانه، ويده، والمهاجر من هجر ما نهى الله عنه” ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب تحريم الظلم والأمر برد المظالم"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"A Muslim is the one from whose tongue and hands the Muslims are safe; and a Muhajir (Emigrant) is the one who refrains from what Allah has forbidden\".\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Unlawfulness of Oppression and Restoring Others Rights",
+        "narrator": "'Abdullah bin 'Amr bin Al-'as (May Allah bepleased with them) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 211",
+      "inBookRef": "Introduction, Hadith 211",
+      "gradeArabic": ""
+    },
+    {
+      "id": 212,
+      "hadithNumber": "212",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه رضي الله عنه قال‏:‏ كان على ثقل النبي صلى الله عليه وسلم رجل يقال له كركرة، فمات، فقال رسول الله صلى الله عليه وسلم ‏:‏‏ \"‏هو في النار‏\"‏ فذهبوا ينظرون إليه فوجدوا عباءة قد غلها” ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب تحريم الظلم والأمر برد المظالم"
+      },
+      "english": {
+        "hadith": "A man named Kirkirah, who was in charge of the personal effects of Messenger of Allah (ﷺ) passed away and the Prophet (ﷺ) said, \"He is in the (Hell) Fire.\" Some people went to his house looking for its cause and found there a cloak that he had stolen. [Al-Bukhari]",
+        "heading": "Chapter: Unlawfulness of Oppression and Restoring Others Rights",
+        "narrator": "'Abdullah bin 'Amr bin Al-'as (May Allah bepleased with them) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 212",
+      "inBookRef": "Introduction, Hadith 212",
+      "gradeArabic": ""
+    },
+    {
+      "id": 213,
+      "hadithNumber": "213",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي بكرة نفيع بن الحارث رضي الله عنه عن النبي صلى الله عليه وسلم قال‏:‏ ‏\"‏إن الزمان قد استدار كهيئته يوم خلق الله السموات والأرض‏:‏ السنة اثنا عشر شهرًا، منها أربعة حرم‏:‏ ثلاث متواليات‏:‏ ذو القعدة، وذو الحجة، والمحرم، ورجب مضر الذي بين جمادى وشعبان، أي شهر هذا‏؟‏‏\"‏ قلنا‏:‏ الله ورسوله أعلم، فسكت حتى ظننا أنه سيسميه بغير اسمه، قال‏:‏ أليس ذا الحجة‏؟‏ قلنا بلى‏.‏ قال‏:‏ ‏\"‏فأي بلد هذا‏؟‏‏\"‏ قلنا ‏:‏ الله ورسوله أعلم فسكت حتى ظننا أنه سيسميه بغير اسمه‏.‏ قال‏:‏”أليس البلدة” قلنا‏:‏ بلى ‏.‏ قال‏:‏ ‏\"‏فأي يوم هذا‏؟‏‏\"‏ قلنا‏:‏ الله ورسوله أعلم، فسكت حتى ظننا أن سيسميه بغير اسمه‏.‏ قال‏:‏ “أليس يوم النحر‏؟‏” قلنا بلى‏.‏ قال “فإن دماءكم وأموالكم وأعراضكم عليكم حرام، كحرمة يومكم هذا في بلدكم هذا في شهركم هذا، وستلقون ربكم فيسألكم عن أعمالكم، ألا فلا ترجعوا بعدي كفارًا يضرب بعضكم رقاب بعض، ألا ليبلغ الشاهد الغائب، فلعل بعض من يبلغه أن يكون أوعى له من بعض من سمعه‏\"‏ ثم قال‏:‏ ‏\"‏ ألا هل بلغت، ألا هل بلغت‏؟‏” قلنا ‏:‏ نعم‏.‏ قال‏:‏ “ اللهم اشهد” ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب تحريم الظلم والأمر برد المظالم"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"Time has completed its cycle and has come to the state of the day when Allah created the heavens and the earth. The year consists of twelve months of which four are inviolable; three of them consecutive - Dhul-Qa'dah, Dhul-Hijjah and Muharram and Rajab, the month of Mudar (tribe), which comes between Jumada and Sha'ban. What month is this?\" We said, \"Allah and His Messenger (ﷺ) know better\". The Prophet (ﷺ) remained silent for some time until we thought that he would give it a name other than its real name. Then asked, \"Is it not (the month of) Dhul-Hijjah?\". We replied in the affirmative. He asked, \"Which city is this?\". We replied: \"Allah and His Messenger know better\". He remained silent until we thought that he would give it another name. He (ﷺ) asked, \"Is it not Al-Baldah (Makkah)?\" We said: \"Yes\". He (ﷺ) asked, \"What day is this?\". We said: \"Allah and His Messenger know better.\" He (ﷺ) remained silent until we thought that he would give it another name. He asked, \"Is it not the day of An-Nahr (the sacrifice)?\". We replied in the affirmative. Thereupon he said, \"Your blood, your property and your honour are inviolable to you all like the inviolablity of this day of yours, in this city of yours and in this month of yours. You will soon meet your Rubb and He will ask you about your deeds. So do not turn to disbelief after me by striking the necks of one another. Behold! Let him who is present here convey (this message ) to him who is absent; for many a person to whom a message is conveyed has more retentive memory than the one who hears it.\" He (ﷺ) again said, \"Have I conveyed the message to you? Behold! Have I conveyed the Commandments (of Allah) to you.\" We submitted: \"Yes\". He then said, \"O Allah, bear witness (to this)\".\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Unlawfulness of Oppression and Restoring Others Rights",
+        "narrator": "Abu Bakrah (May Allah bepleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 213",
+      "inBookRef": "Introduction, Hadith 213",
+      "gradeArabic": ""
+    },
+    {
+      "id": 214,
+      "hadithNumber": "214",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي أمامة إياس بن ثعلبة الحارثي رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏\"‏ من اقتطع حق امرئ مسلم بيمينه فقد أوجب الله له النار، وحرم عليه الجنة” فقال رجل‏:‏ وإن كان شيئًا يسيرًا يا رسول الله ‏؟‏ فقال‏:‏ “وإن قضيبًا من أراك” ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب تحريم الظلم والأمر برد المظالم"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"Allah decrees the (Hell) Fire and debars Jannah for the one who usurps the rights of a believer by taking a false oath.\" One man asked: \"O Messenger of Allah! Even if it should be for an insignificant thing?\" He said, \"Even if it be a stick of the Arak tree (i.e., the tree from which Miswak sticks are taken)\".\n[Muslim].",
+        "heading": "Chapter: Unlawfulness of Oppression and Restoring Others Rights",
+        "narrator": "Abu Umamah (May Allah bepleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 214",
+      "inBookRef": "Introduction, Hadith 214",
+      "gradeArabic": ""
+    },
+    {
+      "id": 215,
+      "hadithNumber": "215",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عدي ابن عميرة رضي الله عنه قال‏:‏ سمعت رسول الله صلى الله عليه وسلم يقول‏:‏ “من استعملناه منكم على عمل، فكتمنا مخيطًا فما فوقه، كان غلولاً يأتي به يوم القيامة” فقام إليه رجل أسود من الأنصار، كأني أنظر إليه ، فقال‏:‏ يا رسول الله اقبل عني عملك، قال‏:‏ “ومالك‏؟‏” قال سمعتك تقول كذا وكذا، قال‏:‏ “وأنا أقوله الآن‏:‏ من استعملناه على عمل فليجئ بقليله وكثيره، فما أوتي منه أخذ، وما نهي عنه انتهى، ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب تحريم الظلم والأمر برد المظالم"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"Whosoever among you is appointed by us to a position and he conceals from us even a needle or less, it will amount to misappropriation and he will be called upon to restore it on the Day of Resurrection\". ('Adi bin 'Umairah added:) A black man from the Ansar stood up - I can see him still - and said: \"O Messenger of Allah, take back from me your assignment.\" He (the Prophet (ﷺ)) said, \"What has happened to you?\" The man replied: \"I have heard you saying such and such.\" He (ﷺ) said, \"I say that even now: Whosoever from you is appointed by us to a position, he should render an account of everything, big or small, and whatever he is given therefrom, he should take and he should desist from taking what is unlawful\".\n[Muslim].",
+        "heading": "Chapter: Unlawfulness of Oppression and Restoring Others Rights",
+        "narrator": "'Adi bin 'Umairah (May Allah bepleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 215",
+      "inBookRef": "Introduction, Hadith 215",
+      "gradeArabic": ""
+    },
+    {
+      "id": 216,
+      "hadithNumber": "216",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عمر بن الخطاب رضي الله عنه قال‏:‏ لما كان يوم خيبر أقبل نفر من أصحاب النبي صلى الله عليه وسلم فقالوا فلان شهيد، وفلان شهيد، حتى مروا على رجل فقالوا ‏:‏ فلان شهيد‏.‏ فقال النبي صلى الله عليه وسلم ‏:‏ كلا إني رأيته في النار في بردة غلها-أو عباءة-” ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب تحريم الظلم والأمر برد المظالم"
+      },
+      "english": {
+        "hadith": "On the day (of the battle) of Khaibar, some Companions of the Prophet (ﷺ) came and remarked: \"So-and-so is a martyr and so-and-so is a martyr\". When they came to a man about whom they said: \"So-and-so is a martyr,\" the Prophet (ﷺ) declared, \"No. I have seen him in Hell for a mantle (or cloak) which he has stolen\".\n[Muslim].",
+        "heading": "Chapter: Unlawfulness of Oppression and Restoring Others Rights",
+        "narrator": "'Umar bin Al-Khattab (May Allah bepleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 216",
+      "inBookRef": "Introduction, Hadith 216",
+      "gradeArabic": ""
+    },
+    {
+      "id": 217,
+      "hadithNumber": "217",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي قتادة الحارث بن ربعي رضي الله عنه عن رسول الله صلى الله عليه وسلم أنه قام فيهم ، فذكر لهم أن الجهاد في سبيل الله، والإيمان بالله أفضل الأعمال، فقام رجل فقال‏:‏ يا رسول الله أرأيت إن قتلت في سبيل الله، تكفر عني خطاياي‏؟‏ فقال له رسول الله صلى الله عليه وسلم‏:‏ “نعم إن قتلت في سبيل الله وأنت صابر محتسب، مقبل غير مدبر” ثم قال رسول الله صلى الله عليه وسلم‏:‏ “كيف قلت‏؟‏” قال‏:‏ أرأيت إن قتلت في سبيل الله، أتكفر عني خطاياي‏؟‏ فقال رسول الله صلى الله عليه وسلم‏:‏ “نعم وأنت صابر محتسب، مقبل غير مدبر، إلا الدين فإن جبريل قال لي ذلك” ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب تحريم الظلم والأمر برد المظالم"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"Faith in Allah and striving in His Cause (Jihad) are the deeds of highest merit.\" A man stood up said: \"O Messenger of Allah! Tell me if I am killed in the Cause of Allah, will all my sins be forgiven?\" He (ﷺ) replied, \"Yes, if you are killed in the Cause of Allah while you are patient, hopeful of your reward and marching forward not retreating.\" Then the Prophet (ﷺ) said to him, \"Repeat what you have said.\" The man said: \"Tell me if I am killed in the Cause of Allah, will all my sins be remitted?\". He replied, \"Yes, if you are martyred while you are patient, hopeful of your reward and march forward without retreating, unless, if you owe any debt, that will not be remitted. Angel Jibril told me that\".\n[Muslim].",
+        "heading": "Chapter: Unlawfulness of Oppression and Restoring Others Rights",
+        "narrator": "Abu Qatadah Al-Harith bin Rib'i (May Allah bepleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 217",
+      "inBookRef": "Introduction, Hadith 217",
+      "gradeArabic": ""
+    },
+    {
+      "id": 218,
+      "hadithNumber": "218",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه، أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏\"‏‏:‏أتدرون من المفلس‏؟‏‏\"‏ قالوا ‏:‏ المفلس فينا من لا درهم له ولا متاع فقال‏:‏ ‏\"‏إن المفلس من أمتي يأتي يوم القيامة بصلاة وصيام وزكاة، ويأتي قد شتم هذا، وقذف هذا وأكل مال هذا، وسفك دم هذا، وضرب هذا، فيعطى هذا من حسناته، وهذا من حسناته، فإن فنيت حسناته قبل أن يقضي ما عليه، أخذ من خطاياهم فطرحت عليه، ثم طرح في النار‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب تحريم الظلم والأمر برد المظالم"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"Do you know who is the bankrupt?\" They said: \"The bankrupt among us is one who has neither money with him nor any property\". He said, \"The real bankrupt of my Ummah would be he who would come on the Day of Resurrection with Salat, Saum and Sadaqah (charity), (but he will find himself bankrupt on that day as he will have exhausted the good deeds) because he reviled others, brought calumny against others, unlawfully devoured the wealth of others, shed the blood of others and beat others; so his good deeds would be credited to the account of those (who suffered at his hand). If his good deeds fall short to clear the account, their sins would be entered in his account and he would be thrown in the (Hell) Fire\".\n[Muslim].",
+        "heading": "Chapter: Unlawfulness of Oppression and Restoring Others Rights",
+        "narrator": "Abu Hurairah (May Allah bepleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 218",
+      "inBookRef": "Introduction, Hadith 218",
+      "gradeArabic": ""
+    },
+    {
+      "id": 219,
+      "hadithNumber": "219",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أم سلمة رضي الله عنها، أن رسول الله صلى الله عليه وسلم قال‏:‏ \"إنما أنا بشر، وإنكم تختصمون إلي، ولعل بعضكم أن يكون ألحن بحجته من بعض، فأقضي له بنحو ما أسمع ، فمن قضيت له بحق أخيه فإنما أقطع له قطعة من النار\" ‏(‏‏(‏متفق عليه‏)‏‏)",
+        "heading": "- باب تحريم الظلم والأمر برد المظالم"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"Verily, I am only a human and the claimants bring to me (their disputes); perhaps some of them are more eloquent than others. I judge according to what I hear from them). So, he whom I, by my judgment, (give the undue share) out of the right of a Muslim, I in fact give him a portion of (Hell) Fire\".\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Unlawfulness of Oppression and Restoring Others Rights",
+        "narrator": "Umm Salamah (May Allah bepleased with her) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 219",
+      "inBookRef": "Introduction, Hadith 219",
+      "gradeArabic": ""
+    },
+    {
+      "id": 220,
+      "hadithNumber": "220",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن عمر رضي الله عنهما قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ “ لا يزال المؤمن في فسحة من دينه ما لم يصب دمًا حرًا‏\"‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب تحريم الظلم والأمر برد المظالم"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"A believer continues to guard his Faith (and thus hopes for Allah's Mercy) so long as he does not shed blood unjustly\".\n[Al-Bukhari].",
+        "heading": "Chapter: Unlawfulness of Oppression and Restoring Others Rights",
+        "narrator": "Ibn 'Umar (May Allah bepleased with them) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 220",
+      "inBookRef": "Introduction, Hadith 220",
+      "gradeArabic": ""
+    },
+    {
+      "id": 221,
+      "hadithNumber": "221",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن خولة بنت عامر الأنصاري ، وهي امرأة حمزة رضي الله عنه وعنها، قالت ‏:‏ سمعت رسول الله صلى الله عليه وسلم يقول‏:‏ ‏ \"‏إن رجالاً يتخوضون في مال الله بغير حق، فلهم النار يوم القيامة‏\"‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب تحريم الظلم والأمر برد المظالم"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"Many people misappropriate (acquire wrongfully) Allah's Property (meaning Muslims' property). These people will be cast in Hell on the Day of Resurrection\".\n[Al- Bukhari].",
+        "heading": "Chapter: Unlawfulness of Oppression and Restoring Others Rights",
+        "narrator": "Khaulah bint 'Thamir (May Allah bepleased with her) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 221",
+      "inBookRef": "Introduction, Hadith 221",
+      "gradeArabic": ""
+    },
+    {
+      "id": 222,
+      "hadithNumber": "222",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي موسى رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏ \"‏ المؤمن للمؤمن كالبنيان يشد بعضه بعضًا‏\"‏ وشبك بين أصابعه ‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب تعظيم حرمات المسلمين وبيان حقوقهم والشفقة عليهم ورحمتهم"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"The relationship of the believer with another believer is like (the bricks of) a building, each strengthens the other.\" He (ﷺ) illustrated this by interlacing the fingers of both his hands.\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Reverence towards the Sanctity of the Muslims",
+        "narrator": "Abu Musa (May Allah bepleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 222",
+      "inBookRef": "Introduction, Hadith 222",
+      "gradeArabic": ""
+    },
+    {
+      "id": 223,
+      "hadithNumber": "223",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ “من مر في شيء من مساجدنا، أو أسواقنا، ومعه نبل فليمسك، أو ليقبض على نصالها بكفه أن يصيب أحدًا من المسلمين منها بشيء” ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب تعظيم حرمات المسلمين وبيان حقوقهم والشفقة عليهم ورحمتهم"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"Whoever enters our mosque or passes through our market with arrows with him, he should hold them by their heads lest it should injure any of the Muslims\".\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Reverence towards the Sanctity of the Muslims",
+        "narrator": "Abu Musa (May Allah bepleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 223",
+      "inBookRef": "Introduction, Hadith 223",
+      "gradeArabic": ""
+    },
+    {
+      "id": 224,
+      "hadithNumber": "224",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن النعمان بن بشير رضي الله عنهما قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏\"‏ مثل المؤمنين في توادهم وتراحمهم وتعاطفهم، مثل الجسد إذا اشتكى منه عضو تداعى له سائر الجسد بالسهر والحمى” ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب تعظيم حرمات المسلمين وبيان حقوقهم والشفقة عليهم ورحمتهم"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"The believers in their mutual kindness, compassion and sympathy are just like one body. When one of the limbs suffers, the whole body responds to it with wakefulness and fever\".\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Reverence towards the Sanctity of the Muslims",
+        "narrator": "Nu'man bin Bashir (May Allah bepleased with them) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 224",
+      "inBookRef": "Introduction, Hadith 224",
+      "gradeArabic": ""
+    },
+    {
+      "id": 225,
+      "hadithNumber": "225",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه قال‏:‏ قبل النبي الحسن بن علي رضي الله عنهما، وعنده الأقرع بن حابس، فقال الأقرع‏:‏ إن لي عشرة من الولد ما قبلت منهم أحدًا‏.‏ فنظر إليه رسول الله صلى الله عليه وسلم فقال‏:‏ “من لا يرحم لا يرحم” ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب تعظيم حرمات المسلمين وبيان حقوقهم والشفقة عليهم ورحمتهم"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) kissed his grandson Al-Hasan bin 'Ali (May Allah bepleased with them) in the presence of Al-Aqra' bin Habis. Thereupon he remarked: \"I have ten children and I have never kissed any one of them.\" Messenger of Allah (ﷺ) looked at him and said, \"He who does not show mercy to others will not be shown mercy\".\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Reverence towards the Sanctity of the Muslims",
+        "narrator": "Abu Hurairah (May Allah bepleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 225",
+      "inBookRef": "Introduction, Hadith 225",
+      "gradeArabic": ""
+    },
+    {
+      "id": 226,
+      "hadithNumber": "226",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عائشة رضي الله عنها قالت‏:‏ قدم ناس من الأعراب على رسول الله صلى الله عليه وسلم، فقالوا ‏:‏ أتقبلون صبيانكم‏؟‏ فقال‏:‏ ‏\"‏نعم‏\"‏ قالوا‏:‏ لكنا والله ما نقبل ‏!‏ فقال رسول الله صلى الله عليه وسلم ‏:‏ ‏\"‏أو أملك إن كان الله نزع من قلوبكم الرحمة‏؟‏‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب تعظيم حرمات المسلمين وبيان حقوقهم والشفقة عليهم ورحمتهم"
+      },
+      "english": {
+        "hadith": "Some bedouins came to Messenger of Allah (ﷺ) and asked: \"Do you kiss your children?\" He said, \"Yes\". They then said: \"By Allah, we do not kiss them.\" The Prophet (ﷺ) replied, \"I cannot help you if Allah has snatched kindness from your hearts\".\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Reverence towards the Sanctity of the Muslims",
+        "narrator": "'Aishah (May Allah bepleased with her) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 226",
+      "inBookRef": "Introduction, Hadith 226",
+      "gradeArabic": ""
+    },
+    {
+      "id": 227,
+      "hadithNumber": "227",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن جرير بن عبد الله رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏ \"‏ من لا يرحم الناس لا يرحمه الله ‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب تعظيم حرمات المسلمين وبيان حقوقهم والشفقة عليهم ورحمتهم"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"He who is not merciful to people Allah will not be merciful to him.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Reverence towards the Sanctity of the Muslims",
+        "narrator": "Jarir bin 'Abdullah (May Allah bepleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 227",
+      "inBookRef": "Introduction, Hadith 227",
+      "gradeArabic": ""
+    },
+    {
+      "id": 228,
+      "hadithNumber": "228",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه ، أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏\"‏إذا صلى أحدكم للناس، فليخفف، فإن فيهم الضعيف والسقيم والكبير‏.‏ وإذا صلى لنفسه فليطول ما شاء‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏ (10)",
+        "heading": "- باب تعظيم حرمات المسلمين وبيان حقوقهم والشفقة عليهم ورحمتهم"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"When one of you leads the Salat, he should not prolong it because the congregation includes those who are feeble, ill or old\". One version adds: \"those who have to attend to work\") While offering prayers alone, you may pray as long as you like\".\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Reverence towards the Sanctity of the Muslims",
+        "narrator": "Abu Hurairah (May Allah bepleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 228",
+      "inBookRef": "Introduction, Hadith 228",
+      "gradeArabic": ""
+    },
+    {
+      "id": 229,
+      "hadithNumber": "229",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عائشة رضي الله عنها قالت‏:‏ إن كان رسول الله صلى الله عليه وسلم ليدع العمل، وهو يحب أن يعمل به، خشية أن يعمل به الناس فيفرض عليهم‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب تعظيم حرمات المسلمين وبيان حقوقهم والشفقة عليهم ورحمتهم"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) would sometimes abstain from doing something he wished to do, lest others should follow him and it might become obligatory upon them.\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Reverence towards the Sanctity of the Muslims",
+        "narrator": "'Aishah (May Allah bepleased with her) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 229",
+      "inBookRef": "Introduction, Hadith 229",
+      "gradeArabic": ""
+    },
+    {
+      "id": 230,
+      "hadithNumber": "230",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنها رضي الله عنها قالت‏:‏ نهاهم النبي صلى الله عليه وسلم عن الوصال رحمة لهم، فقالوا‏:‏ إنك تواصل‏؟‏ قال‏:‏ ‏ \"‏إني لست كهيئتكم، إني أبيت يطعمني ربي ويسقيني ‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏.‏\n‏‏معناه يجعل في قوة من أكل وشرب.",
+        "heading": "- باب تعظيم حرمات المسلمين وبيان حقوقهم والشفقة عليهم ورحمتهم"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) prohibited his Companions out of mercy for them, from observing continuous fasting without a break. They said: \"But you observe fast continuously\". He replied, \"I am not like you. I spend the night while my Rubb provides me with food and drink\".\n[Al-Bukhari and Muslim].\n(This means that Allah has bestowed upon him the power of endurance like that of a person who eats and drinks).",
+        "heading": "Chapter: Reverence towards the Sanctity of the Muslims",
+        "narrator": "'Aishah (May Allah bepleased with her) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 230",
+      "inBookRef": "Introduction, Hadith 230",
+      "gradeArabic": ""
+    },
+    {
+      "id": 231,
+      "hadithNumber": "231",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي قتادة الحارث بن ربعي رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ ‏ \"‏إني لأقوم إلى الصلاة، وأريد أن أطول فيها ، فأسمع بكاء الصبي، فأتجوز في صلاتي كراهية أن أشق على أمه‏\"‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب تعظيم حرمات المسلمين وبيان حقوقهم والشفقة عليهم ورحمتهم"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"I stand up to lead Salat with the intention of prolonging it. Then I hear the crying of an infant and I shorten the Salat lest I should make it burdensome for his mother\".\n[Al-Bukhari].",
+        "heading": "Chapter: Reverence towards the Sanctity of the Muslims",
+        "narrator": "Abu Qatadah Al-Harith bin Rib'i (May Allah bepleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 231",
+      "inBookRef": "Introduction, Hadith 231",
+      "gradeArabic": ""
+    },
+    {
+      "id": 232,
+      "hadithNumber": "232",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن جندب بن عبد الله قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏ \"‏من صلى صلاة الصبح فهو في ذمة الله فلا يطلبنكم الله من ذمته بشيء، فإنه من يطلبه من ذمته بشيء يدركه، ثم يكبه على وجهه في نار جهنم‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب تعظيم حرمات المسلمين وبيان حقوقهم والشفقة عليهم ورحمتهم"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"When anyone offers the Fajr (dawn) prayer, in congregation, he is in the Protection of Allah. So let not Allah call him to account, withdrawing, in any respect, His Protection. Because, He will get hold of him and throw him down on his face in the Hell-fire.\"\n[Muslim]",
+        "heading": "Chapter: Reverence towards the Sanctity of the Muslims",
+        "narrator": "Jundub bin Abdullah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 232",
+      "inBookRef": "Introduction, Hadith 232",
+      "gradeArabic": ""
+    },
+    {
+      "id": 233,
+      "hadithNumber": "233",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن عمر رضي الله عنهما أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏المسلم أخو المسلم، لا يظلمه، ولايسلمه، من كان في حاجة أخيه كان الله في حاجته، ومن فرج عن مسلم كربة فرج الله عنه بها كربة من كرب يوم القيامة، ومن ستر مسلمًا ستره الله يوم القيامة‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب تعظيم حرمات المسلمين وبيان حقوقهم والشفقة عليهم ورحمتهم"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"A Muslim is a brother of another Muslim. So he should not oppress him nor should he hand him over to (his satan or to his self which is inclined to evil). Whoever fulfills the needs of his brother, Allah will fulfill his needs; whoever removes the troubles of his brother, Allah will remove one of his troubles on the Day of Resurrection; and whoever covers up the fault of a Muslim, Allah will cover up his fault on the Day of Resurrection\".\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Reverence towards the Sanctity of the Muslims",
+        "narrator": "Ibn 'Umar (May Allah bepleased with them) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 233",
+      "inBookRef": "Introduction, Hadith 233",
+      "gradeArabic": ""
+    },
+    {
+      "id": 234,
+      "hadithNumber": "234",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ “المسلم أخو المسلم لا يخونه ولا يكذبه ولا يخذله، كل المسلم على المسلم حرام عرضه وماله ودمه، التقوى ههنا، بحسب امرئ من الشر أن يحقر أخاه المسلم” ‏(‏‏(‏رواه الترمذي وقال ‏:‏حديث حسن‏)‏‏)‏‏.‏",
+        "heading": "- باب تعظيم حرمات المسلمين وبيان حقوقهم والشفقة عليهم ورحمتهم"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"A Muslim is a brother to a Muslim. He should neither deceive him nor lie to him, nor leave him without assistance. Everything belonging to a Muslim is inviolable for a Muslim; his honour, his blood and property. Piety is here (and he pointed out to his chest thrice). It is enough for a Muslim to commit evil by despising his Muslim brother.\"\n[At- Tirmidhi, who categorized it as Hadith Hasan].",
+        "heading": "Chapter: Reverence towards the Sanctity of the Muslims",
+        "narrator": "Abu Hurairah (May Allah bepleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 234",
+      "inBookRef": "Introduction, Hadith 234",
+      "gradeArabic": ""
+    },
+    {
+      "id": 235,
+      "hadithNumber": "235",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه قال‏:‏ قال رسول الله صلى الله عليه وسلم لا تحاسدوا، ولا تناجشوا، ولا تباغضوا، ولا تدابروا ولا يبع بعضكم على بيع بعض، وكونوا عباد الله إخوانًا‏.‏ المسلم أخو المسلم‏:‏ لا يظلمه ولا يحقره، ولا يخذله‏.‏ التقوى ههنا- ويشير إلى صدره ثلاث مرات- بحسب امرئ من الشر أن يحقر أخاه المسلم كل المسلم على المسلم حرام دمه وماله وعرضه” ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب تعظيم حرمات المسلمين وبيان حقوقهم والشفقة عليهم ورحمتهم"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"Do not envy one another; do not inflate prices by overbidding against one another; do not hate one another; do not harbour malice against one another; and do not enter into commercial transaction when others have entered into that (transaction); but be you, O slaves of Allah, as brothers. A Muslim is the brother of another Muslim; he neither oppresses him nor does he look down upon him, nor does he humiliate him. Piety is here, (and he pointed to his chest three times). It is enough evil for a Muslim to hold his brother Muslim in contempt. All things of a Muslim are inviolable for his brother-in-faith: his blood, his property and his honour\".\n[Muslim].",
+        "heading": "Chapter: Reverence towards the Sanctity of the Muslims",
+        "narrator": "Abu Hurairah (May Allah bepleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 235",
+      "inBookRef": "Introduction, Hadith 235",
+      "gradeArabic": ""
+    },
+    {
+      "id": 236,
+      "hadithNumber": "236",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أنس رضي الله عنه صلى الله عليه وسلم قال‏:‏ ‏ \"‏ لا يؤمن أحدكم حتى يحب لأخيه ما يحب لنفسه‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب تعظيم حرمات المسلمين وبيان حقوقهم والشفقة عليهم ورحمتهم"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"No one of you shall become a true believer until he desires for his brother what he desires for himself\".\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Reverence towards the Sanctity of the Muslims",
+        "narrator": "Anas (May Allah bepleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 236",
+      "inBookRef": "Introduction, Hadith 236",
+      "gradeArabic": ""
+    },
+    {
+      "id": 237,
+      "hadithNumber": "237",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ “انصر أخاك ظالمًا أو مظلومًا” فقال رجل‏:‏ يا رسول الله أنصره إذا كان مظلومًا أرأيت إن كان ظالمًا كيف أنصره‏؟‏ قال‏:‏ ‏\"‏تحجزه -أو تمنعه- من الظلم فإن ذلك نصره” ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب تعظيم حرمات المسلمين وبيان حقوقهم والشفقة عليهم ورحمتهم"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"Help your brother, whether he is an oppressor or is oppressed\". A man enquired: \"O Messenger of Allah! I help him when he is oppressed, but how can I help him when he is an oppressor?\" He (ﷺ) said, \"You can keep him from committing oppression. That will be your help to him\".\n[Al-Bukhari].",
+        "heading": "Chapter: Reverence towards the Sanctity of the Muslims",
+        "narrator": "Anas (May Allah bepleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 237",
+      "inBookRef": "Introduction, Hadith 237",
+      "gradeArabic": ""
+    },
+    {
+      "id": 238,
+      "hadithNumber": "238",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏\"‏حق المسلم على المسلم خمس‏:‏ رد السلام، وعيادة المريض، واتباع الجنائز وإجابة الدعوة، وتشميت العاطس‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏\nو في رواية لمسلم: \"حق المسلم على المسلم ست: اذا لقيته فسلم عليه، و اذا دعاك فأجبه، و اذا استنصحك فانصح له، و اذا عطس فحمد الله فشمته، و اذا مرض فعده، و اذا مات فاتبعه.\"",
+        "heading": "- باب تعظيم حرمات المسلمين وبيان حقوقهم والشفقة عليهم ورحمتهم"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"A believer owes another believer five rights: responding to greetings, visiting him in illness, following his funeral, accepting his invitation, and saying 'Yarhamuk-Allah (May Allah have mercy on you),' when he says 'Al-hamdu lillah (Praise be to Allah)' after sneezing\".\n[Al-Bukhari and Muslim].\nMuslim's narration is, \"There are six rights of a Muslim upon a Muslim: When you meet him, greet him; when he invites you, respond to him; when he seeks counsel, give him advice; when he sneezes and praises Allah, say to him: 'May Allah have mercy on you (Yarhamuk-Allah)'; when he is sick, visit him; and when he dies, follow his funeral\".",
+        "heading": "Chapter: Reverence towards the Sanctity of the Muslims",
+        "narrator": "Abu Hurairah (May Allah bepleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 238",
+      "inBookRef": "Introduction, Hadith 238",
+      "gradeArabic": ""
+    },
+    {
+      "id": 239,
+      "hadithNumber": "239",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي عمارة البراء بن عازب رضي الله عنهما قال‏:‏ أمرنا رسول الله r بسبع، ونهانا عن سبع‏:‏ أمرنا بعيادة المريض، واتباع الجنازة، وتشميت العاطس، وإبرار المقسم، ونصر المظلوم، وإجابة الداعي، وإفشاء السلام‏.‏ ونهانا عن خواتيم أو تختم بالذهب ، وعن شرب بالفضة، وعن المياثر الحمر، وعن القسي، وعن لبس الحرير والإستبرق والديباج‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب تعظيم حرمات المسلمين وبيان حقوقهم والشفقة عليهم ورحمتهم"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) commanded us to observe seven things and forbade us seven. He ordered us to visit the sick; to follow funeral processions; to respond to a sneezer with 'Yarhamuk-Allah (May Allah have mercy on you)' when he says 'Al-hamdu lillah (Praise be to Allah),' to help the oppressed and to help others to fulfill their oaths, to accept invitation and to promote greeting. He forbade us to wear gold rings, to drink in silver utensils, to use Mayathir (silk carpets placed on saddles), to wear Al-Qassiy (a kind of silk cloth), and to wear fine silk brocade.\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Reverence towards the Sanctity of the Muslims",
+        "narrator": "Al-Bara' bin 'Azib (May Allah bepleased with them) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 239",
+      "inBookRef": "Introduction, Hadith 239",
+      "gradeArabic": ""
+    },
+    {
+      "id": 240,
+      "hadithNumber": "240",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه عن النبي صلى الله عليه وسلم قال‏:‏ ‏ \"‏لا يستر عبد عبدًا في الدنيا إلا ستره الله يوم القيامة‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب ستر عورات المسلمين والنهي عن إشاعتها لغير ضرورة"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"Allah will cover up on the Day of Resurrection the defects (faults) of the one who covers up the faults of the others in this world\".\n[Muslim].",
+        "heading": "Chapter: Covering Faults of the Muslims",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 240",
+      "inBookRef": "Introduction, Hadith 240",
+      "gradeArabic": ""
+    },
+    {
+      "id": 241,
+      "hadithNumber": "241",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه قال‏:‏ سمعت رسول الله صلى الله عليه وسلم يقول‏:‏ ‏ \"‏كل أمتي معافًى إلا المجاهرين، وإن من المجاهرة أن يعمل الرجل بالليل عملاً، ثم يصبح وقد ستره الله عليه فيقول‏:‏ يا فلان عملت البارحة كذا وكذا، وقد بات يستره ربه، ويصبح يكشف ستر الله عنه‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب ستر عورات المسلمين والنهي عن إشاعتها لغير ضرورة"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"Every one of my followers will be forgiven except those who expose (openly) their wrongdoings. An example of this is that of a man who commits a sin at night which Allah has covered for him, and in the morning, he would say (to people): \"I committed such and such sin last night,' while Allah had kept it a secret. During the night Allah has covered it up but in the morning he tears up the cover provided by Allah Himself.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Covering Faults of the Muslims",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 241",
+      "inBookRef": "Introduction, Hadith 241",
+      "gradeArabic": ""
+    },
+    {
+      "id": 242,
+      "hadithNumber": "242",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه النبي صلى الله عليه وسلم قال‏:‏ ‏\"‏إذا زنت الأمة فتبين زناها فليجلدها الحد، ولا يثرب عليها، ثم إن زنت الثانية فليجلدها الحد ولا يثرب عليها، ثم إن زنت الثالثة فليبعها ولو بحبل من شعر‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏ (15)",
+        "heading": "- باب ستر عورات المسلمين والنهي عن إشاعتها لغير ضرورة"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"When a slave-girl commits fornication and this fact of fornication has become evident, she must be given the penalty of (fifty) lashes without hurling reproaches at her; if she does it again, she must be given the penalty but she should not be rebuked. If she does it for the third time, he should sell her, even for a rope woven from hair (i.e., something worthless)\".\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Covering Faults of the Muslims",
+        "narrator": "Abu Hurairah (May Allah bepleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 242",
+      "inBookRef": "Introduction, Hadith 242",
+      "gradeArabic": ""
+    },
+    {
+      "id": 243,
+      "hadithNumber": "243",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه قال‏:‏ أتى النبي صلى الله عليه وسلم برجل قد شرب خمرًا قال‏:‏ ‏\"‏اضربوه‏\"‏ قال أبو هريرة ‏:‏ فمنا الضارب بيده، والضارب بنعله، والضارب بثوبه‏.‏ فلما انصرف قال بعض القوم‏:‏ أخزاك الله قال‏:‏ ‏\"‏لا تقولوا هكذا لا تعينوا عليه الشيطان‏\"‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب ستر عورات المسلمين والنهي عن إشاعتها لغير ضرورة"
+      },
+      "english": {
+        "hadith": "A man who had drunk wine was brought to the Prophet (ﷺ) and he asked us to beat him; some struck him with their hands, some with their garments (making a whip) and some with their sandals. When he (the drunkard) had gone, some of the people said: \"May Allah disgrace you!\" He (the Prophet (ﷺ)) said, \"Do not say so. Do not help the devil against him\".\n[Al-Bukhari].",
+        "heading": "Chapter: Covering Faults of the Muslims",
+        "narrator": "Abu Hurairah (May Allah bepleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 243",
+      "inBookRef": "Introduction, Hadith 243",
+      "gradeArabic": ""
+    },
+    {
+      "id": 244,
+      "hadithNumber": "244",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن عمر رضي الله عنهما أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏المسلم أخو المسلم لا يظلمه ولا يسلمه‏.‏ من كان في حاجة أخيه كان الله في حاجته، ومن فرج عن مسلم كربة فرج الله عنه بها كربة من كرب يوم القيامة، ومن ستر مسلمًا ستره الله يوم القيامة‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب قضاء حوائج المسلمين"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"A Muslim is a brother of (another) Muslim, he neither wrongs him nor does hand him over to one who does him wrong. If anyone fulfills his brother's needs, Allah will fulfill his needs; if one relieves a Muslim of his troubles, Allah will relieve his troubles on the Day of Resurrection; and if anyone covers up a Muslim (his sins), Allah will cover him up (his sins) on the Resurrection Day\".\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Fulfillment of the needs of the Muslims",
+        "narrator": "Ibn 'Umar (May Allah bepleased with them) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 244",
+      "inBookRef": "Introduction, Hadith 244",
+      "gradeArabic": ""
+    },
+    {
+      "id": 245,
+      "hadithNumber": "245",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه، عن النبي صلى الله عليه وسلم قال‏:‏ ‏ \"‏من نفس عن مؤمن كربة من كرب الدنيا، نفس الله عنه كربة من كرب يوم القيامة، ومن يسر على معسر يسر الله عليه في الدنيا والآخرة، ومن ستر مسلمًا ستره الله في الدنيا والآخرة، والله في عون العبد ما كان العبد في عون أخيه، ومن سلك طريقًا يلتمس فيه علمًا سهل الله له طريقًا إلى الجنة‏.‏ وما اجتمع قوم في بيت من بيوت الله تعالى، يتلون كتاب الله، ويتدارسونه بينهم إلا نزلت عليهم السكينة، وغشيتهم الرحمة، وحفتهم الملائكة، وذكرهم الله فيمن عنده‏.‏ ومن بطأ به عمله لم يسرع به نسبه‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب قضاء حوائج المسلمين"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"He who removes from a believer one of his difficulties of this world, Allah will remove one of his troubles on the Day of Resurrection; and he who finds relief for a hard-pressed person, Allah will make things easy for him on the Day of Resurrection; he who covers up (the faults and sins) of a Muslim, Allah will cover up (his faults and sins) in this world and in the Hereafter. Allah supports His slave as long as the slave is supportive of his brother; and he who treads the path in search of knowledge, Allah makes that path easy, leading to Jannah for him; the people who assemble in one of the houses of Allah, reciting the Book of Allah, learning it and teaching, there descends upon them the tranquillity, and mercy covers them, the angels flock around them, and Allah mentions them in the presence of those near Him; and he who lags behind in doing good deeds, his noble lineage will not make him go ahead.\"\n[Muslim]",
+        "heading": "Chapter: Fulfillment of the needs of the Muslims",
+        "narrator": "Abu Hurairah (May Allah bepleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 245",
+      "inBookRef": "Introduction, Hadith 245",
+      "gradeArabic": ""
+    },
+    {
+      "id": 246,
+      "hadithNumber": "246",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي موسى الأشعري رضي الله عنه قال‏:‏ كان النبي صلى الله عليه وسلم إذا أتاه طالب حاجة أقبل على جلسائه فقال‏:‏ ‏:‏اشفعوا تؤجروا ويقضي الله على لسان نبيه ما أحب‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏ (16)",
+        "heading": "- باب الشفاعة"
+      },
+      "english": {
+        "hadith": "Whenever a needy person would come to the Prophet (ﷺ), he would turn to those who were present and say, \"If you make intercession for him, you will be rewarded, because Allah decreed what He likes by the tongue of His Messenger\".\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Intercession",
+        "narrator": "Abu Musa Al-Ash'ari (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 246",
+      "inBookRef": "Introduction, Hadith 246",
+      "gradeArabic": ""
+    },
+    {
+      "id": 247,
+      "hadithNumber": "247",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن عباس رضي الله عنهما في قصة بريرة وزوجها‏.‏ قال‏:‏ قال لها النبي صلى الله عليه وسلم‏:‏ ‏\"‏لو راجعته‏؟‏‏\"‏ قالت‏:‏ يا رسول الله تأمرني‏؟‏ قال ‏:‏ ‏\"‏إنما أشفع‏\"‏ قالت‏:‏ لا حاجة لي فيه‏.‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب الشفاعة"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said to her, \"It is better for you to go back to your husband.\" She asked: \"O Messenger of Allah, do you order me to do so.\" He replied, \"I only intercede\" She then said: \"I have no need for him\".\n[Al-Bukhari].",
+        "heading": "Chapter: Intercession",
+        "narrator": "Ibn 'Abbas (May Allah bepleased with them), reported in connection with the case of Barirah (May Allah bepleased with her) and her husband:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 247",
+      "inBookRef": "Introduction, Hadith 247",
+      "gradeArabic": ""
+    },
+    {
+      "id": 248,
+      "hadithNumber": "248",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه قال‏:‏ قال رسول صلى الله عليه وسلم‏:‏ ‏\"‏كل سلامى من الناس عليه صدقة، كل يوم تطلع فيه الشمس‏:‏ تعدل بين الاثنين صدقة، وتعين الرجل على دابته فتحمله عليها، أو ترفع له عليها متاعه صدقة‏.‏ والكلمة الطيبة صدقة، وبكل خطوة تمشيها إلى الصلاة صدقة، وتميط الأذى عن الطريق صدقة‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏ (17)",
+        "heading": "- باب الإصلاح بين الناس"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"On every joint of man, there is charity, on everyday when the sun rises: doing justice between two men is charity, and assisting a man to ride an animal or to load his luggage on it is charity; and a good word is charity, every step which one takes towards (the mosque for) Salat is charity, and removing harmful things from the way is charity\".\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Making Peace among People",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 248",
+      "inBookRef": "Introduction, Hadith 248",
+      "gradeArabic": ""
+    },
+    {
+      "id": 249,
+      "hadithNumber": "249",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أم كلثوم بنت عقبة بن أبي معيط رضي الله عنها قالت سمعت رسول الله صلى الله عليه وسلم يقول‏:‏ ‏\"‏ليس الكذاب الذي يصلح بين الناس فينمي خيرًا، أو يقول خيرًا‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏\nو في رواية مسلم زيادة، قالت: \"و لم اسمعه يرخصه في شيء مما يقوله الناس الا في ثلاث، تعني: الحرب، و الاصلاح بين الناس، و حديث الرجل امراته، و حديث المرأة زوجها\".",
+        "heading": "- باب الإصلاح بين الناس"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, 'The person who (lies) in order to conciliate between people is not a liar, when he conveys good or says (something) good\".\n[Al-Bukhari and Muslim].\nThe narration in Muslim added: She said, \"I never heard him (she meant the Prophet (ﷺ)) giving permission of lying in anything except in three (things): war, conciliating between people and the conversation of man with his wife and the conversation of a woman with her husband\".",
+        "heading": "Chapter: Making Peace among People",
+        "narrator": "Umm Kulthum bint 'Uqbah (May Allah be pleased with her) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 249",
+      "inBookRef": "Introduction, Hadith 249",
+      "gradeArabic": ""
+    },
+    {
+      "id": 250,
+      "hadithNumber": "250",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عائشة رضي الله عنها قالت‏:‏ سمع رسول الله صلى الله عليه وسلم صوت خصوم بالباب عالية أصواتهما، وإذا أحدهما يستوضع الآخر ويسترفقه في شيء، وهو يقول‏:‏ والله لا أفعل، فخرج عليهما رسول الله صلى الله عليه وسلم فقال‏:‏ “أين المتألي على الله لا يفعل المعروف‏؟‏ ‏\"‏ فقال‏:‏ أنا يا رسول الله ، فله أي ذلك أحب ، ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب الإصلاح بين الناس"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) heard the voices of altercation of two disputants at the door; both the voices were quite loud. One was asking the other to make his debts little (so that he could pay them) and was pleading with him to show leniency to him, whereupon the (other one) said: \"By Allah, I will not do that\". Then there came Messenger of Allah (ﷺ) to them and said, \"Where is he who swore by Allah that he would not do good?\" He said: \"O Messenger of Allah, it is me. Now he may do as he desires\".\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Making Peace among People",
+        "narrator": "'Aishah (May Allah be pleased with her) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 250",
+      "inBookRef": "Introduction, Hadith 250",
+      "gradeArabic": ""
+    }
+  ]
+}

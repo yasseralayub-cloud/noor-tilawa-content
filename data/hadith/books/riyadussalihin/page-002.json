@@ -1,0 +1,1265 @@
+{
+  "book": {
+    "slug": "riyadussalihin",
+    "name": "Riyad as-Salihin",
+    "arabicName": "رياض الصالحين",
+    "languagePair": "arabic_english",
+    "hadithCount": 1896
+  },
+  "page": 2,
+  "perPage": 50,
+  "total": 1896,
+  "totalPages": 38,
+  "hadiths": [
+    {
+      "id": 51,
+      "hadithNumber": "51",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن مسعود رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏ إنها ستكون بعدي أثرة وأمور تنكرونها ‏!‏ قالوا‏:‏ يا رسول الله فما تأمرنا‏؟‏ قال‏:‏ تؤدون الحق الذى عليكم ، وتسألون الله الذى لكم‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب الصبر"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"You will see after me favouritism and things which you will disapprove of.\" They submitted: \"What do you order us to do (under such circumstances)?\" He replied, \"Discharge your obligations and ask your rights from Allah\".\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Patience and Perseverance",
+        "narrator": "Ibn Mas'ud (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 51",
+      "inBookRef": "Introduction, Hadith 51",
+      "gradeArabic": ""
+    },
+    {
+      "id": 52,
+      "hadithNumber": "52",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي يحيى أسيد بن حضير رضي الله عنه أن رجلاً من الأنصار قال‏:‏ يا رسول الله ألا تستعملني كما استعملت فلاناً فقال‏:‏ ‏ \"‏إنكم ستلقون بعدي أثرة، فاصبروا حتى تلقوني على الحوض‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب الصبر"
+      },
+      "english": {
+        "hadith": "A person from among the Ansar said, \"O Messenger of Allah! You appointed such and such person and why do you not appoint me?\" Messenger of Allah (ﷺ) said, \"After me you will see others given preference to you, but you should remain patient till you meet me at the Haud (Al- Kauthar in Jannah)\".\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Patience and Perseverance",
+        "narrator": "Usaid bin Hudhair (May Allah be pleased with him) reported that:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 52",
+      "inBookRef": "Introduction, Hadith 52",
+      "gradeArabic": ""
+    },
+    {
+      "id": 53,
+      "hadithNumber": "53",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي إبراهيم عبد الله بن أبي أوفى رضي الله عنهما أن رسول الله صلى الله عليه وسلم في بعض أيامه التي لقي فيها العدو، انتظر حتى إذا مالت الشمس قام فيهم فقال‏:‏ ‏\"‏ يا أيها الناس لا تتمنوا لقاء العدو، واسألوا الله العافية، فإذا لقيتموهم فاصبروا، واعلموا أن الجنة تحت ظلال السيوف‏\"‏ ثم قال النبي صلى الله عليه وسلم ‏:‏ ‏\"‏ اللهم منزل الكتاب ومجري السحاب ، وهازم الأحزاب، اهزمهم وانصرنا عليهم‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ وبالله التوفيق‏.‏",
+        "heading": "- باب الصبر"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) at one time when he confronted the enemy, and was waiting for the sun to set, stood up and said, \"O people! Do not long for encountering the enemy and supplicate to Allah to grant you security. But when you face the enemy, show patience and steadfastness; and keep it in mind that Jannah lies under the shade of the swords.\" Then he invoked Allah, saying, \"O Allah, Revealer of the Book, Disperser of the clouds, Defeater of the Confederates, put our enemy to rout and help us in over-powering them\".\n[Al- Bukhari and Muslim].",
+        "heading": "Chapter: Patience and Perseverance",
+        "narrator": "'Abdullah bin Abu Aufa (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 53",
+      "inBookRef": "Introduction, Hadith 53",
+      "gradeArabic": ""
+    },
+    {
+      "id": 54,
+      "hadithNumber": "54",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "فالأول عن ابن مسعود رضي الله عن النبي صلى الله عليه وسلم قال‏:‏ ‏ \"‏إن الصدق يهدي إلى البر وإن البر يهدي إلى الجنة، وإن الرجل ليصدق حتى يكتب عند الله صديقاً، وإن الكذب يهدي إلى الفجور، وإن الفجور يهدي إلى النار، وإن الرجل ليكذب حتى يكتب عند الله كذاباً‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب الصدق‏.‏"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"Truth leads to piety and piety leads to Jannah. A man persists in speaking the truth till he is enrolled with Allah as a truthful. Falsehood leads to vice and vice leads to the Fire (Hell), and a person persists on telling lies until he is enrolled as a liar\".'\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Truthfulness",
+        "narrator": "Abdullah bin Mas'ud (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 54",
+      "inBookRef": "Introduction, Hadith 54",
+      "gradeArabic": ""
+    },
+    {
+      "id": 55,
+      "hadithNumber": "55",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "الثانى‏:‏ عن أبي محمد الحسن بن علي بن أبي طالب، رضي الله عنهما ، قال ‏:‏ حفظت من رسول الله، صلى الله عليه وسلم ‏:‏ ‏ \"‏دع ما يريبك إلى ما لا يريبك؛ فإن الصدق طمأنينة، والكذب ريبةٌ‏\"‏ ‏(‏‏(‏رواه الترمذي وقال حديث حسن صحيح‏)‏‏)‏ ‏.‏",
+        "heading": "- باب الصدق‏.‏"
+      },
+      "english": {
+        "hadith": "I remember (these words) from Messenger of Allah (ﷺ): \"Give up what is doubtful to you for that which is not doubtful; for truth is peace of mind and falsehood is doubt\".\n[At- Tirmidhi, who categorised it as Hadith Hasan Sahih].",
+        "heading": "Chapter: Truthfulness",
+        "narrator": "Hasan bin 'Ali (May Allah be pleased with them) said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 55",
+      "inBookRef": "Introduction, Hadith 55",
+      "gradeArabic": ""
+    },
+    {
+      "id": 56,
+      "hadithNumber": "56",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "الثالث‏:‏ عن أبي سفيان صخر بن حرب ، رضي الله عنه، في حديثه الطويل في قصة هرقل، قال هرقل‏:‏ فماذا يأمركم -يعنى النبي صلى الله عليه وسلم- قال أبو سفيان‏:‏ قلت ‏:‏يقول ‏:‏ ‏ \"‏ اعبدوا الله وحده لا تشركوا به شيئاً، واتركوا ما يقول آباؤكم ، ويأمرنا بالصلاة، والصدق، والعفاف، والصلة‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب الصدق‏.‏"
+      },
+      "english": {
+        "hadith": "He (ﷺ) told (us): \"Worship Allah Alone and do not associate a thing with Him; and give up all that your ancestors said. \"He also commands us to perform Salat (prayers), to speak the truth, to observe modesty and to strengthen the ties of kinship.\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Truthfulness",
+        "narrator": "Abu Sufyan (May Allah be pleased with him) reported, in course of his detailed narration about Heraclius when the latter questioned him about the teachings of the Prophet (ﷺ) He said that:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 56",
+      "inBookRef": "Introduction, Hadith 56",
+      "gradeArabic": ""
+    },
+    {
+      "id": 57,
+      "hadithNumber": "57",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "الرابع‏:‏ عن أبي ثابت، وقيل أبي سعيد، وقيل أبي الوليد، سهل بن حنيف ، وهو بدري، رضي الله عنه، أن النبي ، صلى الله عليه وسلم، قال‏:‏ ‏ \"‏من سأل الله، تعالى، الشهادة بصدق بلغه الله منازل الشهداء، وإن مات على فراشه‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏ ‏.‏",
+        "heading": "- باب الصدق‏.‏"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said: \"He who asks Allah for martyrdom, Allah will raise him to the high status of the martyrs, even if he dies on his bed\".\n[Muslim].",
+        "heading": "Chapter: Truthfulness",
+        "narrator": "Abu Thabit from Sahl bin Hunaif (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 57",
+      "inBookRef": "Introduction, Hadith 57",
+      "gradeArabic": ""
+    },
+    {
+      "id": 58,
+      "hadithNumber": "58",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "الخامس‏:‏ عن أبي هريرة ، رضي الله عنه ، قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏ \"‏غزا نبي من الأنبياء صلوات الله وسلامه عليهم فقال لقومه‏:‏ لا يتبعني رجل ملك بضع امرأة‏.‏ وهو يريد أن يبني بها ولما يبن بها، ولا أحد بنى بيوتا لم يرفع سقوفها، ولا أحد اشترى غنما أو خلفات وهو ينتظر أولادها‏.‏ فغزا فدنا من القرية صلاة العصر أو قريباً من ذلك، فقال للشمس‏:‏ إنك مأمورة وأنا مأمور، اللهم احبسها علينا، فحبست حتى فتح الله عليه، فجمع الغنائم، فجائت -يعني النار- لتأكلها فلم تطعمها، فقال ‏:‏ إن فيكم غلولاً، فليبايعني من كل قبيلةٍ رجل، فلزقت يد رجل بيده فقال‏:‏ فيكم الغلول، فلتبايعني قبيلتك، فلزقت يد رجلين أو ثلاثة بيده فقال‏:‏ فيكم الغلول‏:‏ فجاؤوا برأس مثل رأس بقرة من الذهب، فوضعها فجاءت النار فأكلتها، فلم تحل الغنائم لأحد قبلنا، ثم أحل الله لنا الغنائم لما رأى ضعفنا وعجزنا فأحلها لنا‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب الصدق‏.‏"
+      },
+      "english": {
+        "hadith": "\"One of the earlier Prophets who was out on an expedition proclaimed among his people that no man should follow him who had married a woman with whom he wished to cohabit but had not yet done so, or who had built houses on which he had not yet put the roofs, or who had bought sheep or pregnant she-camels and was expecting them to produce young. He, then, went on the expedition and approached the town at the time of the 'Asr prayer or little before it. He then told the sun that both it and he were under command and prayed Allah to hold it back for them, so it was held back till Allah gave him victory. He collected the spoils and it (meaning fire) came to devour these, but did not. He said that among the people there was a man who stole from the booty. He told them that a man from every tribe must swear allegiance to him, and when a man's hand stuck to his, he said: \"There is thief among you and every individual of your tribe must swear allegiance to me\". (In course of swearing of allegiance,) hands of two or three persons stuck to his hand. He said: \"The thief is among you\". They brought him a head of gold like a cow's head and when he laid it down, the fire came and devoured the spoils. Spoils were not allowed to anyone before us, then Allah allowed spoils to us as He saw our weakness and incapacity and allowed them to us\".\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Truthfulness",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 58",
+      "inBookRef": "Introduction, Hadith 58",
+      "gradeArabic": ""
+    },
+    {
+      "id": 59,
+      "hadithNumber": "59",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "السادس‏:‏ عن أبي خالد حكيم بن حزام‏.‏ رضي الله عنه ، قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏ \"‏ البيعان بالخيار مالم يتفرقا، فإن صدقاً وبينا بورك لهما في بيعهما، وإن كتما وكذبا محقت بركة بيعهما‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب الصدق‏.‏"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said: \"Both parties in a business transaction have a right to annul it so long as they have not separated; and if they tell the truth and make everything clear to each other (i.e., the seller and the buyer speak the truth, the seller with regard to what is purchased, and the buyer with regard to the money) they will be blessed in their transaction, but if they conceal anything and lie, the blessing on their transaction will be eliminated.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Truthfulness",
+        "narrator": "Hakim bin Hizam (May Allah be pleased with him) reported that:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 59",
+      "inBookRef": "Introduction, Hadith 59",
+      "gradeArabic": ""
+    },
+    {
+      "id": 60,
+      "hadithNumber": "60",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وأما الأحاديث ؛ فالأول‏:‏ عن عمر بن الخطاب، رضي الله عنه ، قال ‏ \"‏ بينما نحن جلوس عند رسول الله، صلى الله عليه وسلم ذات يوم إذ طلع عينا رجل شديد بياض الثياب ، شديد سواد الشعر، لا يرى عليه أثر السفر، ولا يعرفه منا أحد، حتى جلس إلى النبي ،صلى الله عليه وسلم ، فأسند ركبتيه إلى ركبتيه، ووضع كفيه على فخذيه وقال‏:‏ يا محمد أخبرني عن الإسلام، فقال‏:‏ رسول الله صلى الله عليه وسلم‏:‏ الإسلام أن تشهد أن لا إله إلا الله ، وأن محمداً رسول الله وتقيم الصلاة، وتؤتي الزكاة ، وتصوم رمضان ، وتحج البيت إن استطعت إليه سبيلاً‏.‏ قال صدقت‏.‏ فعجبنا له يسأله ويصدقه‏!‏ قال ‏:‏ فأخبرني عن الإيمان‏.‏ قال أن تؤمن بالله، وملائكته، وكتبه ورسله، واليوم الآخر، وتؤمن بالقدر خيره وشره‏.‏ قال صدقت‏.‏ قال فأخبرني عن الإحسان ‏.‏ قال أن تعبد الله كأنك تراه؛ فإن لم تكن تراه فإنه يراك‏.‏ قال‏:‏ فأخبرني عن الساعة‏.‏ قال‏:‏ ما المسؤول عنها بأعلم من السائل‏.‏ قال ‏:‏ فأخبرني عن أماراتها قال‏:‏ أن تلد الأمة ربتها، وأن ترى الحفاة العراة العالة رعاء الشاء يتطالون في البنيان‏.‏ ثم انطلق، فلبثت ملياً، ثم قال‏:‏ يا عمر أتدري من السائل‏؟‏ قلت‏:‏ الله ورسوله أعلم‏.‏ قال‏:‏ فإنه جبريل أتاكم يعلمكم أمر دينكم‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏ ‏.‏",
+        "heading": "- باب المراقبة"
+      },
+      "english": {
+        "hadith": "Once we were sitting in the company of Messenger of Allah (ﷺ) when there appeared a man dressed in very white clothes and having extraordinary black hair. No signs of fatigue of journey appeared on him and he was known to none of us. He sat down facing the Prophet (ﷺ) leaning his knees against the knees of the Prophet (ﷺ) and placing both of his palms over his two thighs and said, \"O Muhammad (ﷺ)! Tell me about Islam\". He (ﷺ) replied, \"Islam is to testify that none has the right to be worshipped but Allah, and that Muhammad (ﷺ) is the Messenger of Allah; that you observe Salat (prayers), pay Zakat, observe Saum (fasting) of Ramadan and perform Hajj (pilgrimage) of the House, provided you have resources of making journey to it.\" He replied: \"You have spoken the truth.\" We were surprised to see that he had asked him and confirmed the correctness of the answers. He then enquired: \"Tell me about Iman.\" He (ﷺ) said: \"It is to believe in Allah, His angels, His Books, His Messengers and the Last Day and that you believe in preordainment (destiny), its bad and good consequences.\" He said, \"You have spoken the truth.\" He then enquired: \"Tell me about Ihsan.\" He (ﷺ) said, \"It is to worship Allah as if you are seeing Him; and although you do not see Him, He sees you.\" He enquired: \"Inform me about the Hour (i.e., the Day of Resurrection).\" He (ﷺ) replied, \"I have no more knowledge thereof than you\". He said, \"Inform me about some of its signs.\" He (ﷺ) said, \"They are - that a bondswoman gives birth to her own master, and that you will find the barefooted, naked, poor shepherds competing one another in the construction of higher buildings.\" Then he departed. The Messenger of Allah kept silent for a while then he said to me, \"O 'Umar! Do you know who the questioner was?\" I replied, \"Allah and His Messenger know better.\" The Prophet (ﷺ) said, \"He was Jibril (Gabriel); he came to you to teach you your religion.\"\n[Muslim]",
+        "heading": "Chapter: Watchfulness",
+        "narrator": "'Umar bin Al-Khattab (May Allah be pleased with them) said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 60",
+      "inBookRef": "Introduction, Hadith 60",
+      "gradeArabic": ""
+    },
+    {
+      "id": 61,
+      "hadithNumber": "61",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "الثانى‏:‏ عن أبي ذر جندب بن جنادة، وأبي عبد الرحمن معاذ بن جبل، رضي الله عنهما، عن رسول الله صلى الله عليه وسلم، قال‏:‏ ‏ \"‏ اتق الله حيثما كنت واتبع السيئة الحسنة تمحها، وخالق الناس بخلق حسن‏\"‏ ‏(‏‏(‏رواه الترمذي وقال حديث حسن ‏)‏‏)‏‏.‏",
+        "heading": "- باب المراقبة"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"Fear Allah wherever you are, do good deeds after doing bad ones, the former will wipe out the latter, and behave decently towards people\".\n[At- Tirmidhi, who categorized it as Hadith Hasan].",
+        "heading": "Chapter: Watchfulness",
+        "narrator": "Abu Dharr and Mu'adh bin Jabal (May Allah be pleased with them) reported that:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 61",
+      "inBookRef": "Introduction, Hadith 61",
+      "gradeArabic": ""
+    },
+    {
+      "id": 62,
+      "hadithNumber": "62",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "الثالث‏:‏ عن ابن عباس، رضي الله عنهما، قال‏:‏ ‏\"‏ كنت خلف النبي، صلى الله عليه وسلم، يوماً فقال‏:‏ ‏\"‏ يا غلام إني أعلمك كلمات‏:‏ ‏\"‏احفظ الله يحفظك، احفظ الله تجده تجاهك، إذا سألت فاسأل الله ، وإذا استعنت فاستعن بالله، واعلم‏:‏ أن الأمة لو اجتمعت على أن ينفعوك بشيء، لم ينفعوك إلا بشيء قد كتبه الله لك، وإن اجتمعوا على أن يضروك بشيء، لم يضروك بشيء إلا بشيء قد كتبه الله عليك؛ رفعت الأقلام، وجفت الصحف‏\"‏ ‏(‏‏(‏رواه الترمذي وقال حديث حسن صحيح‏)‏‏)‏ ‏.‏",
+        "heading": "- باب المراقبة"
+      },
+      "english": {
+        "hadith": "One day, I was riding behind the Prophet (ﷺ) when he said, \"O boy! I will instruct you in some matters. Be watchful of Allah (Commandments of Allah), He will preserve you. Safeguard His Rights, He will be ever with you. If you beg, beg of Him Alone; and if you need assistance, supplicate to Allah Alone for help. And remember that if all the people gather to benefit you, they will not be able to benefit you except that which Allah had foreordained (for you); and if all of them gather to do harm to you, they will not be able to afflict you with anything other than that which Allah had pre-destined against you. The pens had been lifted and the ink had dried up\".\n[At- Tirmidhi, who categorized it as Hadith Hasan Sahih].",
+        "heading": "Chapter: Watchfulness",
+        "narrator": "Ibn Abbas (May Allah be pleased with them) said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 62",
+      "inBookRef": "Introduction, Hadith 62",
+      "gradeArabic": ""
+    },
+    {
+      "id": 63,
+      "hadithNumber": "63",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "الرابع‏:‏ عن أنس رضي الله عنه قال‏:‏ ‏ \"‏إنكم لتعملون أعمالاً هي أدق في أعينكم من الشعر، كنا نعدها على عهد رسول الله صلى الله عليه وسلم من الموبقات‏\"‏ ‏(‏‏(‏رواه البخاري ‏)‏‏)‏\n'‏وقال ‏:‏ ‏ ‏الموبقات‏ ‏ المهلكات ‏'.‏",
+        "heading": "- باب المراقبة"
+      },
+      "english": {
+        "hadith": "You indulge in (bad) actions which are more insignificant to you than a hair while we considered them at the time of Messenger of Allah (ﷺ) to be great destroying sins\".\n[Al-Bukhari].",
+        "heading": "Chapter: Watchfulness",
+        "narrator": "Anas (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 63",
+      "inBookRef": "Introduction, Hadith 63",
+      "gradeArabic": ""
+    },
+    {
+      "id": 64,
+      "hadithNumber": "64",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "الخامس ‏:‏ عن أبي هريرة، رضي الله عنه ، عن النبي صلى الله عليه وسلم، قال‏:‏ ‏ \"‏ إن الله تعالى يغار، وغيرة الله ، تعالى، أن يأتي المرء ما حرم الله عليه‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب المراقبة"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, 'Verily, 'Allah, the Exalted, becomes angry, and His Anger is provoked when a person does what Allah has declared unlawful\".\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Watchfulness",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 64",
+      "inBookRef": "Introduction, Hadith 64",
+      "gradeArabic": ""
+    },
+    {
+      "id": 65,
+      "hadithNumber": "65",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "السادس ‏:‏ عن أبي هريرة رضي الله عنه أنه سمع النبي صلى الله عليه وسلم يقول‏:‏ ‏ \"‏ إن ثلاثة من بنى إسرائيل ‏:‏ أبرص ، وأقرع، وأعمى، أراد الله أن يبتليهم فبعث إليهم ملكاً، فأتى الأبرص فقال‏:‏ أي شيء أحب إليك‏؟‏ قال ‏:‏ لون حسن، وجلد حسن ، ويذهب عني الذى قد قذرني الناس؛ فمسحه فذهب عنه قذره وأعطي لونا حسناً‏.‏ قال‏:‏ فأي المال أحب إليك‏؟‏ قال‏:‏ الإبل-أو قال البقر-شك الرواي- فأعطي ناقة عشراء، فقال‏:‏ بارك الله لك فيها‏.‏\nفأتى الأقرع فقال‏:‏ أي شيء أحب إليك‏؟‏ قال‏:‏ شعر حسن، ويذهب عني هذا الذى قذرني الناس ، فمسحه فذهب عنه وأعطي شعراً حسناً‏.‏ قال‏:‏ فأي المال أحب إليك‏؟‏ قال‏:‏ البقر، فأعطي بقرة حاملاً،وقال بارك الله لك فيها‏.‏\nفأتي الأعمى فقال‏:‏ أي شيء أحب إليك‏؟‏ قال‏:‏ أن يرد الله إلي بصري فأبصر الناس، فمسحه فرد الله إليه بصره‏.‏ قال‏:‏ فأي المال أحب إليك‏؟‏ قال‏:‏ الغنم، فأعطي شاة والداً‏.‏ فأنتج هذان وولد هذا، فكان لهذا واد من الإبل، ولهذا واد من البقر، ولهذا واد من الغنم‏.‏\nثم إنه أتى الأبرص في صورته وهيئته، فقال له‏:‏ رجل مسكين وابن سبيل قد انقطعت بي الحبال في سفري، فلا بلاغ لي اليوم إلا بالله ثم بك، أسألك بالذي أعطاك اللون الحسن، والجلد الحسن، والمال، بعيراً أتبلغ به في سفري، فقال‏:‏ الحقوق كثيرة‏.‏ فقال ‏:‏ كأني أعرفك، ألم تكن أبرص يقذرك الناس فقيراً، فأعطاك الله ‏؟‏‏!‏ فقال ‏:‏ إنما ورثت هذا المال كابراً عن كابر، فقال‏:‏ إن كنت كاذباً فصيرك الله إلى ما كنت‏.‏\nوأتى الأقرع، فقال له مثل ما قال لهذا، ورد عليه مثل ما ردّ هذا، فقال إن كنت كاذبا فصيرك الله إلى ما كنت ‏.‏\nوأتى الأعمى في صورته وهيئته، فقال‏:‏ رجل مسكين وابن سبيل انقطعت بي الحبال في سفري، فلا بلاغ لي اليوم إلا بالله ثم بك، أسألك بالذي رد عليك بصرك شاة أتبلغ بها في سفري‏؟‏ فقال‏:‏ قد كنت أعمى فرد الله بصري، فخذ ما شئت ودع ما شئت، فوالله ما أجهدك اليوم بشيء أخذته لله عز وجل فقال‏:‏ أمسك عليك مالك فإنما ابتليتم، فقد رضي الله عنك، وسخط على صاحبيك‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب المراقبة"
+      },
+      "english": {
+        "hadith": "He heard the Prophet (ﷺ) said: \"There were three men among the Banu Israel, one leper, one bald and one blind. Allah wanted to test them. He therefore, sent to them an angel who came to the leper and asked him what he would like best. He replied: \"A good colour, a good skin and to be rid of what makes me loathsome to people\". He (the angel) rubbed him and his loathsomeness vanished and he was given a good colour and a good skin. He then asked him what type of property he would like best. The leper replied that he would like camels - [or perhaps he said cattle, for Ishaq (one of the subnarrator of the Hadith) was uncertain, either said: 'Camels,' or: 'Cattle']. He was given a pregnant she-camel. The angel invoked for Allah's Blessing on it. The angel then went to the bald man and asked him what he would like best and he replied: \"Good hair and to be rid of what makes me loathsome to people\". The angel ran his hand over him and he was given good hair. He then asked him what property he would like best. He replied that he would like cattle, so he was given a pregnant cow. The angel invoked Allah's Blessing on it. The angel then went to the blind man and asked him what he would like best, and he replied: \"I wish that Allah restore my sight to me so that I may see people.\" Thereupon the angel ran his hand over him and Allah restored his sight. The angel then asked what property he would like best. He replied that he would like sheep, so he was given a pregnant ewe. Flocks and herds were produced for the three men, the first having a valley full of camels, the second one, a valley full of cows and the third one full of sheep. Then the angel came in the form of a leper, to the one who had been a leper, and said: \"I am a poor man and my resources have been exhausted in my journey, and my only means of reaching my destination are dependent on Allah and then on you, so I ask you by Him Who gave you the good colour, the good skin and the property, for a camel by which I may get to my destination\". He replied: \"I have many dues to pay.\" The angel then said: \"I think I recognize you. Were you not a leper whom people found loathsome and a poor man to whom Allah gave property?\" He replied: \"I inherited this property through generations\". The angel said: \"If you are telling a lie, may Allah return you to your former condition\". The angel went in the form of a bald man to the one who had been bald, and said the same as he had said to the former and received a similar reply. So he said: \"If you are telling a lie, may Allah return you to your former condition\". The angel then went to the one who had been blind and said: \"I am a poor traveller and my resources have been exhausted in my journey. My only means of reaching my destination are dependant on Allah and then on you, so I ask you by Him Who restored your eyesight for a sheep by which I may get to the end of my journey\". He replied: \"Yes, I was blind. Allah restored my eyesight, so take what you wish and leave what you wish. I swear by Allah that I shall not argue with you today to return anything you take, as I give it for Allah's sake\". The angel said: \"Keep your property. You have all simply been put to a test, and Allah is pleased with you and displeased with both of your companions\".\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Watchfulness",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) said that:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 65",
+      "inBookRef": "Introduction, Hadith 65",
+      "gradeArabic": ""
+    },
+    {
+      "id": 66,
+      "hadithNumber": "66",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "السابع‏:‏ عن أبي يعلى شداد بن أوس رضي الله عنه عن النبي صلى الله عليه وسلم قال‏:‏ ‏ \"‏ الكيس من دان نفسه، وعمل لما بعد الموت ، والعاجز من أتبع نفسه هواها، وتمنى على الله‏\"‏ ‏(‏‏(‏رواه الترمذي وقال حديث حسن‏)‏‏)‏‏.‏",
+        "heading": "- باب المراقبة"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"A wise man is the one who calls himself to account (and refrains from doing evil deeds) and does noble deeds to benefit him after death; and the foolish person is the one who subdues himself to his temptations and desires and seeks from Allah the fulfillment of his vain desires\".\n[At-Tirmidhi, who categorized it as Hadith Hasan].",
+        "heading": "Chapter: Watchfulness",
+        "narrator": "Shaddad bin Aus (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 66",
+      "inBookRef": "Introduction, Hadith 66",
+      "gradeArabic": ""
+    },
+    {
+      "id": 67,
+      "hadithNumber": "67",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "الثامن‏:‏ عن أبي هريرة رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏ \"‏ من حسن إسلام المرء تركه ما لا يعنيه‏\"‏ ‏(‏‏(‏حديث حسن رواه الترمذي وغيره‏)‏‏)‏",
+        "heading": "- باب المراقبة"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"It is from the excellence of (a believer's) Islam that he should shun that which is of no concern to him\".\n[At-Tirmidhi].",
+        "heading": "Chapter: Watchfulness",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 67",
+      "inBookRef": "Introduction, Hadith 67",
+      "gradeArabic": ""
+    },
+    {
+      "id": 68,
+      "hadithNumber": "68",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "التاسع‏:‏ عن عمر رضي الله عنه عن النبي صلى الله عليه وسلم قال‏:‏ ‏ \"‏لا يسأل الرجل فيم ضرب امرأته‏\"‏ ‏(‏‏(‏رواه أبو دواد وغيره‏)‏‏)‏ ‏.‏",
+        "heading": "- باب المراقبة"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"No man shall be asked for the reason of beating his wife\".\n[Abu Dawud].",
+        "heading": "Chapter: Watchfulness",
+        "narrator": "'Umar (May Allah be pleased with him) reported that:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 68",
+      "inBookRef": "Introduction, Hadith 68",
+      "gradeArabic": ""
+    },
+    {
+      "id": 69,
+      "hadithNumber": "69",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وأما الأحاديث فالأول‏:‏ عن أبي هريرة رضي الله عنه قال‏:‏ قيل ‏:‏ يا رسول الله من أكرم الناس‏؟‏ قال‏:‏ ‏\"‏أتقاهم‏\"‏‏.‏ فقالوا‏:‏ ليس عن هذا نسألك، قال‏:‏ ‏\"‏ فيوسف نبي الله بن نبي الله بن نبي الله بن خليل الله‏\"‏ قالوا‏:‏ ليس عن هذا نسألك، قال‏:‏ ‏\"‏فعن معادن العرب تسألوني‏؟‏ خيارهم في الجاهلية خيارهم في الإسلام إذا فقهواً ‏:‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب التقوى"
+      },
+      "english": {
+        "hadith": "It was asked, \"O Messenger of Allah! Who is the most honourable amongst mankind?\" He (ﷺ) said, \"The most honourable of them is one who is the most pious of them.\" They said, \"We are not asking about this\". He said, \"Then, the most honourable of men was Yusuf (Joseph), the Prophet of Allah, the son of Allah's Prophet, who was the son of the Prophet of Allah, who was the son of the Khalil of Allah (i.e., Ibrahim (ﷺ))' They said, \"We are not asking you about this.\" He enquired, \"Are you then asking me about the classes of the Arabs? The best of them in the Pre- Islamic Period of Ignorance are the best of them in Islam, provided they comprehend the religious knowledge\".\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Piety",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 69",
+      "inBookRef": "Introduction, Hadith 69",
+      "gradeArabic": ""
+    },
+    {
+      "id": 70,
+      "hadithNumber": "70",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "الثاني‏:‏ عن أبي سعيد الخدري رضي الله عنه عن النبي صلى الله عليه وسلم قال‏:‏ ‏ \"‏ إن الدنيا حلوة خضرة، وإن الله مستخلفكم فيها فينظر كيف تعملون، فاتقوا الدنيا واتقوا النساء؛ فإن أول فتنة بني إسرائيل كانت في النساء‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب التقوى"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"The life of the world is sweet and green. Allah makes you generations succeeding one another so that He may try you in respect of your actions. So beware of the beguilements of the world and those of women. The first trial of Banu Israel was through women\".\n[Muslim].",
+        "heading": "Chapter: Piety",
+        "narrator": "Abu Sa'id Al-Khudri (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 70",
+      "inBookRef": "Introduction, Hadith 70",
+      "gradeArabic": ""
+    },
+    {
+      "id": 71,
+      "hadithNumber": "71",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "الثالث‏:‏ عن ابن مسعود رضي الله عنه أن النبي صلى الله عليه وسلم كان يقول‏:‏ ‏ \"‏اللهم إني أسألك الهدى والتقى والعفاف والغنى‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب التقوى"
+      },
+      "english": {
+        "hadith": "\"Allahumma inni as'alukal-huda wat- tuqa wal-'afafa wal-ghina (O Allah! I ask You for guidance, piety, chastity and self- sufficiency)\".\n[Muslim].",
+        "heading": "Chapter: Piety",
+        "narrator": "'Abdullah bin Mas'ud (May Allah be pleased with him) reported that the Prophet (ﷺ) used to say:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 71",
+      "inBookRef": "Introduction, Hadith 71",
+      "gradeArabic": ""
+    },
+    {
+      "id": 72,
+      "hadithNumber": "72",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "الرابع‏:‏ عن أبي ظريف عدي بن حاتم الطائي رضي الله عنه قال‏:‏ سمعت رسول الله صلى الله عليه وسلم يقول‏:‏ ‏ \"‏من حلف على يمين ثم رأى أتقى لله منها فليأت التقوى‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب التقوى"
+      },
+      "english": {
+        "hadith": "I heard the Messenger of Allah (ﷺ) say: \"He who has taken an oath (to do something) but found something else better than that (which brings him closer to Allah), then he should do that which is better in piety (and he should expiate for the breaking of oath)\".\n[Muslim].",
+        "heading": "Chapter: Piety",
+        "narrator": "'Adi bin Hatim At-Ta'i (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 72",
+      "inBookRef": "Introduction, Hadith 72",
+      "gradeArabic": ""
+    },
+    {
+      "id": 73,
+      "hadithNumber": "73",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "الخامس‏:‏ عن أبي أمامة صدي بن عجلان الباهلي رضي الله عنه قال‏:‏ سمعت رسول الله صلى الله عليه وسلم يخطب في حجة الوداع فقال ‏:‏ اتقوا الله ، وصلوا خمسكم، وصوموا شهركم، وأدوا زكاة أموالكم، وأطيعوا أمراءكم، تدخلوا جنة ربكم‏\"‏ ‏(‏‏(‏رواه الترمذي، في آخر كتاب الصلاة وقال ‏:‏ حديث حسن صحيح‏)‏‏)‏‏.‏",
+        "heading": "- باب التقوى"
+      },
+      "english": {
+        "hadith": "I heard Messenger of Allah (ﷺ) during the sermon of the Farewell Pilgrimage saying, \"Be mindful of your duty to Allah; perform your five daily Salat, observe Saum during the month (of Ramadan) , pay the Zakat on your properties and obey your leaders; (if you do so) you will enter the Jannah of your Rubb\".\n[At-Tirmidhi, who categorized it as Hadith Hasan Sahih].",
+        "heading": "Chapter: Piety",
+        "narrator": "Abu Umamah (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 73",
+      "inBookRef": "Introduction, Hadith 73",
+      "gradeArabic": ""
+    },
+    {
+      "id": 74,
+      "hadithNumber": "74",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "فالأول عن ابن عباس رضي الله عنهما قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ عرضت علي الأمم، فرأيت النبي ومعه الرهيط، والنبي ومعه الرجل والرجلان، والنبي وليس معه أحد إذ رفع لي سواد عظيم فظننت أنهم أمتي، فقيل لى ‏:‏ هذا موسى وقومه، ولكن انظر إلى الأفق، فنظرت فإذا سواد عظيم، فقيل لى، انظر إلى الأفق الآخر، فإذا سواد عظيم، فقيل لي‏:‏ هذه أمتك، ومعهم سبعون ألفاً يدخلون الجنة بغير حساب ولا عذاب‏\"‏ ثم نهض فدخل منزله، فخاض الناس في أولئك الذين يدخلون الجنة بغير حساب ولا عذاب، فقال بعضهم‏:‏ فلعلهم الذين صحبوا رسول الله صلى الله عليه وسلم ، وقال بعضهم‏:‏ فلعلهم الذين ولدوا في الإسلام، فلم يشركوا بالله شيئاً- وذكروا أشياء- فخرج عليهم رسول الله صلى الله عليه وسلم فقال‏:‏ ‏\"‏ما الذي تخوضون فيه‏؟‏‏\"‏ فأخبروه فقال‏:‏ ‏\"‏هم الذين لا يرقون ، ولا يسترقون ولا يتطيرون، وعلى ربهم يتوكلون‏\"‏ فقام عكاشة بن محصن فقال‏:‏ ادع الله أن يجعلني منهم، فقال‏:‏ ‏\"‏أنت منهم‏\"‏ ثم قام رجل آخر فقال‏:‏ ادع الله أن يجعلني منهم فقال‏:‏ ‏\"‏سبقك بها عكاشة‏\"‏ ‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب اليقين والتوكل"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"I was shown the past nations. I saw a Prophet who had a very small group (less than ten in total) with him, another Prophet who was accompanied by only one or two men and some did not have even one. Suddenly I was shown a huge crowd and I thought that they were my Ummah, but I was told: 'This is Musa (Moses) and his people, but look towards the other side.' I looked and beheld a great assemblage. I was told: 'These are your people and amongst them there are seventy thousand who shall enter Jannah without being taken to account or torment\". Then the Prophet (ﷺ) stood up and went into his apartment, and the Companions began to guess who may be those people who would enter Jannah without any accounting or torment. Some said: \"Probably, they are the ones who kept company with Messenger of Allah (ﷺ)\". Others said: \"Probably, they are the ones who have been born as Muslims and have never associated anyone with Allah in worship\". Then Messenger of Allah (ﷺ) came out and asked, \"What are you discussing?\" So they told him. He then said, \"They are those who do not make Ruqyah (blowing over themselves after reciting the Qur'an or some prayers and supplications the Prophet (ﷺ) used to say) nor seek it, nor perceive omens (i.e., they are not pessimistic) but keep trust in their Rubb (Allah).\" On this 'Ukashah bin Mihsan stood up and asked: \"Pray to Allah to make me one of them.\" The Prophet (ﷺ) said, \"You are one of them.\" Then another man stood up and asked the same thing. The Prophet (ﷺ) answered, \"'Ukashah has surpassed you\".\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Firm Belief and Perfect Reliance on Allah",
+        "narrator": "Ibn 'Abbas (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 74",
+      "inBookRef": "Introduction, Hadith 74",
+      "gradeArabic": ""
+    },
+    {
+      "id": 75,
+      "hadithNumber": "75",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "الثاني‏:‏ عن ابن عباس رضي الله عنهما أيضاً أن رسول الله صلى الله عليه وسلم كان يقول‏:‏ ‏ \"‏اللهم لك أسلمت وبك آمنت، وعليك توكلت، وإليك أنبت ، وبك خاصمت‏.‏ اللهم أعوذ بعزتك، لا إله إلا أنت أن تضلني، أنت الحي الذي لا تموت، والجن والإنس يموتون‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏ ‏(‏‏(‏وهذا لفظ مسلم، واختصره البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب اليقين والتوكل"
+      },
+      "english": {
+        "hadith": "\"O Allah! To You I have submitted, and in You do I believe, and in You I put my trust, to You do I turn, and for You I argued. O Allah, I seek refuge with You through Your Power; there is none worthy of worship except You Alone; that You safeguard me against going astray. You are the Ever Living, the One Who sustains and protects all that exists; the One Who never dies, whereas human beings and jinn will all die\".\n[Al- Bukhari and Muslim].",
+        "heading": "Chapter: Firm Belief and Perfect Reliance on Allah",
+        "narrator": "Ibn 'Abbas (May Allah be pleased with them) reported that the Messenger of Allah (ﷺ) used to supplicate:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 75",
+      "inBookRef": "Introduction, Hadith 75",
+      "gradeArabic": ""
+    },
+    {
+      "id": 76,
+      "hadithNumber": "76",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "الثالث‏:‏ عن ابن عباس رضي الله عنهما أيضاً قال‏:‏ ‏\"‏حسبنا الله ونعم الوكيل، قالها إبراهيم صلى الله عليه وسلم حين ألقي في النار، وقالها محمد صلى الله عليه وسلم حين قالوا‏:‏ إن الناس قد جمعوا لكم فاخشوهم فزادهم إيمانا وقالوا‏:‏ حسبنا الله ونعم الوكيل‏:‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب اليقين والتوكل"
+      },
+      "english": {
+        "hadith": "When (Prophet) Ibrahim (Abraham) was thrown into the fire, he said: \"Allah (Alone) is sufficient for us, and, He is the Best Disposer of affairs.\" So did Messenger of Allah Muhammad (ﷺ) when he was told: \"A great army of the pagans had gathered against him, so fear them\". But this (warning) only increased him and the Muslims in Faith and they said: \"Allah (Alone) is sufficient for us, and He is the Best Disposer of affairs (for us)\".\n[Al-Bukhari].",
+        "heading": "Chapter: Firm Belief and Perfect Reliance on Allah",
+        "narrator": "Ibn 'Abbas (May Allah be pleased with them) said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 76",
+      "inBookRef": "Introduction, Hadith 76",
+      "gradeArabic": ""
+    },
+    {
+      "id": 77,
+      "hadithNumber": "77",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "الرابع‏:‏ عن أبي هريرة رضي الله عنه عن النبي صلى الله عليه وسلم قال‏:‏ ‏ \"‏يدخل الجنة أقوام أفئدتهم مثل أفئدة الطير‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب اليقين والتوكل"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"A group of people (both men and women) whose hearts will be like the hearts of birds, will enter Jannah\".\n[Muslim].\nIt has been interpreted that such people are those who put their trust in Allah; another interpretation is that these people are tender- hearted.",
+        "heading": "Chapter: Firm Belief and Perfect Reliance on Allah",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 77",
+      "inBookRef": "Introduction, Hadith 77",
+      "gradeArabic": ""
+    },
+    {
+      "id": 78,
+      "hadithNumber": "78",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "الخامس‏:‏ عن جابر رضي الله عنه أنه غزا مع النبي صلى الله عليه وسلم قبل نجد، فلما قفل رسول الله صلى الله عليه وسلم قفل معهم، فأدركتهم القائلة في واد كثير العضاه، فنزل رسول الله صلى الله عليه وسلم، وتفرق الناس يستظلون بالشجر، ونزل رسول الله صلى الله عليه وسلم تحت سمرة، فعلق بها سيفه، ونمنا نومة، فإذا رسول الله صلى الله عليه وسلم يدعونا، وإذا عنده أعرابي فقال‏:‏ ‏ \"‏إن هذا اختراط علي سيفي وأنا نائم، فاسيقظت وهو في يده صلتا، قال‏:‏ من يمنعك منى‏؟‏ قلت‏:‏ الله-ثلاثا‏\"‏ ولم يعاقبه وجلس‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏\nوفي رواية ‏:‏ قال جابر‏:‏ كنا مع رسول الله صلى الله عليه وسلم بذات الرقاع‏:‏ فإذا أتينا على شجرة ظليلة تركناها لرسول الله صلى الله عليه وسلم، فجاء رجل من المشركين، وسيف رسول الله صلى الله عليه وسلم معلق بالشجرة، فاخترطه فقال ‏:‏ تخافني‏؟‏ قال‏:‏ ‏ ‏لا‏ ‏ قال ‏:‏ فمن يمنعك مني ‏؟‏ قال‏:‏ ‏ ‏الله‏ ‏‏.‏\nوفي رواية أبي بكر الإسماعيلى في صحيحه‏:‏ قال‏:‏ من يمنعك مني‏؟‏ قال ‏:‏ ‏ ‏الله‏ ‏ قال‏:‏ فسقط السيف من يده، فأخذ رسول الله صلى الله عليه وسلم السيف فقال‏:‏ ‏ ‏من يمنعك مني‏؟‏‏ ‏ فقال كن خير آخذ، فقال ‏ ‏تشهد أن لا إله إلا الله ، وأني رسول الله‏؟‏ ‏ ‏ قال‏:‏ لا، ولكني أعاهدك أن لا أقاتلك ولا أكون مع قوم يقاتلونك، فخلى سبيله، فأتى أصحابه فقال‏:‏ جئتكم من عند خير الناس‏.‏",
+        "heading": "- باب اليقين والتوكل"
+      },
+      "english": {
+        "hadith": "I went in an expedition along with the Prophet (ﷺ) in the direction of Najd. When Messenger of Allah (ﷺ) returned, I also returned with him. Then the mid-day sleep overtook us in a valley full of prickly shrubs. Messenger of Allah (ﷺ) got down and the people scattered around seeking shade under the trees. Messenger of Allah (ﷺ) hang up his sword on the branch of a tree. We were enjoying a sleep when Messenger of Allah (ﷺ) called us, and lo! There was a desert Arab bedouin near him. He (ﷺ) said, \"This man brandished my sword over me while I was asleep. I woke up and saw it in his hand unsheathed. He asked: `Who will protect you from me?' I replied: 'Allah' - thrice\". He did not punish him and sat down.\n[Al-Bukhari and Muslim].\nIn another narration, Jabir (May Allah be pleased with him) said: We accompanied Messenger of Allah (ﷺ) in the campaign of Dhat-ur-Riqa`. We left Messenger of Allah (ﷺ) to take rest under a shady tree. One of the polytheists came to him. The sword of Messenger of Allah (ﷺ) was hanging on a tree. He drew it and said: \"Are you afraid of me?'' Messenger of Allah (ﷺ) said, \"No\". Then he said: \"Who will then protect you from me?'' Messenger of Allah (ﷺ) replied, \"Allah\".\nAnd in a narration of Abu Bakr Al-Isma`ili, the polytheist asked: \"Who will protect you from me?'' Messenger of Allah (ﷺ) replied, \"Allah.'' As soon as he said this, the sword fell down from his hand and Messenger of Allah (ﷺ) catching the sword, asked him, \"Who will protect you from me.'' He said, \"Please forgive me.'' Messenger of Allah (ﷺ) said, \"On condition you testify that there is none worthy of worship but Allah and that I am His Messenger.'' He said, \"No, but I promise you that I shall not fight against you, nor shall I be with those who fight with you\". The Prophet (ﷺ) let him go. He then went back to his companions and said: \"I have come to you from one of the best of mankind\".",
+        "heading": "Chapter: Firm Belief and Perfect Reliance on Allah",
+        "narrator": "Jabir (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 78",
+      "inBookRef": "Introduction, Hadith 78",
+      "gradeArabic": ""
+    },
+    {
+      "id": 79,
+      "hadithNumber": "79",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "السادس‏:‏ عن عمر رضي الله عنه قال‏:‏ سمعت رسول الله صلى الله عليه وسلم يقول ‏:‏ ‏ \"‏لو أنكم تتوكلون على الله حق توكله لرزقكم كما يرزق الطير ، تغدو خماصاً وتروح بطاناً‏\"‏ ‏(‏‏(‏رواه الترمذي ، وقال حديث حسن ‏)‏‏)‏‏.‏",
+        "heading": "- باب اليقين والتوكل"
+      },
+      "english": {
+        "hadith": "I heard Messenger of Allah (ﷺ) saying: \"If you all depend on Allah with due reliance, He would certainly give you provision as He gives it to birds who go forth hungry in the morning and return with full belly at dusk\".\n[At-Tirmidhi, who categorized it as Hadith Hasan].",
+        "heading": "Chapter: Firm Belief and Perfect Reliance on Allah",
+        "narrator": "'Umar (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 79",
+      "inBookRef": "Introduction, Hadith 79",
+      "gradeArabic": ""
+    },
+    {
+      "id": 80,
+      "hadithNumber": "80",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "السابع‏:‏ عن أبي عمارة البراء بن عازب رضي الله عنهما قال ‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏ \"‏ يا فلان إذا أويت إلى فراشك فقل‏:‏ اللهم أسلمت نفسي إليك، ووجهت وجهي إليك‏:‏ وفوضت أمري إليك ، وألجأت ظهري إليك، رغبة ورهبة إليك، لا ملجأ ولا منجى منك إلا إليك ، آمنت بكتابك الذي أنزلت، ونبيك الذي أرسلت؛ فإنك إن مت من ليلتك مت على الفطرة، وإن أصبحت أصبت خيراً‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب اليقين والتوكل"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) asked me to recite whenever I go to bed: \"Allahumma aslamtu nafsi ilaika, wa wajjahtu wajhi ilaika, wa fawwadtu amri ilaika, wal-ja'tu zahri ilaika, raghbatan wa rahbatan ilaika, la malja wa la manja minka illa ilaika. Amantu bikitabikal-ladhi anzalta, wa nabiyyikal-ladhi arsalta (O Allah! I have submitted myself to You, I have turned my face to You, entrusted my affairs to You; and committed my back to You out of desire for You and fear of You; expecting Your reward and fearing Your punishment). There is no refuge and no place of safety from You but with You. I believe in the Book You have revealed and in the Prophet You have sent.\" Messenger of Allah (ﷺ) said that if anyone recited these words and died that night, he would die in the true religion. In case he remains alive till morning, he will obtain good.\n[Al-Bukhari and Muslim].\nIn another narration: He reported Messenger of Allah (ﷺ) as saying: \"If you go to bed, perform the Salat Wudu', lie down on your right side and say [the above Du'a (supplication)] and let these words be your last\".",
+        "heading": "Chapter: Firm Belief and Perfect Reliance on Allah",
+        "narrator": "Al-Bara' bin 'Azib (May Allah be pleased with them) said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 80",
+      "inBookRef": "Introduction, Hadith 80",
+      "gradeArabic": ""
+    },
+    {
+      "id": 81,
+      "hadithNumber": "81",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "الثامن‏:‏ عن أبي بكر الصديق رضي الله عنه عن عبد الله بن عثمان بن عامر بن عمر بن كعب بن سعد بن تيم بن مرة بن كعب بن لؤي بن غالب القرشي التيمي رضي الله عنه - وهو وأبوه وأمه صحابة، رضي الله عنهم- قال‏:‏ نظرت إلى أقدام المشركين ونحن في الغار وهم على رؤوسنا فقلت يارسول الله لو أن أحدهم نظر تحت قدمية لأبصرنا‏.‏ فقال‏:‏ ‏ \"‏ ما ظنك يا أبا بكر باثنين الله ثالثهما‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب اليقين والتوكل"
+      },
+      "english": {
+        "hadith": "When Messenger of Allah (ﷺ) and I were in the cave of Thaur and I saw the feet of the polytheists who were above us at the mouth of the cave (on the eve of the Emigration), I submitted: \"O Messenger of Allah! If one of them were to look down below his feet, he would see us\". He (ﷺ) said, \"O Abu Bakr! What do you think of two whose third is Allah\".\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Firm Belief and Perfect Reliance on Allah",
+        "narrator": "Abu Bakr As-Siddiq (May Allah bepleased with him) said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 81",
+      "inBookRef": "Introduction, Hadith 81",
+      "gradeArabic": ""
+    },
+    {
+      "id": 82,
+      "hadithNumber": "82",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "التاسع‏:‏ عن أم المؤمنين أم سلمة، واسمها هند بنت أبي أمية حذيفة المخزومية، رضي الله عنها أن النبي صلى الله عليه وسلم كان إذا خرج من بيته قال‏:‏ ‏ \"‏بسم الله، توكلت على الله ، اللهم إني أعوذ بك أن أضل أو أضل، أو أذل أو أذل، أو أظلم أو أظلم ، أو أجهل أو يجهل علي‏\"‏ ‏(‏‏(‏حديث صحيح رواه أبو داود، والترمذي وغيرهما بأسانيد صحيحة‏)‏‏)‏ ‏.‏ ‏(‏‏(‏قال الترمذي‏:‏ حديث حسن صحيح، وهذا لفظ أبي داود‏)‏‏)‏‏.‏",
+        "heading": "- باب اليقين والتوكل"
+      },
+      "english": {
+        "hadith": "Whenever the Prophet (ﷺ) stepped out of his house, he would say, \"Bismillah, tawakkaltu 'alallah. Allahumma inni a'udhu bika an adilla aw udalla, aw azilla aw uzalla, aw azlima aw uzlama, aw ajhala aw yujhala 'alayya\". \"[I go forth. (I begin with the Name of Allah, I trust in Allah; O Allah! I seek refuge in You from leaving or being led astray, or against slipping or being caused to slip; or doing injustice or being done injustice; or doing wrong or having wrong done to me)]\".\n[Abu Dawud and At-Tirmidhi reported it. According to At-Tirmidhi, this Hadith is classified as Hasan Sahih. Its wording is from Abu Dawud].",
+        "heading": "Chapter: Firm Belief and Perfect Reliance on Allah",
+        "narrator": "Umm Salamah (May Allah be pleased with her) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 82",
+      "inBookRef": "Introduction, Hadith 82",
+      "gradeArabic": ""
+    },
+    {
+      "id": 83,
+      "hadithNumber": "83",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "العاشر‏:‏ عن أنس رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏\"‏من قال-يعني إذا خرج من بيته-‏:‏ بسم الله توكلت على الله، ولا حول ولا قوة إلا بالله ، يقال له‏:‏ هديت وكفيت ووقيت، وتنحى عنه الشيطان‏\"‏‏.‏ رواه أبو داود والترمذي، والنسائي وغيرهم‏.‏ وقال الترمذي‏:‏ حديث حسن، زاد أبو داود‏:‏ ‏\"‏فيقول ‏:‏-يعني الشيطان-لشيطان آخر‏:‏ كيف لك برجل قد هدي وكفي ووقيّ ‏؟‏",
+        "heading": "- باب اليقين والتوكل"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"Whoever says (upon leaving his house): 'Bismillah, tawakkaltu 'alallah, wa la hawla wa la quwwata illa billah [I begin with the Name of Allah; I trust in Allah; there is no altering of conditions but by the Power of Allah],' it will be said to him: 'You are guided, defended and protected.' The devil will go far away from him\".\n[Abu Dawud, At-Tirmidhi and An- Nasa'i. At-Tirmidhi classified it as Hadith Hasan].\nAbu Dawud reported it with this addition: \"One devil will say to another: 'How can you deal with a man who has been guided, defended and protected?\".",
+        "heading": "Chapter: Firm Belief and Perfect Reliance on Allah",
+        "narrator": "Anas (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 83",
+      "inBookRef": "Introduction, Hadith 83",
+      "gradeArabic": ""
+    },
+    {
+      "id": 84,
+      "hadithNumber": "84",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أنس رضي الله عنه قال‏:‏ كان أخوان على عهد النبي صلى الله عليه وسلم، وكان أحدهما يأتي النبي صلى الله عليه وسلم ، والآخر يحترف، فشكا المحترف آخاه للنبي صلى الله عليه وسلم فقال ‏:‏ ‏ \"‏لعلك ترزق به‏\"‏ ‏(‏‏(‏رواه الترمذي بإسناد صحيح على شرط مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب اليقين والتوكل"
+      },
+      "english": {
+        "hadith": "There were two brothers in the days of the Prophet (ﷺ). One of them used to attend the Prophet's circle (to acquire knowledge) and the other used to earn their living). Once the latter complained to the Prophet (ﷺ) against the former (for not earning his living). He (ﷺ) replied, \"Perhaps you are being provided because of him\".\n[At- Tirmidhi, who said it has a sound chain].",
+        "heading": "Chapter: Firm Belief and Perfect Reliance on Allah",
+        "narrator": "Anas (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 84",
+      "inBookRef": "Introduction, Hadith 84",
+      "gradeArabic": ""
+    },
+    {
+      "id": 85,
+      "hadithNumber": "85",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي عمرو، وقيل‏:‏ أبي عمرة سفيان بن عبد الله رضي الله عنه قال‏:‏ قلت‏:‏ يا رسول الله قل لي في الإسلام قولاً لا أسأل عنه أحداً غيرك‏.‏ قال‏:‏ ‏ \"‏قل آمنت بالله‏:‏ ثم استقم‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب الاستقامة"
+      },
+      "english": {
+        "hadith": "I said, \"O Messenger of Allah, tell me something of Islam which I will not ask anyone else about it.\" He (ﷺ) said, \"Say, 'I believe in Allah' and then be steadfast\".\n[Muslim].",
+        "heading": "Chapter: Uprightness and Steadfastness",
+        "narrator": "Sufyan bin 'Abdullah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 85",
+      "inBookRef": "Introduction, Hadith 85",
+      "gradeArabic": ""
+    },
+    {
+      "id": 86,
+      "hadithNumber": "86",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه ‏:‏ قال‏:‏ قال رسول الله صلى الله عليه وسلم قاربوا وسددوا، واعلموا أنه لن ينجو أحد منكم بعمله‏\"‏ قالوا‏:‏ ولا أنت يا رسول الله ‏؟‏ قال‏:‏ ‏\"‏ولا أنا إلا أن يتغمدنى الله برحمة منه وفضل‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب الاستقامة"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"Follow the Right Path of Faith strictly, and be steadfast; and keep in mind that none of you can achieve salvation through his (good) actions.\" Someone asked, \"Not even you, O Messenger of Allah?\" He (ﷺ) said, \"Not even me, unless Allah grants me His Mercy and Grace\".\n[Muslim].",
+        "heading": "Chapter: Uprightness and Steadfastness",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 86",
+      "inBookRef": "Introduction, Hadith 86",
+      "gradeArabic": ""
+    },
+    {
+      "id": 87,
+      "hadithNumber": "87",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "فالأول‏:‏ عن أبي هريرة رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏ بادروا بالأعمال فتناً كقطع الليل المظلم يصبح الرجل مؤمنا ويمسي كافراً ويمسي مؤمنا ويصبح كافراً، يبيع دينه بعرض من الدنيا‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب المبادرة إلى الخيرات وحث من توجه لخير على الإقبال عليه بالجد من غير تردد"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"Be prompt in doing good deeds (before you are overtaken) by turbulence which would be like a part of the dark night. A man would be a believer in the morning and turn to disbelief in the evening, or he would be a believer in the evening and turn disbeliever in the morning, and would sell his Faith for worldly goods.\"\n[Muslim].",
+        "heading": "Chapter: Hastening to do Good Deeds",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 87",
+      "inBookRef": "Introduction, Hadith 87",
+      "gradeArabic": ""
+    },
+    {
+      "id": 88,
+      "hadithNumber": "88",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "الثاني عن أبي سروعة -بكسر السين المهملة وفتحها- عقبة ابن الحارث رضي الله عنه قال‏:‏ صليت وراء النبي صلى الله عليه وسلم بالمدينة العصر، فسلم ثم قام مسرعاً فتخطى رقاب الناس إلى بعض حجر نسائه، ففزع الناس من سرعته، فخرج عليهم، فرأى أنهم قد عجبوا من سرعته، قال ‏ \"‏ذكرت شيئاً من تبر عندنا فكرهت أن يحبسنى، فأمرت بقسمته‏\"‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏\nوفي رواية للبخاري ‏:‏ ‏ ‏كنت خلفت في البيت تبراً من الصدقة، فكرهت أن أبيته‏ ‏‏.‏ ‏(‏‏(‏التبر‏)‏‏)‏ قطع ذهب أو فضة",
+        "heading": "- باب المبادرة إلى الخيرات وحث من توجه لخير على الإقبال عليه بالجد من غير تردد"
+      },
+      "english": {
+        "hadith": "Once I performed the 'Asr prayer in Al-Madinah behind the Prophet (ﷺ). He (ﷺ) got up quickly after finishing the prayer with Taslim, and stepping over the people, went to one of the rooms of his wives. The people were startled at his haste, and when he came out and saw their astonishment at his urgency he said, \"I recalled that there was left with me some gold which was meant for charity; I did not like to keep it any longer, so I gave orders that it should be distributed\".\n[Al-Bukhari].\nIn another narration, Messenger of Allah said, \"I had left some gold for Sadaqah in the house, and did not wish to keep it overnight\".",
+        "heading": "Chapter: Hastening to do Good Deeds",
+        "narrator": "'Uqbah bin Al-Harith (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 88",
+      "inBookRef": "Introduction, Hadith 88",
+      "gradeArabic": ""
+    },
+    {
+      "id": 89,
+      "hadithNumber": "89",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "الثالث‏:‏ عن جابر رضي الله عنه قال‏:‏ قال رجل للنبي صلى الله عليه وسلم يوم أحد‏: : رَأيتَ إنْ قُتِلتُ فَأَيْنَ أَنَا ؟ قَالَ : « في الجنَّةِ » فَأَلْقَى تَمَرَاتٍ كُنَّ في يَدِهِ ، ثُمَّ قَاتَلَ حَتَّى قُتِلَ . مُتَّفَقٌ عَلَيهِ .",
+        "heading": "- باب المبادرة إلى الخيرات وحث من توجه لخير على الإقبال عليه بالجد من غير تردد"
+      },
+      "english": {
+        "hadith": "A man, said to the Prophet (ﷺ) during the battle of Uhud: \"Tell me where I shall be if I am killed\". When he (ﷺ) replied that he would be in Jannah, the man threw away some dates which he had in his hand and fought until he was killed.\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Hastening to do Good Deeds",
+        "narrator": "Jabir (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 89",
+      "inBookRef": "Introduction, Hadith 89",
+      "gradeArabic": ""
+    },
+    {
+      "id": 90,
+      "hadithNumber": "90",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن أبي هريرة ، قَالَ : جاءَ رَجُلٌ إِلَى النَّبيِّ فَقَالَ : يَا رسولَ الله ، أيُّ الصَّدَقَةِ أعْظَمُ أجْرَاً ؟ قَالَ : « أنْ تَصَدَّقَ وَأنتَ صَحيحٌ شَحيحٌ ، تَخشَى الفَقرَ وتَأمُلُ الغِنَى ، وَلا تُمهِلْ حَتَّى إِذَا بَلَغتِ الحُلقُومَ قُلْتَ لِفُلان كذا ولِفُلانٍ كَذا ، وقَدْ كَانَ لِفُلانٍ » . مُتَّفَقٌ عَلَيهِ .",
+        "heading": "- باب المبادرة إلى الخيرات وحث من توجه لخير على الإقبال عليه بالجد من غير تردد"
+      },
+      "english": {
+        "hadith": "There came a man to the Prophet (ﷺ) and said, \"O Messenger of Allah, which charity is the most rewardable?\" He (ﷺ) said, \"That you should give charity (in a state when you are) healthy and stingy and fear poverty, hoping to become rich (charity in such a state of health and mind is the best). And you must not defer (charity to such a length) that you are about to die and would be saying: 'This is for so-and-so, and this for so-and-so.' Lo! It has already come into (the possession of) so-and- so\".\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Hastening to do Good Deeds",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 90",
+      "inBookRef": "Introduction, Hadith 90",
+      "gradeArabic": ""
+    },
+    {
+      "id": 91,
+      "hadithNumber": "91",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "الخامس‏:‏ عن أنس رضي الله عنه، أن رسول الله صلى الله عليه وسلم أخذ سيفاً يوم أحد فقال‏:‏ ‏\"‏ من يأخذ مني هذا‏؟‏ فبسطوا أيديهم، كل إنسان منهم يقول‏:‏ أنا أنا‏.‏ قال‏:‏ ‏\"‏فمن يأخذه بحقه‏؟‏‏\"‏ فأحجم القوم، فقال أبو دجانة رضي الله عنه‏:‏ أنا آخذه بحقه، فأخذه ففلق به هام المشركين‏.‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب المبادرة إلى الخيرات وحث من توجه لخير على الإقبال عليه بالجد من غير تردد"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) took up a sword on the day of the battle of Uhud and said, \"Who will take this sword from me?\" Everyone stretched forth his hand saying: \"I will take it; I will take it\". He (the Prophet (ﷺ)) said, \"Who will take it with its full responsibility (i.e., to use it to fight Allah's enemies with it)?\" The Companions hesitated. Abu Dujanah (May Allah be pleased with him) said: \"I shall take it;\" and with it he cracked the skulls of the pagans.\n[Muslim].",
+        "heading": "Chapter: Hastening to do Good Deeds",
+        "narrator": "Anas (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 91",
+      "inBookRef": "Introduction, Hadith 91",
+      "gradeArabic": ""
+    },
+    {
+      "id": 92,
+      "hadithNumber": "92",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "السادس‏:‏ عن الزبير بن عدي قال‏:‏ أتينا أنس بن مالك رضي الله عنه فشكونا إليه ما نلقى من الحجاج‏.‏ فقال‏:‏ ‏ \"‏اصبروا فإنه لا يأتي زمان إلا والذي بعده شر منه حتى تلقوا ربكم‏\"‏ سمعته من نبيكم صلى الله عليه وسلم‏.‏‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب المبادرة إلى الخيرات وحث من توجه لخير على الإقبال عليه بالجد من غير تردد"
+      },
+      "english": {
+        "hadith": "We went to Anas bin Malik (May Allah be pleased with him) and complained to him of suffering at the hands of Al-Hajjaj. He replied: \"Show endurance, for no time will come but will be followed by one worse (than the present one) till you meet your Rubb. I heard this from your Prophet (ﷺ)\".\n[Al- Bukhari].",
+        "heading": "Chapter: Hastening to do Good Deeds",
+        "narrator": "Az-Zubair bin 'Adi said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 92",
+      "inBookRef": "Introduction, Hadith 92",
+      "gradeArabic": ""
+    },
+    {
+      "id": 93,
+      "hadithNumber": "93",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "السابع‏:‏ عن أبي هريرة رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏ بادروا بالأعمال سبعاً‏.‏ هل تنتظرون إلا فقراً منسياً، أو غنى مطغياً، أو مرضاً مفسداً، أو هرماً مفنداً أو موتاً مجهزاً أو الدجال فشر غائب ينتظر، أو الساعة فالساعة أدهى وأمر‏!‏‏\"‏ ‏(‏‏(‏رواه الترمذي وقال‏:‏ حديث حسن‏)‏‏)‏‏.‏",
+        "heading": "- باب المبادرة إلى الخيرات وحث من توجه لخير على الإقبال عليه بالجد من غير تردد"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"Hasten to do good deeds before you are overtaken by one of the seven afflictions.\" Then (giving a warning) he said, \"Are you waiting for such poverty which will make you unmindful of devotion; or prosperity which will make you corrupt, or disease as will disable you, or such senility as will make you mentally unstable, or sudden death, or Ad-Dajjal who is the worst expected absent, or the Hour, and the Hour will be most grievous and most bitter\".\n[At-Tirmidhi, who categorized it as Hadith Hasan].",
+        "heading": "Chapter: Hastening to do Good Deeds",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 93",
+      "inBookRef": "Introduction, Hadith 93",
+      "gradeArabic": ""
+    },
+    {
+      "id": 94,
+      "hadithNumber": "94",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "الثامن‏:‏ عنه أن رسول الله صلى الله عليه وسلم قال يوم خيبر‏:‏ ‏\"‏لأعطين هذه الراية رجلا يحب الله ورسوله، يفتح الله على يديه‏\"‏ قال عمر رضي الله عنه‏:‏ ما أحببت الإمارة إلا يؤمئذ، فتساورت لها رجاء أن أدعى لها، فدعا رسول الله صلى الله عليه وسلم عليّ بن أبي طالب رضي الله عنه فأعطاه إياها وقال‏:‏ ‏\"‏ أمش ولا تلتفت حتى يفتح الله عليك‏\"‏ فسار علي شيئاً، ثم وقف ولم يلتفت، فصرخ‏:‏ يا رسول الله، على ماذا أقاتل الناس‏؟‏ قال‏:‏ ‏\"‏ قاتلهم حتى يشهدوا أن لا إله إلا الله، وأن محمداً رسول الله، فإذا فعلوا ذلك فقد منعوا منك دماءهم وأموالهم إلا بحقها، وحسابهم على الله‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏:‏ (14)",
+        "heading": "- باب المبادرة إلى الخيرات وحث من توجه لخير على الإقبال عليه بالجد من غير تردد"
+      },
+      "english": {
+        "hadith": "On the day of the battle of Khaibar, Messenger of Allah (ﷺ) said, \"I shall hand over this banner to one who loves Allah and His Messenger, and Allah will give us victory through him.\" 'Umar (May Allah be pleased with him) said: \"I had never longed for leadership but that day I expected that I might be called for. However, Messenger of Allah (ﷺ) called 'Ali bin Abu Talib (May Allah be pleased with him) and handed the banner to him and said, \"Go forth and do not turn around till Allah bestows victory upon you\". (On hearing this) 'Ali proceeded a little and then halted and without turning around inquired in a loud voice: \"O Messenger of Allah, for what shall I fight them?\" He (ﷺ) replied, \"Go on fighting till they affirm that none has the right to be worshiped but Allah and that Muhammad is the Messenger of Allah. If they admit that, their lives and their properties will be secured, subject to their obligations according to Islam, and they will be answerable to Allah\".\n[Muslim].",
+        "heading": "Chapter: Hastening to do Good Deeds",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 94",
+      "inBookRef": "Introduction, Hadith 94",
+      "gradeArabic": ""
+    },
+    {
+      "id": 95,
+      "hadithNumber": "95",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "فالأول‏:‏ عن أبي هريرة رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ ‏ \"‏إن الله تعالى قال‏:‏ من عادى لي وليا فقد آذنته بالحرب‏.‏ وما تقرب إلي عبدي بشيء أحب إلي مما افترضت عليه، وما يزال عبدي يتقرب إلي بالنوافل حتى أحبه، فإذا أحببته كنت سمعه الذي يسمع به، وبصره الذي يبصر به، ويده التي يبطش بها، ورجله التي يمشي بها، وإن سألني أعطيته؛ ولئن استعاذني لأعيذنه‏\"‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب المجاهدة"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"Allah the Exalted has said: 'I will declare war against him who shows hostility to a pious worshipper of Mine. And the most beloved thing with which My slave comes nearer to Me is what I have enjoined upon him; and My slave keeps on coming closer to Me through performing Nawafil (prayer or doing extra deeds besides what is obligatory) till I love him. When I love him I become his hearing with which he hears, his seeing with which he sees, his hand with which he strikes, and his leg with which he walks; and if he asks (something) from Me, I give him, and if he asks My Protection (refuge), I protect him\".\n[Al- Bukhari].",
+        "heading": "Chapter: The Struggle (in the Cause of Allah)",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 95",
+      "inBookRef": "Introduction, Hadith 95",
+      "gradeArabic": ""
+    },
+    {
+      "id": 96,
+      "hadithNumber": "96",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "الثاني‏:‏ عن أنس رضي الله عنه عن النبي صلى الله عليه وسلم فيما يرويه عن ربه عز وجل قال‏:‏ ‏ \"‏ إذا تقرب العبد إلي شبراً تقربت إليه ذراعاً، وإذا تقرب إلي ذراعاً تقربت منه باعاً، وإذا أتاني يمشي أتيته هرولة‏\"‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب المجاهدة"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"Allah says: ' When a slave of Mine draws near to Me a span, I draw near to him a cubit; and if he draws near to Me a cubit, I draw near to him a fathom. And if he comes to Me walking, I go to him running.\"'.\n[Al-Bukhari].",
+        "heading": "Chapter: The Struggle (in the Cause of Allah)",
+        "narrator": "Anas (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 96",
+      "inBookRef": "Introduction, Hadith 96",
+      "gradeArabic": ""
+    },
+    {
+      "id": 97,
+      "hadithNumber": "97",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "الثالث‏:‏ عن ابن عباس رضي الله عنهما قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ ‏ \"‏ نعمتان مغبون فيهما كثير من الناس‏:‏ الصحة، والفراغ‏\"‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب المجاهدة"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"There are two blessings in which many people incur loss. (They are) health and free time (for doing good)\".\n[Al-Bukhari]",
+        "heading": "Chapter: The Struggle (in the Cause of Allah)",
+        "narrator": "Ibn Abbas (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 97",
+      "inBookRef": "Introduction, Hadith 97",
+      "gradeArabic": ""
+    },
+    {
+      "id": 98,
+      "hadithNumber": "98",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "الرابع‏:‏ عن عائشة رضي الله عنها أن النبي صلى الله عليه وسلم كان يقوم من الليل حتى تنفطر قدماه، فقلت له‏:‏ لم تصنع هذا يا رسول الله، وقد غفر الله لك ما تقدم من ذنبك وما تأخر‏؟‏‏!‏ قال‏:‏ ‏ \"‏ أفلا أحب أن أكون عبداً شكوراً‏؟‏‏\"‏ ‏(‏‏(‏متفق عليه‏.‏ هذا لفظ البخاري، ونحوه في الصحيحين من رواية المغيرة بن شعبة‏)‏‏)‏‏.‏",
+        "heading": "- باب المجاهدة"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) would stand (in prayer) so long that the skin of his feet would crack. I asked him, \"Why do you do this while your past and future sins have been forgiven?\" He said, \"Should I not be a grateful slave of Allah?\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: The Struggle (in the Cause of Allah)",
+        "narrator": "'Aishah (May Allah be pleased with her) said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 98",
+      "inBookRef": "Introduction, Hadith 98",
+      "gradeArabic": ""
+    },
+    {
+      "id": 99,
+      "hadithNumber": "99",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "الخامس‏:‏ عن عائشة رضي الله عنها أنها قالت‏:‏ ‏ \"‏ كان رسول الله صلى الله عليه وسلم إذا دخل العشر أحيا الليل، وأيقظ أهله، وجد وشد المئزر‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب المجاهدة"
+      },
+      "english": {
+        "hadith": "With the start of the last ten days of Ramadan, Messenger of Allah (ﷺ) would pray all the night, and would keep his family awake for the prayers. He tied his lower garment (i.e., avoided sleeping with his wives) and devoted himself entirely to prayer and supplication.\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: The Struggle (in the Cause of Allah)",
+        "narrator": "'Aishah (May Allah be pleased with her) said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 99",
+      "inBookRef": "Introduction, Hadith 99",
+      "gradeArabic": ""
+    },
+    {
+      "id": 100,
+      "hadithNumber": "100",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "السادس‏:‏ عن أبي هريرة رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ ‏ \"‏ المؤمن القوي خير وأحب إلى الله من المؤمن الضعيف وفي كل خير‏.‏ احرص على ما ينفعك، واستعن بالله ولا تعجز‏.‏ وإن أصابك شيء فلا تقل‏:‏ لو أني فعلت كان كذا وكذا، ولكن قل‏:‏ قدر الله، وما شاء فعل؛ فإن لو تفتح عمل الشيطان‏\"‏ ‏(‏‏(‏ رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب المجاهدة"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"A strong believer is better and dearer to Allah than a weak one, and both are good. Adhere to that which is beneficial for you. Keep asking Allah for help and do not refrain from it. If you are afflicted in any way, do not say: 'If I had taken this or that step, it would have resulted into such and such,' but say only: 'Allah so determined and did as He willed.' The word 'if' opens the gates of satanic thoughts\".\n[Muslim].",
+        "heading": "Chapter: The Struggle (in the Cause of Allah)",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 100",
+      "inBookRef": "Introduction, Hadith 100",
+      "gradeArabic": ""
+    }
+  ]
+}

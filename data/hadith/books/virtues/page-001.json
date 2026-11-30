@@ -1,0 +1,1265 @@
+{
+  "book": {
+    "slug": "virtues",
+    "name": "Special Virtues of the Qur'an's Chapters and Verses",
+    "arabicName": "الجامع المختصر لفضائل الآيات والسور",
+    "languagePair": "arabic_english",
+    "hadithCount": 93
+  },
+  "page": 1,
+  "perPage": 50,
+  "total": 93,
+  "totalPages": 2,
+  "hadiths": [
+    {
+      "id": 1,
+      "hadithNumber": "1",
+      "chapterId": "1",
+      "bookSlug": "virtues",
+      "arabic": {
+        "hadith": "عَنْ أَبِي سَعِيدِ بْنِ الْمُعَلَّى ـ رضى الله عنه ـ قَالَ كُنْتُ أُصَلِّي فَمَرَّ بِي رَسُولُ اللَّهِ صلى الله عليه وسلم فَدَعَانِي فَلَمْ آتِهِ حَتَّى صَلَّيْتُ، ثُمَّ أَتَيْتُهُ فَقَالَ ‏ \"‏ مَا مَنَعَكَ أَنْ تَأْتِيَ أَلَمْ يَقُلِ اللَّهُ (‏يَا أَيُّهَا الَّذِينَ آمَنُوا اسْتَجِيبُوا لِلَّهِ وَلِلرَّسُولِ إِذَا دَعَاكُمْ‏)‏ ثُمَّ قَالَ لأُعَلِّمَنَّكَ أَعْظَمَ سُورَةٍ فِي الْقُرْآنِ قَبْلَ أَنْ أَخْرُجَ ‏\"‏‏.‏ فَذَهَبَ رَسُولُ اللَّهِ صلى الله عليه وسلم لِيَخْرُجَ فَذَكَرْتُ لَهُ‏.‏ وَقَالَ مُعَاذٌ حَدَّثَنَا شُعْبَةُ، عَنْ خُبَيْبٍ، سَمِعَ حَفْصًا، سَمِعَ أَبَا سَعِيدٍ، رَجُلاً مِنْ أَصْحَابِ النَّبِيِّ صلى الله عليه وسلم بِهَذَا، وَقَالَ هِيَ (‏الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ‏)‏ السَّبْعُ الْمَثَانِي.",
+        "heading": "أَعْظَمُ سُورَةٍ"
+      },
+      "english": {
+        "hadith": "Abu Sa’id bin al-Mu’alla (RA) reported, “I was praying when the Messenger of Allah ﷺ passed by me and called me. I didn’t come to him until I finished praying. Then I came to him and he said, “What prevented you from coming? Didn’t Allah say, ‘O you who believe, respond to Allah and to the Messenger when he calls you’?” Then he said, “I shall teach you the greatest sūrah in the Qur’an before I leave.” The Messenger of Allah ﷺ started to leave so I reminded him of it.” Mu’āth said, “Shu’bah narrated this to us from Khubayb, who heard from Hafs, who heard from Abu Sa’id, a man from the companions of the Prophet ﷺ, and he said, “It is ‘Alhamdu lillāhi Rabbil ‘Ālameen (i.e., Sūrah Al-Fātiḥah) which is As-Sab’ Al-Mathāni (i.e., the seven oft-repeated āyāt).” Reference: Sahih al-Bukhari 4474",
+        "heading": "The Greatest Sūrah",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "الجامع المختصر لفضائل الآيات والسور",
+        "english": "Special Virtues of the Qur'an's Chapters and Verses"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Special Virtues of the Qur'an's Chapters and Verses 1",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 2,
+      "hadithNumber": "2",
+      "chapterId": "1",
+      "bookSlug": "virtues",
+      "arabic": {
+        "hadith": "كان النَّبيُّ صلَّى اللهُ عليه وسلَّم في مسيرٍ فنزل ونزل رجلٌ إلى جانبِه قال فالتفت النَّبيُّ صلَّى اللهُ عليه وسلَّم فقال ألا أخبِرُك بأفضلِ القرآنِ قال بلى فتلا { الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ}.",
+        "heading": "أَعْظَمُ سُورَةٍ"
+      },
+      "english": {
+        "hadith": "Anas bin Mālik reported that the Messenger of Allah ﷺ was heading somewhere and a man came to his side, so the Prophet ﷺ turned to him and said, “Shall I not inform you about the greatest (part) of the Quran? The man said, “Yes.” So he (the Prophet ﷺ) recited, Alhamdu lillāhi Rabbil ‘Ālameen (i.e., Sūrah Al-Fātiḥah). Reference: Sunan an-Nasāʾī al-Kubrā 8011, Ṣaḥīḥ Ibn Ḥibbān 774, and Mustadrak al-Ḥākim 2056 with slight variations",
+        "heading": "The Greatest Sūrah",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "الجامع المختصر لفضائل الآيات والسور",
+        "english": "Special Virtues of the Qur'an's Chapters and Verses"
+      },
+      "grading": "Sahih",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Special Virtues of the Qur'an's Chapters and Verses 2",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 3,
+      "hadithNumber": "3",
+      "chapterId": "1",
+      "bookSlug": "virtues",
+      "arabic": {
+        "hadith": "عَنْ أُبَىِّ بْنِ كَعْبٍ، قَالَ قَالَ النَّبِيُّ صلى الله عليه وسلم ‏ \"‏ مَا أَنْزَلَ اللَّهُ فِي التَّوْرَاةِ وَلاَ فِي الإِنْجِيلِ مِثْلَ أُمِّ الْقُرْآنِ وَهِيَ السَّبْعُ الْمَثَانِي وَهِيَ مَقْسُومَةٌ بَيْنِي وَبَيْنَ عَبْدِي وَلِعَبْدِي مَا سَأَلَ\"‏ .",
+        "heading": "مَا أُنْزِلَ فِي الكُتُبِ السَّابِقَةِ ولَا إلى الرُّسُلِ والنَّبِيِّينَ مِنْ قَبْلُ مِثْلَ سُورَةِ الفَاتِحَةِ"
+      },
+      "english": {
+        "hadith": "It was narrated that Ubayy bin Ka’b said, “The Messenger of Allah ﷺ said, Allah did not reveal in the Tawrāh or the Injīl anything like Umm al-Quran (al-Fātiḥah), which is the seven oft-recited (verses), and (Allah said) it is divided between Myself and My slave will have what he asked for.” Reference: Jami` at-Tirmidhi 3125",
+        "heading": "Nothing similar to Sūrah al-Fātiḥah was ever revealed in any of the previous scriptures or to the previous prophets and messengers.",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "الجامع المختصر لفضائل الآيات والسور",
+        "english": "Special Virtues of the Qur'an's Chapters and Verses"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Special Virtues of the Qur'an's Chapters and Verses 3",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 4,
+      "hadithNumber": "4",
+      "chapterId": "1",
+      "bookSlug": "virtues",
+      "arabic": {
+        "hadith": "عَنِ ابْنِ عَبَّاسٍ، قَالَ بَيْنَمَا جِبْرِيلُ قَاعِدٌ عِنْدَ النَّبِيِّ صلى الله عليه وسلم سَمِعَ نَقِيضًا مِنْ فَوْقِهِ فَرَفَعَ رَأْسَهُ فَقَالَ هَذَا بَابٌ مِنَ السَّمَاءِ فُتِحَ الْيَوْمَ لَمْ يُفْتَحْ قَطُّ إِلاَّ الْيَوْمَ فَنَزَلَ مِنْهُ مَلَكٌ فَقَالَ هَذَا مَلَكٌ نَزَلَ إِلَى الأَرْضِ لَمْ يَنْزِلْ قَطُّ إِلاَّ الْيَوْمَ فَسَلَّمَ وَقَالَ أَبْشِرْ بِنُورَيْنِ أُوتِيتَهُمَا لَمْ يُؤْتَهُمَا نَبِيٌّ قَبْلَكَ فَاتِحَةُ الْكِتَابِ وَخَوَاتِيمُ سُورَةِ الْبَقَرَةِ لَنْ تَقْرَأَ بِحَرْفٍ مِنْهُمَا إِلاَّ أُعْطِيتَهُ ‏.‏",
+        "heading": "مَا أُنْزِلَ فِي الكُتُبِ السَّابِقَةِ ولَا إلى الرُّسُلِ والنَّبِيِّينَ مِنْ قَبْلُ مِثْلَ سُورَةِ الفَاتِحَةِ"
+      },
+      "english": {
+        "hadith": "Fātiḥatul-Kitāb (Sūrah al-Fātiḥah), and the concluding (Āyāt) of Sūrah Al-Baqarah. You will never recite a word from them without being granted (your du’ā).” Reference: Sahih Muslim 806",
+        "heading": "Nothing similar to Sūrah al-Fātiḥah was ever revealed in any of the previous scriptures or to the previous prophets and messengers.",
+        "narrator": "Abdullāh b. Abbās reported that while Angel Jibreel was sitting with the Messenger of Allah ﷺ, he heard a sound above him. He lifted his head, and said, “This is a gate which has been opened in heaven today. It was never opened before.” Then an Angel descended through it, he said, “This is an Angel who has come down to earth He never came down before.” He sent greetings and said, “Rejoice with two lights given to you. Such lights were not given to any Prophet before you. These (lights) are:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "الجامع المختصر لفضائل الآيات والسور",
+        "english": "Special Virtues of the Qur'an's Chapters and Verses"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Special Virtues of the Qur'an's Chapters and Verses 4",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 5,
+      "hadithNumber": "5",
+      "chapterId": "1",
+      "bookSlug": "virtues",
+      "arabic": {
+        "hadith": "عَنْ عُبَادَةَ بْنِ الصَّامِتِ، يَبْلُغُ بِهِ النَّبِيَّ صلى الله عليه وسلم ‏ \"‏ لاَ صَلاَةَ لِمَنْ لَمْ يَقْرَأْ بِفَاتِحَةِ الْكِتَابِ ‏\" ‏.",
+        "heading": "لَا صَلَاةَ لِمَن لَمْ يَقْرَأْ بِسُورَةِ الْفَاتِحَةِ"
+      },
+      "english": {
+        "hadith": "The Prophet is reported to have said, “The prayer is not valid for the one who does not recite the Fātiḥah (opening chapter) of the Book.” Reference: Sahih Muslim 394",
+        "heading": "No Ṣalāh (prayer) is valid without reciting Sūrah al-Fātiḥah",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "الجامع المختصر لفضائل الآيات والسور",
+        "english": "Special Virtues of the Qur'an's Chapters and Verses"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Special Virtues of the Qur'an's Chapters and Verses 5",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 6,
+      "hadithNumber": "6",
+      "chapterId": "1",
+      "bookSlug": "virtues",
+      "arabic": {
+        "hadith": "عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏\"‏ مَنْ صَلَّى صَلاَةً لَمْ يَقْرَأْ فِيهَا بِأُمِّ الْقُرْآنِ فَهْىَ خِدَاجٌ – ثَلاَثًا – غَيْرُ تَمَامٍ ‏\"‏ ‏.‏ فَقِيلَ لأَبِي هُرَيْرَةَ إِنَّا نَكُونُ وَرَاءَ الإِمَامِ ‏.‏ فَقَالَ اقْرَأْ بِهَا فِي نَفْسِكَ فَإِنِّي سَمِعْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ ‏\"‏ قَالَ اللَّهُ تَعَالَى قَسَمْتُ الصَّلاَةَ بَيْنِي وَبَيْنَ عَبْدِي نِصْفَيْنِ وَلِعَبْدِي مَا سَأَلَ فَإِذَا قَالَ الْعَبْدُ (‏ الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ‏)‏ ‏.‏ قَالَ اللَّهُ تَعَالَى حَمِدَنِي عَبْدِي وَإِذَا قَالَ (‏ الرَّحْمَنِ الرَّحِيمِ‏)‏ ‏.‏ قَالَ اللَّهُ تَعَالَى أَثْنَى عَلَىَّ عَبْدِي ‏.‏ وَإِذَا قَالَ (‏ مَالِكِ يَوْمِ الدِّينِ‏)‏ ‏.‏ قَالَ مَجَّدَنِي عَبْدِي – وَقَالَ مَرَّةً فَوَّضَ إِلَىَّ عَبْدِي – فَإِذَا قَالَ (‏ إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ‏)‏ ‏.‏ قَالَ هَذَا بَيْنِي وَبَيْنَ عَبْدِي وَلِعَبْدِي مَا سَأَلَ ‏.‏ فَإِذَا قَالَ (‏ اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ * صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلاَ الضَّالِّينَ‏)‏ ‏.‏ قَالَ هَذَا لِعَبْدِي وَلِعَبْدِي مَا سَأَلَ ‏\"‏ ‏.‏",
+        "heading": "لَا صَلَاةَ لِمَن لَمْ يَقْرَأْ بِسُورَةِ الْفَاتِحَةِ"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said: If anyone observes prayer in which he does not recite Umm al-Qur’an (i.e., Al-Fātiḥah), it is deficient [he said this three times] and incomplete. It was said to Abu Hurayraa: At times we are behind the Imam. He said: Recite it inwardly, for he had heard the Messenger of Allah (ﷺ) declare that Allah the Exalted had said: I have divided the prayer into two halves between Me and My servant, and My servant will receive what he asks. When the servant says: Praise be to Allah, the Lord of the universe, Allah the Most High says: My servant has praised Me. And when he (the servant) says: The Most Compassionate, the Merciful, Allah the Most High says: My servant has lauded Me. And when he (the servant) says: Master of the Day of judgment, He remarks: My servant has glorified Me. And sometimes He would say: My servant entrusted (his affairs) to Me. And when he (the worshipper) says: You do we worship and of You do we ask help, He (Allah) says: This is between Me and My servant, and My servant will receive what he asks for. Then, when he (the worshipper) says: Guide us along the straight path, the path of those to whom You have been Gracious, not of those who have incurred Your displeasure, nor of those who have gone astray, He (Allah) says: This is for My servant, and My servant will receive what he asks for. Reference: Sahih Muslim 395",
+        "heading": "No Ṣalāh (prayer) is valid without reciting Sūrah al-Fātiḥah",
+        "narrator": "Abu Hurayrah reported:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "الجامع المختصر لفضائل الآيات والسور",
+        "english": "Special Virtues of the Qur'an's Chapters and Verses"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Special Virtues of the Qur'an's Chapters and Verses 6",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 7,
+      "hadithNumber": "7",
+      "chapterId": "1",
+      "bookSlug": "virtues",
+      "arabic": {
+        "hadith": "عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، قَالَ كُنَّا فِي مَسِيرٍ لَنَا فَنَزَلْنَا فَجَاءَتْ جَارِيَةٌ فَقَالَتْ إِنَّ سَيِّدَ الْحَىِّ سَلِيمٌ، وَإِنَّ نَفَرَنَا غُيَّبٌ فَهَلْ مِنْكُمْ رَاقٍ فَقَامَ مَعَهَا رَجُلٌ مَا كُنَّا نَأْبُنُهُ بِرُقْيَةٍ فَرَقَاهُ فَبَرَأَ فَأَمَرَ لَهُ بِثَلاَثِينَ شَاةً وَسَقَانَا لَبَنًا فَلَمَّا رَجَعَ قُلْنَا لَهُ أَكُنْتَ تُحْسِنُ رُقْيَةً أَوْ كُنْتَ تَرْقِي قَالَ لاَ مَا رَقَيْتُ إِلاَّ بِأُمِّ الْكِتَابِ‏.‏ قُلْنَا لاَ تُحْدِثُوا شَيْئًا حَتَّى نَأْتِيَ ـ أَوْ نَسْأَلَ ـ النَّبِيَّ صلى الله عليه وسلم فَلَمَّا قَدِمْنَا الْمَدِينَةَ ذَكَرْنَاهُ لِلنَّبِيِّ صلى الله عليه وسلم فَقَالَ ‏ \"‏ وَمَا كَانَ يُدْرِيهِ أَنَّهَا رُقْيَةٌ اقْسِمُوا وَاضْرِبُوا لِي بِسَهْمٍ ‏\"‏‏.‏",
+        "heading": "سُورَةُ الْفَاتِحَةِ شِفَاءٌ ودَوَاءٌ لِلْأَمْرَاضِ"
+      },
+      "english": {
+        "hadith": "Abu Sa’īd al-Khudrī said, “Some of the Companions of the Prophet ﷺ went on a journey. They alighted with a certain clan of the Arabs. Someone of them said, “Our chief has been stung by a scorpion or bitten by a snake. Has any of you something which gives relief to our chief?” A man of the people said, “Yes, I swear by Allah. I can recite an invocation, but we asked you for hospitality and you denied it to us. I shall not recite the invocation until you give me some payment.” So, they promised to give some sheep to him. He came to him and recited Sūrah al-Fātiḥah over him and blew (upon him) till he was cured, and he seemed as if he were set free from a bond. So, they gave him the payment that was agreed between them. They said, “Distribute it.” The man who applied the treatment said, “Do not do it until we approach the Messenger of Allah ﷺ.” And He ﷺ said, “From where did you learn that it was a treatment? You have done right. Apportion them, and give me a share along with you.” Reference: Sahih al-Bukhari 5007",
+        "heading": "Sūrah al-Fātiḥah is a cure and treatment for illnesses",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "الجامع المختصر لفضائل الآيات والسور",
+        "english": "Special Virtues of the Qur'an's Chapters and Verses"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Special Virtues of the Qur'an's Chapters and Verses 7",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 8,
+      "hadithNumber": "8",
+      "chapterId": "1",
+      "bookSlug": "virtues",
+      "arabic": {
+        "hadith": "عَنْ زَيْدٍ، أَنَّهُ سَمِعَ أَبَا سَلاَّمٍ، يَقُولُ حَدَّثَنِي أَبُو أُمَامَةَ، الْبَاهِلِيُّ قَالَ سَمِعْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ ‏ \"‏ اقْرَءُوا الْقُرْآنَ فَإِنَّهُ يَأْتِي يَوْمَ الْقِيَامَةِ شَفِيعًا لأَصْحَابِهِ اقْرَءُوا الزَّهْرَاوَيْنِ الْبَقَرَةَ وَسُورَةَ آلِ عِمْرَانَ فَإِنَّهُمَا تَأْتِيَانِ يَوْمَ الْقِيَامَةِ كَأَنَّهُمَا غَمَامَتَانِ أَوْ كَأَنَّهُمَا غَيَايَتَانِ أَوْ كَأَنَّهُمَا فِرْقَانِ مِنْ طَيْرٍ صَوَافَّ تُحَاجَّانِ عَنْ أَصْحَابِهِمَا اقْرَءُوا سُورَةَ الْبَقَرَةِ فَإِنَّ أَخْذَهَا بَرَكَةٌ وَتَرْكَهَا حَسْرَةٌ وَلاَ تَسْتَطِيعُهَا الْبَطَلَةُ ‏\".‏ ‏.",
+        "heading": "الْحِفْظُ والْبَرَكَةُ فِي الدُّنْيَا والْآخِرَةِ"
+      },
+      "english": {
+        "hadith": "Abu Umāmah said he heard Allah’s Messenger ﷺ say, “Recite the Qur’an, for on the Day of Resurrection it will come as an intercessor for those who recite it. Recite the two bright ones, al-Baqarah and Sūrah ale-Imran, for on the Day of Resurrection they will come as two clouds or two shades, or two flocks of birds in ranks, pleading for those who recite them. Recite Sūrah al-Baqarah, for to take recourse to it is a blessing and to give it up is a cause of grief, and the magicians cannot confront it.” Reference: Sahih Muslim 804a",
+        "heading": "Protection and blessings in this life and the next",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "الجامع المختصر لفضائل الآيات والسور",
+        "english": "Special Virtues of the Qur'an's Chapters and Verses"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Special Virtues of the Qur'an's Chapters and Verses 8",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 9,
+      "hadithNumber": "9",
+      "chapterId": "1",
+      "bookSlug": "virtues",
+      "arabic": {
+        "hadith": "عَنْ جُبَيْرِ بْنِ نُفَيْرٍ، قَالَ سَمِعْتُ النَّوَّاسَ، بْنَ سَمْعَانَ الْكِلاَبِيَّ يَقُولُ سَمِعْتُ النَّبِيَّ صلى الله عليه وسلم يَقُولُ ‏\"‏ يُؤْتَى بِالْقُرْآنِ يَوْمَ الْقِيَامَةِ وَأَهْلِهِ الَّذِينَ كَانُوا يَعْمَلُونَ بِهِ تَقْدُمُهُ سُورَةُ الْبَقَرَةِ وَآلُ عِمْرَانَ ‏\"‏ ‏.‏ وَضَرَبَ لَهُمَا رَسُولُ اللَّهِ صلى الله عليه وسلم ثَلاَثَةَ أَمْثَالٍ مَا نَسِيتُهُنَّ بَعْدُ قَالَ ‏\"‏ كَأَنَّهُمَا غَمَامَتَانِ أَوْ ظُلَّتَانِ سَوْدَاوَانِ بَيْنَهُمَا شَرْقٌ أَوْ كَأَنَّهُمَا حِزْقَانِ مِنْ طَيْرٍ صَوَافَّ تُحَاجَّانِ عَنْ صَاحِبِهِمَا.",
+        "heading": "الْحِفْظُ والْبَرَكَةُ فِي الدُّنْيَا والْآخِرَةِ"
+      },
+      "english": {
+        "hadith": "Al-Nawwās Ibn Sam’ān reported that the Messenger of Allah ﷺ said “The Qur’an will be brought on the Day of Resurrection, along with its companions who used to act by it, at the front being Sūrah al-Baqarah and Al ‘Imran. He (the Messenger ﷺ) likened them (the two suwar) to three things which I did not forget. He said they will be like two clouds, or two black canopies with light between them, or like two flocks of birds in ranks pleading for one who recited them. Reference: Sahih Muslim 805",
+        "heading": "Protection and blessings in this life and the next",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "الجامع المختصر لفضائل الآيات والسور",
+        "english": "Special Virtues of the Qur'an's Chapters and Verses"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Special Virtues of the Qur'an's Chapters and Verses 9",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 10,
+      "hadithNumber": "10",
+      "chapterId": "1",
+      "bookSlug": "virtues",
+      "arabic": {
+        "hadith": "عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ لاَ تَجْعَلُوا بُيُوتَكُمْ مَقَابِرَ إِنَّ الشَّيْطَانَ يَنْفِرُ مِنَ الْبَيْتِ الَّذِي تُقْرَأُ فِيهِ سُورَةُ الْبَقَرَةِ \".‏ ‏.",
+        "heading": "الْحِفْظُ والْبَرَكَةُ فِي الدُّنْيَا والْآخِرَةِ"
+      },
+      "english": {
+        "hadith": "Abu Hurayrah reported that the Prophet ﷺ said, “Do not turn your households into graveyards. Indeed, the devils flee from a household that has Sūrah al-Baqarah recited in it.” Reference: Sahih Muslim 780",
+        "heading": "Protection and blessings in this life and the next",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "الجامع المختصر لفضائل الآيات والسور",
+        "english": "Special Virtues of the Qur'an's Chapters and Verses"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Special Virtues of the Qur'an's Chapters and Verses 10",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 11,
+      "hadithNumber": "11",
+      "chapterId": "1",
+      "bookSlug": "virtues",
+      "arabic": {
+        "hadith": "عَنْ أُبَىِّ بْنِ كَعْبٍ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏\"‏ يَا أَبَا الْمُنْذِرِ أَتَدْرِي أَىُّ آيَةٍ مِنْ كِتَابِ اللَّهِ مَعَكَ أَعْظَمُ ‏\"‏ ‏.‏ قَالَ قُلْتُ اللَّهُ وَرَسُولُهُ أَعْلَمُ ‏.‏ قَالَ ‏\"‏ يَا أَبَا الْمُنْذِرِ أَتَدْرِي أَىُّ آيَةٍ مِنْ كِتَابِ اللَّهِ مَعَكَ أَعْظَمُ ‏\"‏ ‏.‏ قَالَ قُلْتُ اللَّهُ لاَ إِلَهَ إِلاَّ هُوَ الْحَىُّ الْقَيُّومُ ‏.‏ قَالَ فَضَرَبَ فِي صَدْرِي وَقَالَ ‏\"‏ وَاللَّهِ لِيَهْنِكَ الْعِلْمُ أَبَا الْمُنْذِرِ‏\".‏",
+        "heading": "آيَةُ الْكُرْسِيّ"
+      },
+      "english": {
+        "hadith": "Allah's Messenger (ﷺ) said: O Abu' al-Mundhir, do you know the verse from the Book of Allah which, according to you, is the greatest? I said: Allah and His Messenger (ﷺ) know best. He again said: Abu'l-Mundhir, do you know the verse from the Book of Allah which, according to you, is the greatest? I said: Allah, there is no god but He, the Living, the Eternal. Thereupon he touched me on my chest and said: May knowledge be pleasant for you, O Abu'l-Mundhir!” Reference: Sahih Muslim 810",
+        "heading": "Āyat al-Kursī (The Verse of the Footstool)",
+        "narrator": "Ubayy b. Ka’b said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "الجامع المختصر لفضائل الآيات والسور",
+        "english": "Special Virtues of the Qur'an's Chapters and Verses"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Special Virtues of the Qur'an's Chapters and Verses 11",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 12,
+      "hadithNumber": "12",
+      "chapterId": "1",
+      "bookSlug": "virtues",
+      "arabic": {
+        "hadith": "عَنْ أَبِي هُرَيْرَةَ ـ رضى الله عنه ـ قَالَ وَكَّلَنِي رَسُولُ اللَّهِ صلى الله عليه وسلم بِحِفْظِ زَكَاةِ رَمَضَانَ فَأَتَانِي آتٍ فَجَعَلَ يَحْثُو مِنَ الطَّعَامِ فَأَخَذْتُهُ فَقُلْتُ لأَرْفَعَنَّكَ إِلَى رَسُولِ اللَّهِ صلى الله عليه وسلم فَقَصَّ الْحَدِيثَ فَقَالَ إِذَا أَوَيْتَ إِلَى فِرَاشِكَ فَاقْرَأْ آيَةَ الْكُرْسِيِّ لَنْ يَزَالَ مَعَكَ مِنَ اللَّهِ حَافِظٌ وَلاَ يَقْرَبُكَ شَيْطَانٌ حَتَّى تُصْبِحَ‏.‏ وَقَالَ النَّبِيُّ صلى الله عليه وسلم ‏ \"‏ صَدَقَكَ وَهْوَ كَذُوبٌ ذَاكَ شَيْطَانٌ ‏\"‏‏.‏",
+        "heading": "حِفْظٌ مِنَ الشَّيَاطِين"
+      },
+      "english": {
+        "hadith": "Allah’s Messenger ﷺ ordered me to guard the Zakat revenue of Ramaḍān. Then somebody came to me and started stealing from the provisions. I caught him and said, \"I will take you to Allah’s Messenger!\" Then Abu Hurayrah described the whole incident and said: That person said (to me), \"Please don’t take me to Allah’s Messenger and I will tell you a few words by which Allah will benefit you. When you go to your bed, recite Āyat al-Kursī, for then there will be (with you) a guardian from Allah who will protect you all night long, and Satan will not be able to come near you till dawn.\" When the Prophet ﷺ heard about the incident he said (to me), \"He (who came to you at night) told you the truth although he is a liar; it was a devil.\" Reference: Sahih al-Bukhari 5010",
+        "heading": "Protection from the devils",
+        "narrator": "Abu Hurayrah (RA) reported:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "الجامع المختصر لفضائل الآيات والسور",
+        "english": "Special Virtues of the Qur'an's Chapters and Verses"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Special Virtues of the Qur'an's Chapters and Verses 12",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 13,
+      "hadithNumber": "13",
+      "chapterId": "1",
+      "bookSlug": "virtues",
+      "arabic": {
+        "hadith": "وَعَنْ أَبِي أُمَامَةَ ‏- رضى الله عنه ‏- قَالَ : قَالَ رَسُولُ اَللَّهِ ‏- صلى الله عليه وسلم ‏- مَنْ قَرَأَ آيَةَ اَلْكُرْسِيِّ دُبُرَ كُلِّ صَلَاةٍ مَكْتُوبَةٍ لَمْ يَمْنَعْهُ مِنْ دُخُولِ اَلْجَنَّةِ إِلَّا اَلْمَوْتُ.",
+        "heading": "ضَمَانٌ بالْجَنَّةِ"
+      },
+      "english": {
+        "hadith": "“Whoever reads Āyatul Kursī at the end of (after) each mandatory prayer, nothing prevents him from entering paradise except death.” Reference: Sunan an-Nasāʾī al-Kubrā, no. 9848, and al-Ṭabarānī, no. 7532.",
+        "heading": "A guarantee of paradise",
+        "narrator": "The Messenger of Allah ﷺ said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "الجامع المختصر لفضائل الآيات والسور",
+        "english": "Special Virtues of the Qur'an's Chapters and Verses"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Special Virtues of the Qur'an's Chapters and Verses 13",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 14,
+      "hadithNumber": "14",
+      "chapterId": "1",
+      "bookSlug": "virtues",
+      "arabic": {
+        "hadith": "عَنْ أَبِي مَسْعُودٍ ـ رضى الله عنه ـ قَالَ قَالَ النَّبِيُّ صلى الله عليه وسلم ‏ \"‏ مَنْ قَرَأَ بِالآيَتَيْنِ مِنْ آخِرِ سُورَةِ الْبَقَرَةِ فِي لَيْلَةٍ كَفَتَاهُ‏ \"‏‏.‏",
+        "heading": "آخِرُ آيَتَيْنِ مِنْ سُورَةِ الْبَقَرَةِ"
+      },
+      "english": {
+        "hadith": "“Whoever reads the last two verses from Sūrat al-Baqarah at night, they will be sufficient for him.” Reference: Sahih al-Bukhari 5009\nRegarding the word ‘sufficient’ in the hadith, Imam al-Nawawi (RA) says: It was said (by scholars) that it means it will suffice him from the night prayer, and others said it means as a protection against the devils, and yet others said it means protection against harmful animals, and it is likely encompassing of all these things (and more).”\nIbn Ḥajar states: “[It] was explicitly reported by ʿĀsim from ʿAlqamah from Ibn Masʿūd, “Whoever recites (the two verses at) the end of Sūrat al-Baqarah, it will be sufficient for him instead of standing in prayer for one night.”",
+        "heading": "The last two verses of Sūrat al-Baqarah guarantee sufficiency",
+        "narrator": "Abdullah b. Masʿūd (RA) reported that the Prophet ﷺ said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "الجامع المختصر لفضائل الآيات والسور",
+        "english": "Special Virtues of the Qur'an's Chapters and Verses"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Special Virtues of the Qur'an's Chapters and Verses 14",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 15,
+      "hadithNumber": "15",
+      "chapterId": "1",
+      "bookSlug": "virtues",
+      "arabic": {
+        "hadith": "عَنْ طَلْحَةَ، عَنْ مُرَّةَ، عَنْ عَبْدِ اللَّهِ، قَالَ لَمَّا أُسْرِيَ بِرَسُولِ اللَّهِ صلى الله عليه وسلم انْتُهِيَ بِهِ إِلَى سِدْرَةِ الْمُنْتَهَى وَهِيَ فِي السَّمَاءِ السَّادِسَةِ إِلَيْهَا يَنْتَهِي مَا يُعْرَجُ بِهِ مِنَ الأَرْضِ فَيُقْبَضُ مِنْهَا وَإِلَيْهَا يَنْتَهِي مَا يُهْبَطُ بِهِ مِنْ فَوْقِهَا فَيُقْبَضُ مِنْهَا قَالَ ‏{‏ إِذْ يَغْشَى السِّدْرَةَ مَا يَغْشَى‏}‏ قَالَ فَرَاشٌ مِنْ ذَهَبٍ ‏.‏ قَالَ فَأُعْطِيَ رَسُولُ اللَّهِ صلى الله عليه وسلم ثَلاَثًا أُعْطِيَ الصَّلَوَاتِ الْخَمْسَ وَأُعْطِيَ خَوَاتِيمَ سُورَةِ الْبَقَرَةِ وَغُفِرَ لِمَنْ لَمْ يُشْرِكْ بِاللَّهِ مِنْ أُمَّتِهِ شَيْئًا الْمُقْحِمَاتُ ‏.",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "(It was) gold moths. He also said: The Messenger of Allah (ﷺ) was given three things: “He was given the five daily prayers, he was given the concluding verses of Sūrah al-Baqarah (i.e., 285-286), and forgiveness of serious sins for those among his Ummah who do not associate partners with Allah.” Reference: Sahih Muslim 173",
+        "heading": "A Gift During the Night Journey",
+        "narrator": "It is narrated on the authority of Abdullaah (b. Umar) that when the Messenger of Allah (ﷺ) was taken for the Night (mi’rāj) journey, he was taken to Sidrat al-Muntaha, which is situated on the sixth heaven, where terminates everything that ascends from the earth and is held there, and where terminates everything that descends from above it and is held there. (It is with reference to this that) Allah said (in the meaning of), “while the Lote Tree was overwhelmed with ˹heavenly˺ splendours” (53:16). The narrator said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "الجامع المختصر لفضائل الآيات والسور",
+        "english": "Special Virtues of the Qur'an's Chapters and Verses"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Special Virtues of the Qur'an's Chapters and Verses 15",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 16,
+      "hadithNumber": "16",
+      "chapterId": "1",
+      "bookSlug": "virtues",
+      "arabic": {
+        "hadith": "عَنِ النُّعْمَانِ بْنِ بَشِيرٍ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏:‏ \"إِنَّ اللَّهَ كَتَبَ كِتَابًا قَبْلَ أَنْ يَخْلُقَ السَّمَاوَاتِ وَالأَرْضَ بِأَلْفَىْ عَامٍ أَنْزَلَ مِنْهُ آيَتَيْنِ خَتَمَ بِهِمَا سُورَةَ الْبَقَرَةِ وَلاَ يُقْرَآنِ فِي دَارٍ ثَلاَثَ لَيَالٍ فَيَقْرَبُهَا شَيْطَانٌ \".‏",
+        "heading": "أَلْفَا عَامٍ قَبْلَ خَلْقِ السَّمَاوَاتِ والْأَرْضِ"
+      },
+      "english": {
+        "hadith": "“Allah inscribed a book two thousand years before He created the heavens and the earth, from which the last two verses of Sūrat al-Baqarah were revealed. If they are recited for three nights in a home, no devil will come near it.” Reference: Jami` at-Tirmidhi 2882",
+        "heading": "2000 years before the creation of the heavens and the earth",
+        "narrator": "An-Nu’mān bin Basheer reported that the Prophet ﷺ said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "الجامع المختصر لفضائل الآيات والسور",
+        "english": "Special Virtues of the Qur'an's Chapters and Verses"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Special Virtues of the Qur'an's Chapters and Verses 16",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 17,
+      "hadithNumber": "17",
+      "chapterId": "1",
+      "bookSlug": "virtues",
+      "arabic": {
+        "hadith": "عَنْ أَبِي إِسْحَاق ، عَمَّنْ سَمِعَ عَلِيًّا ، يَقُولُ :\" مَا كُنْتُ أَرَى أَنَّ أَحَدًا يَعْقِلُ يَنَامُ، حَتَّى يَقْرَأَ هَؤُلَاءِ الْآيَاتِ مِنْ آخِرِ سُورَةِ الْبَقَرَةِ ، وَإِنَّهُنَّ لَمِنْ كَنْزٍ تَحْتَ الْعَرْشِ.",
+        "heading": "أَلْفَا عَامٍ قَبْلَ خَلْقِ السَّمَاوَاتِ والْأَرْضِ"
+      },
+      "english": {
+        "hadith": "It was narrated that ʿAlī said, “I did not think that any reasonable person could sleep without reciting the last verses of Sūrat al-Baqarah, and they are indeed treasures from beneath the Throne.” Reference: Sunan al-Dārimī 3289",
+        "heading": "2000 years before the creation of the heavens and the earth",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "الجامع المختصر لفضائل الآيات والسور",
+        "english": "Special Virtues of the Qur'an's Chapters and Verses"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Special Virtues of the Qur'an's Chapters and Verses 17",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 18,
+      "hadithNumber": "18",
+      "chapterId": "1",
+      "bookSlug": "virtues",
+      "arabic": {
+        "hadith": "اسْمُ اللهِ الأعْظَمُ الذي إذا دُعِيَ بهِ أجابَ ؛ في ثلاثِ سُوَرٍ من القُرآنِ : في ( البَقرةِ ) و( آلِ عِمْرانَ )، و( طه ).",
+        "heading": "اسْمُ اللهِ الْأَعْظَمُ"
+      },
+      "english": {
+        "hadith": "Al-Baqarah, Āl-Imran, and Tāha (meaning Al-Hayy al-Qayyoom).” Reference: Sunan ibn Majah 3856. Al-Tabarāni 7925, Al-Silsilah al-Ṣaḥīḥah 746.",
+        "heading": "The Greatest Name of Allah",
+        "narrator": "Abu Umāmah reported that the Prophet ﷺ said, “Allah’s Most Magnificent name, which when used to implore Him, He responds, is found in three suwar:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "الجامع المختصر لفضائل الآيات والسور",
+        "english": "Special Virtues of the Qur'an's Chapters and Verses"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Special Virtues of the Qur'an's Chapters and Verses 18",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 19,
+      "hadithNumber": "19",
+      "chapterId": "1",
+      "bookSlug": "virtues",
+      "arabic": {
+        "hadith": "وَعَنْ عَبْدِ اللَّهِ بْنِ مَسْعُودٍ أَنَّهُ قَالَ: إِنَّ لِكُلِّ شَيْءٍ سَنَامًا وَإِنَّ سَنَامَ الْقُرْآنِ سُورَةُ الْبَقَرَةِ.",
+        "heading": "سَنَامُ الْقُرْآنِ"
+      },
+      "english": {
+        "hadith": "Abdullāh b. Masʿūd said, “Everything has a peak (i.e., pinnacle) and the peak of the Qur’an is al-Baqarah.” Reference: Sunan ad-Darimi 2179. Al-Silsilah al-Ṣaḥīḥah, 135/2.",
+        "heading": "The sanām (peak) of the Qur’an",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "الجامع المختصر لفضائل الآيات والسور",
+        "english": "Special Virtues of the Qur'an's Chapters and Verses"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Special Virtues of the Qur'an's Chapters and Verses 19",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 20,
+      "hadithNumber": "20",
+      "chapterId": "1",
+      "bookSlug": "virtues",
+      "arabic": {
+        "hadith": "أَخْبَرَنَا عَلِيُّ بْنُ حُجْرٍ، قَالَ حَدَّثَنَا إِسْمَاعِيلُ، قَالَ حَدَّثَنَا جَعْفَرُ بْنُ مُحَمَّدٍ، عَنْ أَبِيهِ، عَنْ جَابِرٍ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم طَافَ سَبْعًا رَمَلَ ثَلاَثًا وَمَشَى أَرْبَعًا ثُمَّ قَرَأَ (‏ وَاتَّخِذُوا مِنْ مَقَامِ إِبْرَاهِيمَ مُصَلًّى ‏)‏ فَصَلَّى سَجْدَتَيْنِ وَجَعَلَ الْمَقَامَ بَيْنَهُ وَبَيْنَ الْكَعْبَةِ ثُمَّ اسْتَلَمَ الرُّكْنَ ثُمَّ خَرَجَ فَقَالَ ‏ \"‏ إِنَّ الصَّفَا وَالْمَرْوَةَ مِنْ شَعَائِرِ اللَّهِ فَابْدَءُوا بِمَا بَدَأَ اللَّهُ بِهِ ‏\".‏",
+        "heading": "الْآيَةُ الَّتِي تُتْلَى بَعْدَ الطَّوَافِ"
+      },
+      "english": {
+        "hadith": "\"And take you the Maqam (place) of Ibrahim as a place of prayer.\" And prayed two rakʿahs with the Maqam between him and the kaʿbah. Then he touched the Corner, then he went out and said: 'As-Safa and Al-Marwah are two of the symbols of Allah. We will start with that with which Allah started.'\" Reference: Sunan an-Nasa'i 2962",
+        "heading": "The verse to be recited after ṭawāf (circuits around the kaʿbah)",
+        "narrator": "It was narrated from Jābir that the Messenger of Allah performed Tawaf, walking rapidly (raml) for three circuits, and walking at a normal pace for four. Then he recited:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "الجامع المختصر لفضائل الآيات والسور",
+        "english": "Special Virtues of the Qur'an's Chapters and Verses"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Special Virtues of the Qur'an's Chapters and Verses 20",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 21,
+      "hadithNumber": "21",
+      "chapterId": "1",
+      "bookSlug": "virtues",
+      "arabic": {
+        "hadith": "عَنْ جَعْفَرِ بْنِ مُحَمَّدٍ، قَالَ حَدَّثَنِي أَبِي قَالَ، حَدَّثَنَا جَابِرٌ، قَالَ خَرَجَ رَسُولُ اللَّهِ صلى الله عليه وسلم إِلَى الصَّفَا وَقَالَ ‏\"‏ نَبْدَأُ بِمَا بَدَأَ اللَّهُ بِهِ ‏\"‏ ‏.‏ ثُمَّ قَرَأَ ‏\"‏ (‏ إِنَّ الصَّفَا وَالْمَرْوَةَ مِنْ شَعَائِرِ اللَّهِ ‏)‏ ‏\"‏.‏",
+        "heading": "الْآيَةُ الَّتِي تُتْلَى بَعْدَ الطَّوَافِ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah ﷺ went out to aṣ-Ṣafā and said. We will start with that with which Allah started. Then he recited the verse: 'Verily, (the hills of) aṣ-Ṣafā and Al-Marwah are of the symbols of Allah… (Al-Baqarah, 2:158)'\" Reference: Sunan an-Nasa'i 2970",
+        "heading": "The verse to be recited after ṭawāf (circuits around the kaʿbah)",
+        "narrator": "Jābir reported:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "الجامع المختصر لفضائل الآيات والسور",
+        "english": "Special Virtues of the Qur'an's Chapters and Verses"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Special Virtues of the Qur'an's Chapters and Verses 21",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 22,
+      "hadithNumber": "22",
+      "chapterId": "1",
+      "bookSlug": "virtues",
+      "arabic": {
+        "hadith": "عَنْ أُسَيْدِ بْنِ حُضَيْرٍ، قَالَ بَيْنَمَا هُوَ يَقْرَأُ مِنَ اللَّيْلِ سُورَةَ الْبَقَرَةِ وَفَرَسُهُ مَرْبُوطٌ عِنْدَهُ إِذْ جَالَتِ الْفَرَسُ فَسَكَتَ فَسَكَتَتْ فَقَرَأَ فَجَالَتِ الْفَرَسُ، فَسَكَتَ وَسَكَتَتِ الْفَرَسُ ثُمَّ قَرَأَ فَجَالَتِ الْفَرَسُ، فَانْصَرَفَ وَكَانَ ابْنُهُ يَحْيَى قَرِيبًا مِنْهَا فَأَشْفَقَ أَنْ تُصِيبَهُ فَلَمَّا اجْتَرَّهُ رَفَعَ رَأْسَهُ إِلَى السَّمَاءِ حَتَّى مَا يَرَاهَا فَلَمَّا أَصْبَحَ حَدَّثَ النَّبِيَّ صلى الله عليه وسلم فَقَالَ ‏\"‏ اقْرَأْ يَا ابْنَ حُضَيْرٍ اقْرَأْ يَا ابْنَ حُضَيْرٍ ‏\"‏‏.‏ قَالَ فَأَشْفَقْتُ يَا رَسُولَ اللَّهِ أَنْ تَطَأَ يَحْيَى وَكَانَ مِنْهَا قَرِيبًا فَرَفَعْتُ رَأْسِي فَانْصَرَفْتُ إِلَيْهِ فَرَفَعْتُ رَأْسِي إِلَى السَّمَاءِ فَإِذَا مِثْلُ الظُّلَّةِ فِيهَا أَمْثَالُ الْمَصَابِيحِ فَخَرَجَتْ حَتَّى لاَ أَرَاهَا‏.‏ قَالَ ‏\"‏ وَتَدْرِي مَا ذَاكَ ‏\"‏‏.‏ قَالَ لاَ‏.‏ قَالَ ‏\"‏ تِلْكَ الْمَلاَئِكَةُ دَنَتْ لِصَوْتِكَ وَلَوْ قَرَأْتَ لأَصْبَحَتْ يَنْظُرُ النَّاسُ إِلَيْهَا لاَ تَتَوَارَى مِنْهُمْ ‏\"‏‏.‏ قَالَ ابْنُ الْهَادِ وَحَدَّثَنِي هَذَا الْحَدِيثَ عَبْدُ اللَّهِ بْنُ خَبَّابٍ عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ عَنْ أُسَيْدِ بْنِ حُضَيْرٍ‏.‏",
+        "heading": "تَنْزِلُ السَّكِينَةُ عِنْدَ قِرَاءَتِهَا"
+      },
+      "english": {
+        "hadith": "While he was reciting Sūrat Al-Baqarah at night, and his horse was tied beside him, the horse was suddenly startled and troubled. When he stopped reciting, the horse became quiet, and when he started reciting again, the horse was startled again. Then he stopped reciting and the horse became quiet too. He started reciting again and the horse was startled and troubled once again. Then he stopped reciting and his son, Yahya was beside the horse (in potential danger from the horse). He was afraid that the horse might trample on him. When he took the boy away and looked towards the sky, he could not see it. The next morning, he informed the Prophet who said, \"Recite, O Ibn Hudayr! Recite, O Ibn Hudayr!\" Ibn Hudayr replied, \"O Allah's Messenger (ﷺ)! My son, Yahya was near the horse and I was afraid that it might trample on him, so I looked towards the sky, and went to him. When I looked at the sky, I saw something like a cloud containing what looked like lamps, so I went out in order not to see it.\" The Prophet (ﷺ) said, \"Do you know what that was?\" Ibn Hudayr replied, \"No.\" The Prophet (ﷺ) said, \"Those were Angels who came near to you for your voice and if you had kept on reciting till dawn, it would have remained there till morning when people would have seen it as it would not have disappeared. Reference: Sahih al-Bukhari 5018",
+        "heading": "Tranquility descends upon its recitation",
+        "narrator": "Usayd bin Hudayr reported:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "الجامع المختصر لفضائل الآيات والسور",
+        "english": "Special Virtues of the Qur'an's Chapters and Verses"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Special Virtues of the Qur'an's Chapters and Verses 22",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49651,
+      "hadithNumber": "23",
+      "chapterId": "1",
+      "bookSlug": "virtues",
+      "arabic": {
+        "hadith": "عَنْ زَيْدٍ، أَنَّهُ سَمِعَ أَبَا سَلاَّمٍ، يَقُولُ حَدَّثَنِي أَبُو أُمَامَةَ، الْبَاهِلِيُّ قَالَ سَمِعْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ ‏ \"‏ اقْرَءُوا الْقُرْآنَ فَإِنَّهُ يَأْتِي يَوْمَ الْقِيَامَةِ شَفِيعًا لأَصْحَابِهِ اقْرَءُوا الزَّهْرَاوَيْنِ الْبَقَرَةَ وَسُورَةَ آلِ عِمْرَانَ فَإِنَّهُمَا تَأْتِيَانِ يَوْمَ الْقِيَامَةِ كَأَنَّهُمَا غَمَامَتَانِ أَوْ كَأَنَّهُمَا غَيَايَتَانِ أَوْ كَأَنَّهُمَا فِرْقَانِ مِنْ طَيْرٍ صَوَافَّ تُحَاجَّانِ عَنْ أَصْحَابِهِمَا اقْرَءُوا سُورَةَ الْبَقَرَةِ فَإِنَّ أَخْذَهَا بَرَكَةٌ وَتَرْكَهَا حَسْرَةٌ وَلاَ تَسْتَطِيعُهَا الْبَطَلَةُ ‏\".‏ ‏.",
+        "heading": "شَفَاعَةٌ وَظِلٌّ يَوْمَ الْقِيَامَةِ"
+      },
+      "english": {
+        "hadith": "Abu Umāmah said he heard Allah’s Messenger ﷺ say, “Recite the Qur’an, for on the Day of Resurrection it will come as an intercessor for those who recite it. Recite the two bright ones, al-Baqarah and Sūrah ale-Imran, for on the Day of Resurrection they will come as two clouds or two shades, or two flocks of birds in ranks, pleading for those who recite them. Recite Sūrah al-Baqarah, for to take recourse to it is a blessing and to give it up is a cause of grief, and the magicians cannot confront it.” Reference: Sahih Muslim 804",
+        "heading": "Intercession and shade on the Day of Judgment",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "الجامع المختصر لفضائل الآيات والسور",
+        "english": "Special Virtues of the Qur'an's Chapters and Verses"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Special Virtues of the Qur'an's Chapters and Verses 23",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49652,
+      "hadithNumber": "24",
+      "chapterId": "1",
+      "bookSlug": "virtues",
+      "arabic": {
+        "hadith": "عَنْ جُبَيْرِ بْنِ نُفَيْرٍ، قَالَ سَمِعْتُ النَّوَّاسَ، بْنَ سَمْعَانَ الْكِلاَبِيَّ يَقُولُ سَمِعْتُ النَّبِيَّ صلى الله عليه وسلم يَقُولُ ‏\"‏ يُؤْتَى بِالْقُرْآنِ يَوْمَ الْقِيَامَةِ وَأَهْلِهِ الَّذِينَ كَانُوا يَعْمَلُونَ بِهِ تَقْدُمُهُ سُورَةُ الْبَقَرَةِ وَآلُ عِمْرَانَ ‏\"‏ ‏.‏ وَضَرَبَ لَهُمَا رَسُولُ اللَّهِ صلى الله عليه وسلم ثَلاَثَةَ أَمْثَالٍ مَا نَسِيتُهُنَّ بَعْدُ قَالَ ‏\"‏ كَأَنَّهُمَا غَمَامَتَانِ أَوْ ظُلَّتَانِ سَوْدَاوَانِ بَيْنَهُمَا شَرْقٌ أَوْ كَأَنَّهُمَا حِزْقَانِ مِنْ طَيْرٍ صَوَافَّ تُحَاجَّانِ عَنْ صَاحِبِهِمَا.",
+        "heading": "شَفَاعَةٌ وَظِلٌّ يَوْمَ الْقِيَامَةِ"
+      },
+      "english": {
+        "hadith": "Al-Nawwās Ibn Sam’ān reported that the Messenger of Allah ﷺ said “The Qur’an will be brought on the Day of Resurrection, along with its companions who used to act by it, at the front being Sūrah al-Baqarah and Al ‘Imran. He (the Messenger ﷺ) likened them (the two suwar) to three things which I did not forget. He said they will be like two clouds, or two black canopies with light between them, or like two flocks of birds in ranks pleading for one who recited them. Reference: Sahih Muslim 805",
+        "heading": "Intercession and shade on the Day of Judgment",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "الجامع المختصر لفضائل الآيات والسور",
+        "english": "Special Virtues of the Qur'an's Chapters and Verses"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Special Virtues of the Qur'an's Chapters and Verses 24",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25,
+      "hadithNumber": "25",
+      "chapterId": "1",
+      "bookSlug": "virtues",
+      "arabic": {
+        "hadith": "اسْمُ اللهِ الأعْظَمُ الذي إذا دُعِيَ بهِ أجابَ ؛ في ثلاثِ سُوَرٍ من القُرآنِ : في ( البَقرةِ ) و( آلِ عِمْرانَ )، و( طه ).",
+        "heading": "اسْمُ اللهِ الْأَعْظَمُ"
+      },
+      "english": {
+        "hadith": "Al-Baqarah, Āl-Imran, and Tāha (meaning Al-Hayy al-Qayyoom).” Reference: Sunan Ibn Majah 3856; At-Tabarani 7925; As-Silsilah as-Sahihah 746.",
+        "heading": "The Greatest Name of Allah",
+        "narrator": "Abu Umāmah reported that the Prophet ﷺ said, “Allah’s Most Magnificent name, which when used to implore Him, He responds, is found in three suwar:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "الجامع المختصر لفضائل الآيات والسور",
+        "english": "Special Virtues of the Qur'an's Chapters and Verses"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Special Virtues of the Qur'an's Chapters and Verses 25",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26,
+      "hadithNumber": "26",
+      "chapterId": "1",
+      "bookSlug": "virtues",
+      "arabic": {
+        "hadith": "عن إبراهيم بن سويد النخعي حدثنا عبد الملك بن أبي سليمان عن عطاء، قال: دخَلْتُ أنا وعُبيدُ بنُ عُميرٍ على عائشةَ فقالت لِعُبيدِ بنِ عُميرٍ : قد آن لك أنْ تزورَنا فقال : أقولُ يا أمَّهْ كما قال الأوَّلُ : زُرْ غِبًّا تزدَدْ حُبًّا قال : فقالت : دعُونا مِن رَطانتِكم هذه قال ابنُ عُميرٍ : أخبِرينا بأعجَبِ شيءٍ رأَيْتِه مِن رسولِ اللهِ صلَّى اللهُ عليه وسلَّم قال : فسكَتَتْ ثمَّ قالت : لَمَّا كان ليلةٌ مِن اللَّيالي قال : ( يا عائشةُ ذَرِيني أتعبَّدِ اللَّيلةَ لربِّي ) قُلْتُ : واللهِ إنِّي لَأُحِبُّ قُرْبَك وأُحِبُّ ما سرَّك قالت : فقام فتطهَّر ثمَّ قام يُصَلِّي قالت : فلم يزَلْ يبكي حتَّى بَلَّ حجرَه قالت : ثمَّ بكى فلم يزَلْ يبكي حتَّى بَلَّ لِحيتَه قالت : ثمَّ بكى فلم يزَلْ يبكي حتَّى بَلَّ الأرضَ فجاء بلالٌ يُؤذِنُه بالصَّلاةِ فلمَّا رآه يبكي قال : يا رسولَ اللهِ لِمَ تَبكي وقد غفَر اللهُ لك ما تقدَّم وما تأخَّر ؟ قال : ( أفلا أكونُ عبدًا شكورًا لقد نزَلَتْ علَيَّ اللَّيلةَ آيةٌ، ويلٌ لِمَن قرَأها ولم يتفكَّرْ فيها {إِنَّ فِي خَلْقِ السَّمَوَاتِ وَالْأَرْضِ) [آل عمران: 190] ) الآيةَ كلَّها.",
+        "heading": "آيَةٌ خَاصَّةٌ للتَّفَكُّرِ فِيهَا"
+      },
+      "english": {
+        "hadith": "Tell us about the most interesting (or “amazing”) thing you have seen from the Messenger of Allah ﷺ. He said, she remained silent and then said: “On one night, the Messenger (ﷺ) said to me: “O Aishah, excuse me to worship my Lord on this night. I (Aishah) said: “By Allah, I love your companionship and I love what makes you happy. She said, he (the messenger ﷺ) stood and purified himself, then stood in prayer. She said, he began crying until his cheeks became wet, and (she said) he cried after that until his beard was wet, and (she said) he continued crying until the tears started to fall to the ground. At that moment, Bilāl (RA) came to the Messenger of Allah ﷺ to announce the Fajr prayer and he saw him crying. He said, “O Messenger of Allah, why are you crying? Indeed, Allah has forgiven your previous and future sins.” The Messenger replied, “Shall I not be a grateful servant? A verse has been revealed to me on this night, woe to the one who reads it and does not reflect upon it. He then read: “Verily! In the creation of the heavens and the earth, and in the alternation of night and day, there are indeed signs for men of understanding” (3:190).” Reference: Sahih Ibn Hibban 620",
+        "heading": "A Special Āyah to Reflect Upon",
+        "narrator": "“…Ibn Umayr said (to Aishah):"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "الجامع المختصر لفضائل الآيات والسور",
+        "english": "Special Virtues of the Qur'an's Chapters and Verses"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Special Virtues of the Qur'an's Chapters and Verses 26",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27,
+      "hadithNumber": "27",
+      "chapterId": "1",
+      "bookSlug": "virtues",
+      "arabic": {
+        "hadith": "عَنْ عَوْنِ، بْنِ أَبِي جُحَيْفَةَ عَنِ الْمُنْذِرِ بْنِ جَرِيرٍ، عَنْ أَبِيهِ، قَالَ كُنَّا عِنْدَ رَسُولِ اللَّهِ صلى الله عليه وسلم فِي صَدْرِ النَّهَارِ قَالَ فَجَاءَهُ قَوْمٌ حُفَاةٌ عُرَاةٌ مُجْتَابِي النِّمَارِ أَوِ الْعَبَاءِ مُتَقَلِّدِي السُّيُوفِ عَامَّتُهُمْ مِنْ مُضَرَ بَلْ كُلُّهُمْ مِنْ مُضَرَ فَتَمَعَّرَ وَجْهُ رَسُولِ اللَّهِ صلى الله عليه وسلم لِمَا رَأَى بِهِمْ مِنَ الْفَاقَةِ فَدَخَلَ ثُمَّ خَرَجَ فَأَمَرَ بِلاَلاً فَأَذَّنَ وَأَقَامَ فَصَلَّى ثُمَّ خَطَبَ فَقَالَ ‏\"‏ (‏ يَا أَيُّهَا النَّاسُ اتَّقُوا رَبَّكُمُ الَّذِي خَلَقَكُمْ مِنْ نَفْسٍ وَاحِدَةٍ‏)‏ إِلَى آخِرِ الآيَةِ (‏ إِنَّ اللَّهَ كَانَ عَلَيْكُمْ رَقِيبًا‏)‏ وَالآيَةَ الَّتِي فِي الْحَشْرِ (‏ اتَّقُوا اللَّهَ وَلْتَنْظُرْ نَفْسٌ مَا قَدَّمَتْ لِغَدٍ وَاتَّقُوا اللَّهَ‏)‏ تَصَدَّقَ رَجُلٌ مِنْ دِينَارِهِ مِنْ دِرْهَمِهِ مِنْ ثَوْبِهِ مِنْ صَاعِ بُرِّهِ مِنْ صَاعِ تَمْرِهِ - حَتَّى قَالَ - وَلَوْ بِشِقِّ تَمْرَةٍ ‏\"‏ ‏.‏ قَالَ فَجَاءَ رَجُلٌ مِنَ الأَنْصَارِ بِصُرَّةٍ كَادَتْ كَفُّهُ تَعْجِزُ عَنْهَا بَلْ قَدْ عَجَزَتْ - قَالَ - ثُمَّ تَتَابَعَ النَّاسُ حَتَّى رَأَيْتُ كَوْمَيْنِ مِنْ طَعَامٍ وَثِيَابٍ حَتَّى رَأَيْتُ وَجْهَ رَسُولِ اللَّهِ صلى الله عليه وسلم يَتَهَلَّلُ كَأَنَّهُ مُذْهَبَةٌ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏\"‏ مَنْ سَنَّ فِي الإِسْلاَمِ سُنَّةً حَسَنَةً فَلَهُ أَجْرُهَا وَأَجْرُ مَنْ عَمِلَ بِهَا بَعْدَهُ مِنْ غَيْرِ أَنْ يَنْقُصَ مِنْ أُجُورِهِمْ شَىْءٌ وَمَنْ سَنَّ فِي الإِسْلاَمِ سُنَّةً سَيِّئَةً كَانَ عَلَيْهِ وِزْرُهَا وَوِزْرُ مَنْ عَمِلَ بِهَا مِنْ بَعْدِهِ مِنْ غَيْرِ أَنْ يَنْقُصَ مِنْ أَوْزَارِهِمْ شَىْءٌ ‏\"‏ ‏.‏",
+        "heading": "آيَاتٌ قَرَأَهَا النَّبِيُّ ﷺ تَذْكِرَةً للنَّاسِ عِنْدَ الحَاجَةِ"
+      },
+      "english": {
+        "hadith": "While we were in the company of the Messenger of Allah (ﷺ) in the early hours of the morning, some people came there (who) were barefooted, naked, wearing striped woolen clothes, or cloaks, with their swords hung (around their necks). Most of them, nay, all of them, belonged to the tribe of Mudar. The color of the face of the Messenger of Allah (ﷺ) underwent a change when he saw them in poverty. He then entered (his house) and came out and commanded Bilal (to pronounce Adhan). He pronounced Adhān and Iqāma, and he (the Prophet) observed prayer (along with his Companion) and then addressed (them reciting verses of the Qur'an): “O people, fear your Lord, Who created you from a single being” to the end of the verse, “Allah is ever a Watcher over you” (4:1). (He then recited) a verse of Sura Hashr: “Fear Allah, and let every soul consider that which it sends forth for the afterlife, and fear Allah …” (18). (Then the audience began to vie with one another in giving charity.) Some donated a dinar, others a dirham, still others clothes, some donated a sā' of wheat, some a sā' of dates; till he (the Prophet) said: (Bring) even if it is half a date. Then a person from among the Ansar came there with a money bag which his hands could scarcely lift; in fact, they could not (lift). Then the people followed continuously, till I saw two heaps of eatables and clothes, and I saw the face of the Messenger (ﷺ) glistening, like gold (on account of joy). The Messenger of Allah (ﷺ) said: He who sets a good precedent in Islam, there is a reward for him for this (act of goodness) and reward of that also who acted according to it subsequently, without any deduction from their rewards; and he who sets in Islam an evil precedent, there is upon him the burden of that, and the burden of him also who acted upon it subsequently, without any deduction from their burden. Reference: Sahih Muslim 1017",
+        "heading": "The āyāt the Prophet ﷺ recited as reminders for a great need",
+        "narrator": "Mundhir b. Jareer reported on the authority of his father:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "الجامع المختصر لفضائل الآيات والسور",
+        "english": "Special Virtues of the Qur'an's Chapters and Verses"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Special Virtues of the Qur'an's Chapters and Verses 27",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 28,
+      "hadithNumber": "28",
+      "chapterId": "1",
+      "bookSlug": "virtues",
+      "arabic": {
+        "hadith": "عنِ ابنِ عبَّاسٍ ، قالَ : نزلتْ سورَةُ الأنعامِ بمَكَّةَ ليلًا جملةً ، حولَها سبعونَ ألفَ ملَكٍ يجأرونَ حولَها بالتَّسبيحِ.",
+        "heading": "نَزَلَتْ مَعَ سَبْعِينَ أَلْفَ مَلَكٍ"
+      },
+      "english": {
+        "hadith": "Ibn ‘Abbās said, “The entirety of Sūrah al-An’ām was revealed in Makkah at night, accompanied by seventy thousand angels, raising their voices around it in glorification of Allah.” Reference: At-Tabarani 12/215. There are many other variations of this hadith from different companions, including Abdullah b. Masʿūd, Abdullah b. Umar, Asmā’, Ali, Ubayy, but most of their chains contain weaknesses.",
+        "heading": "Accompanied by 70,000 angels upon revelation",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "الجامع المختصر لفضائل الآيات والسور",
+        "english": "Special Virtues of the Qur'an's Chapters and Verses"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Special Virtues of the Qur'an's Chapters and Verses 28",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 29,
+      "hadithNumber": "29",
+      "chapterId": "1",
+      "bookSlug": "virtues",
+      "arabic": {
+        "hadith": "لَمَّا نزلَتْ سورةُ الأنعامِ سبَّحَ رسولُ اللَّهِ صلَّى اللَّهُ عليهِ وسلَّمَ وقالَ : لقَد شيَّعَ هذِه السُّورةَ منَ الملائِكةِ ما سدَّ الأُفُقَ.",
+        "heading": "نَزَلَتْ مَعَ سَبْعِينَ أَلْفَ مَلَكٍ"
+      },
+      "english": {
+        "hadith": "Jābir reported that the Prophet ﷺ glorified Allah when Sūrat al-An’ām was revealed, and said, ‘So many Angels accompanied its revelation that the horizon was covered with them.’” Reference: Although it is reported by al-Hākim 2/314 and Bayhaqī 1/365, the report is classified by some scholars as weak. Shaykh Muhammad b. Rizq b. Tarhooni analyzes the arguments against the authenticity of the hadith and asserts that in fact it is ḥasan (sound). See: Muhammad Rizq Tarhooni, mawsū’at fadhā’il suwar wa āyāt al-Qur’an, vol. 1, p. 255.",
+        "heading": "Accompanied by 70,000 angels upon revelation",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "الجامع المختصر لفضائل الآيات والسور",
+        "english": "Special Virtues of the Qur'an's Chapters and Verses"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Special Virtues of the Qur'an's Chapters and Verses 29",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 30,
+      "hadithNumber": "30",
+      "chapterId": "1",
+      "bookSlug": "virtues",
+      "arabic": {
+        "hadith": "عَنْ أَبِي لُبَابَةَ، قَالَ قَالَتْ عَائِشَةُ رضى الله عنها كَانَ النَّبِيُّ صلى الله عليه وسلم لاَ يَنَامُ حَتَّى يَقْرَأَ الزُّمَرَ وَبَنِي إِسْرَائِيلَ‏.‏",
+        "heading": "قَرَأَهَا رَسُولُ اللهِ ﷺ قَبْلَ النَّوْمِ"
+      },
+      "english": {
+        "hadith": "Aishah (RA) reported, “The Messenger of Allah ﷺ did not sleep until he recited (Sūrat) az-Zumar and Banī Isrā-īl (i.e., Al-Isrā).” Reference: Jami` at-Tirmidhi 3405",
+        "heading": "The Messenger of Allah ﷺ recited it before he slept",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "الجامع المختصر لفضائل الآيات والسور",
+        "english": "Special Virtues of the Qur'an's Chapters and Verses"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Special Virtues of the Qur'an's Chapters and Verses 30",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 31,
+      "hadithNumber": "31",
+      "chapterId": "1",
+      "bookSlug": "virtues",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَمْرُو بْنُ خَالِدٍ، حَدَّثَنَا زُهَيْرٌ، حَدَّثَنَا أَبُو إِسْحَاقَ، عَنِ الْبَرَاءِ، قَالَ كَانَ رَجُلٌ يَقْرَأُ سُورَةَ الْكَهْفِ وَإِلَى جَانِبِهِ حِصَانٌ مَرْبُوطٌ بِشَطَنَيْنِ فَتَغَشَّتْهُ سَحَابَةٌ فَجَعَلَتْ تَدْنُو وَتَدْنُو وَجَعَلَ فَرَسُهُ يَنْفِرُ فَلَمَّا أَصْبَحَ أَتَى النَّبِيَّ صلى الله عليه وسلم فَذَكَرَ ذَلِكَ لَهُ فَقَالَ ‏ \"‏ تِلْكَ السَّكِينَةُ تَنَزَّلَتْ بِالْقُرْآنِ ‏\"‏‏.‏",
+        "heading": "السَّكِينَةُ"
+      },
+      "english": {
+        "hadith": "A man was reciting Sūrat Al-Kahf and his horse was tied with two ropes beside him. A cloud came down and spread over that man, and it kept on coming closer and closer to him till his horse started jumping (as if afraid of something). When it was morning, the man came to the Prophet, and told him of that experience. The Prophet (ﷺ) said, \"That was tranquility which descended because of (the recitation of) the Qur'an.\" Reference: Sahih al-Bukhari 5011",
+        "heading": "Tranquility descends",
+        "narrator": "Al-Barā' reported:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "الجامع المختصر لفضائل الآيات والسور",
+        "english": "Special Virtues of the Qur'an's Chapters and Verses"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Special Virtues of the Qur'an's Chapters and Verses 31",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 32,
+      "hadithNumber": "32",
+      "chapterId": "1",
+      "bookSlug": "virtues",
+      "arabic": {
+        "hadith": "عَنْ أَبِي الدَّرْدَاءِ، أَنَّ النَّبِيَّ صلى الله عليه وسلم قَالَ ‏ \"‏ مَنْ حَفِظَ عَشْرَ آيَاتٍ مِنْ أَوَّلِ سُورَةِ الْكَهْفِ عُصِمَ مِنَ الدَّجَّالِ ‏\".‏",
+        "heading": "حِفْظٌ مِنَ الدَّجَّالِ"
+      },
+      "english": {
+        "hadith": "“Whoever memorizes the first ten verses from Sūrat al-Kahf (The Cave) will be protected from the Dajjāl.” Reference: Sahih Muslim 809",
+        "heading": "Protection from ad-Dajjāl",
+        "narrator": "Abu al-Dardā’ reported that the Messenger of Allah ﷺ said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "الجامع المختصر لفضائل الآيات والسور",
+        "english": "Special Virtues of the Qur'an's Chapters and Verses"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Special Virtues of the Qur'an's Chapters and Verses 32",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 33,
+      "hadithNumber": "33",
+      "chapterId": "1",
+      "bookSlug": "virtues",
+      "arabic": {
+        "hadith": "قَالَ أَبُو دَاوُدَ وَكَذَا قَالَ هِشَامٌ الدَّسْتَوَائِيُّ عَنْ قَتَادَةَ إِلاَّ أَنَّهُ قَالَ ‏\"‏ مَنْ حَفِظَ مِنْ خَوَاتِيمِ سُورَةِ الْكَهْفِ ‏\"‏ ‏.‏ وَقَالَ شُعْبَةُ عَنْ قَتَادَةَ ‏\"‏ مِنْ آخِرِ الْكَهْفِ ‏\"‏.",
+        "heading": "حِفْظٌ مِنَ الدَّجَّالِ"
+      },
+      "english": {
+        "hadith": "Abu Dāwūd mentioned that it was reported with a variation through Qatādah, “…whoever memorizes the concluding verses of Sūrat al-Kahf,” and from Shu’bah via Qatādah, “from the end of Al-Kahf…” Reference: Sunan ad-Darimi 4323",
+        "heading": "Protection from ad-Dajjāl",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "الجامع المختصر لفضائل الآيات والسور",
+        "english": "Special Virtues of the Qur'an's Chapters and Verses"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Special Virtues of the Qur'an's Chapters and Verses 33",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 34,
+      "hadithNumber": "34",
+      "chapterId": "1",
+      "bookSlug": "virtues",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو الْمُغِيرَةِ ، حَدَّثَتْنَا عَبْدَةُ ، عَنْ خَالِدِ بْنِ مَعْدَانَ ، قَالَ : \" مَنْ قَرَأَ عَشْرَ آيَاتٍ مِنْ الْكَهْفِ ، لَمْ يَخَفْ الدَّجَّالَ. \"",
+        "heading": "حِفْظٌ مِنَ الدَّجَّالِ"
+      },
+      "english": {
+        "hadith": "“Whoever recites ten verses from Sūrat al-Kahf, will not fear Al-Dajjāl.” Reference: Sunan ad-Darimi 3310",
+        "heading": "Protection from ad-Dajjāl",
+        "narrator": "It was also reported via Khalid b. Ma’dān:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "الجامع المختصر لفضائل الآيات والسور",
+        "english": "Special Virtues of the Qur'an's Chapters and Verses"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Special Virtues of the Qur'an's Chapters and Verses 34",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 35,
+      "hadithNumber": "35",
+      "chapterId": "1",
+      "bookSlug": "virtues",
+      "arabic": {
+        "hadith": "عَنِ النَّوَّاسِ بْنِ سَمْعَانَ الْكِلاَبِيِّ، قَالَ ذَكَرَ رَسُولُ اللَّهِ صلى الله عليه وسلم الدَّجَّالَ فَقَالَ ‏\"‏ إِنْ يَخْرُجْ وَأَنَا فِيكُمْ فَأَنَا حَجِيجُهُ دُونَكُمْ وَإِنْ يَخْرُجْ وَلَسْتُ فِيكُمْ فَامْرُؤٌ حَجِيجُ نَفْسِهِ وَاللَّهُ خَلِيفَتِي عَلَى كُلِّ مُسْلِمٍ فَمَنْ أَدْرَكَهُ مِنْكُمْ فَلْيَقْرَأْ عَلَيْهِ فَوَاتِحَ سُورَةِ الْكَهْفِ فَإِنَّهَا جِوَارُكُمْ مِنْ فِتْنَتِهِ ‏\"‏ ‏.‏ قُلْنَا وَمَا لُبْثُهُ فِي الأَرْضِ قَالَ ‏\"‏ أَرْبَعُونَ يَوْمًا يَوْمٌ كَسَنَةٍ وَيَوْمٌ كَشَهْرٍ وَيَوْمٌ كَجُمُعَةٍ وَسَائِرُ أَيَّامِهِ كَأَيَّامِكُمْ ‏\"‏ ‏.‏ فَقُلْنَا يَا رَسُولَ اللَّهِ هَذَا الْيَوْمُ الَّذِي كَسَنَةٍ أَتَكْفِينَا فِيهِ صَلاَةُ يَوْمٍ وَلَيْلَةٍ قَالَ ‏\"‏ لاَ اقْدُرُوا لَهُ قَدْرَهُ ثُمَّ يَنْزِلُ عِيسَى ابْنُ مَرْيَمَ عِنْدَ الْمَنَارَةِ الْبَيْضَاءِ شَرْقِيَّ دِمَشْقَ فَيُدْرِكُهُ عِنْدَ بَابِ لُدٍّ فَيَقْتُلُهُ.",
+        "heading": "حِفْظٌ مِنَ الدَّجَّالِ"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah ﷺ mentioned the Dajjal (Antichrist) saying, “If he comes forth while I am among you I shall be the one who will dispute with him on your behalf, but if he comes forth when I am not among you, a man must dispute on his own behalf, and Allah will take my place in looking after every Muslim. Those of you who live up to his time should recite over him the opening verses of Sūrah al-Kahf, for they are your protection from his trial.” We asked, “How long will he remain on the earth?” He replied, “Forty days, one like a year, one like a month, one like a week, and rest of his days like yours.” We asked, “Messenger of Allah ﷺ, will one day’s prayer suffice us in this day which will be like a year?” He replied, “No, you must make an estimate of its extent. Then Jesus son of Mary will descend at the white minaret to the east of Damascus. He will then catch him up at the gate of Ludd and kill him.” Reference: Sunan ad-Darimi 4321; A more detailed narration is found in Sahih Muslim 2937",
+        "heading": "Protection from ad-Dajjāl",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "الجامع المختصر لفضائل الآيات والسور",
+        "english": "Special Virtues of the Qur'an's Chapters and Verses"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Special Virtues of the Qur'an's Chapters and Verses 35",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 36,
+      "hadithNumber": "36",
+      "chapterId": "1",
+      "bookSlug": "virtues",
+      "arabic": {
+        "hadith": "وَعَنْ أَبِي سَعِيدٍ رَضِيَ اللَّهُ عَنْهُ أَنَّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: من قَرَأَ سُورَة الْكَهْف فِي يَوْم الْجُمُعَة أَضَاء لَهُ النُّور مَا بَيْنَ الْجُمعَتَيْنِ.",
+        "heading": "نُورٌ بَيْنَ الْجُمعَتَيْنِ"
+      },
+      "english": {
+        "hadith": "It was reported that the Messenger of Allah ﷺ said, “Whoever reads Sūrat al-Kahf on the day of Jumu’ah, a light will shine for him between the two Fridays.” Reference: Mustadrak al-Hakim; Sahih at-Targhib wa at-Tarhib 736",
+        "heading": "A light between two Fridays",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "الجامع المختصر لفضائل الآيات والسور",
+        "english": "Special Virtues of the Qur'an's Chapters and Verses"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Special Virtues of the Qur'an's Chapters and Verses 36",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 37,
+      "hadithNumber": "37",
+      "chapterId": "1",
+      "bookSlug": "virtues",
+      "arabic": {
+        "hadith": "عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ ، قَالَ : \" مَنْ قَرَأَ سُورَةَ الْكَهْفِ لَيْلَةَ الْجُمُعَةِ، أَضَاءَ لَهُ مِنْ النُّورِ فِيمَا بَيْنَهُ وَبَيْنَ الْبَيْتِ الْعَتِيقِ \".",
+        "heading": "نُورٌ بَيْنَ الْجُمعَتَيْنِ"
+      },
+      "english": {
+        "hadith": "It was reported that the Messenger of Allah ﷺ said, “Whoever reads Sūrat al-Kahf on the night of Jumu’ah, a light will shine for him which extends from him to the Ancient House (i.e., the Kaʿbah).” Reference: Sunan al-Darimi 3312; Sunan Al-Bayhaqi 5856; Sahīh al-Targhīb wa at-Tarhīb 736. Note: Jumu’ah is not equivalent to Friday, rather it begins at Maghrib/sunset of Thursday and ends as the maghrib/sunset time comes in on Friday.",
+        "heading": "A light between two Fridays",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "الجامع المختصر لفضائل الآيات والسور",
+        "english": "Special Virtues of the Qur'an's Chapters and Verses"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Special Virtues of the Qur'an's Chapters and Verses 37",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 38,
+      "hadithNumber": "38",
+      "chapterId": "1",
+      "bookSlug": "virtues",
+      "arabic": {
+        "hadith": "وقال صلى الله عليه وسلم : مَنْ قرَأ سورةَ الكهفِ كما أُنزلتْ كانتْ له نُورًا يومَ القيامةِ مِنْ مَقامِه إلى مكَّةَ ، ومَنْ قرَأ عشْرَ آياتٍ مِنْ آخِرِها ثم خرج الدجالُ لم يُسلَّطْ عليه ، ومَنْ توضَّأ ثم قال : سبحانَك اللهم وبحمدِك لا إلهَ إلا أنتَ أستغفرُك وأتوبُ إليك كُتِبَ بِرَقٍّ ثم طُبع بطابَع فلم يُكسرْ إلى يومِ القيامةِ.",
+        "heading": "نُورٌ بَيْنَ الْجُمعَتَيْنِ"
+      },
+      "english": {
+        "hadith": "“Whoever recites Sūrat al-Kahf as it was revealed will have a light on the Day of Resurrection, from his position to Makkah, and whoever recites the final ten verses of it (Al-Kahf) and then encounters Al-Dajjal, will not be harmed (by him). And whoever makes wudu’ and then says: “SubhānakAllahumma wa behamdika lā ilāha illā anta, astaghfiruka wa atoobu elayk” (Glory and praise be to You, O Allah, there is no deity worthy of worship except for You, I seek Your forgiveness and I repent to You),1 it will be written a scroll (of deeds), and then placed in a seal which will not be broken until the Day of Resurrection.” Reference: As-Silsilah as-Sahihah 2651.",
+        "heading": "A light between two Fridays",
+        "narrator": "Abu Sa’īd al-Khudrī reported that the Messenger of Allah ﷺ said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "الجامع المختصر لفضائل الآيات والسور",
+        "english": "Special Virtues of the Qur'an's Chapters and Verses"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Special Virtues of the Qur'an's Chapters and Verses 38",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49653,
+      "hadithNumber": "39",
+      "chapterId": "1",
+      "bookSlug": "virtues",
+      "arabic": {
+        "hadith": "اسْمُ اللهِ الأعْظَمُ الذي إذا دُعِيَ بهِ أجابَ ؛ في ثلاثِ سُوَرٍ من القُرآنِ : في ( البَقرةِ ) و( آلِ عِمْرانَ )، و( طه ).",
+        "heading": "اسْمُ اللهِ الْأَعْظَمُ"
+      },
+      "english": {
+        "hadith": "Al-Baqarah, Āl-Imran, and Tāha (meaning Al-Hayy al-Qayyoom).” Reference: Sunan Ibn Majah 3856; Al-Tabarāni 7925; Al-Silsilah al-Ṣaḥīḥah 746.",
+        "heading": "The Greatest Name of Allah",
+        "narrator": "Abu Umāmah reported that the Prophet ﷺ said, “Allah’s Most Magnificent name, which when used to implore Him, He responds, is found in three suwar:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "الجامع المختصر لفضائل الآيات والسور",
+        "english": "Special Virtues of the Qur'an's Chapters and Verses"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Special Virtues of the Qur'an's Chapters and Verses 39",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 40,
+      "hadithNumber": "40",
+      "chapterId": "1",
+      "bookSlug": "virtues",
+      "arabic": {
+        "hadith": "عَنْ أَبِي هُرَيْرَةَ، ‏.‏ أَنَّ النَّبِيَّ صلى الله عليه وسلم كَانَ يَقْرَأُ فِي الصُّبْحِ يَوْمَ الْجُمُعَةِ بِـ (‏ الم * تَنْزِيلُ‏)‏ فِي الرَّكْعَةِ الأُولَى وَفِي الثَّانِيَةِ (‏ هَلْ أَتَى عَلَى الإِنْسَانِ حِينٌ مِنَ الدَّهْرِ لَمْ يَكُنْ شَيْئًا مَذْكُورًا‏).‏",
+        "heading": "قَرَأَ رَسُولُ اللهِ ﷺ بِهَذِهِ السُّورَةِ فِي صَلَاةِ الْفَجْرِ يَوْمَ الْجُمُعَةِ"
+      },
+      "english": {
+        "hadith": "Abu Hurayrah reported that the Messenger of Allah ﷺ would recite, in the morning prayer of Jumu’ah (Friday), Sūrat as-Sajdah (32) in the first rakʿah, and Sūrat al-Insān (76) in the second rakʿah. Reference: Sahih Muslim 880",
+        "heading": "The Messenger of Allah ﷺ would recite this sūrah in the fajr prayer of Jumu’ah",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "الجامع المختصر لفضائل الآيات والسور",
+        "english": "Special Virtues of the Qur'an's Chapters and Verses"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Special Virtues of the Qur'an's Chapters and Verses 40",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 41,
+      "hadithNumber": "41",
+      "chapterId": "1",
+      "bookSlug": "virtues",
+      "arabic": {
+        "hadith": "عَنْ جَابِرٍ، أَنَّ النَّبِيَّ صلى الله عليه وسلم كَانَ لاَ يَنَامُ حَتَّى يَقْرَأَ ‏:‏ ‏(‏الم * تَنْزِيلُ ‏)‏ وَ ‏(‏ تَبَارَكَ الَّذِي بِيَدِهِ الْمُلْكُ ‏).",
+        "heading": "كَانَ رَسُولُ اللهِ ﷺ لَا يَنَامُ حَتَّى يَقْرَأَ هَذِهِ السُّورَةَ"
+      },
+      "english": {
+        "hadith": "Jābir ibn Abdullāh reports that the Messenger of Allah ﷺ would not sleep until He had recited Sūrah as-Sajdah (32) and Sūrah al-Mulk (67). Reference: Jami` at-Tirmidhi 2892; ; Al-Adab al-Mufrad 1209; Sunan ad-Dārimī 3316.",
+        "heading": "The Messenger of Allah ﷺ would not sleep until he recited this sūrah",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "الجامع المختصر لفضائل الآيات والسور",
+        "english": "Special Virtues of the Qur'an's Chapters and Verses"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Special Virtues of the Qur'an's Chapters and Verses 41",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 42,
+      "hadithNumber": "42",
+      "chapterId": "1",
+      "bookSlug": "virtues",
+      "arabic": {
+        "hadith": "قَالَ أَحْمَدُ: ‏حَدَّثَنَا ‏أَبُو الْمُغِيرَةِ ‏حَدَّثَنَا ‏صَفْوَانُ‏ ‏حَدَّثَنِي‏ ‏الْمَشْيَخَةُ‏ ‏أَنَّهُمْ حَضَرُوا‏ ‏غُضَيْفَ بْنَ الْحَارِثِ الثُّمَالِيَّ ‏‏حِينَ اشْتَدَّ ‏سَوْقُهُ ‏قَالَ:‏ ‏هَلْ مِنْكُمْ أَحَدٌ يَقْرَأُ ‏يس؟ ‏قَالَ: فَقَرَأَهَا‏ ‏صَالِحُ بْنُ شُرَيْحٍ السَّكُونِيُّ‏ ‏فَلَمَّا بَلَغَ أَرْبَعِينَ مِنْهَا قُبِضَ, قَالَ: فَكَانَ ‏الْمَشْيَخَةُ ‏يَقُولُونَ: إِذَا قُرِئَتْ عِنْدَ الْمَيِّتِ خُفِّفَ عَنْهُ بِهَا ‏(قَالَ ‏ ‏صَفْوَانُ): ‏ ‏وَقَرَأَهَا ‏عِيسَى بْنُ الْمُعْتَمِرِ ‏ ‏عِنْدَ ‏‏ابْنِ مَعْبَدٍ.",
+        "heading": "قِرَاءَتُهَا عِنْدَ المُؤْمِنِ المُحْتَضِرِ"
+      },
+      "english": {
+        "hadith": "“Abū Al-Mughīrah narrated to us, that Ṣafwān narrated to us, that the seniors (possibly referring to the senior tābi‘īn) told me that they were present with Ghuḍayf bin Al-Ḥārith Al-Thumāliyy (a companion) when his death throes became intense. He said: ‘Is there anyone amongst you who can recite Yāsīn?’ He said: So Ṣāliḥ bin Shurayḥ Al-Sakūniyy recited it, and when he reached the fortieth verse, he passed away. He said: The seniors used to say: ‘If it is recited in the presence of the dying person, he finds relief thereby.’ Ṣafwān said: ‘‘And ‘Īsā bin Al-Mu‘tamir recited it in the presence of Ibn Ma‘bad.” Reference: Ahmad 4/105; Ibn Sa`d 7/443.",
+        "heading": "Recitation upon the dying believer",
+        "narrator": "Aḥmad said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "الجامع المختصر لفضائل الآيات والسور",
+        "english": "Special Virtues of the Qur'an's Chapters and Verses"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Special Virtues of the Qur'an's Chapters and Verses 42",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 43,
+      "hadithNumber": "43",
+      "chapterId": "1",
+      "bookSlug": "virtues",
+      "arabic": {
+        "hadith": "قَالَ مُحَمَّدُ بنُ إسْحَاقَ : حَدَّثَنِي يَزِيدُ بْنُ زِيَادٍ ، عَنْ مُحَمَّدِ بْنِ كَعْبٍ الْقُرَظِيِّ قَالَ : لَمَّا اجْتَمَعُوا لَهُ ، وَفِيهِمْ أَبُو جَهْلِ بْنُ هِشَامٍ، فَقَالَ وَهُمْ عَلَى بَابِهِ : إنَّ مُحَمَّدًا يَزْعُمُ أَنَّكُمْ إنْ تَابَعْتُمُوهُ عَلَى أَمْرِهِ ، كُنْتُمْ مُلُوكَ الْعَرَبِ وَالْعَجَمِ ، ثُمَّ بُعِثْتُمْ مِنْ بَعْدِ مَوْتِكُمْ ، فَجُعِلَتْ لَكُمْ جِنَانٌ كَجِنَانِ الْأُرْدُنِّ ، وَإِنْ لَمْ تَفْعَلُوا كَانَ لَهُ فِيكُمْ ذَبْحٌ ، ثُمَّ بُعِثْتُمْ مِنْ بَعْدِ مَوْتِكُمْ ، ثُمَّ جُعِلَتْ لَكُمْ نَارٌ تُحْرَقُونَ فِيهَا . قَالَ : وَخَرَجَ عَلَيْهِمْ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ ، فَأَخَذَ حَفْنَةً مِنْ تُرَابٍ فِي يَدِهِ ، ثُمَّ قَالَ أَنَا أَقُولُ ذَلِكَ ، أَنْتَ أَحَدُهُمْ . وَأَخَذَ اللَّهُ تَعَالَى عَلَى أَبْصَارِهِمْ عَنْهُ ، فَلَا يَرَوْنَهُ ، فَجَعَلَ يَنْثُرُ ذَلِكَ التُّرَابَ عَلَى رُءُوسِهِمْ وَهُوَ يَتْلُو هَؤُلَاءِ الْآيَاتِ مِنْ يس: \"يسٓ(١) وَٱلْقُرْءَانِ ٱلْحَكِيمِ (٢) إِنَّكَ لَمِنَ ٱلْمُرْسَلِينَ (٣) عَلَىٰ صِرَٰطٍۢ مُّسْتَقِيمٍۢ (٤)\" إلَى قَوْلِهِ : \"فَأَغْشَيْنَـٰهُمْ فَهُمْ لَا يُبْصِرُونَ\" حَتَّى فَرَغَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مِنْ هَؤُلَاءِ الْآيَاتِ وَلَمْ يَبْقَ مِنْهُمْ رَجُلٌ إلَّا وَقَدْ وَضَعَ عَلَى رَأْسِهِ تُرَابًا ، ثُمَّ انْصَرَفَ إلَى حَيْثُ أَرَادَ أَنْ يَذْهَبَ. …",
+        "heading": "قِرَاءَتُهَا عِنْدَ المُؤْمِنِ المُحْتَضِرِ"
+      },
+      "english": {
+        "hadith": "“Yazīd bin Ziyād narrated to me, from Muḥammad bin Ka‘b Al-Quraẓiyy who said: ‘When they gathered together (at his house to lay siege to it and murder him), and amongst them was Abū Jahl bin Hishām, he said when they were at his door: ‘Muḥammad claims that if you follow him regarding his matter that you will be the kings of the Arabs and the non-Arabs, and then you all will be resurrected after your deaths and you will be granted gardens like the gardens of Jordan. And if you don’t, amongst you will be those who are slaughtered (referring to those who insisted on attacking Islam and the Muslims), and then you all will be resurrected after your deaths, and a fire will be placed for you in which you will be burnt.’ He (the narrator) said: ‘And the Messenger came out to them and took a handful of dirt and then said, ‘I do say that, and you are one of them (those who would be killed and enter the fire).’ Allah veiled their sight so they were unable to see him, and he began to sprinkle that dirt on their heads while reciting the verses from Yāsīn: “(1) Yā Sīn (2) By the wise Quran, (3) you [Muḥammad] are truly one of the messengers sent (4) on a straight path” until (he reached) “blocking their vision: they cannot see.” By the time he finished reciting those verses there was no one except that he had put dirt on his head. Then he left in the direction he wanted to go…” Reference: Ibn Mundhir and Ibn Abi Hatim in Ad-Durr 5/258; al-Bayhaqi in Ad-Dala'il 2/470.",
+        "heading": "Recitation upon the dying believer",
+        "narrator": "Muḥammad bin Isḥāq said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "الجامع المختصر لفضائل الآيات والسور",
+        "english": "Special Virtues of the Qur'an's Chapters and Verses"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Special Virtues of the Qur'an's Chapters and Verses 43",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 44,
+      "hadithNumber": "44",
+      "chapterId": "1",
+      "bookSlug": "virtues",
+      "arabic": {
+        "hadith": "قَالَ أَبُو عُمَرَ الدُّورِي: حَدَّثَنِي عَفَّانُ بنُ مُسْلِم ثنا حَمَّادُ بنُ زَيدٍ عَنْ أَيُّوب عَن عِكْرِمَةَ: أَنَّ رَهْطاً مِنَ المُشْرِكِينَ اجْتَمَعُوا فَقَالُوا: \"لَوْ قَدْ رَأَيْنَا مُحَمَّداً (ﷺ) بَطَشْنَا به\", قال: فَأَتَى عَلَيْهِم رَسُولُ اللهِ (ﷺ) وَهُم جَمِيع, فَأَخَذَ قَبْضَةً مِن تُرَابٍ فَجَعَلَ يَذرُّهَا عَلَى رُؤُوسِهِم فَقَرَأ: \"يسٓ(١) وَٱلْقُرْءَانِ ٱلْحَكِيمِ (٢)\" حَتَّى بَلَغَ \"وَجَعَلْنَا مِنۢ بَيْنِ أَيْدِيهِمْ سَدًّۭا وَمِنْ خَلْفِهِمْ سَدًّۭا فَأَغْشَيْنَـٰهُمْ فَهُمْ لَا يُبْصِرُونَ (٩)\" ثُمَّ انْصَرَفَ…\" الحَدِيث..",
+        "heading": "قِرَاءَتُهَا عِنْدَ المُؤْمِنِ المُحْتَضِرِ"
+      },
+      "english": {
+        "hadith": "“‘Affān bin Muslim narrated to me, that Ḥammād bin Zayd narrated to us, from Ayyūb, from ʿIkrimah: that a group of polytheists gathered together and said: ‘If we see Muḥammad (ﷺ) we will assassinate him.’ He (the narrator) said: ‘So the Messenger of Allah (ﷺ) came to them while they were grouped together, and took a handful of dirt, and started sprinkling it on their heads and then recited: “(1) Yā Sīn (2) By the wise Quran” until he reached the verse “ (9) and set barriers before and behind them, blocking their vision: they cannot see.” Then he left…” Reference: Abu ‘Umar Al-Dūrī in Qirā’āt al-Nabi 61/a, ‘Abd bin Ḥamīd and Ibn Mundhir in Al-Durr, 5/259.",
+        "heading": "Recitation upon the dying believer",
+        "narrator": "Abū ‘Umar Al-Dūrī said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "الجامع المختصر لفضائل الآيات والسور",
+        "english": "Special Virtues of the Qur'an's Chapters and Verses"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Special Virtues of the Qur'an's Chapters and Verses 44",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 45,
+      "hadithNumber": "45",
+      "chapterId": "1",
+      "bookSlug": "virtues",
+      "arabic": {
+        "hadith": "حَدَّثَنَا إِسْمَاعِيلُ، قَالَ حَدَّثَنِي مَالِكٌ، عَنْ زَيْدِ بْنِ أَسْلَمَ، عَنْ أَبِيهِ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم كَانَ يَسِيرُ فِي بَعْضِ أَسْفَارِهِ وَعُمَرُ بْنُ الْخَطَّابِ يَسِيرُ مَعَهُ لَيْلاً فَسَأَلَهُ عُمَرُ عَنْ شَىْءٍ فَلَمْ يُجِبْهُ رَسُولُ اللَّهِ صلى الله عليه وسلم ثُمَّ سَأَلَهُ فَلَمْ يُجِبْهُ ثُمَّ سَأَلَهُ فَلَمْ يُجِبْهُ، فَقَالَ عُمَرُ ثَكِلَتْكَ أُمُّكَ نَزَرْتَ رَسُولَ اللَّهِ صلى الله عليه وسلم ثَلاَثَ مَرَّاتٍ كُلَّ ذَلِكَ لاَ يُجِيبُكَ، قَالَ عُمَرُ فَحَرَّكْتُ بَعِيرِي حَتَّى كُنْتُ أَمَامَ النَّاسِ وَخَشِيتُ أَنْ يَنْزِلَ فِيَّ قُرْآنٌ فَمَا نَشِبْتُ أَنْ سَمِعْتُ صَارِخًا يَصْرُخُ ـ قَالَ ـ فَقُلْتُ لَقَدْ خَشِيتُ أَنْ يَكُونَ نَزَلَ فِيَّ قُرْآنٌ ـ قَالَ ـ فَجِئْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم فَسَلَّمْتُ عَلَيْهِ فَقَالَ ‏ \"‏ لَقَدْ أُنْزِلَتْ عَلَىَّ اللَّيْلَةَ سُورَةٌ لَهِيَ أَحَبُّ إِلَىَّ مِمَّا طَلَعَتْ عَلَيْهِ الشَّمْسُ ‏\"‏‏.‏ ثُمَّ قَرَأَ (‏إِنَّا فَتَحْنَا لَكَ فَتْحًا مُبِينًا‏).",
+        "heading": "كَانَ رَسُولُ اللهِ ﷺ لَا يَنَامُ حَتَّى يَقْرَأَ هَذِهِ السُّورَةَ"
+      },
+      "english": {
+        "hadith": "Allah's Messenger (ﷺ) was traveling on one of his journeys, and `Umar bin Al-Khattab was traveling along with him at night. `Umar asked him about something, but Allah's Messenger (ﷺ) did not answer him. He asked again, but he did not answer. He asked for the third time, but he did not answer. On that, `Umar said to himself, \"May your mother lose you! You have asked Allah's Messenger (ﷺ) three times, but he did not answer at all!\" `Umar said, \"So I made my camel go fast till I was ahead of the people, and I was afraid that something might be revealed about me. After a little while I heard a call maker calling me, I said, 'I was afraid that some Qur'anic Verse might be revealed about me.' So I went to Allah's Messenger and greeted him. He said, 'Tonight there has been revealed to me a Sūrah which is dearer to me than that on which the sun shines (i.e., the world).' Then he recited: 'Verily! We have given you (O Muhammad), a manifest victory.' \" (Sūrat al-Fatḥ). Reference: Sahih al-Bukhari 5012",
+        "heading": "The Messenger of Allah ﷺ did not sleep until he recited this sūrah",
+        "narrator": "Aslam reported:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "الجامع المختصر لفضائل الآيات والسور",
+        "english": "Special Virtues of the Qur'an's Chapters and Verses"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Special Virtues of the Qur'an's Chapters and Verses 45",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46,
+      "hadithNumber": "46",
+      "chapterId": "1",
+      "bookSlug": "virtues",
+      "arabic": {
+        "hadith": "حَدَّثَنَا حَجَّاجُ بْنُ مِنْهَالٍ، حَدَّثَنَا شُعْبَةُ، قَالَ أَخْبَرَنِي أَبُو إِيَاسٍ، قَالَ سَمِعْتُ عَبْدَ اللَّهِ بْنَ مُغَفَّلٍ، قَالَ رَأَيْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم يَوْمَ فَتْحِ مَكَّةَ وَهْوَ يَقْرَأُ عَلَى رَاحِلَتِهِ سُورَةَ الْفَتْحِ‏.‏",
+        "heading": "كَانَ رَسُولُ اللهِ ﷺ لَا يَنَامُ حَتَّى يَقْرَأَ هَذِهِ السُّورَةَ"
+      },
+      "english": {
+        "hadith": "I saw Allah's Messenger (ﷺ) reciting Sūrat-al-Fatḥ on his she-camel on the day of the Conquest of Mecca. Reference: Sahih al-Bukhari 5034 In a similar report, Abdullah bin Mughaffal said: I saw the Prophet (ﷺ) reciting (Qur'an) while he was riding on his she camel or camel which was moving, carrying him. He was reciting Sūrat Fatḥ or part of Sūrat Fatḥ very softly and in an attractive, moving tone. Reference: Sahih al-Bukhari 5047",
+        "heading": "The Messenger of Allah ﷺ did not sleep until he recited this sūrah",
+        "narrator": "Narrated `Abdullāh bin Mughaffal:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "الجامع المختصر لفضائل الآيات والسور",
+        "english": "Special Virtues of the Qur'an's Chapters and Verses"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Special Virtues of the Qur'an's Chapters and Verses 46",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49654,
+      "hadithNumber": "47",
+      "chapterId": "1",
+      "bookSlug": "virtues",
+      "arabic": {
+        "hadith": "عَنْ أَبِي لُبَابَةَ، قَالَ قَالَتْ عَائِشَةُ رضى الله عنها كَانَ النَّبِيُّ صلى الله عليه وسلم لاَ يَنَامُ حَتَّى يَقْرَأَ الزُّمَرَ وَبَنِي إِسْرَائِيلَ‏.‏",
+        "heading": "أَحَبُّ إِلَى الرَّسُول ﷺ مِنَ الدُّنْيَا وَمَا فِيهَا"
+      },
+      "english": {
+        "hadith": "‘Aishah (RA) reported, “The Messenger of Allah ﷺ did not sleep until he recited (Sūrat) az-Zumar and Banī Isrā-īl (i.e., Al-Isrā).” Reference: Jami` at-Tirmidhi 3405",
+        "heading": "Dearer to the Messenger ﷺ than this world",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "الجامع المختصر لفضائل الآيات والسور",
+        "english": "Special Virtues of the Qur'an's Chapters and Verses"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Special Virtues of the Qur'an's Chapters and Verses 47",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48,
+      "hadithNumber": "48",
+      "chapterId": "1",
+      "bookSlug": "virtues",
+      "arabic": {
+        "hadith": "عَنْ عُبَيْدِ اللَّهِ بْنِ عَبْدِ اللَّهِ، أَنَّ عُمَرَ بْنَ الْخَطَّابِ، سَأَلَ أَبَا وَاقِدٍ اللَّيْثِيَّ مَا كَانَ يَقْرَأُ بِهِ رَسُولُ اللَّهِ صلى الله عليه وسلم فِي الأَضْحَى وَالْفِطْرِ فَقَالَ كَانَ يَقْرَأُ فِيهِمَا بِـ (‏ق وَالْقُرْآنِ الْمَجِيدِ‏)‏ وَ (‏اقْتَرَبَتِ السَّاعَةُ وَانْشَقَّ الْقَمَرُ‏).‏‏",
+        "heading": "كَانَ رَسُولُ اللهِ ﷺ يَقْرَأُ بِهَا فِي صَلَاةِ الْعِيدَيْنِ"
+      },
+      "english": {
+        "hadith": "It was reported from ‘Ubaydullāh ibn ‘Abdullāh that ‘Umar ibn al-Khaṭṭāb asked Abu Waqid al-Laythi what the Messenger of Allah ﷺ used to recite in the (Eid) prayers of al-Adhā and al-Fitr. He said, \"He used to recite Qāf wal-qur’ānil majeed (Sūrah Qāf) and Iqtarabat al-sā’atul wanshaqqal qamar (Sūrah al-Qamar).” Reference: Sahih Muslim 891a, Muwatta Malik.",
+        "heading": "The Messenger of Allah ﷺ used to recite it in Eid prayers.",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "الجامع المختصر لفضائل الآيات والسور",
+        "english": "Special Virtues of the Qur'an's Chapters and Verses"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Special Virtues of the Qur'an's Chapters and Verses 48",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49,
+      "hadithNumber": "49",
+      "chapterId": "1",
+      "bookSlug": "virtues",
+      "arabic": {
+        "hadith": "عَنْ أُمِّ هِشَامٍ بِنْتِ حَارِثَةَ بْنِ النُّعْمَانِ، قَالَتْ مَا أَخَذْتُ ‏{‏ ق وَالْقُرْآنِ الْمَجِيدِ ‏}‏ إِلاَّ مِنْ وَرَاءِ رَسُولِ اللَّهِ صلى الله عليه وسلم كَانَ يُصَلِّي بِهَا فِي الصُّبْحِ.",
+        "heading": "كَانَ رَسُولُ اللهِ ﷺ يَقْرَأُ بِهَا فِي صَلَاةِ الْفَجْرِ"
+      },
+      "english": {
+        "hadith": "\"I only learned Qāf. By the Glorious Quran from praying behind the Messenger of Allah (ﷺ); he used to recite it in the morning prayer.” Reference: Sunan an-Nasa'i 949",
+        "heading": "The Messenger of Allah ﷺ used to recite it in the morning prayer.",
+        "narrator": "Umm Hishām bint Ḥārithah reported:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "الجامع المختصر لفضائل الآيات والسور",
+        "english": "Special Virtues of the Qur'an's Chapters and Verses"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Special Virtues of the Qur'an's Chapters and Verses 49",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 50,
+      "hadithNumber": "50",
+      "chapterId": "1",
+      "bookSlug": "virtues",
+      "arabic": {
+        "hadith": "عَنْ عَمْرَةَ بِنْتِ عَبْدِ الرَّحْمَنِ، عَنْ أُخْتٍ، لِعَمْرَةَ قَالَتْ أَخَذْتُ ‏{‏ ق وَالْقُرْآنِ الْمَجِيدِ‏}‏ مِنْ فِي رَسُولِ اللَّهِ صلى الله عليه وسلم يَوْمَ الْجُمُعَةِ وَهُوَ يَقْرَأُ بِهَا عَلَى الْمِنْبَرِ فِي كُلِّ جُمُعَةٍ.",
+        "heading": "كَانَ رَسُولُ اللهِ ﷺ يَقْرَأُ بِهَا فِي الْجُمُعَةِ"
+      },
+      "english": {
+        "hadith": "“I memorized (surah) \"Qāf, by the glorious Qur'an\" from the mouth of the Messenger of Allah (ﷺ) on Friday as he recited it on the pulpit on every Jumu’ah (Friday).” Reference: Sahih Muslim 872a",
+        "heading": "The Messenger of Allah ﷺ used to recite it on Jumu’ah.",
+        "narrator": "'Amra daughter of ‘Abd al-Raḥmān reported on the authority of the sister of ‘Amra:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "الجامع المختصر لفضائل الآيات والسور",
+        "english": "Special Virtues of the Qur'an's Chapters and Verses"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Special Virtues of the Qur'an's Chapters and Verses 50",
+      "inBookRef": "",
+      "gradeArabic": ""
+    }
+  ]
+}

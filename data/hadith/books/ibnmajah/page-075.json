@@ -1,0 +1,1265 @@
+{
+  "book": {
+    "slug": "ibnmajah",
+    "name": "Sunan Ibn Majah",
+    "arabicName": "سنن ابن ماجه",
+    "languagePair": "arabic_english",
+    "hadithCount": 4345
+  },
+  "page": 75,
+  "perPage": 50,
+  "total": 4345,
+  "totalPages": 87,
+  "hadiths": [
+    {
+      "id": 48999,
+      "hadithNumber": "3699",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرٍ، حَدَّثَنَا ابْنُ نُمَيْرٍ، عَنْ مُحَمَّدِ بْنِ إِسْحَاقَ، عَنْ يَزِيدَ بْنِ أَبِي حَبِيبٍ، عَنْ مَرْثَدِ بْنِ عَبْدِ اللَّهِ الْيَزَنِيِّ، عَنْ أَبِي عَبْدِ الرَّحْمَنِ الْجُهَنِيِّ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِنِّي رَاكِبٌ غَدًا إِلَى الْيَهُودِ فَلاَ تَبْدَءُوهُمْ بِالسَّلاَمِ فَإِذَا سَلَّمُوا عَلَيْكُمْ فَقُولُوا وَعَلَيْكُمْ ‏\"‏ ‏.‏",
+        "heading": "باب رَدِّ السَّلاَمِ عَلَى أَهْلِ الذِّمَّةِ"
+      },
+      "english": {
+        "hadith": "\"I am riding to the Jews tomorrow. Do not initiate the greeting with them, and if they greet you, then say: Wa 'alaikum (and also upon you)\".",
+        "heading": "Chapter: Returning (the greeting of) peace to Ahludh-Dhimmah(Non Muslim living under the protectio",
+        "narrator": "It was narrated from Abu 'Abdur-Rahman Al Juhani that the Messenger of Allah(ﷺ) said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3699",
+      "inBookRef": "Book 33, Hadith 43",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49000,
+      "hadithNumber": "3700",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرٍ، حَدَّثَنَا أَبُو خَالِدٍ الأَحْمَرُ، عَنْ حُمَيْدٍ، عَنْ أَنَسٍ، قَالَ أَتَانَا رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ وَنَحْنُ صِبْيَانٌ فَسَلَّمَ عَلَيْنَا ‏.‏",
+        "heading": "باب السَّلاَمِ عَلَى الصِّبْيَانِ وَالنِّسَاءِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah(ﷺ) came to us, and we were young boys, and he greeted us with (the greeting of) peace\".",
+        "heading": "Chapter: Greeting children and women",
+        "narrator": "It was narrated that Anas said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3700",
+      "inBookRef": "Book 33, Hadith 44",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49001,
+      "hadithNumber": "3701",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرٍ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنِ ابْنِ أَبِي حُسَيْنٍ، سَمِعَهُ مِنْ، شَهْرِ بْنِ حَوْشَبٍ يَقُولُ أَخْبَرَتْهُ أَسْمَاءُ بِنْتُ يَزِيدَ، قَالَتْ مَرَّ عَلَيْنَا رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ فِي نِسْوَةٍ فَسَلَّمَ عَلَيْنَا ‏.‏",
+        "heading": "باب السَّلاَمِ عَلَى الصِّبْيَانِ وَالنِّسَاءِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah(ﷺ) passed by us, among (a group of) women, and he greeted us with (the greeting of) peace.\"",
+        "heading": "Chapter: Greeting children and women",
+        "narrator": "Asma bint Yazid said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3701",
+      "inBookRef": "Book 33, Hadith 45",
+      "gradeArabic": ""
+    },
+    {
+      "id": 28056,
+      "hadithNumber": "3702",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، عَنْ جَرِيرِ بْنِ حَازِمٍ، عَنْ حَنْظَلَةَ بْنِ عَبْدِ الرَّحْمَنِ السَّدُوسِيِّ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ قُلْنَا يَا رَسُولَ اللَّهِ أَيَنْحَنِي بَعْضُنَا لِبَعْضٍ قَالَ ‏\"‏ لاَ ‏\"‏ ‏.‏ قُلْنَا أَيُعَانِقُ بَعْضُنَا بَعْضًا قَالَ ‏\"‏ لاَ وَلَكِنْ تَصَافَحُوا ‏\"‏ ‏.‏",
+        "heading": "باب الْمُصَافَحَةِ"
+      },
+      "english": {
+        "hadith": "\"O Messenger of Allah! Should we bow to one another?\" He said: \"No.\" We said: \"Should we embrace one another?\" He said: \"No, but shake hands with one another.\"",
+        "heading": "Chapter: Shaking hands",
+        "narrator": "It was narrated that Anas bin Malik said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3702",
+      "inBookRef": "Book 33, Hadith 46",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49002,
+      "hadithNumber": "3703",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَبُو خَالِدٍ الأَحْمَرُ، وَعَبْدُ اللَّهِ بْنُ نُمَيْرٍ، عَنِ الأَجْلَحِ، عَنْ أَبِي إِسْحَاقَ، عَنِ الْبَرَاءِ بْنِ عَازِبٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ مَا مِنْ مُسْلِمَيْنِ يَلْتَقِيَانِ فَيَتَصَافَحَانِ إِلاَّ غُفِرَ لَهُمَا قَبْلَ أَنْ يَتَفَرَّقَا ‏\"‏ ‏.‏",
+        "heading": "باب الْمُصَافَحَةِ"
+      },
+      "english": {
+        "hadith": "\"There are no two Muslims who meet and shake hands, but they will be forgiven before they part.\"",
+        "heading": "Chapter: Shaking hands",
+        "narrator": "It was narrated from Bara bin Azib that the Messenger of Allah(ﷺ) said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3703",
+      "inBookRef": "Book 33, Hadith 47",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49003,
+      "hadithNumber": "3704",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا مُحَمَّدُ بْنُ فُضَيْلٍ، حَدَّثَنَا يَزِيدُ بْنُ أَبِي زِيَادٍ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ أَبِي لَيْلَى، عَنِ ابْنِ عُمَرَ، قَالَ قَبَّلْنَا يَدَ النَّبِيِّ ـ صلى الله عليه وسلم ـ ‏.‏",
+        "heading": "باب الرَّجُلِ يُقَبِّلُ يَدَ الرَّجُلِ"
+      },
+      "english": {
+        "hadith": "\"We kissed the hand of the Prophet(ﷺ).\"",
+        "heading": "Chapter: A man kissing another man's hand",
+        "narrator": "It was narrated that Ibn Umar said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3704",
+      "inBookRef": "Book 33, Hadith 48",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49004,
+      "hadithNumber": "3705",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرٍ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ إِدْرِيسَ، وَغُنْدَرٌ، وَأَبُو أُسَامَةَ عَنْ شُعْبَةَ، عَنْ عَمْرِو بْنِ مُرَّةَ، عَنْ عَبْدِ اللَّهِ بْنِ سَلِمَةَ، عَنْ صَفْوَانَ بْنِ عَسَّالٍ، أَنَّ قَوْمًا، مِنَ الْيَهُودِ قَبَّلُوا يَدَ النَّبِيِّ ـ صلى الله عليه وسلم ـ وَرِجْلَيْهِ ‏.‏",
+        "heading": "باب الرَّجُلِ يُقَبِّلُ يَدَ الرَّجُلِ"
+      },
+      "english": {
+        "hadith": "\"Some people among the Jews kissed the hands and feet of the Prophet(ﷺ).\"",
+        "heading": "Chapter: A man kissing another man's hand",
+        "narrator": "It was narrated from Safwan bin 'Assal that:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3705",
+      "inBookRef": "Book 33, Hadith 49",
+      "gradeArabic": ""
+    },
+    {
+      "id": 28060,
+      "hadithNumber": "3706",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرٍ، حَدَّثَنَا يَزِيدُ بْنُ هَارُونَ، أَنْبَأَنَا دَاوُدُ بْنُ أَبِي هِنْدٍ، عَنْ أَبِي نَضْرَةَ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، أَنَّ أَبَا مُوسَى، اسْتَأْذَنَ عَلَى عُمَرَ ثَلاَثًا فَلَمْ يُؤْذَنْ لَهُ فَانْصَرَفَ فَأَرْسَلَ إِلَيْهِ عُمَرُ مَا رَدَّكَ قَالَ اسْتَأْذَنْتُ الاِسْتِئْذَانَ الَّذِي أَمَرَنَا بِهِ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ثَلاَثًا فَإِنْ أُذِنَ لَنَا دَخَلْنَا وَإِنْ لَمْ يُؤْذَنْ لَنَا رَجَعْنَا ‏.‏ قَالَ فَقَالَ لَتَأْتِيَنِّي عَلَى هَذَا بِبَيِّنَةٍ أَوْ لأَفْعَلَنَّ ‏.‏ فَأَتَى مَجْلِسَ قَوْمِهِ فَنَاشَدَهُمْ فَشَهِدُوا لَهُ فَخَلَّى سَبِيلَهُ ‏.‏",
+        "heading": "باب الاِسْتِئْذَانِ"
+      },
+      "english": {
+        "hadith": "\"Why did you go back?\" He said: \"I asked permission to enter three times, as the Messenger of Allah(ﷺ) enjoined upon us, then if we are given permission we should enter, otherwise we should go back.\" He said: \"You should bring me proof of that, or else!\" Then he came to a gathering of his people and asked them to swear by Allah concerning that, and they did so, so he let him go.\"",
+        "heading": "Chapter: Seeking Permission to Enter",
+        "narrator": "It was narrated from Abu Saeed Khudri that Abu Musa asked permission to enter upon 'Umar three times, and he did not give him permission, so he went away.'Umar sent word to him saying:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3706",
+      "inBookRef": "Book 33, Hadith 50",
+      "gradeArabic": ""
+    },
+    {
+      "id": 28061,
+      "hadithNumber": "3707",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَبْدُ الرَّحِيمِ بْنُ سُلَيْمَانَ، عَنْ وَاصِلِ بْنِ السَّائِبِ، عَنْ أَبِي سَوْرَةَ، عَنْ أَبِي أَيُّوبَ الأَنْصَارِيِّ، قَالَ قُلْنَا يَا رَسُولَ اللَّهِ هَذَا السَّلاَمُ فَمَا الاِسْتِئْنَاسُ قَالَ ‏ \"‏ يَتَكَلَّمُ الرَّجُلُ تَسْبِيحَةً وَتَكْبِيرَةً وَتَحْمِيدَةً وَيَتَنَحْنَحُ وَيُؤْذِنُ أَهْلَ الْبَيْتِ ‏\"‏ ‏.‏",
+        "heading": "باب الاِسْتِئْذَانِ"
+      },
+      "english": {
+        "hadith": "\"We said: 'O Messenger of Allah(ﷺ), (we know) this (greeting of) Salam, but what does seeking permission to enter mean?' He said: 'It means a man saying SubhanAllah, and Allahu Akbar and Al Hamdulillah, and clearing his throat, announcing his arrival to the people in the house.\"",
+        "heading": "Chapter: Seeking Permission to Enter",
+        "narrator": "It was narrated that Abu Ayyub Ansari said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3707",
+      "inBookRef": "Book 33, Hadith 51",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49005,
+      "hadithNumber": "3708",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَبُو بَكْرِ بْنُ عَيَّاشٍ، عَنْ مُغِيرَةَ، عَنِ الْحَارِثِ، عَنْ عَبْدِ اللَّهِ بْنِ نُجَىٍّ، عَنْ عَلِيٍّ، قَالَ كَانَ لِي مِنْ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ مُدْخَلاَنِ مُدْخَلٌ بِاللَّيْلِ وَمُدْخَلٌ بِالنَّهَارِ فَكُنْتُ إِذَا أَتَيْتُهُ وَهُوَ يُصَلِّي يَتَنَحْنَحُ لِي ‏.‏",
+        "heading": "باب الاِسْتِئْذَانِ"
+      },
+      "english": {
+        "hadith": "\"I had two times of visiting the Messenger of Allah(ﷺ), at night and during the day. If I came to him when he was praying, he would clear his throat (to let me know he was praying).\"",
+        "heading": "Chapter: Seeking Permission to Enter",
+        "narrator": "It was narrated that Ali said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3708",
+      "inBookRef": "Book 33, Hadith 52",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49006,
+      "hadithNumber": "3709",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا وَكِيعٌ، عَنْ شُعْبَةَ، عَنْ مُحَمَّدِ بْنِ الْمُنْكَدِرِ، عَنْ جَابِرٍ، قَالَ اسْتَأْذَنْتُ عَلَى النَّبِيِّ ـ صلى الله عليه وسلم ـ فَقَالَ ‏\"‏ مَنْ هَذَا ‏\"‏ ‏.‏ فَقُلْتُ أَنَا فَقَالَ النَّبِيُّ ـ صلى الله عليه وسلم ـ ‏\"‏ أَنَا أَنَا ‏\"‏ ‏.‏",
+        "heading": "باب الاِسْتِئْذَانِ"
+      },
+      "english": {
+        "hadith": "\"I asked the Prophet(ﷺ) for permission to enter, and he said: 'Who is that?' I said: 'Me'. The Prophet(ﷺ) said \" Me, me?!\"",
+        "heading": "Chapter: Seeking Permission to Enter",
+        "narrator": "It was narrated that Jabir said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3709",
+      "inBookRef": "Book 33, Hadith 53",
+      "gradeArabic": ""
+    },
+    {
+      "id": 28064,
+      "hadithNumber": "3710",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرٍ، حَدَّثَنَا عِيسَى بْنُ يُونُسَ، عَنْ عَبْدِ اللَّهِ بْنِ مُسْلِمٍ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ سَابِطٍ، عَنْ جَابِرٍ، قَالَ قُلْتُ كَيْفَ أَصْبَحْتَ يَا رَسُولَ اللَّهِ قَالَ ‏ \"‏ بِخَيْرٍ مِنْ رَجُلٍ لَمْ يُصْبِحْ صَائِمًا وَلَمْ يَعُدْ سَقِيمًا ‏\"‏ ‏.‏",
+        "heading": "باب الرَّجُلِ يُقَالُ لَهُ كَيْفَ أَصْبَحْتَ"
+      },
+      "english": {
+        "hadith": "\"I said: 'How are you this morning, O Messenger of Allah?' He said: 'I am better than one who did not get up fasting, and who did not visit and sick.'\"",
+        "heading": "Chapter: If a man is asked how are you this morning?",
+        "narrator": "It was narrated that Jabir said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3710",
+      "inBookRef": "Book 33, Hadith 54",
+      "gradeArabic": ""
+    },
+    {
+      "id": 28065,
+      "hadithNumber": "3711",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو إِسْحَاقَ الْهَرَوِيُّ، إِبْرَاهِيمُ بْنُ عَبْدِ اللَّهِ بْنِ حَاتِمٍ حَدَّثَنَا عَبْدُ اللَّهِ بْنُ عُثْمَانَ بْنِ إِسْحَاقَ بْنِ سَعْدِ بْنِ أَبِي وَقَّاصٍ، حَدَّثَنِي جَدِّي أَبُو أُمِّي، مَالِكُ بْنُ حَمْزَةَ بْنِ أَبِي أُسَيْدٍ السَّاعِدِيُّ عَنْ أَبِيهِ، عَنْ جَدِّهِ أَبِي أُسَيْدٍ السَّاعِدِيِّ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ لِلْعَبَّاسِ بْنِ عَبْدِ الْمُطَّلِبِ وَدَخَلَ عَلَيْهِمْ فَقَالَ ‏ \"‏ السَّلاَمُ عَلَيْكُمْ ‏\"‏ ‏.‏ قَالُوا وَعَلَيْكَ السَّلاَمُ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ ‏.‏ قَالَ ‏\"‏ كَيْفَ أَصْبَحْتُمْ ‏\"‏ ‏.‏ قَالُوا بِخَيْرٍ نَحْمَدُ اللَّهَ فَكَيْفَ أَصْبَحْتَ بِأَبِينَا وَأُمِّنَا يَا رَسُولَ اللَّهِ قَالَ ‏\"‏ أَصْبَحْتُ بِخَيْرٍ أَحْمَدُ اللَّهَ ‏\"‏ ‏.‏",
+        "heading": "باب الرَّجُلِ يُقَالُ لَهُ كَيْفَ أَصْبَحْتَ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah(ﷺ) said to Abbas ibn Abdul Muttalib, when he entered upon them: \"Assalamu alaikum'. They said: 'Wa alaikas salamu wa ahmatullahi wa barakatuhu.' He said: 'How are you this morning?' They said: ' Well, praise is to Allah. And how are you this morning, may our fathers and mothers be ransomed for you, O Messenger of Allah?!' He said: 'I am well, praise is to Allah.'\"(Daif)",
+        "heading": "Chapter: If a man is asked how are you this morning?",
+        "narrator": "It was narrated that Abu Usaid Sa'idi said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3711",
+      "inBookRef": "Book 33, Hadith 55",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49007,
+      "hadithNumber": "3712",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الصَّبَّاحِ، أَنْبَأَنَا سَعِيدُ بْنُ مَسْلَمَةَ، عَنِ ابْنِ عَجْلاَنَ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِذَا أَتَاكُمْ كَرِيمُ قَوْمٍ فَأَكْرِمُوهُ ‏\"‏ ‏.‏",
+        "heading": "باب إِذَا أَتَاكُمْ كَرِيمُ قَوْمٍ فَأَكْرِمُوهُ"
+      },
+      "english": {
+        "hadith": "\"If there comes to you a man who is respected among his own people, then honor him.\"",
+        "heading": "Chapter: If a man who is repspected comes to you, then honor him",
+        "narrator": "It was narrated from Ibn Umar that the Messenger of Allah(ﷺ) said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3712",
+      "inBookRef": "Book 33, Hadith 56",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49008,
+      "hadithNumber": "3713",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا يَزِيدُ بْنُ هَارُونَ، عَنْ سُلَيْمَانَ التَّيْمِيِّ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ عَطَسَ رَجُلاَنِ عِنْدَ النَّبِيِّ ـ صلى الله عليه وسلم ـ فَشَمَّتَ أَحَدَهُمَا - أَوْ سَمَّتَ - وَلَمْ يُشَمِّتِ الآخَرَ فَقِيلَ يَا رَسُولَ اللَّهِ عَطَسَ عِنْدَكَ رَجُلاَنِ فَشَمَّتَّ أَحَدَهُمَا وَلَمْ تُشَمِّتِ الآخَرَ فَقَالَ ‏ \"‏ إِنَّ هَذَا حَمِدَ اللَّهَ وَإِنَّ هَذَا لَمْ يَحْمَدِ اللَّهَ ‏\"‏ ‏.‏",
+        "heading": "باب تَشْمِيتِ الْعَاطِسِ"
+      },
+      "english": {
+        "hadith": "\"Two men sneezed in he presence of the Prophet(ﷺ) and he replied (said: YarhamukAllah; may Allah have mercy on you') to one and not to the other. It was said: 'O Messenger of Allah(ﷺ), two men sneezed in your presence and you replied to one and not to the other?' He said: \"'This one praised Allah(said Al-Hamdulillah fter sneezing) but that one did not.'\"",
+        "heading": "Chapter: Replying to one who sneezes",
+        "narrator": "It was narrated that Anas bin Malik said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3713",
+      "inBookRef": "Book 33, Hadith 57",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49009,
+      "hadithNumber": "3714",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، عَنْ عِكْرِمَةَ بْنِ عَمَّارٍ، عَنْ إِيَاسِ بْنِ سَلَمَةَ بْنِ الأَكْوَعِ، عَنْ أَبِيهِ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ يُشَمَّتُ الْعَاطِسُ ثَلاَثًا فَمَا زَادَ فَهُوَ مَزْكُومٌ ‏\"‏ ‏.‏",
+        "heading": "باب تَشْمِيتِ الْعَاطِسِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah(ﷺ) said: 'The one who sneezes may be responded to three times; if he sneezes more than that, he has a cold.'\"",
+        "heading": "Chapter: Replying to one who sneezes",
+        "narrator": "It was narrated from Ilyas bin Salamah bin Akwa' that his father said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3714",
+      "inBookRef": "Book 33, Hadith 58",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49010,
+      "hadithNumber": "3715",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَلِيُّ بْنُ مُسْهِرٍ، عَنِ ابْنِ أَبِي لَيْلَى، عَنْ عِيسَى، عَنْ عَبْدِ الرَّحْمَنِ بْنِ أَبِي لَيْلَى، عَنْ عَلِيٍّ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِذَا عَطَسَ أَحَدُكُمْ فَلْيَقُلِ الْحَمْدُ لِلَّهِ ‏.‏ وَلْيَرُدَّ عَلَيْهِ مَنْ حَوْلَهُ يَرْحَمُكَ اللَّهُ ‏.‏ وَلْيَرُدَّ عَلَيْهِمْ يَهْدِيكُمُ اللَّهُ وَيُصْلِحُ بَالَكُمْ ‏\"‏ ‏.‏",
+        "heading": "باب تَشْمِيتِ الْعَاطِسِ"
+      },
+      "english": {
+        "hadith": "\"If anyone of you sneezes, let him say: Alhamdulillah (praise be to Allah). Those around him should respond by saying: Yarhamkullah (may Allah have mercy on you). And he should respond by saying: \"Yahdikum Allah wa yuslaha balakum (may Allah Guide you and set right your state).\"",
+        "heading": "Chapter: Replying to one who sneezes",
+        "narrator": "It was narrated from Ali that the Messenger of Allah(ﷺ) said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3715",
+      "inBookRef": "Book 33, Hadith 59",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49011,
+      "hadithNumber": "3716",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، عَنْ أَبِي يَحْيَى الطَّوِيلِ، - رَجُلٌ مِنْ أَهْلِ الْكُوفَةِ - عَنْ زَيْدٍ الْعَمِّيِّ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ كَانَ النَّبِيُّ ـ صلى الله عليه وسلم ـ إِذَا لَقِيَ الرَّجُلَ فَكَلَّمَهُ لَمْ يَصْرِفْ وَجْهَهُ عَنْهُ حَتَّى يَكُونَ هُوَ الَّذِي يَنْصَرِفُ وَإِذَا صَافَحَهُ لَمْ يَنْزِعْ يَدَهُ مِنْ يَدِهِ حَتَّى يَكُونَ هُوَ الَّذِي يَنْزِعُهَا وَلَمْ يُرَ مُتَقَدِّمًا بِرُكْبَتَيْهِ جَلِيسًا لَهُ قَطُّ ‏.‏",
+        "heading": "باب إِكْرَامِ الرَّجُلِ جَلِيسَهُ"
+      },
+      "english": {
+        "hadith": "\"Whenever the Prophet(ﷺ) met a man, he would speak to him, and would not tun away until he (the other man) was the one who turned away. And if he shook hands with him, he would not withdraw his hand until he (the other man) withdrew his hand. And he was never seen sitting with his knees ahead of the knees of the one who was sitting next to him.\"",
+        "heading": "Chapter: A man honoring his companion",
+        "narrator": "It was narrated that Anas bin Malik said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3716",
+      "inBookRef": "Book 33, Hadith 60",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49012,
+      "hadithNumber": "3717",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَمْرُو بْنُ رَافِعٍ، حَدَّثَنَا جَرِيرٌ، عَنْ سُهَيْلِ بْنِ أَبِي صَالِحٍ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ إِذَا قَامَ أَحَدُكُمْ عَنْ مَجْلِسِهِ ثُمَّ رَجَعَ فَهُوَ أَحَقُّ بِهِ ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ قَامَ مِنْ مَجْلِسٍ فَرَجَعَ فَهُوَ أَحَقُّ بِهِ"
+      },
+      "english": {
+        "hadith": "\"When one of you gets up from his spot, then comes back, he has more right to it.\"",
+        "heading": "Chapter: Whoever gets up from a spot then comes back, he has more right to it",
+        "narrator": "It was narrated from Abu Hurairah that the Prophet(ﷺ) said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3717",
+      "inBookRef": "Book 33, Hadith 61",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49013,
+      "hadithNumber": "3718",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا سُفْيَانُ، عَنِ ابْنِ جُرَيْجٍ، عَنِ ابْنِ مِينَاءَ، عَنْ جَوْدَانَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ مَنِ اعْتَذَرَ إِلَى أَخِيهِ بِمَعْذِرَةٍ فَلَمْ يَقْبَلْهَا كَانَ عَلَيْهِ مِثْلُ خَطِيئَةِ صَاحِبِ مَكْسٍ ‏\" ‏ ‏.‏\nحَدَّثَنَا مُحَمَّدُ بْنُ إِسْمَاعِيلَ، حَدَّثَنَا وَكِيعٌ، عَنْ سُفْيَانَ، عَنِ ابْنِ جُرَيْجٍ، عَنِ الْعَبَّاسِ بْنِ عَبْدِ الرَّحْمَنِ، - هُوَ ابْنُ مِينَاءَ - عَنْ جَوْدَانَ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ مِثْلَهُ ‏.‏",
+        "heading": "باب الْمَعَاذِيرِ"
+      },
+      "english": {
+        "hadith": "\"If a man makes an excuse to his bother and he does not accept it, he will bear a burden of sin like that of the tax-collector.\"\nA hadith similar to the above has been narrated through a chain differing from the first at the 4th level of narrators.",
+        "heading": "Chapter: Excuses",
+        "narrator": "It was narrated from Jawdan that the Messenger of Allah(ﷺ) said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Da'if, (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3718",
+      "inBookRef": "Book 33, Hadith 62",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49014,
+      "hadithNumber": "3719",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرٍ، حَدَّثَنَا وَكِيعٌ، عَنْ زَمْعَةَ بْنِ صَالِحٍ، عَنِ الزُّهْرِيِّ، عَنْ وَهْبِ بْنِ عَبْدِ بْنِ زَمْعَةَ، عَنْ أُمِّ سَلَمَةَ، ح وَحَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا زَمْعَةُ بْنُ صَالِحٍ، عَنِ الزُّهْرِيِّ، عَنْ عَبْدِ اللَّهِ بْنِ وَهْبِ بْنِ زَمْعَةَ، عَنْ أُمِّ سَلَمَةَ، قَالَتْ خَرَجَ أَبُو بَكْرٍ فِي تِجَارَةٍ إِلَى بُصْرَى قَبْلَ مَوْتِ النَّبِيِّ ـ صلى الله عليه وسلم ـ بِعَامٍ وَمَعَهُ نُعَيْمَانُ وَسُوَيْبِطُ بْنُ حَرْمَلَةَ وَكَانَا شَهِدَا بَدْرًا وَكَانَ نُعَيْمَانُ عَلَى الزَّادِ وَكَانَ سُوَيْبِطٌ رَجُلاً مَزَّاحًا فَقَالَ لِنُعَيْمَانَ أَطْعِمْنِي ‏.‏ قَالَ حَتَّى يَجِيءَ أَبُو بَكْرٍ ‏.‏ قَالَ فَلأُغِيظَنَّكَ ‏.‏ قَالَ فَمَرُّوا بِقَوْمٍ فَقَالَ لَهُمْ سُوَيْبِطٌ تَشْتَرُونَ مِنِّي عَبْدًا لِي قَالُوا نَعَمْ ‏.‏ قَالَ إِنَّهُ عَبْدٌ لَهُ كَلاَمٌ وَهُوَ قَائِلٌ لَكُمْ إِنِّي حُرٌّ ‏.‏ فَإِنْ كُنْتُمْ إِذَا قَالَ لَكُمْ هَذِهِ الْمَقَالَةَ تَرَكْتُمُوهُ فَلاَ تُفْسِدُوا عَلَىَّ عَبْدِي ‏.‏ قَالُوا لاَ بَلْ نَشْتَرِيهِ مِنْكَ ‏.‏ فَاشْتَرَوْهُ مِنْهُ بِعَشْرِ قَلاَئِصَ ثُمَّ أَتَوْهُ فَوَضَعُوا فِي عُنُقِهِ عِمَامَةً أَوْ حَبْلاً ‏.‏ فَقَالَ نُعَيْمَانُ إِنَّ هَذَا يَسْتَهْزِئُ بِكُمْ وَإِنِّي حُرٌّ لَسْتُ بِعَبْدٍ ‏.‏ فَقَالُوا قَدْ أَخْبَرَنَا خَبَرَكَ ‏.‏ فَانْطَلَقُوا بِهِ فَجَاءَ أَبُو بَكْرٍ فَأَخْبَرُوهُ بِذَلِكَ ‏.‏ قَالَ فَاتَّبَعَ الْقَوْمَ وَرَدَّ عَلَيْهِمُ الْقَلاَئِصَ وَأَخَذَ نُعَيْمَانَ ‏.‏ قَالَ فَلَمَّا قَدِمُوا عَلَى النَّبِيِّ ـ صلى الله عليه وسلم ـ وَأَخْبَرُوهُ ‏.‏ قَالَ فَضَحِكَ النَّبِيُّ ـ صلى الله عليه وسلم ـ وَأَصْحَابُهُ مِنْهُ حَوْلاً ‏.‏",
+        "heading": "باب الْمِزَاحِ"
+      },
+      "english": {
+        "hadith": "\"Abu Bakr went out to trade in Busra, one year before the Prophet (ﷺ) died, and with him were Nu`aiman and Suwaibit the sons of Harmalah, who had been present at Badr. Nu`aiman was in charge of the provisions, and Suwaibit was a man who joked a lot. He said to Nu`aiman: 'Feed me'. He said: 'Not until Abu Bakr comes'. He said: 'Then I will have to annoy you'. Then they passed by some people, and Suwaibit said to them: 'Will you buy a slave from me?' They said: 'Yes'. He said 'He is a slave who talks a lot and he will tell you, \"I am a free man\". If you are going to let him go when he says that to you, do not bother buying him.' They said: 'We will buy him from you.' So they bought him from him in return for ten young she-camels, then they brought him and tied a turban or a rope around his neck. Nu`aiman said: 'This man is making fun of you. I am a free man, not a slave.' They said: 'He has already told us about you; and they took him off.' Then Abu Bakr came and he (Suwaibit) told him about that. So he followed those people and returned their camels to them, and took Nu`aiman back. When they came to the Prophet (ﷺ) they told him what had happened, and the Prophet (ﷺ) and his companions laughed about it for a year.\"",
+        "heading": "Chapter: Joking",
+        "narrator": "It was narrated that Umm Salamah said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3719",
+      "inBookRef": "Book 33, Hadith 63",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49015,
+      "hadithNumber": "3720",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، عَنْ شُعْبَةَ، عَنْ أَبِي التَّيَّاحِ، قَالَ سَمِعْتُ أَنَسَ بْنَ مَالِكٍ، يَقُولُ كَانَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ يُخَالِطُنَا حَتَّى يَقُولَ لأَخٍ لِي صَغِيرٍ ‏ \"‏ يَا أَبَا عُمَيْرٍ مَا فَعَلَ النُّغَيْرُ ‏\"‏ ‏.‏ قَالَ وَكِيعٌ يَعْنِي طَيْرًا كَانَ يَلْعَبُ بِهِ ‏.‏",
+        "heading": "باب الْمِزَاحِ"
+      },
+      "english": {
+        "hadith": "\"I heard Anas Bin Malik say: The Messenger of Allah (ﷺ) used to mix with us so much that he said to a little brother of mine: \"O Abu `Umair, what happened to the Nughair (one of the narrators Waki` said that it means a bird that he used to play with).\"",
+        "heading": "Chapter: Joking",
+        "narrator": "It was narrated that Abu Taiyah said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3720",
+      "inBookRef": "Book 33, Hadith 64",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49016,
+      "hadithNumber": "3721",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَبْدَةُ بْنُ سُلَيْمَانَ، عَنْ مُحَمَّدِ بْنِ إِسْحَاقَ، عَنْ عَمْرِو بْنِ شُعَيْبٍ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، قَالَ نَهَى رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ عَنْ نَتْفِ الشَّيْبِ وَقَالَ ‏ \"‏ هُوَ نُورُ الْمُؤْمِنِ ‏\"‏ ‏.‏",
+        "heading": "باب نَتْفِ الشَّيْبِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah(ﷺ) forbade plucking out white hairs and said: 'It is the light of the believer.'\"",
+        "heading": "Chapter: Plucking out white hairs",
+        "narrator": "It was narrated from 'Amr bin Sh'uaib from his father, that his grandfather said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3721",
+      "inBookRef": "Book 33, Hadith 65",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49017,
+      "hadithNumber": "3722",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا زَيْدُ بْنُ الْحُبَابِ، عَنْ أَبِي الْمُنِيبِ، عَنِ ابْنِ بُرَيْدَةَ، عَنْ أَبِيهِ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ نَهَى أَنْ يُقْعَدَ بَيْنَ الظِّلِّ وَالشَّمْسِ ‏.‏",
+        "heading": "باب الْجُلُوسِ بَيْنَ الظِّلِّ وَالشَّمْسِ"
+      },
+      "english": {
+        "hadith": "\"forbade sitting between the shade and sun.\"",
+        "heading": "Chapter: Sitting between the shade and the sun",
+        "narrator": "It was narrated from Ibn Buraidah, from his father, that the Prophet(ﷺ) :"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3722",
+      "inBookRef": "Book 33, Hadith 66",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49018,
+      "hadithNumber": "3723",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الصَّبَّاحِ، حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ، عَنِ الأَوْزَاعِيِّ، عَنْ يَحْيَى بْنِ أَبِي كَثِيرٍ، عَنْ قَيْسِ بْنِ طِخْفَةَ الْغِفَارِيِّ، عَنْ أَبِيهِ، قَالَ أَصَابَنِي رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ نَائِمًا فِي الْمَسْجِدِ عَلَى بَطْنِي فَرَكَضَنِي بِرِجْلِهِ وَقَالَ ‏ \"‏ مَا لَكَ وَلِهَذَا النَّوْمِ هَذِهِ نَوْمَةٌ يَكْرَهُهَا اللَّهُ أَوْ يُبْغِضُهَا اللَّهُ ‏\"‏ ‏.‏",
+        "heading": "باب النَّهْىِ عَنِ الاِضْطِجَاعِ، عَلَى الْوَجْهِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah(ﷺ) found me sleeping in the masjid on my stomach. He nudged me with his foot and said: 'Why are you sleeping like this? This is a kind of sleep that Allah dislikes,' or 'that Allah hates.'\"",
+        "heading": "Chapter: Prohibition of lying's on one's face",
+        "narrator": "It was narrated from Qais bin Tihfah Al-Ghifari that his father said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3723",
+      "inBookRef": "Book 33, Hadith 67",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49019,
+      "hadithNumber": "3724",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا يَعْقُوبُ بْنُ حُمَيْدِ بْنِ كَاسِبٍ، حَدَّثَنَا إِسْمَاعِيلُ بْنُ عَبْدِ اللَّهِ، حَدَّثَنَا مُحَمَّدُ بْنُ نُعَيْمِ بْنِ عَبْدِ اللَّهِ الْمُجْمِرِ، عَنْ أَبِيهِ، عَنِ ابْنِ طِخْفَةَ الْغِفَارِيِّ، عَنْ أَبِي ذَرٍّ، قَالَ مَرَّ بِيَ النَّبِيُّ ـ صلى الله عليه وسلم ـ وَأَنَا مُضْطَجِعٌ عَلَى بَطْنِي فَرَكَضَنِي بِرِجْلِهِ وَقَالَ ‏ \"‏ يَا جُنَيْدِبُ إِنَّمَا هَذِهِ ضِجْعَةُ أَهْلِ النَّارِ ‏\"‏ ‏.‏",
+        "heading": "باب النَّهْىِ عَنِ الاِضْطِجَاعِ، عَلَى الْوَجْهِ"
+      },
+      "english": {
+        "hadith": "\"The Prophet(ﷺ) passed by me and I was lying on my stomach. He nudged me with his foot and said: 'O Junaidib! This is how the people of Hell lie.'\"\"",
+        "heading": "Chapter: Prohibition of lying's on one's face",
+        "narrator": "It was narrated that Abu Dharr said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3724",
+      "inBookRef": "Book 33, Hadith 68",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49020,
+      "hadithNumber": "3725",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا يَعْقُوبُ بْنُ حُمَيْدِ بْنِ كَاسِبٍ، حَدَّثَنَا سَلَمَةُ بْنُ رَجَاءٍ، عَنِ الْوَلِيدِ بْنِ جَمِيلٍ الدِّمَشْقِيِّ، أَنَّهُ سَمِعَ الْقَاسِمَ بْنَ عَبْدِ الرَّحْمَنِ، يُحَدِّثُ عَنْ أَبِي أُمَامَةَ، قَالَ مَرَّ النَّبِيُّ ـ صلى الله عليه وسلم ـ عَلَى رَجُلٍ نَائِمٍ فِي الْمَسْجِدِ مُنْبَطِحٍ عَلَى وَجْهِهِ فَضَرَبَهُ بِرِجْلِهِ وَقَالَ ‏ \"‏ قُمْ وَاقْعُدْ فَإِنَّهَا نَوْمَةٌ جَهَنَّمِيَّةٌ ‏\"‏ ‏.‏",
+        "heading": "باب النَّهْىِ عَنِ الاِضْطِجَاعِ، عَلَى الْوَجْهِ"
+      },
+      "english": {
+        "hadith": "\"The Prophet(ﷺ) passed by a man who was sleeping in the masjid, lying on his face. He struck him with his foot and said: 'Get up' or; 'Sit up, fo this is a hellish kind of sleep.'\"",
+        "heading": "Chapter: Prohibition of lying's on one's face",
+        "narrator": "It was narrated that Abu Umamah said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3725",
+      "inBookRef": "Book 33, Hadith 69",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49021,
+      "hadithNumber": "3726",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرٍ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، عَنْ عُبَيْدِ اللَّهِ بْنِ الأَخْنَسِ، عَنِ الْوَلِيدِ بْنِ عَبْدِ اللَّهِ، عَنْ يُوسُفَ بْنِ مَاهَكَ، عَنِ ابْنِ عَبَّاسٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ مَنِ اقْتَبَسَ عِلْمًا مِنَ النُّجُومِ اقْتَبَسَ شُعْبَةً مِنَ السِّحْرِ زَادَ مَا زَادَ ‏\"‏ ‏.‏",
+        "heading": "باب تَعَلُّمِ النُّجُومِ"
+      },
+      "english": {
+        "hadith": "\"Whoever learns about the stars, he learns a branch of magic; the more he learns (of the former) the more he learns (of the latter).\"",
+        "heading": "Chapter: Learning about the stars",
+        "narrator": "It was narrated from Ibn Abbas that the Messenger of Allah(ﷺ) said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3726",
+      "inBookRef": "Book 33, Hadith 70",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49022,
+      "hadithNumber": "3727",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرٍ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، عَنِ الأَوْزَاعِيِّ، عَنِ الزُّهْرِيِّ، حَدَّثَنَا ثَابِتٌ الزُّرَقِيُّ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ لاَ تَسُبُّوا الرِّيحَ فَإِنَّهَا مِنْ رَوْحِ اللَّهِ تَأْتِي بِالرَّحْمَةِ وَالْعَذَابِ وَلَكِنْ سَلُوا اللَّهَ مِنْ خَيْرِهَا وَتَعَوَّذُوا بِاللَّهِ مِنْ شَرِّهَا ‏\"‏ ‏.‏",
+        "heading": "باب النَّهْىِ عَنْ سَبِّ الرِّيحِ"
+      },
+      "english": {
+        "hadith": "\"Do not curse the wind, for it is from the mercy of Allah, bringing Rahmah (i.e., rain and breezes), or destruction. But ask Allah for its goodness, and seek refuge with Allah from its evil.\"",
+        "heading": "Chapter: Prohibition of cursing the wind",
+        "narrator": "It was narrated from Abu Hurairah that the Messenger of Allah(ﷺ) said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3727",
+      "inBookRef": "Book 33, Hadith 71",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49023,
+      "hadithNumber": "3728",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرٍ، حَدَّثَنَا خَالِدُ بْنُ مَخْلَدٍ، حَدَّثَنَا الْعُمَرِيُّ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ أَحَبُّ الأَسْمَاءِ إِلَى اللَّهِ عَزَّ وَجَلَّ عَبْدُ اللَّهِ وَعَبْدُ الرَّحْمَنِ ‏\"‏ ‏.‏",
+        "heading": "باب مَا يُسْتَحَبُّ مِنَ الأَسْمَاءِ"
+      },
+      "english": {
+        "hadith": "\"The most beloved of names to Allah are 'Abdullah and 'Abdur-Rahman.\"",
+        "heading": "Chapter: Names that are liked",
+        "narrator": "It was narrated from Ibn 'Umar that the Prophet(ﷺ) said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3728",
+      "inBookRef": "Book 33, Hadith 72",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49024,
+      "hadithNumber": "3729",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا نَصْرُ بْنُ عَلِيٍّ، حَدَّثَنَا أَبُو أَحْمَدَ، حَدَّثَنَا سُفْيَانُ، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرٍ، عَنْ عُمَرَ بْنِ الْخَطَّابِ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ لَئِنْ عِشْتُ إِنْ شَاءَ اللَّهُ لأَنْهَيَنَّ أَنْ يُسَمَّى رَبَاحٌ وَنَجِيحٌ وَأَفْلَحُ وَنَافِعٌ وَيَسَارٌ ‏\"‏ ‏.‏",
+        "heading": "باب مَا يُكْرَهُ مِنَ الأَسْمَاءِ"
+      },
+      "english": {
+        "hadith": "\"If I live- if Allah wills - I will forbid the names Rabah(profit), Najih(saved), Aflah (Successful), Nafi (beneficial) and Yasar(prosperity).\"",
+        "heading": "Chapter: Names that are disliked",
+        "narrator": "It was narrated from 'Umar ibn Al-Khattab that the Prophet(ﷺ) said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3729",
+      "inBookRef": "Book 33, Hadith 73",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49025,
+      "hadithNumber": "3730",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرٍ، حَدَّثَنَا الْمُعْتَمِرُ بْنُ سُلَيْمَانَ، عَنِ الرُّكَيْنِ، عَنْ أَبِيهِ، عَنْ سَمُرَةَ، قَالَ نَهَى رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ أَنْ نُسَمِّيَ رَقِيقَنَا أَرْبَعَةَ أَسْمَاءٍ أَفْلَحُ وَنَافِعٌ وَرَبَاحٌ وَيَسَارٌ ‏.‏",
+        "heading": "باب مَا يُكْرَهُ مِنَ الأَسْمَاءِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah(ﷺ) forbade giving our slaves four names: Aflah (successful), Nafi' (beneficial), Rabah (profit) and Yasar(prosperity).\"",
+        "heading": "Chapter: Names that are disliked",
+        "narrator": "It was narrated that Samurah said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3730",
+      "inBookRef": "Book 33, Hadith 74",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49026,
+      "hadithNumber": "3731",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرٍ، حَدَّثَنَا هَاشِمُ بْنُ الْقَاسِمِ، حَدَّثَنَا أَبُو عَقِيلٍ، حَدَّثَنَا مُجَالِدُ بْنُ سَعِيدٍ، عَنِ الشَّعْبِيِّ، عَنْ مَسْرُوقٍ، قَالَ لَقِيتُ عُمَرَ بْنَ الْخَطَّابِ فَقَالَ مَنْ أَنْتَ فَقُلْتُ مَسْرُوقُ بْنُ الأَجْدَعِ ‏.‏ فَقَالَ عُمَرُ سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ الأَجْدَعُ شَيْطَانٌ ‏\"‏ ‏.‏",
+        "heading": "باب مَا يُكْرَهُ مِنَ الأَسْمَاءِ"
+      },
+      "english": {
+        "hadith": "\"I met 'Umar bin Khattab and he said: 'Who are you?' I said: 'Masruq bin Adja'.' 'Umar said: 'I heard the Messenger of Allah(ﷺ) saying,\"Ajda' is a devil.\"",
+        "heading": "Chapter: Names that are disliked",
+        "narrator": "It was narrated that Masruq said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3731",
+      "inBookRef": "Book 33, Hadith 75",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49027,
+      "hadithNumber": "3732",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرٍ، حَدَّثَنَا غُنْدَرٌ، عَنْ شُعْبَةَ، عَنْ عَطَاءِ بْنِ أَبِي مَيْمُونَةَ، قَالَ سَمِعْتُ أَبَا رَافِعٍ، يُحَدِّثُ عَنْ أَبِي هُرَيْرَةَ، أَنَّ زَيْنَبَ، كَانَ اسْمُهَا بَرَّةَ فَقِيلَ لَهَا تُزَكِّي نَفْسَهَا فَسَمَّاهَا رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ زَيْنَبَ ‏.‏",
+        "heading": "باب تَغْيِيرِ الأَسْمَاءِ"
+      },
+      "english": {
+        "hadith": "\"Zainab used to be called \"Barrah\" (good), and it was said that she was praising herself. So the Messenger of Allah(ﷺ) changed her name to Zainab.\"",
+        "heading": "Chapter: Changing Names",
+        "narrator": "It was narrated from Abu Hurairah that:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3732",
+      "inBookRef": "Book 33, Hadith 76",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49028,
+      "hadithNumber": "3733",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرٍ، حَدَّثَنَا الْحَسَنُ بْنُ مُوسَى، حَدَّثَنَا حَمَّادُ بْنُ سَلَمَةَ، عَنْ عُبَيْدِ اللَّهِ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، أَنَّ ابْنَةً لِعُمَرَ، كَانَ يُقَالُ لَهَا عَاصِيَةُ فَسَمَّاهَا رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ جَمِيلَةَ ‏.‏",
+        "heading": "باب تَغْيِيرِ الأَسْمَاءِ"
+      },
+      "english": {
+        "hadith": "\"a daughter of 'Umar was Asiyah(disobedient) then the Messenger of Allah(ﷺ) named her 'Jamilah' (beautiful).\"",
+        "heading": "Chapter: Changing Names",
+        "narrator": "It was narrated from Ibn Umar that:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3733",
+      "inBookRef": "Book 33, Hadith 77",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49029,
+      "hadithNumber": "3734",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرٍ، حَدَّثَنَا يَحْيَى بْنُ يَعْلَى أَبُو الْمُحَيَّاةِ، عَنْ عَبْدِ الْمَلِكِ بْنِ عُمَيْرٍ، حَدَّثَنَى ابْنُ أَخِي عَبْدِ اللَّهِ بْنِ سَلاَمٍ، عَنْ عَبْدِ اللَّهِ بْنِ سَلاَمٍ، قَالَ قَدِمْتُ عَلَى رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ وَلَيْسَ اسْمِي عَبْدَ اللَّهِ بْنَ سَلاَمٍ فَسَمَّانِي رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ عَبْدَ اللَّهِ بْنَ سَلاَمٍ ‏.‏",
+        "heading": "باب تَغْيِيرِ الأَسْمَاءِ"
+      },
+      "english": {
+        "hadith": "\"I came to the Messenger of Allah(ﷺ), and my name was not Abdullah bin Salam. The Messenger of Allah(ﷺ) named me Abdullah bin Salam.\"",
+        "heading": "Chapter: Changing Names",
+        "narrator": "It was narrated that Abdullah bin Salam said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3734",
+      "inBookRef": "Book 33, Hadith 78",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49030,
+      "hadithNumber": "3735",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ أَيُّوبَ، عَنْ مُحَمَّدٍ، قَالَ سَمِعْتُ أَبَا هُرَيْرَةَ، يَقُولُ قَالَ أَبُو الْقَاسِمِ ـ صلى الله عليه وسلم ـ ‏ \"‏ تَسَمَّوْا بِاسْمِي وَلاَ تَكَنَّوْا بِكُنْيَتِي ‏\"‏ ‏.‏",
+        "heading": "باب الْجَمْعِ بَيْنَ اسْمِ النَّبِيِّ ـ صلى الله عليه وسلم ـ وَكُنْيَتِهِ"
+      },
+      "english": {
+        "hadith": "\"Abul Qasim(ﷺ) said: 'Call yourselves by my name but do not call yourselves by my Kunyah.\"",
+        "heading": "Chapter: Combining the name and the kunyah of the Prophet(SAW)",
+        "narrator": "It was narrated from Muhammad that they heard Abu Hurairah say:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3735",
+      "inBookRef": "Book 33, Hadith 79",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49031,
+      "hadithNumber": "3736",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرٍ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، عَنِ الأَعْمَشِ، عَنْ أَبِي سُفْيَانَ، عَنْ جَابِرٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ تَسَمَّوْا بِاسْمِي وَلاَ تَكَنَّوْا بِكُنْيَتِي ‏\"‏ ‏.‏",
+        "heading": "باب الْجَمْعِ بَيْنَ اسْمِ النَّبِيِّ ـ صلى الله عليه وسلم ـ وَكُنْيَتِهِ"
+      },
+      "english": {
+        "hadith": "\"Call yourselves by my name but do not call yourselves by my Kunyah.\"",
+        "heading": "Chapter: Combining the name and the kunyah of the Prophet(SAW)",
+        "narrator": "It was narrated from Jabir that the Messenger of Allah(ﷺ) said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3736",
+      "inBookRef": "Book 33, Hadith 80",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49032,
+      "hadithNumber": "3737",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَبْدُ الْوَهَّابِ الثَّقَفِيُّ، عَنْ حُمَيْدٍ، عَنْ أَنَسٍ، قَالَ كَانَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ بِالْبَقِيعِ فَنَادَى رَجُلٌ رَجُلاً يَا أَبَا الْقَاسِمِ فَالْتَفَتَ إِلَيْهِ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ فَقَالَ إِنِّي لَمْ أَعْنِكَ ‏.‏ فَقَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ تَسَمَّوْا بِاسْمِي وَلاَ تَكْتَنُوا بِكُنْيَتِي ‏\"‏ ‏.‏",
+        "heading": "باب الْجَمْعِ بَيْنَ اسْمِ النَّبِيِّ ـ صلى الله عليه وسلم ـ وَكُنْيَتِهِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah(ﷺ) was in Baqi', and a man called out to another man: 'O Abul-Qasim!' The Messenger of Allah(ﷺ) turned to him, and he said: 'I didn't mean you.' The Messenger of Allah(ﷺ) said: 'Call yourselves by my name but do not call yourselves by my Kunyah.'\"",
+        "heading": "Chapter: Combining the name and the kunyah of the Prophet(SAW)",
+        "narrator": "It was narrated that Anas said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3737",
+      "inBookRef": "Book 33, Hadith 81",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49033,
+      "hadithNumber": "3738",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا يَحْيَى بْنُ أَبِي بُكَيْرٍ، حَدَّثَنَا زُهَيْرُ بْنُ مُحَمَّدٍ، عَنْ عَبْدِ اللَّهِ بْنِ مُحَمَّدِ بْنِ عَقِيلٍ، عَنْ حَمْزَةَ بْنِ صُهَيْبٍ، أَنَّ عُمَرَ، قَالَ لِصُهَيْبٍ مَا لَكَ تَكْتَنِي بِأَبِي يَحْيَى وَلَيْسَ لَكَ وَلَدٌ ‏.‏ قَالَ كَنَّانِي رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ بِأَبِي يَحْيَى ‏.‏",
+        "heading": "باب الرَّجُلِ يُكَنَّى قَبْلَ أَنْ يُولَدَ لَهُ"
+      },
+      "english": {
+        "hadith": "\"Why are you called Abu Yahya when you do not have a son?\" He said: \"The Messenger of Allah(ﷺ) gave me the Kunya of Abu Yahya.\"",
+        "heading": "Chapter: A man being given a kunyah before he has a child",
+        "narrator": "It was narrated from Hamzah bin Suhaib that Umar said to Suhaib:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3738",
+      "inBookRef": "Book 33, Hadith 82",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49034,
+      "hadithNumber": "3739",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرٍ، حَدَّثَنَا وَكِيعٌ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ مَوْلًى، لِلزُّبَيْرِ عَنْ عَائِشَةَ، ‏.‏ أَنَّهَا قَالَتْ لِلنَّبِيِّ ـ صلى الله عليه وسلم ـ كُلُّ أَزْوَاجِكَ كَنَّيْتَهُ غَيْرِي ‏.‏ قَالَ ‏ \"‏ فَأَنْتِ أُمُّ عَبْدِ اللَّهِ ‏\"‏ ‏.‏",
+        "heading": "باب الرَّجُلِ يُكَنَّى قَبْلَ أَنْ يُولَدَ لَهُ"
+      },
+      "english": {
+        "hadith": "\"All of your wives have a Kunyah except me.\" He said: \"You are Umm Abdullah\".",
+        "heading": "Chapter: A man being given a kunyah before he has a child",
+        "narrator": "It was narrated from Aisha that she said to the Prophet(ﷺ):"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3739",
+      "inBookRef": "Book 33, Hadith 83",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49035,
+      "hadithNumber": "3740",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا وَكِيعٌ، عَنْ شُعْبَةَ، عَنْ أَبِي التَّيَّاحِ، عَنْ أَنَسٍ، قَالَ كَانَ النَّبِيُّ ـ صلى الله عليه وسلم ـ يَأْتِينَا فَيَقُولُ لأَخٍ لِي وَكَانَ صَغِيرًا ‏\"‏ يَا أَبَا عُمَيْرٍ ‏\"‏ ‏.‏",
+        "heading": "باب الرَّجُلِ يُكَنَّى قَبْلَ أَنْ يُولَدَ لَهُ"
+      },
+      "english": {
+        "hadith": "\"The Prophet(ﷺ) used to come to us and say to a brother of mine, who was small: 'O Abu Umair.'\".",
+        "heading": "Chapter: A man being given a kunyah before he has a child",
+        "narrator": "It was narrated that Anas said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3740",
+      "inBookRef": "Book 33, Hadith 84",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49036,
+      "hadithNumber": "3741",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرٍ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ إِدْرِيسَ، عَنْ دَاوُدَ، عَنِ الشَّعْبِيِّ، عَنْ أَبِي جَبِيرَةَ بْنِ الضَّحَّاكِ، قَالَ فِينَا نَزَلَتْ مَعْشَرَ الأَنْصَارِ ‏‏{وَلاَ تَنَابَزُوا بِالأَلْقَابِ‏)‏ قَدِمَ عَلَيْنَا النَّبِيُّ ـ صلى الله عليه وسلم ـ وَالرَّجُلُ مِنَّا لَهُ الاِسْمَانِ وَالثَّلاَثَةُ فَكَانَ النَّبِيُّ ـ صلى الله عليه وسلم ـ رُبَّمَا دَعَاهُمْ بِبَعْضِ تِلْكَ الأَسْمَاءِ فَيُقَالُ يَا رَسُولَ اللَّهِ إِنَّهُ يَغْضَبُ مِنْ هَذَا ‏.‏ فَنَزَلَتْ ‏‏{وَلاَ تَنَابَزُوا بِالأَلْقَابِ}‏ ‏.‏",
+        "heading": "باب الأَلْقَابِ"
+      },
+      "english": {
+        "hadith": "\"(Allah's saying) \"Nor insult one another by nicknames(Surah Al Hujarat 49:11)\" was revealed concerning us, the Ansar. When the Prophet(ﷺ) came to us, a man among us would have two or three names, and the Prophet(ﷺ) might call him by one of those names, only to be told: \"O Messenger of Allah(ﷺ), he does not like that name.\" Then:\"Nor insult one another by nicknames.\" was revealed.\"",
+        "heading": "Chapter: Nicknames",
+        "narrator": "It was narrated that Abu Jabirah bin Dahhak said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3741",
+      "inBookRef": "Book 33, Hadith 85",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49037,
+      "hadithNumber": "3742",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرٍ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ مَهْدِيٍّ، عَنْ سُفْيَانَ، عَنْ حَبِيبِ بْنِ أَبِي ثَابِتٍ، عَنْ مُجَاهِدٍ، عَنْ أَبِي مَعْمَرٍ، عَنِ الْمِقْدَادِ بْنِ عَمْرٍو، قَالَ أَمَرَنَا رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ أَنْ نَحْثُوَ فِي وُجُوهِ الْمَدَّاحِينَ التُّرَابَ ‏.‏",
+        "heading": "باب الْمَدْحِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah(ﷺ) commanded us to throw dust in the faces of those who praise others.\"",
+        "heading": "Chapter: Praise",
+        "narrator": "It was narrated that Miqdad bin 'Amr said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3742",
+      "inBookRef": "Book 33, Hadith 86",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49038,
+      "hadithNumber": "3743",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا غُنْدَرٌ، عَنْ شُعْبَةَ، عَنْ سَعْدِ بْنِ إِبْرَاهِيمَ بْنِ عَبْدِ الرَّحْمَنِ بْنِ عَوْفٍ، عَنْ مَعْبَدٍ الْجُهَنِيِّ، عَنْ مُعَاوِيَةَ، قَالَ سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ إِيَّاكُمْ وَالتَّمَادُحَ فَإِنَّهُ الذَّبْحُ ‏\"‏ ‏.‏",
+        "heading": "باب الْمَدْحِ"
+      },
+      "english": {
+        "hadith": "\"I heard the Messenger of Allah(ﷺ) say: 'Beware of praising one another, for it is slaughtering (one another).'\"",
+        "heading": "Chapter: Praise",
+        "narrator": "It was narrated that Muawiyah said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3743",
+      "inBookRef": "Book 33, Hadith 87",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49039,
+      "hadithNumber": "3744",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرٍ، حَدَّثَنَا شَبَابَةُ، حَدَّثَنَا شُعْبَةُ، عَنْ خَالِدٍ الْحَذَّاءِ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ أَبِي بَكْرَةَ، عَنْ أَبِيهِ، قَالَ مَدَحَ رَجُلٌ رَجُلاً عِنْدَ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ فَقَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ وَيْحَكَ قَطَعْتَ عُنُقَ صَاحِبِكَ ‏\"‏ ‏.‏ مِرَارًا ثُمَّ قَالَ ‏\"‏ إِنْ كَانَ أَحَدُكُمْ مَادِحًا أَخَاهُ فَلْيَقُلْ أَحْسِبُهُ وَلاَ أُزَكِّي عَلَى اللَّهِ أَحَدًا ‏\"‏ ‏.‏",
+        "heading": "باب الْمَدْحِ"
+      },
+      "english": {
+        "hadith": "\"A man praised another man in the presence of Messenger of Allah(ﷺ). The Messenger of Allah(ﷺ) said: 'Woe to you,you have cut the neck of your companion,'several times. Then he said: 'If anyone of you praises his brother, let him say: \"I think he is lie this, but I do not sanctify anyone before Allah.\"",
+        "heading": "Chapter: Praise",
+        "narrator": "It was narrated from Abdur-Rahman bin Abu Bakrah that his father said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3744",
+      "inBookRef": "Book 33, Hadith 88",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49040,
+      "hadithNumber": "3745",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا يَحْيَى بْنُ أَبِي بُكَيْرٍ، عَنْ شَيْبَانَ، عَنْ عَبْدِ الْمَلِكِ بْنِ عُمَيْرٍ، عَنْ أَبِي سَلَمَةَ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ الْمُسْتَشَارُ مُؤْتَمَنٌ ‏\"‏ ‏.‏",
+        "heading": "باب الْمُسْتَشَارُ مُؤْتَمَنٌ"
+      },
+      "english": {
+        "hadith": "\"One who is consulted is entrusted.\"",
+        "heading": "Chapter: One who is consulted is entrusted",
+        "narrator": "It was narrated from Abu Hurairah that the Messenger of Allah(ﷺ) said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3745",
+      "inBookRef": "Book 33, Hadith 89",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49041,
+      "hadithNumber": "3746",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَسْوَدُ بْنُ عَامِرٍ، عَنْ شَرِيكٍ، عَنِ الأَعْمَشِ، عَنْ أَبِي عَمْرٍو الشَّيْبَانِيِّ، عَنْ أَبِي مَسْعُودٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ الْمُسْتَشَارُ مُؤْتَمَنٌ ‏\"‏ ‏.‏",
+        "heading": "باب الْمُسْتَشَارُ مُؤْتَمَنٌ"
+      },
+      "english": {
+        "hadith": "\"One who is consulted is entrusted.\"",
+        "heading": "Chapter: One who is consulted is entrusted",
+        "narrator": "It was narrated from Abu Mas'ud that the Messenger of Allah(ﷺ) said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3746",
+      "inBookRef": "Book 33, Hadith 90",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49042,
+      "hadithNumber": "3747",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرٍ، حَدَّثَنَا يَحْيَى بْنُ زَكَرِيَّا بْنِ أَبِي زَائِدَةَ، وَعَلِيُّ بْنُ هَاشِمٍ، عَنِ ابْنِ أَبِي لَيْلَى، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِذَا اسْتَشَارَ أَحَدُكُمْ أَخَاهُ فَلْيُشِرْ عَلَيْهِ ‏\"‏ ‏.",
+        "heading": "باب الْمُسْتَشَارُ مُؤْتَمَنٌ"
+      },
+      "english": {
+        "hadith": "\"If one of you consults his brother, then let him advise him.\"",
+        "heading": "Chapter: One who is consulted is entrusted",
+        "narrator": "It was narrated from Jabir that that the Messenger of Allah(ﷺ) said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3747",
+      "inBookRef": "Book 33, Hadith 91",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49043,
+      "hadithNumber": "3748",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرٍ، حَدَّثَنَا عَبْدَةُ بْنُ سُلَيْمَانَ، ح وَحَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا خَالِي، يَعْلَى وَجَعْفَرُ بْنُ عَوْنٍ جَمِيعًا عَنْ عَبْدِ الرَّحْمَنِ بْنِ زِيَادِ بْنِ أَنْعُمٍ الإِفْرِيقِيِّ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ رَافِعٍ، عَنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ تُفْتَحُ لَكُمْ أَرْضُ الأَعَاجِمِ وَسَتَجِدُونَ فِيهَا بُيُوتًا يُقَالُ لَهَا الْحَمَّامَاتُ فَلاَ يَدْخُلْهَا الرِّجَالُ إِلاَّ بِإِزَارٍ وَامْنَعُوا النِّسَاءَ أَنْ يَدْخُلْنَهَا إِلاَّ مَرِيضَةً أَوْ نُفَسَاءَ ‏\"‏ ‏.‏",
+        "heading": "باب دُخُولِ الْحَمَّامِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah(ﷺ) said: 'You will conquer the lands of the non-Arabs, where you will find houses called Hammamat (bathhouses). Men Should only enter them wearing a waist wrap, and do not let women enter them unless they are sick or bleeding following childbirth.\"",
+        "heading": "Chapter: Entering Bathhouses",
+        "narrator": "It was narrated that Abdullah bin Amr said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3748",
+      "inBookRef": "Book 33, Hadith 92",
+      "gradeArabic": ""
+    }
+  ]
+}

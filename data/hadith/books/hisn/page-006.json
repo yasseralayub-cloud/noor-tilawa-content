@@ -1,0 +1,465 @@
+{
+  "book": {
+    "slug": "hisn",
+    "name": "Hisn al-Muslim",
+    "arabicName": "حصن المسلم",
+    "languagePair": "arabic_english",
+    "hadithCount": 268
+  },
+  "page": 6,
+  "perPage": 50,
+  "total": 268,
+  "totalPages": 6,
+  "hadiths": [
+    {
+      "id": 251,
+      "hadithNumber": "250",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "وَقَالَ صلى الله عليه وسلم: مَنْ قَالَ (أَسْتَغْفِرُ اللَّهَ الْعَظيمَ الَّذِي لاَ إِلَهَ إِلاَّ هُوَ الْحَيُّ القَيّوُمُ وَأَتُوبُ إِلَيهِ)، غَفَرَ اللَّهُ لَهُ وَإِنْ كَانَ فَرَّ مِنَ الزَّحْفِ.",
+        "heading": "الاستغفار والتوبة"
+      },
+      "english": {
+        "hadith": "Whoever says: Astaghfirullāha ‘l-'Aẓīm alladhi lā ilāha illā huwa ‘l-ḥayyul-Qayyūm wa atūbu ilayh. Allah's Messenger (ﷺ) said: Whoever says: I seek the forgiveness of Allah the Mighty, Whom there is none worthy of worship except Him, the Living, the Eternal, and I repent to Him, Allah will forgive him even if he has deserted the army's ranks. Reference: Abu Dawud 2/85, At-Tirmidhi 5/569, and Al-Hakim who declared it authentic and Ath-Thahabi agreed with him 1/511. Al-Albani graded it authentic in Sahih At-Tirmidhi 3/182. See also Jami'ul-'Usool li-'Ahdaith Ar-Rasool 4/ 389-90 checked by Al-Arna'ut.",
+        "heading": "Chapter: Seeking forgiveness and repentance",
+        "narrator": "Allah's Messenger (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 250",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 252,
+      "hadithNumber": "251",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "وَقَالَ صلى الله عليه وسلم: أَقْرَبُ مَا يَكُونُ الرَّبُّ مِنَ الْعَبْدِ فِي جَوْفِ اللَّيْلِ الآخِرِ فَإِنِ اسْتَطَعْتَ أَنْ تَكُونَ مِمَّنْ يَذْكُرُ اللَّهَ فِي تِلْكَ السَّاعَةِ فَكُنْ",
+        "heading": "الاستغفار والتوبة"
+      },
+      "english": {
+        "hadith": "\"The closest that the Lord comes to the slave is in the last portion of the night. So, if you are able to be among those who remember Allah in this hour, then be among them.\" Reference: At-Tirmidhi, An-Nasa'i 1/279 and Al-Hakim. See also Al-Albani, Sahih At-Tirmidhi 3/183, and Jdmi'ul-'Usool with Al-Arna'ut's checking 4/144.",
+        "heading": "Chapter: Seeking forgiveness and repentance",
+        "narrator": "-- Allah's Messenger (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 251",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 253,
+      "hadithNumber": "252",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": ".وَقَالَ صلى الله عليه وسلم: أَقْرَبُ مَا يَكُونُ الْعَبْدُ مِنْ رَبِّهِ وَهُوَ سَاجِدٌ فَأَكثِرُوا الدُّعَاءَ.",
+        "heading": "الاستغفار والتوبة"
+      },
+      "english": {
+        "hadith": "\"The closest that the slave comes to his Lord is when he is prostrating, so invoke Allah much (in prostration).\" Reference: Muslim 1/350.",
+        "heading": "Chapter: Seeking forgiveness and repentance",
+        "narrator": "-- Allah's Messenger (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 252",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 254,
+      "hadithNumber": "253",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": ".وَقَالَ صلى الله عليه وسلم: إِنَّهُ لَيُغَانُ عَلَى قَلْبِي وَإِنِّي لأَسْتَغْفِرُ اللَّهَ فِي الْيَوْمِ مِائَةَ مَرَّةٍ.",
+        "heading": "الاستغفار والتوبة"
+      },
+      "english": {
+        "hadith": "\"It is a heavy thing for my heart if I do not seek Allah's forgiveness a hundred times a day.\" Reference: Muslim 4/2075. Ibn 'Athir explains that the Prophet (ﷺ) was always vigilant in his remembrance and drawing near to Allah, and if he forgot to do any of what he normally did from time to time, or it slipped his mind, he felt as if he had wronged himself and so he would begin to seek the forgiveness of Allah. See Jami'ul-'Usool 4/386.",
+        "heading": "Chapter: Seeking forgiveness and repentance",
+        "narrator": "-- Allah's Messenger (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 253",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 255,
+      "hadithNumber": "254",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "قَالَ صلى الله عليه وسلم: مَنْ قَالَ (سُبْحَانَ اللَّهِ وَبِحَمْدِهِ) فِي يَوْمٍ مِائَةَ مَرَّةٍ حُطَّتْ خَطَايَاهُ وَلَوْ كَانَتْ مِثْلَ زَبَدِ الْبَحْر.",
+        "heading": "من فضل التسبيح والتحميد ، والتهليل ، والتكبير"
+      },
+      "english": {
+        "hadith": "Whoever says: Subḥānallāhi wa biḥamdihi. one hundred times a day, will have his sins forgiven even if they are like the foam of the sea. Allah's Messenger (ﷺ) said: Whoever says: Glorified is Allah and praised is He. one hundred times a day, will have his sins forgiven even if they are like the foam of the sea. Reference: Al-Bukhari 7/168, Muslim 4/2071, see also invocation no. 91 of this book.",
+        "heading": "Chapter: Excellence of Tasbih, Tahmid, Tahlil, and Takbir",
+        "narrator": "Allah's Messenger (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 254",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 256,
+      "hadithNumber": "255",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "وَقَالَ صلى الله عليه وسلم: مَنْ قَالَ (لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ، لَهُ الْمُلْكُ، وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ) عَشْرَ مِرَارٍ، كَانَ كَمَنْ أَعْتَقَ أَرْبَعَةَ أَنْفُسٍ مِنْ وَلَدِ إِسْمَاعِيلَ",
+        "heading": "من فضل التسبيح والتحميد ، والتهليل ، والتكبير"
+      },
+      "english": {
+        "hadith": "Whoever says: Lā ilāha illallāh waḥdahu lā sharīka lah, lahu ‘l-mulku wa lahu ‘l-ḥamd wa huwa `alā kulli shay'in Qadīr. ten times, will have the reward for freeing four slaves from the Children of Isma'il. Allah's Messenger (ﷺ) said: Whoever says: None has the right to be worshipped but Allah alone, Who has no partner. His is the dominion and His is the praise, and He is Able to do all things. ten times, will have the reward for freeing four slaves from the Children of Isma'il. Reference: Al-Bukhari 7/67, Muslim 4/2071, see also invocation no. 93 of this book.",
+        "heading": "Chapter: Excellence of Tasbih, Tahmid, Tahlil, and Takbir",
+        "narrator": "Allah's Messenger (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 255",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 257,
+      "hadithNumber": "256",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "وَقَالَ صلى الله عليه وسلم: كَلِمَتَانِ خَفِيفَتَانِ عَلَى اللِّسَانِ، ثَقِيلَتَانِ فِي الْمِيزَانِ، حَبِيبَتَانِ إِلَى الرَّحْمَنِ: (سُبْحَانَ اللَّهِ وَبِحَمْدِهِ)، (سُبْحانَ اللَّهِ الْعَظِيمِ)",
+        "heading": "من فضل التسبيح والتحميد ، والتهليل ، والتكبير"
+      },
+      "english": {
+        "hadith": "Two words are light on the tongue, weigh heavily in the balance, and are loved by the Most Merciful One: Subḥānallāhi wa biḥamdih, Subḥānallāhi ‘l-`Aẓīm. Allah's Messenger (ﷺ) said: Two words are light on the tongue, weigh heavily in the balance, and are loved by the Most Merciful One: Glorified is Allah and praised is He, Glorified is Allah the Most Great. Reference: Al-Bukhari 7/168, Muslim 4/2072.",
+        "heading": "Chapter: Excellence of Tasbih, Tahmid, Tahlil, and Takbir",
+        "narrator": "Allah's Messenger (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 256",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 258,
+      "hadithNumber": "257",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "وَقَالَ صلى الله عليه وسلم: لَأَنْ أَقُولَ (سُبْحَانَ اللَّهِ، وَالْحَمْدُ لِلَّهِ، وَلاَ إِلَهَ إِلاَّ اللَّهُ، وَاللَّهُ أَكْبَرُ)، أَحَبُّ إِلَيَّ مِمَّا طَلَعَتْ عَلَيْهِ الشَّمسُ.",
+        "heading": "من فضل التسبيح والتحميد ، والتهليل ، والتكبير"
+      },
+      "english": {
+        "hadith": "For me to say: Subḥānallāh, walḥamdu lillāh, wa lā ilāha illallāh, wallāhu 'Akbar is dearer to me than all that the sun rises upon (i.e. the whole world). Allah's Messenger (ﷺ) said: For me to say: Glory is to Allah, and praise is to Allah, and there is none worthy of worship but Allah, and Allah is the Most Great. is dearer to me than all that the sun rises upon (i.e. the whole world). Reference: Muslim 4/2072.",
+        "heading": "Chapter: Excellence of Tasbih, Tahmid, Tahlil, and Takbir",
+        "narrator": "Allah's Messenger (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 257",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 259,
+      "hadithNumber": "258",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "وَقَالَ صلى الله عليه وسلم: أَيَعْجِزُ أَحَدُكُم أَنْ يَكْسِبَ كُلَّ يَوْمٍ أَلْفَ حَسَنَةٍ؟ فَسَأَلَهُ سَائِلٌ مِنْ جُلَسَائِهِ كَيْفَ يَكْسِبُ أَحَدُنَا أَلْفَ حَسَنَةٍ؟ قَالَ: يُسَبِّحُ مِائَةَ تَسْبِيحَةٍ، فَيُكتَبُ لَهُ أَلْفُ حَسَنَةٍ أَوْ يُحَطُّ عَنْهُ أَلْفُ خَطِيئَةٍ.",
+        "heading": "من فضل التسبيح والتحميد ، والتهليل ، والتكبير"
+      },
+      "english": {
+        "hadith": "\"Is anyone of you incapable of earning one thousand Hasanah (rewards) in a day?\" Someone from his gathering asked, \"How can anyone of us earn a thousand Hasanah?\" He said, \"Glorify Allah a hundred times and a thousand Hasanah will be written for you, or a thousand sins will be wiped away.\" Reference: Muslim 4/2073.",
+        "heading": "Chapter: Excellence of Tasbih, Tahmid, Tahlil, and Takbir",
+        "narrator": "-- Allah's Messenger (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 258",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 260,
+      "hadithNumber": "259",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "مَنْ قَالَ (سُبْحَانَ اللَّهِ الْعَظِيمِ وَبِحَمْدِهِ) غُرِسَتْ لَهُ نَخْلَةٌ فِي الْجَنَّةِ",
+        "heading": "من فضل التسبيح والتحميد ، والتهليل ، والتكبير"
+      },
+      "english": {
+        "hadith": "Subḥānallāhi ‘l-'Aẓīmi wa biḥamdih will have a date palm planted for him in Paradise. Whoever says: Glorified is Allah the Most Great and praised is He. will have a date palm planted for him in Paradise. Reference: At-Tirmidhi 5/511, and Al-Hakim who graded it authentic and Ath-Thahabi agreed 1/501. See also Al-Albani, Sahihul-Jami' As-Saghir 5/531 and Sahih At-Tirmidhi3/160.",
+        "heading": "Chapter: Excellence of Tasbih, Tahmid, Tahlil, and Takbir",
+        "narrator": "Whoever says:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 259",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 261,
+      "hadithNumber": "260",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "وَقَالَ صلى الله عليه وسلم: يَا عَبْدَ اللَّهِ بْنَ قَيْسٍ أَلاَ أَدُلُّكَ عَلَى كَنْزٍ مِنْ كُنُوزِ الْجَنَّةِ؟ فَقُلْتُ: بَلَى يَا رَسُولَ اللَّهِ، قَالَ: قُلْ (لاَ حَوْلَ وَلاَ قُوَّةَ إِلاَّ بِاللَّهِ).",
+        "heading": "من فضل التسبيح والتحميد ، والتهليل ، والتكبير"
+      },
+      "english": {
+        "hadith": "\"O Abdullah bin Qais, should I not point you to one of the treasures of Paradise?\" I said, \"Yes, O Messenger of Allah.\" So he told me to say: Lā ḥawla wa lā quwwata 'illā billāh. Allah's Messenger (ﷺ) said: \"O Abdullah bin Qais, should I not point you to one of the treasures of Paradise?\" I said, \"Yes, O Messenger of Allah.\" So he told me to say: There is no power and no might except by Allah. Reference: Al-Bukhari, cf. Al-Asqalani, Fathul-Bari 11/213, Muslim 4/2076.",
+        "heading": "Chapter: Excellence of Tasbih, Tahmid, Tahlil, and Takbir",
+        "narrator": "Allah's Messenger (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 260",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 262,
+      "hadithNumber": "261",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "وَقَالَ صلى الله عليه وسلم: أَحَبُّ الْكَلاَمِ إِلَى اللَّهِ أَرْبَعٌ: (سُبْحَانَ اللَّهِ)، وَ(الْحَمْدُ لِلَّهِ)، وَ(لاَ إِلَهَ إِلاَّ اللَّهُ)، وَ(اللَّهُ أَكْبَرُ)، لاَ يَضُرُّكَ بِأَيِّهِنَّ بَدَأتَ",
+        "heading": "من فضل التسبيح والتحميد ، والتهليل ، والتكبير"
+      },
+      "english": {
+        "hadith": "The most beloved words to Allah are four: Subḥānallāh Walḥamdu lillāh. Wa lā ilāha illallāh Wallāhu Akbar. Allah's Messenger (ﷺ) said: The most beloved words to Allah are four: Glorified is Allah, and The praise is for Allah, and There is none worthy of worship but Allah, and Allah is the Most Great. Reference: Muslim 3/1685.",
+        "heading": "Chapter: Excellence of Tasbih, Tahmid, Tahlil, and Takbir",
+        "narrator": "Allah's Messenger (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 261",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 263,
+      "hadithNumber": "262",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "جَاءَ أَعْرَابِيٌّ إِلَى رَسُولِ اللَّهِ صلى الله عليه وسلم فَقَالَ: عَلِّمْنِي كَلاماً أَقُولُهُ: قَالَ: قُلْ (لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ، اللَّهُ أَكْبَرُ كَبِيراً، وَالْحَمْدُ لِلَّهِ كَثِيراً، سُبْحَانَ اللَّهِ رَبِّ العَالَمِينَ، لاَ حَوْلَ وَلاَ قُوَّةَ إِلاَّ بِاللَّهِ الْعَزِيزِ الْحَكِيمِ). قَالَ: فَهَؤُلاَءِ لِرَبِّي، فَمَا لِي؟ قَالَ: قُلْ (اللَّهُمَّ اغْفِرْ لِي، وَارْحَمْنِي، وَاهْدِنِي، وَارْزُقْنِي).",
+        "heading": "من فضل التسبيح والتحميد ، والتهليل ، والتكبير"
+      },
+      "english": {
+        "hadith": "Lā ilāha illallāh waḥdahu lā sharīka lah, Allāhu Akbaru kabīra, walḥamdu lillāhi kathīra, Subḥānallāhi Rabbil-`ālamīn, Lā ḥawla wa lā quwwata illā billāhi ‘l-`Azīzil-Hakīm. He said, \"That is for my Lord, but what about me?\" The Prophet (ﷺ) told him to say: Allāhummaghfir lī, warḥamnī, waḥdinī warzuqnī. A desert Arab came to Allah's Messenger (ﷺ) and said, \"Teach me a word that I can say. \" The Prophet told him to say: There is none worthy of worship but Allah, Who has no partner, Allah is the Great, the Most Great, and praise is to Allah in abundance, glory is to Allah, Lord of the worlds. There is no power and no might but by Allah the Mighty, the Wise. He said, \"That is for my Lord, but what about me?\" The Prophet (ﷺ) told him to say: O Allah forgive me, and have mercy on me and guide me, and provide for me. Reference: Muslim 4/2072, Abu Dawud reports the same Hadith with the addition: and when the Arab left, the Prophet (ﷺ) said: \"He has filled his hands with goodness.\" 1/220.",
+        "heading": "Chapter: Excellence of Tasbih, Tahmid, Tahlil, and Takbir",
+        "narrator": "A desert Arab came to Allah's Messenger (ﷺ) and said, \"Teach me a word that I can say. \" The Prophet told him to say:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 262",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 264,
+      "hadithNumber": "263",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "كَانَ الرَّجُلُ إِذَا أَسْلَمَ عَلَّمَهُ النَّبيُّ صلى الله عليه وسلم الصَّلاَةَ ثُمَّ أَمَرَهُ أَنْ يَدْعُوَ بِهَؤُلاَءِ الْكَلِمَاتِ: (اللَّهُمَّ اغْفِرِ لِي، وَارْحَمْنِي، وَاهْدِنِي، وَعَافِنِي وَارْزُقْنِي)",
+        "heading": "من فضل التسبيح والتحميد ، والتهليل ، والتكبير"
+      },
+      "english": {
+        "hadith": "Allāhummaghfir lī, warḥamnī, waḥdinī, wa `āfinī warzuqnī. Whenever anyone accepted Islam, the Prophet (ﷺ) used to teach him how to pray then he would instruct him to invoke Allah with the following words: O Allah forgive me, and have mercy on me and guide me and give me good health and provide for me. Reference: Muslim 4/2073, and in one of Muslim's reports there is the addition: 'For these words combine [the goodness of] this world and the next.'",
+        "heading": "Chapter: Excellence of Tasbih, Tahmid, Tahlil, and Takbir",
+        "narrator": "Whenever anyone accepted Islam, the Prophet (ﷺ) used to teach him how to pray then he would instruct him to invoke Allah with the following words:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 263",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 265,
+      "hadithNumber": "264",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "إِنَّ أَفْضَلَ الدُّعَاءِ (الْحَمْدُ لِلَّهِ)، وَأَفْضَلَ الذِّكْرِ (لاَ إِلَهَ إِلاَّ اللَّهُ)",
+        "heading": "من فضل التسبيح والتحميد ، والتهليل ، والتكبير"
+      },
+      "english": {
+        "hadith": "Alḥamdulillāh and the most excellent words of remembrance are: Lā ilāha illallāh. The most excellent invocation is: Praise is for Allah. and the most excellent words of remembrance are: There is none worthy of worship but Allah. Reference: At-Tirmidhi 5/462, Ibn Majah 2/1249, and Al-Hakim who graded it authentic and Ath-Tbahabi agreed 1/503. See Al-Albani, Sahihul-Jami' As-Saghir 1/362.",
+        "heading": "Chapter: Excellence of Tasbih, Tahmid, Tahlil, and Takbir",
+        "narrator": "The most excellent invocation is:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 264",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 266,
+      "hadithNumber": "265",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "الباقيات الصالحات : (سبحان الله) و(الحمد لله )، و(لا إله إلا الله)، و(الله أكبر) ،و (لا حول ولا قوة إلا بالله).",
+        "heading": "من فضل التسبيح والتحميد ، والتهليل ، والتكبير"
+      },
+      "english": {
+        "hadith": "Subḥānallāh. Walḥamdu lillāh. Wa lā ilāha illallāh Wallāhu Akbar Wa lā ḥawla wa lā quwwata illā billāh. The good deeds which endure are: Glorified is Allah, and The praise is for Allah, and There is none worthy of worship but Allah, and Allah is the Most Great, and There is no power and no might except by Allah. Reference: Ahmad (no. 513) (Ahmad Shakir, ed.) and its chain of narration is authentic. See Majma'uz-Zawa'id 1/297. Ibn Hajar mentions it in Bulughul-Maram saying that Ibn Hibban and Al-Hakim considered it authentic.",
+        "heading": "Chapter: Excellence of Tasbih, Tahmid, Tahlil, and Takbir",
+        "narrator": "The good deeds which endure are:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 265",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 267,
+      "hadithNumber": "266",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "عَنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو رضي الله عنهما قَالَ: رَأَيْتُ النَّبيَّ صلى الله عليه وسلم يَعْقِدُ التَّسْبِيحَ بِيَمِينِهِ.",
+        "heading": "كيف كان النبي ﷺ يسبح ؟"
+      },
+      "english": {
+        "hadith": "\"I saw the Prophet (ﷺ) counting the glorification of his Lord on his right hand.\" Reference: Abu Dawud with a different wording 2/81, and At-Tirmidhi 5/521. See also Al-Albani, Sahihul-Jami'As-Saghir 4/271 (no. 4865).",
+        "heading": "Chapter: How the Prophet ﷺ made tasbeeh",
+        "narrator": "Abdullah bin 'Amr (RA) said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 266",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 268,
+      "hadithNumber": "267",
+      "chapterId": "1",
+      "bookSlug": "hisn",
+      "arabic": {
+        "hadith": "إِذَا كَانَ جُنْحُ اللَّيْلِ – أَوْ أَمْسَيْتُم – فَـكُفُّوا صِبْيانَـكُم، فَإِنَّ الشَّيَاطِينَ تَنْتَشِرُ حِينَئِذٍ، فَإِذَا ذَهَبَ سَاعَةٌ مِنَ اللَّيلِ فَخَلُّوهُمْ، وَأَغْلِقُوا الأَبْوَابَ وَاذْكُرُوا اسْمَ اللَّهِ؛ فَإِنَّ الشَّيطَانَ لاَ يَفْتَحُ بَاباً مُغلَقاً، وَأَوْكُوا قِرَبَكُمْ، وَاذْكُرُوا اسْمَ اللَّهِ، وَخَمِّرُوا آنِيَتَكُم، وَاذْكُرُوا اسْمَ اللَّهِ، وَلَوْ أَنْ تَعْرُضُوا عَلَيْهَا شَيْئاً، وَأَطْفِئُوا مَصَابِيحَكُمْ.",
+        "heading": "من أنواع الخير والآداب الجامعة"
+      },
+      "english": {
+        "hadith": "When night falls, restrain your children (from going out) because at such time the devils spread about. After a period of time has passed, let them be. Shut your doors and mention Allah’s name, for verily the devil does not open a shut door, tie up your water-skins and mention Allah’s name, cover your vessels with anything and mention Allah’s name and put out your lamps. Reference: Al-Bukhari with Al-Fath 10/88 and Muslim 3/1595.",
+        "heading": "Chapter: Comprehensive types of good and manners",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "حصن المسلم",
+        "english": "Fortress of the Muslim (Hisn al-Muslim)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hisn al-Muslim 267",
+      "inBookRef": "",
+      "gradeArabic": ""
+    }
+  ]
+}

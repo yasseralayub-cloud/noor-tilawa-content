@@ -1,0 +1,1015 @@
+{
+  "book": {
+    "slug": "shahwaliullah40",
+    "name": "Forty Hadith of Shah Waliullah Dehlawi",
+    "arabicName": "أربعون شاه ولي الله الدهلوي",
+    "languagePair": "arabic_english",
+    "hadithCount": 40
+  },
+  "page": 1,
+  "perPage": 50,
+  "total": 40,
+  "totalPages": 1,
+  "hadiths": [
+    {
+      "id": 1,
+      "hadithNumber": "1",
+      "chapterId": "1",
+      "bookSlug": "shahwaliullah40",
+      "arabic": {
+        "hadith": "لَیْسَ الْخَبَرُ کَالْمُعَایَنَةِ",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "The report is not like witnessing.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "أربعون شاه ولي الله الدهلوي",
+        "english": "Forty Hadith of Shah Waliullah Dehlawi"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hadith 1, 40 Hadith Shah Waliullah",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 2,
+      "hadithNumber": "2",
+      "chapterId": "1",
+      "bookSlug": "shahwaliullah40",
+      "arabic": {
+        "hadith": "الْحَرْبُ خُدَعَةٌ",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "War is deception.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "أربعون شاه ولي الله الدهلوي",
+        "english": "Forty Hadith of Shah Waliullah Dehlawi"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hadith 2, 40 Hadith Shah Waliullah",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 3,
+      "hadithNumber": "3",
+      "chapterId": "1",
+      "bookSlug": "shahwaliullah40",
+      "arabic": {
+        "hadith": "الْمُسْلِمُ مِرْآةُ الْمُسْلِمِ",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "A Muslim is a mirror of the Muslim.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "أربعون شاه ولي الله الدهلوي",
+        "english": "Forty Hadith of Shah Waliullah Dehlawi"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hadith 3, 40 Hadith Shah Waliullah",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 4,
+      "hadithNumber": "4",
+      "chapterId": "1",
+      "bookSlug": "shahwaliullah40",
+      "arabic": {
+        "hadith": "الْمُسْتَشَارُ مُؤتَمَنٌ",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Someone whose advice is sought is in a position of trust.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "أربعون شاه ولي الله الدهلوي",
+        "english": "Forty Hadith of Shah Waliullah Dehlawi"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hadith 4, 40 Hadith Shah Waliullah",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 5,
+      "hadithNumber": "5",
+      "chapterId": "1",
+      "bookSlug": "shahwaliullah40",
+      "arabic": {
+        "hadith": "الدَّالُّ عَلَی الْخَیْرِ کَفَاعِلِهِ",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "The person guiding (someone) to do a good deed, is like the one performing the good deed.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "أربعون شاه ولي الله الدهلوي",
+        "english": "Forty Hadith of Shah Waliullah Dehlawi"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hadith 5, 40 Hadith Shah Waliullah",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 6,
+      "hadithNumber": "6",
+      "chapterId": "1",
+      "bookSlug": "shahwaliullah40",
+      "arabic": {
+        "hadith": "إِسْتَعِیْنُوْا عَلَی الْحَوَائِجِ بِالْکِتْمَانِ",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Seek help for any needs discreetly.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "أربعون شاه ولي الله الدهلوي",
+        "english": "Forty Hadith of Shah Waliullah Dehlawi"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hadith 6, 40 Hadith Shah Waliullah",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 7,
+      "hadithNumber": "7",
+      "chapterId": "1",
+      "bookSlug": "shahwaliullah40",
+      "arabic": {
+        "hadith": "إِتَّقُوْا النَّارَ وَلَوْ بِشِقِّ تَمْرَةٍ",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Protect yourself from the fire even with a part of a date.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "أربعون شاه ولي الله الدهلوي",
+        "english": "Forty Hadith of Shah Waliullah Dehlawi"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hadith 7, 40 Hadith Shah Waliullah",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 8,
+      "hadithNumber": "8",
+      "chapterId": "1",
+      "bookSlug": "shahwaliullah40",
+      "arabic": {
+        "hadith": "الدُّنْیَا سِجْنُ الْمُؤمِنِ وَ جَنَّةُ الْکَافِرِ",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "The world is the believer’s prison and the disbeliever’s paradise.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "أربعون شاه ولي الله الدهلوي",
+        "english": "Forty Hadith of Shah Waliullah Dehlawi"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hadith 8, 40 Hadith Shah Waliullah",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 9,
+      "hadithNumber": "9",
+      "chapterId": "1",
+      "bookSlug": "shahwaliullah40",
+      "arabic": {
+        "hadith": "الْحَیَاءُ خَیْرٌ کُلُّهُ",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Modesty is entirely good.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "أربعون شاه ولي الله الدهلوي",
+        "english": "Forty Hadith of Shah Waliullah Dehlawi"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hadith 9, 40 Hadith Shah Waliullah",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 10,
+      "hadithNumber": "10",
+      "chapterId": "1",
+      "bookSlug": "shahwaliullah40",
+      "arabic": {
+        "hadith": "عِدَةُ الْمُؤمِنِ کَاَخْذِ الْکَفِّ",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "The word of the believer is like seizing of the hand.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "أربعون شاه ولي الله الدهلوي",
+        "english": "Forty Hadith of Shah Waliullah Dehlawi"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hadith 10, 40 Hadith Shah Waliullah",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 11,
+      "hadithNumber": "11",
+      "chapterId": "1",
+      "bookSlug": "shahwaliullah40",
+      "arabic": {
+        "hadith": "لَا یَحِلُّ لِمُؤمِنٍ اَنْ یَّجُهْرَ أخَاهُ فَوقَ ثَلَاثَةِ أیَّامٍ",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "It is unlawful for a believer to sever relations with his brother for more than three days.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "أربعون شاه ولي الله الدهلوي",
+        "english": "Forty Hadith of Shah Waliullah Dehlawi"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hadith 11, 40 Hadith Shah Waliullah",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 12,
+      "hadithNumber": "12",
+      "chapterId": "1",
+      "bookSlug": "shahwaliullah40",
+      "arabic": {
+        "hadith": "لَیْسَ مِنَّا مَنْ غَشَّنَا",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "He is not one of us who cheats us.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "أربعون شاه ولي الله الدهلوي",
+        "english": "Forty Hadith of Shah Waliullah Dehlawi"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hadith 12, 40 Hadith Shah Waliullah",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 13,
+      "hadithNumber": "13",
+      "chapterId": "1",
+      "bookSlug": "shahwaliullah40",
+      "arabic": {
+        "hadith": "مَا قَلَّ وَكَفَى خَيْرٌ مِمَّا كَثُرَ وَأَلْهَى",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "A little that suffices is better than an abundance that distracts.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "أربعون شاه ولي الله الدهلوي",
+        "english": "Forty Hadith of Shah Waliullah Dehlawi"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hadith 13, 40 Hadith Shah Waliullah",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 14,
+      "hadithNumber": "14",
+      "chapterId": "1",
+      "bookSlug": "shahwaliullah40",
+      "arabic": {
+        "hadith": "الرَّاجِعُ فِيْ هِبَتِهِ کَالرَّاجِعِ فِيْ قَیْئِهِ",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Someone who takes back his gift is like someone who eats his vomit.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "أربعون شاه ولي الله الدهلوي",
+        "english": "Forty Hadith of Shah Waliullah Dehlawi"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hadith 14, 40 Hadith Shah Waliullah",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 15,
+      "hadithNumber": "15",
+      "chapterId": "1",
+      "bookSlug": "shahwaliullah40",
+      "arabic": {
+        "hadith": "الْبَلَاءُ مُوَکِّلٌ بِالْمَنْطِقِ",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Affliction comes from (loose) talk.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "أربعون شاه ولي الله الدهلوي",
+        "english": "Forty Hadith of Shah Waliullah Dehlawi"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hadith 15, 40 Hadith Shah Waliullah",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 16,
+      "hadithNumber": "16",
+      "chapterId": "1",
+      "bookSlug": "shahwaliullah40",
+      "arabic": {
+        "hadith": "النَّاسُ کَأسْنَانِ الْمُشْطِ",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "People are like the teeth of a comb.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "أربعون شاه ولي الله الدهلوي",
+        "english": "Forty Hadith of Shah Waliullah Dehlawi"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hadith 16, 40 Hadith Shah Waliullah",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 17,
+      "hadithNumber": "17",
+      "chapterId": "1",
+      "bookSlug": "shahwaliullah40",
+      "arabic": {
+        "hadith": "الْغِنَى غِنَى النَّفْسِ",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Richness lies in the richness of the soul.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "أربعون شاه ولي الله الدهلوي",
+        "english": "Forty Hadith of Shah Waliullah Dehlawi"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hadith 17, 40 Hadith Shah Waliullah",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 18,
+      "hadithNumber": "18",
+      "chapterId": "1",
+      "bookSlug": "shahwaliullah40",
+      "arabic": {
+        "hadith": "الْسَّعِیْدُ مَنْ وُّعِظَ بِغَیْرِهِ",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "The felicitous person takes lessons from (the actions of) others.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "أربعون شاه ولي الله الدهلوي",
+        "english": "Forty Hadith of Shah Waliullah Dehlawi"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hadith 18, 40 Hadith Shah Waliullah",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 19,
+      "hadithNumber": "19",
+      "chapterId": "1",
+      "bookSlug": "shahwaliullah40",
+      "arabic": {
+        "hadith": "وَ إِنَّ مِنَ الشِّعْرِ لَحِکْمَةً وَاِنَّ مِنَ الْبَیَانِ لَسِحْرًا",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Indeed, in poetry there is wisdom and in eloquence there is magic.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "أربعون شاه ولي الله الدهلوي",
+        "english": "Forty Hadith of Shah Waliullah Dehlawi"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hadith 19, 40 Hadith Shah Waliullah",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 20,
+      "hadithNumber": "20",
+      "chapterId": "1",
+      "bookSlug": "shahwaliullah40",
+      "arabic": {
+        "hadith": "عَفْوُ الْمُلُوْكِ إِبْقَاءٌ لِلْمُلْكِ",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "The king’s pardon preserves the kingdom.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "أربعون شاه ولي الله الدهلوي",
+        "english": "Forty Hadith of Shah Waliullah Dehlawi"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hadith 20, 40 Hadith Shah Waliullah",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 21,
+      "hadithNumber": "21",
+      "chapterId": "1",
+      "bookSlug": "shahwaliullah40",
+      "arabic": {
+        "hadith": "اَلْمَرْءُ مَعَ مَنْ أَحَبَّ",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "A man will be with whom he loves.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "أربعون شاه ولي الله الدهلوي",
+        "english": "Forty Hadith of Shah Waliullah Dehlawi"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hadith 21, 40 Hadith Shah Waliullah",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 22,
+      "hadithNumber": "22",
+      "chapterId": "1",
+      "bookSlug": "shahwaliullah40",
+      "arabic": {
+        "hadith": "مَا هَلَكَ إمْرُؤٌ عَرَفَ قَدْرَهُ",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "A man who knows his worth will not be ruined.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "أربعون شاه ولي الله الدهلوي",
+        "english": "Forty Hadith of Shah Waliullah Dehlawi"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hadith 22, 40 Hadith Shah Waliullah",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 23,
+      "hadithNumber": "23",
+      "chapterId": "1",
+      "bookSlug": "shahwaliullah40",
+      "arabic": {
+        "hadith": "اَلْوَلَدُ لِلْفِرَاشِ وَ لِلْعَاهِرِ الْحَجَرُ",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "The child belongs to the bed and stoning is for the adulterer.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "أربعون شاه ولي الله الدهلوي",
+        "english": "Forty Hadith of Shah Waliullah Dehlawi"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hadith 23, 40 Hadith Shah Waliullah",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 24,
+      "hadithNumber": "24",
+      "chapterId": "1",
+      "bookSlug": "shahwaliullah40",
+      "arabic": {
+        "hadith": "الْیَدُ الْعُلْیَا خَیْرٌ مِّنَ الْیَدِ السُّفْلَی",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "The upper hand is superior to the lower hand.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "أربعون شاه ولي الله الدهلوي",
+        "english": "Forty Hadith of Shah Waliullah Dehlawi"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hadith 24, 40 Hadith Shah Waliullah",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25,
+      "hadithNumber": "25",
+      "chapterId": "1",
+      "bookSlug": "shahwaliullah40",
+      "arabic": {
+        "hadith": "لَا شَکَرَ اللهَ مَنْ لَّا یَشْکُرُ النَّاسَ",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "He does not thank Allah who does not thank people.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "أربعون شاه ولي الله الدهلوي",
+        "english": "Forty Hadith of Shah Waliullah Dehlawi"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hadith 25, 40 Hadith Shah Waliullah",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26,
+      "hadithNumber": "26",
+      "chapterId": "1",
+      "bookSlug": "shahwaliullah40",
+      "arabic": {
+        "hadith": "حُبُّكَ الشَّيْءَ یُعْمِيْ وَ یُصِمُّ",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Your love of something can blind and deafen (you).",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "أربعون شاه ولي الله الدهلوي",
+        "english": "Forty Hadith of Shah Waliullah Dehlawi"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hadith 26, 40 Hadith Shah Waliullah",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27,
+      "hadithNumber": "27",
+      "chapterId": "1",
+      "bookSlug": "shahwaliullah40",
+      "arabic": {
+        "hadith": "جُبِلَتِ الْقُلُوبُ عَلی حُبَّ مَنْ اَحْسَنَ اِلَیْهَا وَ بُغْضِ مَنْ اَسَاءَ اِلَیْهَا",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Hearts are predisposed to love someone who does them good and detest someone who does them harm.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "أربعون شاه ولي الله الدهلوي",
+        "english": "Forty Hadith of Shah Waliullah Dehlawi"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hadith 27, 40 Hadith Shah Waliullah",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 28,
+      "hadithNumber": "28",
+      "chapterId": "1",
+      "bookSlug": "shahwaliullah40",
+      "arabic": {
+        "hadith": "الْتَّائِبُ مِنَ الذَّنْبِ کَمَنْ لَا ذَنْبَ لَهُ",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "One who repents from sin is like someone without sin.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "أربعون شاه ولي الله الدهلوي",
+        "english": "Forty Hadith of Shah Waliullah Dehlawi"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hadith 28, 40 Hadith Shah Waliullah",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 29,
+      "hadithNumber": "29",
+      "chapterId": "1",
+      "bookSlug": "shahwaliullah40",
+      "arabic": {
+        "hadith": "الشَّاهِدُ یَرَی مَا لَا یَرَاهُ الْغَائِبُ",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "The person who actually witnesses an (event) sees that which one who is absent does not.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "أربعون شاه ولي الله الدهلوي",
+        "english": "Forty Hadith of Shah Waliullah Dehlawi"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hadith 29, 40 Hadith Shah Waliullah",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 30,
+      "hadithNumber": "30",
+      "chapterId": "1",
+      "bookSlug": "shahwaliullah40",
+      "arabic": {
+        "hadith": "اِذا جَاءَکُمْ کَرِیْمُ قَوْمٍ فَاَکْرِمُوهُ",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "If the nobleman of a people comes to you, honour him.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "أربعون شاه ولي الله الدهلوي",
+        "english": "Forty Hadith of Shah Waliullah Dehlawi"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hadith 30, 40 Hadith Shah Waliullah",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 31,
+      "hadithNumber": "31",
+      "chapterId": "1",
+      "bookSlug": "shahwaliullah40",
+      "arabic": {
+        "hadith": "الْیَمِینُ الْفَاجِرَةُ تَدَعُ الدِّیَارَ الْبَلَاقِعَ",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "False oaths lay waste to home (lands).",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "أربعون شاه ولي الله الدهلوي",
+        "english": "Forty Hadith of Shah Waliullah Dehlawi"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hadith 31, 40 Hadith Shah Waliullah",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 32,
+      "hadithNumber": "32",
+      "chapterId": "1",
+      "bookSlug": "shahwaliullah40",
+      "arabic": {
+        "hadith": "مَنْ قُتِلَ دُونَ مَالِهِ فَهُوَ شَهِیْدٌ",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Whoever is killed attempting to save his property is a martyr.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "أربعون شاه ولي الله الدهلوي",
+        "english": "Forty Hadith of Shah Waliullah Dehlawi"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hadith 32, 40 Hadith Shah Waliullah",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 33,
+      "hadithNumber": "33",
+      "chapterId": "1",
+      "bookSlug": "shahwaliullah40",
+      "arabic": {
+        "hadith": "الْاَعْمَالُ بِالنِّیَّةِ",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Actions are through intentions.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "أربعون شاه ولي الله الدهلوي",
+        "english": "Forty Hadith of Shah Waliullah Dehlawi"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hadith 33, 40 Hadith Shah Waliullah",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 34,
+      "hadithNumber": "34",
+      "chapterId": "1",
+      "bookSlug": "shahwaliullah40",
+      "arabic": {
+        "hadith": "سَیِّدُ الْقَوْمِ خَادِمُهُمْ",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "The leader of a people is their servant.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "أربعون شاه ولي الله الدهلوي",
+        "english": "Forty Hadith of Shah Waliullah Dehlawi"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hadith 34, 40 Hadith Shah Waliullah",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 35,
+      "hadithNumber": "35",
+      "chapterId": "1",
+      "bookSlug": "shahwaliullah40",
+      "arabic": {
+        "hadith": "خَیْرُ الْأُمُوْرِ أَوْسَطُهَا",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "The best of affairs is that which is balanced.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "أربعون شاه ولي الله الدهلوي",
+        "english": "Forty Hadith of Shah Waliullah Dehlawi"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hadith 35, 40 Hadith Shah Waliullah",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 36,
+      "hadithNumber": "36",
+      "chapterId": "1",
+      "bookSlug": "shahwaliullah40",
+      "arabic": {
+        "hadith": "اَللَّهُمَّ بَارِكْ فِیْ أُمَّتِیْ فِی بُکُوْرِهَا یَوْمَ الْخَمِیْسِ",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "O Allah, bless my nation in its early rising on Thursdays!",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "أربعون شاه ولي الله الدهلوي",
+        "english": "Forty Hadith of Shah Waliullah Dehlawi"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hadith 36, 40 Hadith Shah Waliullah",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 37,
+      "hadithNumber": "37",
+      "chapterId": "1",
+      "bookSlug": "shahwaliullah40",
+      "arabic": {
+        "hadith": "کَادَ الْفَقْرُ أَنْ یَکُوْنَ کُفْرًا",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Poverty can almost turn into disbelief.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "أربعون شاه ولي الله الدهلوي",
+        "english": "Forty Hadith of Shah Waliullah Dehlawi"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hadith 37, 40 Hadith Shah Waliullah",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 38,
+      "hadithNumber": "38",
+      "chapterId": "1",
+      "bookSlug": "shahwaliullah40",
+      "arabic": {
+        "hadith": "الْسَّفَرُ قِطْعَةٌ مِّنَ الْعَذَابِ",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Travelling is a portion of punishment.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "أربعون شاه ولي الله الدهلوي",
+        "english": "Forty Hadith of Shah Waliullah Dehlawi"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hadith 38, 40 Hadith Shah Waliullah",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 39,
+      "hadithNumber": "39",
+      "chapterId": "1",
+      "bookSlug": "shahwaliullah40",
+      "arabic": {
+        "hadith": "خَیْرُ زَّادِ الْتَّقْوَی",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "The best of provision is God-Consciousness (taqwa).",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "أربعون شاه ولي الله الدهلوي",
+        "english": "Forty Hadith of Shah Waliullah Dehlawi"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hadith 39, 40 Hadith Shah Waliullah",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 40,
+      "hadithNumber": "40",
+      "chapterId": "1",
+      "bookSlug": "shahwaliullah40",
+      "arabic": {
+        "hadith": "الْمَجَالِسُ بِالْاَمَانَةِ",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Meetings are under trust.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "أربعون شاه ولي الله الدهلوي",
+        "english": "Forty Hadith of Shah Waliullah Dehlawi"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Hadith 40, 40 Hadith Shah Waliullah",
+      "inBookRef": "",
+      "gradeArabic": ""
+    }
+  ]
+}

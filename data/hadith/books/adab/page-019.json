@@ -1,0 +1,1265 @@
+{
+  "book": {
+    "slug": "adab",
+    "name": "Al-Adab Al-Mufrad",
+    "arabicName": "الأدب المفرد",
+    "languagePair": "arabic_english",
+    "hadithCount": 1326
+  },
+  "page": 19,
+  "perPage": 50,
+  "total": 1326,
+  "totalPages": 27,
+  "hadiths": [
+    {
+      "id": 901,
+      "hadithNumber": "899",
+      "chapterId": "38",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو نُعَيْمٍ، قَالَ‏:‏ حَدَّثَنَا جَعْفَرُ بْنُ بُرْقَانَ، عَنْ يَزِيدَ قَالَ‏:‏ قَالَ ابْنُ عَبَّاسٍ‏:‏ مَا تَعُدُّونَ الْكَرَمَ‏؟‏ وَقَدْ بَيَّنَ اللَّهُ الْكَرَمَ، فَأَكْرَمُكُمْ عِنْدَ اللهِ أَتْقَاكُمْ، مَا تَعُدُّونَ الْحَسَبَ‏؟‏ أَفْضَلُكُمْ حَسَبًا أَحْسَنُكُمْ خُلُقًا‏.‏",
+        "heading": "بَابُ الْحَسَبِ"
+      },
+      "english": {
+        "hadith": "Ibn 'Abbas said, \"What do you reckon to be nobility? Allah has made nobility clear. The noblest of you in the sight of Allah is the one with the greatest taqwa. What do you reckon as lineage? The best of you in lineage is the best of you in character.\"",
+        "heading": "Chapter: Noble descent",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "38",
+        "arabic": "كتاب عاقبة الأمور",
+        "english": "Consequences"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 899",
+      "inBookRef": "Book 38, Hadith 12",
+      "gradeArabic": ""
+    },
+    {
+      "id": 902,
+      "hadithNumber": "900",
+      "chapterId": "38",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ اللهِ قَالَ‏:‏ حَدَّثَنِي اللَّيْثُ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ عَمْرَةَ، عَنْ عَائِشَةَ رَضِيَ اللَّهُ عَنْهَا قَالَتْ‏:‏ سَمِعْتُ النَّبِيَّ صلى الله عليه وسلم يَقُولُ‏:‏ الأرْوَاحُ جُنُودٌ مُجَنَّدَةٌ، فَمَا تَعَارَفَ مِنْهَا ائْتَلَفَ، وَمَا تَنَاكَرَ مِنْهَا اخْتَلَفَ‏.‏",
+        "heading": "بَابُ الأرْوَاحُ جُنُودٌ مُجَنَّدَةٌ"
+      },
+      "english": {
+        "hadith": "'A'isha said, \"I heard the Messenger of Allah, may Allah bless him and grant him peace, say, 'The arwah are a massed army. When they already know each other, they are friendly. When they do not know each other, they disagree.'\"",
+        "heading": "Chapter: The arwah (spirits) are a massed army",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "38",
+        "arabic": "كتاب عاقبة الأمور",
+        "english": "Consequences"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 900",
+      "inBookRef": "Book 38, Hadith 13",
+      "gradeArabic": ""
+    },
+    {
+      "id": 903,
+      "hadithNumber": "901",
+      "chapterId": "38",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ عَبْدِ اللهِ قَالَ‏:‏ حَدَّثَنِي سُلَيْمَانُ بْنُ بِلاَلٍ، عَنْ سُهَيْلٍ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ قَالَ‏:‏ قَالَ رَسُولُ اللهِ صلى الله عليه وسلم‏:‏ الأرْوَاحُ جُنُودٌ مُجَنَّدَةٌ، فَمَا تَعَارَفَ مِنْهَا ائْتَلَفَ، وَمَا تَنَاكَرَ مِنْهَا اخْتَلَفَ‏.‏",
+        "heading": "بَابُ الأرْوَاحُ جُنُودٌ مُجَنَّدَةٌ"
+      },
+      "english": {
+        "hadith": "Abu Hurayra reported that the Messenger of Allah, may Allah bless him and grant him peace, said, \"The spirits are massed armies. Those of them that knew one another are friendly. Those that did not know one another disagree.\"",
+        "heading": "Chapter: The arwah (spirits) are a massed army",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "38",
+        "arabic": "كتاب عاقبة الأمور",
+        "english": "Consequences"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 901",
+      "inBookRef": "Book 38, Hadith 14",
+      "gradeArabic": ""
+    },
+    {
+      "id": 904,
+      "hadithNumber": "902",
+      "chapterId": "38",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا يَحْيَى بْنُ صَالِحٍ الْمِصْرِيُّ، عَنْ إِسْحَاقَ بْنِ يَحْيَى الْكَلْبِيِّ، قَالَ‏:‏ حَدَّثَنَا الزُّهْرِيُّ، قَالَ‏:‏ أَخْبَرَنَا أَبُو سَلَمَةَ بْنُ عَبْدِ الرَّحْمَنِ، أَنَّ أَبَا هُرَيْرَةَ قَالَ‏:‏ سَمِعْتُ النَّبِيَّ صلى الله عليه وسلم يَقُولُ‏:‏ بَيْنَمَا رَاعٍ فِي غَنَمِهِ، عَدَا عَلَيْهِ الذِّئْبُ فَأَخَذَ مِنْهُ شَاةً، فَطَلَبَهُ الرَّاعِي، فَالْتَفَتَ إِلَيْهِ الذِّئْبُ فَقَالَ‏:‏ مَنْ لَهَا يَوْمَ السَّبُعِ‏؟‏ لَيْسَ لَهَا رَاعٍ غَيْرِي، فَقَالَ النَّاسُ‏:‏ سُبْحَانَ اللهِ، فَقَالَ رَسُولُ اللهِ صلى الله عليه وسلم‏:‏ فَإِنِّي أُؤْمِنُ بِذَلِكَ، أَنَا وَأَبُو بَكْرٍ وَعُمَرُ‏.‏",
+        "heading": "بَابُ قَوْلِ الرَّجُلِ عِنْدَ التَّعَجُّبِ‏:‏ سُبْحَانَ اللهِ"
+      },
+      "english": {
+        "hadith": "Abu Hurayra said, \"I heard the Prophet, may Allah bless him and grant him peace, say, 'While a shepherd was tending to his sheep, a wolf came and snatched one of the sheep. The shepherd went after the wolf which turned to him and said, 'Who will look after them on the 'Day of Wild Beasts'? They will have no shepherd but me.' People said, 'Glory be to Allah!' The Messenger of Allah, may Allah bless him and grant him peace, said, 'I believe it - I, Abu Bakr and 'Umar.'\"",
+        "heading": "Chapter: A man saying, \"Glory be to Allah!\" when he is amazed",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "38",
+        "arabic": "كتاب عاقبة الأمور",
+        "english": "Consequences"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 902",
+      "inBookRef": "Book 38, Hadith 15",
+      "gradeArabic": ""
+    },
+    {
+      "id": 905,
+      "hadithNumber": "903",
+      "chapterId": "38",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا آدَمُ، قَالَ‏:‏ حَدَّثَنَا شُعْبَةُ، عَنِ الأَعْمَشِ قَالَ‏:‏ سَمِعْتُ سَعْدَ بْنَ عُبَيْدَةَ يُحَدِّثُ، عَنْ أَبِي عَبْدِ الرَّحْمَنِ السُّلَمِيِّ، عَنْ عَلِيٍّ رَضِيَ اللَّهُ عَنْهُ قَالَ‏:‏ كَانَ النَّبِيُّ صلى الله عليه وسلم فِي جَنَازَةٍ، فَأَخَذَ شَيْئًا فَجَعَلَ يَنْكُتُ بِهِ فِي الأَرْضِ، فَقَالَ‏:‏ مَا مِنْكُمْ مِنْ أَحَدٍ إِلاَّ قَدْ كُتِبَ مَقْعَدُهُ مِنَ النَّارِ، وَمَقْعَدُهُ مِنَ الْجَنَّةِ، قَالُوا‏:‏ يَا رَسُولَ اللهِ، أَفَلاَ نَتَّكِلُ عَلَى كِتَابِنَا، وَنَدَعُ الْعَمَلَ‏؟‏ قَالَ‏:‏ اعْمَلُوا، فَكُلٌّ مُيَسَّرٌ لِمَا خُلِقَ لَهُ، قَالَ‏:‏ أَمَّا مَنْ كَانَ مِنْ أَهْلِ السَّعَادَةِ فَسَيُيَسَّرُ لِعَمَلِ السَّعَادَةِ، وَأَمَّا مَنْ كَانَ مِنْ أَهْلِ الشَّقَاوَةِ فَسَيُيَسَّرُ لِعَمَلِ الشَّقَاوَةِ، ثُمَّ قَرَأَ‏:‏ ‏{‏فَأَمَّا مَنْ أَعْطَى وَاتَّقَى وَصَدَّقَ بِالْحُسْنَى‏}‏‏.‏",
+        "heading": "بَابُ قَوْلِ الرَّجُلِ عِنْدَ التَّعَجُّبِ‏:‏ سُبْحَانَ اللهِ"
+      },
+      "english": {
+        "hadith": "'Ali said, \"The Prophet, may Allah bless him and grant him peace, was in a funeral procession an he picked up something and began to scratch the ground with it. He said, 'There is none of you who does not have his seat written either in the Fire or in the Garden.' They said, 'Messenger of Allah, then should we not rely on what is written for us and abandon action?' 'Act.' he said. 'Every thing is easy if you were created for it.' He added, 'As for someone who is one of the people of happiness, it is easy for him to perform the actions of happiness. As for someone who is one of the people of wretchedness, it is easy for him to perform the actions of wretchedness.' Then he recited, 'As for him who gives out and has taqwa and confirms the Good' (92:5-10)",
+        "heading": "Chapter: A man saying, \"Glory be to Allah!\" when he is amazed",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "38",
+        "arabic": "كتاب عاقبة الأمور",
+        "english": "Consequences"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 903",
+      "inBookRef": "Book 38, Hadith 16",
+      "gradeArabic": ""
+    },
+    {
+      "id": 906,
+      "hadithNumber": "904",
+      "chapterId": "38",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللهِ، قَالَ‏:‏ حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ مُحَمَّدٍ، عَنْ أُسَيْدِ بْنِ أَبِي أُسَيْدٍ، عَنْ أُمِّهِ قَالَتْ‏:‏ قُلْتُ لأَبِي قَتَادَةَ‏:‏ مَا لَكَ لاَ تُحَدِّثُ عَنْ رَسُولِ اللهِ صلى الله عليه وسلم كَمَا يُحَدِّثُ عَنْهُ النَّاسُ‏؟‏ فَقَالَ أَبُو قَتَادَةَ‏:‏ سَمِعْتُ رَسُولَ اللهِ صلى الله عليه وسلم يَقُولُ‏:‏ مَنْ كَذَبَ عَلَيَّ فَلْيُسَهِّلْ لِجَنْبِهِ مَضْجَعًا مِنَ النَّارِ، وَجَعَلَ رَسُولُ اللهِ صلى الله عليه وسلم يَقُولُ ذَلِكَ وَيَمْسَحُ الأرْضَ بِيَدِهِ‏.‏",
+        "heading": "بَابُ مَسْحِ الأَرْضِ بِالْيَدِ"
+      },
+      "english": {
+        "hadith": "Usayd ibn Abi Usayd reported that his mother said, \"I said to Abu Qatada, 'Why don't you relate something from the Messenger of Allah, may Allah bless him and grant him peace?' Abu Qatada said, 'I heard the Messenger of Allah, may Allah bless him and grant him peace, say, \"Whoever tells lies about me, eases the way for himself to a bed in the Fire.\" When the Messenger of Allah, may Allah bless him and grant him peace, said that, he began to wipe his hand on the ground.'\"",
+        "heading": "Chapter: Wiping the ground with the hand",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "38",
+        "arabic": "كتاب عاقبة الأمور",
+        "english": "Consequences"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 904",
+      "inBookRef": "Book 38, Hadith 17",
+      "gradeArabic": ""
+    },
+    {
+      "id": 907,
+      "hadithNumber": "905",
+      "chapterId": "38",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا آدَمُ، قَالَ‏:‏ حَدَّثَنَا شُعْبَةُ، عَنْ قَتَادَةَ قَالَ‏:‏ سَمِعْتُ عُقْبَةَ بْنَ صُهْبَانَ الأَزْدِيَّ يُحَدِّثُ، عَنْ عَبْدِ اللهِ بْنِ مُغَفَّلٍ الْمُزَنِيِّ قَالَ‏:‏ نَهَى رَسُولُ اللهِ صلى الله عليه وسلم عَنِ الْخَذْفِ، وَقَالَ‏:‏ إِنَّهُ لاَ يَقْتُلُ الصَّيْدَ، وَلاَ يُنْكِي الْعَدُوَّ، وَإِنَّهُ يَفْقَأُ الْعَيْنَ، وَيَكْسِرُ السِّنَّ‏.‏",
+        "heading": "بَابُ الْخَذْفِ"
+      },
+      "english": {
+        "hadith": "'Abdullah ibn Mughaffal al-Muzani said, \"The Messenger of Allah, may Allah bless him and grant him peace, forbade slings. He said, 'They do not kill game nor injure the enemy. They gouge the eye and break the teeth.'\"",
+        "heading": "Chapter: Slings",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "38",
+        "arabic": "كتاب عاقبة الأمور",
+        "english": "Consequences"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 905",
+      "inBookRef": "Book 38, Hadith 18",
+      "gradeArabic": ""
+    },
+    {
+      "id": 908,
+      "hadithNumber": "906",
+      "chapterId": "38",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا يَحْيَى بْنُ بُكَيْرٍ، قَالَ‏:‏ حَدَّثَنَا اللَّيْثُ، عَنْ يُونُسَ، عَنِ ابْنِ شِهَابٍ، عَنْ ثَابِتِ بْنِ قَيْسٍ، أَنَّ أَبَا هُرَيْرَةَ قَالَ‏:‏ أَخَذَتِ النَّاسَ الرِّيحُ فِي طَرِيقِ مَكَّةَ، وَعُمَرُ حَاجٌّ، فَاشْتَدَّتْ، فَقَالَ عُمَرُ لِمَنْ حَوْلَهُ‏:‏ مَا الرِّيحُ‏؟‏ فَلَمْ يَرْجِعُوا بِشَيْءٍ، فَاسْتَحْثَثْتُ رَاحِلَتِي فَأَدْرَكْتُهُ، فَقُلْتُ‏:‏ بَلَغَنِي أَنَّكَ سَأَلْتَ عَنِ الرِّيحِ، وَإِنِّي سَمِعْتُ رَسُولَ اللهِ صلى الله عليه وسلم يَقُولُ‏:‏ الرِّيحُ مِنْ رَوْحِ اللهِ، تَأْتِي بِالرَّحْمَةِ، وَتَأْتِي بِالْعَذَابِ، فَلاَ تَسُبُّوهَا، وَسَلُوا اللَّهَ خَيْرَهَا، وَعُوذُوا مِنْ شَرِّهَا‏.‏",
+        "heading": "بَابُ لا تَسُبُّوا الرِّيحَ"
+      },
+      "english": {
+        "hadith": "Abu Hurayra said, \"A fierce wind blew when the people were on the road to Makka while 'Umar was making hajj. 'Umar asked those around him, 'What is the wind?' They did not give any answer. I urged my camel forward and I caught up with him and said, 'I have heard that you asked about the wind. I heard the Messenger of Allah, may Allah bless him and grant him peace, say, \"The wind (reeh) is from the mercy (ruh) of Allah. It brings mercy and it brings punishment. Do not curse it. Ask Allah for the good of it and seek refuge from its evil.\"'\"",
+        "heading": "Chapter: Do not curse the wind",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "38",
+        "arabic": "كتاب عاقبة الأمور",
+        "english": "Consequences"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 906",
+      "inBookRef": "Book 38, Hadith 19",
+      "gradeArabic": ""
+    },
+    {
+      "id": 909,
+      "hadithNumber": "907",
+      "chapterId": "39",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا إِسْمَاعِيلُ قَالَ‏:‏ حَدَّثَنِي مَالِكٌ، عَنْ صَالِحِ بْنِ كَيْسَانَ، عَنْ عُبَيْدِ اللهِ بْنِ عَبْدِ اللهِ بْنِ عُتْبَةَ بْنِ مَسْعُودٍ، عَنْ زَيْدِ بْنِ خَالِدٍ الْجُهَنِيِّ، أَنَّهُ قَالَ‏:‏ صَلَّى لَنَا رَسُولُ اللهِ صلى الله عليه وسلم صَلاَةَ الصُّبْحِ بِالْحُدَيْبِيَةِ عَلَى أَثَرِ سَمَاءٍ كَانَتْ مِنَ اللَّيْلَةِ، فَلَمَّا انْصَرَفَ النَّبِيُّ صلى الله عليه وسلم أَقْبَلَ عَلَى النَّاسِ فَقَالَ‏:‏ هَلْ تَدْرُونَ مَاذَا قَالَ رَبُّكُمْ‏؟‏ قَالُوا‏:‏ اللَّهُ وَرَسُولُهُ أَعْلَمُ، قَالَ‏:‏ أَصْبَحَ مِنْ عِبَادِي مُؤْمِنٌ بِي وَكَافِرٌ، فَأَمَّا مَنْ قَالَ‏:‏ مُطِرْنَا بِفَضْلِ اللهِ وَرَحْمَتِهِ، فَذَلِكَ مُؤْمِنٌ بِي كَافِرٌ بِالْكَوْكَبِ، وَأَمَّا مَنْ قَالَ‏:‏ بِنَوْءِ كَذَا وَكَذَا، فَذَلِكَ كَافِرٌ بِي، مُؤْمِنٌ بِالْكَوْكَبِ‏.‏",
+        "heading": "بَابُ قَوْلِ الرَّجُلِ‏:‏ مُطِرْنَا بِنَوْءِ كَذَا وَكَذَا"
+      },
+      "english": {
+        "hadith": "Zayd ibn Khalid al-Juhani said, \"The Messenger of Allah, may Allah bless him and grant him peace, led us in the Subh prayer at Hudaybiyya after it had rained on us during the night. When he finished, he faced the people and said, 'Do you know what your Lord has said?' They replied, 'Allah and His Messenger know best.' He said, 'This morning My slaves have become divided up into believers and unbelievers. Those who said, \"We had rain by the favour and mercy of Allah,\" believe in Me and reject the stars. Those who said that it was because of a certain star, disbelieve in Me and believe in the stars.\"'\"",
+        "heading": "Chapter: Someone's words, \"We have been given rain by the rising of such-and-such and such-and-such (a star)\"",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "39",
+        "arabic": "كتاب الطيرة",
+        "english": "Omens"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 907",
+      "inBookRef": "Book 39, Hadith 1",
+      "gradeArabic": ""
+    },
+    {
+      "id": 910,
+      "hadithNumber": "908",
+      "chapterId": "39",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مَكِّيُّ بْنُ إِبْرَاهِيمَ، قَالَ‏:‏ أَخْبَرَنَا ابْنُ جُرَيْجٍ، عَنْ عَطَاءٍ، عَنْ عَائِشَةَ رَضِيَ اللَّهُ عَنْهَا قَالَتْ‏:‏ كَانَ النَّبِيُّ صلى الله عليه وسلم إِذَا رَأَى مَخِيلَةً دَخَلَ وَخَرَجَ، وَأَقْبَلَ وَأَدْبَرَ، وَتَغَيَّرَ وَجْهُهُ، فَإِذَا مَطَرَتِ السَّمَاءُ سُرِّيَ، فَعَرَّفَتْهُ عَائِشَةُ ذَلِكَ، فَقَالَ النَّبِيُّ صلى الله عليه وسلم‏:‏ وَمَا أَدْرِي لَعَلَّهُ كَمَا قَالَ اللَّهُ عَزَّ وَجَلَّ‏:‏ ‏{‏فَلَمَّا رَأَوْهُ عَارِضًا مُسْتَقْبِلَ أَوْدِيَتِهِمْ‏}‏‏.‏",
+        "heading": "بَابُ مَا يَقُولُ الرَّجُلُ إِذَا رَأَى غَيْمًا"
+      },
+      "english": {
+        "hadith": "'When they saw it as a storm cloud advancing on their valleys...' (46:24)\"",
+        "heading": "Chapter: What someone says when he sees clouds",
+        "narrator": "'A'isha said, \"When the Prophet, may Allah bless him and grant him peace, saw a cloud in the sky, he would get up and down and walk to and fro, and his face would change colour. When it rained, that would leave him.\" When A'isha commented on that, the Prophet, may Allah bless him and grant him peace, said, \"I do not know. Perhaps it will be as Allah Almighty says:"
+      },
+      "chapter": {
+        "number": "39",
+        "arabic": "كتاب الطيرة",
+        "english": "Omens"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 908",
+      "inBookRef": "Book 39, Hadith 2",
+      "gradeArabic": ""
+    },
+    {
+      "id": 911,
+      "hadithNumber": "909",
+      "chapterId": "39",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو نُعَيْمٍ الْفَضْلُ، عَنْ سُفْيَانَ، عَنْ سَلَمَةَ بْنِ كُهَيْلٍ، عَنْ عِيسَى بْنِ عَاصِمٍ، عَنْ زِرِّ بْنِ حُبَيْشٍ، عَنْ عَبْدِ اللهِ، قَالَ‏:‏ قَالَ النَّبِيُّ صلى الله عليه وسلم‏:‏ الطِّيَرَةُ شِرْكٌ، وَمَا مِنَّا، وَلَكِنَّ اللَّهَ يُذْهِبُهُ بِالتَّوَكُّلِ‏.‏",
+        "heading": "بَابُ مَا يَقُولُ الرَّجُلُ إِذَا رَأَى غَيْمًا"
+      },
+      "english": {
+        "hadith": "'Abdullah ibn Mas'ud reported that the Prophet, may Allah bless him and grant him peace, said, \"Paying attention to the bad omen (tayyara) is association (shirk). It has nothing to do with us. Allah will remove it by reliance on Him.\"",
+        "heading": "Chapter: What someone says when he sees clouds",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "39",
+        "arabic": "كتاب الطيرة",
+        "english": "Omens"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 909",
+      "inBookRef": "Book 39, Hadith 3",
+      "gradeArabic": ""
+    },
+    {
+      "id": 912,
+      "hadithNumber": "910",
+      "chapterId": "39",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا الْحَكَمُ بْنُ نَافِعٍ، قَالَ‏:‏ أَخْبَرَنَا شُعَيْبٌ، يَعْنِي‏:‏ عَنِ الزُّهْرِيِّ قَالَ‏:‏ أَخْبَرَنِي عُبَيْدُ اللهِ بْنُ عَبْدِ اللهِ بْنِ عُتْبَةَ، أَنَّ أَبَا هُرَيْرَةَ قَالَ‏:‏ سَمِعْتُ النَّبِيَّ صلى الله عليه وسلم يَقُولُ‏:‏ لاَ طِيَرَةَ، وَخَيْرُهَا الْفَأْلُ، قَالُوا‏:‏ وَمَا الْفَأْلُ‏؟‏ قَالَ‏:‏ كَلِمَةٌ صَالِحَةٌ يَسْمَعُهَا أَحَدُكُمْ‏.‏",
+        "heading": "بَابُ الطِّيَرَةِ"
+      },
+      "english": {
+        "hadith": "Abu Hurayra heard the Prophet, may Allah bless him and grant him peace, say, \"Bad omens. The best of that is the good omen. They asked, \"What is the good omen?\" \"A good word which one of you hears,\" he replied.",
+        "heading": "Chapter: The bad omen (tayyara)",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "39",
+        "arabic": "كتاب الطيرة",
+        "english": "Omens"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 910",
+      "inBookRef": "Book 39, Hadith 4",
+      "gradeArabic": ""
+    },
+    {
+      "id": 913,
+      "hadithNumber": "911",
+      "chapterId": "39",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا حَجَّاجٌ، وَآدَمُ، قَالاَ‏:‏ حَدَّثَنَا حَمَّادُ بْنُ سَلَمَةَ، عَنْ عَاصِمٍ، عَنْ زِرٍّ، عَنْ عَبْدِ اللهِ بْنِ مَسْعُودٍ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ‏:‏ عُرِضَتْ عَلَيَّ الأُمَمُ بِالْمَوْسِمِ أَيَّامَ الْحَجِّ، فَأَعْجَبَنِي كَثْرَةُ أُمَّتِي، قَدْ مَلَأُوا السَّهْلَ وَالْجَبَلَ، قَالُوا‏:‏ يَا مُحَمَّدُ، أَرَضِيتَ‏؟‏ قَالَ‏:‏ نَعَمْ، أَيْ رَبِّ، قَالَ‏:‏ فَإِنَّ مَعَ هَؤُلاَءِ سَبْعِينَ أَلْفًا يَدْخُلُونَ الْجَنَّةَ بِغَيْرِ حِسَابٍ، وَهُمُ الَّذِينَ لاَ يَسْتَرْقُونَ وَلاَ يَكْتَوُونَ، وَلاَ يَتَطَيَّرُونَ، وَعَلَى رَبِّهِمْ يَتَوَكَّلُونَ، قَالَ عُكَّاشَةُ‏:‏ فَادْعُ اللَّهَ أَنْ يَجْعَلَنِي مِنْهُمْ، قَالَ‏:‏ اللَّهُمَّ اجْعَلْهُ مِنْهُمْ، فَقَالَ رَجُلٌ آخَرُ‏:‏ ادْعُ اللَّهَ يَجْعَلَنِي مِنْهُمْ، قَالَ‏:‏ سَبَقَكَ بِهَا عُكَّاشَةُ‏.‏",
+        "heading": "بَابُ فَضْلِ مَنْ لَمْ يَتَطَيَّرْ"
+      },
+      "english": {
+        "hadith": "'Abdullah ibn Mas'ud reported that the Messenger of Allah, may Allah bless him and grant him peace, said, \"The nations were presented to me on the Festival in the days of hajj, and I was astonished at the great number of my community. They filled the plains and mountains.\" They said, \"Muhammad, are you content?\" \"Yes, O Lord!\" he said. He said, \"In addition to these people there are seventy thousand who will enter the Garden without any reckoning. They are those who do not use charms nor cauterise themselves nor seek omens and who rely on their Lord.\" 'Ukkasha exclaimed, \"Ask Allah to place me among them!\" Then another man said, \"Ask Allah to put me among them!\" The Prophet said, \"'Ukkasha has beaten you to it.\"",
+        "heading": "Chapter: The excellence of someone who does not take note of omens",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "39",
+        "arabic": "كتاب الطيرة",
+        "english": "Omens"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 911",
+      "inBookRef": "Book 39, Hadith 5",
+      "gradeArabic": ""
+    },
+    {
+      "id": 914,
+      "hadithNumber": "912",
+      "chapterId": "39",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا إِسْمَاعِيلُ قَالَ‏:‏ حَدَّثَنِي ابْنُ أَبِي الزِّنَادِ، عَنْ عَلْقَمَةَ، عَنْ أُمِّهِ، عَنْ عَائِشَةَ، أَنَّهَا كَانَتْ تُؤْتَى بِالصِّبْيَانِ إِذَا وُلِدُوا، فَتَدْعُو لَهُمْ بِالْبَرَكَةِ، فَأُتِيَتْ بِصَبِيٍّ، فَذَهَبَتْ تَضَعُ وِسَادَتَهُ، فَإِذَا تَحْتَ رَأْسِهِ مُوسَى، فَسَأَلَتْهُمْ عَنِ الْمُوسَى، فَقَالُوا‏:‏ نَجْعَلُهَا مِنَ الْجِنِّ، فَأَخَذَتِ الْمُوسَى فَرَمَتْ بِهَا، وَنَهَتْهُمْ عَنْهَا وَقَالَتْ‏:‏ إِنَّ رَسُولَ اللهِ صلى الله عليه وسلم كَانَ يَكْرَهُ الطِّيَرَةَ وَيُبْغِضُهَا، وَكَانَتْ عَائِشَةُ تَنْهَى عَنْهَا‏.‏",
+        "heading": "بَابُ الطِّيَرَةِ مِنَ الْجِنِّ"
+      },
+      "english": {
+        "hadith": "'Alqama reported that 'A'isha used to go to children when they were born and make supplication for them. She came to a child and removed its pillow and found a straight razor under his head. She asked about the razor and they said, \"We put it there against the jinn. She took the razor, threw it away and forbade them to use it. She said that the Messenger of Allah, may Allah bless him and grant him peace, disliked and hated seeing bad omens in things. She forbade doing that.",
+        "heading": "Chapter: Bad omens taken from the jinn",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "39",
+        "arabic": "كتاب الطيرة",
+        "english": "Omens"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 912",
+      "inBookRef": "Book 39, Hadith 6",
+      "gradeArabic": ""
+    },
+    {
+      "id": 915,
+      "hadithNumber": "913",
+      "chapterId": "39",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُسْلِمٌ، قَالَ‏:‏ حَدَّثَنَا هِشَامٌ، قَالَ‏:‏ حَدَّثَنَا قَتَادَةُ، عَنْ أَنَسٍ، عَنِ النَّبِيِّ صلى الله عليه وسلم‏:‏ لاَ عَدْوَى، وَلاَ طِيَرَةَ، وَيُعْجِبُنِي الْفَأْلُ الصَّالِحُ، الْكَلِمَةُ الْحَسَنَةُ‏.‏",
+        "heading": "بَابُ الْفَأْلِ"
+      },
+      "english": {
+        "hadith": "Anas reported that the Prophet, may Allah bless him and grant him peace, said, \"There is no infection* and there are no bad omens, although I am pleased by a good omen - a good word.\"\n* The majority of scholars interpret this to mean that these things in and of themselves do not transmit or cause harm through supernatural or hidden means but that Allah is ultimately in control and any fearful superstition around these is false.",
+        "heading": "Chapter: Good Omens",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "39",
+        "arabic": "كتاب الطيرة",
+        "english": "Omens"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 913",
+      "inBookRef": "Book 39, Hadith 7",
+      "gradeArabic": ""
+    },
+    {
+      "id": 916,
+      "hadithNumber": "914",
+      "chapterId": "39",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ اللهِ بْنُ مُحَمَّدٍ، قَالَ‏:‏ حَدَّثَنَا أَبُو عَامِرٍ، قَالَ‏:‏ حَدَّثَنَا ابْنُ الْمُبَارَكِ، عَنْ يَحْيَى بْنِ أَبِي كَثِيرٍ قَالَ‏:‏ حَدَّثَنِي حَيَّةُ التَّمِيمِيُّ، أَنَّ أَبَاهُ أَخْبَرَهُ، أَنَّهُ سَمِعَ النَّبِيَّ صلى الله عليه وسلم يَقُولُ‏:‏ لاَ شَيْءَ فِي الْهَامِّ، وَأَصْدَقُ الطِّيَرَةِ الْفَأْلُ، وَالْعَيْنُ حَقٌّ‏.‏",
+        "heading": "بَابُ الْفَأْلِ"
+      },
+      "english": {
+        "hadith": "Hiba at-Tamimi related from his father that he heard the Prophet, may Allah bless him and grant him peace, said, \"There is no avenging spirit (hama*), and the most truthful of omens is the good omen. The Evil Eye is a reality.\"",
+        "heading": "Chapter: Good Omens",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "39",
+        "arabic": "كتاب الطيرة",
+        "english": "Omens"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 914",
+      "inBookRef": "Book 39, Hadith 8",
+      "gradeArabic": ""
+    },
+    {
+      "id": 917,
+      "hadithNumber": "915",
+      "chapterId": "39",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا إِبْرَاهِيمُ بْنُ الْمُنْذِرِ، عَنْ مَعْنِ بْنِ عِيسَى قَالَ‏:‏ حَدَّثَنِي عَبْدُ اللهِ بْنُ مُؤَمَّلٍ، عَنْ أَبِيهِ، عَنْ عَبْدِ اللهِ بْنِ السَّائِبِ، أَنَّ النَّبِيَّ صلى الله عليه وسلم عَامَ الْحُدَيْبِيَةِ، حِينَ ذَكَرَ عُثْمَانُ بْنُ عَفَّانَ أَنَّ سُهَيْلاً قَدْ أَرْسَلَهُ إِلَيْهِ قَوْمُهُ، فَصَالَحُوهُ عَلَى أَنْ يَرْجِعَ عَنْهُمْ هَذَا الْعَامَ، وَيُخَلُّوهَا لَهُمْ قَابِلَ ثَلاَثَةٍ، فَقَالَ النَّبِيُّ صلى الله عليه وسلم حِينَ أَتَى فَقِيلَ‏:‏ أَتَى سُهَيْلٌ‏:‏ سَهَّلَ اللَّهُ أَمْرَكُمْ وَكَانَ عَبْدُ اللهِ بْنُ السَّائِبِ أَدْرَكَ النَّبِيَّ صلى الله عليه وسلم‏.‏",
+        "heading": "بَابُ التَّبَرُّكِ بِالاسْمِ الْحَسَنِ"
+      },
+      "english": {
+        "hadith": "'Abdullah ibn as-Sa'ib reported that in the year of al-Hudaybiyya, when 'Uthman ibn 'Affan told the Prophet, may Allah bless him and grant him peace, that Suhayl had been sent to him by his people to make a truce with them on the basis that, provided that he leave them this year, they would leave Makka empty for him for three days. When 'Uthman came and the Prophet, may Allah bless him and grant him peace, was told, \"Suhayl has come,\" he said, \"Allah has made our business easy (sahhala).\"",
+        "heading": "Chapter: Seeing blessing in a good name",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "39",
+        "arabic": "كتاب الطيرة",
+        "english": "Omens"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 915",
+      "inBookRef": "Book 39, Hadith 9",
+      "gradeArabic": ""
+    },
+    {
+      "id": 918,
+      "hadithNumber": "916",
+      "chapterId": "39",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا إِسْمَاعِيلُ قَالَ‏:‏ حَدَّثَنِي مَالِكٌ، عَنِ ابْنِ شِهَابٍ، عَنْ حَمْزَةَ، وَسَالِمٍ ابْنَيْ عَبْدِ اللهِ بْنِ عُمَرَ، عَنْ عَبْدِ اللهِ بْنِ عُمَرَ، أَنَّ رَسُولَ اللهِ صلى الله عليه وسلم قَالَ‏:‏ الشُّؤْمُ فِي الدَّارِ، وَالْمَرْأَةِ، وَالْفَرَسِ‏.‏",
+        "heading": "بَابُ الشُّؤْمِ فِي الْفَرَسِ"
+      },
+      "english": {
+        "hadith": "'Abdullah ibn 'Umar reported that the Messenger of Allah, may Allah bless him and grant him peace, said, \"Bad luck can be found in houses, women and horses.\"",
+        "heading": "Chapter: Bad luck in horses",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "39",
+        "arabic": "كتاب الطيرة",
+        "english": "Omens"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 916",
+      "inBookRef": "Book 39, Hadith 10",
+      "gradeArabic": ""
+    },
+    {
+      "id": 919,
+      "hadithNumber": "917",
+      "chapterId": "39",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا إِسْمَاعِيلُ قَالَ‏:‏ حَدَّثَنِي مَالِكٌ، عَنْ أَبِي حَازِمِ بْنِ دِينَارٍ، عَنْ سَهْلِ بْنِ سَعْدٍ، أَنَّ رَسُولَ اللهِ صلى الله عليه وسلم قَالَ‏:‏ إِنْ كَانَ الشُّؤْمُ فِي شَيْءٍ، فَفِي الْمَرْأَةِ، وَالْفَرَسِ، وَالْمَسْكَنِ‏.‏",
+        "heading": "بَابُ الشُّؤْمِ فِي الْفَرَسِ"
+      },
+      "english": {
+        "hadith": "Sahl ibn Sa'd said, \"If there is bad luck in anything, it is in houses, women and horses.\"",
+        "heading": "Chapter: Bad luck in horses",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "39",
+        "arabic": "كتاب الطيرة",
+        "english": "Omens"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 917",
+      "inBookRef": "Book 39, Hadith 11",
+      "gradeArabic": ""
+    },
+    {
+      "id": 920,
+      "hadithNumber": "918",
+      "chapterId": "39",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عُبَيْدُ اللهِ بْنُ سَعِيدٍ يَعْنِي أَبَا قُدَامَةَ، قَالَ‏:‏ حَدَّثَنَا بِشْرُ بْنُ عُمَرَ الزَّهْرَانِيُّ، قَالَ‏:‏ حَدَّثَنَا عِكْرِمَةُ بْنُ عَمَّارٍ، عَنْ إِسْحَاقَ بْنِ عَبْدِ اللهِ، عَنْ أَنَسِ بْنِ مَالِكٍ قَالَ‏:‏ قَالَ رَجُلٌ‏:‏ يَا رَسُولَ اللهِ، إِنَّا كُنَّا فِي دَارٍ كَثُرَ فِيهَا عَدَدُنَا، وَكَثُرَ فِيهَا أَمْوَالُنَا، فَتَحَوَّلْنَا إِلَى دَارٍ أُخْرَى، فَقَلَّ فِيهَا عَدَدُنَا، وَقَلَّتْ فِيهَا أَمْوَالُنَا‏؟‏ قَالَ رَسُولُ اللهِ صلى الله عليه وسلم‏:‏ رُدَّهَا، أَوْ دَعُوهَا، وَهِيَ ذَمِيمَةٌ‏.‏",
+        "heading": "بَابُ الشُّؤْمِ فِي الْفَرَسِ"
+      },
+      "english": {
+        "hadith": "Anas ibn Malik said, \"A man said, 'Messenger of Allah, we were in a house and there were a large number of us and we had a lot of property in it. Then we moved to another house and our numbers decreased and our property became less in it (the new house).' The Messenger of Allah, may Allah bless him and grant him peace, said, \"Go back to it (the first house) or leave it (the second house) - it is bad.'\"",
+        "heading": "Chapter: Bad luck in horses",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "39",
+        "arabic": "كتاب الطيرة",
+        "english": "Omens"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 918",
+      "inBookRef": "Book 39, Hadith 12",
+      "gradeArabic": ""
+    },
+    {
+      "id": 921,
+      "hadithNumber": "919",
+      "chapterId": "40",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا آدَمُ، قَالَ‏:‏ حَدَّثَنَا ابْنُ أَبِي ذِئْبٍ، قَالَ‏:‏ حَدَّثَنَا سَعِيدٌ الْمَقْبُرِيُّ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ‏:‏ إِنَّ اللَّهَ يُحِبُّ الْعُطَاسَ، وَيَكْرَهُ التَّثَاؤُبَ، فَإِذَا عَطَسَ فَحَمِدَ اللَّهَ فَحَقٌّ عَلَى كُلِّ مُسْلِمٍ سَمِعَهُ أَنْ يُشَمِّتَهُ، وَأَمَّا التَّثَاؤُبُ فَإِنَّمَا هُوَ مِنَ الشَّيْطَانِ، فَلْيَرُدَّهُ مَا اسْتَطَاعَ، فَإِذَا قَالَ‏:‏ هَاهْ، ضَحِكَ مِنْهُ الشَّيْطَانُ‏.‏",
+        "heading": "بَابُ الْعُطَاسِ"
+      },
+      "english": {
+        "hadith": "Abu Hurayra reported that the Prophet, may Allah bless him and grant him peace, said, \"Allah loves sneezing and hates yawning. When one of you sneezes and praises Allah Almighty, it is a duty for every Muslim who hears him to say to him, 'May Allah have mercy on you.' Yawning comes from Shaytan. When one of you yawns, he should control it as much as possible. When a man says, 'Aawh!,' Shaytan laughs at him.\"",
+        "heading": "Chapter: The Sneeze",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "40",
+        "arabic": "كتاب الْعُطَاسَ والتثاؤب",
+        "english": "Sneezing and Yawning"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 919",
+      "inBookRef": "Book 40, Hadith 1",
+      "gradeArabic": ""
+    },
+    {
+      "id": 922,
+      "hadithNumber": "920",
+      "chapterId": "40",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُوسَى، عَنْ أَبِي عَوَانَةَ، عَنْ عَطَاءٍ، عَنْ سَعِيدِ بْنِ جُبَيْرٍ، عَنِ ابْنِ عَبَّاسٍ قَالَ‏:‏ إِذَا عَطَسَ أَحَدُكُمْ فَقَالَ‏:‏ الْحَمْدُ لِلَّهِ، قَالَ الْمَلَكُ‏:‏ رَبَّ الْعَالَمِينَ، فَإِذَا قَالَ‏:‏ رَبَّ الْعَالَمِينَ، قَالَ الْمَلَكُ‏:‏ يَرْحَمُكَ اللَّهُ‏.‏",
+        "heading": "بَابُ مَا يَقُولُ إِذَا عَطَسَ"
+      },
+      "english": {
+        "hadith": "Ibn 'Abbas said, \"When one of you sneezes and says, 'Praise be to Allah,' the angel says, 'The Lord of the Worlds.' When you say, 'The Lord of the Worlds,' the angel says, 'May Allah have mercy on you.'\"",
+        "heading": "Chapter: What to say when you sneeze",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "40",
+        "arabic": "كتاب الْعُطَاسَ والتثاؤب",
+        "english": "Sneezing and Yawning"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 920",
+      "inBookRef": "Book 40, Hadith 2",
+      "gradeArabic": ""
+    },
+    {
+      "id": 923,
+      "hadithNumber": "921",
+      "chapterId": "40",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُوسَى بْنُ إِسْمَاعِيلَ، قَالَ‏:‏ حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ أَبِي سَلَمَةَ، قَالَ‏:‏ حَدَّثَنَا عَبْدُ اللهِ بْنُ دِينَارٍ، عَنْ أَبِي صَالِحٍ السَّمَّانِ، عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ‏:‏ إِذَا عَطَسَ فَلْيَقُلِ‏:‏ الْحَمْدُ لِلَّهِ، فَإِذَا قَالَ فَلْيَقُلْ لَهُ أَخُوهُ أَوْ صَاحِبُهُ‏:‏ يَرْحَمُكَ اللَّهُ، فَإِذَا قَالَ لَهُ‏:‏ يَرْحَمُكَ اللَّهُ فَلْيَقُلْ‏:‏ يَهْدِيكَ اللَّهُ وَيُصْلِحُ بَالَكَ‏.‏ قال أبو عبد الله: أثبت ما يروى في هذا الباب هذا الحديث الذي يروى عن ابي صالح السمان.",
+        "heading": "بَابُ مَا يَقُولُ إِذَا عَطَسَ"
+      },
+      "english": {
+        "hadith": "Abu Hurayra reported that the Prophet, may Allah bless him and grant him peace, said, \"When one of you sneezes, he should say, 'Praise be to Allah,' and his brother or companion should say to him, 'May Allah have mercy on you.' Then he should say, 'May Allah guide you and put your affairs in order.'\"",
+        "heading": "Chapter: What to say when you sneeze",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "40",
+        "arabic": "كتاب الْعُطَاسَ والتثاؤب",
+        "english": "Sneezing and Yawning"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 921",
+      "inBookRef": "Book 40, Hadith 3",
+      "gradeArabic": ""
+    },
+    {
+      "id": 924,
+      "hadithNumber": "922",
+      "chapterId": "40",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ سَلامٍ، قَالَ‏:‏ أَخْبَرَنَا الْفَزَارِيُّ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ زِيَادِ بْنِ أَنْعُمٍ الإِفْرِيقِيِّ قَالَ‏:‏ حَدَّثَنِي أَبِي، أَنَّهُمْ كَانُوا غُزَاةً فِي الْبَحْرِ زَمَنَ مُعَاوِيَةَ، فَانْضَمَّ مَرْكَبُنَا إِلَى مَرْكَبِ أَبِي أَيُّوبَ الأَنْصَارِيِّ، فَلَمَّا حَضَرَ غَدَاؤُنَا أَرْسَلْنَا إِلَيْهِ، فَأَتَانَا فَقَالَ‏:‏ دَعَوْتُمُونِي وَأَنَا صَائِمٌ، فَلَمْ يَكُنْ لِي بُدٌّ مِنْ أَنْ أُجِيبَكُمْ، لأَنِّي سَمِعْتُ رَسُولَ اللهِ صلى الله عليه وسلم يَقُولُ‏:‏ إِنَّ لِلْمُسْلِمِ عَلَى أَخِيهِ سِتَّ خِصَالٍ وَاجِبَةٍ، إِنْ تَرَكَ مِنْهَا شَيْئًا فَقَدْ تَرَكَ حَقًّا وَاجِبًا لأَخِيهِ عَلَيْهِ‏:‏ يُسَلِّمُ عَلَيْهِ إِذَا لَقِيَهُ، وَيُجِيبُهُ إِذَا دَعَاهُ، وَيُشَمِّتُهُ إِذَا عَطَسَ، وَيَعُودُهُ إِذَا مَرِضَ، وَيَحْضُرُهُ إِذَا مَاتَ، وَيَنْصَحُهُ إِذَا اسْتَنْصَحَهُ‏.‏ قَالَ : وَكَانَ مَعَنَا رَجُلٌ مَزَّاحٌ يَقُولُ لِرَجُلٍ أَصَابَ طَعَامَنَا : جَزَاكَ اللَّهُ خَيْرًا وَبِرًّا ، فَغَضِبَ عَلَيْهِ حِينَ أَكْثَرَ عَلَيْهِ ، فَقَالَ لِأَبِي أَيُّوبَ : مَا تَرَى فِي رَجُلٍ إِذَا قُلْتُ لَهُ : جَزَاكَ اللَّهُ خَيْرًا وَبِرًّا ، غَضِبَ وَشَتَمَنِي ؟ فَقَالَ أَبُو أَيُّوبَ : إِنَّا كُنَّا نَقُولُ : إِنَّ مَنْ لَمْ يُصْلِحْهُ الْخَيْرُ أَصْلَحْهُ الشَّرُّ ، فَاقْلِبْ عَلَيْهِ ، فَقَالَ لَهُ حِينَ أَتَاهُ : جَزَاكَ اللَّهُ شَرًّا وَعَرًّا ، فَضَحِكَ وَرَضِيَ وَقَالَ : مَا تَدَعُ مُزَاحَكَ ، فَقَالَ الرَّجُلُ : جَزَى اللَّهُ أَبَا أَيُّوبَ الْأَنْصَارِيَّ خَيْرًا",
+        "heading": "بَابُ تَشْمِيتِ الْعَاطِسِ"
+      },
+      "english": {
+        "hadith": "'Abdu'r-Rahman ibn Ziyad ibn An'am al-Ifriqi said, \"My father told me that they were taking part in a sea raid in the time of Mu'awiya. He said, 'Our ship was right up against the ship of Abu Ayyub al-Ansari. When it was time for our midday meal, we invited him and he came over. He said, \"You invited me, but even though I am fasting, I cannot avoid accepting your invitation because I heard the Messenger of Allah, may Allah bless him and grant him peace, say, 'A Muslim owes six things to his brother. If he neglects any of them, he has neglected an obligatory duty owed to his brother. He should return his greeting when he greets him. He should accept when he gives him an invitation. He should ask for mercy on him when he sneezes. He should give him good counsel when he asks him for advice.'\"'\"",
+        "heading": "Chapter: Wishing mercy on the sneezer",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "40",
+        "arabic": "كتاب الْعُطَاسَ والتثاؤب",
+        "english": "Sneezing and Yawning"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 922",
+      "inBookRef": "Book 40, Hadith 4",
+      "gradeArabic": ""
+    },
+    {
+      "id": 925,
+      "hadithNumber": "923",
+      "chapterId": "40",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ عَبْدِ اللهِ، قَالَ‏:‏ حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، قَالَ‏:‏ حَدَّثَنَا عَبْدُ الْحَمِيدِ بْنُ جَعْفَرٍ قَالَ‏:‏ حَدَّثَنِي أَبِي، عَنْ حَكِيمِ بْنِ أَفْلَحَ، عَنِ ابْنِ مَسْعُودٍ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ‏:‏ أَرْبَعٌ لِلْمُسْلِمِ عَلَى الْمُسْلِمِ‏:‏ يَعُودُهُ إِذَا مَرِضَ، وَيَشْهَدُهُ إِذَا مَاتَ، وَيُجِيبُهُ إِذَا دَعَاهُ، وَيُشَمِّتُهُ إِذَا عَطَسَ‏.‏",
+        "heading": "بَابُ تَشْمِيتِ الْعَاطِسِ"
+      },
+      "english": {
+        "hadith": "to visit him when he is ill, to be with him when he dies, to accept when he invites him, and to ask for mercy on him when he sneezes.\"",
+        "heading": "Chapter: Wishing mercy on the sneezer",
+        "narrator": "Ibn Mas'ud reported that the Prophet, may Allah bless him and grant him peace, said, \"There are four things that one Muslim owes another Muslim:"
+      },
+      "chapter": {
+        "number": "40",
+        "arabic": "كتاب الْعُطَاسَ والتثاؤب",
+        "english": "Sneezing and Yawning"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 923",
+      "inBookRef": "Book 40, Hadith 5",
+      "gradeArabic": ""
+    },
+    {
+      "id": 926,
+      "hadithNumber": "924",
+      "chapterId": "40",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ سَلاَمٍ، قَالَ‏:‏ أَخْبَرَنَا أَبُو الأَحْوَصِ، عَنْ أَشْعَثَ، عَنْ مُعَاوِيَةَ بْنِ سُوَيْدٍ، عَنِ الْبَرَاءِ بْنِ عَازِبٍ قَالَ‏:‏ أَمَرَنَا رَسُولُ اللهِ صلى الله عليه وسلم بِسَبْعٍ، وَنَهَانَا عَنْ سَبْعٍ‏:‏ أَمَرَنَا بِعِيَادَةِ الْمَرِيضِ، وَاتِّبَاعِ الْجَنَائِزِ، وَتَشْمِيتِ الْعَاطِسِ، وَإِبْرَارِ الْمُقْسِمِ، وَنَصْرِ الْمَظْلُومِ، وَإِفْشَاءِ السَّلاَمِ، وَإِجَابَةِ الدَّاعِي‏.‏ وَنَهَانَا عَنْ‏:‏ خَوَاتِيمِ الذَّهَبِ، وَعَنْ آنِيَةِ الْفِضَّةِ، وَعَنِ الْمَيَاثِرِ، وَالْقَسِّيَّةِ، وَالإِسْتَبْرَقِ، وَالدِّيبَاجِ، وَالْحَرِيرِ‏.‏",
+        "heading": "بَابُ تَشْمِيتِ الْعَاطِسِ"
+      },
+      "english": {
+        "hadith": "Al-Bara' ibn 'Azib said, \"The Messenger of Allah, may Allah bless him and grant him peace, instructed us to do seven things and forbade us seven. He instructed us to visit the sick, to join funeral processions, to bless people who sneeze, to fulfil our oaths, to help the wronged, to return the greeting, and to accept invitations. He forbade us gold rings, silver vessels, red (silk) saddle clothes, Qassi (silk and flax) garments, thick brocade, embroidered silk, and pure silk.\"",
+        "heading": "Chapter: Wishing mercy on the sneezer",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "40",
+        "arabic": "كتاب الْعُطَاسَ والتثاؤب",
+        "english": "Sneezing and Yawning"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 924",
+      "inBookRef": "Book 40, Hadith 6",
+      "gradeArabic": ""
+    },
+    {
+      "id": 927,
+      "hadithNumber": "925",
+      "chapterId": "40",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "وَعَنْ إِسْمَاعِيلَ بْنِ جَعْفَرٍ، عَنِ الْعَلاَءِ بْنِ عَبْدِ الرَّحْمَنِ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللهِ صلى الله عليه وسلم قَالَ‏:‏ حَقُّ الْمُسْلِمِ عَلَى الْمُسْلِمِ سِتٌّ، قِيلَ‏:‏ مَا هِيَ يَا رَسُولَ اللهِ‏؟‏ قَالَ‏:‏ إِذَا لَقِيتَهُ فَسَلِّمْ عَلَيْهِ، وَإِذَا دَعَاكَ فَأَجِبْهُ، وَإِذَا اسْتَنْصَحَكَ فَانْصَحْ لَهُ، وَإِذَا عَطَسَ فَحَمِدَ اللَّهَ فَشَمِّتْهُ، وَإِذَا مَرِضَ تَعُودُهُ، وَإِذَا مَاتَ فَاتَّبِعْهُ‏.‏",
+        "heading": "بَابُ تَشْمِيتِ الْعَاطِسِ"
+      },
+      "english": {
+        "hadith": "Abu Hurayra reported that the Messenger of Allah, may Allah bless him and grant him peace, said, \"A Muslim owes another Muslim six duties.\" He was asked, \"And what are they, Messenger of Allah?\" He said, \"To greet him when he meets him, to accept when he gives him an invitation, to give him good counsel when he asks for advice, to wish mercy on him when he sneezes and says, 'Praise be to Allah,' to visit him when he is ill, and to join the funeral procession when he dies.\"",
+        "heading": "Chapter: Wishing mercy on the sneezer",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "40",
+        "arabic": "كتاب الْعُطَاسَ والتثاؤب",
+        "english": "Sneezing and Yawning"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 925",
+      "inBookRef": "Book 40, Hadith 7",
+      "gradeArabic": ""
+    },
+    {
+      "id": 928,
+      "hadithNumber": "926",
+      "chapterId": "40",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا طَلْقُ بْنُ غَنَّامٍ، قَالَ‏:‏ حَدَّثَنَا شَيْبَانُ، عَنْ أَبِي إِسْحَاقَ، عَنْ خَيْثَمَةَ، عَنْ عَلِيٍّ رَضِيَ اللَّهُ عَنْهُ قَالَ‏:‏ مَنْ قَالَ عِنْدَ عَطْسَةٍ سَمِعَهَا‏:‏ الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ عَلَى كُلِّ حَالٍ مَا كَانَ، لَمْ يَجِدْ وَجَعَ الضِّرْسِ وَلا الأُذُنٍ أَبَدًا‏.‏",
+        "heading": "بَابُ مَنْ سَمِعَ الْعَطْسَةَ يَقُولُ‏:‏ الْحَمْدُ لِلَّهِ"
+      },
+      "english": {
+        "hadith": "'Ali said, \"When someone hears a sneeze and says, 'Praise be to Allah, Lord of the Worlds, in every situation,' he will never get a toothache or earache.\"",
+        "heading": "Chapter: When you hear a sneeze, you should say, \"Praise be to Allah\"",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "40",
+        "arabic": "كتاب الْعُطَاسَ والتثاؤب",
+        "english": "Sneezing and Yawning"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 926",
+      "inBookRef": "Book 40, Hadith 8",
+      "gradeArabic": ""
+    },
+    {
+      "id": 929,
+      "hadithNumber": "927",
+      "chapterId": "40",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مَالِكُ بْنُ إِسْمَاعِيلَ، قَالَ‏:‏ حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ أَبِي سَلَمَةَ، قَالَ‏:‏ أَخْبَرَنَا عَبْدُ اللهِ بْنُ دِينَارٍ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ‏:‏ إِذَا عَطَسَ أَحَدُكُمْ فَلْيَقُلِ‏:‏ الْحَمْدُ لِلَّهِ، فَإِذَا قَالَ‏:‏ الْحَمْدُ لِلَّهِ، فَلْيَقُلْ لَهُ أَخُوهُ أَوْ صَاحِبُهُ‏:‏ يَرْحَمُكَ اللَّهُ، وَلْيَقُلْ هُوَ‏:‏ يَهْدِيكُمُ اللَّهُ وَيُصْلِحُ بَالَكُمْ‏.‏",
+        "heading": "بَابُ كَيْفَ تَشْمِيتُ مَنْ سَمِعَ الْعَطْسَةَ"
+      },
+      "english": {
+        "hadith": "Abu Salih reported that the Prophet, may Allah bless him and grant him peace, said, \"When one of you sneezes, he should say, 'Praise be to Allah.' When he says, 'Praise be to Allah, ' his brother or companion should say to him, 'May Allah have mercy on you.' Then let the person who sneezed say, 'May Allah guide you and put your affairs in order.'\"",
+        "heading": "Chapter: How to wish for mercy on a person when you hear a sneeze",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "40",
+        "arabic": "كتاب الْعُطَاسَ والتثاؤب",
+        "english": "Sneezing and Yawning"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 927",
+      "inBookRef": "Book 40, Hadith 9",
+      "gradeArabic": ""
+    },
+    {
+      "id": 930,
+      "hadithNumber": "928",
+      "chapterId": "40",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَاصِمٌ، قَالَ‏:‏ حَدَّثَنَا ابْنُ أَبِي ذِئْبٍ، عَنْ سَعِيدٍ الْمَقْبُرِيِّ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ‏:‏ إِنَّ اللَّهَ يُحِبُّ الْعُطَاسَ، وَيَكْرَهُ التَّثَاؤُبَ، وَإِذَا عَطَسَ أَحَدُكُمْ وَحَمِدَ اللَّهَ كَانَ حَقًّا عَلَى كُلِّ مُسْلِمٍ سَمِعَهُ أَنْ يَقُولَ‏:‏ يَرْحَمُكَ اللَّهُ‏.‏ فَأَمَّا التَّثَاؤُبُ فَإِنَّمَا هُوَ مِنَ الشَّيْطَانِ، فَإِذَا تَثَاءَبَ أَحَدُكُمْ فَلْيَرُدَّهُ مَا اسْتَطَاعَ، فَإِنَّ أَحَدَكُمْ إِذَا تَثَاءَبَ ضَحِكَ مِنْهُ الشَّيْطَانُ‏.‏",
+        "heading": "بَابُ كَيْفَ تَشْمِيتُ مَنْ سَمِعَ الْعَطْسَةَ"
+      },
+      "english": {
+        "hadith": "Abu Hurayra reported that the Prophet, may Allah bless him and grant him peace, said, \"Allah loves the sneeze and dislikes yawning. When one you sneezes and praises Allah, it is a duty for every Muslim who hears him to say, 'May Allah have mercy on you.;' As for the yawn, it comes from Shaytan. When one of you yawns, he should repress it as much as possible. When one of you yawns, Shaytan laughs at him.\"",
+        "heading": "Chapter: How to wish for mercy on a person when you hear a sneeze",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "40",
+        "arabic": "كتاب الْعُطَاسَ والتثاؤب",
+        "english": "Sneezing and Yawning"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 928",
+      "inBookRef": "Book 40, Hadith 10",
+      "gradeArabic": ""
+    },
+    {
+      "id": 931,
+      "hadithNumber": "929",
+      "chapterId": "40",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا حَامِدُ بْنُ عُمَرَ، قَالَ‏:‏ حَدَّثَنَا أَبُو عَوَانَةَ، عَنْ أَبِي جَمْرَةَ قَالَ‏:‏ سَمِعْتُ ابْنَ عَبَّاسٍ يَقُولُ إِذَا شُمِّتَ‏:‏ عَافَانَا اللَّهُ وَإِيَّاكُمْ مِنَ النَّارِ، يَرْحَمُكُمُ اللَّهُ‏.‏",
+        "heading": "بَابُ كَيْفَ تَشْمِيتُ مَنْ سَمِعَ الْعَطْسَةَ"
+      },
+      "english": {
+        "hadith": "Ibn 'Abbas said, \"When someone is wished mercy, he should say, 'May Allah protect us and you from the Fire. May Allah have mercy on you.'\"",
+        "heading": "Chapter: How to wish for mercy on a person when you hear a sneeze",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "40",
+        "arabic": "كتاب الْعُطَاسَ والتثاؤب",
+        "english": "Sneezing and Yawning"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 929",
+      "inBookRef": "Book 40, Hadith 11",
+      "gradeArabic": ""
+    },
+    {
+      "id": 932,
+      "hadithNumber": "930",
+      "chapterId": "40",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا إِسْحَاقُ، قَالَ‏:‏ أَخْبَرَنَا يَعْلَى، قَالَ‏:‏ أَخْبَرَنَا أَبُو مُنَيْنٍ وَهُوَ يَزِيدُ بْنُ كَيْسَانَ، عَنْ أَبِي حَازِمٍ، عَنْ أَبِي هُرَيْرَةَ قَالَ‏:‏ كُنَّا جُلُوسًا عِنْدَ رَسُولِ اللهِ صلى الله عليه وسلم فَعَطَسَ رَجُلٌ فَحَمِدَ اللَّهَ، فَقَالَ لَهُ رَسُولُ اللهِ صلى الله عليه وسلم‏:‏ يَرْحَمُكَ اللَّهُ، ثُمَّ عَطَسَ آخَرُ، فَلَمْ يَقُلْ لَهُ شَيْئًا، فَقَالَ‏:‏ يَا رَسُولَ اللهِ، رَدَدْتَ عَلَى الْآخَرِ، وَلَمْ تَقُلْ لِي شَيْئًا‏؟‏ قَالَ‏:‏ إِنَّهُ حَمِدَ اللَّهَ، وَسَكَتَّ‏.‏",
+        "heading": "بَابُ كَيْفَ تَشْمِيتُ مَنْ سَمِعَ الْعَطْسَةَ"
+      },
+      "english": {
+        "hadith": "Abu Hurayra said, \"We were sitting with the Messenger of Allah, may Allah bless him and grant him peace, when a man sneezed and praised Allah. The Messenger of Allah, may Allah bless him and grant him peace, said to him, 'May Allah have mercy on you.' Then another man sneezed but the Prophet did not say anything to him. The man, 'Messenger of Allah! you responded to the other man, but did not say anything to me!' The Prophet replied, 'He praised Allah and you were silent.'\"",
+        "heading": "Chapter: How to wish for mercy on a person when you hear a sneeze",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "40",
+        "arabic": "كتاب الْعُطَاسَ والتثاؤب",
+        "english": "Sneezing and Yawning"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 930",
+      "inBookRef": "Book 40, Hadith 12",
+      "gradeArabic": ""
+    },
+    {
+      "id": 933,
+      "hadithNumber": "931",
+      "chapterId": "40",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا آدَمُ، قَالَ‏:‏ حَدَّثَنَا شُعْبَةُ، قَالَ‏:‏ حَدَّثَنَا سُلَيْمَانُ التَّيْمِيُّ قَالَ‏:‏ سَمِعْتُ أَنَسًا يَقُولُ‏:‏ عَطَسَ رَجُلاَنِ عِنْدَ النَّبِيِّ صلى الله عليه وسلم فَشَمَّتَ أَحَدَهُمَا، وَلَمْ يُشَمِّتِ الْآخَرَ، فَقَالَ‏:‏ شَمَّتَّ هَذَا وَلَمْ تُشَمِّتْنِي‏؟‏ قَالَ‏:‏ إِنَّ هَذَا حَمِدَ اللَّهَ، وَلَمْ تَحْمَدْهُ‏.‏",
+        "heading": "بَابُ إِذَا لَمْ يَحْمَدِ اللَّهَ لا يُشَمَّتُ"
+      },
+      "english": {
+        "hadith": "Similar to 930, but from Anas.",
+        "heading": "Chapter: When someone does not praise Allah, do not wish mercy on him",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "40",
+        "arabic": "كتاب الْعُطَاسَ والتثاؤب",
+        "english": "Sneezing and Yawning"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 931",
+      "inBookRef": "Book 40, Hadith 13",
+      "gradeArabic": ""
+    },
+    {
+      "id": 934,
+      "hadithNumber": "932",
+      "chapterId": "40",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ سَلامٍ، قَالَ‏:‏ حَدَّثَنَا رِبْعِيُّ بْنُ إِبْرَاهِيمَ هُوَ أَخُو ابْنِ عُلَيَّةَ، قَالَ‏:‏ حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ إِسْحَاقَ، عَنْ سَعِيدِ بْنِ أَبِي سَعِيدٍ، عَنْ أَبِي هُرَيْرَةَ قَالَ‏:‏ جَلَسَ رَجُلاَنِ عِنْدَ النَّبِيِّ صلى الله عليه وسلم أَحَدُهُمَا أَشْرَفُ مِنَ الْآخَرِ، فَعَطَسَ الشَّرِيفُ مِنْهُمَا فَلَمْ يَحْمَدِ اللَّهَ، وَلَمْ يُشَمِّتْهُ، وَعَطَسَ الْآخَرُ فَحَمِدَ اللَّهَ، فَشَمَّتَهُ النَّبِيُّ صلى الله عليه وسلم، فَقَالَ الشَّرِيفُ‏:‏ عَطَسْتُ عِنْدَكَ فَلَمْ تُشَمِّتْنِي، وَعَطَسَ هَذَا الْآخَرُ فَشَمَّتَّهُ، فَقَالَ‏:‏ إِنَّ هَذَا ذَكَرَ اللَّهَ فَذَكَرْتُهُ، وَأَنْتَ نَسِيتَ اللَّهَ فَنَسِيتُكَ‏.‏",
+        "heading": "بَابُ إِذَا لَمْ يَحْمَدِ اللَّهَ لا يُشَمَّتُ"
+      },
+      "english": {
+        "hadith": "Abu Hurayra said, \"Two men sat in the presence of the Prophet may Allah bless him and grant him peace, and one of them was from a noble family than the other. The nobler of the two sneezed and did not praise Allah, so the Prophet did not ask for mercy for him. Then the other man sneezed and praised Allah, so the Prophet, may Allah bless him and grant him peace, asked for mercy on him. The noble man said, 'I sneezed in your presence and you did not ask for mercy for me. This other than sneezed and you asked for mercy on him.' The Prophet said, 'This man mentioned Allah, so I mentioned him. You forgot Allah, so I forgot you.'\"",
+        "heading": "Chapter: When someone does not praise Allah, do not wish mercy on him",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "40",
+        "arabic": "كتاب الْعُطَاسَ والتثاؤب",
+        "english": "Sneezing and Yawning"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 932",
+      "inBookRef": "Book 40, Hadith 14",
+      "gradeArabic": ""
+    },
+    {
+      "id": 935,
+      "hadithNumber": "933",
+      "chapterId": "40",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا إِسْمَاعِيلُ، عَنْ مَالِكٍ، عَنْ نَافِعٍ، عَنْ عَبْدِ اللهِ بْنِ عُمَرَ، أَنَّهُ كَانَ إِذَا عَطَسَ فَقِيلَ لَهُ‏:‏ يَرْحَمُكَ اللَّهُ، فَقَالَ‏:‏ يَرْحَمُنَا اللَّهُ وَإِيَّاكُمْ، وَيَغْفِرُ لَنَا وَلَكُمْ‏.‏",
+        "heading": "بَابُ كَيْفَ يَبْدَأُ الْعَاطِسُ"
+      },
+      "english": {
+        "hadith": "Nafi' said that when 'Abdullah ibn 'Umar sneezed, they said to him, \"May Allah have mercy on you,\" and Ibn 'Umar said, \"May He have mercy on us and you. May He forgive us and you.\"",
+        "heading": "Chapter: What should someone who sneezes say first?",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "40",
+        "arabic": "كتاب الْعُطَاسَ والتثاؤب",
+        "english": "Sneezing and Yawning"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 933",
+      "inBookRef": "Book 40, Hadith 15",
+      "gradeArabic": ""
+    },
+    {
+      "id": 936,
+      "hadithNumber": "934",
+      "chapterId": "40",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو نُعَيْمٍ، قَالَ‏:‏ حَدَّثَنَا سُفْيَانُ، عَنْ عَطَاءٍ، عَنْ أَبِي عَبْدِ الرَّحْمَنِ، عَنْ عَبْدِ اللهِ قَالَ‏:‏ إِذَا عَطَسَ أَحَدُكُمْ فَلْيَقُلِ‏:‏ الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ، وَلْيَقُلْ مَنْ يَرُدُّ‏:‏ يَرْحَمُكَ اللَّهُ، وَلْيَقُلْ هُوَ‏:‏ يَغْفِرُ اللَّهُ لِي وَلَكُمْ‏.‏",
+        "heading": "بَابُ كَيْفَ يَبْدَأُ الْعَاطِسُ"
+      },
+      "english": {
+        "hadith": "'Abdullah said, \"When one of you sneezes, he should say, 'Praise be to Allah, the Lord of the Worlds.' Let anyone responding to him say 'May Allah have mercy on you.' Then the person who sneezed should say'May Allah forgive me and you.'\"",
+        "heading": "Chapter: What should someone who sneezes say first?",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "40",
+        "arabic": "كتاب الْعُطَاسَ والتثاؤب",
+        "english": "Sneezing and Yawning"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 934",
+      "inBookRef": "Book 40, Hadith 16",
+      "gradeArabic": ""
+    },
+    {
+      "id": 937,
+      "hadithNumber": "935",
+      "chapterId": "40",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَاصِمُ بْنُ عَلِيٍّ، قَالَ‏:‏ حَدَّثَنَا عِكْرِمَةُ، قَالَ‏:‏ حَدَّثَنَا إِيَاسُ بْنُ سَلَمَةَ، عَنْ أَبِيهِ قَالَ‏:‏ عَطَسَ رَجُلٌ عِنْدَ النَّبِيِّ صلى الله عليه وسلم فَقَالَ‏:‏ يَرْحَمُكَ اللَّهُ، ثُمَّ عَطَسَ أُخْرَى، فَقَالَ النَّبِيُّ صلى الله عليه وسلم‏:‏ هَذَا مَزْكُومٌ‏.‏",
+        "heading": "بَابُ كَيْفَ يَبْدَأُ الْعَاطِسُ"
+      },
+      "english": {
+        "hadith": "Iyas ibn Salama related that his father said, \"A man sneezed in the presence of the Prophet, may Allah bless him and grant him peace, and the Prophet said, 'May Allah have mercy on you.' Then the man sneezed again and the Prophet, may Allah bless him and grant him peace, said, 'This man has a cold.'\"",
+        "heading": "Chapter: What should someone who sneezes say first?",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "40",
+        "arabic": "كتاب الْعُطَاسَ والتثاؤب",
+        "english": "Sneezing and Yawning"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 935",
+      "inBookRef": "Book 40, Hadith 17",
+      "gradeArabic": ""
+    },
+    {
+      "id": 938,
+      "hadithNumber": "936",
+      "chapterId": "40",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَارِمٌ، قَالَ‏:‏ حَدَّثَنَا عُمَارَةُ بْنُ زَاذَانَ قَالَ‏:‏ حَدَّثَنِي مَكْحُولٌ الأَزْدِيُّ قَالَ‏:‏ كُنْتُ إِلَى جَنْبِ ابْنِ عُمَرَ، فَعَطَسَ رَجُلٌ مِنْ نَاحِيَةِ الْمَسْجِدِ، فَقَالَ ابْنُ عُمَرَ‏:‏ يَرْحَمُكَ اللَّهُ إِنْ كُنْتَ حَمِدْتَ اللَّهَ‏.‏",
+        "heading": "بَابُ مَنْ قَالَ‏:‏ يَرْحَمُكَ إِنْ كُنْتَ حَمِدْتَ اللَّهَ"
+      },
+      "english": {
+        "hadith": "Makhul al-Azdi said, \"I was beside Ibn 'Umar when a man sneezed on one side of the mosque. Ibn 'Umar said, 'May Allah have mercy on you if you praised Allah.'\"",
+        "heading": "Chapter: Someone who says, \"May Allah have mercy on you if you praised Allah.\"",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "40",
+        "arabic": "كتاب الْعُطَاسَ والتثاؤب",
+        "english": "Sneezing and Yawning"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 936",
+      "inBookRef": "Book 40, Hadith 18",
+      "gradeArabic": ""
+    },
+    {
+      "id": 939,
+      "hadithNumber": "937",
+      "chapterId": "40",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ سَلامٍ، قَالَ‏:‏ أَخْبَرَنَا مَخْلَدٌ، قَالَ‏:‏ أَخْبَرَنَا ابْنُ جُرَيْجٍ، أَخْبَرَنِي ابْنُ أَبِي نَجِيحٍ، عَنْ مُجَاهِدٍ، أَنَّهُ سَمِعَهُ يَقُولُ‏:‏ عَطَسَ ابْنٌ لِعَبْدِ اللهِ بْنِ عُمَرَ، إِمَّا أَبُو بَكْرٍ، وَإِمَّا عُمَرُ، فَقَالَ‏:‏ آبَّ، فَقَالَ ابْنُ عُمَرَ‏:‏ وَمَا آبَّ‏؟‏ إِنَّ آبَّ اسْمُ شَيْطَانٍ مِنَ الشَّيَاطِينِ جَعَلَهَا بَيْنَ الْعَطْسَةِ وَالْحَمْدِ‏.‏",
+        "heading": "بَابُ لا يَقُولُ‏:‏ آبَّ"
+      },
+      "english": {
+        "hadith": "Mujahid said, \"When a son of 'Abdullah ibn 'Umar, either Abu Bakr or 'Umar, sneezed, he said, 'Ab!' Ibn 'Umar said, 'What is this \"Ab\"? Ab is the name of one of the shaytans who comes between the sneeze and the praise.'\"",
+        "heading": "Chapter: Do not say, \"Ab\"",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "40",
+        "arabic": "كتاب الْعُطَاسَ والتثاؤب",
+        "english": "Sneezing and Yawning"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 937",
+      "inBookRef": "Book 40, Hadith 19",
+      "gradeArabic": ""
+    },
+    {
+      "id": 940,
+      "hadithNumber": "938",
+      "chapterId": "40",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو الْوَلِيدِ، قَالَ‏:‏ حَدَّثَنَا عِكْرِمَةُ بْنُ عَمَّارٍ قَالَ‏:‏ حَدَّثَنِي إِيَاسُ بْنُ سَلَمَةَ قَالَ‏:‏ حَدَّثَنِي أَبِي قَالَ‏:‏ كُنْتُ عِنْدَ النَّبِيِّ صلى الله عليه وسلم فَعَطَسَ رَجُلٌ، فَقَالَ‏:‏ يَرْحَمُكَ اللَّهُ، ثُمَّ عَطَسَ أُخْرَى، فَقَالَ النَّبِيُّ صلى الله عليه وسلم‏:‏ هَذَا مَزْكُومٌ‏.‏",
+        "heading": "بَابُ إِذَا عَطَسَ مِرَارًا"
+      },
+      "english": {
+        "hadith": "See hadith 935.",
+        "heading": "Chapter: When someone sneezes several times",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "40",
+        "arabic": "كتاب الْعُطَاسَ والتثاؤب",
+        "english": "Sneezing and Yawning"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 938",
+      "inBookRef": "Book 40, Hadith 20",
+      "gradeArabic": ""
+    },
+    {
+      "id": 941,
+      "hadithNumber": "939",
+      "chapterId": "40",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا قُتَيْبَةُ، قَالَ‏:‏ حَدَّثَنَا سُفْيَانُ، عَنِ ابْنِ عَجْلاَنَ، عَنِ الْمَقْبُرِيِّ، عَنْ أَبِي هُرَيْرَةَ قَالَ‏:‏ شَمِّتْهُ وَاحِدَةً وَثِنْتَيْنِ وَثَلاَثًا، فَمَا كَانَ بَعْدَ هَذَا فَهُوَ زُكَامٌ‏.‏",
+        "heading": "بَابُ إِذَا عَطَسَ مِرَارًا"
+      },
+      "english": {
+        "hadith": "Abu Hurayra said, \"Wish mercy on a person once, twice and three times. Anything more than that is a cold.\"",
+        "heading": "Chapter: When someone sneezes several times",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "40",
+        "arabic": "كتاب الْعُطَاسَ والتثاؤب",
+        "english": "Sneezing and Yawning"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 939",
+      "inBookRef": "Book 40, Hadith 21",
+      "gradeArabic": ""
+    },
+    {
+      "id": 942,
+      "hadithNumber": "940",
+      "chapterId": "40",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ يُوسُفَ، قَالَ‏:‏ حَدَّثَنَا سُفْيَانُ، عَنْ حَكِيمِ بْنِ الدَّيْلَمِ، عَنْ أَبِي بُرْدَةَ، عَنْ أَبِي مُوسَى قَالَ‏:‏ كَانَ الْيَهُودُ يَتَعَاطَسُونَ عِنْدَ النَّبِيِّ صلى الله عليه وسلم رَجَاءَ أَنْ يَقُولَ لَهُمْ‏:‏ يَرْحَمُكُمُ اللَّهُ، فَكَانَ يَقُولُ‏:‏ يَهْدِيكُمُ اللَّهُ، وَيُصْلِحُ بَالَكُمْ‏.‏ (...) حدثنا أبو حفص بن علي قال: حدثنا يحيى قال: حدثنا سفيان قال: حدثني حكيم بن الديلم قال: حدثني أبو بردة, عن أبيه, مثله",
+        "heading": "بَابُ إِذَا عَطَسَ الْيَهُودِيُّ"
+      },
+      "english": {
+        "hadith": "Abu Musa said, \"The Jews used to sneeze in the presence of the Prophet, may Allah bless him and grant him peace, hoping that he would say to them, 'May Allah have mercy on you.' He used to say to them, 'May Allah guide you and put you in order.'\"",
+        "heading": "Chapter: When a Jew sneezes",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "40",
+        "arabic": "كتاب الْعُطَاسَ والتثاؤب",
+        "english": "Sneezing and Yawning"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 940",
+      "inBookRef": "Book 40, Hadith 22",
+      "gradeArabic": ""
+    },
+    {
+      "id": 943,
+      "hadithNumber": "941",
+      "chapterId": "40",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا فَرْوَةُ، وَأَحْمَدُ بْنُ إِشْكَابَ، قَالاَ‏:‏ حَدَّثَنَا الْقَاسِمُ بْنُ مَالِكٍ الْمُزَنِيُّ، عَنْ عَاصِمِ بْنِ كُلَيْبٍ، عَنْ أَبِي بُرْدَةَ قَالَ‏:‏ دَخَلْتُ عَلَى أَبِي مُوسَى، وَهُوَ فِي بَيْتِ ابْنَتِهِ أُمِّ الْفَضْلِ بْنِ الْعَبَّاسِ، فَعَطَسْتُ فَلَمْ يُشَمِّتْنِي، وَعَطَسَتْ فَشَمَّتَهَا، فَأَخْبَرْتُ أُمِّي، فَلَمَّا أَتَاهَا وَقَعَتْ بِهِ وَقَالَتْ‏:‏ عَطَسَ ابْنِي فَلَمْ تُشَمِّتْهُ، وَعَطَسَتْ فَشَمَّتَّهَا، فَقَالَ لَهَا‏:‏ إِنِّي سَمِعْتُ النَّبِيَّ صلى الله عليه وسلم يَقُولُ‏:‏ إِذَا عَطَسَ أَحَدُكُمْ فَحَمِدَ اللَّهَ فَشَمِّتُوهُ، وَإِنْ لَمْ يَحْمَدِ اللَّهَ فَلاَ تُشَمِّتُوهُ، وَإِنَّ ابْنَكِ عَطَسَ فَلَمْ يَحْمَدِ اللَّهَ، فَلَمْ أُشَمِّتْهُ، وَعَطَسَتْ فَحَمِدَتِ اللَّهَ فَشَمَّتُّهَا، فَقَالَتْ‏:‏ أَحْسَنْتَ‏.‏",
+        "heading": "بَابُ تَشْمِيتِ الرَّجُلِ الْمَرْأَةَ"
+      },
+      "english": {
+        "hadith": "Abu Burda said, \"I came to Abu Musa while he was in the house of Umm al-Fadl ibn al-'Abbas and I sneezed and Abu Musa did not wish mercy on me. Umm al-Fadl sneezed and he wished mercy on her. I told my mother, so when Abu Musa came to her, she confronted him and said, 'My son sneezed and you did not wish mercy on him. She (Umm al-Fadl) sneezed and you wished mercy on her.' Abu Musa replied, 'I heard the Prophet, may Allah bless him and grant him peace, say, \"When one of you sneezes and praises Allah, you should wish mercy on him, if he does not praise Allah, do not wish mercy on him.\" My son sneezed and did not praise Allah, so I did not wish mercy on him. She sneezed and praised Allah, so I wished mercy on her.' She said, 'You did well.'\"",
+        "heading": "Chapter: How a man wishes mercy on a woman when she sneezes",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "40",
+        "arabic": "كتاب الْعُطَاسَ والتثاؤب",
+        "english": "Sneezing and Yawning"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 941",
+      "inBookRef": "Book 40, Hadith 23",
+      "gradeArabic": ""
+    },
+    {
+      "id": 944,
+      "hadithNumber": "942",
+      "chapterId": "40",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ اللهِ بْنُ يُوسُفَ، قَالَ‏:‏ أَخْبَرَنَا مَالِكٌ، عَنِ الْعَلاَءِ بْنِ عَبْدِ الرَّحْمَنِ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ‏:‏ إِذَا تَثَاءَبَ أَحَدُكُمْ فَلْيَكْظِمْ مَا اسْتَطَاعَ‏.‏",
+        "heading": "بَابُ التَّثَاؤُبِ"
+      },
+      "english": {
+        "hadith": "Abu Hurayra reported that the Prophet, may Allah bless him and grant him peace, said, \"When one of you yawns, he should repress it as much as possible.\"",
+        "heading": "Chapter: Yawning",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "40",
+        "arabic": "كتاب الْعُطَاسَ والتثاؤب",
+        "english": "Sneezing and Yawning"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 942",
+      "inBookRef": "Book 40, Hadith 24",
+      "gradeArabic": ""
+    },
+    {
+      "id": 945,
+      "hadithNumber": "943",
+      "chapterId": "40",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُوسَى بْنُ إِسْمَاعِيلَ، قَالَ‏:‏ حَدَّثَنَا هَمَّامٌ، عَنْ قَتَادَةَ، عَنْ أَنَسٍ، عَنْ مُعَاذٍ قَالَ‏:‏ أَنَا رَدِيفُ النَّبِيِّ صلى الله عليه وسلم، فَقَالَ‏:‏ يَا مُعَاذُ، قُلْتُ‏:‏ لَبَّيْكَ وَسَعْدَيْكَ، ثُمَّ قَالَ مِثْلَهُ ثَلاَثًا‏:‏ هَلْ تَدْرِي مَا حَقُّ اللهِ عَلَى الْعِبَادِ‏؟‏ قُلْتُ‏:‏ لاَ، قَالَ‏:‏ أَنْ يَعْبُدُوهُ وَلاَ يُشْرِكُوا بِهِ شَيْئًا، ثُمَّ سَارَ سَاعَةً فَقَالَ‏:‏ يَا مُعَاذُ، قُلْتُ‏:‏ لَبَّيْكَ وَسَعْدَيْكَ، قَالَ‏:‏ هَلْ تَدْرِي مَا حَقُّ الْعِبَادِ عَلَى اللهِ عَزَّ وَجَلَّ إِذَا فَعَلُوا ذَلِكَ‏؟‏ أَنْ لا يُعَذِّبَهُمْ‏.‏",
+        "heading": "بَابُ مَنْ يَقُولُ‏:‏ لَبَّيْكَ، عِنْدَ الْجَوَابِ"
+      },
+      "english": {
+        "hadith": "Mu'adh said, \"I was riding behind the Prophet, may Allah bless him and grant him peace, and he called out, 'Mu'adh!' 'At your service!' I replied. Then the Prophet said the same thing three times and went on, 'Do you know what is Allah's right on His slaves? That they should worship Him and not associate anything with Him.' Then he rode on for an hour.",
+        "heading": "Chapter: Someone who says, \"At your service (Labbayk)\"",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "40",
+        "arabic": "كتاب الْعُطَاسَ والتثاؤب",
+        "english": "Sneezing and Yawning"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 943",
+      "inBookRef": "Book 40, Hadith 25",
+      "gradeArabic": ""
+    },
+    {
+      "id": 946,
+      "hadithNumber": "944",
+      "chapterId": "40",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ اللهِ بْنُ صَالِحٍ قَالَ‏:‏ حَدَّثَنِي اللَّيْثُ قَالَ‏:‏ حَدَّثَنِي عُقَيْلٌ، عَنِ ابْنِ شِهَابٍ قَالَ‏:‏ أَخْبَرَنِي عَبْدُ الرَّحْمَنِ بْنُ عَبْدِ اللهِ بْنِ كَعْبِ بْنِ مَالِكٍ، أَنَّ عَبْدَ اللهِ بْنَ كَعْبٍ، وَكَانَ قَائِدَ كَعْبٍ مِنْ بَنِيهِ حِينَ عَمِيَ، قَالَ‏:‏ سَمِعْتُ كَعْبَ بْنَ مَالِكٍ يُحَدِّثُ حَدِيثَهُ حِينَ تَخَلَّفَ عَنْ رَسُولِ اللهِ صلى الله عليه وسلم عَنْ غَزْوَةِ تَبُوكَ، فَتَابَ اللَّهُ عَلَيْهِ‏:‏ وَآذَنَ رَسُولُ اللهِ صلى الله عليه وسلم بِتَوْبَةِ اللهِ عَلَيْنَا حِينَ صَلَّى صَلاَةَ الْفَجْرَ، فَتَلَقَّانِي النَّاسُ فَوْجًا فَوْجًا، يُهَنُّونِي بِالتَّوْبَةِ يَقُولُونَ‏:‏ لِتَهْنِكَ تَوْبَةُ اللهِ عَلَيْكَ، حَتَّى دَخَلْتُ الْمَسْجِدَ، فَإِذَا بِرَسُولِ اللهِ صلى الله عليه وسلم حَوْلَهُ النَّاسُ، فَقَامَ إِلَيَّ طَلْحَةُ بْنُ عُبَيْدِ اللهِ يُهَرْوِلُ، حَتَّى صَافَحَنِي وَهَنَّانِي، وَاللَّهِ مَا قَامَ إِلَيَّ رَجُلٌ مِنَ الْمُهَاجِرِينَ غَيْرُهُ، لا أَنْسَاهَا لِطَلْحَةَ‏.‏",
+        "heading": "بَابُ قِيَامِ الرَّجُلِ لأخِيهِ"
+      },
+      "english": {
+        "hadith": "When Allah accepted my repentance and the Messenger of Allah (ﷺ) announced at the time of the fajr prayers that Allah had accepted my repentance, people met me in large number and congratulated me on the acceptance of my repentance. They said, \"Congratulations to you. Allah has approved your repentance.\" And I entered the Masjid Nabawi. People were sitting around him. Talhah bin Ubayd Allah ran towards me after standing up and shook hands with me and congratulated me. By Allah, one of the Muhajirs besides him stood up for me. I will not forget this demonstration of Thalhah’s.",
+        "heading": "Chapter: A man standing up for his brother",
+        "narrator": "Ka’b bin Maalik (ra) related his account when he lagged behind in the Battle of Tabook. He said:"
+      },
+      "chapter": {
+        "number": "40",
+        "arabic": "كتاب الْعُطَاسَ والتثاؤب",
+        "english": "Sneezing and Yawning"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 944",
+      "inBookRef": "Book 40, Hadith 26",
+      "gradeArabic": ""
+    },
+    {
+      "id": 947,
+      "hadithNumber": "945",
+      "chapterId": "40",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَرْعَرَةَ، قَالَ‏:‏ حَدَّثَنَا شُعْبَةُ، عَنْ سَعْدِ بْنِ إِبْرَاهِيمَ، عَنْ أَبِي أُمَامَةَ بْنِ سَهْلِ بْنِ حُنَيْفٍ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، أَنَّ نَاسًا نَزَلُوا عَلَى حُكْمِ سَعْدِ بْنِ مُعَاذٍ، فَأَرْسَلَ إِلَيْهِ، فَجَاءَ عَلَى حِمَارٍ، فَلَمَّا بَلَغَ قَرِيبًا مِنَ الْمَسْجِدِ قَالَ النَّبِيُّ صلى الله عليه وسلم‏:‏ ائْتُوا خَيْرَكُمْ، أَوْ سَيِّدَكُمْ، فَقَالَ‏:‏ يَا سَعْدُ إِنَّ هَؤُلاَءِ نَزَلُوا عَلَى حُكْمِكَ، فَقَالَ سَعْدٌ‏:‏ أَحْكُمُ فِيهِمْ أَنْ تُقْتَلَ مُقَاتِلَتُهُمْ، وَتُسْبَى ذُرِّيَّتُهُمْ، فَقَالَ النَّبِيُّ صلى الله عليه وسلم‏:‏ حَكَمْتَ بِحُكْمِ اللهِ، أَوْ قَالَ‏:‏ حَكَمْتَ بِحُكْمِ الْمَلِكِ‏.‏",
+        "heading": "بَابُ قِيَامِ الرَّجُلِ لأخِيهِ"
+      },
+      "english": {
+        "hadith": "Abu Sa’eed al-Khudri (ra) said that some people (the Jews of Banu Quraysh) came down at the command of Sa’d bin Mu’az . He was called and he came riding a donkey. When he approached the mosque, the Prophet (ﷺ) said, \"Rise up for one better than you\", or he said \"Rise up for your chief. And he also said, \"O Sa’d these people have come down on your orders\". Sa’d said, \"Those of them that are their fighting men should be slain and their young children should be made captives\". The Prophet (ﷺ) said, \"You have judged according to Allah’s decree\", or he said, \"You have decided in the light of the King’s command.)",
+        "heading": "Chapter: A man standing up for his brother",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "40",
+        "arabic": "كتاب الْعُطَاسَ والتثاؤب",
+        "english": "Sneezing and Yawning"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 945",
+      "inBookRef": "Book 40, Hadith 27",
+      "gradeArabic": ""
+    },
+    {
+      "id": 948,
+      "hadithNumber": "946",
+      "chapterId": "40",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُوسَى بْنُ إِسْمَاعِيلَ، قَالَ‏:‏ حَدَّثَنَا حَمَّادُ بْنُ سَلَمَةَ، عَنْ حُمَيْدٍ، عَنْ أَنَسٍ قَالَ‏:‏ مَا كَانَ شَخْصٌ أَحَبَّ إِلَيْهِمْ رُؤْيَةً مِنَ النَّبِيِّ صلى الله عليه وسلم، وَكَانُوا إِذَا رَأَوْهُ لَمْ يَقُومُوا إِلَيْهِ، لِمَا يَعْلَمُونَ مِنْ كَرَاهِيَتِهِ لِذَلِكَ‏.‏",
+        "heading": "بَابُ قِيَامِ الرَّجُلِ لأخِيهِ"
+      },
+      "english": {
+        "hadith": "Anas said, \"There is no one that people loved to see more than the Prophet, may Allah bless him and grant him peace. But when they saw him, they did not stand up for him since they knew that he disliked that.\"",
+        "heading": "Chapter: A man standing up for his brother",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "40",
+        "arabic": "كتاب الْعُطَاسَ والتثاؤب",
+        "english": "Sneezing and Yawning"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 946",
+      "inBookRef": "Book 40, Hadith 28",
+      "gradeArabic": ""
+    },
+    {
+      "id": 949,
+      "hadithNumber": "947",
+      "chapterId": "40",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الْحَكَمِ، قَالَ‏:‏ أَخْبَرَنَا النَّضْرُ، قَالَ‏:‏ حَدَّثَنَا إِسْرَائِيلُ، قَالَ‏:‏ أَخْبَرَنَا مَيْسَرَةُ بْنُ حَبِيبٍ قَالَ‏:‏ أَخْبَرَنِي الْمِنْهَالُ بْنُ عَمْرٍو قَالَ‏:‏ حَدَّثَتْنِي عَائِشَةُ بِنْتُ طَلْحَةَ، عَنْ عَائِشَةَ أُمِّ الْمُؤْمِنِينَ رَضِيَ اللَّهُ عَنْهَا قَالَتْ‏:‏ مَا رَأَيْتُ أَحَدًا مِنَ النَّاسِ كَانَ أَشْبَهَ بِالنَّبِيِّ صلى الله عليه وسلم كَلاَمًا وَلاَ حَدِيثًا وَلاَ جِلْسَةً مِنْ فَاطِمَةَ، قَالَتْ‏:‏ وَكَانَ النَّبِيُّ صلى الله عليه وسلم إِذَا رَآهَا قَدْ أَقْبَلَتْ رَحَّبَ بِهَا، ثُمَّ قَامَ إِلَيْهَا فَقَبَّلَهَا، ثُمَّ أَخَذَ بِيَدِهَا فَجَاءَ بِهَا حَتَّى يُجْلِسَهَا فِي مَكَانِهِ، وَكَانَتْ إِذَا أَتَاهَا النَّبِيُّ صلى الله عليه وسلم رَحَّبَتْ بِهِ، ثُمَّ قَامَتْ إِلَيْهِ فَقَبَّلَتْهُ، وأَنَّهَا دَخَلَتْ عَلَى النَّبِيِّ صلى الله عليه وسلم فِي مَرَضِهِ الَّذِي قُبِضَ فِيهِ، فَرَحَّبَ وَقَبَّلَهَا، وَأَسَرَّ إِلَيْهَا، فَبَكَتْ، ثُمَّ أَسَرَّ إِلَيْهَا، فَضَحِكَتْ، فَقُلْتُ لِلنِّسَاءِ‏:‏ إِنْ كُنْتُ لَأَرَى أَنَّ لِهَذِهِ الْمَرْأَةِ فَضْلاً عَلَى النِّسَاءِ، فَإِذَا هِيَ مِنَ النِّسَاءِ، بَيْنَمَا هِيَ تَبْكِي إِذَا هِيَ تَضْحَكُ، فَسَأَلْتُهَا‏:‏ مَا قَالَ لَكِ‏؟‏ قَالَتْ‏:‏ إِنِّي إِذًا لَبَذِرَةٌ، فَلَمَّا قُبِضَ النَّبِيُّ صلى الله عليه وسلم، فَقَالَتْ‏:‏ أَسَرَّ إِلَيَّ فَقَالَ‏:‏ إِنِّي مَيِّتٌ، فَبَكَيْتُ، ثُمَّ أَسَرَّ إِلَيَّ فَقَالَ‏:‏ إِنَّكِ أَوَّلُ أَهْلِي بِي لُحُوقًا، فَسُرِرْتُ بِذَلِكَ وَأَعْجَبَنِي‏.‏",
+        "heading": "بَابُ قِيَامِ الرَّجُلِ لأخِيهِ"
+      },
+      "english": {
+        "hadith": "'A'isha, the Umm al-Mu'minin, said, \"I have not seen anyone who more resembled the Prophet, may Allah bless him and grant him peace, in words or speech or manner of sitting than Fatima.\" 'A'isha continued, \"When the Prophet, may Allah bless him and grant him peace, saw that she had come, he would greet her and then he stood up for her, kissed her, took her hand and brought her forward and made her sit in his place. When the Prophet, may Allah bless him and grant him peace, visited her, she greeted him, stood up for him, and kissed him. She came to the Prophet, may Allah bless him and grant him peace, in his final illness and he greeted her, kissed her, and told her a secret. She wept. Then he confided something else to her and she laughed. I said to the women, 'I see that this woman is superior to other women, yet she is one of them. First she wept and then she laughed.' I asked her, 'What did he say to you?' She replied, 'I would be telling a secret.' When the Prophet, may Allah bless him and grant him peace, died, Fatima said, 'He confided to me, \"I am dying,\" so I wept. Then he confided to me, \"You will be the first of my family to join me,\" so I was happy and pleased at that.'\"",
+        "heading": "Chapter: A man standing up for his brother",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "40",
+        "arabic": "كتاب الْعُطَاسَ والتثاؤب",
+        "english": "Sneezing and Yawning"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 947",
+      "inBookRef": "Book 40, Hadith 29",
+      "gradeArabic": ""
+    },
+    {
+      "id": 950,
+      "hadithNumber": "948",
+      "chapterId": "40",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ اللهِ بْنُ صَالِحٍ قَالَ‏:‏ حَدَّثَنِي اللَّيْثُ قَالَ‏:‏ حَدَّثَنِي أَبُو الزُّبَيْرِ، عَنْ جَابِرٍ قَالَ‏:‏ اشْتَكَى النَّبِيُّ صلى الله عليه وسلم، فَصَلَّيْنَا وَرَاءَهُ وَهُوَ قَاعِدٌ، وَأَبُو بَكْرٍ يُسْمِعُ النَّاسَ تَكْبِيرَهُ، فَالْتَفَتَ إِلَيْنَا فَرَآنَا قِيَامًا، فَأَشَارَ إِلَيْنَا فَقَعَدْنَا، فَصَلَّيْنَا بِصَلاَتِهِ قُعُودًا، فَلَمَّا سَلَّمَ قَالَ‏:‏ إِنْ كِدْتُمْ لَتَفْعَلُوا فِعْلَ فَارِسَ وَالرُّومِ، يَقُومُونَ عَلَى مُلُوكِهِمْ وَهُمْ قُعُودٌ، فَلاَ تَفْعَلُوا، ائْتَمُّوا بِأَئِمَّتِكُمْ، إِنْ صَلَّى قَائِمًا فَصَلُّوا قِيَامًا، وَإِنْ صَلَّى قَاعِدًا فَصَلُّوا قُعُودًا‏.‏",
+        "heading": "بَابُ قِيَامِ الرَّجُلِ لِلرَّجُلِ الْقَاعِدِ"
+      },
+      "english": {
+        "hadith": "Jabir said, \"The Prophet, may Allah bless him and grant him peace, was ill and we prayed behind him while he was sitting down. Abu Bakr relayed his takbir to the people. The Prophet turned towards us and saw that we were standing. He indicated to us that we should sit down. So we prayed sitting down with him. When he said the taslim, he said, 'You were about to do what the Persians and Romans do. They stand in front of their kings when they are seated. Do not do that. Follow your Imams. If the Imam prays standing, then pray standing. If he prays sitting down, then pray sitting down.\"",
+        "heading": "Chapter: A man standing up for someone sitting down",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "40",
+        "arabic": "كتاب الْعُطَاسَ والتثاؤب",
+        "english": "Sneezing and Yawning"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 948",
+      "inBookRef": "Book 40, Hadith 30",
+      "gradeArabic": ""
+    }
+  ]
+}

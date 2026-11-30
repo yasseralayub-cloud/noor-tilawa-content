@@ -1,0 +1,1265 @@
+{
+  "book": {
+    "slug": "ibnmajah",
+    "name": "Sunan Ibn Majah",
+    "arabicName": "سنن ابن ماجه",
+    "languagePair": "arabic_english",
+    "hadithCount": 4345
+  },
+  "page": 52,
+  "perPage": 50,
+  "total": 4345,
+  "totalPages": 87,
+  "hadiths": [
+    {
+      "id": 26903,
+      "hadithNumber": "2549",
+      "chapterId": "20",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَهِشَامُ بْنُ عَمَّارٍ، وَمُحَمَّدُ بْنُ الصَّبَّاحِ، قَالُوا حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنِ الزُّهْرِيِّ، عَنْ عُبَيْدِ اللَّهِ بْنِ عَبْدِ اللَّهِ، عَنْ أَبِي هُرَيْرَةَ، وَزَيْدِ بْنِ خَالِدٍ، وَشِبْلٍ، قَالُوا كُنَّا عِنْدَ رَسُولِ اللَّهِ صلى الله عليه وسلم فَأَتَاهُ رَجُلٌ فَقَالَ أَنْشُدُكَ اللَّهَ إِلاَّ قَضَيْتَ بَيْنَنَا بِكِتَابِ اللَّهِ ‏.‏ فَقَالَ خَصْمُهُ وَكَانَ أَفْقَهَ مِنْهُ اقْضِ بَيْنَنَا بِكِتَابِ اللَّهِ وَائْذَنْ لِي حَتَّى أَقُولَ ‏.‏ قَالَ ‏\"‏ قُلْ ‏\"‏ ‏.‏ قَالَ إِنَّ ابْنِي كَانَ عَسِيفًا عَلَى هَذَا وَإِنَّهُ زَنَى بِامْرَأَتِهِ فَافْتَدَيْتُ مِنْهُ بِمِائَةِ شَاةٍ وَخَادِمٍ فَسَأَلْتُ رَجُلاً مِنْ أَهْلِ الْعِلْمِ فَأُخْبِرْتُ أَنَّ عَلَى ابْنِي جَلْدَ مِائَةٍ وَتَغْرِيبَ عَامٍ وَأَنَّ عَلَى امْرَأَةِ هَذَا الرَّجْمَ ‏.‏ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ وَالَّذِي نَفْسِي بِيَدِهِ لأَقْضِيَنَّ بَيْنَكُمَا بِكِتَابِ اللَّهِ الْمِائَةُ الشَّاةُ وَالْخَادِمُ رَدٌّ عَلَيْكَ وَعَلَى ابْنِكَ جَلْدُ مِائَةٍ وَتَغْرِيبُ عَامٍ وَاغْدُ يَا أُنَيْسُ عَلَى امْرَأَةِ هَذَا فَإِنِ اعْتَرَفَتْ فَارْجُمْهَا ‏\" ‏ ‏.‏ قَالَ هِشَامٌ فَغَدَا عَلَيْهَا فَاعْتَرَفَتْ فَرَجَمَهَا ‏.‏",
+        "heading": "باب حَدِّ الزِّنَا"
+      },
+      "english": {
+        "hadith": "“We were with the Messenger of Allah (ﷺ) and a man came to him and said: 'I adjure you by Allah (SWT) to judge between us according to the Book of Allah (SWT).' His opponent, who was more knowledgeable than him, said: 'Judge between us according to the Book of Allah (SWT), but let me speak first.' He said: 'Speak.' He said: 'My son was a servant of this man, and he committed adultery with his wife, and I ransomed him for one hundred sheep and a servant. I asked some men of knowledge and I was told that my son should be given one hundred lashes and exiled for a year, and that the wife of this man should be stoned.” The Messenger of Allah (ﷺ) said: 'By the One in Whose Hand is my soul, I will judge between you according to the Book of Allah (SWT). The one hundred sheep and the servant are to be returned to you and your son is to be given one hundred lashes and exiled for a year. Go tomorrow, O Unais, to the wife of this man and if she admits I then stone her.'”",
+        "heading": "Chapter: The Legal Punishment For Adultery",
+        "narrator": "It was narrated that Abu Hurairah, Zaid bin Khalid and Shibl said:"
+      },
+      "chapter": {
+        "number": "20",
+        "arabic": "كتاب الحدود",
+        "english": "The Chapters on Legal Punishments"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2549",
+      "inBookRef": "Book 20, Hadith 17",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48248,
+      "hadithNumber": "2550",
+      "chapterId": "20",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا بَكْرُ بْنُ خَلَفٍ أَبُو بِشْرٍ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، عَنْ سَعِيدِ بْنِ أَبِي عَرُوبَةَ، عَنْ قَتَادَةَ، عَنْ يُونُسَ بْنِ جُبَيْرٍ، عَنْ حِطَّانَ بْنِ عَبْدِ اللَّهِ، عَنْ عُبَادَةَ بْنِ الصَّامِتِ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ خُذُوا عَنِّي خُذُوا عَنِّي قَدْ جَعَلَ اللَّهُ لَهُنَّ سَبِيلاً الْبِكْرُ بِالْبِكْرِ جَلْدُ مِائَةٍ وَتَغْرِيبُ سَنَةٍ وَالثَّيِّبُ بِالثَّيِّبِ جَلْدُ مِائَةٍ وَالرَّجْمُ ‏\"‏ ‏.‏",
+        "heading": "باب حَدِّ الزِّنَا"
+      },
+      "english": {
+        "hadith": "“Learn from me. Allah (SWT) has ordained for them (women) another way. (If) a virgin (commits illegal sexual intercourse) with a virgin, (the punishment is) one hundred lashes and exile for one year. (If) a Thayyib (commits adultery) with a Thayyib (the punishment is) one hundred lashes and stoning.”",
+        "heading": "Chapter: The Legal Punishment For Adultery",
+        "narrator": "It was narrated from `Ubadah bin Samit that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "20",
+        "arabic": "كتاب الحدود",
+        "english": "The Chapters on Legal Punishments"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2550",
+      "inBookRef": "Book 20, Hadith 18",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48249,
+      "hadithNumber": "2551",
+      "chapterId": "20",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا حُمَيْدُ بْنُ مَسْعَدَةَ، حَدَّثَنَا خَالِدُ بْنُ الْحَارِثِ، أَنْبَأَنَا سَعِيدٌ، عَنْ قَتَادَةَ، عَنْ حَبِيبِ بْنِ سَالِمٍ، قَالَ أُتِيَ النُّعْمَانُ بْنُ بَشِيرٍ بِرَجُلٍ غَشَى جَارِيَةَ امْرَأَتِهِ فَقَالَ لاَ أَقْضِي فِيهَا إِلاَّ بِقَضَاءِ رَسُولِ اللَّهِ صلى الله عليه وسلم ‏.‏ قَالَ إِنْ كَانَتْ أَحَلَّتْهَا لَهُ جَلَدْتُهُ مِائَةً وَإِنْ لَمْ تَكُنْ أَذِنَتْ لَهُ رَجَمْتُهُ ‏.‏",
+        "heading": "باب مَنْ وَقَعَ عَلَى جَارِيَةِ امْرَأَتِهِ"
+      },
+      "english": {
+        "hadith": "“A man who had intercourse with the slave woman of his wife was brought to Nu`man bin Bashir. He said: 'I will pass no other judgement than that of the Messenger of Allah (ﷺ) He said: 'If (his wife) had made her lawful for him, then I will give him one hundred lashes, but if she has not given permission, I will stone him.' ”",
+        "heading": "Chapter: One Who Has Intercourse With The Slave Woman Of His Wife",
+        "narrator": "It was narrated that Habib bin Salim said:"
+      },
+      "chapter": {
+        "number": "20",
+        "arabic": "كتاب الحدود",
+        "english": "The Chapters on Legal Punishments"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2551",
+      "inBookRef": "Book 20, Hadith 19",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26906,
+      "hadithNumber": "2552",
+      "chapterId": "20",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَبْدُ السَّلاَمِ بْنُ حَرْبٍ، عَنْ هِشَامِ بْنِ حَسَّانَ، عَنِ الْحَسَنِ، عَنْ سَلَمَةَ بْنِ الْمُحَبِّقِ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم رُفِعَ إِلَيْهِ رَجُلٌ وَطِئَ جَارِيَةَ امْرَأَتِهِ فَلَمْ يَحُدَّهُ ‏.‏",
+        "heading": "باب مَنْ وَقَعَ عَلَى جَارِيَةِ امْرَأَتِهِ"
+      },
+      "english": {
+        "hadith": "the case of a man who had intercourse with the slave woman of his wife was referred to the Messenger of Allah (ﷺ), and he did not stipulate any legal punishment for him.",
+        "heading": "Chapter: One Who Has Intercourse With The Slave Woman Of His Wife",
+        "narrator": "It was narrated from Salamah bin Muhabbiq that:"
+      },
+      "chapter": {
+        "number": "20",
+        "arabic": "كتاب الحدود",
+        "english": "The Chapters on Legal Punishments"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2552",
+      "inBookRef": "Book 20, Hadith 20",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26907,
+      "hadithNumber": "2553",
+      "chapterId": "20",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَمُحَمَّدُ بْنُ الصَّبَّاحِ، قَالاَ حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنِ الزُّهْرِيِّ، عَنْ عُبَيْدِ اللَّهِ بْنِ عَبْدِ اللَّهِ بْنِ عُتْبَةَ، عَنِ ابْنِ عَبَّاسٍ، قَالَ قَالَ عُمَرُ بْنُ الْخَطَّابِ لَقَدْ خَشِيتُ أَنْ يَطُولَ، بِالنَّاسِ زَمَانٌ حَتَّى يَقُولَ قَائِلٌ مَا أَجِدُ الرَّجْمَ فِي كِتَابِ اللَّهِ فَيَضِلُّوا بِتَرْكِ فَرِيضَةٍ مِنْ فَرَائِضِ اللَّهِ أَلاَ وَإِنَّ الرَّجْمَ حَقٌّ إِذَا أُحْصِنَ الرَّجُلُ وَقَامَتِ الْبَيِّنَةُ أَوْ كَانَ حَمْلٌ أَوِ اعْتِرَافٌ وَقَدْ قَرَأْتُهَا الشَّيْخُ وَالشَّيْخَةُ إِذَا زَنَيَا فَارْجُمُوهُمَا الْبَتَّةَ ‏.‏ رَجَمَ رَسُولُ اللَّهِ صلى الله عليه وسلم وَرَجَمْنَا بَعْدَهُ ‏.‏",
+        "heading": "باب الرَّجْمِ"
+      },
+      "english": {
+        "hadith": "“I fear that after a long time has passed, some will say: 'I do not find (the sentence of) stoning in the Book of Allah (ﷺ),' and they will go astray by abandoning one of the obligations enjoined by Allah (SWT). Rather stoning is a must if a man is married (or previously married) and proof is established, or if pregnancy results or if he admits it. I have read it (in the Quran). “And if an old man and an old woman commit adultery, stone them both.” The Messenger of Allah (ﷺ) stoned (adulterers) and we stoned (them) after him.' ”",
+        "heading": "Chapter: Stoning",
+        "narrator": "It was narrated from Ibn`Abbas that `Umar bin Khattab said:"
+      },
+      "chapter": {
+        "number": "20",
+        "arabic": "كتاب الحدود",
+        "english": "The Chapters on Legal Punishments"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2553",
+      "inBookRef": "Book 20, Hadith 21",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48250,
+      "hadithNumber": "2554",
+      "chapterId": "20",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَبَّادُ بْنُ الْعَوَّامِ، عَنْ مُحَمَّدِ بْنِ عَمْرٍو، عَنْ أَبِي سَلَمَةَ، عَنْ أَبِي هُرَيْرَةَ، قَالَ جَاءَ مَاعِزُ بْنُ مَالِكٍ إِلَى النَّبِيِّ صلى الله عليه وسلم ‏.‏ فَقَالَ إِنِّي قَدْ زَنَيْتُ ‏.‏ فَأَعْرَضَ عَنْهُ ثُمَّ قَالَ إِنِّي قَدْ زَنَيْتُ فَأَعْرَضَ عَنْهُ ‏.‏ ثُمَّ قَالَ إِنِّي زَنَيْتُ ‏.‏ فَأَعْرَضَ عَنْهُ ‏.‏ ثُمَّ قَالَ قَدْ زَنَيْتُ ‏.‏ فَأَعْرَضَ عَنْهُ حَتَّى أَقَرَّ أَرْبَعَ مَرَّاتٍ فَأَمَرَ بِهِ أَنْ يُرْجَمَ ‏.‏ فَلَمَّا أَصَابَتْهُ الْحِجَارَةُ أَدْبَرَ يَشْتَدُّ فَلَقِيَهُ رَجُلٌ بِيَدِهِ لَحْىُ جَمَلٍ فَضَرَبَهُ فَصَرَعَهُ فَذُكِرَ لِلنَّبِيِّ صلى الله عليه وسلم فِرَارُهُ حِينَ مَسَّتْهُ الْحِجَارَةُ قَالَ ‏ \"‏ فَهَلاَّ تَرَكْتُمُوهُ ‏\"‏ ‏.‏",
+        "heading": "باب الرَّجْمِ"
+      },
+      "english": {
+        "hadith": "“Ma`iz bin Malik came to the Prophet (ﷺ) and said: 'I have committed fornication,' and he (the Prophet (ﷺ)) turned away from him. He said: 'I have committed fornication,' and he turned away from him. Then, he said: I have committed fornication, and he turned away from him, until when he had confessed four times, he ordered that he should be stoned. When he was being struck with the stones, he ran away, but a man caught up with him who had a camel's jawbone in his hand; he struck him and he fell down. The Prophet (ﷺ) was told about how he fled when the stones hit him and he said: 'Why did you not let him be?'”",
+        "heading": "Chapter: Stoning",
+        "narrator": "It was narrated that Abu Hurairah said:"
+      },
+      "chapter": {
+        "number": "20",
+        "arabic": "كتاب الحدود",
+        "english": "The Chapters on Legal Punishments"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2554",
+      "inBookRef": "Book 20, Hadith 22",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26909,
+      "hadithNumber": "2555",
+      "chapterId": "20",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا الْعَبَّاسُ بْنُ عُثْمَانَ الدِّمَشْقِيُّ، حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ، حَدَّثَنَا أَبُو عَمْرٍو، حَدَّثَنِي يَحْيَى بْنُ أَبِي كَثِيرٍ، عَنْ أَبِي قِلاَبَةَ، عَنْ أَبِي الْمُهَاجِرِ، عَنْ عِمْرَانَ بْنِ الْحُصَيْنِ، أَنَّ امْرَأَةً، أَتَتِ النَّبِيَّ صلى الله عليه وسلم فَاعْتَرَفَتْ بِالزِّنَا فَأَمَرَ بِهَا فَشُكَّتْ عَلَيْهَا ثِيَابُهَا ثُمَّ رَجَمَهَا ثُمَّ صَلَّى عَلَيْهَا ‏.‏",
+        "heading": "باب الرَّجْمِ"
+      },
+      "english": {
+        "hadith": "a woman came to the Prophet (ﷺ) and confessed to committing fornication. He issued orders, and her garments were tightened around her (so that her private parts would not become uncovered) then he stoned her, then he offered the funeral prayer for her.",
+        "heading": "Chapter: Stoning",
+        "narrator": "It was narrated from `Imran bin Husain that :"
+      },
+      "chapter": {
+        "number": "20",
+        "arabic": "كتاب الحدود",
+        "english": "The Chapters on Legal Punishments"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2555",
+      "inBookRef": "Book 20, Hadith 23",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26910,
+      "hadithNumber": "2556",
+      "chapterId": "20",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ نُمَيْرٍ، عَنْ عُبَيْدِ اللَّهِ بْنِ عُمَرَ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، أَنَّ النَّبِيَّ صلى الله عليه وسلم رَجَمَ يَهُودِيَّيْنِ أَنَا فِيمَنْ رَجَمَهُمَا فَلَقَدْ رَأَيْتُهُ وَإِنَّهُ يَسْتُرُهَا مِنَ الْحِجَارَةِ ‏.‏",
+        "heading": "باب رَجْمِ الْيَهُودِيِّ وَالْيَهُودِيَّةِ"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) stoned two Jews, and I was among those who stoned them. I saw (the man) trying to shield (the woman) from the stones.”",
+        "heading": "Chapter: Stoning A Jewish Man And Jewish Woman",
+        "narrator": "It was narrated from Ibn`Umar:"
+      },
+      "chapter": {
+        "number": "20",
+        "arabic": "كتاب الحدود",
+        "english": "The Chapters on Legal Punishments"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2556",
+      "inBookRef": "Book 20, Hadith 24",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26911,
+      "hadithNumber": "2557",
+      "chapterId": "20",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا إِسْمَاعِيلُ بْنُ مُوسَى، حَدَّثَنَا شَرِيكٌ، عَنْ سِمَاكِ بْنِ حَرْبٍ، عَنْ جَابِرِ بْنِ سَمُرَةَ، أَنَّ النَّبِيَّ صلى الله عليه وسلم رَجَمَ يَهُودِيًّا وَيَهُودِيَّةً ‏.‏",
+        "heading": "باب رَجْمِ الْيَهُودِيِّ وَالْيَهُودِيَّةِ"
+      },
+      "english": {
+        "hadith": "the Prophet (ﷺ) stoned a Jewish man and a Jewish woman.",
+        "heading": "Chapter: Stoning A Jewish Man And Jewish Woman",
+        "narrator": "It was narrated from Jabir bin Samurah that :"
+      },
+      "chapter": {
+        "number": "20",
+        "arabic": "كتاب الحدود",
+        "english": "The Chapters on Legal Punishments"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2557",
+      "inBookRef": "Book 20, Hadith 25",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48251,
+      "hadithNumber": "2558",
+      "chapterId": "20",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، عَنِ الأَعْمَشِ، عَنْ عَبْدِ اللَّهِ بْنِ مُرَّةَ، عَنِ الْبَرَاءِ بْنِ عَازِبٍ، قَالَ مَرَّ النَّبِيُّ بِيَهُودِيٍّ مُحَمَّمٍ مَجْلُودٍ فَدَعَاهُمْ فَقَالَ ‏ \"‏ هَكَذَا تَجِدُونَ فِي كِتَابِكُمْ حَدَّ الزَّانِي ‏\"‏ ‏.‏ قَالُوا نَعَمْ ‏.‏ فَدَعَا رَجُلاً مِنْ عُلَمَائِهِمْ فَقَالَ ‏\"‏ أَنْشُدُكَ بِاللَّهِ الَّذِي أَنْزَلَ التَّوْرَاةَ عَلَى مُوسَى أَهَكَذَا تَجِدُونَ حَدَّ الزَّانِي قَالَ لاَ وَلَوْلاَ أَنَّكَ نَشَدْتَنِي لَمْ أُخْبِرْكَ نَجِدُ حَدَّ الزَّانِي فِي كِتَابِنَا الرَّجْمَ وَلَكِنَّهُ كَثُرَ فِي أَشْرَافِنَا فَكُنَّا إِذَا أَخَذْنَا الشَّرِيفَ تَرَكْنَاهُ وَكُنَّا إِذَا أَخَذْنَا الضَّعِيفَ أَقَمْنَا عَلَيْهِ الْحَدَّ ‏.‏ فَقُلْنَا تَعَالَوْا فَلْنَجْتَمِعْ عَلَى شَىْءٍ نُقِيمُهُ عَلَى الشَّرِيفِ وَالْوَضِيعِ فَاجْتَمَعْنَا عَلَى التَّحْمِيمِ وَالْجَلْدِ مَكَانَ الرَّجْمِ ‏.‏ فَقَالَ النَّبِيُّ صلى الله عليه وسلم اللَّهُمَّ إِنِّي أَوَّلُ مَنْ أَحْيَا أَمْرَكَ إِذْ أَمَاتُوهُ ‏\"‏ ‏.‏ وَأَمَرَ بِهِ فَرُجِمَ ‏.‏",
+        "heading": "باب رَجْمِ الْيَهُودِيِّ وَالْيَهُودِيَّةِ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) passed by a Jew with a blackened face who had been flogged. He called them and said: 'Is this the punishment for the adulterer that you find in your Book?' They said: 'Yes.' Then he called one of their scholars and said: 'I adjure you by Allah (SWT) Who sent down the Tawrah (Torah) to Musa! Is this the punishment for the adulterer that you find in your Book?' He said: 'No; if you had not adjured me by Allah (SWT), I would not have told you. The punishment for the adulterer that we find in our Book is stoning, but many of our nobles were being stoned (because of the prevalence of adultery among them), so if we caught one of our nobles (committing adultery), we would let him go; but if we caught one of the weak among us, we would carry out the punishment on him. We said: “Come, let us agree upon something that we may impose on both noble and weak alike.” So we agreed to blacken the face and whip them, instead of stoning.' The Prophet (ﷺ) 'O Allah (SWT), I am the first of those who revive your command which they had killed off,' and he issued orders that (the man) be stoned.”",
+        "heading": "Chapter: Stoning A Jewish Man And Jewish Woman",
+        "narrator": "It was narrated that Bara' bin Azib said:"
+      },
+      "chapter": {
+        "number": "20",
+        "arabic": "كتاب الحدود",
+        "english": "The Chapters on Legal Punishments"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2558",
+      "inBookRef": "Book 20, Hadith 26",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26913,
+      "hadithNumber": "2559",
+      "chapterId": "20",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا الْعَبَّاسُ بْنُ الْوَلِيدِ الدِّمَشْقِيُّ، حَدَّثَنَا زَيْدُ بْنُ يَحْيَى بْنِ عُبَيْدٍ، حَدَّثَنَا اللَّيْثُ بْنُ سَعْدٍ، عَنْ عُبَيْدِ اللَّهِ بْنِ أَبِي جَعْفَرٍ، عَنْ أَبِي الأَسْوَدِ، عَنْ عُرْوَةَ، عَنِ ابْنِ عَبَّاسٍ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ لَوْ كُنْتُ رَاجِمًا أَحَدًا بِغَيْرِ بَيِّنَةٍ لَرَجَمْتُ فُلاَنَةَ فَقَدْ ظَهَرَ فِيهَا الرِّيبَةُ فِي مَنْطِقِهَا وَهَيْئَتِهَا وَمَنْ يَدْخُلُ عَلَيْهَا ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ أَظْهَرَ الْفَاحِشَةَ"
+      },
+      "english": {
+        "hadith": "“If I were to stone anyone without proof, I would have stoned so-and-so, for there is obviously doubt concerning her speech, her appearance and those who enter upon her.”",
+        "heading": "Chapter: One Who Commits Immoral Actions Openly",
+        "narrator": "It was narrated from Ibn`Abbas that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "20",
+        "arabic": "كتاب الحدود",
+        "english": "The Chapters on Legal Punishments"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2559",
+      "inBookRef": "Book 20, Hadith 27",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26914,
+      "hadithNumber": "2560",
+      "chapterId": "20",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ خَلاَّدٍ الْبَاهِلِيُّ، حَدَّثَنَا سُفْيَانُ، عَنْ أَبِي الزِّنَادِ، عَنِ الْقَاسِمِ بْنِ مُحَمَّدٍ، قَالَ ذَكَرَ ابْنُ عَبَّاسٍ الْمُتَلاَعِنَيْنِ ‏.‏ فَقَالَ لَهُ ابْنُ شَدَّادٍ هِيَ الَّتِي قَالَ لَهَا رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ لَوْ كُنْتُ رَاجِمًا أَحَدًا بِغَيْرِ بَيِّنَةٍ لَرَجَمْتُهَا ‏\" ‏ ‏.‏ فَقَالَ ابْنُ عَبَّاسٍ تِلْكَ امْرَأَةٌ أَعْلَنَتْ ‏.‏",
+        "heading": "باب مَنْ أَظْهَرَ الْفَاحِشَةَ"
+      },
+      "english": {
+        "hadith": "“Ibn `Abbas mentioned two people who had engaged in the process of Li`an. Ibn Shaddad said to him: 'Is this the one of whom the Messenger of Allah (ﷺ) said: “If I were to stone anyone without proof I would have stoned so-and-so.” Ibn`Abbas said: 'No, that was a woman who, (although she was a Muslim), used to expose herself.'”",
+        "heading": "Chapter: One Who Commits Immoral Actions Openly",
+        "narrator": "It was narrated that Qasim bin Muhammad said:"
+      },
+      "chapter": {
+        "number": "20",
+        "arabic": "كتاب الحدود",
+        "english": "The Chapters on Legal Punishments"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2560",
+      "inBookRef": "Book 20, Hadith 28",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48252,
+      "hadithNumber": "2561",
+      "chapterId": "20",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الصَّبَّاحِ، وَأَبُو بَكْرِ بْنُ خَلاَّدٍ قَالاَ حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ مُحَمَّدٍ، عَنْ عَمْرِو بْنِ أَبِي عَمْرٍو، عَنْ عِكْرِمَةَ، عَنِ ابْنِ عَبَّاسٍ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ مَنْ وَجَدْتُمُوهُ يَعْمَلُ عَمَلَ قَوْمِ لُوطٍ فَاقْتُلُوا الْفَاعِلَ وَالْمَفْعُولَ بِهِ ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ عَمِلَ عَمَلَ قَوْمِ لُوطٍ"
+      },
+      "english": {
+        "hadith": "“Whoever you find doing the action of the people of Lut, kill the one who does it, and the one to whom it is done.”",
+        "heading": "Chapter: Those Who Do The Action Of The People Of Lut",
+        "narrator": "It was narrated from Ibn`Abbas that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "20",
+        "arabic": "كتاب الحدود",
+        "english": "The Chapters on Legal Punishments"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2561",
+      "inBookRef": "Book 20, Hadith 29",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26916,
+      "hadithNumber": "2562",
+      "chapterId": "20",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا يُونُسُ بْنُ عَبْدِ الأَعْلَى، أَخْبَرَنِي عَبْدُ اللَّهِ بْنُ نَافِعٍ، أَخْبَرَنِي عَاصِمُ بْنُ عُمَرَ، عَنْ سُهَيْلٍ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ صلى الله عليه وسلم فِي الَّذِي يَعْمَلُ عَمَلَ قَوْمِ لُوطٍ قَالَ ‏ \"‏ ارْجُمُوا الأَعْلَى وَالأَسْفَلَ ارْجُمُوهُمَا جَمِيعًا ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ عَمِلَ عَمَلَ قَوْمِ لُوطٍ"
+      },
+      "english": {
+        "hadith": "“Stone the upper and the lower, stone them both.”",
+        "heading": "Chapter: Those Who Do The Action Of The People Of Lut",
+        "narrator": "It was narrated from Abu Hurairah that the Prophet (ﷺ) said concerning those who do the action of the people of Lut:"
+      },
+      "chapter": {
+        "number": "20",
+        "arabic": "كتاب الحدود",
+        "english": "The Chapters on Legal Punishments"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2562",
+      "inBookRef": "Book 20, Hadith 30",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26917,
+      "hadithNumber": "2563",
+      "chapterId": "20",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَزْهَرُ بْنُ مَرْوَانَ، حَدَّثَنَا عَبْدُ الْوَارِثِ بْنُ سَعِيدٍ، حَدَّثَنَا الْقَاسِمُ بْنُ عَبْدِ الْوَاحِدِ، عَنْ عَبْدِ اللَّهِ بْنِ مُحَمَّدِ بْنِ عَقِيلٍ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ إِنَّ أَخْوَفَ مَا أَخَافُ عَلَى أُمَّتِي عَمَلُ قَوْمِ لُوطٍ ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ عَمِلَ عَمَلَ قَوْمِ لُوطٍ"
+      },
+      "english": {
+        "hadith": "“The thing that I most fear for my nation is the action of the people of Lut.”",
+        "heading": "Chapter: Those Who Do The Action Of The People Of Lut",
+        "narrator": "It was narrated from Jabir bin`Abdullah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "20",
+        "arabic": "كتاب الحدود",
+        "english": "The Chapters on Legal Punishments"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2563",
+      "inBookRef": "Book 20, Hadith 31",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26918,
+      "hadithNumber": "2564",
+      "chapterId": "20",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ إِبْرَاهِيمَ الدِّمَشْقِيُّ، حَدَّثَنَا ابْنُ أَبِي فُدَيْكٍ، عَنْ إِبْرَاهِيمَ بْنِ إِسْمَاعِيلَ، عَنْ دَاوُدَ بْنِ الْحُصَيْنِ، عَنْ عِكْرِمَةَ، عَنِ ابْنِ عَبَّاسٍ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ مَنْ وَقَعَ عَلَى ذَاتِ مَحْرَمٍ فَاقْتُلُوهُ وَمَنْ وَقَعَ عَلَى بَهِيمَةٍ فَاقْتُلُوهُ وَاقْتُلُوا الْبَهِيمَةَ ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ أَتَى ذَاتَ مَحْرَمٍ وَمَنْ أَتَى بَهِيمَةً"
+      },
+      "english": {
+        "hadith": "“Whoever has intercourse with a Mahram relative, kill him; and whoever has intercourse with an animal, kill him, and kill the animal.”",
+        "heading": "Chapter: One Who Has Intercourse With A Mahram Relative And One Who Has Intercourse With An Animal",
+        "narrator": "It was narrated from Ibn`Abbas that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "20",
+        "arabic": "كتاب الحدود",
+        "english": "The Chapters on Legal Punishments"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2564",
+      "inBookRef": "Book 20, Hadith 32",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26919,
+      "hadithNumber": "2565",
+      "chapterId": "20",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَمُحَمَّدُ بْنُ الصَّبَّاحِ، قَالاَ حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنِ الزُّهْرِيِّ، عَنْ عُبَيْدِ اللَّهِ بْنِ عَبْدِ اللَّهِ، عَنْ أَبِي هُرَيْرَةَ، وَزَيْدِ بْنِ خَالِدٍ، وَشِبْلٍ، قَالُوا كُنَّا عِنْدَ النَّبِيِّ صلى الله عليه وسلم فَسَأَلَهُ رَجُلٌ عَنِ الأَمَةِ تَزْنِي قَبْلَ أَنْ تُحْصَنَ ‏.‏ فَقَالَ ‏ \"‏ اجْلِدْهَا فَإِنْ زَنَتْ فَاجْلِدْهَا فَإِنْ زَنَتْ فَاجْلِدْهَا ‏\"‏ ‏.‏ ثُمَّ قَالَ فِي الثَّالِثَةِ أَوْ فِي الرَّابِعَةِ ‏\"‏ فَبِعْهَا وَلَوْ بِحَبْلٍ مِنْ شَعَرٍ ‏\"‏ ‏.‏",
+        "heading": "باب إِقَامَةِ الْحُدُودِ عَلَى الإِمَاءِ"
+      },
+      "english": {
+        "hadith": "“We were with the Prophet (ﷺ) and a man asked him about a slave woman who commits fornication (again), whip her, even if that is for a rope of hair.' ”",
+        "heading": "Chapter: Carrying Out Legal Punishment On Slave Women",
+        "narrator": "It was narrated that Abu Hurairah, Zaid bin Khalid and Shibl said:"
+      },
+      "chapter": {
+        "number": "20",
+        "arabic": "كتاب الحدود",
+        "english": "The Chapters on Legal Punishments"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2565",
+      "inBookRef": "Book 20, Hadith 33",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26920,
+      "hadithNumber": "2566",
+      "chapterId": "20",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ رُمْحٍ، قَالَ أَنْبَأَنَا اللَّيْثُ بْنُ سَعْدٍ، عَنْ يَزِيدَ بْنِ أَبِي حَبِيبٍ، عَنْ عَمَّارِ بْنِ أَبِي فَرْوَةَ، أَنَّ مُحَمَّدَ بْنَ مُسْلِمٍ، حَدَّثَهُ أَنَّ عُرْوَةَ حَدَّثَهُ أَنَّ عَمْرَةَ بِنْتَ عَبْدِ الرَّحْمَنِ حَدَّثَتْهُ أَنَّ عَائِشَةَ حَدَّثَتْهَا أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ إِذَا زَنَتِ الأَمَةُ فَاجْلِدُوهَا فَإِنْ زَنَتْ فَاجْلِدُوهَا فَإِنْ زَنَتْ فَاجْلِدُوهَا فَإِنْ زَنَتْ فَاجْلِدُوهَا ثُمَّ بِيعُوهَا وَلَوْ بِضَفِيرٍ ‏\" ‏ ‏.‏ وَالضَّفِيرُ الْحَبْلُ ‏.‏",
+        "heading": "باب إِقَامَةِ الْحُدُودِ عَلَى الإِمَاءِ"
+      },
+      "english": {
+        "hadith": "“If a slave woman commits fornication then whip her, and if she commits fornication then whip her, and if she commits fornication then whip her, then sell her even if that is for a rope.”",
+        "heading": "Chapter: Carrying Out Legal Punishment On Slave Women",
+        "narrator": "'Aishah narrated that the Messenger of Allah(ﷺ) said:"
+      },
+      "chapter": {
+        "number": "20",
+        "arabic": "كتاب الحدود",
+        "english": "The Chapters on Legal Punishments"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2566",
+      "inBookRef": "Book 20, Hadith 34",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26921,
+      "hadithNumber": "2567",
+      "chapterId": "20",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا ابْنُ أَبِي عَدِيٍّ، عَنْ مُحَمَّدِ بْنِ إِسْحَاقَ، عَنْ عَبْدِ اللَّهِ بْنِ أَبِي بَكْرٍ، عَنْ عَمْرَةَ، عَنْ عَائِشَةَ، قَالَتْ لَمَّا نَزَلَ عُذْرِي قَامَ رَسُولُ اللَّهِ صلى الله عليه وسلم عَلَى الْمِنْبَرِ فَذَكَرَ ذَلِكَ وَتَلاَ الْقُرْآنَ فَلَمَّا نَزَلَ أَمَرَ بِرَجُلَيْنِ وَامْرَأَةٍ فَضُرِبُوا حَدَّهُمْ ‏.‏",
+        "heading": "باب حَدِّ الْقَذْفِ"
+      },
+      "english": {
+        "hadith": "“When my innocence was revealed, the Messenger of Allah (ﷺ) stood on the pulpit and mentioned that, and he recited Quran. When he came down, he ordered that the legal punishment (of slandering) be carried out on two men and a woman.”",
+        "heading": "Chapter: The Legal Punishment For Slander",
+        "narrator": "It was narrated that 'Aishah said:"
+      },
+      "chapter": {
+        "number": "20",
+        "arabic": "كتاب الحدود",
+        "english": "The Chapters on Legal Punishments"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2567",
+      "inBookRef": "Book 20, Hadith 35",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26922,
+      "hadithNumber": "2568",
+      "chapterId": "20",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ إِبْرَاهِيمَ، حَدَّثَنَا ابْنُ أَبِي فُدَيْكٍ، حَدَّثَنِي ابْنُ أَبِي حَبِيبَةَ، عَنْ دَاوُدَ بْنِ الْحُصَيْنِ، عَنْ عِكْرِمَةَ، عَنِ ابْنِ عَبَّاسٍ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏ \"‏ إِذَا قَالَ الرَّجُلُ لِلرَّجُلِ يَا مُخَنَّثُ فَاجْلِدُوهُ عِشْرِينَ وَإِذَا قَالَ الرَّجُلُ لِلرَّجُلِ يَا لُوطِيُّ فَاجْلِدُوهُ عِشْرِينَ ‏\"‏ ‏.‏",
+        "heading": "باب حَدِّ الْقَذْفِ"
+      },
+      "english": {
+        "hadith": "“If one man says another: 'O effeminate one!' give him twenty lashes. And if one man says to another: 'O homosexual!' give him twenty twenty lashes.”",
+        "heading": "Chapter: The Legal Punishment For Slander",
+        "narrator": "It was narrated from Ibn Abbas that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "20",
+        "arabic": "كتاب الحدود",
+        "english": "The Chapters on Legal Punishments"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2568",
+      "inBookRef": "Book 20, Hadith 36",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26923,
+      "hadithNumber": "2569",
+      "chapterId": "20",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا إِسْمَاعِيلُ بْنُ مُوسَى، حَدَّثَنَا شَرِيكٌ، عَنْ أَبِي حُصَيْنٍ، عَنْ عُمَيْرِ بْنِ سَعِيدٍ، ح وَحَدَّثَنَا عَبْدُ اللَّهِ بْنُ مُحَمَّدٍ الزُّهْرِيُّ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، حَدَّثَنَا مُطَرِّفٌ، سَمِعْتُهُ عَنْ عُمَيْرِ بْنِ سَعِيدٍ، قَالَ قَالَ عَلِيُّ بْنُ أَبِي طَالِبٍ مَا كُنْتُ أَدِي مَنْ أَقَمْتُ عَلَيْهِ الْحَدَّ إِلاَّ شَارِبَ الْخَمْرِ فَإِنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم لَمْ يَسُنَّ فِيهِ شَيْئًا إِنَّمَا هُوَ شَىْءٌ جَعَلْنَاهُ نَحْنُ ‏.‏",
+        "heading": "باب حَدِّ السَّكْرَانِ"
+      },
+      "english": {
+        "hadith": "“I would not pay the blood money (Diyah) for those on whom I carried out the legal punishment, except for the wine-drinker. The Messenger of Allah did not institute anything in that case, rather it is something that we would do.”",
+        "heading": "Chapter: The Legal Punishment For Drunkenness",
+        "narrator": "Ali bin Abi Talib said:"
+      },
+      "chapter": {
+        "number": "20",
+        "arabic": "كتاب الحدود",
+        "english": "The Chapters on Legal Punishments"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2569",
+      "inBookRef": "Book 20, Hadith 37",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26924,
+      "hadithNumber": "2570",
+      "chapterId": "20",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا نَصْرُ بْنُ عَلِيٍّ الْجَهْضَمِيُّ، حَدَّثَنَا يَزِيدُ بْنُ زُرَيْعٍ، حَدَّثَنَا سَعِيدٌ، ح وَحَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، عَنْ هِشَامٍ الدَّسْتَوَائِيِّ، جَمِيعًا عَنْ قَتَادَةَ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم يَضْرِبُ فِي الْخَمْرِ بِالنِّعَالِ وَالْجَرِيدِ ‏.‏",
+        "heading": "باب حَدِّ السَّكْرَانِ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) used to beat (offenders) for drinking wine with sandals and date-palm stalks.”",
+        "heading": "Chapter: The Legal Punishment For Drunkenness",
+        "narrator": "It was narrated that Anas bin Malik said:"
+      },
+      "chapter": {
+        "number": "20",
+        "arabic": "كتاب الحدود",
+        "english": "The Chapters on Legal Punishments"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2570",
+      "inBookRef": "Book 20, Hadith 38",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26925,
+      "hadithNumber": "2571",
+      "chapterId": "20",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عُثْمَانُ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا ابْنُ عُلَيَّةَ، عَنْ سَعِيدِ بْنِ أَبِي عَرُوبَةَ، عَنْ عَبْدِ اللَّهِ بْنِ الدَّانَاجِ، سَمِعْتُ حُضَيْنَ بْنَ الْمُنْذِرِ الرَّقَاشِيَّ، ح وَحَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ الْمَلِكِ بْنِ أَبِي الشَّوَارِبِ، حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ الْمُخْتَارِ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ فَيْرُوزَ الدَّانَاجُ، قَالَ حَدَّثَنِي حُضَيْنُ بْنُ الْمُنْذِرِ، قَالَ لَمَّا جِيءَ بِالْوَلِيدِ بْنِ عُقْبَةَ إِلَى عُثْمَانَ قَدْ شَهِدُوا عَلَيْهِ قَالَ لِعَلِيٍّ دُونَكَ ابْنَ عَمِّكَ فَأَقِمْ عَلَيْهِ الْحَدَّ ‏.‏ فَجَلَدَهُ عَلِيٌّ وَقَالَ جَلَدَ رَسُولُ اللَّهِ صلى الله عليه وسلم أَرْبَعِينَ وَجَلَدَ أَبُو بَكْرٍ أَرْبَعِينَ وَجَلَدَ عُمَرُ ثَمَانِينَ وَكُلٌّ سُنَّةٌ ‏.‏",
+        "heading": "باب حَدِّ السَّكْرَانِ"
+      },
+      "english": {
+        "hadith": "“When Walid bin `Uqbah was brought to `Uthman, they had testified against him. He said to 'Ali: 'You are close to your uncle's son, so carry out the legal punishment on him.' So 'Ali whipped him. He said: 'The Messenger of Allah (ﷺ) gave forty lashes, and Abu Bakr gave forty lashes, and 'Umar gave eighty all are Sunnah.'”",
+        "heading": "Chapter: The Legal Punishment For Drunkenness",
+        "narrator": "Hudain bin Mundhir said:"
+      },
+      "chapter": {
+        "number": "20",
+        "arabic": "كتاب الحدود",
+        "english": "The Chapters on Legal Punishments"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2571",
+      "inBookRef": "Book 20, Hadith 39",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26926,
+      "hadithNumber": "2572",
+      "chapterId": "20",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا شَبَابَةُ، عَنِ ابْنِ أَبِي ذِئْبٍ، عَنِ الْحَارِثِ، عَنْ أَبِي سَلَمَةَ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ إِذَا سَكِرَ فَاجْلِدُوهُ فَإِنْ عَادَ فَاجْلِدُوهُ فَإِنْ عَادَ فَاجْلِدُوهُ ‏\"‏ ‏.‏ ثُمَّ قَالَ فِي الرَّابِعَةِ ‏\"‏ فَإِنْ عَادَ فَاضْرِبُوا عُنُقَهُ ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ شَرِبَ الْخَمْرَ مِرَارًا"
+      },
+      "english": {
+        "hadith": "“If he gets drunk, then whip him. If he does it again, then whip him. If he does it again, then whip him.' And he said concerning the fourth time: 'If he does it again, then strike his neck (i.e., execute him).' ”",
+        "heading": "Chapter: One Who Drinks Wine Repeatedly",
+        "narrator": "It was narrated from Abu Hurairah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "20",
+        "arabic": "كتاب الحدود",
+        "english": "The Chapters on Legal Punishments"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2572",
+      "inBookRef": "Book 20, Hadith 40",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26927,
+      "hadithNumber": "2573",
+      "chapterId": "20",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا شُعَيْبُ بْنُ إِسْحَاقَ، حَدَّثَنَا سَعِيدُ بْنُ أَبِي عَرُوبَةَ، عَنْ عَاصِمِ بْنِ بَهْدَلَةَ، عَنْ ذَكْوَانَ أَبِي صَالِحٍ، عَنْ مُعَاوِيَةَ بْنِ أَبِي سُفْيَانَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ إِذَا شَرِبُوا الْخَمْرَ فَاجْلِدُوهُمْ ثُمَّ إِذَا شَرِبُوا فَاجْلِدُوهُمْ ثُمَّ إِذَا شَرِبُوا فَاجْلِدُوهُمْ ثُمَّ إِذَا شَرِبُوا فَاقْتُلُوهُمْ ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ شَرِبَ الْخَمْرَ مِرَارًا"
+      },
+      "english": {
+        "hadith": "“If they drink (again), then whip them. If they drink (again), then whip them. If they drink (again), then whip them. If they drink (again), then kill them.”",
+        "heading": "Chapter: One Who Drinks Wine Repeatedly",
+        "narrator": "It was narrated from Mu`awiyah bin Abu Sufyan that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "20",
+        "arabic": "كتاب الحدود",
+        "english": "The Chapters on Legal Punishments"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2573",
+      "inBookRef": "Book 20, Hadith 41",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26928,
+      "hadithNumber": "2574",
+      "chapterId": "20",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ نُمَيْرٍ، حَدَّثَنَا مُحَمَّدُ بْنُ إِسْحَاقَ، عَنْ يَعْقُوبَ بْنِ عَبْدِ اللَّهِ بْنِ الأَشَجِّ، عَنْ أَبِي أُمَامَةَ بْنِ سَهْلِ بْنِ حُنَيْفٍ، عَنْ سَعِيدِ بْنِ سَعْدِ بْنِ عُبَادَةَ، قَالَ كَانَ بَيْنَ أَبْيَاتِنَا رَجُلٌ مُخْدَجٌ ضَعِيفٌ فَلَمْ يُرَعْ إِلاَّ وَهُوَ عَلَى أَمَةٍ مِنْ إِمَاءِ الدَّارِ يَخْبُثُ بِهَا فَرَفَعَ شَأْنَهُ سَعْدُ بْنُ عُبَادَةَ إِلَى رَسُولِ اللَّهِ صلى الله عليه وسلم فَقَالَ ‏ \"‏ اجْلِدُوهُ ضَرْبَ مِائَةِ سَوْطٍ ‏\"‏ ‏.‏ قَالُوا يَا نَبِيَّ اللَّهِ هُوَ أَضْعَفُ مِنْ ذَلِكَ لَوْ ضَرَبْنَاهُ مِائَةَ سَوْطٍ مَاتَ ‏.‏ قَالَ ‏\"‏ فَخُذُوا لَهُ عِثْكَالاً فِيهِ مِائَةُ شِمْرَاخٍ فَاضْرِبُوهُ ضَرْبَةً وَاحِدَةً ‏\" ‏ ‏.‏\nحَدَّثَنَا سُفْيَانُ بْنُ وَكِيعٍ، حَدَّثَنَا الْمُحَارِبِيُّ، عَنْ مُحَمَّدِ بْنِ إِسْحَاقَ، عَنْ يَعْقُوبَ بْنِ عَبْدِ اللَّهِ، عَنْ أَبِي أُمَامَةَ بْنِ سَهْلٍ، عَنْ سَعْدِ بْنِ عُبَادَةَ، عَنِ النَّبِيِّ صلى الله عليه وسلم نَحْوَهُ ‏.‏",
+        "heading": "باب الْكَبِيرِ وَالْمَرِيضِ يَجِبُ عَلَيْهِ الْحَدُّ"
+      },
+      "english": {
+        "hadith": "“There was a man living among our dwellings who had a physical defect, and to our astonishment he was seen with one of the slave women of the dwellings, committing illegal sex with her. Sa'd bin 'Ubadah referred his case to the Messenger of Allah (ﷺ), who said: 'Give him one hundred lashes.' They said: 'O Prophet (ﷺ) of Allah (ﷺ), he is too weak to bear that. If we give him one hundred lashes he will die.' He said: “Then take a branch with a hundred twigs and hit him once.”\nAnother chain reports a similar hadith.",
+        "heading": "Chapter: The Legal Punishment Must Be Carried Out On The Old And The Sick (When They Deserve It)",
+        "narrator": "It was narrated that Sa'eed bin Sa'd bin `Ubadah said:"
+      },
+      "chapter": {
+        "number": "20",
+        "arabic": "كتاب الحدود",
+        "english": "The Chapters on Legal Punishments"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2574",
+      "inBookRef": "Book 20, Hadith 42",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48253,
+      "hadithNumber": "2575",
+      "chapterId": "20",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا يَعْقُوبُ بْنُ حُمَيْدِ بْنِ كَاسِبٍ، حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ أَبِي حَازِمٍ، عَنْ سُهَيْلِ بْنِ أَبِي صَالِحٍ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ وَحَدَّثَنَا الْمُغِيرَةُ بْنُ عَبْدِ الرَّحْمَنِ، عَنِ ابْنِ عَجْلاَنَ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ وَحَدَّثَنَا أَنَسُ بْنُ عِيَاضٍ، عَنْ أَبِي مَعْشَرٍ، عَنْ مُحَمَّدِ بْنِ كَعْبٍ، وَمُوسَى بْنِ يَسَارٍ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ النَّبِيَّ صلى الله عليه وسلم قَالَ ‏ \"‏ مَنْ حَمَلَ عَلَيْنَا السِّلاَحَ فَلَيْسَ مِنَّا ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ شَهَرَ السِّلاَحَ"
+      },
+      "english": {
+        "hadith": "“Whoever bears weapons against us is not one of us.”",
+        "heading": "Chapter: One Who Brandishes His Weapon",
+        "narrator": "It was narrated from Abu Hurairah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "20",
+        "arabic": "كتاب الحدود",
+        "english": "The Chapters on Legal Punishments"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2575",
+      "inBookRef": "Book 20, Hadith 43",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26930,
+      "hadithNumber": "2576",
+      "chapterId": "20",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ عَامِرِ بْنِ الْبَرَّادِ بْنِ يُوسُفَ بْنِ بُرَيْدِ بْنِ أَبِي بُرْدَةَ بْنِ أَبِي مُوسَى الأَشْعَرِيِّ، قَالَ حَدَّثَنَا أَبُو أُسَامَةَ، عَنْ عُبَيْدِ اللَّهِ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ مَنْ حَمَلَ عَلَيْنَا السِّلاَحَ فَلَيْسَ مِنَّا ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ شَهَرَ السِّلاَحَ"
+      },
+      "english": {
+        "hadith": "“Whoever bears weapons against us is not one of us.'”",
+        "heading": "Chapter: One Who Brandishes His Weapon",
+        "narrator": "It was narrated from Ibn `Umar that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "20",
+        "arabic": "كتاب الحدود",
+        "english": "The Chapters on Legal Punishments"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2576",
+      "inBookRef": "Book 20, Hadith 44",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48254,
+      "hadithNumber": "2577",
+      "chapterId": "20",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مَحْمُودُ بْنُ غَيْلاَنَ، وَأَبُو كُرَيْبٍ وَيُوسُفُ بْنُ مُوسَى وَعَبْدُ اللَّهِ بْنُ الْبَرَّادِ قَالُوا حَدَّثَنَا أَبُو أُسَامَةَ، عَنْ بُرَيْدٍ، عَنْ أَبِي بُرْدَةَ، عَنْ أَبِي مُوسَى الأَشْعَرِيِّ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ مَنْ شَهَرَ عَلَيْنَا السِّلاَحَ فَلَيْسَ مِنَّا ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ شَهَرَ السِّلاَحَ"
+      },
+      "english": {
+        "hadith": "“Whoever brandishes weapons against us is not one of us.'”",
+        "heading": "Chapter: One Who Brandishes His Weapon",
+        "narrator": "It was narrated from Abu Musa Al-Ash'ari that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "20",
+        "arabic": "كتاب الحدود",
+        "english": "The Chapters on Legal Punishments"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2577",
+      "inBookRef": "Book 20, Hadith 45",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26932,
+      "hadithNumber": "2578",
+      "chapterId": "20",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا نَصْرُ بْنُ عَلِيٍّ الْجَهْضَمِيُّ، حَدَّثَنَا عَبْدُ الْوَهَّابِ، حَدَّثَنَا حُمَيْدٌ، عَنْ أَنَسِ بْنِ مَالِكٍ، أَنَّ أُنَاسًا، مِنْ عُرَيْنَةَ قَدِمُوا عَلَى عَهْدِ رَسُولِ اللَّهِ صلى الله عليه وسلم فَاجْتَوَوُا الْمَدِينَةَ فَقَالَ ‏ \"‏ لَوْ خَرَجْتُمْ إِلَى ذَوْدٍ لَنَا فَشَرِبْتُمْ مِنْ أَلْبَانِهَا وَأَبْوَالِهَا ‏\"‏ ‏.‏ فَفَعَلُوا فَارْتَدُّوا عَنِ الإِسْلاَمِ وَقَتَلُوا رَاعِيَ رَسُولِ اللَّهِ صلى الله عليه وسلم وَاسْتَاقُوا ذَوْدَهُ فَبَعَثَ رَسُولُ اللَّهِ فِي طَلَبِهِمْ فَجِيءَ بِهِمْ فَقَطَعَ أَيْدِيَهُمْ وَأَرْجُلَهُمْ وَسَمَرَ أَعْيُنَهُمْ وَتَرَكَهُمْ بِالْحَرَّةِ حَتَّى مَاتُوا ‏.‏",
+        "heading": "باب مَنْ حَارَبَ وَسَعَى فِي الأَرْضِ فَسَادًا"
+      },
+      "english": {
+        "hadith": "some people from (the tribe of) `Urainah came to us (to Al-Madinah) during the time of the Messenger of Allah (ﷺ), but they did not want to stay in Al-Madinah because the climate did not suit them. He said: “Go out to the camels which belong to us, and drink their milk and urine.” So they did that (and recovered), then they apostatized from Islam and killed the herdsman of the Messenger of Allah (ﷺ) and stole his camels. The Messenger of Allah (ﷺ) sent people after them, and they were brought back. Then he cut off their hands and feet, branded their eyes and left them in Harrah until they died.",
+        "heading": "Chapter: Those Who Engage In Banditry and Spread Mischief In The Land",
+        "narrator": "Anas bin Malik narrated that :"
+      },
+      "chapter": {
+        "number": "20",
+        "arabic": "كتاب الحدود",
+        "english": "The Chapters on Legal Punishments"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2578",
+      "inBookRef": "Book 20, Hadith 46",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26933,
+      "hadithNumber": "2579",
+      "chapterId": "20",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، وَمُحَمَّدُ بْنُ الْمُثَنَّى، قَالاَ حَدَّثَنَا إِبْرَاهِيمُ بْنُ أَبِي الْوَزِيرِ، حَدَّثَنَا الدَّرَاوَرْدِيُّ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ، أَنَّ قَوْمًا، أَغَارُوا عَلَى لِقَاحِ رَسُولِ اللَّهِ صلى الله عليه وسلم فَقَطَعَ النَّبِيُّ صلى الله عليه وسلم أَيْدِيَهُمْ وَأَرْجُلَهُمْ وَسَمَلَ أَعْيُنَهُمْ ‏.‏",
+        "heading": "باب مَنْ حَارَبَ وَسَعَى فِي الأَرْضِ فَسَادًا"
+      },
+      "english": {
+        "hadith": "some people raided the she-camels of the Messenger of Allah (ﷺ) , so the Prophet(ﷺ) cut off their hands and feet (on opposite sides) and lanced (gouged out) their eyes.",
+        "heading": "Chapter: Those Who Engage In Banditry and Spread Mischief In The Land",
+        "narrator": "It was narrated from 'Aishah that :"
+      },
+      "chapter": {
+        "number": "20",
+        "arabic": "كتاب الحدود",
+        "english": "The Chapters on Legal Punishments"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2579",
+      "inBookRef": "Book 20, Hadith 47",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26934,
+      "hadithNumber": "2580",
+      "chapterId": "20",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا سُفْيَانُ، عَنِ الزُّهْرِيِّ، عَنْ طَلْحَةَ بْنِ عَبْدِ اللَّهِ بْنِ عَوْفٍ، عَنْ سَعِيدِ بْنِ زَيْدِ بْنِ عَمْرِو بْنِ نُفَيْلٍ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏ \"‏ مَنْ قُتِلَ دُونَ مَالِهِ فَهُوَ شَهِيدٌ ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ قُتِلَ دُونَ مَالِهِ فَهُوَ شَهِيدٌ"
+      },
+      "english": {
+        "hadith": "“Whoever is killed defending his property, he is a martyr.”",
+        "heading": "Chapter: One Who Is Killed Defending His Property Is Martyr",
+        "narrator": "It was narrated from Sa'eed bin Zaid bin 'Amr bin Nufail that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "20",
+        "arabic": "كتاب الحدود",
+        "english": "The Chapters on Legal Punishments"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2580",
+      "inBookRef": "Book 20, Hadith 48",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26935,
+      "hadithNumber": "2581",
+      "chapterId": "20",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا الْخَلِيلُ بْنُ عَمْرٍو، حَدَّثَنَا مَرْوَانُ بْنُ مُعَاوِيَةَ، حَدَّثَنَا يَزِيدُ بْنُ سِنَانٍ الْجَزَرِيُّ، عَنْ مَيْمُونِ بْنِ مِهْرَانَ، عَنِ ابْنِ عُمَرَ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ مَنْ أُتِيَ عِنْدَ مَالِهِ فُقُوتِلَ فَقَاتَلَ فَقُتِلَ فَهُوَ شَهِيدٌ ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ قُتِلَ دُونَ مَالِهِ فَهُوَ شَهِيدٌ"
+      },
+      "english": {
+        "hadith": "“If a man's property is targeted, and he is fought and fights back and is killed, he is a martyr.”",
+        "heading": "Chapter: One Who Is Killed Defending His Property Is Martyr",
+        "narrator": "It was narrated from Ibn `Umar that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "20",
+        "arabic": "كتاب الحدود",
+        "english": "The Chapters on Legal Punishments"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2581",
+      "inBookRef": "Book 20, Hadith 49",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26936,
+      "hadithNumber": "2582",
+      "chapterId": "20",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا أَبُو عَامِرٍ، حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ الْمُطَّلِبِ، عَنْ عَبْدِ اللَّهِ بْنِ الْحَسَنِ، عَنْ عَبْدِ الرَّحْمَنِ الأَعْرَجِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ مَنْ أُرِيدَ مَالُهُ ظُلْمًا فَقُتِلَ فَهُوَ شَهِيدٌ ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ قُتِلَ دُونَ مَالِهِ فَهُوَ شَهِيدٌ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) said: 'If a man's property is wrongfully targeted, and he is killed, he is a martyr.”",
+        "heading": "Chapter: One Who Is Killed Defending His Property Is Martyr",
+        "narrator": "It was narrated that Abu Hurairah said:"
+      },
+      "chapter": {
+        "number": "20",
+        "arabic": "كتاب الحدود",
+        "english": "The Chapters on Legal Punishments"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2582",
+      "inBookRef": "Book 20, Hadith 50",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26937,
+      "hadithNumber": "2583",
+      "chapterId": "20",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، عَنِ الأَعْمَشِ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ لَعَنَ اللَّهُ السَّارِقَ يَسْرِقُ الْبَيْضَةَ فَتُقْطَعُ يَدُهُ وَيَسْرِقُ الْحَبْلَ فَتُقْطَعُ يَدُهُ ‏\"‏ ‏.‏",
+        "heading": "باب حَدِّ السَّارِقِ"
+      },
+      "english": {
+        "hadith": "“May Allah curse the thief! He steals an egg and his hand is cut off, and he steals a rope and his hand is cut off”",
+        "heading": "Chapter: The Legal Punishment for the Thief",
+        "narrator": "It was narrated from Abu Hurairah that the Messenger of Allah (S.A.W.) said:"
+      },
+      "chapter": {
+        "number": "20",
+        "arabic": "كتاب الحدود",
+        "english": "The Chapters on Legal Punishments"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2583",
+      "inBookRef": "Book 20, Hadith 51",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26938,
+      "hadithNumber": "2584",
+      "chapterId": "20",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَلِيُّ بَنُ مُسْهِرٍ، عَنْ عُبَيْدِ اللَّهِ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، قَالَ قَطَعَ النَّبِيُّ صلى الله عليه وسلم فِي مِجَنٍّ قِيمَتُهُ ثَلاَثَةُ دَرَاهِمَ ‏.‏",
+        "heading": "باب حَدِّ السَّارِقِ"
+      },
+      "english": {
+        "hadith": "“The Prophet (S.A.W.) cut off (the hand of a thief) for a shield worth three Dirham.”",
+        "heading": "Chapter: The Legal Punishment for the Thief",
+        "narrator": "It was narrated that Ibn Umar said:"
+      },
+      "chapter": {
+        "number": "20",
+        "arabic": "كتاب الحدود",
+        "english": "The Chapters on Legal Punishments"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2584",
+      "inBookRef": "Book 20, Hadith 52",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26939,
+      "hadithNumber": "2585",
+      "chapterId": "20",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو مَرْوَانَ الْعُثْمَانِيُّ، حَدَّثَنَا إِبْرَاهِيمُ بْنُ سَعْدٍ، عَنِ ابْنِ شِهَابٍ، أَنَّ عَمْرَةَ، أَخْبَرَتْهُ عَنْ عَائِشَةَ، قَالَتْ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ لاَ تُقْطَعُ الْيَدُ إِلاَّ فِي رُبُعِ دِينَارٍ فَصَاعِدًا ‏\"‏ ‏.‏",
+        "heading": "باب حَدِّ السَّارِقِ"
+      },
+      "english": {
+        "hadith": "“Do not cut off (the thief's hand) except for something worth one quarter of a Dinar or more",
+        "heading": "Chapter: The Legal Punishment for the Thief",
+        "narrator": "It was narrated from Aishah that the Messenger of Allah (S.A.W.) said:"
+      },
+      "chapter": {
+        "number": "20",
+        "arabic": "كتاب الحدود",
+        "english": "The Chapters on Legal Punishments"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2585",
+      "inBookRef": "Book 20, Hadith 53",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26940,
+      "hadithNumber": "2586",
+      "chapterId": "20",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا أَبُو هِشَامٍ الْمَخْزُومِيُّ، حَدَّثَنَا وُهَيْبٌ، حَدَّثَنَا أَبُو وَاقِدٍ، عَنْ عَامِرِ بْنِ سَعْدٍ، عَنْ أَبِيهِ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏ \"‏ تُقْطَعُ يَدُ السَّارِقِ فِي ثَمَنِ الْمِجَنِّ ‏\"‏ ‏.‏",
+        "heading": "باب حَدِّ السَّارِقِ"
+      },
+      "english": {
+        "hadith": "“The hand of the thief is to be cut off for the price of a shield.",
+        "heading": "Chapter: The Legal Punishment for the Thief",
+        "narrator": "It was narrated from Amir bin Sa'd, from this father, that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "20",
+        "arabic": "كتاب الحدود",
+        "english": "The Chapters on Legal Punishments"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2586",
+      "inBookRef": "Book 20, Hadith 54",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26941,
+      "hadithNumber": "2587",
+      "chapterId": "20",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَأَبُو بِشْرٍ بَكْرُ بْنُ خَلَفٍ وَمُحَمَّدُ بْنُ بَشَّارٍ وَأَبُو سَلَمَةَ الْجُوبَارِيُّ يَحْيَى بْنُ خَلَفٍ قَالُوا حَدَّثَنَا عُمَرُ بْنُ عَلِيِّ بْنِ عَطَاءِ بْنِ مُقَدَّمٍ، عَنْ حَجَّاجٍ، عَنْ مَكْحُولٍ، عَنِ ابْنِ مُحَيْرِيزٍ، قَالَ سَأَلْتُ فَضَالَةَ بْنَ عُبَيْدٍ عَنْ تَعْلِيقِ الْيَدِ، فِي الْعُنُقِ فَقَالَ السُّنَّةُ قَطَعَ رَسُولُ اللَّهِ صلى الله عليه وسلم يَدَ رَجُلٍ ثُمَّ عَلَّقَهَا فِي عُنُقِهِ ‏.‏",
+        "heading": "باب تَعْلِيقِ الْيَدِ فِي الْعُنُقِ"
+      },
+      "english": {
+        "hadith": "“I asked Fadalah bin Ubaid about hanging the hand (of the thief) from this neck, and he said: 'It is sunnah. The messenger of Allah (ﷺ) cut off a man's hand then hung it from his neck'''",
+        "heading": "Chapter: Hanging The Hand From The Neck.",
+        "narrator": "It was narrated that Ibn Muhairiz said:"
+      },
+      "chapter": {
+        "number": "20",
+        "arabic": "كتاب الحدود",
+        "english": "The Chapters on Legal Punishments"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2587",
+      "inBookRef": "Book 20, Hadith 55",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26942,
+      "hadithNumber": "2588",
+      "chapterId": "20",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا ابْنُ أَبِي مَرْيَمَ، أَنْبَأَنَا ابْنُ لَهِيعَةَ، عَنْ يَزِيدَ بْنِ أَبِي حَبِيبٍ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ ثَعْلَبَةَ الأَنْصَارِيِّ، عَنْ أَبِيهِ، أَنَّ عَمْرَو بْنَ سَمُرَةَ بْنِ حَبِيبِ بْنِ عَبْدِ شَمْسٍ، جَاءَ إِلَى رَسُولِ اللَّهِ صلى الله عليه وسلم فَقَالَ يَا رَسُولَ اللَّهِ إِنِّي سَرَقْتُ جَمَلاً لِبَنِي فُلاَنٍ فَطَهِّرْنِي ‏.‏ فَأَرْسَلَ إِلَيْهِمُ النَّبِيُّ صلى الله عليه وسلم فَقَالُوا إِنَّا افْتَقَدْنَا جَمَلاً لَنَا فَأَمَرَ بِهِ النَّبِيُّ صلى الله عليه وسلم فَقُطِعَتْ يَدُهُ ‏.‏ قَالَ ثَعْلَبَةُ أَنَا أَنْظُرُ إِلَيْهِ حِينَ وَقَعَتْ يَدُهُ وَهُوَ يَقُولُ الْحَمْدُ لِلَّهِ الَّذِي طَهَّرَنِي مِنْكِ أَرَدْتِ أَنْ تُدْخِلِي جَسَدِي النَّارَ ‏.‏",
+        "heading": "باب السَّارِقِ يَعْتَرِفُ"
+      },
+      "english": {
+        "hadith": "“O Messenger of Allah (ﷺ)! I stole a camel belonging to Banu so-and-so; purify me!” The Prophet (ﷺ) sent word to them and they said: “(Yes), we have lost a camel of ours.” So the Prophet (ﷺ) ordered that his hand be cut off. Tha'labah said: “I was looking at him when his hand fell and he said (to it) 'Praise is to Allah (STW) Who has purified me of you; you wanted to cause my whole body to enter Hell.'''",
+        "heading": "Chapter: A Thief Who Confesses.",
+        "narrator": "It was narrated from Abdur-Rahman bin Tha’labah Al-Ansari, from his father, that Amr bin Samurah bin Habib bin Abd Shams came to the Messenger of Allah (ﷺ) and said:"
+      },
+      "chapter": {
+        "number": "20",
+        "arabic": "كتاب الحدود",
+        "english": "The Chapters on Legal Punishments"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2588",
+      "inBookRef": "Book 20, Hadith 56",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26943,
+      "hadithNumber": "2589",
+      "chapterId": "20",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَبُو أُسَامَةَ، عَنْ أَبِي عَوَانَةَ، عَنْ عُمَرَ بْنِ أَبِي سَلَمَةَ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ إِذَا سَرَقَ الْعَبْدُ فَبِيعُوهُ وَلَوْ بِنَشٍّ ‏\"‏ ‏.‏",
+        "heading": "باب الْعَبْدِ يَسْرِقُ"
+      },
+      "english": {
+        "hadith": "“If a slave steals, then sell him, even for half Price.' ”",
+        "heading": "Chapter: : A Slave Who Steals.",
+        "narrator": "It was narrated Abu Hurairah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "20",
+        "arabic": "كتاب الحدود",
+        "english": "The Chapters on Legal Punishments"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2589",
+      "inBookRef": "Book 20, Hadith 57",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26944,
+      "hadithNumber": "2590",
+      "chapterId": "20",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا جُبَارَةُ بْنُ الْمُغَلِّسِ، حَدَّثَنَا حَجَّاجُ بْنُ تَمِيمٍ، عَنْ مَيْمُونِ بْنِ مِهْرَانَ، عَنِ ابْنِ عَبَّاسٍ، أَنَّ عَبْدًا، مِنْ رَقِيقِ الْخُمُسِ سَرَقَ مِنَ الْخُمُسِ فَرُفِعَ ذَلِكَ إِلَى النَّبِيِّ صلى الله عليه وسلم فَلَمْ يَقْطَعْهُ وَقَالَ ‏ \"‏ مَالُ اللَّهِ عَزَّ وَجَلَّ سَرَقَ بَعْضُهُ بَعْضًا ‏\"‏ ‏.‏",
+        "heading": "باب الْعَبْدِ يَسْرِقُ"
+      },
+      "english": {
+        "hadith": "one of the slaves of Khumus stole something from the Khumus, and the matter was referred to the Prophet (ﷺ) but he did not cut off his hand, and he said ' The Property of Allah, (STW) part of it stealing another part.' ”",
+        "heading": "Chapter: : A Slave Who Steals.",
+        "narrator": "It was narrated from Ibn Abbas that :"
+      },
+      "chapter": {
+        "number": "20",
+        "arabic": "كتاب الحدود",
+        "english": "The Chapters on Legal Punishments"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2590",
+      "inBookRef": "Book 20, Hadith 58",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26945,
+      "hadithNumber": "2591",
+      "chapterId": "20",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا أَبُو عَاصِمٍ، عَنِ ابْنِ جُرَيْجٍ، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ لاَ يُقْطَعُ الْخَائِنُ وَلاَ الْمُنْتَهِبُ وَلاَ الْمُخْتَلِسُ ‏\"‏ ‏.‏",
+        "heading": "باب الْخَائِنِ وَالْمُنْتَهِبِ وَالْمُخْتَلِسِ"
+      },
+      "english": {
+        "hadith": "“The hand of the one who betrays a trust, the robber and the pilferer is not to be cut off”.",
+        "heading": "Chapter: Those Who Betray Trusts, Robbers and",
+        "narrator": "It was narrated from Jabir bin Abdullah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "20",
+        "arabic": "كتاب الحدود",
+        "english": "The Chapters on Legal Punishments"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2591",
+      "inBookRef": "Book 20, Hadith 59",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26946,
+      "hadithNumber": "2592",
+      "chapterId": "20",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا مُحَمَّدُ بْنُ عَاصِمِ بْنِ جَعْفَرٍ الْمِصْرِيُّ، حَدَّثَنَا الْمُفَضَّلُ بْنُ فَضَالَةَ، عَنْ يُونُسَ بْنِ يَزِيدَ، عَنِ ابْنِ شِهَابٍ، عَنْ إِبْرَاهِيمَ بْنِ عَبْدِ الرَّحْمَنِ بْنِ عَوْفٍ، عَنْ أَبِيهِ، قَالَ سَمِعْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ ‏ \"‏ لَيْسَ عَلَى الْمُخْتَلِسِ قَطْعٌ ‏\"‏ ‏.‏",
+        "heading": "باب الْخَائِنِ وَالْمُنْتَهِبِ وَالْمُخْتَلِسِ"
+      },
+      "english": {
+        "hadith": "“I heard the Messenger of Allah (ﷺ) say: 'The hand of the pilferer is not to be cut off”.",
+        "heading": "Chapter: Those Who Betray Trusts, Robbers and",
+        "narrator": "It was narrated from Ibrahim bin Abdur-Rahman bin Awf that his father said:"
+      },
+      "chapter": {
+        "number": "20",
+        "arabic": "كتاب الحدود",
+        "english": "The Chapters on Legal Punishments"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2592",
+      "inBookRef": "Book 20, Hadith 60",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26947,
+      "hadithNumber": "2593",
+      "chapterId": "20",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، عَنْ سُفْيَانَ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ يَحْيَى بْنِ حَبَّانَ، عَنْ عَمِّهِ، وَاسِعِ بْنِ حَبَّانَ، عَنْ رَافِعِ بْنِ خَدِيجٍ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ لاَ قَطْعَ فِي ثَمَرٍ وَلاَ كَثَرٍ ‏\"‏ ‏.‏",
+        "heading": "باب لاَ يُقْطَعُ فِي ثَمَرٍ وَلاَ كَثَرٍ"
+      },
+      "english": {
+        "hadith": "“The hand is not to be cut off for (stealing) produce or the spadix of palm trees.”",
+        "heading": "Chapter: : The Hand Is Not To Be Cut Off For (Stealing) Produce Or The Spadix (Marrow) of Palm Tree",
+        "narrator": "It was narrated from Rafi bin Khadij that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "20",
+        "arabic": "كتاب الحدود",
+        "english": "The Chapters on Legal Punishments"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2593",
+      "inBookRef": "Book 20, Hadith 61",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26948,
+      "hadithNumber": "2594",
+      "chapterId": "20",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا سَعْدُ بْنُ سَعِيدٍ الْمَقْبُرِيُّ، عَنْ أَخِيهِ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ لاَ قَطْعَ فِي ثَمَرٍ وَلاَ كَثَرٍ ‏\"‏ ‏.‏",
+        "heading": "باب لاَ يُقْطَعُ فِي ثَمَرٍ وَلاَ كَثَرٍ"
+      },
+      "english": {
+        "hadith": "“The hand is not to be cut off for (stealing) produce or the spadix of palm trees.”",
+        "heading": "Chapter: : The Hand Is Not To Be Cut Off For (Stealing) Produce Or The Spadix (Marrow) of Palm Tree",
+        "narrator": "It was narrated from Abu Hurairah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "20",
+        "arabic": "كتاب الحدود",
+        "english": "The Chapters on Legal Punishments"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2594",
+      "inBookRef": "Book 20, Hadith 62",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26949,
+      "hadithNumber": "2595",
+      "chapterId": "20",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا شَبَابَةُ، عَنْ مَالِكِ بْنِ أَنَسٍ، عَنِ الزُّهْرِيِّ، عَنْ عَبْدِ اللَّهِ بْنِ صَفْوَانَ، عَنْ أَبِيهِ، أَنَّهُ نَامَ فِي الْمَسْجِدِ وَتَوَسَّدَ رِدَاءَهُ فَأُخِذَ مِنْ تَحْتِ رَأْسِهِ فَجَاءَ بِسَارِقِهِ إِلَى النَّبِيِّ صلى الله عليه وسلم فَأَمَرَ بِهِ النَّبِيُّ صلى الله عليه وسلم أَنْ يُقْطَعَ فَقَالَ صَفْوَانُ يَا رَسُولَ اللَّهِ لَمْ أُرِدْ هَذَا رِدَائِي عَلَيْهِ صَدَقَةٌ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ فَهَلاَّ قَبْلَ أَنْ تَأْتِيَنِي بِهِ ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ سَرَقَ مِنَ الْحِرْزِ"
+      },
+      "english": {
+        "hadith": "his father slept in the mosque, using his upper wrap as a pillow, and it was taken from beneath his head. He brought the thief to the Prophet (ﷺ) and the Prophet (ﷺ) ordered that his hand be cut off. Safwan said: “O Messenger of Allah , (ﷺ) I did not want this! I give my upper wrap to him in charity.” The Messenger of Allah (ﷺ) said: “Why did you not give it to him before you brought him to me?”",
+        "heading": "Chapter: : One Who Steals Something That Is Guarded",
+        "narrator": "It was narrated from Abdullah bin Safwan that :"
+      },
+      "chapter": {
+        "number": "20",
+        "arabic": "كتاب الحدود",
+        "english": "The Chapters on Legal Punishments"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2595",
+      "inBookRef": "Book 20, Hadith 63",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48255,
+      "hadithNumber": "2596",
+      "chapterId": "20",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا أَبُو أُسَامَةَ، عَنِ الْوَلِيدِ بْنِ كَثِيرٍ، عَنْ عَمْرِو بْنِ شُعَيْبٍ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، أَنَّ رَجُلاً، مِنْ مُزَيْنَةَ سَأَلَ النَّبِيَّ صلى الله عليه وسلم عَنِ الثِّمَارِ فَقَالَ ‏ \"‏ مَا أُخِذَ فِي أَكْمَامِهِ فَاحْتُمِلَ فَثَمَنُهُ وَمِثْلُهُ مَعَهُ وَمَا كَانَ فِي الْجِرَانِ فَفِيهِ الْقَطْعُ إِذَا بَلَغَ ذَلِكَ ثَمَنَ الْمِجَنِّ وَإِنْ أَكَلَ وَلَمْ يَأْخُذْ فَلَيْسَ عَلَيْهِ ‏\"‏ ‏.‏ قَالَ الشَّاةُ الْحَرِيسَةُ مِنْهُنَّ يَا رَسُولَ اللَّهِ قَالَ ‏\"‏ ثَمَنُهَا وَمِثْلُهُ مَعَهُ وَالنَّكَالُ وَمَا كَانَ فِي الْمُرَاحِ فَفِيهِ الْقَطْعُ إِذَا كَانَ مَا يَأْخُذُ مِنْ ذَلِكَ ثَمَنَ الْمِجَنِّ ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ سَرَقَ مِنَ الْحِرْزِ"
+      },
+      "english": {
+        "hadith": "He said: “What is taken from the tree and carried away, its value and the like of it along with it (meaning double its price must be paid). What (is taken) from the place where dates are dried, (the penalty) is cutting off the hand if the amount taken is equal to the price of a shield. But if (the person) eats it and does not take it away, there is no penalty.” He said: “What about the sheep taken from the pasture, O Messenger of Allah (ﷺ)?” He said: “(The thief) must pay double its price and be punished, and if it was in the pen then his hand should be cut off, if what was taken was worth the price of a shield.”",
+        "heading": "Chapter: : One Who Steals Something That Is Guarded",
+        "narrator": "XOIt was narrated from Amr bin Shu'aib, from his father, from his grandfather, that a man from Muzainah asked the Prophet (ﷺ) about fruits. :"
+      },
+      "chapter": {
+        "number": "20",
+        "arabic": "كتاب الحدود",
+        "english": "The Chapters on Legal Punishments"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2596",
+      "inBookRef": "Book 20, Hadith 64",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48256,
+      "hadithNumber": "2597",
+      "chapterId": "20",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا سَعِيدُ بْنُ يَحْيَى، حَدَّثَنَا حَمَّادُ بْنُ سَلَمَةَ، عَنْ إِسْحَاقَ بْنِ أَبِي طَلْحَةَ، سَمِعْتُ أَبَا الْمُنْذِرِ، - مَوْلَى أَبِي ذَرٍّ - يَذْكُرُ أَنَّ أَبَا أُمَيَّةَ، حَدَّثَهُ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم أُتِيَ بِلِصٍّ فَاعْتَرَفَ اعْتِرَافًا وَلَمْ يُوجَدْ مَعَهُ الْمَتَاعُ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ مَا إِخَالُكَ سَرَقْتَ ‏\"‏ ‏.‏ قَالَ بَلَى ‏.‏ ثُمَّ قَالَ ‏\"‏ مَا إِخَالُكَ سَرَقْتَ ‏\"‏ ‏.‏ قَالَ بَلَى ‏.‏ فَأَمَرَ بِهِ فَقُطِعَ ‏.‏ فَقَالَ النَّبِيُّ صلى الله عليه وسلم ‏\"‏ قُلْ أَسْتَغْفِرُ اللَّهَ وَأَتُوبُ إِلَيْهِ ‏\"‏ ‏.‏ قَالَ أَسْتَغْفِرُ اللَّهَ وَأَتُوبُ إِلَيْهِ ‏.‏ قَالَ ‏\"‏ اللَّهُمَّ تُبْ عَلَيْهِ ‏\"‏ ‏.‏ مَرَّتَيْنِ ‏.‏",
+        "heading": "باب تَلْقِينِ السَّارِقِ"
+      },
+      "english": {
+        "hadith": "“I heard Abu Mundhir, the freed slave of Abu Dharr, say that Abu Umayyah narrated to him, that a thief was brought to the Messenger of Allah (ﷺ) and he admitted his crime, although the stolen goods were not found with him. The Messenger of Allah (ﷺ) said: 'I do not think you stole them.’ He said: 'Yes I did.' Then he said (again): ‘I do not think that you stole them.’ and he said: 'Yes I did.' Then he ordered that his hand be cut off. The Prophet (ﷺ) ' Say: I seek Allah's forgiveness and I repent to Him.' So he (the thief) said: 'I seek Allah's forgiveness and I repent to him.' He (the Prophet (ﷺ) said twice: 'O Allah! Accept his repentance.”",
+        "heading": "Chapter: Prompting A Thief.",
+        "narrator": "It was narrated from Ishaq bin Abu Talhah:"
+      },
+      "chapter": {
+        "number": "20",
+        "arabic": "كتاب الحدود",
+        "english": "The Chapters on Legal Punishments"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2597",
+      "inBookRef": "Book 20, Hadith 65",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26952,
+      "hadithNumber": "2598",
+      "chapterId": "20",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مَيْمُونٍ الرَّقِّيُّ، وَأَيُّوبُ بْنُ مُحَمَّدٍ الْوَزَّانُ، وَعَبْدُ اللَّهِ بْنُ سَعِيدٍ، قَالُوا حَدَّثَنَا مُعَمَّرُ بْنُ سُلَيْمَانَ، أَنْبَأَنَا الْحَجَّاجُ بْنُ أَرْطَاةَ، عَنْ عَبْدِ الْجَبَّارِ بْنِ وَائِلٍ، عَنْ أَبِيهِ، قَالَ اسْتُكْرِهَتِ امْرَأَةٌ عَلَى عَهْدِ رَسُولِ اللَّهِ صلى الله عليه وسلم فَدَرَأَ عَنْهَا الْحَدَّ وَأَقَامَهُ عَلَى الَّذِي أَصَابَهَا ‏.‏ وَلَمْ يَذْكُرْ أَنَّهُ جَعَلَ لَهَا مَهْرًا ‏.‏",
+        "heading": "باب الْمُسْتَكْرَهِ"
+      },
+      "english": {
+        "hadith": "“A Woman was coerced (i.e., raped) during the time of Messenger of Allah (ﷺ) He waived the legal punishment for her and carried it out on the one who had attacked her, but he (the narrator) did not say that he rules that she should be given a bridal-money.”",
+        "heading": "Chapter: One Who Is Coerced",
+        "narrator": "It was narrated from 'Abdul Jabbar bin Wa'il that his father said:"
+      },
+      "chapter": {
+        "number": "20",
+        "arabic": "كتاب الحدود",
+        "english": "The Chapters on Legal Punishments"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2598",
+      "inBookRef": "Book 20, Hadith 66",
+      "gradeArabic": ""
+    }
+  ]
+}

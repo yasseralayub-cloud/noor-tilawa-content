@@ -1,0 +1,1265 @@
+{
+  "book": {
+    "slug": "riyadussalihin",
+    "name": "Riyad as-Salihin",
+    "arabicName": "رياض الصالحين",
+    "languagePair": "arabic_english",
+    "hadithCount": 1896
+  },
+  "page": 24,
+  "perPage": 50,
+  "total": 1896,
+  "totalPages": 38,
+  "hadiths": [
+    {
+      "id": 1151,
+      "hadithNumber": "1151",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن عمر رضي الله عنهما، أن رسول الله صلى الله عليه وسلم ، قال‏:‏ ‏ \"‏إذا جاء أحدكم الجمعة، فليغتسل‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب فضل يوم الجمعة ووجوبها والاغتسال لها، والطيب والتبكير إليها والدعاء يوم الجمعة، والصلاة على النبي، صلى الله عليه وسلم، وفيه بيان ساعة الإجابة واستحباب إكثار ذكر الله تعالى بعد الجمعة"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"When one of you intends to come for the Friday prayer, he should take a bath.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: The Excellence of Friday Prayer",
+        "narrator": "Ibn 'Umar (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1151",
+      "inBookRef": "Book 8, Hadith 161",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1152,
+      "hadithNumber": "1152",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي سعيد الخدري، رضي الله عنه، أن رسول الله صلى الله عليه وسلم ، قال‏:‏ ‏ \"‏غسل الجمعة واجب على كل محتلم‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب فضل يوم الجمعة ووجوبها والاغتسال لها، والطيب والتبكير إليها والدعاء يوم الجمعة، والصلاة على النبي، صلى الله عليه وسلم، وفيه بيان ساعة الإجابة واستحباب إكثار ذكر الله تعالى بعد الجمعة"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Taking a bath (before coming to Friday prayers) is obligatory on every adult.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: The Excellence of Friday Prayer",
+        "narrator": "Abu Sa'id Al-Khudri (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1152",
+      "inBookRef": "Book 8, Hadith 162",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1153,
+      "hadithNumber": "1153",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن سمرة، رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏ \"‏من توضأ يوم الجمعة، فبها ونعمت، ومن اغتسل فالغسل أفضل‏\"‏ ‏(‏‏(‏رواه أبو داود، والترمذي وقال حديث حسن‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل يوم الجمعة ووجوبها والاغتسال لها، والطيب والتبكير إليها والدعاء يوم الجمعة، والصلاة على النبي، صلى الله عليه وسلم، وفيه بيان ساعة الإجابة واستحباب إكثار ذكر الله تعالى بعد الجمعة"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"It suffices to perform Wudu' properly for the Friday prayer; but it is better to take a bath.\"\n[Abu Dawud and At-Tirmidhi].",
+        "heading": "Chapter: The Excellence of Friday Prayer",
+        "narrator": "Samurah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1153",
+      "inBookRef": "Book 8, Hadith 163",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1154,
+      "hadithNumber": "1154",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "- وعن سلمان، رضي الله عنه، قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏ \"‏لا يغتسل رجل يوم الجمعة، ويتطهر ما استطاع من طهر، ويدهن من دهنه، أو يمس من طيب بيته، ثم يخرج فلا يفرق بين اثنين، ثم يصلي ما كتب له، ثم ينصت إذا تكلم الإمام، إلا غفر له ما بينه وبين الجمعة الأخرى‏\"‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل يوم الجمعة ووجوبها والاغتسال لها، والطيب والتبكير إليها والدعاء يوم الجمعة، والصلاة على النبي، صلى الله عليه وسلم، وفيه بيان ساعة الإجابة واستحباب إكثار ذكر الله تعالى بعد الجمعة"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"If a man takes bath on Friday, (or) purifies himself as much as he can with Wudu', oils his hair, applies whatever perfume available in his house, sets forth for the mosque, does not separate two people (to make a seat for himself), performs Salat what is prescribed for him, remains silent when the Imam speaks, his (minor) sins between that Friday and the following Friday will be forgiven.\"\n[Al-Bukhari].",
+        "heading": "Chapter: The Excellence of Friday Prayer",
+        "narrator": "Salman (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1154",
+      "inBookRef": "Book 8, Hadith 164",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1155,
+      "hadithNumber": "1155",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه، أن رسول الله صلى الله عليه وسلم ، قال‏:‏ ‏ \"‏من اغتسل يوم الجمعة غسل الجنابة، ثم راح في الساعة الأولى فكأنما قرب بدنة، ومن راح في الساعة الثانية، فكأنما قرب بقرة، ومن راح في الساعة الثالثة، فكأنما قرب كبشًا أقرن، ومن راح في الساعة الرابعة، فكأنما قرب دجاجة، ومن راح في الساعة الخامسة، فكأنما قرب بيضة، فإذا خرج الإمام، حضرت الملائكة يستمعون الذكر‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب فضل يوم الجمعة ووجوبها والاغتسال لها، والطيب والتبكير إليها والدعاء يوم الجمعة، والصلاة على النبي، صلى الله عليه وسلم، وفيه بيان ساعة الإجابة واستحباب إكثار ذكر الله تعالى بعد الجمعة"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"He who takes a bath on Friday, like the bath for ceremonial purity, and then goes (to the mosque), he is like one who offers a camel as a sacrifice to seek the Pleasure of Allah; and he who comes at the second hour is like one who offers a cow to win the Pleasure of Allah; and he who comes at the third hour is like one who offers a ram with horns (in sacrifice); and he who comes at the fourth hour is like one who offers a hen; and he who comes at the fifth hour is like one who offers an egg. And when the Imam ascends the pulpit, the angels (who write the names of those who come to the mosque before the coming of the Imam) close (their record) in order to listen to the Khutbah.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: The Excellence of Friday Prayer",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1155",
+      "inBookRef": "Book 8, Hadith 165",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1156,
+      "hadithNumber": "1156",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه أن رسول الله صلى الله عليه وسلم ، ذكر يوم الجمعة، فقال‏:‏ ‏ \"‏فيها ساعة لا يوافقها عبد مسلم، وهو قائم يصلي يسأل الله شيئًا، إلا أعطاه إياه‏\"‏ وأشار بيده يقللها، ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب فضل يوم الجمعة ووجوبها والاغتسال لها، والطيب والتبكير إليها والدعاء يوم الجمعة، والصلاة على النبي، صلى الله عليه وسلم، وفيه بيان ساعة الإجابة واستحباب إكثار ذكر الله تعالى بعد الجمعة"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said while talking about the merits of Friday, \"There is a time on Friday at which a Muslim, while he (or she) is performing Salat and is supplicating, will be granted whatever he (or she) is supplicating for.\" And he (ﷺ) pointed with his hand to indicate that this period of time is very short.\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: The Excellence of Friday Prayer",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1156",
+      "inBookRef": "Book 8, Hadith 166",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1157,
+      "hadithNumber": "1157",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي بردة بن أبي موسى الأشعري، رضي الله عنه، قال‏:‏ قال عبد الله بن عمر رضي الله عنهما‏:‏ أسمعت أباك يحدث عن رسول الله صلى الله عليه وسلم ، في شأن ساعة الجمعة‏؟‏ قال‏:‏ قلت‏:‏ نعم، سمعته يقول‏:‏ سمعت رسول الله صلى الله عليه وسلم ، يقول‏:‏ ‏ \"‏هي ما بين أن يجلس الإمام إلى أن تقضى الصلاة‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل يوم الجمعة ووجوبها والاغتسال لها، والطيب والتبكير إليها والدعاء يوم الجمعة، والصلاة على النبي، صلى الله عليه وسلم، وفيه بيان ساعة الإجابة واستحباب إكثار ذكر الله تعالى بعد الجمعة"
+      },
+      "english": {
+        "hadith": "'Abdullah bin 'Umar (May Allah be pleased with them) said to me: \"Did you hear your father narrating something from the Messenger of Allah (ﷺ) about the special moment during Friday?\" I said: \"Yes, I heard him report from the Messenger of Allah (ﷺ): 'It occurs between the time when the Imam sits down (on the pulpit after the first Khutbah) and the time Salat is over.\"'\n[Muslim].",
+        "heading": "Chapter: The Excellence of Friday Prayer",
+        "narrator": "Abu Burdah bin Abu Musa Al-Ash'ari (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1157",
+      "inBookRef": "Book 8, Hadith 167",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1158,
+      "hadithNumber": "1158",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أوس بن أوس، رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏ \"‏إن من أفضل أيامكم يوم الجمعة، فأكثروا علي من الصلاة فيه، فإن صلاتكم معروضة علي‏\"‏ ‏(‏‏(‏رواه أبو داود بإسناد صحيح‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل يوم الجمعة ووجوبها والاغتسال لها، والطيب والتبكير إليها والدعاء يوم الجمعة، والصلاة على النبي، صلى الله عليه وسلم، وفيه بيان ساعة الإجابة واستحباب إكثار ذكر الله تعالى بعد الجمعة"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Among the best of your days is Friday. On that day pray to Allah to exalt my mention frequently, for your such supplications are presented to me.\"\n[Abu Dawud].",
+        "heading": "Chapter: The Excellence of Friday Prayer",
+        "narrator": "Aus bin Aus (May Allah be pleased with him)reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1158",
+      "inBookRef": "Book 8, Hadith 168",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1159,
+      "hadithNumber": "1159",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن سعد بن أبي وقاص، رضي الله عنه، قال‏:‏ خرجنا مع رسول الله صلى الله عليه وسلم من مكة نريد المدينة، فلما كنا قريبًا من عزوراء نزل ثم رفع يديه، فدعا الله ساعة، ثم خر ساجدًا، فمكث طويلا، ثم قام فرفع يديه ساعة، ثم خر ساجدًا- فعله- ثلاثًا- وقال‏:‏ ‏ \"‏إني سألت ربي، وشفعت لأمتي، فأعطاني ثلث أمتي، فخررت ساجدًا لربي شكرًا، ثم رفعت رأسي، فسألت ربي لأمتي، فأعطاني ثلث أمتي، فخررت ساجدًا لربي شكرًا، ثم رفعت رأسي، فسألت ربي لأمتي، فأعطاني الثلث الآخر، فخررت ساجدًا لربي‏\"‏ ‏(‏‏(‏رواه أبو داود‏)‏‏)‏‏.‏",
+        "heading": "- باب استحباب سجود الشكر عند حصول نعمة ظاهرة أو اندفاع بلية ظاهرة‏:‏"
+      },
+      "english": {
+        "hadith": "We left Makkah with the Messenger of Allah (ﷺ) for Al-Madinah, and when we were near 'Azwara,' he (ﷺ) alighted (from his riding-camel) raised his hands in supplication to Allah for a while and prostrated himself. He remained for a long time in prostration. Then he stood up and raised his hands for a while, after which he prostrated himself (again), and remained for a long time in prostration. Then he stood up and raised his hands for a while, after which he prostrated himself for the third time. Then he (ﷺ) said, \"I supplicated my Rubb and made intercession for my Ummah, and He granted me one-third of them. So I again prostrated myself in gratitude to my Rubb. Then I raised my head and supplicated my Rubb for my Ummah, and He granted me another third of them. Again I raised my head and supplicated my Rubb for my Ummah and He granted me the last third of them. So I fell into prostration out of gratitude before my Rubb.\"\n[Abu Dawud].",
+        "heading": "Chapter: The Desirability of Prostrating out of Gratitude",
+        "narrator": "Sa'd bin Abu Waqqas (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1159",
+      "inBookRef": "Book 8, Hadith 169",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1160,
+      "hadithNumber": "1160",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عائشة رضي الله عنها، قالت‏:‏ كان النبي صلى الله عليه وسلم ، يقوم من الليل حتى تتفطر قدماه، فقلت له‏:‏ لم تصنع هذا يا رسول الله، وقد غفر لك ما تقدم من ذنبك وما تأخر‏؟‏ قال‏:‏ ‏ \"‏أفلا أكون عبدًا شكورًا‏\"‏‏.‏ ‏(‏‏(‏متفق عليه وعن المغيرة بن شعبة نحوه، متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل قيام الليل‏:‏"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) kept standing (in prayer) so long that the skin of his feet would crack. I asked him: \"Why do you do this, while you have been forgiven of your former and latter sins?\" He said, \"Should I not be a grateful slave of Allah?\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Excellence of Standing in Prayer at Night",
+        "narrator": "'Aishah (May Allah be pleased with her) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1160",
+      "inBookRef": "Book 8, Hadith 170",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1161,
+      "hadithNumber": "1161",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن علي رضي الله عنه، أن النبي صلى الله عليه وسلم، طرقه وفاطمة ليلا، فقال‏:‏ ‏\"‏ألا تصليان‏؟‏‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏ (20)",
+        "heading": "- باب فضل قيام الليل‏:‏"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) visited me and Fatimah (May Allah be pleased with her) one night and said, \"Do you not observe prayer (at night)?\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Excellence of Standing in Prayer at Night",
+        "narrator": "'Ali (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1161",
+      "inBookRef": "Book 8, Hadith 171",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1162,
+      "hadithNumber": "1162",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن سالم بن عبد الله بن عمر بن الخطاب، رضي الله عنهم، عن أبيه‏:‏ أن رسول الله صلى الله عليه وسلم ، قال‏:‏ ‏ \"‏نعم الرجل عبد الله لو كان يصلي من الليل‏\"‏ قال سالم‏:‏ فكان عبد الله بعد ذلك لا ينام إلا قليلا‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏",
+        "heading": "- باب فضل قيام الليل‏:‏"
+      },
+      "english": {
+        "hadith": "Salim bin 'Abdullah bin 'Umar bin Al-Khattab (May Allah be pleased with them) reported, on the authority of his father, that the Messenger of Allah (ﷺ) said, \"What an excellent man 'Abdullah is! If only he could perform optional prayers at night.\" Salim said that after this, (his father) 'Abdullah slept very little at night.\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Excellence of Standing in Prayer at Night",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1162",
+      "inBookRef": "Book 8, Hadith 172",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1163,
+      "hadithNumber": "1163",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عبد الله بن عمرو بن العاص، رضي الله عنهما قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏ \"‏يا عبد الله لا تكن مثل فلان‏:‏ كان يقوم الليل فترك قيام الليل‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب فضل قيام الليل‏:‏"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said to me, \"Do not be like so-and-so O 'Abdullah! He used to pray during the night, then stopped the practice.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Excellence of Standing in Prayer at Night",
+        "narrator": "'Abdullah bin 'Amr bin Al-'As (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1163",
+      "inBookRef": "Book 8, Hadith 173",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1164,
+      "hadithNumber": "1164",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن مسعود رضي الله عنه ، قال‏:‏ ذكر عند النبي، صلى الله عليه وسلم رجل نام ليلة حتى أصبح‏!‏ قال‏:‏ ‏ \"‏ذاك رجل بال الشيطان في أذنيه- أو قال‏:‏ في أذنه-‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب فضل قيام الليل‏:‏"
+      },
+      "english": {
+        "hadith": "Mention was made before the Prophet (ﷺ) of a man who slept throughout the night till morning. The Messenger of Allah (ﷺ) remarked, \"He is a man in whose ears Satan urinated.\"\n[Al- Bukhari and Muslim].n",
+        "heading": "Chapter: Excellence of Standing in Prayer at Night",
+        "narrator": "'Abdullah bin Mas'ud (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1164",
+      "inBookRef": "Book 8, Hadith 174",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1165,
+      "hadithNumber": "1165",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه، أن رسول الله صلى الله عليه وسلم ، قال‏:‏ ‏ \"‏يعقد الشيطان على قافية، رأس أحدكم، إذا هو نام، ثلاث عقد، يضرب على كل عقدة‏:‏ عليك ليل طويل فارقد، فإن استيقظ أحدكم، فذكر الله تعالى انحلت عقدة، فإن توضأ انحلت عقدة، فإن صلى انحلت عقدة، فأصبح نشيطًا طيب النفس، وإلا أصبح خبيث النفس كسلان‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب فضل قيام الليل‏:‏"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"When any one of you sleeps, Satan ties three knots at the back of his neck. He recites this incantation at every knot: 'You have a long night, so sleep.' If he awakes and remembers Allah, one knot is loosened. If he performs Wudu', the (second) knot is loosened; and if he performs prayer, (all) knots are loosened. He begins his morning in a happy and refreshed mood; otherwise, he gets up in bad spirits and sluggish state.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Excellence of Standing in Prayer at Night",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1165",
+      "inBookRef": "Book 8, Hadith 175",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1166,
+      "hadithNumber": "1166",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عبد الله بن سلام، رضي الله عنه ، أن النبي، صلى الله عليه وسلم ،قال‏:‏ ‏ \"‏أيها الناس أفشوا السلام، وأطعموا الطعام، وصلوا بالليل والناس نيام، تدخلوا الجنة بسلام‏\"‏ ‏(‏‏(‏رواه الترمذي وقال‏:‏ حديث حسن صحيح‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل قيام الليل‏:‏"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"O people, promote the greetings, feed (the poor and needy) and perform Salat when others are asleep so that you will enter Jannah safely.\"\n[At-Tirmidhi].",
+        "heading": "Chapter: Excellence of Standing in Prayer at Night",
+        "narrator": "'Abdullah bin Salam (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1166",
+      "inBookRef": "Book 8, Hadith 176",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1167,
+      "hadithNumber": "1167",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة، رضي الله عنه، قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏ \"‏أفضل الصيام بعد رمضان شهر الله المحرم، وأفضل الصلاة بعد الفريضة صلاة الليل‏\"‏‏.‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل قيام الليل‏:‏"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"The best month for observing Saum (fasting) after Ramadan is Muharram, and the best Salat after the prescribed Salat is Salat at night.\"\n[Muslim].",
+        "heading": "Chapter: Excellence of Standing in Prayer at Night",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1167",
+      "inBookRef": "Book 8, Hadith 177",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1168,
+      "hadithNumber": "1168",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن عمر رضي الله عنهما، أن النبي صلى الله عليه وسلم ، قال‏:‏ ‏ \"‏صلاة الليل مثنى مثنى، فإذا خفت الصبح فأوتر بواحدة‏\"‏‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب فضل قيام الليل‏:‏"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"Salat during the night should consist of pairs of but if you fear that morning is near, then pray one Rak'ah as Witr.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Excellence of Standing in Prayer at Night",
+        "narrator": "Ibn 'Umar (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1168",
+      "inBookRef": "Book 8, Hadith 178",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1169,
+      "hadithNumber": "1169",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه قال‏:‏ كان النبي صلى الله عليه وسلم ، يصلي من الليل مثنى مثنى، ويوتر بركعة‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب فضل قيام الليل‏:‏"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) performed the night prayer in pairs (i.e., Rak'ah) and made it odd number by observing one Rak'ah (as Witr).\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Excellence of Standing in Prayer at Night",
+        "narrator": "Ibn 'Umar (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1169",
+      "inBookRef": "Book 8, Hadith 179",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1170,
+      "hadithNumber": "1170",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أنس رضي الله عنه، قال‏:‏ كان رسول الله صلى الله عليه وسلم ، يفطر من الشهر حتى نظن أن لا يصوم منه، ويصوم حتى نظن أن لا يفطر منه شيئًا، وكان لا تشاء أن تراه من الليل مصليا إلا رأيته، ولا نائمًا إلا رأيته‏.‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل قيام الليل‏:‏"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) used to leave off observing Saum (fasting) during a month until we thought that he would not observe Saum at all during it; and (sometimes) he would observe Saum till we began to think that he would not omit any day of that month. If one wished to see him performing Salat during the night, he could do that; and if one wished to see him sleeping at night, he could do that.\n[Al- Bukhari].",
+        "heading": "Chapter: Excellence of Standing in Prayer at Night",
+        "narrator": "Anas (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1170",
+      "inBookRef": "Book 8, Hadith 180",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1171,
+      "hadithNumber": "1171",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عائشة رضي الله عنها، أن رسول الله صلى الله عليه وسلم، كان يصلي إحدى عشرة ركعة- تعني في الليل- يسجد السجدة من ذلك قدر ما يقرأ أحدكم خمسين آية قبل أن يرفع رأسه، ويركع ركعتين قبل صلاة الفجر، ثم يضطجع على شقه الأيمن حتى يأتيه المنادي للصلاة، ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل قيام الليل‏:‏"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) used to perform eleven Rak'ah (of Tahajjud) prayers at night. He (ﷺ) would prostrate so long as one of you might recite fifty Ayat (of the Qur'an). Thereafter, he would perform two Rak'ah before Fajr prayers and would lie down on his right side till the Mu'adhdhin would come and inform him about the time of (Fajr) prayer.\n[Al-Bukhari].",
+        "heading": "Chapter: Excellence of Standing in Prayer at Night",
+        "narrator": "'Aishah (May Allah be pleased with her) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1171",
+      "inBookRef": "Book 8, Hadith 181",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1172,
+      "hadithNumber": "1172",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنها قالت‏:‏ ما كان رسول الله صلى الله عليه وسلم ، يزيد- في رمضان ولا في غيره- على إحدي عشرة ركعة‏:‏ يصلي أربعًا فلا تسأل عن حسنهن وطولهن‏!‏ ثم يصلي أربعًا فلا تسأل عن حسنهن وطولهن‏!‏ ثم يصلي ثلاثًا‏.‏ فقلت‏:‏ يا رسول الله أتنام قبل أن توتر‏!‏‏؟‏ فقال‏:‏ ‏ \"‏يا عائشة إن عيني تنامان ولا ينام قلبي‏\"‏‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب فضل قيام الليل‏:‏"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) did not observe more than eleven Rak'ah (of Tahajjud prayers), be in Ramadan or any other month. First of all he would perform four Rak'ah. Ask not about their excellence and their length. He (ﷺ) would then perform four more Rak'ah; and do not ask about their excellence and their length. Then he would perform three Rak'ah (Witr prayer). ('Aishah (May Allah be pleased with her) added) I submitted: \"O Messenger of Allah! Do you sleep before performing the Witr prayer?\" He (ﷺ) said, \"O 'Aishah! My eyes sleep but my heart does not sleep.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Excellence of Standing in Prayer at Night",
+        "narrator": "'Aishah (May Allah be pleased with her) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1172",
+      "inBookRef": "Book 8, Hadith 182",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1173,
+      "hadithNumber": "1173",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنها أن النبي صلى الله عليه وسلم، كان ينام أول الليل، ويقوم آخره فيصلي‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب فضل قيام الليل‏:‏"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) would sleep during the early part of night and stand in Salat during the latter part.\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Excellence of Standing in Prayer at Night",
+        "narrator": "'Aishah (May Allah be pleased with her) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1173",
+      "inBookRef": "Book 8, Hadith 183",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1174,
+      "hadithNumber": "1174",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن مسعود رضي الله عنه، قال‏:‏ صليت مع النبي صلى الله عليه وسلم ، ليلة، فلم يزل قائمًا حتى هممت بأمر سوء‏.‏ قيل‏:‏ ما هممت‏؟‏ قال‏:‏ هممت أن أجلس وأدعه‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب فضل قيام الليل‏:‏"
+      },
+      "english": {
+        "hadith": "One night I joined the Prophet (ﷺ) in his (optional) Salat. He (ﷺ) prolonged the Qiyam (standing) so much that I made up my mind to commit an act of wrong. He was questioned: \"What did you intend to do?\" He replied: \"I intended to sit down and stop following him (in Salat).\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Excellence of Standing in Prayer at Night",
+        "narrator": "Ibn Mas'ud (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1174",
+      "inBookRef": "Book 8, Hadith 184",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1175,
+      "hadithNumber": "1175",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن حذيفة رضي الله عنه، قال‏:‏ صليت مع النبي صلى الله عليه وسلم ، ذات ليلة فافتتح البقرة، فقلت‏:‏ يركع عند المائة، ثم مضى، فقلت‏:‏ يصلي بها في ركعة، فمضي، فقلت‏:‏ يركع بها، ثم افتتح النساء فقرأها، ثم افتتح آل عمران، فقرأها، يقرأ مترسلا‏.‏ إذا مر بآية فيها تسبيح سبح، وإذا بسؤال سأل، وإذا مر بتعوذ تعوذ، ثم ركع، فجعل يقول‏:‏ سبحان ربي العظيم، فكان ركوعه نحوًا من قيامه، ثم قال‏:‏ سمع الله لمن حمده، ربنا لك الحمد، ثم قام طويلا قريبًا مما ركع، ثم سجد فقال‏:‏ سبحان ربي الأعلى، فكان سجوده قريبًا من قيامه‏.‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل قيام الليل‏:‏"
+      },
+      "english": {
+        "hadith": "I performed Salat with the Prophet (ﷺ) one night, and he started reciting Surat Al- Baqarah. I thought that he would go in Ruku' (bowing posture in Salat) at the end of one hundred Ayat, but he continued (reciting); and I thought that he would perhaps recite (this Surah) in the whole Rak'ah (prayer), but he continued the recitation; I thought he would perhaps bow on completing (this Surah). He (ﷺ) then started reciting Surat An-Nisa' which he followed with Surat Al-Imran. He recited leisurely. When he recited an Ayah which mentioned the tasbeeh, he would say Subhan Allah and when he recited the Ayah which tells how the Rubb is to be asked, the Messenger of Allah (ﷺ) would then ask from Him; and when he (ﷺ) recited an Ayah asking one to seek Protection Allah, he would seek Protection of Allah. Then he bowed and said, \"Subhana Rabbiyal-Azim (My Rubb the Great is free from imperfection)\"; his bowing lasted about the same length of time as his standing, (and then on returning to the standing posture after Ruku') he would say, \"Sami' Allahu liman hamidah, Rabbana lakal-hamd (Allah listens to him who praises Him. Praise be to You, Our Rubb!),\" and he would then stand about the same length of time as he had spent in bowing. He would then prostrate himself and say, \"Subhana Rabbiyal-A'la (My Rubb the Supreme is free from imperfection),\" and his prostration lasted nearly the same length of time as his standing (Qiyam).\n[Muslim].",
+        "heading": "Chapter: Excellence of Standing in Prayer at Night",
+        "narrator": "Hudhaifah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1175",
+      "inBookRef": "Book 8, Hadith 185",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1176,
+      "hadithNumber": "1176",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن جابر رضي الله عنه قال‏:‏ سئل رسول الله صلى الله عليه وسلم ‏:‏ أي الصلاة أفضل‏؟‏ قال‏:‏ ‏ \"‏طول القنوت‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل قيام الليل‏:‏"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) was asked: \"Which Salat is the best?\" He replied, \" The best Salat is that in which Qiyam (the duration of standing) is longer.\"\n[Muslim].",
+        "heading": "Chapter: Excellence of Standing in Prayer at Night",
+        "narrator": "Jabir (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1176",
+      "inBookRef": "Book 8, Hadith 186",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1177,
+      "hadithNumber": "1177",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عبد الله بن عمرو بن العاص، رضي الله عنهما، أن رسول الله صلى الله عليه وسلم ، قال‏:‏ ‏ \"‏أحب الصلاة إلى الله صلاة داود، وأحب الصيام إلى الله صيام داود، كان ينام نصف الليل ويقوم ثلثه وينام سدسه ويصوم يومًا ويفطر يومًا‏\"‏‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب فضل قيام الليل‏:‏"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"The Salat which is dearest to Allah is that of (Prophet) Dawud; and As-Saum (the fasting) which is dearest to Allah is that of (Prophet) Dawud. He used to sleep half the night, get up to perform Salat for one-third of it, then sleep through the remaining one-sixth of it; and he used to observe Saum on alternative days.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Excellence of Standing in Prayer at Night",
+        "narrator": "'Abdullah bin 'Amr (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1177",
+      "inBookRef": "Book 8, Hadith 187",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1178,
+      "hadithNumber": "1178",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن جابر رضي اللله عنه قال‏:‏ سمعت رسول الله صلى الله عليه وسلم ، يقول‏:‏ ‏ \"‏إن في الليل لساعة، لا يوافقها رجل مسلم يسأل الله تعالى خيرًا من أمر الدنيا والآخرة، إلا أعطاه إياه، وذلك كل ليلة‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل قيام الليل‏:‏"
+      },
+      "english": {
+        "hadith": "I heard the Messenger of Allah (ﷺ) saying, \"Every night there is a special time during which whatever a Muslim asks Allah of any good relating to this life or the Hereafter, it will be granted to him; and this moment comes every night.\"\n[Muslim].",
+        "heading": "Chapter: Excellence of Standing in Prayer at Night",
+        "narrator": "Jabir (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1178",
+      "inBookRef": "Book 8, Hadith 188",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1179,
+      "hadithNumber": "1179",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه، أن النبي صلى الله عليه وسلم، قال‏:‏ ‏ \"‏إذا قام أحدكم من الليل فليفتتح الصلاة بركعتين خفيفتين‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل قيام الليل‏:‏"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"When one of you gets up at night to perform (Tahajjud) prayer, let him start Salat with two short Rak'ah.\"\n[Muslim].",
+        "heading": "Chapter: Excellence of Standing in Prayer at Night",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1179",
+      "inBookRef": "Book 8, Hadith 189",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1180,
+      "hadithNumber": "1180",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عائشة رضي الله عنها قالت كان رسول الله صلى الله عليه وسلم إذا قام من الليل افتتح صلاته بركعتين خفيفتين ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل قيام الليل‏:‏"
+      },
+      "english": {
+        "hadith": "Whenever the Messenger of Allah (ﷺ) stood for Salat at night, he would start his prayer with two brief Rak'ah.\n[Muslim].",
+        "heading": "Chapter: Excellence of Standing in Prayer at Night",
+        "narrator": "'Aishah (May Allah be pleased with her) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1180",
+      "inBookRef": "Book 8, Hadith 190",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1181,
+      "hadithNumber": "1181",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنها رضي الله عنها، قالت‏:‏ كان رسول الله صلى الله عليه وسلم ، إذا فاتته الصلاة من الليل من وجع أو غيره، صلى من النهار ثنتي عشر ركعة‏.‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل قيام الليل‏:‏"
+      },
+      "english": {
+        "hadith": "If the Messenger of Allah (ﷺ) missed his night (Tahajjud) Salat because of indisposition or the like, he would perform twelve Rak'ah during the day.\n[Muslim].",
+        "heading": "Chapter: Excellence of Standing in Prayer at Night",
+        "narrator": "'Aishah (May Allah be pleased with her) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1181",
+      "inBookRef": "Book 8, Hadith 191",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1182,
+      "hadithNumber": "1182",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عمر بن الخطاب، رضي الله عنه، قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏ \"‏من نام عن حزبه، أو عن شيء منه، فقرأه فيما بين صلاة الفجر وصلاة الظهر، كتب له كأنما قرأه من الليل‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل قيام الليل‏:‏"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said: \"If anyone falls asleep and therefore fails to observe his Hizb (share) or part of it, if he observes it between the Fajr and the Zuhr prayers, it will be recorded for him as though he had observed it during the night.\"\n[Muslim].",
+        "heading": "Chapter: Excellence of Standing in Prayer at Night",
+        "narrator": "'Umar bin Al-Khattab (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1182",
+      "inBookRef": "Book 8, Hadith 192",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1183,
+      "hadithNumber": "1183",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه، قال رسول الله صلى الله عليه وسلم ‏:‏ ‏ \"‏رحم الله رجلا قام من الليل، فصلى وأيقظ امرأته، فإن أبت نضح في وجهها الماء، ورحم الله امرأة قامت من الليل فصلت، وأيقظت زوجها فإن أبي نضحت في وجهه الماء‏\"‏ ‏(‏‏(‏رواه أبو داود بإسناد صحيح‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل قيام الليل‏:‏"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"May Allah show mercy to a man who gets up during the night and performs Salat, awakens his wife to pray and if she refuses, he sprinkles water on her face (to make her get up). May Allah show mercy to a woman who gets up during the night and performs Salat, awakens her husband for the same purpose; and if he refuses, she sprinkles water on his face.\"\n[Abu Dawud].",
+        "heading": "Chapter: Excellence of Standing in Prayer at Night",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1183",
+      "inBookRef": "Book 8, Hadith 193",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1184,
+      "hadithNumber": "1184",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه وعن أبي سعيد رضي الله عنهما، قالا‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏ \"‏إذا أيقظ الرجل أهله من الليل فصليا أو صلى ركعتين جميعًا كتب في الذاكرين والذاكرات‏\"‏ ‏(‏‏(‏رواه أبو داود بإسناد صحيح‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل قيام الليل‏:‏"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"When a man awakens his wife during the night and they both perform two Rak'ah Salat together, they are recorded among the men and women who celebrate remembrance of Allah.\"\n[Abu Dawud].",
+        "heading": "Chapter: Excellence of Standing in Prayer at Night",
+        "narrator": "Abu Sa'id and Abu Hurairah (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1184",
+      "inBookRef": "Book 8, Hadith 194",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1185,
+      "hadithNumber": "1185",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عائشة رضي الله عنها، أن النبي صلى الله عليه وسلم قال‏:‏ ‏ \"‏ إذا نعس أحدكم في الصلاة، فليرقد حتى يذهب عنه النوم، فإن أحدكم إذا صلى وهو ناعس، لعله يذهب يستغفر فيسب نفسه‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل قيام الليل‏:‏"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"When one of you dozes off while performing Salat, he should lie down till his drowsiness has gone away from him. When one of you performs Salat while dozing, he may abuse himself instead of seeking pardon (as a result of drowsiness).\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Excellence of Standing in Prayer at Night",
+        "narrator": "'Aishah (May Allah be pleased with her) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1185",
+      "inBookRef": "Book 8, Hadith 195",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1186,
+      "hadithNumber": "1186",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏ \"‏إذا قام أحدكم، من الليل فاستعجم القرآن على لسانه، فلم يدرِ ما يقول، فليضطجع‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل قيام الليل‏:‏"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"When anyone of you stands up for Salat at night and finds it difficult to recite the Qur'an accurately and he is unaware of what he is reciting, he should go back to sleep.\"\n[Muslim].",
+        "heading": "Chapter: Excellence of Standing in Prayer at Night",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1186",
+      "inBookRef": "Book 8, Hadith 196",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1187,
+      "hadithNumber": "1187",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن أبي هريرة رضي الله عنه، أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏من قام رمضان إيمانًا واحتسابًا غفر له ما تقدم من ذنبه‏\"‏‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب استحباب قيام رمضان وهو التراويح‏:‏"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"He who observes optional prayer (Tarawih prayers) throughout Ramadan, out of sincerity of Faith and in the hope of earning reward will have his past sins pardoned.\"\n[Al- Bukhari and Muslim].",
+        "heading": "Chapter: The Excellence of Optional (Tawawih) Prayer during Ramadan",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1187",
+      "inBookRef": "Book 8, Hadith 197",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1188,
+      "hadithNumber": "1188",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه، رضي الله عنه قال‏:‏ كان رسول الله صلى الله عليه وسلم، يرغب في قيام رمضان من غير أن يأمرهم فيه بعزيمة، فيقول‏:‏ ‏ \"‏من قام رمضان إيمانًا واحتسابًا غفر له ما تقدم من ذنبه‏\"‏ ‏.‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب استحباب قيام رمضان وهو التراويح‏:‏"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) used to urge (the people) to perform (optional Tarawih) prayer at night during the month of Ramadan. He did not order them or make it obligatory on them. He (ﷺ) said, \"Whosoever performs (optional Tarawih) prayers at night during the month of Ramadan, with Faith and in the hope of receiving Allah's reward, will have his past sins forgiven.\"\n[Muslim].",
+        "heading": "Chapter: The Excellence of Optional (Tawawih) Prayer during Ramadan",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1188",
+      "inBookRef": "Book 8, Hadith 198",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1189,
+      "hadithNumber": "1189",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه، عن النبي صلى الله عليه وسلم قال‏:‏ ‏ \"‏من قام ليلة القدر إيمانا واحتسابًا غفر له ما تقدم من ذنبه‏\"‏‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب فضل قيام ليلة القدر وبيان أرجى لياليها‏:‏"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"Whosoever performs Qiyam during Lailat-ul-Qadr (Night of Decree), with Faith and being hopeful of Allah's reward, will have his former sins forgiven.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: The Superiority of Lailat-ul-Qadr (the Night of Decree)",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1189",
+      "inBookRef": "Book 8, Hadith 199",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1190,
+      "hadithNumber": "1190",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن عمر رضي الله عنهما أن رجالا من أصحاب النبي صلى الله عليه وسلم، أروا ليلة القدر في المنام في السبع الأواخر، فقال رسول الله صلى الله عليه وسلم ‏:‏ ‏ \"‏أرى رؤياكم قد تواطأت في السبع الأواخر، فمن كان متحريها، فليتحرها في السبع الأواخر‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب فضل قيام ليلة القدر وبيان أرجى لياليها‏:‏"
+      },
+      "english": {
+        "hadith": "Some of the Companions of the Prophet (ﷺ) saw Lailat-ul-Qadr (Night of Decree) in their dreams in the last seven nights of Ramadan, whereupon the Messenger of Allah (ﷺ) said, \"I see that your dreams all agree upon the last seven nights. Whosoever seeks it, let him seek it in the last seven nights.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: The Superiority of Lailat-ul-Qadr (the Night of Decree)",
+        "narrator": "Ibn 'Umar (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1190",
+      "inBookRef": "Book 8, Hadith 200",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1191,
+      "hadithNumber": "1191",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عائشة رضي الله عنها، قالت‏:‏ كان رسول الله صلى الله عليه وسلم يجاور في العشر الأواخر من رمضان، ويقول‏:‏ ‏ \"‏تحروا ليلة القدر في العشر الأواخر من رمضان‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب فضل قيام ليلة القدر وبيان أرجى لياليها‏:‏"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) used to seclude himself (in the mosque) during the last ten nights of Ramadan. He would say, \"Search for Lailat-ul-Qadr (Night of Decree) in the last ten nights of Ramadan.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: The Superiority of Lailat-ul-Qadr (the Night of Decree)",
+        "narrator": "'Aishah (May Allah be pleased with her) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1191",
+      "inBookRef": "Book 8, Hadith 201",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1192,
+      "hadithNumber": "1192",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنها، رضي الله عنها، أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏تحروا ليلة القدر في الوتر من العشر الأواخر من رمضان‏\"‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل قيام ليلة القدر وبيان أرجى لياليها‏:‏"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) used to observe I'tikaf in the last ten days of Ramadan and say, \"Seek Lailat-ul-Qadr (Night of Decree) in the odd nights out of the last ten nights of Ramadan.\"\n[Al- Bukhari].",
+        "heading": "Chapter: The Superiority of Lailat-ul-Qadr (the Night of Decree)",
+        "narrator": "'Aishah (May Allah be pleased with her) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1192",
+      "inBookRef": "Book 8, Hadith 202",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1193,
+      "hadithNumber": "1193",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنها رضي الله عنها، قالت‏:‏ كان رسول الله صلى الله عليه وسلم ‏:‏ ‏ \"‏إذا دخل العشر الأواخر من رمضان، أحيا الليلة، وأيقظ أهله، وجد وشد المئزر‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب فضل قيام ليلة القدر وبيان أرجى لياليها‏:‏"
+      },
+      "english": {
+        "hadith": "When the last ten nights (of Ramadan) would begin, the Messenger of Allah (ﷺ) would keep awake at night (for prayer and devotion), awaken his family and prepare himself to be more diligent in worship.\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: The Superiority of Lailat-ul-Qadr (the Night of Decree)",
+        "narrator": "'Aishah (May Allah be pleased with her) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1193",
+      "inBookRef": "Book 8, Hadith 203",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1194,
+      "hadithNumber": "1194",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنها قالت‏:‏ كان رسول الله صلى الله عليه وسلم ، يجتهد في رمضان ما لا يجتهد في غيره، وفي العشر الأواخر منه، ما لا يجتهد في غيره‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل قيام ليلة القدر وبيان أرجى لياليها‏:‏"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) used to strive more in worship during Ramadan than he strove in any other time of the year; and he would devote himself more (in the worship of Allah) in the last ten nights of Ramadan than he strove in earlier part of the month.\n[Muslim].",
+        "heading": "Chapter: The Superiority of Lailat-ul-Qadr (the Night of Decree)",
+        "narrator": "'Aishah (May Allah be pleased with her) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1194",
+      "inBookRef": "Book 8, Hadith 204",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1195,
+      "hadithNumber": "1195",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنها قالت‏:‏ قلت‏:‏ يا رسول الله أرأيت إن علمت أي ليلة القدر ما أقول فيها‏؟‏ قال‏:‏ ‏ \"‏قولي‏:‏ اللهم إنك عفو تحب العفو فاعفُ عني‏\"‏ ‏(‏‏(‏رواه الترمذي وقال حديث حسن صحيح‏)‏‏)‏",
+        "heading": "- باب فضل قيام ليلة القدر وبيان أرجى لياليها‏:‏"
+      },
+      "english": {
+        "hadith": "I asked: \"O Messenger of Allah! If I realize Lailat-ul-Qadr (Night of Decree), what should I supplicate in it?\" He (ﷺ) replied, \"You should supplicate: Allahumma innaka 'afuwwun, tuhibbul-'afwa, fa'fu 'anni (O Allah, You are Most Forgiving, and You love forgiveness; so forgive me).\"\n[At-Tirmidhi].",
+        "heading": "Chapter: The Superiority of Lailat-ul-Qadr (the Night of Decree)",
+        "narrator": "'Aishah (May Allah be pleased with her) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1195",
+      "inBookRef": "Book 8, Hadith 205",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1196,
+      "hadithNumber": "1196",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه، أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏لولا أن أشق على أمتي - أو على الناس- لأمرتهم بالسواك مع كل صلاة‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب فضل السواك وخصال الفطرة‏:‏"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Had I not thought it difficult for my Ummah, I would have commanded them to use the Miswak (tooth-stick) before every Salat.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: The Excellence of using Miswak (Tooth-Stick)",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1196",
+      "inBookRef": "Book 8, Hadith 206",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1197,
+      "hadithNumber": "1197",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن حذيفة رضي الله عنه، قال‏:‏ كان رسول الله صلى الله عليه وسلم، إذا قام من النوم يشوص فاه بالسواك‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏",
+        "heading": "- باب فضل السواك وخصال الفطرة‏:‏"
+      },
+      "english": {
+        "hadith": "Whenever the Messenger of Allah (ﷺ) got up (from sleep), he would rub his teeth with Miswak (tooth-stick).\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: The Excellence of using Miswak (Tooth-Stick)",
+        "narrator": "Hudaifah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1197",
+      "inBookRef": "Book 8, Hadith 207",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1198,
+      "hadithNumber": "1198",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عائشة رضي الله عنها، قالت‏:‏ كنا نعد لرسول الله، سواكه وطهوره، فيبعثه الله ما شاء أن يبعثه من الليل، فيتسوك ويتوضأ ويصلي‏.‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل السواك وخصال الفطرة‏:‏"
+      },
+      "english": {
+        "hadith": "We used to prepare for the Messenger of Allah (ﷺ) a Miswak (tooth-stick) and the water for making Wudu'. Whenever Allah wished to awaken him from sleep at night, he (ﷺ) would brush his teeth with Miswak, make Wudu', and perform Salat.\n[Muslim].",
+        "heading": "Chapter: The Excellence of using Miswak (Tooth-Stick)",
+        "narrator": "'Aishah (may Allah be pleased with her) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1198",
+      "inBookRef": "Book 8, Hadith 208",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1199,
+      "hadithNumber": "1199",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أنس رضي الله عنه، قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏ \"‏أكثرت عليكم في السواك‏\"‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل السواك وخصال الفطرة‏:‏"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"I stress upon you to use Miswak (tooth- stick).\"\n[Al-Bukhari].",
+        "heading": "Chapter: The Excellence of using Miswak (Tooth-Stick)",
+        "narrator": "Anas (May Allah be pleased with him)reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1199",
+      "inBookRef": "Book 8, Hadith 209",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1200,
+      "hadithNumber": "1200",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن شريح بن هانئ قال‏:‏ قلت لعائشة، رضي الله عنها‏:‏ بأي شيء كان يبدأ النبي صلى الله عليه وسلم إذا دخل بيته‏.‏ قالت‏:‏ بالسواك‏.‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل السواك وخصال الفطرة‏:‏"
+      },
+      "english": {
+        "hadith": "I asked 'Aishah (may Allah be pleased with her): \"What was the first thing which the Prophet (ﷺ) would do when he entered his house?\" She replied: \"He would use Miswak (tooth-stick).\"\n[Muslim].",
+        "heading": "Chapter: The Excellence of using Miswak (Tooth-Stick)",
+        "narrator": "Shuraih bin Hani (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1200",
+      "inBookRef": "Book 8, Hadith 210",
+      "gradeArabic": ""
+    }
+  ]
+}

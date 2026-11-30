@@ -1,0 +1,1265 @@
+{
+  "book": {
+    "slug": "ibnmajah",
+    "name": "Sunan Ibn Majah",
+    "arabicName": "سنن ابن ماجه",
+    "languagePair": "arabic_english",
+    "hadithCount": 4345
+  },
+  "page": 34,
+  "perPage": 50,
+  "total": 4345,
+  "totalPages": 87,
+  "hadiths": [
+    {
+      "id": 47598,
+      "hadithNumber": "1651",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَحْمَدُ بْنُ عَبْدَةَ، حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ مُحَمَّدٍ، ح وَحَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا مُسْلِمُ بْنُ خَالِدٍ، قَال: حَدَّثَنَا الْعَلاَءُ بْنُ عَبْدِ الرَّحْمَنِ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِذَا كَانَ النِّصْفُ مِنْ شَعْبَانَ فَلاَ صَوْمَ حَتَّى يَجِيءَ رَمَضَانُ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي النَّهْىِ عَنْ أَنْ يَتَقَدَّمَ رَمَضَانَ بِصَوْمٍ إِلاَّ مَنْ صَامَ صَوْمًا فَوَافَقَهُ"
+      },
+      "english": {
+        "hadith": "‘When it is the middle of Sha’ban, do not fast until Ramadan comes.”",
+        "heading": "Chapter: What was narrated concerning the prohibition of anticipating Ramadan by fasting before it, except for one who has a habitual pattern of fasting and it coincides with that",
+        "narrator": "It was narrated from Abu Hurairah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1651",
+      "inBookRef": "Book 7, Hadith 14",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47599,
+      "hadithNumber": "1652",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَمْرُو بْنُ عَبْدِ اللَّهِ الأَوْدِيُّ، وَمُحَمَّدُ بْنُ إِسْمَاعِيلَ، قَالاَ حَدَّثَنَا أَبُو أُسَامَةَ، حَدَّثَنَا زَائِدَةُ بْنُ قُدَامَةَ، حَدَّثَنَا سِمَاكُ بْنُ حَرْبٍ، عَنْ عِكْرِمَةَ، عَنِ ابْنِ عَبَّاسٍ، قَالَ جَاءَ أَعْرَابِيٌّ إِلَى النَّبِيِّ ـ صلى الله عليه وسلم ـ فَقَالَ أَبْصَرْتُ الْهِلاَلَ اللَّيْلَةَ ‏.‏ فَقَالَ: ‏ \"‏ أَتَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ ‏\"‏ ‏.‏ قَالَ نَعَمْ ‏.‏ قَالَ: ‏\"‏ قُمْ يَا بِلاَلُ فَأَذِّنْ فِي النَّاسِ أَنْ يَصُومُوا غَدًا ‏\" ‏ ‏.‏\nقَالَ أَبُو عَلِيٍّ : هَكَذَا رِوَايَةُ الْوَلِيدِ بْنِ أَبِي ثَوْرٍ ، وَالْحَسَنِ بْنِ عَلِيٍّ ، وَرَوَاهُ حَمَّادُ بْنُ سَلَمَةَ ، فَلَمْ يَذْكُرْ ابْنَ عَبَّاسٍ ، وَقَالَ : فَنَادَى أَنْ يَقُومُوا ، وَأَنْ يَصُومُوا \"",
+        "heading": "باب مَا جَاءَ فِي الشَّهَادَةِ عَلَى رُؤْيَةِ الْهِلاَلِ"
+      },
+      "english": {
+        "hadith": "“A Bedouin came to the Prophet (ﷺ) and said: ‘I have seen the new crescent tonight.’ He said: ‘Do you bear witness that none has the right to be worshipped but Allah and that Muhammad is the Messenger of Allah (ﷺ)?’ He said: ‘Yes.’ He said: ‘Get up, O Bilal, and announce to the people that they should fast tomorrow.’”\nAbu 'Ali said: \"This is how it was narrated from Walid bin Abu Thawr and Hasan bin 'Ali. It was also narrated from Hammad bin Salamah, but he did not mention Ibn 'Abbas. He said: 'And he announced that they should perform the prayer and that they should fast.'\"",
+        "heading": "Chapter: What was narrated concerning the testimony that one has seen the crescent",
+        "narrator": "It was narrated that Ibn ‘Abbas said:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1652",
+      "inBookRef": "Book 7, Hadith 15",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47600,
+      "hadithNumber": "1653",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا هُشَيْمٌ، عَنْ أَبِي بِشْرٍ، عَنْ أَبِي عُمَيْرِ بْنِ أَنَسِ بْنِ مَالِكٍ، قَالَ حَدَّثَنِي عُمُومَتِي، مِنَ الأَنْصَارِ مِنْ أَصْحَابِ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ قَالُوا: أُغْمِيَ عَلَيْنَا هِلاَلُ شَوَّالٍ. فَأَصْبَحْنَا صِيَامًا. فَجَاءَ رَكْبٌ مِنْ آخِرِ النَّهَارِ فَشَهِدُوا عِنْدَ النَّبِيِّ ـ صلى الله عليه وسلم ـ أَنَّهُمْ رَأَوُا الْهِلاَلَ بِالأَمْسِ. فَأَمَرَهُمْ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ أَنْ يُفْطِرُوا وَأَنْ يَخْرُجُوا إِلَى عِيدِهِمْ مِنَ الْغَدِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الشَّهَادَةِ عَلَى رُؤْيَةِ الْهِلاَلِ"
+      },
+      "english": {
+        "hadith": "“My paternal uncles among the Ansar who were among the Companions of the Messenger of Allah (ﷺ) told me: ‘The new crescent of Shawwal was covered with clouds, so we fasted the next day. Then some riders came at the end of the day and testified to the Prophet (ﷺ) that they had seen the new crescent the night before. The Messenger of Allah (ﷺ) commanded them to break their fast and to go out to offer the ‘Eid prayer the following morning.’”",
+        "heading": "Chapter: What was narrated concerning the testimony that one has seen the crescent",
+        "narrator": "It was narrated that ‘Umair bin Anas bin Malik said:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1653",
+      "inBookRef": "Book 7, Hadith 16",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47601,
+      "hadithNumber": "1654",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو مَرْوَانَ، مُحَمَّدُ بْنُ عُثْمَانَ الْعُثْمَانِيُّ حَدَّثَنَا إِبْرَاهِيمُ بْنُ سَعْدٍ، عَنِ الزُّهْرِيِّ، عَنْ سَالِمِ بْنِ عَبْدِ اللَّهِ، عَنِ ابْنِ عُمَرَ، قَالَ: قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِذَا رَأَيْتُمُ الْهِلاَلَ فَصُومُوا وَإِذَا رَأَيْتُمُوهُ فَأَفْطِرُوا ‏.‏ فَإِنْ غُمَّ عَلَيْكُمْ فَاقْدُرُوا لَهُ ‏\" ‏ ‏.‏ وَكَانَ ابْنُ عُمَرَ يَصُومُ قَبْلَ الْهِلاَلِ بِيَوْمٍ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي صُومُوا لِرُؤْيَتِهِ وَأَفْطِرُوا لِرُؤْيَتِهِ"
+      },
+      "english": {
+        "hadith": "‘When you see the new crescent, fast, and when you see it, stop fasting. If it is cloudy then calculate it (as thirty days).” Ibn ‘Umar used to fast one day before the new crescent was seen.",
+        "heading": "Chapter: What was narrated concerning: “Fast when you see it (the new crescent) and stop fasting when you see it”",
+        "narrator": "It was narrated from Ibn ‘Umar that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1654",
+      "inBookRef": "Book 7, Hadith 17",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47602,
+      "hadithNumber": "1655",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو مَرْوَانَ الْعُثْمَانِيُّ، حَدَّثَنَا إِبْرَاهِيمُ بْنُ سَعْدٍ، عَنِ الزُّهْرِيِّ، عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِذَا رَأَيْتُمُ الْهِلاَلَ فَصُومُوا وَإِذَا رَأَيْتُمُوهُ فَأَفْطِرُوا فَإِنْ غُمَّ عَلَيْكُمْ فَصُومُوا ثَلاَثِينَ يَوْمًا ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي صُومُوا لِرُؤْيَتِهِ وَأَفْطِرُوا لِرُؤْيَتِهِ"
+      },
+      "english": {
+        "hadith": "“When you see the new crescent then fast, and when you see it then stop fasting. If it is cloudy then fast thirty days.”",
+        "heading": "Chapter: What was narrated concerning: “Fast when you see it (the new crescent) and stop fasting when you see it”",
+        "narrator": "It was narrated from Abu Hurairah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1655",
+      "inBookRef": "Book 7, Hadith 18",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47603,
+      "hadithNumber": "1656",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، عَنِ الأَعْمَشِ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ كَمْ مَضَى مِنَ الشَّهْرِ؟ ‏\"‏ ‏.‏ قَالَ: قُلْنَا: اثْنَانِ وَعِشْرُونَ وَبَقِيَتْ ثَمَانٍ ‏.‏ فَقَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏\"‏ الشَّهْرُ هَكَذَا وَالشَّهْرُ هَكَذَا وَالشَّهْرُ هَكَذَا ‏\"‏ ‏.‏ ثَلاَثَ مَرَّاتٍ وَأَمْسَكَ وَاحِدَةً ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الشَّهْرُ تِسْعٌ وَعِشْرُونَ"
+      },
+      "english": {
+        "hadith": "‘How much of the month has passed?” We said: “Twenty-two (days), and there are eight left.” The Messenger of Allah (ﷺ) said: “The month is like that, and the month is like that, (and the month is like that), three times, and he withheld one finger the last time.”",
+        "heading": "Chapter: What was narrated concerning: “The month is twenty-nine (days)”",
+        "narrator": "It was narrated from Abu Hurairah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1656",
+      "inBookRef": "Book 7, Hadith 19",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47604,
+      "hadithNumber": "1657",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ نُمَيْرٍ، حَدَّثَنَا مُحَمَّدُ بْنُ بِشْرٍ، عَنْ إِسْمَاعِيلَ بْنِ أَبِي خَالِدٍ، عَنْ مُحَمَّدِ بْنِ سَعْدِ بْنِ أَبِي وَقَّاصٍ، عَنْ أَبِيهِ، قَالَ: قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ الشَّهْرُ هَكَذَا وَهَكَذَا وَهَكَذَا ‏\"‏ ‏.‏ وَعَقَدَ تِسْعًا وَعِشْرِينَ فِي الثَّالِثَةِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الشَّهْرُ تِسْعٌ وَعِشْرُونَ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) said: ‘The month is like that and like that and like that,’ and he showed nine fingers on the third time to indicate twenty-nine.”",
+        "heading": "Chapter: What was narrated concerning: “The month is twenty-nine (days)”",
+        "narrator": "It was narrated from Muhammad bin Sa’d bin Abu Waqqas that his father said:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1657",
+      "inBookRef": "Book 7, Hadith 20",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47605,
+      "hadithNumber": "1658",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُجَاهِدُ بْنُ مُوسَى، حَدَّثَنَا الْقَاسِمُ بْنُ مَالِكٍ الْمُزَنِيُّ، حَدَّثَنَا الْجُرَيْرِيُّ، عَنْ أَبِي نَضْرَةَ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: مَا صُمْنَا عَلَى عَهْدِ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ تِسْعًا وَعِشْرِينَ أَكْثَرُ مِمَّا صُمْنَا ثَلاَثِينَ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الشَّهْرُ تِسْعٌ وَعِشْرُونَ"
+      },
+      "english": {
+        "hadith": "\"(The months in which) We fasted twenty-nine days at the time of the Messenger of Allah (ﷺ), were more than (the months in which) we fasted thirty days.",
+        "heading": "Chapter: What was narrated concerning: “The month is twenty-nine (days)”",
+        "narrator": "It was narrated that Abu Hurairah said:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1658",
+      "inBookRef": "Book 7, Hadith 21",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47606,
+      "hadithNumber": "1659",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا حُمَيْدُ بْنُ مَسْعَدَةَ، حَدَّثَنَا يَزِيدُ بْنُ زُرَيْعٍ، حَدَّثَنَا خَالِدٌ الْحَذَّاءُ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ أَبِي بَكْرَةَ، عَنْ أَبِيهِ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ: ‏ \"‏ شَهْرَا عِيدٍ لاَ يَنْقُصَانِ رَمَضَانُ وَذُو الْحِجَّةِ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي شَهْرَىِ الْعِيدِ"
+      },
+      "english": {
+        "hadith": "“Two months of ‘Eid whose reward cannot be reduced (even if they are twenty-nine days): ‘Ramadan and Dhul-Hijjah.”",
+        "heading": "Chapter: What was narrated concerning the two months of Eid",
+        "narrator": "It was narrated that from ‘Abdur-Rahman bin Abu Bakrah, from his father, that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1659",
+      "inBookRef": "Book 7, Hadith 22",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47607,
+      "hadithNumber": "1660",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عُمَرَ بْنِ أَبِي عُمَرَ الْمُقْرِئُ، حَدَّثَنَا إِسْحَاقُ بْنُ عِيسَى، حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ، عَنْ أَيُّوبَ، عَنْ مُحَمَّدِ بْنِ سِيرِينَ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ الْفِطْرُ يَوْمَ تُفْطِرُونَ وَالأَضْحَى يَوْمَ تُضَحُّونَ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي شَهْرَىِ الْعِيدِ"
+      },
+      "english": {
+        "hadith": "“Al-Fitr is the day when you break your fast and Al-Adha is the day when you offer sacrifices.”",
+        "heading": "Chapter: What was narrated concerning the two months of Eid",
+        "narrator": "It was narrated from Abu Hurairah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1660",
+      "inBookRef": "Book 7, Hadith 23",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47608,
+      "hadithNumber": "1661",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، عَنْ سُفْيَانَ، عَنْ مَنْصُورٍ، عَنْ مُجَاهِدٍ، عَنِ ابْنِ عَبَّاسٍ، قَالَ صَامَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ فِي السَّفَرِ وَأَفْطَرَ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الصَّوْمِ فِي السَّفَرِ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) fasted while he was traveling, and he broke his fast.”",
+        "heading": "Chapter: What was narrated concerning fasting while traveling",
+        "narrator": "It was narrated that Ibn ‘Abbas said:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1661",
+      "inBookRef": "Book 7, Hadith 24",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47609,
+      "hadithNumber": "1662",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ نُمَيْرٍ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ، قَالَتْ: سَأَلَ حَمْزَةُ الأَسْلَمِيُّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ فَقَالَ: إِنِّي أَصُومُ أَفَأَصُومُ فِي السَّفَرِ؟ فَقَالَ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِنْ شِئْتَ فَصُمْ وَإِنْ شِئْتَ فَأَفْطِرْ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الصَّوْمِ فِي السَّفَرِ"
+      },
+      "english": {
+        "hadith": "“Hamzah Al-Aslami asked the Messenger of Allah (ﷺ): ‘I am fasting, should I fast while traveling?’ The Messenger of Allah (ﷺ) said: ‘If you wish, then fast, and if you wish, then break your fast.’”",
+        "heading": "Chapter: What was narrated concerning fasting while traveling",
+        "narrator": "It was narrated that ‘Aishah said:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1662",
+      "inBookRef": "Book 7, Hadith 25",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26017,
+      "hadithNumber": "1663",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا أَبُو عَامِرٍ، ح وَحَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ إِبْرَاهِيمَ، وَهَارُونُ بْنُ عَبْدِ اللَّهِ الْحَمَّالُ، قَالاَ: حَدَّثَنَا ابْنُ أَبِي فُدَيْكٍ، جَمِيعًا عَنْ هِشَامِ بْنِ سَعْدٍ، عَنْ عُثْمَانَ بْنِ حَيَّانَ الدِّمَشْقِيِّ، حَدَّثَتْنِي أُمُّ الدَّرْدَاءِ، عَنْ أَبِي الدَّرْدَاءِ، أَنَّهُ قَالَ: لَقَدْ رَأَيْتُنَا مَعَ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ فِي بَعْضِ أَسْفَارِهِ فِي الْيَوْمِ الْحَارِّ.الشَّدِيدِ الْحَرِّ. وَإِنَّ الرَّجُلَ لَيَضَعُ يَدَهُ عَلَى رَأْسِهِ مِنْ شِدَّةِ الْحَرِّ. وَمَا فِي الْقَوْمِ أَحَدٌ صَائِمٌ إِلاَّ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ وَعَبْدُ اللَّهِ بْنُ رَوَاحَةَ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الصَّوْمِ فِي السَّفَرِ"
+      },
+      "english": {
+        "hadith": "“We were with the Messenger of Allah (ﷺ) on one of his journeys on a hot day, and it was extremely hot. A man would put his hand over his head because of the intense heat. No one among the people was fasting except for the Messenger of Allah (ﷺ) and ‘Abdullah bin Rawahah.”",
+        "heading": "Chapter: What was narrated concerning fasting while traveling",
+        "narrator": "It was narrated that Abu Darda’ said:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1663",
+      "inBookRef": "Book 7, Hadith 26",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47610,
+      "hadithNumber": "1664",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَمُحَمَّدُ بْنُ الصَّبَّاحِ، قَالاَ حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنِ الزُّهْرِيِّ، عَنْ صَفْوَانَ بْنِ عَبْدِ اللَّهِ، عَنْ أُمِّ الدَّرْدَاءِ، عَنْ كَعْبِ بْنِ عَاصِمٍ، قَالَ: قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ لَيْسَ مِنَ الْبِرِّ الصِّيَامُ فِي السَّفَرِ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الإِفْطَارِ فِي السَّفَرِ"
+      },
+      "english": {
+        "hadith": "‘It is not an act of righteousness to fast while traveling.”",
+        "heading": "Chapter: What was narrated concerning not fasting while traveling",
+        "narrator": "It was narrated from Ka’b bin ‘Asim that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1664",
+      "inBookRef": "Book 7, Hadith 27",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47611,
+      "hadithNumber": "1665",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الْمُصَفَّى الْحِمْصِيُّ، حَدَّثَنَا مُحَمَّدُ بْنُ حَرْبٍ، عَنْ عُبَيْدِ اللَّهِ بْنِ عُمَرَ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، قَالَ: قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ لَيْسَ مِنَ الْبِرِّ الصِّيَامُ فِي السَّفَرِ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الإِفْطَارِ فِي السَّفَرِ"
+      },
+      "english": {
+        "hadith": "\"It is not an act of righteousness to fast while traveling.\"",
+        "heading": "Chapter: What was narrated concerning not fasting while traveling",
+        "narrator": "It was narrated from Ibn ‘Umar that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1665",
+      "inBookRef": "Book 7, Hadith 28",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47612,
+      "hadithNumber": "1666",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا إِبْرَاهِيمُ بْنُ الْمُنْذِرِ الْحِزَامِيُّ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ مُوسَى التَّيْمِيُّ، عَنْ أُسَامَةَ بْنِ زَيْدٍ، عَنِ ابْنِ شِهَابٍ، عَنْ أَبِي سَلَمَةَ بْنِ عَبْدِ الرَّحْمَنِ، عَنْ أَبِيهِ عَبْدِ الرَّحْمَنِ بْنِ عَوْفٍ، قَالَ: قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ صَائِمُ رَمَضَانَ فِي السَّفَرِ كَالْمُفْطِرِ فِي الْحَضَرِ ‏\"‏ ‏.قالَ أَبُو إِسْحاقَ: هَذاالْحَديثُ لَيْسَ بِشَيْءٍ.",
+        "heading": "باب مَا جَاءَ فِي الإِفْطَارِ فِي السَّفَرِ"
+      },
+      "english": {
+        "hadith": "“The one who fasts Ramadan while traveling is like one who breaks his fast when not traveling.”\nAbu Ishaq said: \"This Hadith is of no significance.\"",
+        "heading": "Chapter: What was narrated concerning not fasting while traveling",
+        "narrator": "It was narrated from ‘Abdur-Rahman bin ‘Awf that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1666",
+      "inBookRef": "Book 7, Hadith 29",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47613,
+      "hadithNumber": "1667",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَعَلِيُّ بْنُ مُحَمَّدٍ، قَالاَ: حَدَّثَنَا وَكِيعٌ، عَنْ أَبِي هِلاَلٍ، عَنْ عَبْدِ اللَّهِ بْنِ سَوَادَةَ، عَنْ أَنَسِ بْنِ مَالِكٍ، - رَجُلٌ مِنْ بَنِي عَبْدِ الأَشْهَلِ وَقَالَ: عَلِيُّ بْنُ مُحَمَّدٍ مِنْ بَنِي عَبْدِ اللَّهِ بْنِ كَعْبٍ - قَالَ: أَغَارَتْ عَلَيْنَا خَيْلُ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ فَأَتَيْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ وَهُوَ يَتَغَدَّى فَقَالَ: ‏ \"‏ ادْنُ فَكُلْ ‏\"‏ ‏.‏ قُلْتُ: إِنِّي صَائِمٌ ‏.‏ قَالَ: ‏\"‏ اجْلِسْ أُحَدِّثْكَ عَنِ الصَّوْمِ أَوِ الصِّيَامِ ‏.‏ إِنَّ اللَّهَ عَزَّ وَجَلَّ وَضَعَ عَنِ الْمُسَافِرِ شَطْرَ الصَّلاَةِ وَعَنِ الْمُسَافِرِ وَالْحَامِلِ وَالْمُرْضِعِ الصَّوْمَ أَوِ الصِّيَامَ ‏\" ‏ ‏.‏ وَاللَّهِ لَقَدْ قَالَهُمَا النَّبِيُّ ـ صلى الله عليه وسلم ـ كِلْتَاهُمَا أَوْ إِحْدَاهُمَا فَيَا لَهْفَ نَفْسِي فَهَلاَّ كُنْتُ طَعِمْتُ مِنْ طَعَامِ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الإِفْطَارِ لِلْحَامِلِ وَالْمُرْضِعِ"
+      },
+      "english": {
+        "hadith": "“The cavalry of the Messenger of Allah (ﷺ) attacked us, so I came to the Messenger of Allah (ﷺ) while he was eating a meal. He said: ‘Come and eat.’ I said: ‘I am fasting.’ He said: ‘Sit down and I will tell you about fasting. Allah has relieved the traveler of half of the prayer, and He has relieved the traveler, the pregnant, and the nursing mothers of the duty to fast.’ By Allah, the Prophet (ﷺ) said them, both, or one of them, and now I feel so disappointed that I had not eaten of the food of the Messenger of Allah (ﷺ).”",
+        "heading": "Chapter: What was narrated concerning pregnant and nursing women breaking their fast",
+        "narrator": "It was narrated from Anas bin Malik that a man from the tribe of Banu ‘Abdul-Ashhal, while (one narrator) ‘Ali bin Muhammad said (he was) a man from the tribe of Banu ‘Abdullah bin Ka’b, said:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1667",
+      "inBookRef": "Book 7, Hadith 30",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47614,
+      "hadithNumber": "1668",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ الدِّمَشْقِيُّ، حَدَّثَنَا الرَّبِيعُ بْنُ بَدْرٍ، عَنِ الْجُرَيْرِيِّ، عَنِ الْحَسَنِ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ رَخَّصَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ لِلْحُبْلَى الَّتِي تَخَافُ عَلَى نَفْسِهَا أَنْ تُفْطِرَ وَلِلْمُرْضِعِ الَّتِي تَخَافُ عَلَى وَلَدِهَا ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الإِفْطَارِ لِلْحَامِلِ وَالْمُرْضِعِ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) granted a concession to pregnant women who fear for themselves, allowing them not to fast, and to nursing mothers who fear for their infants.”",
+        "heading": "Chapter: What was narrated concerning pregnant and nursing women breaking their fast",
+        "narrator": "It was narrated that Anas bin Malik said:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1668",
+      "inBookRef": "Book 7, Hadith 31",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47615,
+      "hadithNumber": "1669",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ الْمُنْذِرِ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ عَمْرِو بْنِ دِينَارٍ، وَعَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ أَبِي سَلَمَةَ، قَالَ: سَمِعْتُ عَائِشَةَ تَقُولُ: إِنْ كَانَ لَيَكُونُ عَلَىَّ الصِّيَامُ مِنْ شَهْرِ رَمَضَانَ فَمَا أَقْضِيهِ حَتَّى يَجِيءَ شَعْبَانُ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي قَضَاءِ رَمَضَانَ"
+      },
+      "english": {
+        "hadith": "“I heard ‘Aishah say: ‘I used to owe fasts from the month of Ramadan, and I would not make them up for until Sha’ban came.’”",
+        "heading": "Chapter: What was narrated concerning making up for (fasts missed) during Ramadan",
+        "narrator": "It was narrated that Abu Salamah said:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1669",
+      "inBookRef": "Book 7, Hadith 32",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47616,
+      "hadithNumber": "1670",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ نُمَيْرٍ، عَنْ عُبَيْدَةَ، عَنْ إِبْرَاهِيمَ، عَنِ الأَسْوَدِ، عَنْ عَائِشَةَ، قَالَتْ: كُنَّا نَحِيضُ عِنْدَ النَّبِيِّ ـ صلى الله عليه وسلم ـ فَيَأْمُرُنَا بِقَضَاءِ الصَّوْمِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي قَضَاءِ رَمَضَانَ"
+      },
+      "english": {
+        "hadith": "“We used to menstruate at the time of the Prophet (ﷺ), and he would order us to make up for the (missed) fasts.’”",
+        "heading": "Chapter: What was narrated concerning making up for (fasts missed) during Ramadan",
+        "narrator": "It was narrated that ‘Aishah said:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1670",
+      "inBookRef": "Book 7, Hadith 33",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47617,
+      "hadithNumber": "1671",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنِ الزُّهْرِيِّ، عَنْ حُمَيْدِ بْنِ عَبْدِ الرَّحْمَنِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: أَتَى النَّبِيَّ ـ صلى الله عليه وسلم ـ رَجُلٌ فَقَالَ هَلَكْتُ ‏.‏ قَالَ: ‏ \"‏ وَمَا أَهْلَكَكَ؟ ‏\"‏ ‏.‏ قَالَ: وَقَعْتُ عَلَى امْرَأَتِي فِي رَمَضَانَ ‏.‏ فَقَالَ النَّبِيُّ ـ صلى الله عليه وسلم ـ ‏\"‏ أَعْتِقْ رَقَبَةً ‏\"‏ ‏.‏ قَالَ: لاَ أَجِدُهَا ‏.‏ قَالَ: ‏\"‏ صُمْ شَهْرَيْنِ مُتَتَابِعَيْنِ ‏\"‏ ‏.‏ قَالَ: لاَ أُطِيقُ ‏.‏ قَالَ: ‏\"‏ أَطْعِمْ سِتِّينَ مِسْكِينًا ‏\"‏ ‏.‏ قَالَ: لاَ أَجِدُ ‏.‏ قَالَ: ‏\"‏ اجْلِسْ ‏\"‏ ‏.‏ فَجَلَسَ فَبَيْنَمَا هُوَ كَذَلِكَ إِذْ أُتِيَ بِمِكْتَلٍ يُدْعَى الْعَرَقَ فَقَالَ: ‏\"‏ اذْهَبْ فَتَصَدَّقْ بِهِ ‏\"‏ قَالَ: يَا رَسُولَ اللَّهِ وَالَّذِي بَعَثَكَ بِالْحَقِّ مَا بَيْنَ لاَبَتَيْهَا أَهْلُ بَيْتٍ أَحْوَجُ إِلَيْهِ مِنَّا ‏.‏ قَالَ: ‏\"‏ فَانْطَلِقْ فَأَطْعِمْهُ عِيَالَكَ ‏\" ‏ ‏.‏ حَدَّثَنَا حَرْمَلَةُ بْنُ يَحْيَى، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ وَهْبٍ، حَدَّثَنَا عَبْدُ الْجَبَّارِ بْنُ عُمَرَ، حَدَّثَنِي يَحْيَى بْنُ سَعِيدٍ، عَنِ ابْنِ الْمُسَيَّبِ، عَنْ أَبِي هُرَيْرَةَ، عَنْ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ بِذَلِكَ فَقَالَ: ‏\"‏ وَصُمْ يَوْمًا مَكَانَهُ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي كَفَّارَةِ مَنْ أَفْطَرَ يَوْمًا مِنْ رَمَضَانَ"
+      },
+      "english": {
+        "hadith": "“A man came to the Prophet (ﷺ) and said: ‘I am doomed.’ He said: ‘Why are you doomed?’ He said: ‘I had intercourse with my wife in Ramadan.’ The Prophet (ﷺ) said: ‘Free a slave.’ He said: ‘I cannot.’ He said: ‘Fast for two consecutive months.’ He said: ‘I cannot.’ He said: ‘Feed sixty poor persons.’ He said: ‘I cannot.’ He said: ‘Sit down.’ So he sat down, and while doing so a basketful of dates was brought. The Prophet (ﷺ) said: ‘Go and give this in charity.’ He said: ‘O Messenger of Allah, by the One Who sent you with the truth, there is no household between its two lava fields (i.e., in Al-Madinah) that is more in need of it than us.’ He said: ‘Then go and feed your family.’”\nAnother chain from Abu Hurairah with additional words: \"Then he (the Prophet SAW) said: \"And fast a day in its place.\"",
+        "heading": "Chapter: What was narrated concerning the expiation for one who breaks the fast in Ramadan",
+        "narrator": "It was narrated that Abu Hurairah said:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1671",
+      "inBookRef": "Book 7, Hadith 34",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47618,
+      "hadithNumber": "1672",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَعَلِيُّ بْنُ مُحَمَّدٍ، قَالاَ حَدَّثَنَا وَكِيعٌ، عَنْ سُفْيَانَ، عَنْ حَبِيبِ بْنِ أَبِي ثَابِتٍ، عَنِ ابْنِ الْمُطَوِّسِ، عَنْ أَبِيهِ الْمُطَوِّسِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ مَنْ أَفْطَرَ يَوْمًا مِنْ رَمَضَانَ مِنْ غَيْرِ رُخْصَةٍ لَمْ يُجْزِهِ صِيَامُ الدَّهْرِ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي كَفَّارَةِ مَنْ أَفْطَرَ يَوْمًا مِنْ رَمَضَانَ"
+      },
+      "english": {
+        "hadith": "“Whoever does not fast one day in Ramadan without having a concession allowing that, fasting for a lifetime will not make up for that.”",
+        "heading": "Chapter: What was narrated concerning the expiation for one who breaks the fast in Ramadan",
+        "narrator": "It was narrated from Abu Hurairah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1672",
+      "inBookRef": "Book 7, Hadith 35",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47619,
+      "hadithNumber": "1673",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَبُو أُسَامَةَ، عَنْ عَوْفٍ، عَنْ خِلاَسٍ، وَمُحَمَّدِ بْنِ سِيرِينَ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ مَنْ أَكَلَ نَاسِيًا وَهُوَ صَائِمٌ فَلْيُتِمَّ صَوْمَهُ فَإِنَّمَا أَطْعَمَهُ اللَّهُ وَسَقَاهُ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِيمَنْ أَفْطَرَ نَاسِيًا"
+      },
+      "english": {
+        "hadith": "\"Whoever eats out of forgetfulness while fasting, let him complete his fast, for it is Allah Who has fed him and given him to drink.\"",
+        "heading": "Chapter: What was narrated concerning one who breaks his fast out of forgetfulness",
+        "narrator": "It was narrated from Abu Hurairah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1673",
+      "inBookRef": "Book 7, Hadith 36",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47620,
+      "hadithNumber": "1674",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَعَلِيُّ بْنُ مُحَمَّدٍ، قَالاَ حَدَّثَنَا أَبُو أُسَامَةَ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ فَاطِمَةَ بِنْتِ الْمُنْذِرِ، عَنْ أَسْمَاءَ بِنْتِ أَبِي بَكْرٍ، قَالَتْ: أَفْطَرْنَا عَلَى عَهْدِ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ فِي يَوْمِ غَيْمٍ ثُمَّ طَلَعَتِ الشَّمْسُ ‏.‏ قُلْتُ لِهِشَامٍ: أُمِرُوا بِالْقَضَاءِ؟ قَالَ: لاَ بُدَّ مِنْ ذَلِكَ ‏.‏",
+        "heading": "باب مَا جَاءَ فِيمَنْ أَفْطَرَ نَاسِيًا"
+      },
+      "english": {
+        "hadith": "“We broke our fast on a cloudy day at the time of the Messenger of Allah (ﷺ), then the sun appeared.”\nI (one of the narrators) said to Hisham: \"Were they commanded to make up for that day?\" He said: \"It had to be made up.\" (According to Hisham's opinion).",
+        "heading": "Chapter: What was narrated concerning one who breaks his fast out of forgetfulness",
+        "narrator": "It was narrated that Asma’ bint Abu Bakr said:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1674",
+      "inBookRef": "Book 7, Hadith 37",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47621,
+      "hadithNumber": "1675",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا يَعْلَى، وَمُحَمَّدُ، ابْنَا عُبَيْدٍ الطَّنَافِسِيِّ قَالاَ حَدَّثَنَا مُحَمَّدُ بْنُ إِسْحَاقَ، عَنْ يَزِيدَ بْنِ أَبِي حَبِيبٍ، عَنْ أَبِي مَرْزُوقٍ، قَالَ: سَمِعْتُ فَضَالَةَ بْنَ عُبَيْدٍ الأَنْصَارِيَّ، يُحَدِّثُ أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ خَرَجَ عَلَيْهِمْ فِي يَوْمٍ كَانَ يَصُومُهُ فَدَعَا بِإِنَاءٍ فَشَرِبَ فَقُلْنَا: يَا رَسُولَ اللَّهِ إِنَّ هَذَا يَوْمٌ كُنْتَ تَصُومُهُ ‏.‏ قَالَ: ‏\"‏ أَجَلْ. وَلَكِنِّي قِئْتُ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الصَّائِمِ يَقِيءُ"
+      },
+      "english": {
+        "hadith": "“I heard Fadalah bin ‘Ubaid Al- Ansari narrating that the Prophet (ﷺ) came out to them on a day when he was fasting. He called for a vessel and drank. We said: ‘O Messenger of Allah, you were fasting today.’ He said: ‘Yes, but I vomited.’”",
+        "heading": "Chapter: What was narrated concerning a fasting person who vomits",
+        "narrator": "It was narrated that Abu Masruq said:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1675",
+      "inBookRef": "Book 7, Hadith 38",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47622,
+      "hadithNumber": "1676",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عُبَيْدُ اللَّهِ بْنُ عَبْدِ الْكَرِيمِ، حَدَّثَنَا الْحَكَمُ بْنُ مُوسَى، حَدَّثَنَا عِيسَى بْنُ يُونُسَ، ح وَحَدَّثَنَا عُبَيْدُ اللَّهِ، حَدَّثَنَا عَلِيُّ بْنُ الْحَسَنِ بْنِ سُلَيْمَانَ أَبُو الشَّعْثَاءِ، حَدَّثَنَا حَفْصُ بْنُ غِيَاثٍ، جَمِيعًا عَنْ هِشَامٍ، عَنِ ابْنِ سِيرِينَ، عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ: ‏ \"‏ مَنْ ذَرَعَهُ الْقَىْءُ فَلاَ قَضَاءَ عَلَيْهِ وَمَنِ اسْتَقَاءَ فَعَلَيْهِ الْقَضَاءُ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الصَّائِمِ يَقِيءُ"
+      },
+      "english": {
+        "hadith": "“Whoever unintentionally vomits, he does not have to make up for the fast, but whoever makes himself vomit, has to make up for the fast.”",
+        "heading": "Chapter: What was narrated concerning a fasting person who vomits",
+        "narrator": "It was narrated from Abu Hurairah that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1676",
+      "inBookRef": "Book 7, Hadith 39",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47623,
+      "hadithNumber": "1677",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عُثْمَانُ بْنُ مُحَمَّدِ بْنِ أَبِي شَيْبَةَ، حَدَّثَنَا أَبُو إِسْمَاعِيلَ الْمُؤَدِّبُ، عَنْ مُجَالِدٍ، عَنِ الشَّعْبِيِّ، عَنْ مَسْرُوقٍ، عَنْ عَائِشَةَ، قَالَتْ: قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ مِنْ خَيْرِ خِصَالِ الصَّائِمِ السِّوَاكُ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي السِّوَاكِ وَالْكُحْلِ لِلصَّائِمِ"
+      },
+      "english": {
+        "hadith": "“One of the best actions of the fasting person is using the tooth stick.”",
+        "heading": "Chapter: What was narrated concerning the tooth stick and kohl for one who is fasting",
+        "narrator": "It was narrated from ‘Aishah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1677",
+      "inBookRef": "Book 7, Hadith 40",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47624,
+      "hadithNumber": "1678",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو التَّقِيِّ، هِشَامُ بْنُ عَبْدِ الْمَلِكِ الْحِمْصِيُّ حَدَّثَنَا بَقِيَّةُ، حَدَّثَنَا الزُّبَيْدِيُّ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ، قَالَتِ: اكْتَحَلَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ وَهُوَ صَائِمٌ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي السِّوَاكِ وَالْكُحْلِ لِلصَّائِمِ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) applied kohl to his eyes while he was fasting.”",
+        "heading": "Chapter: What was narrated concerning the tooth stick and kohl for one who is fasting",
+        "narrator": "It was narrated that ‘Aishah said:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1678",
+      "inBookRef": "Book 7, Hadith 41",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47625,
+      "hadithNumber": "1679",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَيُّوبُ بْنُ مُحَمَّدٍ الرَّقِّيُّ، وَدَاوُدُ بْنُ رُشَيْدٍ، قَالاَ حَدَّثَنَا مُعَمَّرُ بْنُ سُلَيْمَانَ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ بِشْرٍ، عَنِ الأَعْمَشِ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ أَفْطَرَ الْحَاجِمُ وَالْمَحْجُومُ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْحِجَامَةِ لِلصَّائِمِ"
+      },
+      "english": {
+        "hadith": "‘The cupper and the one for whom cupping is done both break their fast.”",
+        "heading": "Chapter: What was narrated concerning cupping for one who is fasting",
+        "narrator": "It was narrated from Abu Hurairah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1679",
+      "inBookRef": "Book 7, Hadith 42",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47626,
+      "hadithNumber": "1680",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَحْمَدُ بْنُ يُوسُفَ السُّلَمِيُّ، حَدَّثَنَا عُبَيْدُ اللَّهِ، أَنْبَأَنَا شَيْبَانُ، عَنْ يَحْيَى بْنِ أَبِي كَثِيرٍ، حَدَّثَنِي أَبُو قِلاَبَةَ، أَنَّ أَبَا أَسْمَاءَ، حَدَّثَهُ عَنْ ثَوْبَانَ، قَالَ: سَمِعْتُ النَّبِيَّ ـ صلى الله عليه وسلم ـ يَقُولُ: ‏ \"‏ أَفْطَرَ الْحَاجِمُ وَالْمَحْجُومُ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْحِجَامَةِ لِلصَّائِمِ"
+      },
+      "english": {
+        "hadith": "“I heard the Prophet (ﷺ) say: ‘The cupper and the one for whom cupping is done both break their fast.’”",
+        "heading": "Chapter: What was narrated concerning cupping for one who is fasting",
+        "narrator": "It was narrated that Thawban said:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1680",
+      "inBookRef": "Book 7, Hadith 43",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47627,
+      "hadithNumber": "1681",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَحْمَدُ بْنُ يُوسُفَ السُّلَمِيُّ، قَالَ حَدَّثَنَا عُبَيْدُ اللَّهِ، قَالَ أَنْبَأَنَا شَيْبَانُ، عَنْ يَحْيَى، عَنْ أَبِي قِلاَبَةَ، أَنَّهُ أَخْبَرَهُ أَنَّ شَدَّادَ بْنَ أَوْسٍ بَيْنَمَا هُوَ يَمْشِي مَعَ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ بِالْبَقِيعِ. فَمَرَّ عَلَى رَجُلٍ يَحْتَجِمُ بَعْدَ مَا مَضَى مِنَ الشَّهْرِ ثَمَانِي عَشْرَةَ لَيْلَةً. فَقَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ أَفْطَرَ الْحَاجِمُ وَالْمَحْجُومُ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْحِجَامَةِ لِلصَّائِمِ"
+      },
+      "english": {
+        "hadith": "“The cupper and the one for whom cupping is done both break their fast.”",
+        "heading": "Chapter: What was narrated concerning cupping for one who is fasting",
+        "narrator": "It was narrated from Abu Qilabah that when Shaddad bin Aws was walking with the Messenger of Allah (ﷺ) in Al-Baqi’, he passed by a man who was being cupped, after eighteen days of the month (of Ramadan) had passed. The Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1681",
+      "inBookRef": "Book 7, Hadith 44",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47628,
+      "hadithNumber": "1682",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا مُحَمَّدُ بْنُ فُضَيْلٍ، عَنْ يَزِيدَ بْنِ أَبِي زِيَادٍ، عَنْ مِقْسَمٍ، عَنِ ابْنِ عَبَّاسٍ، قَالَ: احْتَجَمَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ وَهُوَ صَائِمٌ مُحْرِمٌ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْحِجَامَةِ لِلصَّائِمِ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) said: “The Messenger of Allah (ﷺ) had cupping done when he was fasting and in Ihram.”",
+        "heading": "Chapter: What was narrated concerning cupping for one who is fasting",
+        "narrator": "It was narrated that Ibn ‘Abbas said:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1682",
+      "inBookRef": "Book 7, Hadith 45",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47629,
+      "hadithNumber": "1683",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَعَبْدُ اللَّهِ بْنُ الْجَرَّاحِ، قَالاَ: حَدَّثَنَا أَبُو الأَحْوَصِ، عَنْ زِيَادِ بْنِ عِلاَقَةَ، عَنْ عَمْرِو بْنِ مَيْمُونٍ، عَنْ عَائِشَةَ، قَالَتْ: كَانَ النَّبِيُّ ـ صلى الله عليه وسلم ـ يُقَبِّلُ فِي شَهْرِ الصَّوْمِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْقُبْلَةِ لِلصَّائِمِ"
+      },
+      "english": {
+        "hadith": "“The Prophet (ﷺ) used to kiss during the month of fasting.”",
+        "heading": "Chapter: What was narrated concerning a fasting person kissing",
+        "narrator": "It was narrated that ‘Aishah said:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1683",
+      "inBookRef": "Book 7, Hadith 46",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47630,
+      "hadithNumber": "1684",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَلِيُّ بْنُ مُسْهِرٍ، عَنْ عُبَيْدِ اللَّهِ، عَنِ الْقَاسِمِ، عَنْ عَائِشَةَ، قَالَتْ: كَانَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ يُقَبِّلُ وَهُوَ صَائِمٌ. وَأَيُّكُمْ يَمْلِكُ إِرْبَهُ كَمَا كَانَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ يَمْلِكُ إِرْبَهُ؟",
+        "heading": "باب مَا جَاءَ فِي الْقُبْلَةِ لِلصَّائِمِ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) used to kiss when he was fasting, and who among you can control his desire as the Messenger of Allah (ﷺ) used to control his desire?”",
+        "heading": "Chapter: What was narrated concerning a fasting person kissing",
+        "narrator": "It was narrated that ‘Aishah said:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1684",
+      "inBookRef": "Book 7, Hadith 47",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47631,
+      "hadithNumber": "1685",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَعَلِيُّ بْنُ مُحَمَّدٍ، قَالاَ حَدَّثَنَا أَبُو مُعَاوِيَةَ، عَنِ الأَعْمَشِ، عَنْ مُسْلِمٍ، عَنْ شُتَيْرِ بْنِ شَكَلٍ، عَنْ حَفْصَةَ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ كَانَ يُقَبِّلُ وَهُوَ صَائِمٌ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْقُبْلَةِ لِلصَّائِمِ"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) used to kiss when he was fasting.",
+        "heading": "Chapter: What was narrated concerning a fasting person kissing",
+        "narrator": "It was narrated from Hafsah that:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1685",
+      "inBookRef": "Book 7, Hadith 48",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47632,
+      "hadithNumber": "1686",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا الْفَضْلُ بْنُ دُكَيْنٍ، عَنْ إِسْرَائِيلَ، عَنْ زَيْدِ بْنِ جُبَيْرٍ، عَنْ أَبِي يَزِيدَ الضِّنِّيِّ، عَنْ مَيْمُونَةَ، مَوْلاَةِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَتْ: سُئِلَ النَّبِيُّ ـ صلى الله عليه وسلم ـ عَنْ رَجُلٍ قَبَّلَ امْرَأَتَهُ وَهُمَا صَائِمَانِ قَالَ: ‏\"‏ قَدْ أَفْطَرَا ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْقُبْلَةِ لِلصَّائِمِ"
+      },
+      "english": {
+        "hadith": "“The Prophet (ﷺ) was asked about a man who kissed his wife when they were both fasting. He said: ‘They have broken their fast.’”",
+        "heading": "Chapter: What was narrated concerning a fasting person kissing",
+        "narrator": "It was narrated that Maimunah the freed (female) slave of the Messenger of Allah (ﷺ), said:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1686",
+      "inBookRef": "Book 7, Hadith 49",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47633,
+      "hadithNumber": "1687",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا إِسْمَاعِيلُ ابْنُ عُلَيَّةَ، عَنِ ابْنِ عَوْنٍ، عَنْ إِبْرَاهِيمَ، قَالَ دَخَلَ الأَسْوَدُ وَمَسْرُوقٌ عَلَى عَائِشَةَ فَقَالاَ أَكَانَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ يُبَاشِرُ وَهُوَ صَائِمٌ قَالَتْ كَانَ يَفْعَلُ وَكَانَ أَمْلَكَكُمْ لإِرْبِهِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْمُبَاشَرَةِ لِلصَّائِمِ"
+      },
+      "english": {
+        "hadith": "“Al-Aswad and Masruq entered upon ‘Aishah and said: ‘Did the Messenger of Allah (ﷺ) touch (his wife) when he was fasting?’ She said: ‘He used to do that, and he was the strongest of all of you in controlling his desire.’”",
+        "heading": "Chapter: What was narrated concerning a fasting person touching",
+        "narrator": "It was narrated that Ibrahim said:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1687",
+      "inBookRef": "Book 7, Hadith 50",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26042,
+      "hadithNumber": "1688",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ خَالِدِ بْنِ عَبْدِ اللَّهِ الْوَاسِطِيُّ، حَدَّثَنَا أَبِي، عَنْ عَطَاءِ بْنِ السَّائِبِ، عَنْ سَعِيدِ بْنِ جُبَيْرٍ، عَنِ ابْنِ عَبَّاسٍ، قَالَ: رُخِّصَ لِلْكَبِيرِ الصَّائِمِ فِي الْمُبَاشَرَةِ وَكُرِهَ لِلشَّابِّ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْمُبَاشَرَةِ لِلصَّائِمِ"
+      },
+      "english": {
+        "hadith": "“A concession was granted to those who are older with regard to touching while fasting, but it was disliked on the part of those who are younger.”",
+        "heading": "Chapter: What was narrated concerning a fasting person touching",
+        "narrator": "It was narrated that Ibn ‘Abbas said:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1688",
+      "inBookRef": "Book 7, Hadith 51",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47634,
+      "hadithNumber": "1689",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَمْرُو بْنُ رَافِعٍ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ الْمُبَارَكِ، عَنِ ابْنِ أَبِي ذِئْبٍ، عَنْ سَعِيدٍ الْمَقْبُرِيِّ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ مَنْ لَمْ يَدَعْ قَوْلَ الزُّورِ، وَالْجَهْلَ، وَالْعَمَلَ بِهِ، فَلاَ حَاجَةَ لِلَّهِ فِي أَنْ يَدَعَ طَعَامَهُ وَشَرَابَهُ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْغِيبَةِ وَالرَّفَثِ لِلصَّائِمِ"
+      },
+      "english": {
+        "hadith": "‘Whoever does not give up evil and ignorant speech, and acting in accordance with that, Allah has no need of his giving up his food and drink.”",
+        "heading": "Chapter: What was narrated concerning backbiting and obscene speech while fasting",
+        "narrator": "It was narrated from Abu Hurairah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1689",
+      "inBookRef": "Book 7, Hadith 52",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47635,
+      "hadithNumber": "1690",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَمْرُو بْنُ رَافِعٍ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ الْمُبَارَكِ، عَنْ أُسَامَةَ بْنِ زَيْدٍ، عَنْ سَعِيدٍ الْمَقْبُرِيِّ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ رُبَّ صَائِمٍ لَيْسَ لَهُ مِنْ صِيَامِهِ إِلاَّ الْجُوعُ. وَرُبَّ قَائِمٍ لَيْسَ لَهُ مِنْ قِيَامِهِ إِلاَّ السَّهَرُ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْغِيبَةِ وَالرَّفَثِ لِلصَّائِمِ"
+      },
+      "english": {
+        "hadith": "“There are people who fast and get nothing from their fast except hunger, and there are those who pray and get nothing from their prayer but a sleepless night.”",
+        "heading": "Chapter: What was narrated concerning backbiting and obscene speech while fasting",
+        "narrator": "It was narrated from Abu Hurairah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1690",
+      "inBookRef": "Book 7, Hadith 53",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47636,
+      "hadithNumber": "1691",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الصَّبَّاحِ، أَنْبَأَنَا جَرِيرٌ، عَنِ الأَعْمَشِ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِذَا كَانَ يَوْمُ صَوْمِ أَحَدِكُمْ فَلاَ يَرْفُثْ وَلاَ يَجْهَلْ. فَإِنْ جَهِلَ عَلَيْهِ أَحَدٌ، فَلْيَقُلْ: إِنِّي امْرُؤٌ صَائِمٌ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْغِيبَةِ وَالرَّفَثِ لِلصَّائِمِ"
+      },
+      "english": {
+        "hadith": "“When anyone of you is fasting, let him not utter evil or ignorant speech. If anyone speaks to him in an ignorant manner, let him say: ‘I am fasting.’”",
+        "heading": "Chapter: What was narrated concerning backbiting and obscene speech while fasting",
+        "narrator": "It was narrated from Abu Hurairah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1691",
+      "inBookRef": "Book 7, Hadith 54",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47637,
+      "hadithNumber": "1692",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَحْمَدُ بْنُ عَبْدَةَ، أَنْبَأَنَا حَمَّادُ بْنُ زَيْدٍ، عَنْ عَبْدِ الْعَزِيزِ بْنِ صُهَيْبٍ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ: قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ تَسَحَّرُوا فَإِنَّ فِي السَّحُورِ بَرَكَةً ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي السُّحُورِ"
+      },
+      "english": {
+        "hadith": "“Eat Suhur, for in Suhur there is a blessing.”",
+        "heading": "Chapter: What was narrated concerning Suhur (predawn meal before starting fast)",
+        "narrator": "It was narrated from Anas bin Malik that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1692",
+      "inBookRef": "Book 7, Hadith 55",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47638,
+      "hadithNumber": "1693",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا أَبُو عَامِرٍ، حَدَّثَنَا زَمْعَةُ بْنُ صَالِحٍ، عَنْ سَلَمَةَ، عَنْ عِكْرِمَةَ، عَنِ ابْنِ عَبَّاسٍ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ: ‏ \"‏ اسْتَعِينُوا بِطَعَامِ السَّحَرِ عَلَى صِيَامِ النَّهَارِ وَبِالْقَيْلُولَةِ عَلَى قِيَامِ اللَّيْلِ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي السُّحُورِ"
+      },
+      "english": {
+        "hadith": "“Seek help by eating Suhur for fasting that day, and by taking a brief rest (at midday) for praying at night.”",
+        "heading": "Chapter: What was narrated concerning Suhur (predawn meal before starting fast)",
+        "narrator": "It was narrated from Ibn ‘Abbas that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1693",
+      "inBookRef": "Book 7, Hadith 56",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47639,
+      "hadithNumber": "1694",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، عَنْ هِشَامٍ الدَّسْتَوَائِيِّ، عَنْ قَتَادَةَ، عَنْ أَنَسِ بْنِ مَالِكٍ، عَنْ زَيْدِ بْنِ ثَابِتٍ، قَالَ: تَسَحَّرْنَا مَعَ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ ثُمَّ قُمْنَا إِلَى الصَّلاَةِ ‏.‏ قُلْتُ كَمْ بَيْنَهُمَا؟ قَالَ: قَدْرُ قِرَاءَةِ خَمْسِينَ آيَةً ‏.‏",
+        "heading": "باب مَا جَاءَ فِي تَأْخِيرِ السُّحُورِ"
+      },
+      "english": {
+        "hadith": "“We ate Suhur with the Messenger of Allah (ﷺ) then we got up to perform prayer.” I said: “How long was there between the two?” He said: “As long as it takes to recite fifty verses.”",
+        "heading": "Chapter: What was narrated concerning delaying Suhur",
+        "narrator": "It was narrated from Anas bin Malik that Zaid bin Thabit said:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1694",
+      "inBookRef": "Book 7, Hadith 57",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47640,
+      "hadithNumber": "1695",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا أَبُو بَكْرِ بْنُ عَيَّاشٍ، عَنْ عَاصِمٍ، عَنْ زِرٍّ، عَنْ حُذَيْفَةَ، قَالَ: تَسَحَّرْتُ مَعَ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ هُوَ النَّهَارُ إِلاَّ أَنَّ الشَّمْسَ لَمْ تَطْلُعْ ‏.[ قالَ ابُو إسحاق: حديث حُذَيْفَةَ مَنْسوخٌ لَيْسَ بشَيْء.]‏",
+        "heading": "باب مَا جَاءَ فِي تَأْخِيرِ السُّحُورِ"
+      },
+      "english": {
+        "hadith": "“I ate Suhur with the Messenger of Allah (ﷺ) when it was daybreak but the sun had not yet risen.”\n[(One of the narrators) Abu Ishaq said: “The Hadith of Hudhaifah is abrogated and does not mean anything.”]",
+        "heading": "Chapter: What was narrated concerning delaying Suhur",
+        "narrator": "It was narrated that Hudhaifah said:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1695",
+      "inBookRef": "Book 7, Hadith 58",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47641,
+      "hadithNumber": "1696",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا يَحْيَى بْنُ حَكِيمٍ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، وَابْنُ أَبِي عَدِيٍّ، عَنْ سُلَيْمَانَ التَّيْمِيِّ، عَنْ أَبِي عُثْمَانَ النَّهْدِيِّ، عَنْ عَبْدِ اللَّهِ بْنِ مَسْعُودٍ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ: ‏ \"‏ لاَ يَمْنَعَنَّ أَحَدَكُمْ أَذَانُ بِلاَلٍ مِنْ سُحُورِهِ. فَإِنَّهُ يُؤَذِّنُ لِيَنْتَبِهَ نَائِمُكُمْ، وَلِيَرْجِعَ قَائِمُكُمْ. وَلَيْسَ الْفَجْرُ أَنْ يَقُولَ هَكَذَا. وَلَكِنْ هَكَذَا، يَعْتَرِضُ فِي أُفُقِ السَّمَاءِ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي تَأْخِيرِ السُّحُورِ"
+      },
+      "english": {
+        "hadith": "“The Adhan of Bilal should not prevent anyone of you from eating Suhur, for he gives the Adhan to alert those among you who are asleep, and so that anyone who is praying can prepare himself for fasting. The Fajr does not come in this manner, rather it comes in this manner, and it appears along the horizon.”",
+        "heading": "Chapter: What was narrated concerning delaying Suhur",
+        "narrator": "It was narrated from ‘Abdullah bin Mas’ud that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1696",
+      "inBookRef": "Book 7, Hadith 59",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47642,
+      "hadithNumber": "1697",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، وَمُحَمَّدُ بْنُ الصَّبَّاحِ، قَالاَ حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ أَبِي حَازِمٍ، عَنْ أَبِيهِ، عَنْ سَهْلِ بْنِ سَعْدٍ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ قَالَ: ‏ \"‏ لاَ يَزَالُ النَّاسُ بِخَيْرٍ مَا عَجَّلُوا الْإِفْطارَ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي تَعْجِيلِ الإِفْطَارِ"
+      },
+      "english": {
+        "hadith": "“The people will remain upon goodness as long as they hasten to break their fast.”",
+        "heading": "Chapter: What was narrated concerning hastening to break the fast",
+        "narrator": "It was narrated from Sahl bin Sa’d that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1697",
+      "inBookRef": "Book 7, Hadith 60",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47643,
+      "hadithNumber": "1698",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا مُحَمَّدُ بْنُ بِشْرٍ، عَنْ مُحَمَّدِ بْنِ عَمْرٍو، عَنْ أَبِي سَلَمَةَ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ لاَ يَزَالُ النَّاسُ بِخَيْرٍ مَا عَجَّلُوا الْفِطْرَ. عَجِّلُوا الْفِطْرَ، فَإِنَّ الْيَهُودَ يُؤَخِّرُونَ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي تَعْجِيلِ الإِفْطَارِ"
+      },
+      "english": {
+        "hadith": "\"The people will remain upon goodness so long as they hasten to break the fast. Hasten to break the fast, for the Jews delay it.\"",
+        "heading": "Chapter: What was narrated concerning hastening to break the fast",
+        "narrator": "It was narrated from Abu Hurairah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1698",
+      "inBookRef": "Book 7, Hadith 61",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26053,
+      "hadithNumber": "1699",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عُثْمَانُ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَبْدُ الرَّحِيمِ بْنُ سُلَيْمَانَ، وَمُحَمَّدُ بْنُ فُضَيْلٍ، ح وَحَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا مُحَمَّدُ بْنُ فُضَيْلٍ، عَنْ عَاصِمٍ الأَحْوَلِ، عَنْ حَفْصَةَ بِنْتِ سِيرِينَ، عَنِ الرَّبَابِ أُمِّ الرَّائِحِ بِنْتِ صُلَيْعٍ، عَنْ عَمِّهَا، سَلْمَانَ بْنِ عَامِرٍ قَالَ: قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِذَا أَفْطَرَ أَحَدُكُمْ، فَلْيُفْطِرْ عَلَى تَمْرَةٍ. فَإِنْ لَمْ يَجِدْ، فَلْيُفْطِرْ عَلَى الْمَاءِ. فَإِنَّهُ طَهُورٌ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ عَلَى مَا يُسْتَحَبُّ الْفِطْرُ"
+      },
+      "english": {
+        "hadith": "\"When any one of you breaks his fast, let him break it with dates. If he cannot find dates, then let him break it with water, for it is a means of purification.\"",
+        "heading": "Chapter: What has been narrated concerning what is recommended for one to break one’s fast with",
+        "narrator": "Salman bin ‘Amr narrated that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1699",
+      "inBookRef": "Book 7, Hadith 62",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47644,
+      "hadithNumber": "1700",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا خَالِدُ بْنُ مَخْلَدٍ الْقَطَوَانِيُّ، عَنْ إِسْحَاقَ بْنِ حَازِمٍ، عَنْ عَبْدِ اللَّهِ بْنِ أَبِي بَكْرِ بْنِ عَمْرِو بْنِ حَزْمٍ، عَنْ سَالِمٍ، عَنِ ابْنِ عُمَرَ، عَنْ حَفْصَةَ، قَالَتْ: قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ لاَ صِيَامَ لِمَنْ لَمْ يَفْرِضْهُ مِنَ اللَّيْلِ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي فَرْضِ الصَّوْمِ مِنَ اللَّيْلِ وَالْخِيَارِ فِي الصَّوْمِ"
+      },
+      "english": {
+        "hadith": "\"There is no fast for the one who did not make it incumbent upon himself from the night before.\"",
+        "heading": "Chapter: What was narrated concerning making fasting incumbent upon oneself from the night before, and having the choice (of breaking a voluntary fast) during the day",
+        "narrator": "It was narrated from Hafsah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1700",
+      "inBookRef": "Book 7, Hadith 63",
+      "gradeArabic": ""
+    }
+  ]
+}

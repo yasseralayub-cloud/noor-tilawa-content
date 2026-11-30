@@ -1,0 +1,1265 @@
+{
+  "book": {
+    "slug": "ibnmajah",
+    "name": "Sunan Ibn Majah",
+    "arabicName": "سنن ابن ماجه",
+    "languagePair": "arabic_english",
+    "hadithCount": 4345
+  },
+  "page": 23,
+  "perPage": 50,
+  "total": 4345,
+  "totalPages": 87,
+  "hadiths": [
+    {
+      "id": 47148,
+      "hadithNumber": "1101",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ سَعْدِ بْنِ عَمَّارِ بْنِ سَعْدٍ، مُؤَذِّنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ حَدَّثَنِي أَبِي عَنْ أَبِيهِ عَنْ جَدِّهِ أَنَّهُ كَانَ يُؤَذِّنُ يَوْمَ الْجُمُعَةِ عَلَى عَهْدِ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ إِذَا كَانَ الْفَىْءُ مِثْلَ الشِّرَاكِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي وَقْتِ الْجُمُعَةِ"
+      },
+      "english": {
+        "hadith": "“My father told me, narrating from his father, from his grandfather, that during the time of the Messenger of Allah (ﷺ), he used to call the Adhan on Fridays when the shadow was like a sandal strap.”",
+        "heading": "Chapter: What was narrated concerning the time of Friday (Prayer)",
+        "narrator": "‘Abdur-Rahman bin Sa’d bin ‘Ammar bin Sad, the Mu’adh-dhin of the Prophet (ﷺ), said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1101",
+      "inBookRef": "Book 5, Hadith 299",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25456,
+      "hadithNumber": "1102",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَحْمَدُ بْنُ عَبْدَةَ، حَدَّثَنَا الْمُعْتَمِرُ بْنُ سُلَيْمَانَ، حَدَّثَنَا حُمَيْدٌ، عَنْ أَنَسٍ، قَالَ كُنَّا نُجَمِّعُ ثُمَّ نَرْجِعُ فَنَقِيلُ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي وَقْتِ الْجُمُعَةِ"
+      },
+      "english": {
+        "hadith": "“We used to perform the Friday (prayer), then we would return for a nap (Qailulah).”",
+        "heading": "Chapter: What was narrated concerning the time of Friday (Prayer)",
+        "narrator": "It was narrated that Anas said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1102",
+      "inBookRef": "Book 5, Hadith 300",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47149,
+      "hadithNumber": "1103",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مَحْمُودُ بْنُ غَيْلاَنَ، حَدَّثَنَا عَبْدُ الرَّزَّاقِ، أَنْبَأَنَا مَعْمَرٌ، عَنْ عُبَيْدِ اللَّهِ بْنِ عُمَرَ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، ح وَحَدَّثَنَا يَحْيَى بْنُ خَلَفٍ أَبُو سَلَمَةَ، حَدَّثَنَا بِشْرُ بْنُ الْمُفَضَّلِ، عَنْ عُبَيْدِ اللَّهِ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ كَانَ يَخْطُبُ خُطْبَتَيْنِ يَجْلِسُ بَيْنَهُمَا جَلْسَةً ‏.‏ زَادَ بِشْرٌ وَهُوَ قَائِمٌ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْخُطْبَةِ يَوْمَ الْجُمُعَةِ"
+      },
+      "english": {
+        "hadith": "“While he was standing.”",
+        "heading": "Chapter: What was narrated concerning the sermon on Friday",
+        "narrator": "It was narrated from Ibn ‘Umar that the Prophet (ﷺ) used to deliver two sermons, and he would sit briefly between the two. (One of the narrators) Bishr added:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1103",
+      "inBookRef": "Book 5, Hadith 301",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47150,
+      "hadithNumber": "1104",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ مُسَاوِرٍ الْوَرَّاقِ، عَنْ جَعْفَرِ بْنِ عَمْرِو بْنِ حُرَيْثٍ، عَنْ أَبِيهِ، قَالَ رَأَيْتُ النَّبِيَّ ـ صلى الله عليه وسلم ـ يَخْطُبُ عَلَى الْمِنْبَرِ، وَعَلَيْهِ عِمَامَةٌ سَوْدَاءُ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْخُطْبَةِ يَوْمَ الْجُمُعَةِ"
+      },
+      "english": {
+        "hadith": "“I saw the Prophet (ﷺ) delivering the sermon on the pulpit, wearing a black turban.”",
+        "heading": "Chapter: What was narrated concerning the sermon on Friday",
+        "narrator": "It was narrated from Ja’far bin ‘Amr bin Huraith that his father said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1104",
+      "inBookRef": "Book 5, Hadith 302",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47151,
+      "hadithNumber": "1105",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، وَمُحَمَّدُ بْنُ الْوَلِيدِ، قَالاَ حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، حَدَّثَنَا شُعْبَةُ، عَنْ سِمَاكِ بْنِ حَرْبٍ، قَالَ سَمِعْتُ جَابِرَ بْنَ سَمُرَةَ، يَقُولُ كَانَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ يَخْطُبُ قَائِمًا، غَيْرَ أَنَّهُ كَانَ يَقْعُدُ قَعْدَةً، ثُمَّ يَقُومُ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْخُطْبَةِ يَوْمَ الْجُمُعَةِ"
+      },
+      "english": {
+        "hadith": "“I heard Jabir bin Samurah say: ‘The Messenger of Allah (ﷺ) used to deliver the sermon standing, but he used to sit down briefly, then stand up.’”",
+        "heading": "Chapter: What was narrated concerning the sermon on Friday",
+        "narrator": "It was narrated that Simak bin Harb said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1105",
+      "inBookRef": "Book 5, Hadith 303",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47152,
+      "hadithNumber": "1106",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، ح وَحَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ مَهْدِيٍّ، قَالاَ حَدَّثَنَا سُفْيَانُ، عَنْ سِمَاكٍ، عَنْ جَابِرِ بْنِ سَمُرَةَ، قَالَ كَانَ النَّبِيُّ ـ صلى الله عليه وسلم ـ يَخْطُبُ قَائِمًا. ثُمَّ يَجْلِسُ. ثُمَّ يَقُومُ فَيَقْرَأُ آيَاتٍ. وَيَذْكُرُ اللَّ.هَ وَكَانَتْ خُطْبَتُهُ قَصْدًا، وَصَلاَتُهُ قَصْدًا ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْخُطْبَةِ يَوْمَ الْجُمُعَةِ"
+      },
+      "english": {
+        "hadith": "“The Prophet (ﷺ) used to deliver the sermon standing, then he would sit down, then he would stand up and recite some Verses and remember Allah. His sermon was moderate, and his prayer was moderate (i.e., neither too long nor too short).”",
+        "heading": "Chapter: What was narrated concerning the sermon on Friday",
+        "narrator": "It was narrated that Jabir bin Samurah said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1106",
+      "inBookRef": "Book 5, Hadith 304",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25461,
+      "hadithNumber": "1107",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ سَعْدِ بْنِ عَمَّارِ بْنِ سَعْدٍ، حَدَّثَنِي أَبِي، عَنْ أَبِيهِ، عَنْ جَدِّهِ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ كَانَ إِذَا خَطَبَ فِي الْحَرْبِ، خَطَبَ عَلَى قَوْسٍ. وَإِذَا خَطَبَ فِي الْجُمُعَةِ، خَطَبَ عَلَى عَصًا ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْخُطْبَةِ يَوْمَ الْجُمُعَةِ"
+      },
+      "english": {
+        "hadith": "‘Abdur-Rahman bin Sa’d bin ‘Ammar bin Sa’d narrated that his father told him, from his father, from his grandfather, that when the Messenger of Allah (ﷺ) delivered a speech on the battlefield he would do so leaning on a bow, and when he delivered a sermon on Friday, he would do so leaning on his staff.",
+        "heading": "Chapter: What was narrated concerning the sermon on Friday",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1107",
+      "inBookRef": "Book 5, Hadith 305",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47153,
+      "hadithNumber": "1108",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا ابْنُ أَبِي غَنِيَّةَ، عَنِ الأَعْمَشِ، عَنْ إِبْرَاهِيمَ، عَنْ عَلْقَمَةَ، عَنْ عَبْدِ اللَّهِ، أَنَّهُ سُئِلَ أَكَانَ النَّبِيُّ ـ صلى الله عليه وسلم ـ يَخْطُبُ قَائِمًا أَوْ قَاعِدًا؟ قَالَ أَوَمَا تَقْرَأُ {وَتَرَكُوكَ قَائِمًا}‏\nقَالَ أَبُو عَبْدِ اللَّهِ غَرِيبٌ لاَ يُحَدِّثُ بِهِ إِلاَّ ابْنُ أَبِي شَيْبَةَ وَحْدَهُ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْخُطْبَةِ يَوْمَ الْجُمُعَةِ"
+      },
+      "english": {
+        "hadith": "“Have you not read the Verse: ‘...and leave you (Muhammad) standing (while delivering the Friday sermon?” [62:11]",
+        "heading": "Chapter: What was narrated concerning the sermon on Friday",
+        "narrator": "‘Alqamah narrated that ‘Abdullah was asked whether the Prophet (ﷺ) used to deliver the sermon standing or sitting. He said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1108",
+      "inBookRef": "Book 5, Hadith 306",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25463,
+      "hadithNumber": "1109",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا عَمْرُو بْنُ خَالِدٍ، حَدَّثَنَا ابْنُ لَهِيعَةَ، عَنْ مُحَمَّدِ بْنِ زَيْدِ بْنِ مُهَاجِرٍ، عَنْ مُحَمَّدِ بْنِ الْمُنْكَدِرِ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ كَانَ إِذَا صَعِدَ الْمِنْبَرَ سَلَّمَ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْخُطْبَةِ يَوْمَ الْجُمُعَةِ"
+      },
+      "english": {
+        "hadith": "It was narrated from Jabir that whenever the Prophet (ﷺ) ascended the pulpit he would greet (the people with Salam).",
+        "heading": "Chapter: What was narrated concerning the sermon on Friday",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1109",
+      "inBookRef": "Book 5, Hadith 307",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47154,
+      "hadithNumber": "1110",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا شَبَابَةُ بْنُ سَوَّارٍ، عَنِ ابْنِ أَبِي ذِئْبٍ، عَنِ الزُّهْرِيِّ، عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ إِذَا قُلْتَ لِصَاحِبِكَ: أَنْصِتْ، يَوْمَ الْجُمُعَةِ، وَالإِمَامُ يَخْطُبُ، فَقَدْ لَغَوْتَ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الاِسْتِمَاعِ لِلْخُطْبَةِ وَالإِنْصَاتِ لَهَا"
+      },
+      "english": {
+        "hadith": "“If you say to your companions: ‘Be quiet’ on a Friday while the Imam is delivering the sermon, you have engaged in Laghw (idle talk or behaviour).”",
+        "heading": "Chapter: What was narrated concerning listening to the sermon and remaining silent",
+        "narrator": "It was narrated from Abu Hurairah that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1110",
+      "inBookRef": "Book 5, Hadith 308",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47155,
+      "hadithNumber": "1111",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحْرِزُ بْنُ سَلَمَةَ الْعَدَنِيُّ، حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ مُحَمَّدٍ الدَّرَاوَرْدِيُّ، عَنْ شَرِيكِ بْنِ عَبْدِ اللَّهِ بْنِ أَبِي نَمِرٍ، عَنْ عَطَاءِ بْنِ يَسَارٍ، عَنْ أُبَىِّ بْنِ كَعْبٍ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَرَأَ يَوْمَ الْجُمُعَةِ تَبَارَكَ، وَهُوَ قَائِمٌ. فَذَكَّرَنَا بِأَيَّامِ اللَّهِ وَأَبُو الدَّرْدَاءِ أَوْ أَبُو ذَرٍّ يَغْمِزُنِي. فَقَالَ: مَتَى أُنْزِلَتْ هَذِهِ السُّورَةُ. إِنِّي لَمْ أَسْمَعْهَا إِلاَّ الآنَ ‏.‏ فَأَشَارَ إِلَيْهِ، أَنِ اسْكُتْ. فَلَمَّا انْصَرَفُوا قَالَ: سَأَلْتُكَ مَتَى أُنْزِلَتْ هَذِهِ السُّورَةُ فَلَمْ تُخْبِرْنِي؟ فَقَالَ أُبَىٌّ: لَيْسَ لَكَ مِنْ صَلاَتِكَ الْيَوْمَ إِلاَّ مَا لَغَوْتَ‏.‏ فَذَهَبَ إِلَى رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ فَذَكَرَ ذَلِكَ لَهُ وَأَخْبَرَهُ بِالَّذِي قَالَ أُبَىٌّ. فَقَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏\"‏ صَدَقَ أُبَىٌّ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الاِسْتِمَاعِ لِلْخُطْبَةِ وَالإِنْصَاتِ لَهَا"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) recited Tabarak [Al-Mulk (67)] one Friday, while he was standing and reminding us of the Days of Allah (i.e., preaching to us). Abu Darda’ or Abu Dharr raised an eyebrow at me and said: ‘When was this Surah revealed? For I have not heard it before now.’ He (Ubayy) gestured to him that he should remain silent. When they finished, he said: ‘I asked you when this Surah was revealed and you did not answer me.” Ubayy said: ‘You have gained nothing from your prayer today except the idle talk that you engaged in.’ He went to the Prophet (ﷺ) and told him about that, and what Ubayy had said to him. The Messenger of Allah (ﷺ) said: ‘Ubayy spoke the truth.’”",
+        "heading": "Chapter: What was narrated concerning listening to the sermon and remaining silent",
+        "narrator": "‘Ata’ bin Yasar narrated from Ubayy bin Ka’b:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1111",
+      "inBookRef": "Book 5, Hadith 309",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47156,
+      "hadithNumber": "1112",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ عَمْرِو بْنِ دِينَارٍ، سَمِعَ جَابِرًا، وَأَبُو الزُّبَيْرِ، سَمِعَ جَابِرَ بْنَ عَبْدِ اللَّهِ، قَالَ دَخَلَ سُلَيْكٌ الْغَطَفَانِيُّ الْمَسْجِدَ وَالنَّبِيُّ ـ صلى الله عليه وسلم ـ يَخْطُبُ ‏.‏ فَقَالَ ‏ \"‏ أَصَلَّيْتَ؟ ‏\"‏ ‏.‏ قَالَ: لاَ ‏.‏ قَالَ ‏\"‏ فَصَلِّ رَكْعَتَيْنِ ‏\" ‏ ‏.‏\nوَأَمَّا عَمْرٌو فَلَمْ يَذْكُرْ سُلَيْكًا ‏.‏",
+        "heading": "باب مَا جَاءَ فِيمَنْ دَخَلَ الْمَسْجِدَ وَالإِمَامُ يَخْطُبُ"
+      },
+      "english": {
+        "hadith": "“Sulaik Ghatafani entered the mosque when the Prophet (ﷺ) was delivering the sermon. He said: ‘Have you prayed?’ He said: ‘No.’ He said: ‘Then perform two Rak’ah.’”",
+        "heading": "Chapter: Concerning one who enters the mosque while the Imam is delivering the sermon",
+        "narrator": "It was narrated that Jabir bin ‘Abdullah said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1112",
+      "inBookRef": "Book 5, Hadith 310",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47157,
+      "hadithNumber": "1113",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الصَّبَّاحِ، أَنْبَأَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنِ ابْنِ عَجْلاَنَ، عَنْ عِيَاضِ بْنِ عَبْدِ اللَّهِ، عَنْ أَبِي سَعِيدٍ، قَالَ جَاءَ رَجُلٌ وَالنَّبِيُّ ـ صلى الله عليه وسلم ـ يَخْطُبُ فَقَالَ ‏ \"‏ أَصَلَّيْتَ؟‏\"‏ ‏.‏ قَالَ: لاَ ‏.‏ قَالَ: ‏\"‏ فَصَلِّ رَكْعَتَيْنِ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِيمَنْ دَخَلَ الْمَسْجِدَ وَالإِمَامُ يَخْطُبُ"
+      },
+      "english": {
+        "hadith": "“A man entered the mosque when the Prophet (ﷺ) was delivering the sermon. He said: ‘Have you prayed?’ He said: ‘No.’ He said: ‘Then pray two Rak’ah.’”",
+        "heading": "Chapter: Concerning one who enters the mosque while the Imam is delivering the sermon",
+        "narrator": "It was narrated that Abu Sa’eed said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1113",
+      "inBookRef": "Book 5, Hadith 311",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47158,
+      "hadithNumber": "1114",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا دَاوُدُ بْنُ رُشَيْدٍ، حَدَّثَنَا حَفْصُ بْنُ غِيَاثٍ، عَنِ الأَعْمَشِ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ، وَعَنْ أَبِي سُفْيَانَ، عَنْ جَابِرٍ، قَالاَ جَاءَ سُلَيْكٌ الْغَطَفَانِيُّ وَرَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ يَخْطُبُ فَقَالَ لَهُ النَّبِيُّ ـ صلى الله عليه وسلم ـ ‏ \"‏ أَصَلَّيْتَ رَكْعَتَيْنِ قَبْلَ أَنْ تَجِيءَ؟ ‏\"‏ قَالَ: لاَ ‏.‏ قَالَ: ‏\"‏ فَصَلِّ رَكْعَتَيْنِ وَتَجَوَّزْ فِيهِمَا ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِيمَنْ دَخَلَ الْمَسْجِدَ وَالإِمَامُ يَخْطُبُ"
+      },
+      "english": {
+        "hadith": "“Sulaik Al-Ghatafani came while the Messenger of Allah (ﷺ) was delivering the sermon. The Prophet (ﷺ) said to him: ‘Did you perform two Rak’ah before you came?’ He said: ‘No.’ He said: ‘Then perform two Rak’ah, but make them brief.’”",
+        "heading": "Chapter: Concerning one who enters the mosque while the Imam is delivering the sermon",
+        "narrator": "It was narrated that Jabir said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1114",
+      "inBookRef": "Book 5, Hadith 312",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47159,
+      "hadithNumber": "1115",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ الْمُحَارِبِيُّ، عَنْ إِسْمَاعِيلَ بْنِ مُسْلِمٍ، عَنِ الْحَسَنِ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، أَنَّ رَجُلاً، دَخَلَ الْمَسْجِدَ يَوْمَ الْجُمُعَةِ وَرَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ يَخْطُبُ فَجَعَلَ يَتَخَطَّى النَّاسَ فَقَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ اجْلِسْ فَقَدْ آذَيْتَ وَآنَيْتَ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي النَّهْىِ عَنْ تَخَطِّي النَّاسَ، يَوْمَ الْجُمُعَةِ"
+      },
+      "english": {
+        "hadith": "‘Sit down, for you have annoyed (people) and you are late.’”",
+        "heading": "Chapter: Concerning the prohibition of stepping over the people’s shoulders on Friday",
+        "narrator": "It was narrated from Jabir bin ‘Abdullah that a man entered the mosque one Friday when the Messenger of Allah (ﷺ) was delivering the sermon. He started stepping over the people’s shoulders, and the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1115",
+      "inBookRef": "Book 5, Hadith 313",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47160,
+      "hadithNumber": "1116",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا رِشْدِينُ بْنُ سَعْدٍ، عَنْ زَبَّانَ بْنِ فَائِدٍ، عَنْ سَهْلِ بْنِ مُعَاذِ بْنِ أَنَسٍ، عَنْ أَبِيهِ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ مَنْ تَخَطَّى رِقَابَ النَّاسِ يَوْمَ الْجُمُعَةِ اتُّخِذَ جِسْرًا إِلَى جَهَنَّمَ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي النَّهْىِ عَنْ تَخَطِّي النَّاسَ، يَوْمَ الْجُمُعَةِ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) said: ‘Whoever steps over the people’s necks on Friday has built a bridge to Hell.’”",
+        "heading": "Chapter: Concerning the prohibition of stepping over the people’s shoulders on Friday",
+        "narrator": "It was narrated from Sahl bin Mu’adh bin Anas that his father said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1116",
+      "inBookRef": "Book 5, Hadith 314",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25471,
+      "hadithNumber": "1117",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا أَبُو دَاوُدَ، حَدَّثَنَا جَرِيرُ بْنُ حَازِمٍ، عَنْ ثَابِتٍ، عَنْ أَنَسِ بْنِ مَالِكٍ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ كَانَ يُكَلَّمُ فِي الْحَاجَةِ إِذَا نَزَلَ عَنِ الْمِنْبَرِ يَوْمَ الْجُمُعَةِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْكَلاَمِ بَعْدَ نُزُولِ الإِمَامِ عَنِ الْمِنْبَرِ"
+      },
+      "english": {
+        "hadith": "It was narrated from Anas bin Malik that the people used to speak to the Prophet (ﷺ) about their needs when he came down from the pulpit on Friday.",
+        "heading": "Chapter: Concerning speaking after the Imam comes down from the pulpit",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1117",
+      "inBookRef": "Book 5, Hadith 315",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25472,
+      "hadithNumber": "1118",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا حَاتِمُ بْنُ إِسْمَاعِيلَ الْمَدَنِيُّ، عَنْ جَعْفَرِ بْنِ مُحَمَّدٍ، عَنْ أَبِيهِ، عَنْ عُبَيْدِ اللَّهِ بْنِ أَبِي رَافِعٍ، قَالَ: اسْتَخْلَفَ مَرْوَانُ أَبَا هُرَيْرَةَ عَلَى الْمَدِينَةِ. فَخَرَجَ إِلَى مَكَّةَ. فَصَلَّى بِنَا أَبُو هُرَيْرَةَ يَوْمَ الْجُمُعَةِ فَقَرَأَ بِسُورَةِ الْجُمُعَةِ، فِي السَّجْدَةِ الأُولَى. وَفِي الآخِرَةِ ‏‏{إِذَا جَاءَكَ الْمُنَافِقُونَ}‏ ‏.‏\nقَالَ عُبَيْدُ اللَّهِ: فَأَدْرَكْتُ أَبَا هُرَيْرَةَ حِينَ انْصَرَفَ. فَقُلْتُ لَهُ: إِنَّكَ قَرَأْتَ بِسُورَتَيْنِ كَانَ عَلِيٌّ يَقْرَأُ بِهِمَا بِالْكُوفَةِ ‏.‏ فَقَالَ أَبُو هُرَيْرَةَ. إِنِّي سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقْرَأُ بِهِمَا ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْقِرَاءَةِ فِي الصَّلاَةِ يَوْمَ الْجُمُعَةِ"
+      },
+      "english": {
+        "hadith": "“Marwan appointed Abu Hurairah in charge of Al-Madinah, and set out for Makkah. Abu Hurairah led us in prayer on Friday, and he recited Surat Al-Jumu’ah in the first Rak’ah, and in the second, ‘When the hypocrites come to you,” [Al-Munafiqun (63)] ‘Ubaidullah said: “I caught up with Abu Hurairah when he finished and said to him: ‘You recited two Surah that ‘Ali used to recite in Kufah.’ Abu Hurairah said: ‘I heard the Messenger of Allah (ﷺ) reciting them.’”",
+        "heading": "Chapter: What was narrated concerning the recitation in the Prayer on Friday",
+        "narrator": "It was narrated that ‘Ubaidullah bin Abu Rafi’ said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1118",
+      "inBookRef": "Book 5, Hadith 316",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47161,
+      "hadithNumber": "1119",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الصَّبَّاحِ، أَنْبَأَنَا سُفْيَانُ، أَنْبَأَنَا ضَمْرَةُ بْنُ سَعِيدٍ، عَنْ عُبَيْدِ اللَّهِ بْنِ عَبْدِ اللَّهِ، قَالَ كَتَبَ الضَّحَّاكُ بْنُ قَيْسٍ إِلَى النُّعْمَانِ بْنِ بَشِيرٍ أَخْبِرْنَا بِأَىِّ، شَىْءٍ كَانَ النَّبِيُّ ـ صلى الله عليه وسلم ـ يَقْرَأُ يَوْمَ الْجُمُعَةِ مَعَ سُورَةِ الْجُمُعَةِ قَالَ كَانَ يَقْرَأُ فِيهَا ‏‏{هَلْ أَتَاكَ حَدِيثُ الْغَاشِيَةِ‏}‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْقِرَاءَةِ فِي الصَّلاَةِ يَوْمَ الْجُمُعَةِ"
+      },
+      "english": {
+        "hadith": "“Dahhak bin Qais wrote to Nu’man bin Bashir, saying: ‘Tell us what the Messenger of Allah (ﷺ) used to recite on Friday along with Surah Al-Jumu’ah.’ He said: ‘He used to recite: “Has there come to you the narration of the overwhelming (i.e., the Day of Resurrection)?’” [Al-Ghashiyah (88)]",
+        "heading": "Chapter: What was narrated concerning the recitation in the Prayer on Friday",
+        "narrator": "It was narrated that ‘Ubaidullah bin ‘Abdullah said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1119",
+      "inBookRef": "Book 5, Hadith 317",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25474,
+      "hadithNumber": "1120",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ، عَنْ سَعِيدِ بْنِ سِنَانٍ، عَنْ أَبِي الزَّاهِرِيَّةِ، عَنْ أَبِي عِنَبَةَ الْخَوْلاَنِيِّ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ كَانَ يَقْرَأُ فِي الْجُمُعَةِ بِـ ‏‏{سَبِّحِ اسْمَ رَبِّكَ الأَعْلَى}‏ وَ ‏‏{هَلْ أَتَاكَ حَدِيثُ الْغَاشِيَةِ}‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْقِرَاءَةِ فِي الصَّلاَةِ يَوْمَ الْجُمُعَةِ"
+      },
+      "english": {
+        "hadith": "It was narrated from Abu ‘Inabah Al-Khawlani that the Prophet (ﷺ) used to recite “Glorify the Name of your Lord the Most High” and “Has there come to you the narration of the overwhelming (i.e., the Day of Resurrection)? [Al-A’la (87) and Al-Ghashiyah (88)] on Friday.",
+        "heading": "Chapter: What was narrated concerning the recitation in the Prayer on Friday",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1120",
+      "inBookRef": "Book 5, Hadith 318",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47162,
+      "hadithNumber": "1121",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الصَّبَّاحِ، أَنْبَأَنَا عُمَرُ بْنُ حَبِيبٍ، عَنِ ابْنِ أَبِي ذِئْبٍ، عَنِ الزُّهْرِيِّ، عَنْ أَبِي سَلَمَةَ، وَسَعِيدِ بْنِ الْمُسَيَّبِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ مَنْ أَدْرَكَ مِنَ الْجُمُعَةِ رَكْعَةً فَلْيُصَلِّ إِلَيْهَا أُخْرَى ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِيمَنْ أَدْرَكَ مِنَ الْجُمُعَةِ رَكْعَةً"
+      },
+      "english": {
+        "hadith": "“Whoever catches one Rak’ah of Friday, let him add another Rak’ah to it.”",
+        "heading": "Chapter: What was narrated concerning one who catches one Rak’ah of Friday Prayer",
+        "narrator": "It was narrated from Abu Hurairah that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1121",
+      "inBookRef": "Book 5, Hadith 319",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47163,
+      "hadithNumber": "1122",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَهِشَامُ بْنُ عَمَّارٍ، قَالاَ حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنِ الزُّهْرِيِّ، عَنْ أَبِي سَلَمَةَ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ مَنْ أَدْرَكَ مِنَ الصَّلاَةِ رَكْعَةً فَقَدْ أَدْرَكَ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِيمَنْ أَدْرَكَ مِنَ الْجُمُعَةِ رَكْعَةً"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) said: ‘Whoever catches one Rak’ah of prayer, he has caught it.’”",
+        "heading": "Chapter: What was narrated concerning one who catches one Rak’ah of Friday Prayer",
+        "narrator": "It was narrated that Abu Hurairah said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1122",
+      "inBookRef": "Book 5, Hadith 320",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47164,
+      "hadithNumber": "1123",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَمْرُو بْنُ عُثْمَانَ بْنِ سَعِيدِ بْنِ كَثِيرِ بْنِ دِينَارٍ الْحِمْصِيُّ، حَدَّثَنَا بَقِيَّةُ بْنُ الْوَلِيدِ، حَدَّثَنَا يُونُسُ بْنُ يَزِيدَ الأَيْلِيُّ، عَنِ الزُّهْرِيِّ، عَنْ سَالِمٍ، عَنِ ابْنِ عُمَرَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ مَنْ أَدْرَكَ رَكْعَةً مِنْ صَلاَةِ الْجُمُعَةِ أَوْ غَيْرِهَا، فَقَدْ أَدْرَكَ الصَّلاَةَ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِيمَنْ أَدْرَكَ مِنَ الْجُمُعَةِ رَكْعَةً"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) said: ‘Whoever catches one Rak’ah of Friday prayer or other than it, then he has caught the prayer.’”",
+        "heading": "Chapter: What was narrated concerning one who catches one Rak’ah of Friday Prayer",
+        "narrator": "It was narrated that Ibn ‘Umar said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1123",
+      "inBookRef": "Book 5, Hadith 321",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47165,
+      "hadithNumber": "1124",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا سَعِيدُ بْنُ أَبِي مَرْيَمَ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، قَالَ إِنَّ أَهْلَ قُبَاءَ كَانُوا يُجَمِّعُونَ مَعَ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ يَوْمَ الْجُمُعَةِ ‏.‏",
+        "heading": "باب مَا جَاءَ مِنْ أَيْنَ تُؤْتَى الْجُمُعَةُ"
+      },
+      "english": {
+        "hadith": "“The people of Quba’ used to pray with the Messenger of Allah (ﷺ) on Fridays.”",
+        "heading": "Chapter: What was narrated concerning from where you should come to Friday (Prayer)",
+        "narrator": "It was narrated that Ibn ‘Umar said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1124",
+      "inBookRef": "Book 5, Hadith 322",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47166,
+      "hadithNumber": "1125",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ إِدْرِيسَ، وَيَزِيدُ بْنُ هَارُونَ، وَمُحَمَّدُ بْنُ بِشْرٍ، قَالُوا حَدَّثَنَا مُحَمَّدُ بْنُ عَمْرٍو، حَدَّثَنِي عَبِيدَةُ بْنُ سُفْيَانَ الْحَضْرَمِيُّ، عَنْ أَبِي الْجَعْدِ الضَّمْرِيِّ، - وَكَانَ لَهُ صُحْبَةٌ - قَالَ قَالَ النَّبِيُّ ـ صلى الله عليه وسلم ـ ‏ \"‏ مَنْ تَرَكَ الْجُمُعَةَ ثَلاَثَ مَرَّاتٍ، تَهَاوُنًا بِهَا، طُبِعَ عَلَى قَلْبِهِ ‏\"‏ ‏.‏",
+        "heading": "باب فِيمَنْ تَرَكَ الْجُمُعَةَ مِنْ غَيْرِ عُذْرٍ"
+      },
+      "english": {
+        "hadith": "“Whoever abandons Friday (prayer) three times, neglecting it, a seal will be placed over his heart.”",
+        "heading": "Chapter: Those who do not attend Friday prayer without an excuse",
+        "narrator": "It was narrated that Abu Ja’d Ad-Damri who was a Companion said that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1125",
+      "inBookRef": "Book 5, Hadith 323",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25480,
+      "hadithNumber": "1126",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا أَبُو عَامِرٍ، حَدَّثَنَا زُهَيْرٌ، عَنْ أَسِيدِ بْنِ أَبِي أَسِيدٍ، ح وَحَدَّثَنَا أَحْمَدُ بْنُ عِيسَى الْمِصْرِيُّ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ وَهْبٍ، عَنِ ابْنِ أَبِي ذِئْبٍ، عَنْ أَسِيدِ بْنِ أَبِي أَسِيدٍ، عَنْ عَبْدِ اللَّهِ بْنِ أَبِي قَتَادَةَ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ مَنْ تَرَكَ الْجُمُعَةَ، ثَلاَثًا، مِنْ غَيْرِ ضَرُورَةٍ، طَبَعَ اللَّهُ عَلَى قَلْبِهِ ‏\"‏ ‏.‏",
+        "heading": "باب فِيمَنْ تَرَكَ الْجُمُعَةَ مِنْ غَيْرِ عُذْرٍ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) said: ‘Whoever abandons Friday (prayer) three times, for no necessary reason, Allah will place a seal over his heart.’”",
+        "heading": "Chapter: Those who do not attend Friday prayer without an excuse",
+        "narrator": "It was narrated that Jabir bin ‘Abdullah said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1126",
+      "inBookRef": "Book 5, Hadith 324",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47167,
+      "hadithNumber": "1127",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا مَعْدِيُّ بْنُ سُلَيْمَانَ، حَدَّثَنَا ابْنُ عَجْلاَنَ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ أَلاَ هَلْ عَسَى أَحَدُكُمْ أَنْ يَتَّخِذَ الصُّبَّةَ مِنَ الْغَنَمِ عَلَى رَأْسِ مِيلٍ أَوْ مِيلَيْنِ، فَيَتَعَذَّرَ عَلَيْهِ الْكَلأُ، فَيَرْتَفِعَ. ثُمَّ تَجِيءُ الْجُمُعَةُ فَلاَ يَجِيءُ وَلاَ يَشْهَدُهَا وَتَجِيءُ الْجُمُعَةُ فَلاَ يَشْهَدُهَا. وَتَجِيءُ الْجُمُعَةُ فَلاَ يَشْهَدُهَا. حَتَّى يُطْبَعَ عَلَى قَلْبِهِ ‏\"‏ ‏.‏",
+        "heading": "باب فِيمَنْ تَرَكَ الْجُمُعَةَ مِنْ غَيْرِ عُذْرٍ"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said: “What if one of you were to take a flock of sheep and look for grass for them one or two miles away, but he cannot find any at that distance, so he goes further away? Then (the time for) Friday comes but he does not attend it, then (another) Friday comes but he does not attend it, and (another) Friday comes but he does not attend it, until Allah places a seal on his heart.”",
+        "heading": "Chapter: Those who do not attend Friday prayer without an excuse",
+        "narrator": "It was narrated that Abu Hurairah said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1127",
+      "inBookRef": "Book 5, Hadith 325",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47168,
+      "hadithNumber": "1128",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا نَصْرُ بْنُ عَلِيٍّ الْجَهْضَمِيُّ، حَدَّثَنَا نُوحُ بْنُ قَيْسٍ، عَنْ أَخِيهِ، عَنْ قَتَادَةَ، عَنِ الْحَسَنِ، عَنْ سَمُرَةَ بْنِ جُنْدُبٍ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ مَنْ تَرَكَ الْجُمُعَةَ مُتَعَمِّدًا، فَلْيَتَصَدَّقْ بِدِينَارٍ، فَإِنْ لَمْ يَجِدْ، فَبِنِصْفِ دِينَارٍ ‏\"‏ ‏.‏",
+        "heading": "باب فِيمَنْ تَرَكَ الْجُمُعَةَ مِنْ غَيْرِ عُذْرٍ"
+      },
+      "english": {
+        "hadith": "“Whoever abandons Friday deliberately, let him give a Dinar in charity, and if he cannot afford that, then (let him give) half a Dinar.”",
+        "heading": "Chapter: Those who do not attend Friday prayer without an excuse",
+        "narrator": "It was narrated from Samurah bin Jundab that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1128",
+      "inBookRef": "Book 5, Hadith 326",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47169,
+      "hadithNumber": "1129",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا يَزِيدُ بْنُ عَبْدِ رَبِّهِ، حَدَّثَنَا بَقِيَّةُ، عَنْ مُبَشِّرِ بْنِ عُبَيْدٍ، عَنْ حَجَّاجِ بْنِ أَرْطَاةَ، عَنْ عَطِيَّةَ الْعَوْفِيِّ، عَنِ ابْنِ عَبَّاسٍ، قَالَ: كَانَ النَّبِيُّ ـ صلى الله عليه وسلم ـ يَرْكَعُ مِنْ قَبْلِ الْجُمُعَةِ أَرْبَعًا، لاَ يَفْصِلُ فِي شَىْءٍ مِنْهُنَّ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الصَّلاَةِ قَبْلَ الْجُمُعَةِ"
+      },
+      "english": {
+        "hadith": "“The Prophet (ﷺ) used to perform four Rak’ah before Friday (prayer), and he did not separate any of them.”",
+        "heading": "Chapter: What was narrated concerning Prayer before Friday (Prayer)",
+        "narrator": "It was narrated that Ibn ‘Abbas said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Maudu’ (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1129",
+      "inBookRef": "Book 5, Hadith 327",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47170,
+      "hadithNumber": "1130",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنَ رُمْحٍ، أَنْبَأَنَا اللَّيْثُ بْنُ سَعْدٍ، عَنْ نَافِعٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ، أَنَّهُ كَانَ إِذَا صَلَّى الْجُمُعَةَ انْصَرَفَ فَصَلَّى سَجْدَتَيْنِ فِي بَيْتِهِ ثُمَّ قَالَ كَانَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ يَصْنَعُ ذَلِكَ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الصَّلاَةِ بَعْدَ الْجُمُعَةِ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) used to do that.”",
+        "heading": "Chapter: What was narrated concerning Prayer after Friday",
+        "narrator": "It was narrated that when ‘Abdullah bin ‘Umar had prayed Friday, he went and prayed two Rak’ah in his house. Then he said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1130",
+      "inBookRef": "Book 5, Hadith 328",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25485,
+      "hadithNumber": "1131",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الصَّبَّاحِ، أَنْبَأَنَا سُفْيَانُ، عَنْ عَمْرٍو، عَنِ ابْنِ شِهَابٍ، عَنْ سَالِمٍ، عَنْ أَبِيهِ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ كَانَ يُصَلِّي بَعْدَ الْجُمُعَةِ رَكْعَتَيْنِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الصَّلاَةِ بَعْدَ الْجُمُعَةِ"
+      },
+      "english": {
+        "hadith": "It was narrated from Salim, from his father, that the Prophet (ﷺ) used to pray two Rak’ah after Jumu’ah.",
+        "heading": "Chapter: What was narrated concerning Prayer after Friday",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1131",
+      "inBookRef": "Book 5, Hadith 329",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47171,
+      "hadithNumber": "1132",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَأَبُو السَّائِبِ، سَلْمُ بْنُ جُنَادَةَ قَالاَ حَدَّثَنَا عَبْدُ اللَّهِ بْنُ إِدْرِيسَ، عَنْ سُهَيْلِ بْنِ أَبِي صَالِحٍ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِذَا صَلَّيْتُمْ بَعْدَ الْجُمُعَةِ، فَصَلُّوا أَرْبَعًا ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الصَّلاَةِ بَعْدَ الْجُمُعَةِ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) said: ‘If you pray after Friday, then pray four (Rak’ah).’”",
+        "heading": "Chapter: What was narrated concerning Prayer after Friday",
+        "narrator": "It was narrated that Abu Hurairah said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1132",
+      "inBookRef": "Book 5, Hadith 330",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25487,
+      "hadithNumber": "1133",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا حَاتِمُ بْنُ إِسْمَاعِيلَ، ح وَحَدَّثَنَا مُحَمَّدُ بْنُ رُمْحٍ، أَنْبَأَنَا ابْنُ لَهِيعَةَ، جَمِيعًا عَنِ ابْنِ عَجْلاَنَ، عَنْ عَمْرِو بْنِ شُعَيْبٍ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ نَهَى أَنْ يُحَلَّقَ فِي الْمَسْجِدِ يَوْمَ الْجُمُعَةِ قَبْلَ الصَّلاَةِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْحِلَقِ يَوْمَ الْجُمُعَةِ قَبْلَ الصَّلاَةِ وَالاِحْتِبَاءِ وَالإِمَامُ يَخْطُبُ"
+      },
+      "english": {
+        "hadith": "It was narrated from ‘Amr bin Shu’aib, from his father, from his grandfather, that the Messenger of Allah (ﷺ) forbade sitting in circles in the mosque on Fridays before the prayer.",
+        "heading": "Chapter: What was narrated concerning sitting in circles on Fridays before the Prayer, and Ihtiba’ when the Imam is delivering the sermon",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1133",
+      "inBookRef": "Book 5, Hadith 331",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47172,
+      "hadithNumber": "1134",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الْمُصَفَّى الْحِمْصِيُّ، حَدَّثَنَا بَقِيَّةُ، عَنْ عَبْدِ اللَّهِ بْنِ وَاقِدٍ، عَنْ مُحَمَّدِ بْنِ عَجْلاَنَ، عَنْ عَمْرِو بْنِ شُعَيْبٍ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، قَالَ نَهَى رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ عَنْ الاِحْتِبَاءِ يَوْمَ الْجُمُعَةِ - يَعْنِي - وَالإِمَامُ يَخْطُبُ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْحِلَقِ يَوْمَ الْجُمُعَةِ قَبْلَ الصَّلاَةِ وَالاِحْتِبَاءِ وَالإِمَامُ يَخْطُبُ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) forbade Ihtiba’ (sitting with one's thighs gathered up against the stomach while wrapping one's arm or garment around them) on Fridays, meaning, when the Imam is delivering the sermon.”",
+        "heading": "Chapter: What was narrated concerning sitting in circles on Fridays before the Prayer, and Ihtiba’ when the Imam is delivering the sermon",
+        "narrator": "It was narrated from ‘Amr bin Shu’aib, from his father, that his grandfather said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1134",
+      "inBookRef": "Book 5, Hadith 332",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47173,
+      "hadithNumber": "1135",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا يُوسُفُ بْنُ مُوسَى الْقَطَّانُ، حَدَّثَنَا جَرِيرٌ، ح وَحَدَّثَنَا عَبْدُ اللَّهِ بْنُ سَعِيدٍ، حَدَّثَنَا أَبُو خَالِدٍ الأَحْمَرُ، جَمِيعًا عَنْ مُحَمَّدِ بْنِ إِسْحَاقَ، عَنِ الزُّهْرِيِّ، عَنِ السَّائِبِ بْنِ يَزِيدَ، قَالَ مَا كَانَ لِرَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ إِلاَّ مُؤَذِّنٌ وَاحِدٌ. فَإِذَا خَرَجَ أَذَّنَ، وَإِذَا نَزَلَ أَقَامَ. وَأَبُو بَكْرٍ وَعُمَرُ كَذَلِكَ. فَلَمَّا كَانَ عُثْمَانُ، وَكَثُرَ النَّاسُ، زَادَ النِّدَاءَ الثَّالِثَ عَلَى دَارٍ فِي السُّوقِ، يُقَالُ لَهَا الزَّوْرَاءُ. فَإِذَا خَرَجَ أَذَّنَ، وَإِذَا نَزَلَ أَقَامَ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الأَذَانِ يَوْمَ الْجُمُعَةِ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) had only one Mu’adh-dhin. When he came out he would give the Adhan and when he came down (from the pulpit) he would give the Iqamah. Abu Bakr and ‘Umar did likewise, but when ‘Uthman (became caliph) the numbers of people had increased, he added the third call from atop a house in the marketplace that was called Zawra’. When he came out (the Mu’adh-dhin) would call the Adhan, and when he came down from the pulpit, he would call the Iqamah.",
+        "heading": "Chapter: What was narrated concerning the Adhan on Fridays",
+        "narrator": "It was narrated that Sa’ib bin Yazid said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1135",
+      "inBookRef": "Book 5, Hadith 333",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47174,
+      "hadithNumber": "1136",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا الْهَيْثَمُ بْنُ جَمِيلٍ، حَدَّثَنَا ابْنُ الْمُبَارَكِ، عَنْ أَبَانَ بْنِ تَغْلِبَ، عَنْ عَدِيِّ بْنِ ثَابِتٍ، عَنْ أَبِيهِ، قَالَ كَانَ النَّبِيُّ ـ صلى الله عليه وسلم ـ إِذَا قَامَ عَلَى الْمِنْبَرِ اسْتَقْبَلَهُ أَصْحَابُهُ بِوُجُوهِهِمْ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي اسْتِقْبَالِ الإِمَامِ وَهُوَ يَخْطُبُ"
+      },
+      "english": {
+        "hadith": "“When the Prophet (ﷺ) stood on the pulpit, his Companions would turn to face him.”",
+        "heading": "Chapter: What was narrated concerning facing the Imam when he is delivering the sermon",
+        "narrator": "It was narrated from ‘Adi bin Thabit that his father said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1136",
+      "inBookRef": "Book 5, Hadith 334",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47175,
+      "hadithNumber": "1137",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الصَّبَّاحِ، أَنْبَأَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ أَيُّوبَ، عَنْ مُحَمَّدِ بْنِ سِيرِينَ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِنَّ فِي الْجُمُعَةِ سَاعَةً، لاَ يُوَافِقُهَا رَجُلٌ مُسْلِمٌ، قَائِمٌ يُصَلِّي، يَسْأَلُ اللَّهَ فِيهَا خَيْرًا، إِلاَّ أَعْطَاهُ ‏\"‏ ‏.‏ وَقَلَّلَهَا بِيَدِهِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي السَّاعَةِ الَّتِي تُرْجَى فِي الْجُمُعَةِ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) said: ‘On Friday there is a time when no Muslim man happens to stand in prayer at that time, asking Allah for good things, but He will give that to him.” And he gestured with his hand to indicate how short that time is.",
+        "heading": "Chapter: What was narrated concerning the hour that is hoped for on Friday",
+        "narrator": "It was narrated that Abu Hurairah said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1137",
+      "inBookRef": "Book 5, Hadith 335",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47176,
+      "hadithNumber": "1138",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا خَالِدُ بْنُ مَخْلَدٍ، حَدَّثَنَا كَثِيرُ بْنُ عَبْدِ اللَّهِ بْنِ عَمْرِو بْنِ عَوْفٍ الْمُزَنِيُّ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، قَالَ سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ: ‏ \"‏ فِي يَوْمِ الْجُمُعَةِ سَاعَةٌ مِنَ النَّهَارِ، لاَ يَسْأَلُ اللَّهَ فِيهَا الْعَبْدُ شَيْئًا إِلاَّ أُعْطِيَ سُؤْلَهُ ‏\"‏ قِيلَ: أَىُّ سَاعَةٍ؟ قَالَ ‏\"‏ حِينَ تُقَامُ الصَّلاَةُ إِلَى الاِنْصِرَافِ مِنْهَا ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي السَّاعَةِ الَّتِي تُرْجَى فِي الْجُمُعَةِ"
+      },
+      "english": {
+        "hadith": "“I heard the Messenger of Allah (ﷺ) say: ‘On Friday there is a time of the day during which no person asks Allah for something but He will give him what he asks for.’” It was said: ‘When is that time?’ He said: ‘When the Iqamah for prayer (is called), until the prayer ends.’”",
+        "heading": "Chapter: What was narrated concerning the hour that is hoped for on Friday",
+        "narrator": "Kathir bin ‘Abdullah bin ‘Amr bin ‘Awf Al-Muzani narrated from his father, that his grandfather said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1138",
+      "inBookRef": "Book 5, Hadith 336",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47177,
+      "hadithNumber": "1139",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ إِبْرَاهِيمَ الدِّمَشْقِيُّ، حَدَّثَنَا ابْنُ أَبِي فُدَيْكٍ، عَنِ الضَّحَّاكِ بْنِ عُثْمَانَ، عَنْ أَبِي النَّضْرِ، عَنْ أَبِي سَلَمَةَ، عَنْ عَبْدِ اللَّهِ بْنِ سَلاَمٍ، قَالَ قُلْتُ وَرَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ جَالِسٌ إِنَّا لَنَجِدُ فِي كِتَابِ اللَّهِ فِي يَوْمِ الْجُمُعَةِ سَاعَةٌ لاَ يُوَافِقُهَا عَبْدٌ مُؤْمِنٌ يُصَلِّي يَسْأَلُ اللَّهَ فِيهَا شَيْئًا إِلاَّ قَضَى لَهُ حَاجَتَهُ ‏.‏ قَالَ عَبْدُ اللَّهِ فَأَشَارَ إِلَىَّ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ أَوْ بَعْضُ سَاعَةٍ ‏.‏ فَقُلْتُ صَدَقْتَ، أَوْ بَعْضُ سَاعَةٍ ‏.‏ قُلْتُ: أَىُّ سَاعَةٍ هِيَ؟ قَالَ: ‏\"‏ هِيَ آخِرُ سَاعَةٍ مِنْ سَاعَاتِ النَّهَارِ ‏\"‏ قُلْتُ: إِنَّهَا لَيْسَتْ سَاعَةَ صَلاَةٍ ‏.‏ قَالَ: ‏\"‏ بَلَى. إِنَّ الْعَبْدَ الْمُؤْمِنَ إِذَا صَلَّى ثُمَّ جَلَسَ، لاَ يَحْبِسُهُ إِلاَّ الصَّلاَةُ، فَهُوَ فِي صَلاَةٍ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي السَّاعَةِ الَّتِي تُرْجَى فِي الْجُمُعَةِ"
+      },
+      "english": {
+        "hadith": "“I said, when the Messenger of Allah (ﷺ) was sitting: ‘We find in the Book of Allah that on Friday there is an hour when no believing slave performs prayer and asks Allah for anything at that time, but Allah will fulfill his need.’” ‘Abdullah said: “The Messenger of Allah (ﷺ) pointed to me, saying: ‘Or some part of an hour.’ I said: ‘you are right, or some part of an hour.’ I said: ‘What time is that?’ He said: ‘It is the last hours of the day.’ I said: ‘It is not the time of the prayer?’ He said: ‘Yes (it is so), when a believing slave performs prayer and then sits with nothing but the prayer keeping him, he is still in a state of prayer.’”",
+        "heading": "Chapter: What was narrated concerning the hour that is hoped for on Friday",
+        "narrator": "It was narrated that ‘Abdullah bin Salam said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1139",
+      "inBookRef": "Book 5, Hadith 337",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47178,
+      "hadithNumber": "1140",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا إِسْحَاقُ بْنُ سُلَيْمَانَ الرَّازِيُّ، عَنْ مُغِيرَةَ بْنِ زِيَادٍ، عَنْ عَطَاءٍ، عَنْ عَائِشَةَ، قَالَتْ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ مَنْ ثَابَرَ عَلَى ثِنْتَىْ عَشْرَةَ رَكْعَةً مِنَ السُّنَّةِ، بُنِيَ لَهُ بَيْتٌ فِي الْجَنَّةِ. أَرْبَعٍ قَبْلَ الظُّهْرِ، وَرَكْعَتَيْنِ بَعْدَ الظُّهْرِ، وَرَكْعَتَيْنِ بَعْدَ الْمَغْرِبِ، وَرَكْعَتَيْنِ بَعْدَ الْعِشَاءِ، وَرَكْعَتَيْنِ قَبْلَ الْفَجْرِ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي ثِنْتَىْ عَشْرَةَ رَكْعَةً مِنَ السُّنَّةِ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) said: ‘Whoever persists in performing twelve Rak’ah from the Sunnah, a house will be built for him in Paradise: four before the Zuhr, two Rak’ah after Zuhr, two Rak’ah after Maghrib, two Rak’ah after the ‘Isha’ and two Rak’ah before Fajr.’”",
+        "heading": "Chapter: What was narrated concerning twelve Rak’ah from the Sunnah",
+        "narrator": "It was narrated that ‘Aishah said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1140",
+      "inBookRef": "Book 5, Hadith 338",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47179,
+      "hadithNumber": "1141",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا يَزِيدُ بْنُ هَارُونَ، أَنْبَأَنَا إِسْمَاعِيلُ بْنُ أَبِي خَالِدٍ، عَنِ الْمُسَيَّبِ بْنِ رَافِعٍ، عَنْ عَنْبَسَةَ بْنِ أَبِي سُفْيَانَ، عَنْ أُمِّ حَبِيبَةَ بِنْتِ أَبِي سُفْيَانَ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ مَنْ صَلَّى فِي يَوْمٍ وَلَيْلَةٍ ثِنْتَىْ عَشْرَةَ رَكْعَةً، بُنِيَ لَهُ بَيْتٌ فِي الْجَنَّةِ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي ثِنْتَىْ عَشْرَةَ رَكْعَةً مِنَ السُّنَّةِ"
+      },
+      "english": {
+        "hadith": "“Whoever performs twelve Rak’ah (of Sunnah) during the day and night, a house will be built for him in Paradise.”",
+        "heading": "Chapter: What was narrated concerning twelve Rak’ah from the Sunnah",
+        "narrator": "It was narrated from Umm Habibah bint Abi Sufyan that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1141",
+      "inBookRef": "Book 5, Hadith 339",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47180,
+      "hadithNumber": "1142",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا مُحَمَّدُ بْنُ سُلَيْمَانَ بْنِ الأَصْبَهَانِيِّ، عَنْ سُهَيْلٍ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ مَنْ صَلَّى فِي يَوْمٍ ثِنْتَىْ عَشْرَةَ رَكْعَةً بُنِيَ لَهُ بَيْتٌ فِي الْجَنَّةِ رَكْعَتَيْنِ قَبْلَ الْفَجْرِ وَرَكْعَتَيْنِ قَبْلَ الظُّهْرِ وَرَكْعَتَيْنِ بَعْدَ الظُّهْرِ وَرَكْعَتَيْنِ - أَظُنُّهُ قَالَ - قَبْلَ الْعَصْرِ وَرَكْعَتَيْنِ بَعْدَ الْمَغْرِبِ - أَظُنُّهُ قَالَ - وَرَكْعَتَيْنِ بَعْدَ الْعِشَاءِ الآخِرَةِ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي ثِنْتَىْ عَشْرَةَ رَكْعَةً مِنَ السُّنَّةِ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) said: ‘Whoever performs twelve Rak’ah (of Sunnah) each day, a house will be built for him in Paradise: two Rak’ah before Fajr, two Rak’ah before the Zuhr, two Rak’ah after the Zuhr, two Rak’ah, I think he said, before ‘Asr, two Rak’ah after Maghrib, and I think he said two Rak’ah after the ‘Isha’.’”",
+        "heading": "Chapter: What was narrated concerning twelve Rak’ah from the Sunnah",
+        "narrator": "It was narrated that Abu Hurairah said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1142",
+      "inBookRef": "Book 5, Hadith 340",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25497,
+      "hadithNumber": "1143",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ عَمْرِو بْنِ دِينَارٍ، عَنِ ابْنِ عُمَرَ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ كَانَ إِذَا أَضَاءَ الْفَجْرُ صَلَّى رَكْعَتَيْنِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الرَّكْعَتَيْنِ قَبْلَ الْفَجْرِ"
+      },
+      "english": {
+        "hadith": "It was narrated from Ibn ‘Umar that when the dawn illuminated, the Prophet (ﷺ) would pray two Rak’ah.",
+        "heading": "Chapter: What was narrated concerning two Rak’ah before Fajr",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1143",
+      "inBookRef": "Book 5, Hadith 341",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47181,
+      "hadithNumber": "1144",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَحْمَدُ بْنُ عَبْدَةَ، أَنْبَأَنَا حَمَّادُ بْنُ زَيْدٍ، عَنْ أَنَسِ بْنِ سِيرِينَ، عَنِ ابْنِ عُمَرَ، قَالَ كَانَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ يُصَلِّي الرَّكْعَتَيْنِ قَبْلَ الْغَدَاةِ كَأَنَّ الأَذَانَ بِأُذُنَيْهِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الرَّكْعَتَيْنِ قَبْلَ الْفَجْرِ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) used to pray two Rak’ah before the morning (prayer), as if the Adhan were in his ears. (i.e., he would pray them briefly).",
+        "heading": "Chapter: What was narrated concerning two Rak’ah before Fajr",
+        "narrator": "It was narrated that Ibn ‘Umar said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1144",
+      "inBookRef": "Book 5, Hadith 342",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25499,
+      "hadithNumber": "1145",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ رُمْحٍ، أَنْبَأَنَا اللَّيْثُ بْنُ سَعْدٍ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، عَنْ حَفْصَةَ بِنْتِ عُمَرَ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ كَانَ إِذَا نُودِيَ لِصَلاَةِ الصُّبْحِ رَكَعَ رَكْعَتَيْنِ خَفِيفَتَيْنِ قَبْلَ أَنْ يَقُومَ إِلَى الصَّلاَةِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الرَّكْعَتَيْنِ قَبْلَ الْفَجْرِ"
+      },
+      "english": {
+        "hadith": "It was narrated from Hafsah bint ‘Umar that when the call for the Subh prayer was given, the Messenger of Allah (ﷺ) would pray two short Rak’ah before going to the prayer.",
+        "heading": "Chapter: What was narrated concerning two Rak’ah before Fajr",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1145",
+      "inBookRef": "Book 5, Hadith 343",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47182,
+      "hadithNumber": "1146",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَبُو الأَحْوَصِ، عَنْ أَبِي إِسْحَاقَ، عَنِ الأَسْوَدِ، عَنْ عَائِشَةَ، قَالَتْ كَانَ النَّبِيُّ ـ صلى الله عليه وسلم ـ إِذَا تَوَضَّأَ صَلَّى رَكْعَتَيْنِ ثُمَّ خَرَجَ إِلَى الصَّلاَةِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الرَّكْعَتَيْنِ قَبْلَ الْفَجْرِ"
+      },
+      "english": {
+        "hadith": "“When he performed ablution the Prophet (ﷺ) would pray two (short) Rak’ah and then go out for the prayer.”",
+        "heading": "Chapter: What was narrated concerning two Rak’ah before Fajr",
+        "narrator": "It was narrated that ‘Aishah said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1146",
+      "inBookRef": "Book 5, Hadith 344",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47183,
+      "hadithNumber": "1147",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا الْخَلِيلُ بْنُ عَمْرٍو أَبُو عَمْرٍو، حَدَّثَنَا شَرِيكٌ، عَنْ أَبِي إِسْحَاقَ، عَنِ الْحَارِثِ، عَنْ عَلِيٍّ، قَالَ كَانَ النَّبِيُّ ـ صلى الله عليه وسلم ـ يُصَلِّي الرَّكْعَتَيْنِ عِنْدَ الإِقَامَةِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الرَّكْعَتَيْنِ قَبْلَ الْفَجْرِ"
+      },
+      "english": {
+        "hadith": "“The Prophet (ﷺ) used to perform two Rak’ah at the time of the Iqamah.”",
+        "heading": "Chapter: What was narrated concerning two Rak’ah before Fajr",
+        "narrator": "It was narrated that ‘Ali said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1147",
+      "inBookRef": "Book 5, Hadith 345",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47184,
+      "hadithNumber": "1148",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ إِبْرَاهِيمَ الدِّمَشْقِيُّ، وَيَعْقُوبُ بْنُ حُمَيْدِ بْنِ كَاسِبٍ، قَالاَ حَدَّثَنَا مَرْوَانُ بْنُ مُعَاوِيَةَ، عَنْ يَزِيدَ بْنِ كَيْسَانَ، عَنْ أَبِي حَازِمٍ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ قَرَأَ فِي الرَّكْعَتَيْنِ قَبْلَ الْفَجْرِ ‏‏{قُلْ يَا أَيُّهَا الْكَافِرُونَ‏}‏ وَ ‏‏{قُلْ هُوَ اللَّهُ أَحَدٌ‏}‏",
+        "heading": "باب مَا جَاءَ فِيمَا يَقْرَأُ فِي الرَّكْعَتَيْنِ قَبْلَ الْفَجْرِ"
+      },
+      "english": {
+        "hadith": "“Say: ‘O you disbelievers!” [Al-Kafirun (109)] and “Say: Allah is One.” [Al-Ikhlas (112)]",
+        "heading": "Chapter: What was narrated concerning what is to be recited in the two Rak’ah before Fajr",
+        "narrator": "It was narrated from Abu Hurairah that in the two Rak’ah before the Fajr, the Prophet (ﷺ) used to recite:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1148",
+      "inBookRef": "Book 5, Hadith 346",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47185,
+      "hadithNumber": "1149",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَحْمَدُ بْنُ سِنَانٍ، وَمُحَمَّدُ بْنُ عَبَادَةَ الْوَاسِطِيَّانِ، قَالاَ حَدَّثَنَا أَبُو أَحْمَدَ، حَدَّثَنَا سُفْيَانُ، عَنْ أَبِي إِسْحَاقَ، عَنْ مُجَاهِدٍ، عَنِ ابْنِ عُمَرَ، قَالَ رَمَقْتُ النَّبِيَّ ـ صلى الله عليه وسلم ـ شَهْرًا فَكَانَ يَقْرَأُ فِي الرَّكْعَتَيْنِ قَبْلَ الْفَجْرِ ‏‏{قُلْ يَا أَيُّهَا الْكَافِرُونَ}‏ وَ ‏‏{قُلْ هُوَ اللَّهُ أَحَدٌ}‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِيمَا يَقْرَأُ فِي الرَّكْعَتَيْنِ قَبْلَ الْفَجْرِ"
+      },
+      "english": {
+        "hadith": "“I watched the Prophet (ﷺ) for a month, and in the two Rak’ah before Fajr he used to recite: “Say: O you disbelievers!” [Al-Kafirun (109)] and “Say: Allah is One.” [Al- Ikhlas (112)]",
+        "heading": "Chapter: What was narrated concerning what is to be recited in the two Rak’ah before Fajr",
+        "narrator": "It was narrated that Ibn ‘Umar said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1149",
+      "inBookRef": "Book 5, Hadith 347",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47186,
+      "hadithNumber": "1150",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا يَزِيدُ بْنُ هَارُونَ، حَدَّثَنَا الْجُرَيْرِيُّ، عَنْ عَبْدِ اللَّهِ بْنِ شَقِيقٍ، عَنْ عَائِشَةَ، قَالَتْ كَانَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ يُصَلِّي رَكْعَتَيْنِ قَبْلَ الْفَجْرِ وَكَانَ يَقُولُ ‏\"‏ نِعْمَ السُّورَتَانِ هُمَا يُقْرَأُ بِهِمَا فِي رَكْعَتَىِ الْفَجْرِ ‏‏{قُلْ هُوَ اللَّهُ أَحَدٌ‏}‏ وَ ‏‏{قُلْ يَا أَيُّهَا الْكَافِرُونَ}‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِيمَا يَقْرَأُ فِي الرَّكْعَتَيْنِ قَبْلَ الْفَجْرِ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) used to perform two Rak’ah before Fajr, and he used to say: ‘The best two Surah to recite in the two Rak’ah of Fajr are: “Say: Allah is One” [Al-Ikhlas (112)] and “Say: O you disbelievers.” [Al-Kafirun (109)]",
+        "heading": "Chapter: What was narrated concerning what is to be recited in the two Rak’ah before Fajr",
+        "narrator": "It was narrated that ‘Aishah said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1150",
+      "inBookRef": "Book 5, Hadith 348",
+      "gradeArabic": ""
+    }
+  ]
+}

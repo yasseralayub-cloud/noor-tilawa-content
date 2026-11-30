@@ -1,0 +1,65 @@
+{
+  "book": {
+    "slug": "shamail",
+    "name": "Ash-Shama'il Al-Muhammadiyah",
+    "arabicName": "الشمائل المحمدية",
+    "languagePair": "arabic_english",
+    "hadithCount": 402
+  },
+  "page": 9,
+  "perPage": 50,
+  "total": 402,
+  "totalPages": 9,
+  "hadiths": [
+    {
+      "id": 401,
+      "hadithNumber": "416",
+      "chapterId": "56",
+      "bookSlug": "shamail",
+      "arabic": {
+        "hadith": "حدثنا محمد بن علي، قال سمعت أبي يقول‏:‏ قال عبد الله ابن المبارك‏:‏ إذا ابتليت بالقضاء فعليك بالأثر‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "“If you are afflicted with the responsibility of judgeship, you must follow the [Prophetic] tradition [al-athar]!”",
+        "heading": "",
+        "narrator": "Abdu llah ibn al-Mubarak said:"
+      },
+      "chapter": {
+        "number": "56",
+        "arabic": "باب ماجاء في رؤية رسول الله صلى الله عليه وسلم",
+        "english": "The Seeing Of Rasoolullah In a Dream"
+      },
+      "grading": "Sahih Isnād (Zubair `Aliza'i)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Ash-Shama'il Al-Muhammadiyah 416",
+      "inBookRef": "Book 56, Hadith 10",
+      "gradeArabic": ""
+    },
+    {
+      "id": 402,
+      "hadithNumber": "417",
+      "chapterId": "56",
+      "bookSlug": "shamail",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَلِيٍّ ، قَالَ : حَدَّثَنَا النَّضْرُ بْنُ شُمَيْلٍ ، قَالَ : أَنْبَأَنَا ابْنُ عَوْنٍ ، عَنِ ابْنِ سِيرِينَ ، قَالَ : \" هَذَا الْحَدِيثُ دِينٌ ، فَانْظُرُوا عَمَّنْ تَأَخُذُونَ دِينَكُمْ \" .",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "\"This tradition [hadith] is religion, so consider from whom you accept your religion.”",
+        "heading": "",
+        "narrator": "Ibn Sirin said:"
+      },
+      "chapter": {
+        "number": "56",
+        "arabic": "باب ماجاء في رؤية رسول الله صلى الله عليه وسلم",
+        "english": "The Seeing Of Rasoolullah In a Dream"
+      },
+      "grading": "Sahih Isnād (Zubair `Aliza'i)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Ash-Shama'il Al-Muhammadiyah 417",
+      "inBookRef": "Book 56, Hadith 11",
+      "gradeArabic": ""
+    }
+  ]
+}

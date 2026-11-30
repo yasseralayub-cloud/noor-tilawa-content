@@ -1,0 +1,1265 @@
+{
+  "book": {
+    "slug": "ibnmajah",
+    "name": "Sunan Ibn Majah",
+    "arabicName": "سنن ابن ماجه",
+    "languagePair": "arabic_english",
+    "hadithCount": 4345
+  },
+  "page": 46,
+  "perPage": 50,
+  "total": 4345,
+  "totalPages": 87,
+  "hadiths": [
+    {
+      "id": 48152,
+      "hadithNumber": "2251",
+      "chapterId": "12",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا عَبَّادُ بْنُ لَيْثٍ، صَاحِبُ الْكَرَابِيسِيِّ حَدَّثَنَا عَبْدُ الْمَجِيدِ بْنُ وَهْبٍ، قَالَ قَالَ لِي الْعَدَّاءُ بْنُ خَالِدِ بْنِ هَوْذَةَ أَلاَ نُقْرِئُكَ كِتَابًا كَتَبَهُ لِي رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏.‏ قَالَ قُلْتُ بَلَى ‏.‏ فَأَخْرَجَ لِي كِتَابًا فَإِذَا فِيهِ ‏\"‏ هَذَا مَا اشْتَرَى الْعَدَّاءُ بْنُ خَالِدِ بْنِ هَوْذَةَ مِنْ مُحَمَّدٍ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ اشْتَرَى مِنْهُ عَبْدًا أَوْ أَمَةً لاَ دَاءَ وَلاَ غَائِلَةَ وَلاَ خِبْثَةَ بَيْعَ الْمُسْلِمِ لِلْمُسْلِمِ ‏\"‏ ‏.‏",
+        "heading": "باب شِرَاءِ الرَّقِيقِ"
+      },
+      "english": {
+        "hadith": "\"Adda' bin Khalid bin Hawdhah said to me: 'Shall I not read to you a letter that the Messenger of Allah (ﷺ), wrote to me?' I said: 'Yes.' So he took out a letter. In it was: 'This is what 'Adda' bin Khalid bin Hawdhah bought [from] Muhammad the Messenger of Allah (ﷺ) He bought from him a slave' or 'a female slave, having no ailments, nor being a runaway, not having any malicious behavior. Sold by a Muslim to a Muslim.'\"",
+        "heading": "Chapter: Buying Slaves",
+        "narrator": "It was narrated that 'Abdul-Majid bin Wahb said:"
+      },
+      "chapter": {
+        "number": "12",
+        "arabic": "كتاب التجارات",
+        "english": "The Chapters on Business Transactions"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2251",
+      "inBookRef": "Book 12, Hadith 115",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48153,
+      "hadithNumber": "2252",
+      "chapterId": "12",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ سَعِيدٍ، حَدَّثَنَا أَبُو خَالِدٍ الأَحْمَرُ، عَنِ ابْنِ عَجْلاَنَ، عَنْ عَمْرِو بْنِ شُعَيْبٍ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِذَا اشْتَرَى أَحَدُكُمُ الْجَارِيَةَ فَلْيَقُلِ اللَّهُمَّ إِنِّي أَسْأَلُكَ خَيْرَهَا وَخَيْرَ مَا جَبَلْتَهَا عَلَيْهِ وَأَعُوذُ بِكَ مِنْ شَرِّهَا وَشَرِّ مَا جَبَلْتَهَا عَلَيْهِ وَلْيَدْعُ بِالْبَرَكَةِ وَإِذَا اشْتَرَى أَحَدُكُمْ بَعِيرًا فَلْيَأْخُذْ بِذِرْوَةِ سَنَامِهِ وَلْيَدْعُ بِالْبَرَكَةِ وَلْيَقُلْ مِثْلَ ذَلِكَ ‏\"‏ ‏.‏",
+        "heading": "باب شِرَاءِ الرَّقِيقِ"
+      },
+      "english": {
+        "hadith": "\"When anyone of you buys a slave woman let him say: 'Allahumma inni as'aluka khairaha wa khaira ma jabaltaha alaihi, wa a'udhu bika min sharriha wa sharri ma jabaltaha alaihi (O Allah, I ask You for the goodness within her and the goodness that You have made her inclined towards, and I seek refuge with You from the evil within her and the evil that You have made her inclined towards).' And he should pray for blessing. And if anyone of you buys a camel then he should take hold of its hump and pray for. blessing and say similar words.\"",
+        "heading": "Chapter: Buying Slaves",
+        "narrator": "It was narrated from 'Amr bin Shu'aib from his father that his grandfather told that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "12",
+        "arabic": "كتاب التجارات",
+        "english": "The Chapters on Business Transactions"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2252",
+      "inBookRef": "Book 12, Hadith 116",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48154,
+      "hadithNumber": "2253",
+      "chapterId": "12",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَعَلِيُّ بْنُ مُحَمَّدٍ، وَهِشَامُ بْنُ عَمَّارٍ، وَنَصْرُ بْنُ عَلِيٍّ، وَمُحَمَّدُ بْنُ الصَّبَّاحِ، قَالُوا حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنِ الزُّهْرِيِّ، عَنْ مَالِكِ بْنِ أَوْسِ بْنِ الْحَدَثَانِ النَّصْرِيِّ، قَالَ سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ، يَقُولُ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ الذَّهَبُ بِالذَّهَبِ رِبًا إِلاَّ هَاءَ وَهَاءَ وَالْبُرُّ بِالْبُرِّ رِبًا إِلاَّ هَاءَ وَهَاءَ وَالشَّعِيرُ بِالشَّعِيرِ رِبًا إِلاَّ هَاءَ وَهَاءَ وَالتَّمْرُ بِالتَّمْرِ رِبًا إِلاَّ هَاءَ وَهَاءَ ‏\"‏ ‏.‏",
+        "heading": "باب الصَّرْفِ وَمَا لاَ يَجُوزُ مُتَفَاضِلاً يَدًا بِيَدٍ"
+      },
+      "english": {
+        "hadith": "\"I heard 'Umar bin Al-Khattab say: 'The Messenger of Allah (ﷺ) said: \"Exchanging gold for gold is usury unless it is done on the spot. (Exchanging) wheat for wheat is usury, unless it is done on the spot. (Exchanging) barley for barley is usury unless it is done on the spot. (Exchanging) dates for dates is usury, unless it is done on the spot.\"",
+        "heading": "Chapter: Bartering And Excesses Not Permitted In Hand-To-Hand Exchange",
+        "narrator": "It was narrated that Malik bin Aws bin Hadathan Nasri said:"
+      },
+      "chapter": {
+        "number": "12",
+        "arabic": "كتاب التجارات",
+        "english": "The Chapters on Business Transactions"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2253",
+      "inBookRef": "Book 12, Hadith 117",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26608,
+      "hadithNumber": "2254",
+      "chapterId": "12",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا حُمَيْدُ بْنُ مَسْعَدَةَ، حَدَّثَنَا يَزِيدُ بْنُ زُرَيْعٍ، ح وَحَدَّثَنَا مُحَمَّدُ بْنُ خَالِدِ بْنِ خِدَاشٍ، حَدَّثَنَا إِسْمَاعِيلُ ابْنُ عُلَيَّةَ، قَالاَ حَدَّثَنَا سَلَمَةُ بْنُ عَلْقَمَةَ التَّمِيمِيُّ، حَدَّثَنَا مُحَمَّدُ بْنُ سِيرِينَ، أَنَّ مُسْلِمَ بْنَ يَسَارٍ، وَعَبْدَ اللَّهِ بْنَ عُبَيْدٍ، حَدَّثَاهُ قَالاَ، جَمَعَ الْمَنْزِلُ بَيْنَ عُبَادَةَ بْنِ الصَّامِتِ وَمُعَاوِيَةَ إِمَّا فِي كَنِيسَةٍ وَإِمَّا فِي بِيعَةٍ فَحَدَّثَهُمْ عُبَادَةُ بْنُ الصَّامِتِ فَقَالَ نَهَانَا رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ عَنْ بَيْعِ الْوَرِقِ بِالْوَرِقِ وَالذَّهَبِ بِالذَّهَبِ وَالْبُرِّ بِالْبُرِّ وَالشَّعِيرِ بِالشَّعِيرِ وَالتَّمْرِ بِالتَّمْرِ - قَالَ أَحَدُهُمَا وَالْمِلْحِ بِالْمِلْحِ وَلَمْ يَقُلْهُ الآخَرُ - وَأَمَرَنَا أَنْ نَبِيعَ الْبُرَّ بِالشَّعِيرِ وَالشَّعِيرَ بِالْبُرِّ يَدًا بِيَدٍ كَيْفَ شِئْنَا ‏.‏",
+        "heading": "باب الصَّرْفِ وَمَا لاَ يَجُوزُ مُتَفَاضِلاً يَدًا بِيَدٍ"
+      },
+      "english": {
+        "hadith": "\"Ubadah bin Samit and Mu'awiyah happened to meet, either in a church or in a synagogue. 'Ubadah bin Samit narrated to them and said: 'The Messenger of Allah (ﷺ) forbade us from selling silver for silver, gold for gold, wheat for wheat, barley for barley, and dates for dates.'I one of them said: \"And salt for salt,\" but the other did not say it. \"And he commanded us to sell wheat for barley, or barley for wheat, hand-to-hand, however we wished.\"",
+        "heading": "Chapter: Bartering And Excesses Not Permitted In Hand-To-Hand Exchange",
+        "narrator": "Muslim bin Yasar and 'Abdullah bin 'Ubaid said :"
+      },
+      "chapter": {
+        "number": "12",
+        "arabic": "كتاب التجارات",
+        "english": "The Chapters on Business Transactions"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2254",
+      "inBookRef": "Book 12, Hadith 118",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48155,
+      "hadithNumber": "2255",
+      "chapterId": "12",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا يَعْلَى بْنُ عُبَيْدٍ، حَدَّثَنَا فُضَيْلُ بْنُ غَزْوَانَ، عَنِ ابْنِ أَبِي نُعْمٍ، عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ الْفِضَّةُ بِالْفِضَّةِ وَالذَّهَبُ بِالذَّهَبِ وَالشَّعِيرُ بِالشَّعِيرِ وَالْحِنْطَةُ بِالْحِنْطَةِ مِثْلاً بِمِثْلٍ ‏\"‏ ‏.‏",
+        "heading": "باب الصَّرْفِ وَمَا لاَ يَجُوزُ مُتَفَاضِلاً يَدًا بِيَدٍ"
+      },
+      "english": {
+        "hadith": "'(Sell) silver for silver, gold for gold, barley for barley, wheat for wheat, like for like.\"",
+        "heading": "Chapter: Bartering And Excesses Not Permitted In Hand-To-Hand Exchange",
+        "narrator": "It was narrated from Abu Hurairah that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "12",
+        "arabic": "كتاب التجارات",
+        "english": "The Chapters on Business Transactions"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2255",
+      "inBookRef": "Book 12, Hadith 119",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48156,
+      "hadithNumber": "2256",
+      "chapterId": "12",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا عَبْدَةُ بْنُ سُلَيْمَانَ، عَنْ مُحَمَّدِ بْنِ عَمْرٍو، عَنْ أَبِي سَلَمَةَ، عَنْ أَبِي سَعِيدٍ، قَالَ كَانَ النَّبِيُّ ـ صلى الله عليه وسلم ـ يَرْزُقُنَا تَمْرًا مِنْ تَمْرِ الْجَمْعِ فَنَسْتَبْدِلُ بِهِ تَمْرًا هُوَ أَطْيَبُ مِنْهُ وَنَزِيدُ فِي السِّعْرِ فَقَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ لاَ يَصْلُحُ صَاعُ تَمْرٍ بِصَاعَيْنِ وَلاَ دِرْهَمٌ بِدِرْهَمَيْنِ وَالدِّرْهَمُ بِالدِّرْهَمِ وَالدِّينَارُ بِالدِّينَارِ لاَ فَضْلَ بَيْنَهُمَا إِلاَّ وَزْنًا ‏\"‏ ‏.‏",
+        "heading": "باب الصَّرْفِ وَمَا لاَ يَجُوزُ مُتَفَاضِلاً يَدًا بِيَدٍ"
+      },
+      "english": {
+        "hadith": "“The Prophet used to give us dates from the collection (mixed) [1] dates, and we would exchange them for dates that were better, and we add to the price. [2] The Messenger of Allah said: ‘It is not right to give one Sa of dates for two Sa, nor one Dirham for two Dirham. A Dirham for a Dirham and a Dinar for a Dinar is allowed: the only difference between them is in weight (i.e., the weight must be equal.)’” Sahih",
+        "heading": "Chapter: Bartering And Excesses Not Permitted In Hand-To-Hand Exchange",
+        "narrator": "It was narrated that Abu Sa’eed said:"
+      },
+      "chapter": {
+        "number": "12",
+        "arabic": "كتاب التجارات",
+        "english": "The Chapters on Business Transactions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2256",
+      "inBookRef": "Book 12, Hadith 120",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48157,
+      "hadithNumber": "2257",
+      "chapterId": "12",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الصَّبَّاحِ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ عَمْرِو بْنِ دِينَارٍ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ سَمِعْتُ أَبَا سَعِيدٍ الْخُدْرِيَّ، يَقُولُ الدِّرْهَمُ بِالدِّرْهَمِ وَالدِّينَارُ بِالدِّينَارِ ‏.‏ فَقُلْتُ إِنِّي سَمِعْتُ ابْنَ عَبَّاسٍ يَقُولُ غَيْرَ ذَلِكَ ‏.‏ قَالَ أَمَا إِنِّي لَقِيتُ ابْنَ عَبَّاسٍ فَقُلْتُ أَخْبِرْنِي عَنْ هَذَا الَّذِي تَقُولُ فِي الصَّرْفِ أَشَىْءٌ سَمِعْتَهُ مِنْ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ أَمْ شَىْءٌ وَجَدْتَهُ فِي كِتَابِ اللَّهِ ‏.‏ فَقَالَ مَا وَجَدْتُهُ فِي كِتَابِ اللَّهِ وَلاَ سَمِعْتُهُ مِنْ رَسُولِ اللَّهِ وَلَكِنْ أَخْبَرَنِي أُسَامَةُ بْنُ زَيْدٍ أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ إِنَّمَا الرِّبَا فِي النَّسِيئَةِ ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ قَالَ لاَ رِبَا إِلاَّ فِي النَّسِيئَةِ"
+      },
+      "english": {
+        "hadith": "\"I heard Abu Saeed Al-Khudri say: 'A Dirham for a Dirham and a Dinar for a Dinar.' So I said: 'I heard Ibn 'Abbas say something other than that.' He said: 'But I met Ibn 'Abbas and said: \"Tell me about what you say concerning exchange is it something that you heard from the Messenger of Allah (ﷺ) or something that You found in the Book of Allah?\" He said: \"I did not find it in the Book of Allah, and I did not hear it from the Messenger of Allah; rather Usamah bin Zaid told me that the Messenger of Allah (ﷺ) said: \"Usury is only in credit.\"[1]",
+        "heading": "Chapter: One Who Says That There Is No Usury Except In Credit",
+        "narrator": "It was narrated that Abu Hurairah said:"
+      },
+      "chapter": {
+        "number": "12",
+        "arabic": "كتاب التجارات",
+        "english": "The Chapters on Business Transactions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2257",
+      "inBookRef": "Book 12, Hadith 121",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26612,
+      "hadithNumber": "2258",
+      "chapterId": "12",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَحْمَدُ بْنُ عَبْدَةَ، أَنْبَأَنَا حَمَّادُ بْنُ زَيْدٍ، عَنْ سُلَيْمَانَ بْنِ عَلِيٍّ الرِّبْعِيِّ، عَنْ أَبِي الْجَوْزَاءِ، قَالَ سَمِعْتُهُ يَأْمُرُ، بِالصَّرْفِ - يَعْنِي ابْنَ عَبَّاسٍ - وَيُحَدَّثُ ذَلِكَ عَنْهُ ثُمَّ بَلَغَنِي أَنَّهُ رَجَعَ عَنْ ذَلِكَ فَلَقِيتُهُ بِمَكَّةَ فَقُلْتُ إِنَّهُ بَلَغَنِي أَنَّكَ رَجَعْتَ ‏.‏ قَالَ نَعَمْ إِنَّمَا كَانَ ذَلِكَ رَأْيًا مِنِّي وَهَذَا أَبُو سَعِيدٍ يُحَدِّثُ عَنْ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ أَنَّهُ نَهَى عَنِ الصَّرْفِ ‏.‏",
+        "heading": "باب مَنْ قَالَ لاَ رِبَا إِلاَّ فِي النَّسِيئَةِ"
+      },
+      "english": {
+        "hadith": "\"I heard him meaning Ibn 'Abbas allowing exchange (of Dirhams for Dirham etc., if extra was given) and that was narrated from him. Then I heard that he has taken back this opinion. I met him in Makkah and said: 'I heard that you had taken back (your opinion).' He said: 'Yes. That was just my own opinion, but Abu Sa'eed narrated from the Messenger of Allah (ﷺ) that he forbade exchange (of like items if extra is given).\"'",
+        "heading": "Chapter: One Who Says That There Is No Usury Except In Credit",
+        "narrator": "It was narrated that Abu Jawza' said:"
+      },
+      "chapter": {
+        "number": "12",
+        "arabic": "كتاب التجارات",
+        "english": "The Chapters on Business Transactions"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2258",
+      "inBookRef": "Book 12, Hadith 122",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48158,
+      "hadithNumber": "2259",
+      "chapterId": "12",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنِ الزُّهْرِيِّ، سَمِعَ مَالِكَ بْنَ أَوْسِ بْنِ الْحَدَثَانِ، يَقُولُ سَمِعْتُ عُمَرَ، يَقُولُ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ الذَّهَبُ بِالْوَرِقِ رِبًا إِلاَّ هَاءَ وَهَاءَ ‏\" ‏ ‏.‏ قَالَ أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ سَمِعْتُ سُفْيَانَ يَقُولُ الذَّهَبُ بِالْوَرِقِ احْفَظُوا ‏.‏",
+        "heading": "باب صَرْفِ الذَّهَبِ بِالْوَرِقِ"
+      },
+      "english": {
+        "hadith": "\"I heard 'Umar say: \"The Messenger of Allah (ﷺ), said: 'Gold for silver is usury, unless it is exchanged on the spot.\"' (Sahih) Abu Bakr bin Abu-Shaibah said: \"I heard sufyan saying: 'Gold for silver.\" memorize (this).",
+        "heading": "Chapter: Exchanging Gold For Silver",
+        "narrator": "It was narrated that Zuhri heard Malik bin Aws bin Hadathan say:"
+      },
+      "chapter": {
+        "number": "12",
+        "arabic": "كتاب التجارات",
+        "english": "The Chapters on Business Transactions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2259",
+      "inBookRef": "Book 12, Hadith 123",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26614,
+      "hadithNumber": "2260",
+      "chapterId": "12",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ رُمْحٍ، أَنْبَأَنَا اللَّيْثُ بْنُ سَعْدٍ، عَنِ ابْنِ شِهَابٍ، عَنْ مَالِكِ بْنِ أَوْسِ بْنِ الْحَدَثَانِ، قَالَ أَقْبَلْتُ أَقُولُ مَنْ يَصْطَرِفُ الدَّرَاهِمَ فَقَالَ طَلْحَةُ بْنُ عُبَيْدِ اللَّهِ وَهُوَ عِنْدَ عُمَرَ بْنِ الْخَطَّابِ أَرِنَا ذَهَبَكَ ثُمَّ ائْتِنَا إِذَا جَاءَ خَازِنُنَا نُعْطِكَ وَرِقَكَ ‏.‏ فَقَالَ عُمَرُ كَلاَّ وَاللَّهِ لَتُعْطِيَنَّهُ وَرِقَهُ أَوْ لَتَرُدَّنَّ إِلَيْهِ ذَهَبَهُ فَإِنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ الْوَرِقُ بِالذَّهَبِ رِبًا إِلاَّ هَاءَ وَهَاءَ ‏\"‏ ‏.‏",
+        "heading": "باب صَرْفِ الذَّهَبِ بِالْوَرِقِ"
+      },
+      "english": {
+        "hadith": "\"I came saying. 'Who will exchange Dirham?' Talhah bin 'Ubaidullah, who was with 'Umar bin Khattab, said: 'Show us your gold, then come to us; when our treasure comes, we will give you your silver.' 'Umar said: 'No, by Allah, you will give him silver (now), or give him back his gold, for the Messenger of Allah (ﷺ) said: \"Silver for gold is usury, unless it is exchanged on the spot.\"'",
+        "heading": "Chapter: Exchanging Gold For Silver",
+        "narrator": "It was narrated that Malik bin Aws bin Hadathan said:"
+      },
+      "chapter": {
+        "number": "12",
+        "arabic": "كتاب التجارات",
+        "english": "The Chapters on Business Transactions"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2260",
+      "inBookRef": "Book 12, Hadith 124",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48159,
+      "hadithNumber": "2261",
+      "chapterId": "12",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو إِسْحَاقَ الشَّافِعِيُّ، إِبْرَاهِيمُ بْنُ مُحَمَّدِ بْنِ الْعَبَّاسِ حَدَّثَنِي أَبِي، عَنْ أَبِيهِ الْعَبَّاسِ بْنِ عُثْمَانَ بْنِ شَافِعٍ، عَنْ عُمَرَ بْنِ مُحَمَّدِ بْنِ عَلِيِّ بْنِ أَبِي طَالِبٍ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ الدِّينَارُ بِالدِّينَارِ وَالدِّرْهَمُ بِالدِّرْهَمِ لاَ فَضْلَ بَيْنَهُمَا فَمَنْ كَانَتْ لَهُ حَاجَةٌ بِوَرِقٍ فَلْيَصْطَرِفْهَا بِذَهَبٍ وَمَنْ كَانَتْ لَهُ حَاجَةٌ بِذَهَبٍ فَلْيَصْطَرِفْهَا بِالْوَرِقِ وَالصَّرْفُ هَاءَ وَهَاءَ ‏\"‏ ‏.‏",
+        "heading": "باب صَرْفِ الذَّهَبِ بِالْوَرِقِ"
+      },
+      "english": {
+        "hadith": "'The Messenger of Allah (ﷺ) said: 'Dinar for Dinar, Dirham for Dirham, with no increase between them. Whoever has need of silver, let him trade gold for it, and whoever has need of gold, let him trade silver for it, and let the transaction be done on the spot.\"'",
+        "heading": "Chapter: Exchanging Gold For Silver",
+        "narrator": "It was narrated from Umar bin Muhammad bin 'Ali bin abi Talib, from his father, that his grandfather said:"
+      },
+      "chapter": {
+        "number": "12",
+        "arabic": "كتاب التجارات",
+        "english": "The Chapters on Business Transactions"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2261",
+      "inBookRef": "Book 12, Hadith 125",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26616,
+      "hadithNumber": "2262",
+      "chapterId": "12",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا إِسْحَاقُ بْنُ إِبْرَاهِيمَ بْنِ حَبِيبٍ، وَسُفْيَانُ بْنُ وَكِيعٍ، وَمُحَمَّدُ بْنُ عُبَيْدِ بْنِ ثَعْلَبَةَ الْحِمَّانِيُّ، قَالُوا حَدَّثَنَا عُمَرُ بْنُ عُبَيْدٍ الطَّنَافِسِيُّ، حَدَّثَنَا عَطَاءُ بْنُ السَّائِبِ، أَوْ سِمَاكٌ - وَلاَ أَعْلَمُهُ إِلاَّ سِمَاكًا - عَنْ سَعِيدِ بْنِ جُبَيْرٍ عَنِ ابْنِ عُمَرَ قَالَ كُنْتُ أَبِيعُ الإِبِلَ فَكُنْتُ آخُذُ الذَّهَبَ مِنَ الْفِضَّةِ وَالْفِضَّةَ مِنَ الذَّهَبِ وَالدَّنَانِيرَ مِنَ الدَّرَاهِمِ وَالدَّرَاهِمَ مِنَ الدَّنَانِيرِ ‏.‏ فَسَأَلْتُ النَّبِيَّ ـ صلى الله عليه وسلم ـ فَقَالَ ‏ \"‏ إِذَا أَخَذْتَ أَحَدَهُمَا وَأَعْطَيْتَ الآخَرَ فَلاَ تُفَارِقْ صَاحِبَكَ وَبَيْنَكَ وَبَيْنَهُ لَبْسٌ ‏\" ‏ ‏.‏\nحَدَّثَنَا يَحْيَى بْنُ حَكِيمٍ، حَدَّثَنَا يَعْقُوبُ بْنُ إِسْحَاقَ، أَنْبَأَنَا حَمَّادُ بْنُ سَلَمَةَ، عَنْ سِمَاكِ بْنِ حَرْبٍ، عَنْ سَعِيدِ بْنِ جُبَيْرٍ، عَنِ ابْنِ عُمَرَ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ نَحْوَهُ ‏.‏",
+        "heading": "باب اقْتِضَاءِ الذَّهَبِ مِنَ الْوَرِقِ وَالْوَرِقِ مِنَ الذَّهَبِ"
+      },
+      "english": {
+        "hadith": "\"I used to sell camels, and I used to buy gold for silver and silver for gold, Dinar for Dirham and Dirham for Dinar. I asked the Prophet (ﷺ) about that, and he said: 'If you take one of them and give the other, then you and your companion should not separate until everything is clear (i.e., the exchange is completed).’” (Hasan) Another chain with similar wording.",
+        "heading": "Chapter: Exchanging Gold For Silver And Silver For Gold",
+        "narrator": "It was narrated that Ibn 'Umar said:"
+      },
+      "chapter": {
+        "number": "12",
+        "arabic": "كتاب التجارات",
+        "english": "The Chapters on Business Transactions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2262",
+      "inBookRef": "Book 12, Hadith 126",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48160,
+      "hadithNumber": "2263",
+      "chapterId": "12",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَسُوَيْدُ بْنُ سَعِيدٍ، وَهَارُونُ بْنُ إِسْحَاقَ، قَالُوا أَنْبَأَنَا الْمُعْتَمِرُ بْنُ سُلَيْمَانَ، عَنْ مُحَمَّدِ بْنِ فَضَاءٍ، عَنْ أَبِيهِ، عَنْ عَلْقَمَةَ بْنِ عَبْدِ اللَّهِ، عَنْ أَبِيهِ، قَالَ نَهَى رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ عَنْ كَسْرِ سِكَّةِ الْمُسْلِمِينَ الْجَائِزَةِ بَيْنَهُمْ إِلاَّ مِنْ بَأْسٍ ‏\"‏ ‏.‏",
+        "heading": "باب النَّهْىِ عَنْ كَسْرِ الدَّرَاهِمِ، وَالدَّنَانِيرِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah (ﷺ) forbade breaking the coins of the Muslims that are in circulation among them, without any necessary reason.”(1)",
+        "heading": "Chapter: Prohibition Of Breaking Dirham And Dinar",
+        "narrator": "It was narrated from 'Alqamah bin 'Abdullah that his father said:"
+      },
+      "chapter": {
+        "number": "12",
+        "arabic": "كتاب التجارات",
+        "english": "The Chapters on Business Transactions"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2263",
+      "inBookRef": "Book 12, Hadith 127",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26618,
+      "hadithNumber": "2264",
+      "chapterId": "12",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، وَإِسْحَاقُ بْنُ سُلَيْمَانَ، قَالاَ حَدَّثَنَا مَالِكُ بْنُ أَنَسٍ، عَنْ عَبْدِ اللَّهِ بْنِ يَزِيدَ، مَوْلَى الأَسْوَدِ بْنِ سُفْيَانَ أَنَّ زَيْدًا أَبَا عَيَّاشٍ، - مَوْلًى لِبَنِي زُهْرَةَ - أَخْبَرَهُ أَنَّهُ، سَأَلَ سَعْدَ بْنَ أَبِي وَقَّاصٍ عَنِ اشْتِرَاءِ الْبَيْضَاءِ، بِالسُّلْتِ فَقَالَ لَهُ سَعْدٌ أَيَّتُهُمَا أَفْضَلُ قَالَ الْبَيْضَاءُ ‏.‏ فَنَهَانِي عَنْهُ وَقَالَ إِنِّي سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ سُئِلَ عَنِ اشْتِرَاءِ الرُّطَبِ بِالتَّمْرِ فَقَالَ ‏ \"‏ أَيَنْقُصُ الرُّطَبُ إِذَا يَبِسَ ‏\"‏ ‏.‏ قَالُوا نَعَمْ ‏.‏ فَنَهَى عَنْ ذَلِكَ ‏.‏",
+        "heading": "باب بَيْعِ الرُّطَبِ بِالتَّمْرِ"
+      },
+      "english": {
+        "hadith": "Zaid, Abu 'Ayyash, the freed slave of Bani Zuhrah, told him that he asked Sa'd bin Abu Waqqas about buying wheat with barley. Sa'd said to him: \"Which of them is better?\" He said: \"Wheat.\" He told him not to do that and said: \"I heard the Messenger of Allah (ﷺ) being asked about buying fresh dates with dried dates, and he said: 'Do fresh dates decrease in weight when they become dry?' They said: 'Yes.' So he told them not to do that.\"",
+        "heading": "Chapter: Selling Fresh Dates For Dried Dates",
+        "narrator": "It was narrated from 'Abdullah bin Yazid, the freed slave of Al-Aswad bin Sufyan, that :"
+      },
+      "chapter": {
+        "number": "12",
+        "arabic": "كتاب التجارات",
+        "english": "The Chapters on Business Transactions"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2264",
+      "inBookRef": "Book 12, Hadith 128",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48161,
+      "hadithNumber": "2265",
+      "chapterId": "12",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ رُمْحٍ، أَنْبَأَنَا اللَّيْثُ بْنُ سَعْدٍ، عَنْ نَافِعٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ، قَالَ نَهَى رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ عَنِ الْمُزَابَنَةِ ‏.‏ وَالْمُزَابَنَةُ أَنْ يَبِيعَ الرَّجُلُ تَمْرَ حَائِطِهِ إِنْ كَانَتْ نَخْلاً بِتَمْرٍ كَيْلاً وَإِنْ كَانَتْ كَرْمًا أَنْ يَبِيعَهُ بِزَبِيبٍ كَيْلاً وَإِنْ كَانَتْ زَرْعًا أَنْ يَبِيعَهُ بِكَيْلِ طَعَامٍ نَهَى عَنْ ذَلِكَ كُلِّهِ ‏.‏",
+        "heading": "باب الْمُزَابَنَةِ وَالْمُحَاقَلَةِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah (ﷺ) forbade the Muzabanah. The Muzdbanah means when a man sells the dates of his grove when they are still on the tree, for a measure of dty dates;[2] or, if it is grapes, he sells them when they are still on the vine, for a measure of raisins; or if it is a crop, he sells it for food, estimating the amount (of the crop in the field). He forbade all of these things.\"",
+        "heading": "Chapter: The Muzabanah And The Muhaqalah",
+        "narrator": "It was narrated that 'Abduilah bin 'Umar said:"
+      },
+      "chapter": {
+        "number": "12",
+        "arabic": "كتاب التجارات",
+        "english": "The Chapters on Business Transactions"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2265",
+      "inBookRef": "Book 12, Hadith 129",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48162,
+      "hadithNumber": "2266",
+      "chapterId": "12",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَزْهَرُ بْنُ مَرْوَانَ، حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ، عَنْ أَيُّوبَ، عَنْ أَبِي الزُّبَيْرِ، وَسَعِيدِ بْنِ مِينَاءَ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ نَهَى عَنِ الْمُحَاقَلَةِ وَالْمُزَابَنَةِ ‏.‏",
+        "heading": "باب الْمُزَابَنَةِ وَالْمُحَاقَلَةِ"
+      },
+      "english": {
+        "hadith": "the Messenger of Allah (ﷺ) forbade the Muhaqalah and the Muzabanah.",
+        "heading": "Chapter: The Muzabanah And The Muhaqalah",
+        "narrator": "lt was narrated from Sabir bin 'Abdullah that :"
+      },
+      "chapter": {
+        "number": "12",
+        "arabic": "كتاب التجارات",
+        "english": "The Chapters on Business Transactions"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2266",
+      "inBookRef": "Book 12, Hadith 130",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48163,
+      "hadithNumber": "2267",
+      "chapterId": "12",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هَنَّادُ بْنُ السَّرِيِّ، حَدَّثَنَا أَبُو الأَحْوَصِ، عَنْ طَارِقِ بْنِ عَبْدِ الرَّحْمَنِ، عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، عَنْ رَافِعِ بْنِ خَدِيجٍ، قَالَ نَهَى رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ عَنِ الْمُحَاقَلَةِ وَالْمُزَابَنَةِ ‏.‏",
+        "heading": "باب الْمُزَابَنَةِ وَالْمُحَاقَلَةِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah (ﷺ) forbade the Muhaqalah and the Muzabanah.\"",
+        "heading": "Chapter: The Muzabanah And The Muhaqalah",
+        "narrator": "It was narrated that Rafi, bin Khadij said:"
+      },
+      "chapter": {
+        "number": "12",
+        "arabic": "كتاب التجارات",
+        "english": "The Chapters on Business Transactions"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2267",
+      "inBookRef": "Book 12, Hadith 131",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48164,
+      "hadithNumber": "2268",
+      "chapterId": "12",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، وَمُحَمَّدُ بْنُ الصَّبَّاحِ، قَالاَ حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنِ الزُّهْرِيِّ، عَنْ سَالِمٍ، عَنْ أَبِيهِ، حَدَّثَنِي زَيْدُ بْنُ ثَابِتٍ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ رَخَّصَ فِي الْعَرَايَا ‏.‏",
+        "heading": "باب بَيْعِ الْعَرَايَا بِخَرْصِهَا تَمْرًا"
+      },
+      "english": {
+        "hadith": "\"Zaid bin Thabit narrated to me that the Messenger of Allah (ﷺ) gave a concession regarding the sale of 'Araya.”",
+        "heading": "Chapter: The Sale Araya By Estimating Its Amount For Dry Dates",
+        "narrator": "It was narrated from Salim from his father:"
+      },
+      "chapter": {
+        "number": "12",
+        "arabic": "كتاب التجارات",
+        "english": "The Chapters on Business Transactions"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2268",
+      "inBookRef": "Book 12, Hadith 132",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48165,
+      "hadithNumber": "2269",
+      "chapterId": "12",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ رُمْحٍ، أَنْبَأَنَا اللَّيْثُ بْنُ سَعْدٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ نَافِعٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ، أَنَّهُ قَالَ حَدَّثَنِي زَيْدُ بْنُ ثَابِتٍ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ أَرْخَصَ فِي بَيْعِ الْعَرِيَّةِ بِخَرْصِهَا تَمْرًا ‏.‏ قَالَ يَحْيَى الْعَرِيَّةُ أَنْ يَشْتَرِيَ الرَّجُلُ ثَمَرَ النَّخَلاَتِ بِطَعَامِ أَهْلِهِ رُطَبًا بِخَرْصِهَا تَمْرًا ‏.‏",
+        "heading": "باب بَيْعِ الْعَرَايَا بِخَرْصِهَا تَمْرًا"
+      },
+      "english": {
+        "hadith": "\"Zaid bin Thabit told me that the Messenger of Allah (ﷺ) gave a concession regarding the sale of the estimated harvest of 'Araya return for dried dates.\" (Sahih) Yahya (one of the narrators) said: \"The 'Araya is when a man purchases dates on the trees for food that his family has that is ripe, by estimating them (the dates).\"",
+        "heading": "Chapter: The Sale Araya By Estimating Its Amount For Dry Dates",
+        "narrator": "It was narrated from 'Abdullah bin 'Umar that he said:"
+      },
+      "chapter": {
+        "number": "12",
+        "arabic": "كتاب التجارات",
+        "english": "The Chapters on Business Transactions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2269",
+      "inBookRef": "Book 12, Hadith 133",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48166,
+      "hadithNumber": "2270",
+      "chapterId": "12",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ سَعِيدٍ، حَدَّثَنَا عَبْدَةُ بْنُ سُلَيْمَانَ، عَنْ سَعِيدِ بْنِ أَبِي عَرُوبَةَ، عَنْ قَتَادَةَ، عَنِ الْحَسَنِ، عَنْ سَمُرَةَ بْنِ جُنْدُبٍ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ نَهَى عَنْ بَيْعِ الْحَيَوَانِ بِالْحَيَوَانِ نَسِيئَةً ‏.‏",
+        "heading": "باب الْحَيَوَانِ بِالْحَيَوَانِ نَسِيئَةً"
+      },
+      "english": {
+        "hadith": "the Messenger of Allah (ﷺ) forbade selling animals for animals on credit.",
+        "heading": "Chapter: Selling Animals For Animals On Credit",
+        "narrator": "It was narrated from Samurah bin Jundub that :"
+      },
+      "chapter": {
+        "number": "12",
+        "arabic": "كتاب التجارات",
+        "english": "The Chapters on Business Transactions"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2270",
+      "inBookRef": "Book 12, Hadith 134",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48167,
+      "hadithNumber": "2271",
+      "chapterId": "12",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ سَعِيدٍ، حَدَّثَنَا حَفْصُ بْنُ غِيَاثٍ، وَأَبُو خَالِدٍ عَنْ حَجَّاجٍ، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرٍ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ لاَ بَأْسَ الْحَيَوَانُ بِالْحَيَوَانِ وَاحِدًا بِاثْنَيْنِ يَدًا بِيَدٍ ‏\"‏ ‏.‏ وَكَرِهَهُ نَسِيئَةً ‏.‏",
+        "heading": "باب الْحَيَوَانِ بِالْحَيَوَانِ نَسِيئَةً"
+      },
+      "english": {
+        "hadith": "\"There is nothing wrong with selling animals, one for two, hand to hand,\" but he disliked selling them on credit.",
+        "heading": "Chapter: Selling Animals For Animals On Credit",
+        "narrator": "It was narrated from Jabir that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "12",
+        "arabic": "كتاب التجارات",
+        "english": "The Chapters on Business Transactions"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2271",
+      "inBookRef": "Book 12, Hadith 135",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48168,
+      "hadithNumber": "2272",
+      "chapterId": "12",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا نَصْرُ بْنُ عَلِيٍّ الْجَهْضَمِيُّ، حَدَّثَنَا الْحُسَيْنُ بْنُ عُرْوَةَ، ح وَحَدَّثَنَا أَبُو عُمَرَ، حَفْصُ بْنُ عَمْرٍو حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ مَهْدِيٍّ، قَالاَ حَدَّثَنَا حَمَّادُ بْنُ سَلَمَةَ، عَنْ ثَابِتٍ، عَنْ أَنَسٍ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ اشْتَرَى صَفِيَّةَ بِسَبْعَةِ أَرْؤُسٍ ‏.‏ قَالَ عَبْدُ الرَّحْمَنِ مِنْ دِحْيَةَ الْكَلْبِيِّ ‏.‏",
+        "heading": "باب الْحَيَوَانِ بِالْحَيَوَانِ مُتَفَاضِلاً يَدًا بِيَدٍ"
+      },
+      "english": {
+        "hadith": "the Prophet (ﷺ) bought Safiyyah for seven slaves. (Sahih) (One of the narrators) 'Abdur-Rahman said: \"From Dihyah Kalbi.'",
+        "heading": "Chapter: Selling Animals For Animals, Of Different Kinds, Hand to Hand",
+        "narrator": "It was narrated from Anas that :"
+      },
+      "chapter": {
+        "number": "12",
+        "arabic": "كتاب التجارات",
+        "english": "The Chapters on Business Transactions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2272",
+      "inBookRef": "Book 12, Hadith 136",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48169,
+      "hadithNumber": "2273",
+      "chapterId": "12",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا الْحَسَنُ بْنُ مُوسَى، عَنْ حَمَّادِ بْنِ سَلَمَةَ، عَنْ عَلِيِّ بْنِ زَيْدٍ، عَنْ أَبِي الصَّلْتِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ أَتَيْتُ لَيْلَةَ أُسْرِيَ بِي عَلَى قَوْمٍ بُطُونُهُمْ كَالْبُيُوتِ فِيهَا الْحَيَّاتُ تُرَى مِنْ خَارِجِ بُطُونِهِمْ فَقُلْتُ مَنْ هَؤُلاَءِ يَا جِبْرَائِيلُ قَالَ هَؤُلاَءِ أَكَلَةُ الرِّبَا ‏\"‏ ‏.‏",
+        "heading": "باب التَّغْلِيظِ فِي الرِّبَا"
+      },
+      "english": {
+        "hadith": "' \"'On the night in which I was taken on the Night Journey (Al-Isra'), I came to people whose stomachs were like houses, in which there were snakes that could be seen from outside their stomachs. I said: 'Who are these, O Jibra’il?’ He said: 'They are the ones who consumed usury.\"'",
+        "heading": "Chapter: Emphatic Prohibitions Of Usury",
+        "narrator": "It was narrated from Abu Hurairah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "12",
+        "arabic": "كتاب التجارات",
+        "english": "The Chapters on Business Transactions"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2273",
+      "inBookRef": "Book 12, Hadith 137",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48170,
+      "hadithNumber": "2274",
+      "chapterId": "12",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ سَعِيدٍ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ إِدْرِيسَ، عَنْ أَبِي مَعْشَرٍ، عَنْ سَعِيدٍ الْمَقْبُرِيِّ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ الرِّبَا سَبْعُونَ حُوبًا أَيْسَرُهَا أَنْ يَنْكِحَ الرَّجُلُ أُمَّهُ ‏\"‏ ‏.‏",
+        "heading": "باب التَّغْلِيظِ فِي الرِّبَا"
+      },
+      "english": {
+        "hadith": "\"There are seventy degrees of usury, the least of which is equivalent to a man having intercourse with his mother.\"",
+        "heading": "Chapter: Emphatic Prohibitions Of Usury",
+        "narrator": "It was narrated from Abu Hurairah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "12",
+        "arabic": "كتاب التجارات",
+        "english": "The Chapters on Business Transactions"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2274",
+      "inBookRef": "Book 12, Hadith 138",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48171,
+      "hadithNumber": "2275",
+      "chapterId": "12",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَمْرُو بْنُ عَلِيٍّ الصَّيْرَفِيُّ أَبُو حَفْصٍ، حَدَّثَنَا ابْنُ أَبِي عَدِيٍّ، عَنْ شُعْبَةَ، عَنْ زُبَيْدٍ، عَنْ إِبْرَاهِيمَ، عَنْ مَسْرُوقٍ، عَنْ عَبْدِ اللَّهِ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ الرِّبَا ثَلاَثَةٌ وَسَبْعُونَ بَابًا ‏\"‏ ‏.‏",
+        "heading": "باب التَّغْلِيظِ فِي الرِّبَا"
+      },
+      "english": {
+        "hadith": "\"There are seventy-three degrees of usury.\"",
+        "heading": "Chapter: Emphatic Prohibitions Of Usury",
+        "narrator": "It was narrated from 'Abdullah that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "12",
+        "arabic": "كتاب التجارات",
+        "english": "The Chapters on Business Transactions"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2275",
+      "inBookRef": "Book 12, Hadith 139",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48172,
+      "hadithNumber": "2276",
+      "chapterId": "12",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا نَصْرُ بْنُ عَلِيٍّ الْجَهْضَمِيُّ، حَدَّثَنَا خَالِدُ بْنُ الْحَارِثِ، حَدَّثَنَا سَعِيدٌ، عَنْ قَتَادَةَ، عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، عَنْ عُمَرَ بْنِ الْخَطَّابِ، قَالَ إِنَّ آخِرَ مَا نَزَلَتْ آيَةُ الرِّبَا وَإِنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قُبِضَ وَلَمْ يُفَسِّرْهَا لَنَا فَدَعُوا الرِّبَا وَالرِّيبَةَ ‏.‏",
+        "heading": "باب التَّغْلِيظِ فِي الرِّبَا"
+      },
+      "english": {
+        "hadith": "\"The last thing to be revealed was the Verse on usury but the Messenger of Allah (ﷺ) died before he had explained it to us. So give up usury (interest) and doubtful things.\"",
+        "heading": "Chapter: Emphatic Prohibitions Of Usury",
+        "narrator": "It was narrated that 'Umar bin Khattab said:"
+      },
+      "chapter": {
+        "number": "12",
+        "arabic": "كتاب التجارات",
+        "english": "The Chapters on Business Transactions"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2276",
+      "inBookRef": "Book 12, Hadith 140",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48173,
+      "hadithNumber": "2277",
+      "chapterId": "12",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، حَدَّثَنَا شُعْبَةُ، حَدَّثَنَا سِمَاكُ بْنُ حَرْبٍ، قَالَ سَمِعْتُ عَبْدَ الرَّحْمَنِ بْنَ عَبْدِ اللَّهِ، يُحَدِّثُ عَنْ عَبْدِ اللَّهِ بْنِ مَسْعُودٍ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ لَعَنَ آكِلَ الرِّبَا وَمُوكِلَهُ وَشَاهِدَيْهِ وَكَاتِبَهُ ‏.‏",
+        "heading": "باب التَّغْلِيظِ فِي الرِّبَا"
+      },
+      "english": {
+        "hadith": "Xthe Messenger of Allah (ﷺ) cursed the one who consumes usury, the one who pays it, those who witness it and the one who writes it down.",
+        "heading": "Chapter: Emphatic Prohibitions Of Usury",
+        "narrator": "It was narrated from 'Abdullah bin Mas'ud that :"
+      },
+      "chapter": {
+        "number": "12",
+        "arabic": "كتاب التجارات",
+        "english": "The Chapters on Business Transactions"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2277",
+      "inBookRef": "Book 12, Hadith 141",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48174,
+      "hadithNumber": "2278",
+      "chapterId": "12",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ سَعِيدٍ، حَدَّثَنَا إِسْمَاعِيلُ ابْنُ عُلَيَّةَ، حَدَّثَنَا دَاوُدُ بْنُ أَبِي هِنْدٍ، عَنْ سَعِيدِ بْنِ أَبِي خَيْرَةَ، عَنِ الْحَسَنِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ لَيَأْتِيَنَّ عَلَى النَّاسِ زَمَانٌ لاَ يَبْقَى مِنْهُمْ أَحَدٌ إِلاَّ أَكَلَ الرِّبَا فَمَنْ لَمْ يَأْكُلْ أَصَابَهُ مِنْ غُبَارِهِ ‏\"‏ ‏.‏",
+        "heading": "باب التَّغْلِيظِ فِي الرِّبَا"
+      },
+      "english": {
+        "hadith": "“There will come a time when there will be no one left who does not consume usury (interest), and whoever does not consume it will nevertheless be affected by it.\"'",
+        "heading": "Chapter: Emphatic Prohibitions Of Usury",
+        "narrator": "It was narrated from Abu Hurairah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "12",
+        "arabic": "كتاب التجارات",
+        "english": "The Chapters on Business Transactions"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2278",
+      "inBookRef": "Book 12, Hadith 142",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48175,
+      "hadithNumber": "2279",
+      "chapterId": "12",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا الْعَبَّاسُ بْنُ جَعْفَرٍ، حَدَّثَنَا عَمْرُو بْنُ عَوْنٍ، حَدَّثَنَا يَحْيَى بْنُ أَبِي زَائِدَةَ، عَنْ إِسْرَائِيلَ، عَنْ رُكَيْنِ بْنِ الرَّبِيعِ بْنِ عَمِيلَةَ، عَنْ أَبِيهِ، عَنِ ابْنِ مَسْعُودٍ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ مَا أَحَدٌ أَكْثَرَ مِنَ الرِّبَا إِلاَّ كَانَ عَاقِبَةُ أَمْرِهِ إِلَى قِلَّةٍ ‏\"‏ ‏.‏",
+        "heading": "باب التَّغْلِيظِ فِي الرِّبَا"
+      },
+      "english": {
+        "hadith": "\"There is no one who deals in usury a great deal (to increase his wealth) but he will end up with little (i.e., his wealth will be decreased).\"",
+        "heading": "Chapter: Emphatic Prohibitions Of Usury",
+        "narrator": "It was narrated from Ibn Mas'ud that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "12",
+        "arabic": "كتاب التجارات",
+        "english": "The Chapters on Business Transactions"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2279",
+      "inBookRef": "Book 12, Hadith 143",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48176,
+      "hadithNumber": "2280",
+      "chapterId": "12",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنِ ابْنِ أَبِي نَجِيحٍ، عَنْ عَبْدِ اللَّهِ بْنِ كَثِيرٍ، عَنْ أَبِي الْمِنْهَالِ، عَنِ ابْنِ عَبَّاسٍ، قَالَ قَدِمَ النَّبِيُّ ـ صلى الله عليه وسلم ـ وَهُمْ يُسْلِفُونَ فِي التَّمْرِ السَّنَتَيْنِ وَالثَّلاَثَ فَقَالَ ‏ \"‏ مَنْ أَسْلَفَ فِي تَمْرٍ فَلْيُسْلِفْ فِي كَيْلٍ مَعْلُومٍ وَوَزْنٍ مَعْلُومٍ إِلَى أَجَلٍ مَعْلُومٍ ‏\"‏ ‏.‏",
+        "heading": "باب السَّلَفِ فِي كَيْلٍ مَعْلُومٍ وَوَزْنٍ مَعْلُومٍ إِلَى أَجَلٍ مَعْلُومٍ"
+      },
+      "english": {
+        "hadith": "\"When the Prophet (ﷺ) came (to Al-Madinah), they used to pay in advance for dates, two or three years in advance. He said: 'Whoever pays in advance for dates, let him pay for a known amount or a known weight, to be delivered at a known time.’”",
+        "heading": "Chapter: Payment In Advance For A Known Amount Or A Known Weight To Be Delivered At A Known Time",
+        "narrator": "It was narrated that Ibn 'Abbas said:"
+      },
+      "chapter": {
+        "number": "12",
+        "arabic": "كتاب التجارات",
+        "english": "The Chapters on Business Transactions"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2280",
+      "inBookRef": "Book 12, Hadith 144",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48177,
+      "hadithNumber": "2281",
+      "chapterId": "12",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا يَعْقُوبُ بْنُ حُمَيْدِ بْنِ كَاسِبٍ، حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ، عَنْ مُحَمَّدِ بْنِ حَمْزَةَ بْنِ يُوسُفَ بْنِ عَبْدِ اللَّهِ بْنِ سَلاَمٍ، عَنْ أَبِيهِ، عَنْ جَدِّهِ عَبْدِ اللَّهِ بْنِ سَلاَمٍ، قَالَ جَاءَ رَجُلٌ إِلَى النَّبِيِّ ـ صلى الله عليه وسلم ـ فَقَالَ إِنَّ بَنِي فُلاَنٍ أَسْلَمُوا - لِقَوْمٍ مِنَ الْيَهُودِ - وَإِنَّهُمْ قَدْ جَاعُوا فَأَخَافُ أَنْ يَرْتَدُّوا ‏.‏ فَقَالَ النَّبِيُّ ـ صلى الله عليه وسلم ـ ‏\"‏ مَنْ عِنْدَهُ ‏\"‏ ‏.‏ فَقَالَ رَجُلٌ مِنَ الْيَهُودِ عِنْدِي كَذَا وَكَذَا - لِشَىْءٍ قَدْ سَمَّاهُ أُرَاهُ قَالَ ثَلاَثُمِائَةِ دِينَارٍ بِسِعْرِ كَذَا وَكَذَا مِنْ حَائِطِ بَنِي فُلاَنٍ ‏.‏ فَقَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ بِسِعْرِ كَذَا وَكَذَا إِلَى أَجَلِ كَذَا وَكَذَا وَلَيْسَ مِنْ حَائِطِ بَنِي فُلاَنٍ ‏\"‏ ‏.‏",
+        "heading": "باب السَّلَفِ فِي كَيْلٍ مَعْلُومٍ وَوَزْنٍ مَعْلُومٍ إِلَى أَجَلٍ مَعْلُومٍ"
+      },
+      "english": {
+        "hadith": "\"A man came to the Prophet (ﷺ) and said, 'The tribe of Banu so-and- so, who were descended from the Jews, have become Muslim, and they are starving, and I am afraid that they may apostatize.' The Prophet (ﷺ) said: 'Who has something with him?' A Jewish man said: 'I have such and such, and he named it, and I think he said three hundred Dinar for such and such 'an amount (of produce) from the garden of the tribe of Banu so-and-so.' The Messenger of Allah (ﷺ) said: 'For such and such a price at such and such a time, but not from the garden of the tribe of Banu so-and- so.\"'",
+        "heading": "Chapter: Payment In Advance For A Known Amount Or A Known Weight To Be Delivered At A Known Time",
+        "narrator": "It was narrated from Muhammad bin Hamzah bin Yusuf bin 'Abdullah bin Salam, from his father, that his grandfather 'Abdullah bin Salam said:"
+      },
+      "chapter": {
+        "number": "12",
+        "arabic": "كتاب التجارات",
+        "english": "The Chapters on Business Transactions"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2281",
+      "inBookRef": "Book 12, Hadith 145",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26636,
+      "hadithNumber": "2282",
+      "chapterId": "12",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، وَعَبْدُ الرَّحْمَنِ بْنُ مَهْدِيٍّ، قَالاَ حَدَّثَنَا شُعْبَةُ، - قَالَ يَحْيَى عَنْ عَبْدِ اللَّهِ بْنِ أَبِي الْمُجَالِدِ، وَقَالَ عَبْدُ الرَّحْمَنِ، عَنِ ابْنِ أَبِي الْمُجَالِدِ، - قَالَ امْتَرَى عَبْدُ اللَّهِ بْنُ شَدَّادٍ وَأَبُو بُرْدَةَ فِي السَّلَمِ فَأَرْسَلُونِي إِلَى عَبْدِ اللَّهِ بْنِ أَبِي أَوْفَى فَسَأَلْتُهُ فَقَالَ كُنَّا نُسْلِمُ عَلَى عَهْدِ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ وَعَهْدِ أَبِي بَكْرٍ وَعُمَرَ فِي الْحِنْطَةِ وَالشَّعِيرِ وَالزَّبِيبِ وَالتَّمْرِ عِنْدَ قَوْمٍ مَا عِنْدَهُمْ ‏.‏\nفَسَأَلْتُ ابْنَ أَبْزَى فَقَالَ مِثْلَ ذَلِكَ ‏.‏",
+        "heading": "باب السَّلَفِ فِي كَيْلٍ مَعْلُومٍ وَوَزْنٍ مَعْلُومٍ إِلَى أَجَلٍ مَعْلُومٍ"
+      },
+      "english": {
+        "hadith": "\"Abdullah bin Shaddad and Abu Barzah had a dispute about paying in advance. They sent me to 'Abdullah bin Abu Awfa to ask him about it. He said: 'We used to make payments in advance at the time of the Messenger of Allah (ﷺ) and the time of Abu Bakr and 'Umar, for wheat, barley, raisins and dates, to people who did not yet possess those things.' I asked Ibn Abza, and he said something similar.\"",
+        "heading": "Chapter: Payment In Advance For A Known Amount Or A Known Weight To Be Delivered At A Known Time",
+        "narrator": "It was narrated that Abu Mujalid said:"
+      },
+      "chapter": {
+        "number": "12",
+        "arabic": "كتاب التجارات",
+        "english": "The Chapters on Business Transactions"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2282",
+      "inBookRef": "Book 12, Hadith 146",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48178,
+      "hadithNumber": "2283",
+      "chapterId": "12",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ نُمَيْرٍ، حَدَّثَنَا شُجَاعُ بْنُ الْوَلِيدِ، حَدَّثَنَا زِيَادُ بْنُ خَيْثَمَةَ، عَنْ سَعْدٍ، عَنْ عَطِيَّةَ، عَنْ أَبِي سَعِيدٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِذَا أَسْلَفْتَ فِي شَىْءٍ فَلاَ تَصْرِفْهُ إِلَى غَيْرِهِ ‏\" ‏ ‏.‏\nحَدَّثَنَا عَبْدُ اللَّهِ بْنُ سَعِيدٍ، حَدَّثَنَا شُجَاعُ بْنُ الْوَلِيدِ، عَنْ زِيَادِ بْنِ خَيْثَمَةَ، عَنْ عَطِيَّةَ، عَنْ أَبِي سَعِيدٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ فَذَكَرَ مِثْلَهُ وَلَمْ يَذْكُرْ سَعْدًا ‏.‏",
+        "heading": "باب مَنْ أَسْلَمَ فِي شَىْءٍ فَلاَ يَصْرِفْهُ إِلَى غَيْرِهِ"
+      },
+      "english": {
+        "hadith": "\"When you have paid in advance for something, do not exchange it for something else.\" (Da'if)Another chain with similar wording.",
+        "heading": "Chapter: The One Who Has Paid In Advance For Something Should Not Exchange It For Something Else",
+        "narrator": "It was narrated from Abu Sa'eed that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "12",
+        "arabic": "كتاب التجارات",
+        "english": "The Chapters on Business Transactions"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2283",
+      "inBookRef": "Book 12, Hadith 147",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48179,
+      "hadithNumber": "2284",
+      "chapterId": "12",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هَنَّادُ بْنُ السَّرِيِّ، حَدَّثَنَا أَبُو الأَحْوَصِ، عَنْ أَبِي إِسْحَاقَ، عَنِ النَّجْرَانِيِّ، قَالَ قُلْتُ لِعَبْدِ اللَّهِ بْنِ عُمَرَ أُسْلِمُ فِي نَخْلٍ قَبْلَ أَنْ يُطْلِعَ قَالَ لاَ ‏.‏ قُلْتُ لِمَ قَالَ إِنَّ رَجُلاً أَسْلَمَ فِي حَدِيقَةِ نَخْلٍ فِي عَهْدِ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ قَبْلَ أَنْ يُطْلِعَ النَّخْلُ فَلَمْ يُطْلِعِ النَّخْلُ شَيْئًا ذَلِكَ الْعَامَ فَقَالَ الْمُشْتَرِي هُوَ لِي حَتَّى يُطْلِعَ ‏.‏ وَقَالَ الْبَائِعُ إِنَّمَا بِعْتُكَ النَّخْلَ هَذِهِ السَّنَةَ ‏.‏ فَاخْتَصَمَا إِلَى رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ فَقَالَ لِلْبَائِعِ ‏\"‏ أَخَذَ مِنْ نَخْلِكَ شَيْئًا ‏\"‏ ‏.‏ قَالَ لاَ ‏.‏ قَالَ ‏ \"‏ فَبِمَ تَسْتَحِلُّ مَالَهُ ارْدُدْ عَلَيْهِ مَا أَخَذْتَ مِنْهُ وَلاَ تُسْلِمُوا فِي نَخْلٍ حَتَّى يَبْدُوَ صَلاَحُهُ ‏\"‏ ‏.‏",
+        "heading": "باب إِذَا أَسْلَمَ فِي نَخْلٍ بِعَيْنِهِ لَمْ يُطْلِعْ"
+      },
+      "english": {
+        "hadith": "\"I said to 'Abdullah bin 'Umar: 'Can I pay in advance for a date palm before it bears fruit?' He said: 'No.' I said: 'Why not?' He said: 'A man paid in advance for a grove of trees during the time of the Messenger of Allah (ﷺ), before they had produced any fruit, and they did not bear anything that year. The purchaser said: 'They belong to me until they produce but the seller said: 'I only sold the trees to you for this year! They referred their dispute to the Messenger of Allah who said to the seller: 'Did he take anything from your date palms?' He said: 'No.' He said: 'Then why do you regard his wealth as lawful for You? Give back what you took from him, and do not take payment in advance for date palms until their usefulness appears.\"'",
+        "heading": "Chapter: If One Pays In Advance For A Specific Date Palm And It Does Not Yield Anything",
+        "narrator": "It was narrated that Najrani said:"
+      },
+      "chapter": {
+        "number": "12",
+        "arabic": "كتاب التجارات",
+        "english": "The Chapters on Business Transactions"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2284",
+      "inBookRef": "Book 12, Hadith 148",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48180,
+      "hadithNumber": "2285",
+      "chapterId": "12",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا مُسْلِمُ بْنُ خَالِدٍ، حَدَّثَنَا زَيْدُ بْنُ أَسْلَمَ، عَنْ عَطَاءِ بْنِ يَسَارٍ، عَنْ أَبِي رَافِعٍ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ اسْتَسْلَفَ مِنْ رَجُلٍ بَكْرًا وَقَالَ ‏ \"‏ إِذَا جَاءَتْ إِبِلُ الصَّدَقَةِ قَضَيْنَاكَ ‏\"‏ ‏.‏ فَلَمَّا قَدِمَتْ قَالَ ‏\"‏ يَا أَبَا رَافِعٍ اقْضِ هَذَا الرَّجُلَ بَكْرَهُ ‏\"‏ ‏.‏ فَلَمْ أَجِدْ إِلاَّ رَبَاعِيًا فَصَاعِدًا فَأَخْبَرْتُ النَّبِيَّ ـ صلى الله عليه وسلم ـ فَقَالَ ‏\"‏ أَعْطِهِ فَإِنَّ خَيْرَ النَّاسِ أَحْسَنُهُمْ قَضَاءً ‏\"‏ ‏.‏",
+        "heading": "باب السَّلَمِ فِي الْحَيَوَانِ"
+      },
+      "english": {
+        "hadith": "the Prophet (ﷺ) asked a man to give as a loan a young camel and said: “When the camels of the Sadaqah come, we will pay you back.” When the camels came, he said: \" O Abu Rafi', pay this man back for his Young camel.\" But all I could find was a seven-year-old camel or that which is better. I told the Prophet (ﷺ) and he said: \"Give it to him, for the best of People are those who are best in repaying.\"",
+        "heading": "Chapter: Paying For Animals In Advance",
+        "narrator": "It was narrated from Abu Rafi' that:"
+      },
+      "chapter": {
+        "number": "12",
+        "arabic": "كتاب التجارات",
+        "english": "The Chapters on Business Transactions"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2285",
+      "inBookRef": "Book 12, Hadith 149",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48181,
+      "hadithNumber": "2286",
+      "chapterId": "12",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا زَيْدُ بْنُ الْحُبَابِ، حَدَّثَنَا مُعَاوِيَةُ بْنُ صَالِحٍ، حَدَّثَنِي سَعِيدُ بْنُ هَانِئٍ، قَالَ سَمِعْتُ الْعِرْبَاضَ بْنَ سَارِيَةَ، يَقُولُ كُنْتُ عِنْدَ النَّبِيِّ ـ صلى الله عليه وسلم ـ فَقَالَ أَعْرَابِيٌّ اقْضِنِي بَكْرِي ‏.‏ فَأَعْطَاهُ بَعِيرًا مُسِنًّا فَقَالَ الأَعْرَابِيُّ يَا رَسُولَ اللَّهِ هَذَا أَسَنُّ مِنْ بَعِيرِي ‏.‏ فَقَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ خَيْرُ النَّاسِ خَيْرُهُمْ قَضَاءً ‏\"‏ ‏.‏",
+        "heading": "باب السَّلَمِ فِي الْحَيَوَانِ"
+      },
+      "english": {
+        "hadith": "\"I heard 'Irbad bin Sariyah say: 'I was with the Prophet (ﷺ) and a Bedouin said: \"Pay me back for my young camel, and he gave him an older (i.e., better) camel.\" He said: 'O Messenger of Allah! It is older (i.e., better) than my camel.' The Messenger of Allah (ﷺ) said: 'The best of people are those who are best in repaying.\"'",
+        "heading": "Chapter: Paying For Animals In Advance",
+        "narrator": "Sa'eed bin Hani' said:"
+      },
+      "chapter": {
+        "number": "12",
+        "arabic": "كتاب التجارات",
+        "english": "The Chapters on Business Transactions"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2286",
+      "inBookRef": "Book 12, Hadith 150",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48182,
+      "hadithNumber": "2287",
+      "chapterId": "12",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عُثْمَانُ، وَأَبُو بَكْرٍ ابْنَا أَبِي شَيْبَةَ قَالاَ حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ مَهْدِيٍّ، عَنْ سُفْيَانَ، عَنْ إِبْرَاهِيمَ بْنِ مُهَاجِرٍ، عَنْ مُجَاهِدٍ، عَنْ قَائِدِ السَّائِبِ، عَنِ السَّائِبِ، قَالَ لِلنَّبِيِّ ـ صلى الله عليه وسلم ـ كُنْتَ شَرِيكِي فِي الْجَاهِلِيَّةِ فَكُنْتَ خَيْرَ شَرِيكٍ كُنْتَ لاَ تُدَارِينِي وَكُنْتَ لاَ تُمَارِينِي ‏.‏",
+        "heading": "باب الشَّرِكَةِ وَالْمُضَارَبَةِ"
+      },
+      "english": {
+        "hadith": "\"You were my partner during the Ignorance period and you were the best of partners, you did not contend or dispute.\"",
+        "heading": "Chapter: Partnership And Profit Sharing",
+        "narrator": "It was narrated that Sa'ib said to the Prophet (ﷺ):"
+      },
+      "chapter": {
+        "number": "12",
+        "arabic": "كتاب التجارات",
+        "english": "The Chapters on Business Transactions"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2287",
+      "inBookRef": "Book 12, Hadith 151",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48183,
+      "hadithNumber": "2288",
+      "chapterId": "12",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو السَّائِبِ، سَلْمُ بْنُ جُنَادَةَ حَدَّثَنَا أَبُو دَاوُدَ الْحَفَرِيُّ، عَنْ سُفْيَانَ، عَنْ أَبِي إِسْحَاقَ، عَنْ أَبِي عُبَيْدَةَ، عَنْ عَبْدِ اللَّهِ، قَالَ اشْتَرَكْتُ أَنَا وَسَعْدٌ، وَعَمَّارٌ، يَوْمَ بَدْرٍ فِيمَا نُصِيبُ فَلَمْ أَجِئْ أَنَا وَلاَ عَمَّارٌ بِشَىْءٍ وَجَاءَ سَعْدٌ بِرَجُلَيْنِ ‏.‏",
+        "heading": "باب الشَّرِكَةِ وَالْمُضَارَبَةِ"
+      },
+      "english": {
+        "hadith": "\"Sa'd, 'Ammar and I entered into a partnership on the day of Badr, (agreeing to share) whatever was allotted to us. 'Ammar and I did not get anything, but Sa'd got two men (slaves).\"",
+        "heading": "Chapter: Partnership And Profit Sharing",
+        "narrator": "It was narrated that 'Abdullah said:"
+      },
+      "chapter": {
+        "number": "12",
+        "arabic": "كتاب التجارات",
+        "english": "The Chapters on Business Transactions"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2288",
+      "inBookRef": "Book 12, Hadith 152",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48184,
+      "hadithNumber": "2289",
+      "chapterId": "12",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا الْحَسَنُ بْنُ عَلِيٍّ الْخَلاَّلُ، حَدَّثَنَا بِشْرُ بْنُ ثَابِتٍ الْبَزَّارُ، حَدَّثَنَا نَصْرُ بْنُ الْقَاسِمِ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ دَاوُدَ، عَنْ صَالِحِ بْنِ صُهَيْبٍ، عَنْ أَبِيهِ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ ثَلاَثٌ فِيهِنَّ الْبَرَكَةُ الْبَيْعُ إِلَى أَجَلٍ وَالْمُقَارَضَةُ وَإِخْلاَطُ الْبُرِّ بِالشَّعِيرِ لِلْبَيْتِ لاَ لِلْبَيْعِ ‏\"‏ ‏.‏",
+        "heading": "باب الشَّرِكَةِ وَالْمُضَارَبَةِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah (ﷺ) said: 'There are three things in which there is blessing: A sale with deferred payment; Muqaradhah (profit sharing); and mixing wheat with barley for one's house, but not for sale.\"'",
+        "heading": "Chapter: Partnership And Profit Sharing",
+        "narrator": "lt was narrated from Salih bin Suhaib that his father said:"
+      },
+      "chapter": {
+        "number": "12",
+        "arabic": "كتاب التجارات",
+        "english": "The Chapters on Business Transactions"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2289",
+      "inBookRef": "Book 12, Hadith 153",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48185,
+      "hadithNumber": "2290",
+      "chapterId": "12",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا ابْنُ أَبِي زَائِدَةَ، عَنِ الأَعْمَشِ، عَنْ عُمَارَةَ بْنِ عُمَيْرٍ، عَنْ عَمَّتِهِ، عَنْ عَائِشَةَ، قَالَتْ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِنَّ أَطْيَبَ مَا أَكَلْتُمْ مِنْ كَسْبِكُمْ وَإِنَّ أَوْلاَدَكُمْ مِنْ كَسْبِكُمْ ‏\"‏ ‏.‏",
+        "heading": "باب مَا لِلرَّجُلِ مِنْ مَالِ وَلَدِهِ"
+      },
+      "english": {
+        "hadith": "\"The best of your provision is what you earn, and your children are part of what you earn. \"",
+        "heading": "Chapter: What A Man Is Entitled To Of His Son’s Property",
+        "narrator": "It was narrated from 'Aishah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "12",
+        "arabic": "كتاب التجارات",
+        "english": "The Chapters on Business Transactions"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2290",
+      "inBookRef": "Book 12, Hadith 154",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26645,
+      "hadithNumber": "2291",
+      "chapterId": "12",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا عِيسَى بْنُ يُونُسَ، حَدَّثَنَا يُوسُفُ بْنُ إِسْحَاقَ، عَنْ مُحَمَّدِ بْنِ الْمُنْكَدِرِ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، أَنَّ رَجُلاً، قَالَ يَا رَسُولَ اللَّهِ إِنَّ لِي مَالاً وَوَلَدًا وَإِنَّ أَبِي يُرِيدُ أَنْ يَجْتَاحَ مَالِي فَقَالَ ‏ \"‏ أَنْتَ وَمَالُكَ لأَبِيكَ ‏\"‏ ‏.‏",
+        "heading": "باب مَا لِلرَّجُلِ مِنْ مَالِ وَلَدِهِ"
+      },
+      "english": {
+        "hadith": "\"O Messenger of Allah, I have wealth and a son, and my father wants to take all my wealth.\" He said: \"You and your wealth belong to your father.\"",
+        "heading": "Chapter: What A Man Is Entitled To Of His Son’s Property",
+        "narrator": "It was narrated from Jabir bin 'Abdullah that a man said:"
+      },
+      "chapter": {
+        "number": "12",
+        "arabic": "كتاب التجارات",
+        "english": "The Chapters on Business Transactions"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2291",
+      "inBookRef": "Book 12, Hadith 155",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48186,
+      "hadithNumber": "2292",
+      "chapterId": "12",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، وَيَحْيَى بْنُ حَكِيمٍ، قَالاَ حَدَّثَنَا يَزِيدُ بْنُ هَارُونَ، أَنْبَأَنَا حَجَّاجٌ، عَنْ عَمْرِو بْنِ شُعَيْبٍ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، قَالَ جَاءَ رَجُلٌ إِلَى النَّبِيِّ ـ صلى الله عليه وسلم ـ فَقَالَ إِنَّ أَبِي اجْتَاحَ مَالِي ‏.‏ فَقَالَ ‏ \"‏ أَنْتَ وَمَالُكَ لأَبِيكَ ‏\"‏ ‏.‏ وَقَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِنَّ أَوْلاَدَكُمْ مِنْ أَطْيَبِ كَسْبِكُمْ فَكُلُوا مِنْ أَمْوَالِهِمْ ‏\"‏ ‏.‏",
+        "heading": "باب مَا لِلرَّجُلِ مِنْ مَالِ وَلَدِهِ"
+      },
+      "english": {
+        "hadith": "\"A man came to the Messenger of Allah (ﷺ), and said: 'My father is taking all my wealth.' He said: 'You and your wealth belong to your father.' And the Messenger of Allah (ﷺ) said: 'Your children are among the best of your earnings, so eat from your wealth.’”",
+        "heading": "Chapter: What A Man Is Entitled To Of His Son’s Property",
+        "narrator": "It was narrated from 'Amr bin Shu'aib, from his father, that his grandfather said:"
+      },
+      "chapter": {
+        "number": "12",
+        "arabic": "كتاب التجارات",
+        "english": "The Chapters on Business Transactions"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2292",
+      "inBookRef": "Book 12, Hadith 156",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48187,
+      "hadithNumber": "2293",
+      "chapterId": "12",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَعَلِيُّ بْنُ مُحَمَّدٍ، وَأَبُو عُمَرَ الضَّرِيرُ قَالُوا حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا هِشَامُ بْنُ عُرْوَةَ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ، قَالَتْ جَاءَتْ هِنْدٌ إِلَى النَّبِيِّ ـ صلى الله عليه وسلم ـ فَقَالَتْ يَا رَسُولَ اللَّهِ إِنَّ أَبَا سُفْيَانَ رَجُلٌ شَحِيحٌ وَلاَ يُعْطِينِي مَا يَكْفِينِي وَوَلَدِي إِلاَّ مَا أَخَذْتُ مِنْ مَالِهِ وَهُوَ لاَ يَعْلَمُ ‏.‏ فَقَالَ ‏ \"‏ خُذِي مَا يَكْفِيكِ وَوَلَدَكِ بِالْمَعْرُوفِ ‏\"‏ ‏.‏",
+        "heading": "باب مَا لِلْمَرْأَةِ مِنْ مَالِ زَوْجِهَا"
+      },
+      "english": {
+        "hadith": "'Hind came to the Prophet (ﷺ) and said: 'O Messenger of Allah, Abu Sufyan is a stingy man and he does not give me enough for me and my child, except for what I take from his wealth without him realizing.' He said: Take what is sufficient for you and your child, on a reasonable basis.' \"",
+        "heading": "Chapter: What A Woman Is Entitled To Of Her Husband’s Wealth",
+        "narrator": "It was narrated that 'Aishah said:"
+      },
+      "chapter": {
+        "number": "12",
+        "arabic": "كتاب التجارات",
+        "english": "The Chapters on Business Transactions"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2293",
+      "inBookRef": "Book 12, Hadith 157",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48188,
+      "hadithNumber": "2294",
+      "chapterId": "12",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ نُمَيْرٍ، حَدَّثَنَا أَبِي وَأَبُو مُعَاوِيَةَ عَنِ الأَعْمَشِ، عَنْ أَبِي وَائِلٍ، عَنْ مَسْرُوقٍ، عَنْ عَائِشَةَ، قَالَتْ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِذَا أَنْفَقَتِ الْمَرْأَةُ - وَقَالَ أَبِي فِي حَدِيثِهِ إِذَا أَطْعَمَتِ الْمَرْأَةُ - مِنْ بَيْتِ زَوْجِهَا غَيْرَ مُفْسِدَةٍ كَانَ لَهَا أَجْرُهَا وَلَهُ مِثْلُهُ بِمَا اكْتَسَبَ وَلَهَا بِمَا أَنْفَقَتْ وَلِلْخَازِنِ مِثْلُ ذَلِكَ مِنْ غَيْرِ أَنْ يَنْقُصَ مِنْ أُجُوِرِهِمْ شَيْئًا ‏\"‏ ‏.‏",
+        "heading": "باب مَا لِلْمَرْأَةِ مِنْ مَالِ زَوْجِهَا"
+      },
+      "english": {
+        "hadith": "\"When a woman spends\" and my father said: - \"When a woman feeds (the poor) from her husband's house, without spending too much, she will have her reward, and he will be rewarded likewise because he earned it , and she will be rewarded for what she spent. The same applies to the storekeeper, without anything being detracted from their rewards.”",
+        "heading": "Chapter: What A Woman Is Entitled To Of Her Husband’s Wealth",
+        "narrator": "It was narrated from 'Aishah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "12",
+        "arabic": "كتاب التجارات",
+        "english": "The Chapters on Business Transactions"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2294",
+      "inBookRef": "Book 12, Hadith 158",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48189,
+      "hadithNumber": "2295",
+      "chapterId": "12",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا إِسْمَاعِيلُ بْنُ عَيَّاشٍ، حَدَّثَنِي شُرَحْبِيلُ بْنُ مُسْلِمٍ الْخَوْلاَنِيُّ، قَالَ سَمِعْتُ أَبَا أُمَامَةَ الْبَاهِلِيَّ، يَقُولُ سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ لاَ تُنْفِقُ الْمَرْأَةُ مِنْ بَيْتِهَا شَيْئًا إِلاَّ بِإِذْنِ زَوْجِهَا ‏\"‏ ‏.‏ قَالُوا يَا رَسُولَ اللَّهِ وَلاَ الطَّعَامَ قَالَ ‏\"‏ ذَلِكَ أَفْضَلُ أَمْوَالِنَا ‏\"‏ ‏.‏",
+        "heading": "باب مَا لِلْمَرْأَةِ مِنْ مَالِ زَوْجِهَا"
+      },
+      "english": {
+        "hadith": "I heard Abu Umamah Al-Bahili say: I heard the Messenger of Allah (ﷺ) say: \" No woman should spend anything from her house without her husband's permission.\" They said: \"O Messenger of Allah, not even food?\" He said: \"That is among the best of our wealth.\"",
+        "heading": "Chapter: What A Woman Is Entitled To Of Her Husband’s Wealth",
+        "narrator": "Shurahbil bin Muslim Al-Khawlani said:"
+      },
+      "chapter": {
+        "number": "12",
+        "arabic": "كتاب التجارات",
+        "english": "The Chapters on Business Transactions"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2295",
+      "inBookRef": "Book 12, Hadith 159",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48190,
+      "hadithNumber": "2296",
+      "chapterId": "12",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الصَّبَّاحِ، حَدَّثَنَا سُفْيَانُ، ح وَحَدَّثَنَا عَمْرُو بْنُ رَافِعٍ، حَدَّثَنَا جَرِيرٌ، عَنْ مُسْلِمٍ الْمُلاَئِيِّ، سَمِعَ أَنَسَ بْنَ مَالِكٍ، يَقُولُ كَانَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ يُجِيبُ دَعْوَةَ الْمَمْلُوكِ ‏.‏",
+        "heading": "باب مَا لِلْعَبْدِ أَنْ يُعْطِيَ وَيَتَصَدَّقَ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah (ﷺ) used to accept the invitation of a slave.\"",
+        "heading": "Chapter: What A Slave May Give Away And Give In Charity",
+        "narrator": "It was narrated from Muslim Al-Mula'i that he heard Anas bin Malik say:"
+      },
+      "chapter": {
+        "number": "12",
+        "arabic": "كتاب التجارات",
+        "english": "The Chapters on Business Transactions"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2296",
+      "inBookRef": "Book 12, Hadith 160",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48191,
+      "hadithNumber": "2297",
+      "chapterId": "12",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا حَفْصُ بْنُ غِيَاثٍ، عَنْ مُحَمَّدِ بْنِ زَيْدٍ، عَنْ عُمَيْرٍ، - مَوْلَى آبِي اللَّحْمِ - قَالَ كَانَ مَوْلاَىَ يُعْطِينِي الشَّىْءَ فَأُطْعِمُ مِنْهُ فَمَنَعَنِي - أَوْ قَالَ فَضَرَبَنِي - فَسَأَلْتُ النَّبِيَّ ـ صلى الله عليه وسلم ـ أَوْ سَأَلَهُ فَقُلْتُ لاَ أَنْتَهِي أَوْ لاَ أَدَعُهُ ‏.‏ فَقَالَ ‏ \"‏ الأَجْرُ بَيْنَكُمَا ‏\"‏ ‏.‏",
+        "heading": "باب مَا لِلْعَبْدِ أَنْ يُعْطِيَ وَيَتَصَدَّقَ"
+      },
+      "english": {
+        "hadith": "\"My master used to give me food and I would feed others from it, then he stopped me,\" or he said: \"He beat me. So I asked the Prophet,” -or- \"he asked him and I said: 'I will not stop.' He said: 'Both of you will be rewarded.\"'",
+        "heading": "Chapter: What A Slave May Give Away And Give In Charity",
+        "narrator": "It was narrated that 'Umair, the freed slave of Aabi Lahm, said:"
+      },
+      "chapter": {
+        "number": "12",
+        "arabic": "كتاب التجارات",
+        "english": "The Chapters on Business Transactions"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2297",
+      "inBookRef": "Book 12, Hadith 161",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48192,
+      "hadithNumber": "2298",
+      "chapterId": "12",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا شَبَابَةُ بْنُ سَوَّارٍ، ح وَحَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، وَمُحَمَّدُ بْنُ الْوَلِيدِ، قَالاَ حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، حَدَّثَنَا شُعْبَةُ، عَنْ أَبِي بِشْرٍ، جَعْفَرِ بْنِ إِيَاسٍ قَالَ سَمِعْتُ عَبَّادَ بْنَ شُرَحْبِيلَ، - رَجُلاً مِنْ بَنِي غُبَرَ - قَالَ أَصَابَنَا عَامُ مَخْمَصَةٍ فَأَتَيْتُ الْمَدِينَةَ فَأَتَيْتُ حَائِطًا مِنْ حِيطَانِهَا فَأَخَذْتُ سُنْبُلاً فَفَرَكْتُهُ وَأَكَلْتُهُ وَجَعَلْتُهُ فِي كِسَائِي فَجَاءَ صَاحِبُ الْحَائِطِ فَضَرَبَنِي وَأَخَذَ ثَوْبِي فَأَتَيْتُ النَّبِيَّ ـ صلى الله عليه وسلم ـ فَأَخْبَرْتُهُ فَقَالَ لِلرَّجُلِ ‏ \"‏ مَا أَطْعَمْتَهُ إِذْ كَانَ جَائِعًا أَوْ سَاغِبًا وَلاَ عَلَّمْتَهُ إِذْ كَانَ جَاهِلاً ‏\"‏ ‏.‏ فَأَمَرَهُ النَّبِيُّ ـ صلى الله عليه وسلم ـ فَرَدَّ إِلَيْهِ ثَوْبَهُ وَأَمَرَ لَهُ بِوَسْقٍ مِنْ طَعَامٍ أَوْ نِصْفِ وَسْقٍ ‏.‏",
+        "heading": "باب مَنْ مَرَّ عَلَى مَاشِيَةِ قَوْمٍ أَوْ حَائِطٍ هَلْ يُصِيبُ مِنْهُ"
+      },
+      "english": {
+        "hadith": "“I heard 'Abbad bin Shurahbil, a man from Banu Ghubar, say: ‘We suffered a year of famine, and I came to Al-Madinah. I came to one of its gardens and took an ear of corn, I rubbed it, ate some and put the rest in my garment. The owner of the garden came and beat me and took my garment. I came to the Prophet (ﷺ) and told him (what had happened). He said to the man: \"You did not feed him when he was hungry and you did not teach him when he was ignorant.\"' Then the Prophet (ﷺ) told him to give back his garment and ordered that a Wasq or half a Wasq of food be brought to him.\"",
+        "heading": "Chapter: One Who Passes By The Livestock (Of Some People) Or A Garden - Can He Take Something Fro",
+        "narrator": "It was narrated that Abu Bishr Ja'far bin Abu Jyas said:"
+      },
+      "chapter": {
+        "number": "12",
+        "arabic": "كتاب التجارات",
+        "english": "The Chapters on Business Transactions"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2298",
+      "inBookRef": "Book 12, Hadith 162",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26653,
+      "hadithNumber": "2299",
+      "chapterId": "12",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الصَّبَّاحِ، وَيَعْقُوبُ بْنُ حُمَيْدِ بْنِ كَاسِبٍ، قَالاَ حَدَّثَنَا مُعْتَمِرُ بْنُ سُلَيْمَانَ، قَالَ سَمِعْتُ ابْنَ أَبِي الْحَكَمِ الْغِفَارِيَّ، قَالَ حَدَّثَتْنِي جَدَّتِي، عَنْ عَمِّ، أَبِيهَا رَافِعِ بْنِ عَمْرٍو الْغِفَارِيِّ قَالَ كُنْتُ وَأَنَا غُلاَمٌ، أَرْمِي نَخْلَنَا - أَوْ قَالَ نَخْلَ الأَنْصَارِ - فَأُتِيَ بِيَ النَّبِيَّ ـ صلى الله عليه وسلم ـ فَقَالَ ‏\"‏ يَا غُلاَمُ - وَقَالَ ابْنُ كَاسِبٍ فَقَالَ يَا بُنَىَّ - لِمَ تَرْمِي النَّخْلَ ‏\"‏ ‏.‏ قَالَ قُلْتُ آكُلُ ‏.‏ قَالَ ‏ \"‏ فَلاَ تَرْمِي النَّخْلَ وَكُلْ مِمَّا يَسْقُطُ فِي أَسَافِلِهَا ‏\"‏ ‏.‏ قَالَ ثُمَّ مَسَحَ رَأْسِي وَقَالَ ‏\"‏ اللَّهُمَّ أَشْبِعْ بَطْنَهُ ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ مَرَّ عَلَى مَاشِيَةِ قَوْمٍ أَوْ حَائِطٍ هَلْ يُصِيبُ مِنْهُ"
+      },
+      "english": {
+        "hadith": "\"When I was a boy, I used to throw stones at our date-palm trees\"[1] - or he said: \"the date-palm trees of the Ansar.\" I was brought to the Prophet (ﷺ) and he said: 'O boy' - (one of the narrators) Ibn Kasib said: He said: 'O my son - why are you throwing stones at the date-palm trees?' I said: 'So I can eat.' He said: 'Do not throw stones at the date-palm trees. Eat from what falls to the ground from them.' Then he patted me on the head and said: 'O Allah give him enough to eat.'”",
+        "heading": "Chapter: One Who Passes By The Livestock (Of Some People) Or A Garden - Can He Take Something Fro",
+        "narrator": "It was narrated that Rafi' bin 'Amr Al-Ghifari said:"
+      },
+      "chapter": {
+        "number": "12",
+        "arabic": "كتاب التجارات",
+        "english": "The Chapters on Business Transactions"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2299",
+      "inBookRef": "Book 12, Hadith 163",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48193,
+      "hadithNumber": "2300",
+      "chapterId": "12",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا يَزِيدُ بْنُ هَارُونَ، أَنْبَأَنَا الْجُرَيْرِيُّ، عَنْ أَبِي نَضْرَةَ، عَنْ أَبِي سَعِيدٍ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ إِذَا أَتَيْتَ عَلَى رَاعٍ فَنَادِهِ ثَلاَثَ مِرَارٍ فَإِنْ أَجَابَكَ وَإِلاَّ فَاشْرَبْ فِي غَيْرِ أَنْ تُفْسِدَ وَإِذَا أَتَيْتَ عَلَى حَائِطِ بُسْتَانٍ فَنَادِ صَاحِبَ الْبُسْتَانِ ثَلاَثَ مَرَّاتٍ فَإِنْ أَجَابَكَ وَإِلاَّ فَكُلْ فِي أَنْ لاَ تُفْسِدَ ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ مَرَّ عَلَى مَاشِيَةِ قَوْمٍ أَوْ حَائِطٍ هَلْ يُصِيبُ مِنْهُ"
+      },
+      "english": {
+        "hadith": "\"When you come to a shepherd, call him three times. If he answers (all well and good), otherwise drink (milk from the flock) without taking advantage. And when you come to a garden call the owner of the garden three times. If he answers (all well and good), otherwise eat (from the produce of the garden) without taking advantage.\"",
+        "heading": "Chapter: One Who Passes By The Livestock (Of Some People) Or A Garden - Can He Take Something Fro",
+        "narrator": "It was narrated from Abu Sa'eed that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "12",
+        "arabic": "كتاب التجارات",
+        "english": "The Chapters on Business Transactions"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2300",
+      "inBookRef": "Book 12, Hadith 164",
+      "gradeArabic": ""
+    }
+  ]
+}

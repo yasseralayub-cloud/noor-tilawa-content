@@ -1,0 +1,1265 @@
+{
+  "book": {
+    "slug": "riyadussalihin",
+    "name": "Riyad as-Salihin",
+    "arabicName": "رياض الصالحين",
+    "languagePair": "arabic_english",
+    "hadithCount": 1896
+  },
+  "page": 21,
+  "perPage": 50,
+  "total": 1896,
+  "totalPages": 38,
+  "hadiths": [
+    {
+      "id": 1001,
+      "hadithNumber": "1001",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عبد الله بن عمرو بن العاص رضي الله عنهماعن النبي صلى الله عليه وسلم قال‏:‏ ‏ \"‏يقال لصاحب القرآن‏:‏ اقرأ وارتقِ ورتل كما كنت ترتل في الدنيا، فإن منزلتك عند آخر آية تقرؤها‏\"‏‏.‏ ‏(‏‏(‏رواه أبو داود والترمذي وقال‏:‏ حديث حسن صحيح‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل قراءة القرآن"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"The one who was devoted to the Qur'an will be told on the Day of Resurrection: 'Recite and ascend (in ranks) as you used to recite when you were in the world. Your rank will be at the last Ayah you recite.\"'\n[Abu Dawud and At- Tirmidhi].",
+        "heading": "Chapter: The Excellence of Reciting the Qur'an",
+        "narrator": "'Abdullah bin 'Amr bin Al-'As (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1001",
+      "inBookRef": "Book 8, Hadith 11",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1002,
+      "hadithNumber": "1002",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن أبي موسى رضي الله عنه عن النبي صلى الله عليه وسلم قال ‏ \"‏تعاهدوا هذا القرآن فوالذي نفس محمد بيده لهو أشد تفلتًا من الإبل في عقلها‏\"‏‏.‏ ‏(‏‏(‏متفق عله‏)‏‏)‏‏.‏",
+        "heading": "باب الأمر بتعهد القرآن والتحذير من تعريضه للنسيان‏:‏"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"Read the Qur'an regularly. By the One in Whose Hand Muhammad's soul is, it escapes from memory faster than a camel does from its tying ropes.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Warning against forgetting the Qur'an",
+        "narrator": "Abu Musa Al-Ash'ari (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1002",
+      "inBookRef": "Book 8, Hadith 12",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1003,
+      "hadithNumber": "1003",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن عمر رضي الله عنهما أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏إنما مثل صاحب القرآن كمثل الإبل المعقلة، إن عاهد عليها أمسكها، وإن أطلقها، ذهبت‏\"‏ متفق عليه‏.‏",
+        "heading": "باب الأمر بتعهد القرآن والتحذير من تعريضه للنسيان‏:‏"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said: \"The parable of one who knows the Qur'an by heart is as the parable of an owner of hobbled camel. If he remains vigilant, he will retain it; and if he neglects it, it will go away.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Warning against forgetting the Qur'an",
+        "narrator": "Ibn 'Umar (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1003",
+      "inBookRef": "Book 8, Hadith 13",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1004,
+      "hadithNumber": "1004",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه قال ‏:‏سمعت رسول الله صلى الله عليه وسلم يقول‏:‏ ‏ \"‏ما أذن الله لشيء ما أذن لنبي حسن الصوت يتغنى بالقرآن يجهر به ‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏",
+        "heading": "باب استحباب تحسين الصوت بالقرآن وطلب القراءة من حسن الصوت والاستماع لها‏:"
+      },
+      "english": {
+        "hadith": "I heard the Messenger of Allah (ﷺ) saying, \"Allah does not listen so attentively to anything as He listens to the recitation of the Qur'an by a Prophet who recites well with a melodious and audible voice.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: The Merit of Recitation of the Noble Qur'an in a Pleasant Voice",
+        "narrator": "Abu Hurairah (may Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1004",
+      "inBookRef": "Book 8, Hadith 14",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1005,
+      "hadithNumber": "1005",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي موسى الأشعري رضي الله عنه أن رسول الله صلى الله عليه وسلم قال له ‏:‏‏\"‏ لقد أتيت مزمارا من مزامير آل داود ‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏\nوفي روايه لمسلم ‏:‏ أن رسول الله صلى الله عليه وسلم قال له ‏:‏ ‏\"‏ لو رأيتني وأنا أستمع لقراءتك البارحة‏\"‏‏.‏",
+        "heading": "باب استحباب تحسين الصوت بالقرآن وطلب القراءة من حسن الصوت والاستماع لها‏:"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said to him, \"You have been given a Mizmar (sweet melodious voice) out of the Mazamir of Prophet Dawud (David).\"\n[Al-Bukhari and Muslim].\nAnd in a version narrated by Muslim \"If you would have seen me, as I was listening to your recitation last night.\"",
+        "heading": "Chapter: The Merit of Recitation of the Noble Qur'an in a Pleasant Voice",
+        "narrator": "Abu Musa Al-Ash'ari (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1005",
+      "inBookRef": "Book 8, Hadith 15",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1006,
+      "hadithNumber": "1006",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن البراء بن عازب رضي الله عنهما قال ‏:‏سمعت النبي صلى الله عليه وسلم قرأ في العشاء بالتين والزيتون، فما سمعت أحدًا أحسن صوتا منه ‏.‏‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "باب استحباب تحسين الصوت بالقرآن وطلب القراءة من حسن الصوت والاستماع لها‏:"
+      },
+      "english": {
+        "hadith": "I heard the Prophet (ﷺ) reciting Surat Wat-Teen Waz-Zaitun (Chapter 95) during the 'Isha' prayer. I have never heard anyone reciting it in a more beautiful voice than his.\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: The Merit of Recitation of the Noble Qur'an in a Pleasant Voice",
+        "narrator": "Al-Bara' bin 'Azib (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1006",
+      "inBookRef": "Book 8, Hadith 16",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1007,
+      "hadithNumber": "1007",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي لبابة بشير بن عبد المنذر رضي الله عنه قال، أ‏ن النبي صلى الله عليه وسلم قال‏:‏ من لم يتغنَ بالقرآن فليس منا ‏\"‏‏.‏‏(‏‏(‏رواه أبو داود بإسناد جيد‏)‏‏)‏ ‏.‏",
+        "heading": "باب استحباب تحسين الصوت بالقرآن وطلب القراءة من حسن الصوت والاستماع لها‏:"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"He who does not recite the Qur'an in a pleasant tone is not of us.\"\n[Abu Dawud].",
+        "heading": "Chapter: The Merit of Recitation of the Noble Qur'an in a Pleasant Voice",
+        "narrator": "Abu Lubabah Bashir bin 'Abdul-Mundhir (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1007",
+      "inBookRef": "Book 8, Hadith 17",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1008,
+      "hadithNumber": "1008",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن مسعود رضي الله عنه قال‏:‏ قال لي النبي صلى الله عليه وسلم ‏:‏‏\"‏اقرأ علي القرآن ‏\"‏، فقلت ‏:‏ يا رسول الله، أقرأ عليك وعليك أنزل ‏؟‏‏!‏ قال ‏:‏ ‏\"‏إني أحب أن أسمعه من غيري‏\"‏ فقرأت عليه سورة النساء حتى جئت إلى هذه الآية ‏:‏ ‏{‏فكيف إذا جئنا من كل أمة بشهيد وجئنا بك على هؤلاء شهيدا‏}‏ قال‏:‏ ‏\"‏حسبك الآن‏\"‏ فالتفت إليه، فإذا عيناه تذرفان ‏.‏‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "باب استحباب تحسين الصوت بالقرآن وطلب القراءة من حسن الصوت والاستماع لها‏:"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said to me, \"Recite the Qur'an to me.\" I said: \"O Messenger of Allah! Shall I recite it to you when it was revealed to you?\" He (ﷺ) said, \"I like to hear it from others.\" Then I began to recite Surat An-Nisa'. When I reached the Ayah: 'How will it be when We shall bring a witness from every people and bring you as a witness against them?' (Having heard it) he said, \"Enough! Enough!\" When I looked at him, I found his eyes were overflowing with tears.\n[Al- Bukhari and Muslim].",
+        "heading": "Chapter: The Merit of Recitation of the Noble Qur'an in a Pleasant Voice",
+        "narrator": "Ibn Mas'ud (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1008",
+      "inBookRef": "Book 8, Hadith 18",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1009,
+      "hadithNumber": "1009",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن أبي سعيد رافع بن المعلى رضي الله عنه قال ‏:‏ قال لي رسول الله صلى الله عليه وسلم ‏:‏‏\"‏ألا أعلمك أعظم سورة في القرآن قبل أن تخرج من المسجد‏؟‏ فأخذ بيدي ، فلما أردنا أن نخرج قلت ‏:‏ يا رسول الله إنك قلت لأعلمنك أعظم سورة في القرآن ‏؟‏ قال‏:‏ ‏\"‏الحمد لله رب العالمين هي السبع المثاني، والقرآن العظيم الذي أوتيته ‏\"‏‏.‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب في الحث على سور وآيات مخصوصة ‏:‏"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Shall I teach you the greatest Surah in the Qur'an before you leave the mosque?\" Then he (ﷺ), took me by the hand, and when we were about to step out, I reminded him of his promise to teach me the greatest Surah in the Qur'an. He (ﷺ) said, \"It is 'Alhamdu lillahi Rabbil 'Alamin (i.e., Surat Al-Fatihah) which is As-Sab' Al-Mathani (i.e., the seven oft- repeated Ayat) and the Great Qur'an which is given to me.\"\n[Al-Bukhari].",
+        "heading": "Chapter: Inducement towards the Recitation of some Special verses and Surah of the Noble Qur'an",
+        "narrator": "Abu Sa'id Ar-Rafi' bin Al-Mu'alla (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1009",
+      "inBookRef": "Book 8, Hadith 19",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1010,
+      "hadithNumber": "1010",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي سعيد الخدري رضي الله عنه أن رسول الله صلى الله عليه وسلم قال في‏:‏‏{‏ قل هو الله أحد‏}‏‏:‏‏\"‏ والذي نفسي بيده، إنها لتعدل ثلث القرآن‏\"‏‏.‏\nوفي رواية‏:‏ أن رسول الله صلى الله عليه وسلم قال لأصحابه‏:‏‏\"‏ أيعجز أحدكم أن يقرأ بثلث القرآن في ليلة‏\"‏ فشق ذلك عليهم، وقالوا‏:‏ أينا يطيق ذلك يارسول الله‏:‏ فقال ‏:‏‏\"‏ ‏{‏قل هو الله أحد‏}‏ ثلث القرآن‏.‏‏\"‏‏.‏ ‏(‏‏(‏ رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب في الحث على سور وآيات مخصوصة ‏:‏"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"By Him in Whose Hand my soul is, it is equivalent to one-third of the Qur'an.\"\nAccording to another version, he (ﷺ) said to his Companions, \"Is anyone of you incapable of reciting one-third of the Qur'an in one night?\" They considered it burdensome and said: \"O Messenger of Allah, which of us can afford to do that?\" He (ﷺ) said, \"Surat Al-Ikhlas [Say: He is Allah (the) One] is equivalent to one-third of the Qur'an.\"\n[Al- Bukhari].",
+        "heading": "Chapter: Inducement towards the Recitation of some Special verses and Surah of the Noble Qur'an",
+        "narrator": "Abu Sa'id Al-Khudri (May Allah be pleased with him) reported about Surat Al-Ikhlas (Chapter 112):"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1010",
+      "inBookRef": "Book 8, Hadith 20",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1011,
+      "hadithNumber": "1011",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه أن رجل سمع رجلاً يقرأ‏:‏‏{‏قل هو الله احد‏}‏ يرددها فلما أصبح جاء إلى رسول الله صلى الله عليه وسلم، فذكر ذلك له وكان الرجل يتقالها فقال رسول الله صلى الله عليه وسلم ‏:‏‏ \"‏ والذي نفسي بيده، إنها لتعدل ثلث القرآن‏\"‏‏.‏ ‏(‏‏(‏رواه البخاري ‏)‏‏)‏‏.‏",
+        "heading": "- باب في الحث على سور وآيات مخصوصة ‏:‏"
+      },
+      "english": {
+        "hadith": "A man heard another reciting Surat Al-Ikhlas repeatedly. The next morning he came to the Messenger of Allah (ﷺ) and informed him about it as if he considered it to be of little reward. On that the Messenger of Allah (ﷺ) said, \"By Him in Whose Hand my soul is, this Surah is equal to one-third of the Qur'an.\"\n[Al- Bukhari].",
+        "heading": "Chapter: Inducement towards the Recitation of some Special verses and Surah of the Noble Qur'an",
+        "narrator": "Abu Sa'id Al-Khudri (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1011",
+      "inBookRef": "Book 8, Hadith 21",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1012,
+      "hadithNumber": "1012",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه أن رسول الله صلى الله عليه وسلم قال في‏:‏‏{‏ قل هو الله أحد‏}‏ ‏ \"‏إنها تعدل ثلث القرآن‏\"‏‏.‏‏(‏‏(‏ رواه مسلم ‏)‏‏)‏‏.‏",
+        "heading": "- باب في الحث على سور وآيات مخصوصة ‏:‏"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Surat Ikhlas is equivalent to one-third of the Qur'an.\"\n[Muslim].",
+        "heading": "Chapter: Inducement towards the Recitation of some Special verses and Surah of the Noble Qur'an",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1012",
+      "inBookRef": "Book 8, Hadith 22",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1013,
+      "hadithNumber": "1013",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أنس رضي الله عنه أن رجلا قال‏:‏ يارسول الله إني أحب هذه السورة ‏\"‏قل هو الله أحد‏\"‏‏:‏‏\"‏إن حبها أدخلك الجنة‏\"‏ ‏(‏‏(‏رواه الترمذي وقال‏:‏ حديث حسن- رواه البخاري في صحيحه تعليقًا‏)‏‏)‏‏.‏",
+        "heading": "- باب في الحث على سور وآيات مخصوصة ‏:‏"
+      },
+      "english": {
+        "hadith": "A man said: \"O Messenger of Allah! I love Surat-Al-Ikhlas [Say: He is Allah, (the) One].\" He (ﷺ) said, \"Your love for it will admit you to Jannah.\"\n[At-Tirmidhi].",
+        "heading": "Chapter: Inducement towards the Recitation of some Special verses and Surah of the Noble Qur'an",
+        "narrator": "Anas (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1013",
+      "inBookRef": "Book 8, Hadith 23",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1014,
+      "hadithNumber": "1014",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عقبة بن عامر رضي الله عنه أن رسول الله صلى الله عليه وسلم قال ‏:‏‏ \"‏ ألم ترَ آيات أنزلت هذه الليلة لم يرَ مثلهن قط ‏؟‏ قل أعوذ برب الفلق، وقل أعوذ برب الناس ‏\"‏‏.‏‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب في الحث على سور وآيات مخصوصة ‏:‏"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said: \"Do you not know that last night certain Ayat were revealed the like of which there is no precedence. They are: 'Say: I seek refuge with (Allah) the Rubb of the daybreak' (Surah 113), and 'Say: I seek refuge with (Allah) the Rubb of mankind' (Surah 114).\"\n[Muslim].",
+        "heading": "Chapter: Inducement towards the Recitation of some Special verses and Surah of the Noble Qur'an",
+        "narrator": "'Uqbah bin 'Amir (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1014",
+      "inBookRef": "Book 8, Hadith 24",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1015,
+      "hadithNumber": "1015",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي سعيد الخدري رضي الله عنه قال ‏:‏ كان رسول الله صلى الله عليه وسلم يتعوذ من الجان، وعين الإنسان، حتى نزلت المعوذتان، فلما نزلتا، أخذ بهما وترك ما سواهما ‏.‏\n(‏‏(‏رواه الترمذي وقال ‏:‏حديث حسن ‏)‏‏)‏‏.‏",
+        "heading": "- باب في الحث على سور وآيات مخصوصة ‏:‏"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) used to seek protection against the evil of jinn and the evil eyes till Surat Al-Falaq and Surat An-Nas were revealed. After they were revealed, he took to them for seeking Allah's protection and left everything besides them.\n[At- Tirmidhi].",
+        "heading": "Chapter: Inducement towards the Recitation of some Special verses and Surah of the Noble Qur'an",
+        "narrator": "Abu Sa'id Al-Khudri (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1015",
+      "inBookRef": "Book 8, Hadith 25",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1016,
+      "hadithNumber": "1016",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه عن النبي صلى الله عليه وسلم قال ‏:‏‏\"‏ من القرآن سورة ثلاثون آية شفعت لرجل حتى غفرت له ،وهي‏:‏ تبارك الذي بيده الملك ‏\"‏‏.‏ ‏(‏‏(‏رواه أبو داود والترمذي وقال ‏:‏‏\"‏ حديث حسن ، وفي رواية أبي داود‏:‏ ‏\"‏تشفع ‏\"‏‏)‏‏)‏‏.‏",
+        "heading": "- باب في الحث على سور وآيات مخصوصة ‏:‏"
+      },
+      "english": {
+        "hadith": "I heard the Messenger of Allah (ﷺ) saying, \"There is a Surah in the Qur'an which contains thirty Ayat which kept interceding for a man until his sins are forgiven. This Surah is 'Blessed is He in Whose Hand is the dominion.' (Surat Al-Mulk 67).\"\n[At-Tirmidhi and Abu Dawud].",
+        "heading": "Chapter: Inducement towards the Recitation of some Special verses and Surah of the Noble Qur'an",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1016",
+      "inBookRef": "Book 8, Hadith 26",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1017,
+      "hadithNumber": "1017",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي مسعود البدري رضي الله عنه عن النبي صلى الله عليه وسلم قال ‏:‏‏ \"‏ من قرأ بالآيتين من آخر سورة البقرة في ليلة كفتاه ‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب في الحث على سور وآيات مخصوصة ‏:‏"
+      },
+      "english": {
+        "hadith": "I heard the Prophet (ﷺ) saying, \"He who recites the two Ayat at the end of Surat Al-Baqarah at night, they will suffice him.\"\n[Al- Bukhari and Muslim].",
+        "heading": "Chapter: Inducement towards the Recitation of some Special verses and Surah of the Noble Qur'an",
+        "narrator": "Abu Mas'ud Al-Badri (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1017",
+      "inBookRef": "Book 8, Hadith 27",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1018,
+      "hadithNumber": "1018",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه أن رسول الله صلى الله عليه وسلم قال ‏:‏‏ \"‏ لا تجعلوا بيوتكم مقابر، إن الشيطان ينفر من البيت الذي تقرأ فيه سورة البقرة‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب في الحث على سور وآيات مخصوصة ‏:‏"
+      },
+      "english": {
+        "hadith": "I heard the Messenger of Allah (ﷺ) saying: \"Do not turn your houses into graveyards. Satan runs away from the house in which Surat Al-Baqarah is recited.\"\n[Muslim].",
+        "heading": "Chapter: Inducement towards the Recitation of some Special verses and Surah of the Noble Qur'an",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1018",
+      "inBookRef": "Book 8, Hadith 28",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1019,
+      "hadithNumber": "1019",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي بن كعب رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏‏\"‏ يا أبا المنذر أتدري أي آية من كتاب الله معك أعظم ‏؟‏ قلت‏:‏ الله لا إله إلا هو الحي القيوم، فضرب في صدري وقال ‏:‏‏\"‏ ليهنك العلم أبا المنذر‏\"‏‏.‏ ‏(‏‏(‏رواه مسلم ‏)‏‏)‏‏.‏",
+        "heading": "- باب في الحث على سور وآيات مخصوصة ‏:‏"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said: \"Abu Mundhir! Do you know which Ayah in Allah's Book is the greatest?\" I replied: \"It is 'Allah la ilaha illa Huwal-Haiyul-Qayum (Allah! none has the right to be worshipped but He, the Ever Living...)'.\" (2:256) Thereupon he (ﷺ) patted me in the chest and said, \"Rejoice by this knowledge, O Abu Mundhir!\"\n[Muslim].",
+        "heading": "Chapter: Inducement towards the Recitation of some Special verses and Surah of the Noble Qur'an",
+        "narrator": "Ubayy bin Ka'b (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1019",
+      "inBookRef": "Book 8, Hadith 29",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1020,
+      "hadithNumber": "1020",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه قال‏:‏ وكلني رسول الله صلى الله عليه وسلم بحفظ زكاة رمضان، فأتاني آتٍ، فجعل يحثو من الطعام، فأخذته فقلت‏:‏ لأرفعنك إلى رسول الله صلى الله عليه وسلم قال‏:‏ إني محتاج، وعلي عيال، وبي حاجة شديدة، فخليت عنه، فأصبحت، فقال رسول الله صلى الله عليه وسلم ‏:‏‏\"‏ يا أبا هريرة، ما فعل أسيرك البارحة‏؟‏‏\"‏ قلت‏:‏ يا رسول الله شكا حاجة وعيالا، فرحمته، فخليت سبيله‏.‏ فقال‏:‏ ‏\"‏ أما إنه قد كذبك وسيعود‏\"‏ فعرفت أنه سيعود لقول رسول الله صلى الله عليه وسلم فرصدته، فجاء يحثو من الطعام، فقلت‏:‏ لأرفعنك إلى رسول الله صلى الله عليه وسلم، قال‏:‏ دعني فإني محتاج، وعلي عيال لا أعود، فرحمته فخليت سبيله، فأصبحت فقال لي رسول الله صلى الله عليه وسلم‏:‏ ‏\"‏يا أبا هريرة، ما فعل أسيرك البارحة‏؟‏‏\"‏ قلت‏:‏ يا رسول الله شكا حاجة وعيالا فرحمته، فخليت سبيله، فقال‏:‏ ‏\"‏إنه قد كذبك وسيعود‏\"‏ فرصدته الثالثة‏.‏ فجاء يحثو من الطعام، فأخذته، فقلت‏:‏ لأرفعنك إلى رسول الله صلى الله عليه وسلم، وهذا آخر ثلاث أنك تزعم أنك لا تعود، ثم تعود‏!‏ فقال‏:‏ دعني فإني أعلمك كلمات ينفعك الله بها، قلت‏:‏ ما هن‏؟‏ قال‏:‏ إذا أويت إلى فراشك فاقرأ آية الكرسي، فإنه لن يزال عليك من الله حافظ، ولا يقربك شيطان حتى تصبح، فخليت سبيله فأصبحت، فقال لي رسول الله صلى الله عليه وسلم‏:‏ ‏\"‏ما فعل أسيرك البارحة‏؟‏ ‏\"‏ قلت‏:‏ يا رسول الله زعم أنه يعلمني كلمات ينفعني الله بها، فخليت سبيله‏.‏ قال‏:‏ ‏\"‏ما هي‏؟‏‏\"‏ قلت‏:‏ قال لي‏:‏ إذا أويت إلى فراشك فاقرأ آية الكرسي من أولها حتى تختم الآية‏:‏ ‏{‏الله لا إله إلا هو الحي القيوم‏}‏ وقال لي‏:‏ لا يزال عليك من الله حافظ، ولن يقربك شيطان حتى تصبح، فقال النبي صلى الله عليه وسلم‏:‏ ‏\"‏أما إنه قد صدقك وهو كذوب، تعلم من تخاطب منذ ثلاث يا أبا هريرة ‏\"‏ ‏؟‏ قلت‏:‏ لا، قال‏:‏ ‏\"‏ذاك شيطان‏\"‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب في الحث على سور وآيات مخصوصة ‏:‏"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) put me in charge of charity of Ramadan (Sadaqat-ul- Fitr). Somebody came to me and began to take away some food-stuff. I caught him and said, \"I must take you to the Messenger of Allah (ﷺ).\" He said, \"I am a needy man with a large family, and so I have a pressing need.\" I let him go. When I saw the Messenger of Allah (ﷺ) next morning, he asked me, \"O Abu Hurairah! What did your captive do last night?\" I said, \"O Messenger of Allah! He complained of a pressing need and a big family. I felt pity for him so I let him go.\" He (ﷺ) said, \"He told you a lie and he will return.\" I was sure, according to the saying of the Messenger of Allah (ﷺ) that he would return. I waited for him. He sneaked up again and began to steal food-stuff from the Sadaqah. I caught him and said; \"I must take you to the Messenger of Allah (ﷺ).\" He said, \"Let go of me, I am a needy man. I have to bear the expenses of a big family. I will not come back.\" So I took pity on him and let him go. I went at dawn to the Messenger of Allah (ﷺ) who asked me, \"O Abu Hurairah! What did your captive do last night?\" I replied, \"O Messenger of Allah! He complained of a pressing want and the burden of a big family. I took pity on him and so I let him go.\" He (ﷺ) said, \"He told you a lie and he will return.\" (That man) came again to steal the food-stuff. I arrested him and said, \"I must take you to the Messenger of Allah (ﷺ), and this is the last of three times. You promised that you would not come again but you did.\" He said, \"Let go of me, I shall teach you some words with which Allah may benefit you.\" I asked, \"What are those words?\" He replied, \"When you go to bed, recite Ayat-ul- Kursi (2:255) for there will be a guardian appointed over you from Allah, and Satan will not be able to approach you till morning.\" So I let him go. Next morning the Messenger of Allah (ﷺ) asked me, \"What did your prisoner do last night.\" I answered, \"He promised to teach me some words which he claimed will benefit me before Allah. So I let him go.\" The Messenger of Allah (ﷺ) asked, \"What are those words that he taught you?\" I said, \"He told me: 'When you go to bed, recite Ayat- ul-Kursi from the beginning to the end i.e.,[ Allah! none has the right to be worshipped but He, the Ever Living, the One Who sustains and protects all that exists. Neither slumber nor sleep overtakes Him. To Him belongs whatever is in the heavens and whatever is on the earth. Who is he that can intercede with Him except with His Permission? He knows what happens to them (His creatures) in this world, and what will happen to them in the Hereafter. And they will never compass anything of His Knowledge except that which He wills. His Kursi encompasses the heavens and the earth, and preserving them does not fatigue Him. And He is the Most High, the Most Great].' (2:255). He added: 'By reciting it, there will be a guardian appointed over you from Allah who will protect you during the night, and Satan will not be able to come near you until morning'.\" The Messenger of Allah (ﷺ) said, \"Verily, he has told you the truth though he is a liar. O Abu Hurairah! Do you know with whom you were speaking for the last three nights?\" I said, \"No.\" He (ﷺ) said, \"He was Shaitan (Satan).\"\n[Al-Bukhari].",
+        "heading": "Chapter: Inducement towards the Recitation of some Special verses and Surah of the Noble Qur'an",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1020",
+      "inBookRef": "Book 8, Hadith 30",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1021,
+      "hadithNumber": "1021",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي الدرداء رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏\"‏من حفظ عشر آيات من أول سورة الكهف، عصم من الدجال‏\"‏ وفي رواية‏:‏ ‏\"‏من آخر سورة الكهف‏\"‏ ‏(‏‏(‏رواهما مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب في الحث على سور وآيات مخصوصة ‏:‏"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said: \"Whoever commits to memory the first ten Ayat of the Surat Al-Kahf, will be protected from (the trial of) Ad-Dajjal (Antichrist).\"\n[Muslim].\nIn another narration, the Messenger of Allah (ﷺ) said: \"(Whoever commits to memory) the last ten Ayat of Surat Al-Kahf, he will be protected from (the trial of) Ad-Dajjal (Antichrist).\"",
+        "heading": "Chapter: Inducement towards the Recitation of some Special verses and Surah of the Noble Qur'an",
+        "narrator": "Abud-Darda' (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1021",
+      "inBookRef": "Book 8, Hadith 31",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1022,
+      "hadithNumber": "1022",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "-وعن ابن عباس رضي الله عنهما قال‏:‏ بينما جبريل عليه السلام قاعد عند النبي صلى الله عليه وسلم سمع نقيضًا من فوقه، فرفع رأسه فقال‏:‏ ‏ \"‏هذا باب من السماء فتح اليوم ولم يفتح قط إلا اليوم، فنزل منه ملك فقال‏:‏ هذا ملك نزل إلى الأرض لم ينزل قط إلا اليوم، فسلم وقال‏:‏ أبشر بنورين أوتيتهما، لم يؤتهما نبي قبلك‏:‏ فاتحة الكتاب، وخواتيم سورة البقرة، لن تقرأ بحرف منها إلا أعطيته‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏\n‏‏النقيض‏:‏ الصوت‏‏.",
+        "heading": "- باب في الحث على سور وآيات مخصوصة ‏:‏"
+      },
+      "english": {
+        "hadith": "While Jibril (Gabriel) was sitting with the Messenger of Allah (ﷺ), he heard a sound above him. He lifted his head, and said: \"This is a gate which has been opened in heaven today. It was never opened before.\" Then an angel descended through it, he said: \"This is an angel who has come down to earth. He never came down before.\" He sent greetings and said: \"Rejoice with two lights given to you. Such lights were not given to any Prophet before you. These (lights) are: Fatihah-til-Kitab (Surat Al-Fatihah), and the concluding Ayat of Surat Al-Baqarah. You will never recite a word from them without being given the blessings it contain s.\"\n[Muslim].",
+        "heading": "Chapter: Inducement towards the Recitation of some Special verses and Surah of the Noble Qur'an",
+        "narrator": "Ibn 'Abbas (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1022",
+      "inBookRef": "Book 8, Hadith 32",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1023,
+      "hadithNumber": "1023",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ ‏ \"‏ما اجتمع قوم في بيت من بيوت الله يتلون كتاب الله، ويتدارسونه بينهم، إلا نزلت عليهم السكينة، وغشيتهم الرحمة، وحفتهم الملائكة، وذكرهم الله فيمن عنده‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب استحباب الاجتماع على القراءة‏:‏"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Any group of people that assemble in one of the Houses of Allah to recite the Book of Allah, learning and teaching it, tranquility will descend upon them, mercy will engulf them, angels will surround them and Allah will make mention of them to those (the angels) in His proximity.\"\n[Muslim].",
+        "heading": "Chapter: Desirability of Assembling for the Recitation of the Noble Qur'an",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1023",
+      "inBookRef": "Book 8, Hadith 33",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1024,
+      "hadithNumber": "1024",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "-وعن أبي هريرة رضي الله عنه قال‏:‏ سمعت رسول الله صلى الله عليه وسلم يقول‏:‏ ‏ \"‏إن أمتي يدعون يوم القيامة غرًا محجلين من آثار الوضوء فمن استطاع منكم أن يطيل غرته، فليفعل‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل الوضوء‏:‏"
+      },
+      "english": {
+        "hadith": "I heard the Messenger of Allah (ﷺ) saying: \"On the Day of Resurrection, my followers (or Ummah) will be summoned 'Al-Ghurr Al-Muhajjalun' from the traces of Wudu'. Whoever can increase the area of his radiance should do so.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: The Merits of Ablutions (Wudu')",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1024",
+      "inBookRef": "Book 8, Hadith 34",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1025,
+      "hadithNumber": "1025",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه قال‏:‏ سمعت خليلي صلى الله عليه وسلم يقول‏:‏ ‏ \"‏تبلغ الحلية من المؤمن حيث يبلغ الوضوء‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل الوضوء‏:‏"
+      },
+      "english": {
+        "hadith": "I heard my Khalil (the Messenger of Allah (ﷺ)) as saying, \"The adornment of the believer (in Jannah) will reach the places where the water of Wudu' reaches (his body).\"\n[Muslim].",
+        "heading": "Chapter: The Merits of Ablutions (Wudu')",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1025",
+      "inBookRef": "Book 8, Hadith 35",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1026,
+      "hadithNumber": "1026",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عثمان بن عفان رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ ‏ \"‏من توضأ فأحسن الوضوء، خرجت خطاياه من جسده حتى تخرج من تحت أظفاره‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل الوضوء‏:‏"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"He who performs the Wudu' perfectly (i.e., according to Sunnah), his sins will depart from his body, even from under his nails.\"\n[Muslim].",
+        "heading": "Chapter: The Merits of Ablutions (Wudu')",
+        "narrator": "'Uthman bin 'Affan (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1026",
+      "inBookRef": "Book 8, Hadith 36",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1027,
+      "hadithNumber": "1027",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه قال‏:‏ رأيت رسول الله صلى الله عليه وسلم يتوضأ مثل وضوئي هذا ثم قال‏:‏ ‏ \"‏من توضأ هكذا، غفر له ما تقدم من ذنبه، وكانت صلاته ومشيه إلى المسجد نافلة‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل الوضوء‏:‏"
+      },
+      "english": {
+        "hadith": "I saw the Messenger of Allah (ﷺ) performing Wudu' the way I have just done it and said, \"He who performs Wudu' like this, his previous sins will be forgiven and his Salat and walking to the mosque will be considered as supererogatory act of worship.\"\n[Muslim].",
+        "heading": "Chapter: The Merits of Ablutions (Wudu')",
+        "narrator": "'Uthman bin 'Affan (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1027",
+      "inBookRef": "Book 8, Hadith 37",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1028,
+      "hadithNumber": "1028",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "-وعن أبي هريرة رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏إذا توضأ العبد المسلم - أو المؤمن- فغسل وجهه، خرج من وجهه كل خطيئة نظر إليها بعينيه مع الماء، أو مع آخر قطر الماء، فإذا غسل يديه، خرج من يديه كل خطيئة كان بطشتها يداه مع الماء، أو مع آخر قطر الماء، فإذا غسل رجليه، خرجت كل خطيئة مشتها رجلاه مع الماء، أو مع آخر قطر الماء، حتى يخرج نقيًا من الذنوب‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل الوضوء‏:‏"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"When a Muslim, or a believer, washes his face (in the course of Wudu'), every sin which he committed with his eyes, will be washed away from his face with water, or with the last drop of water; when he washes his hands, every sin which is committed by his hands will be effaced from his hands with the water, or with the last drop of water; and when he washes his feet, every sin his feet committed will be washed away with the water, or with the last drop of water; until he finally emerges cleansed of all his sins.\"\n[Muslim].",
+        "heading": "Chapter: The Merits of Ablutions (Wudu')",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1028",
+      "inBookRef": "Book 8, Hadith 38",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1029,
+      "hadithNumber": "1029",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه أن رسول الله صلى الله عليه وسلم أتى المقبرة فقال‏:‏ ‏\"‏السلام عليكم دار قوم مؤمنين وإنا إن شاء الله بكم لاحقون، وددت أنا قد رأينا إخواننا‏\"‏ قالوا‏:‏ أولسنا إخوانك يا رسول الله‏؟‏ قال‏:‏ ‏\"‏أنتم أصحابي، وإخواننا الذين لم يأتوا بعد‏\"‏ قالوا‏:‏ كيف تعرف من لم يأتِ بعد من أمتك يا رسول الله‏؟‏ فقال‏:‏ ‏\"‏أرأيت لو أن رجلا له خيل غر محجلة بين ظهري خيل دهم بهم، ألا يعرف خيله ‏؟‏‏\"‏ قالوا بلى يا رسول الله، قال‏:‏ فإنهم يأتون غرًا محجلين من الوضوء وأنا فرطهم على الحوض ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل الوضوء‏:‏"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) went to the (Baqi') cemetery and said, \"May you be secured from punishment, O dwellers of abode of the believers! We, if Allah wills, will follow you. I wish we see my brothers.\" The Companions said, \"O Messenger of Allah! Are not we your brothers?\" He (ﷺ) said, \"You are my Companions, but my brothers are those who have not come into the world yet.\" They said; \"O Messenger of Allah! How will you recognize those of your Ummah who are not born yet?\" He (ﷺ) said, \"Say, if a man has white-footed horses with white foreheads among horses which are pure black, will he not recognize his own horses?\" They said; \"Certainly, O Messenger of Allah!\" He (ﷺ) said, \"They (my followers) will come with bright faces and white limbs because of Wudu'; and I will arrive at the Haud (Al-Kauthar) ahead of them.\"\n[Muslim].",
+        "heading": "Chapter: The Merits of Ablutions (Wudu')",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1029",
+      "inBookRef": "Book 8, Hadith 39",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1030,
+      "hadithNumber": "1030",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه أن رسول الله صلى الله عليه وسلم قال ألا أدلكم على ما يمحو الله به الخطايا ويرفع به الدرجات قالوا بلى يارسول الله قال‏:‏ ‏ \"‏إسباغ الوضوء على المكاره، وكثرة الخطا إلى المساجد، وانتظار الصلاة بعد الصلاة، فذلكم الرباط، فذلكم الرباط‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل الوضوء‏:‏"
+      },
+      "english": {
+        "hadith": "Abu Hurairah (May Allah be pleased with him) reported that the Messenger of Allah (ﷺ) said, \"Shall I not tell you something by which Allah effaces the sins and elevates ranks (in Jannah)?\" The Companions said; \"Certainly, O Messenger of Allah.\" He (ﷺ) said, \"Performing the Wudu' thoroughly in spite of difficult circumstances, walking with more paces to the mosque, and waiting for the next As- Salat (the prayer) after observing Salat; and that is Ar-Ribat, and that is Ar-Ribat.\"\n[Muslim].",
+        "heading": "Chapter: The Merits of Ablutions (Wudu')",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1030",
+      "inBookRef": "Book 8, Hadith 40",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1031,
+      "hadithNumber": "1031",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي مالك الأشعري رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏ \"‏الطهور شطر الإيمان‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏ وقد سبق بطوله في باب الصبر‏.‏\nوفي الباب حديث عمرو بن عبسة رضي الله عنه السابق في آخر باب الرجاء، وهو حديث عظيم، مشتمل على جمل من الخيرات‏.‏",
+        "heading": "- باب فضل الوضوء‏:‏"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said: \"Purification is half the Iman.\"\n[Muslim].",
+        "heading": "Chapter: The Merits of Ablutions (Wudu')",
+        "narrator": "Abu Malik Al-Ash'ari (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1031",
+      "inBookRef": "Book 8, Hadith 41",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1032,
+      "hadithNumber": "1032",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عمر بن الخطاب رضي الله عنه عن النبي صلى الله عليه وسلم قال‏:‏‏\"‏ما منكم من أحد يتوضا فيبلغ-أو فيسبغ الوضوء- ثم قال‏:‏ أشهد أن لا إله إلا الله وحده لا شريك له، وأشهد أن محمدًا عبده ورسوله، إلا فتحت له أبواب الجنة الثمانية يدخل من أيها شاء‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏\nوزاد الترمذي‏:‏ ‏\"‏اللهم اجعلني من التوابين واجعلني من المتطهرين‏\"",
+        "heading": "- باب فضل الوضوء‏:‏"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Whoever of you performs Wudu' carefully and then affirms: 'Ash-hadu an la ilaha illallahu Wahdahu la sharika Lahu, wa ash-hadu anna Muhammadan 'abduhu wa Rasuluhu [I testify that there so no true god except Allah Alone, Who has no partners and that Muhammad ((ﷺ) is His slave and Messenger],' the eight gates of Jannah are opened for him. He may enter through whichever of these gates he desires (to enter).\"\n[Muslim].\nIn the narration in At- Tirmidhi, it is added: \"Allahummaj-'alni minat-tawwabina, waj-'alni minal-mutatahhirin (O Allah make me among those who repent and purify themselves).\"",
+        "heading": "Chapter: The Merits of Ablutions (Wudu')",
+        "narrator": "'Umar bin Al-Khattab (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1032",
+      "inBookRef": "Book 8, Hadith 42",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1033,
+      "hadithNumber": "1033",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "- عن أبي هريرة رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏لو يعلم الناس ما في النداء والصف الأول ثم لم يجدوا إلا أن يستهموا عليه لاستهموا عليه، ولو يعلمون ما في التهجير لاستبقوا إليه، ولو يعلمون ما في العتمة والصبح لأتوهما ولو حبوا‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏\n‏والاستهام‏:‏ الاقتراع‏.‏ والتهجير‏:‏ التبكير إلى الصلاة",
+        "heading": "- باب فضل الآذان"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said: \"Were people to know the blessing of pronouncing Adhan and the standing in the first row, they would even draw lots to secure these privileges. And were they to realize the reward of performing Salat early, they would race for it; and were they to know the merits of Salat after nightfall ('Isha') and the dawn (Fajr) Salat, they would come to them even if they had to crawl.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: The Excellence of Adhan",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1033",
+      "inBookRef": "Book 8, Hadith 43",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1034,
+      "hadithNumber": "1034",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن معاوية رضي الله عنه قال‏:‏ سمعت رسول الله صلى الله عليه وسلم يقول‏:‏ ‏ \"‏المؤذنون أطول الناس أعناقًا يوم القيامة‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل الآذان"
+      },
+      "english": {
+        "hadith": "I heard the Messenger of Allah (ﷺ) saying: \"The Mu'adhdhinun (callers to prayer) will have the longest necks on the Day of Resurrection.\"\n[Muslim].",
+        "heading": "Chapter: The Excellence of Adhan",
+        "narrator": "Mu'awiyah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1034",
+      "inBookRef": "Book 8, Hadith 44",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1035,
+      "hadithNumber": "1035",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عبد الله بن عبد الرحمن بن أبي صعصعة أن أبا سعيد الخدري رضي الله عنه قال له‏:‏ ‏ \"‏إني أراك تحب الغنم والبادية فإذا كنت في غنمك- أو باديتك- فأذنت للصلاة، فارفع صوتك بالنداء، فإنه لا يسمع مدى صوت المؤذن جن، ولا إنس، ولا شيء، إلا شهد له يوم القيامة‏\"‏ قال أبو سعيد‏:‏ سمعته من رسول الله صلى الله عليه وسلم ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل الآذان"
+      },
+      "english": {
+        "hadith": "Abu Sa'id Al-Khudri (May Allah be pleased with him) said to me: \"I see that you like living among your sheep in wilderness. So whenever you are with your sheep or in wilderness and you want to call Adhan, you should raise your voice because whoever hears the Adhan, whether a human or jinn or any other creature, will testify for you on the Day of Resurrection.\" Abu Sa'id added: \"I heard this from the Messenger of Allah (ﷺ).\"\n[Al-Bukhari].",
+        "heading": "Chapter: The Excellence of Adhan",
+        "narrator": "'Abdullah bin 'Abdur-Rahman reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1035",
+      "inBookRef": "Book 8, Hadith 45",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1036,
+      "hadithNumber": "1036",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "- وعن أبي هريرة رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏ \"‏إذا نودي بالصلاة، أدبر الشيطان، له ضراط حتى لا يسمع التأذين، فإذا قضي النداء أقبل، حتى ثوب بالصلاة أدبر حتى إذا قضي التثويب أقبل حتى يخطر بين المرء ونفسه يقول‏:‏ اذكر كذا، واذكر كذا- لما لم يذكر من قبل- حتى يظل الرجل ما يدري كم صلى‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل الآذان"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"When Adhan for Salat is pronounced, the devil takes to his heels and breaks wind with noise so as not to hear the call. When the Adhan is finished, he returns. When the Iqamah is announced, he turns his back, and after it is finished, he returns again to distract the attention of one and makes him remember things which he does not recall in his mind before the Salat, and says 'Remember this, and this,' and thus causes one to forget how many Rak'at he performed.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: The Excellence of Adhan",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1036",
+      "inBookRef": "Book 8, Hadith 46",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1037,
+      "hadithNumber": "1037",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عبد الله بن عمرو بن العاص رضي الله عنهما أنه سمع رسول الله صلى الله عليه وسلم يقول‏:‏ ‏ \"‏إذا سمعتم النداء فقولوا مثل ما يقول، ثم صلوا علي، فإنه من صلى على صلاة صلى الله عليه بها عشرًا، ثم سلوا الله لي الوسيلة، فإنها منزلة في الجنة لا تنبغي إلا لعبد من عباد الله وأرجو أن أكون أنا هو، فمن سأل لي الوسيلة حلت له الشفاعة‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل الآذان"
+      },
+      "english": {
+        "hadith": "I heard the Messenger of Allah (ﷺ) saying, \"When you hear the Adhan, repeat what the Mu'adhdhin says. Then ask Allah to exalt my mention because everyone who does so will receive in return ten rewards from Allah. Then beseech Allah to grant me Al-Wasilah, which is a high rank in Jannah, fitting for only one of Allah's slaves; and I hope that I will be that man. If any one asks Al-Wasilah for me, it becomes incumbent upon me to intercede for him.\"\n[Muslim]",
+        "heading": "Chapter: The Excellence of Adhan",
+        "narrator": "'Abdullah bin 'Amr bin Al-'As (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1037",
+      "inBookRef": "Book 8, Hadith 47",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1038,
+      "hadithNumber": "1038",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي سعيد الخدري رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏إذا سمعتم النداء، فقولوا كما يقول المؤذن‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل الآذان"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"When you hear the Mu'adhdhin (pronouncing the call to Salat), repeat after him what he says.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: The Excellence of Adhan",
+        "narrator": "Abu Sa'id Al-Khudri (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1038",
+      "inBookRef": "Book 8, Hadith 48",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1039,
+      "hadithNumber": "1039",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن جابر رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏من قال حين يسمع النداء‏:‏ اللهم رب هذه الدعوة التامة، والصلاة القائمة، آت محمدًا الوسيلة والفضيلة، وابعثه مقامًا محمودًا الذي وعدته، حلت له شفاعتي يوم القيامة‏\"‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل الآذان"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"He who says upon hearing the Adhan: 'Allahumma Rabba hadhihid-da'wati-ttammati, was-salatil-qa'imati, ati Muhammadanil-wasilata wal-fadhilata, wab'athu maqaman mahmuda nilladhi wa 'adtahu [O Allah, Rubb of this perfect call (Da'wah) and of the established prayer (As-Salat), grant Muhammad the Wasilah and superiority, and raise him up to a praiseworthy position which You have promised him]', it becomes incumbent upon me to intercede for him on the Day of Resurrection.\"\n[Al- Bukhari].",
+        "heading": "Chapter: The Excellence of Adhan",
+        "narrator": "Jabir (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1039",
+      "inBookRef": "Book 8, Hadith 49",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1040,
+      "hadithNumber": "1040",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن سعد بن أبي وقاص رضي الله عنه عن النبي صلى الله عليه وسلم أنه قال‏:‏‏ \"‏من قال حين يسمع المؤذن‏:‏ أشهد أن لا إله إلا الله وحده لا شريك له، وأن محمدًا عبده ورسوله، رضيت بالله ربًا وبالإسلام دينًا، غفر له ذنبه‏\"‏‏(‏‏(‏رواه الترمذي وقال حديث حسن‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل الآذان"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"He who says after the Adhan: 'Ash-hadu an la ilaha illallah Wah-dahu la sharika Lahu; wa ash-hadu anna Muhammadan 'abduhu wa Rasuluhu, radhitu Billahi Rabban, wa bi Muhammadin Rasulan, wa bil Islami Dinan [I testify that there is no true god except Allah Alone; He has no partners and that Muhammad (ﷺ) is His slave and Messenger; I am content with Allah as my Rubb, with Muhammad as my Messenger and with Islam as my Deen],' his sins will be forgiven.\"\n[Muslim].",
+        "heading": "Chapter: The Excellence of Adhan",
+        "narrator": "Sa'd bin Abu Waqqas (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1040",
+      "inBookRef": "Book 8, Hadith 50",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1041,
+      "hadithNumber": "1041",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أنس قال : قَالَ رسول الله : « الدُّعَاءُ لا يُرَدُّ بَيْنَ الأَذَانِ وَالإقَامَةِ » . رواه أَبُو داود والترمذي ، وقال : ( حَدِيثٌ حَسَنٌ )",
+        "heading": "- باب فضل الآذان"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said: \"The supplication made between the Adhan and the Iqamah is never rejected.\"\n[Abu Dawud and At-Tirmidhi].",
+        "heading": "Chapter: The Excellence of Adhan",
+        "narrator": "Anas (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1041",
+      "inBookRef": "Book 8, Hadith 51",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1042,
+      "hadithNumber": "1042",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه قال‏:‏ سمعت رسول الله صلى الله عليه وسلم يقول‏:‏ ‏\"‏أرأيتم لو أن نهرًا بباب أحدكم يغتسل منه كل يوم خمس مرات، هل يبقى من درنه شيء‏؟‏‏\"‏ قالوا‏:‏ لا يبقى من درنه شيء، قال‏:‏ ‏\"‏فذلك مثل الصلوات الخمس، يمحو الله بهن الخطايا‏\"‏‏.‏‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل الصلوات"
+      },
+      "english": {
+        "hadith": "I heard the Messenger of Allah (ﷺ) saying, \"Say, if there were a river at the door of one of you in which he takes a bath five times a day, would any soiling remain on him?\" They replied, \"No soiling would left on him.\" He (ﷺ) said, \" That is the five (obligatory) Salat (prayers). Allah obliterates all sins as a result of performing them.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: The Excellence of As-Salat (The Prayer)",
+        "narrator": "Abu Hurairahu (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1042",
+      "inBookRef": "Book 8, Hadith 52",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1043,
+      "hadithNumber": "1043",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن جابر رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏‏ \"‏مثل الصلوات الخمس كمثل نهر غمر جار على باب أحدكم يغتسل منه كل يوم خمس مرات‏\"‏‏.‏‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل الصلوات"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"The similitude of the five (obligatory) Salat is like a river running at the door of one of you in which he takes a bath five times a day.\"\n[Muslim].",
+        "heading": "Chapter: The Excellence of As-Salat (The Prayer)",
+        "narrator": "Jabiru (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1043",
+      "inBookRef": "Book 8, Hadith 53",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1044,
+      "hadithNumber": "1044",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن مسعود رضي الله عنه أن رجلا أصاب من امرأة قُبلةً، فأتى النبي صلى الله عليه وسلم فأخبره فأنزل الله تعالى‏:‏ ‏{‏أقم الصلاة طرفي النهار وزلفًا من الليل، إن الحسنات يذهبن السيئات‏}‏ فقال الرجل‏:‏ ألي هذا‏؟‏ قال‏:‏ ‏ \"‏لجميع أمتي كلهم‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل الصلوات"
+      },
+      "english": {
+        "hadith": "A man kissed a woman. So he came to the Messenger of Allah (ﷺ) and informed him about it. Then Allah revealed this Ayah: \"And perform the Salat, between the two ends of the day and in some hours of the night. Verily, the good deeds efface the evil deeds (i.e., minor sins).\" (11:114) The man asked the Messenger of Allah (ﷺ) whether this applies to him only. The Messenger of Allah (ﷺ) said, \"It applies to all of my Ummah.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: The Excellence of As-Salat (The Prayer)",
+        "narrator": "Ibn Mas'ud (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1044",
+      "inBookRef": "Book 8, Hadith 54",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1045,
+      "hadithNumber": "1045",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن أبي هريرة رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏‏ \"‏الصلوات الخمس، والجمعة إلى الجمعة، كفارة لما بينهن، ما لم تغشَ الكبائر‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل الصلوات"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"The five (daily) Salat (prayers) and the Friday (prayer) to the Friday (prayer) expiate whatever (minor sins) may be committed in between, so long as major sins are avoided.\"\n[Muslim].",
+        "heading": "Chapter: The Excellence of As-Salat (The Prayer)",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1045",
+      "inBookRef": "Book 8, Hadith 55",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1046,
+      "hadithNumber": "1046",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عثمان بن عفان رضي الله عنه قال‏:‏ سمعت النبي صلى الله عليه وسلم يقول‏:‏ ‏ \"‏ما من امرئ مسلم تحضره صلاة مكتوبة فيحسن وضوءها وخشوعها وركوعها إلا كانت كفارة لما قبلها من الذنوب مالم تؤتَ كبيرة وذلك الدهر كله‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل الصلوات"
+      },
+      "english": {
+        "hadith": "I heard Messenger of Allah (ﷺ) saying, \"When the time for a prescribed Salat is due and a Muslim performs its Wudu' and its acts of bowing and prostration properly, this Salat will be an expiation for his past sins, so long as he does not commit major sins, and this applies for ever.\"\n[Muslim].",
+        "heading": "Chapter: The Excellence of As-Salat (The Prayer)",
+        "narrator": "'Uthman bin 'Affan (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1046",
+      "inBookRef": "Book 8, Hadith 56",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1047,
+      "hadithNumber": "1047",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن أبي موسى رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏‏ \"‏من صلى البردين دخل الجنة‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل صلاة الصبح والعصر"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"He who The observes Al-Bardan (i.e., Fajr and 'Asr prayers) will enter Jannah.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Excellence of the Morning (Fajr) and 'Asr Prayers",
+        "narrator": "Abu Musa (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1047",
+      "inBookRef": "Book 8, Hadith 57",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1048,
+      "hadithNumber": "1048",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي زهير عمارة بن رؤيبة رضي الله عنه قال، سمعت رسول الله صلى الله عليه وسلم يقول‏:‏ ‏\"‏لن يلج النار أحد صلى قبل طلوع الشمس وقبل غروبها‏\"‏ (11) ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل صلاة الصبح والعصر"
+      },
+      "english": {
+        "hadith": "I heard the Messenger of Allah (ﷺ) saying: \"He who performs Salat (prayers) before the rising of the sun and before its setting, will not enter the Hell.\"\n[Muslim].",
+        "heading": "Chapter: Excellence of the Morning (Fajr) and 'Asr Prayers",
+        "narrator": "Abu Zuhair 'Umarah Ruwaibah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1048",
+      "inBookRef": "Book 8, Hadith 58",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1049,
+      "hadithNumber": "1049",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن جندب بن سفيان رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ ‏ \"‏من صلى الصبح فهو في ذمة الله فانظر يابن آدم، لا يطلبنك الله من ذمته بشيء‏\"‏‏.‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل صلاة الصبح والعصر"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"He who offers the dawn (Fajr) prayers will come under the Protection of Allah. O son of Adam! Beware, lest Allah should call you to account in any respect from (for withdrawing) His Protection.\"\n[Muslim].",
+        "heading": "Chapter: Excellence of the Morning (Fajr) and 'Asr Prayers",
+        "narrator": "Jundub bin Sufyan (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1049",
+      "inBookRef": "Book 8, Hadith 59",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1050,
+      "hadithNumber": "1050",
+      "chapterId": "8",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ ‏ \"‏يتعاقبون فيكم ملائكة بالليل، وملائكة بالنهار، ويجتمعون في صلاة الصبح وصلاة العصر، ثم يعرج الذين باتوا فيكم، فيسألهم الله -وهو أعلم بهم-‏:‏ كيف تركتم عبادي‏؟‏ فيقولون تركناهم وهم يصلون، وأتيناهم وهم يصلون‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل صلاة الصبح والعصر"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"There are angels who take turns in visiting you by night and by day, and they all assemble at the dawn (Fajr) and the afternoon ('Asr) prayers. Those who have spent the night with you, ascend to the heaven and their Rubb, Who knows better about them, asks: 'In what condition did you leave My slaves?' They reply: 'We left them while they were performing Salat and we went to them while they were performing Salat.\"'\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Excellence of the Morning (Fajr) and 'Asr Prayers",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "8",
+        "arabic": "كتاب الفضائل",
+        "english": "The Book of Virtues"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1050",
+      "inBookRef": "Book 8, Hadith 60",
+      "gradeArabic": ""
+    }
+  ]
+}

@@ -1,0 +1,1265 @@
+{
+  "book": {
+    "slug": "ibnmajah",
+    "name": "Sunan Ibn Majah",
+    "arabicName": "سنن ابن ماجه",
+    "languagePair": "arabic_english",
+    "hadithCount": 4345
+  },
+  "page": 54,
+  "perPage": 50,
+  "total": 4345,
+  "totalPages": 87,
+  "hadiths": [
+    {
+      "id": 48264,
+      "hadithNumber": "2649",
+      "chapterId": "21",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى أَبُو مُوسَى، حَدَّثَنَا خَالِدُ بْنُ الْحَارِثِ، وَابْنُ أَبِي عَدِيٍّ، عَنْ حُمَيْدٍ، عَنْ أَنَسٍ، قَالَ كَسَرَتِ الرُّبَيِّعُ عَمَّةُ أَنَسٍ ثَنِيَّةَ جَارِيَةٍ فَطَلَبُوا الْعَفْوَ فَأَبَوْا فَعَرَضَ عَلَيْهِمُ الأَرْشَ فَأَبَوْا فَأَتَوُا النَّبِيَّ صلى الله عليه وسلم فَأَمَرَ بِالْقِصَاصِ ‏.‏ فَقَالَ أَنَسُ بْنُ النَّضْرِ يَا رَسُولَ اللَّهِ تُكْسَرُ ثَنِيَّةُ الرُّبَيِّعِ وَالَّذِي بَعَثَكَ بِالْحَقِّ لاَ تُكْسَرُ ‏.‏ فَقَالَ النَّبِيُّ صلى الله عليه وسلم ‏\"‏ يَا أَنَسُ كِتَابُ اللَّهِ الْقِصَاصُ ‏\"‏ ‏.‏ قَالَ فَرَضِيَ الْقَوْمُ فَعَفَوْا فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ إِنَّ مِنْ عِبَادِ اللَّهِ مَنْ لَوْ أَقْسَمَ عَلَى اللَّهِ لأَبَرَّهُ ‏\"‏ ‏.‏",
+        "heading": "باب الْقِصَاصِ فِي السِّنِّ"
+      },
+      "english": {
+        "hadith": "“Rubai, the paternal aunt of Anas, broke the tooth of a girl and they (her family) asked (the girl's family) to let her off, but they refused. They offered to pay compensatory money, but they refused. So they came to Prophet (ﷺ) who ordered retaliation. Anas bin Nadr said: 'O Messenger of Allah (ﷺ), will the tooth of Rubai' be broken? By the One Who sent you with the truth, it will not be broken!' The Prophet (ﷺ) said: 'O Anas, what Allah has decreed is retaliation.' So the people accepted that and forgave her. The Messenger of Allah (ﷺ) said: 'there are among the slaves of Allah those who, if they swear by Allah, Allah fulfills their oath.'”",
+        "heading": "Chapter: The Retaliation For A Tooth",
+        "narrator": "It was narrated that Anas said:"
+      },
+      "chapter": {
+        "number": "21",
+        "arabic": "كتاب الديات",
+        "english": "The Chapters on Blood Money"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2649",
+      "inBookRef": "Book 21, Hadith 35",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27004,
+      "hadithNumber": "2650",
+      "chapterId": "21",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا الْعَبَّاسُ بْنُ عَبْدِ الْعَظِيمِ الْعَنْبَرِيُّ، حَدَّثَنَا عَبْدُ الصَّمَدِ بْنُ عَبْدِ الْوَارِثِ، حَدَّثَنِي شُعْبَةُ، عَنْ قَتَادَةَ، عَنْ عِكْرِمَةَ، عَنِ ابْنِ عَبَّاسٍ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ الأَسْنَانُ سَوَاءٌ الثَّنِيَّةُ وَالضِّرْسُ سَوَاءٌ ‏\"‏ ‏.‏",
+        "heading": "باب دِيَةِ الأَسْنَانِ"
+      },
+      "english": {
+        "hadith": "“Teeth are all the same; the incisor and the molar are the same.”",
+        "heading": "Chapter: The Compensatory Money For Teeth",
+        "narrator": "It was narrated from Ibn 'Abbas that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "21",
+        "arabic": "كتاب الديات",
+        "english": "The Chapters on Blood Money"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2650",
+      "inBookRef": "Book 21, Hadith 36",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27005,
+      "hadithNumber": "2651",
+      "chapterId": "21",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا إِسْمَاعِيلُ بْنُ إِبْرَاهِيمَ الْبَالِسِيُّ، حَدَّثَنَا عَلِيُّ بْنُ الْحَسَنِ بْنِ شَقِيقٍ، حَدَّثَنَا أَبُو حَمْزَةَ الْمَرْوَزِيُّ، حَدَّثَنَا يَزِيدُ النَّحْوِيُّ، عَنْ عِكْرِمَةَ، عَنِ ابْنِ عَبَّاسٍ، عَنِ النَّبِيِّ صلى الله عليه وسلم أَنَّهُ قَضَى فِي السِّنِّ خَمْسًا مِنَ الإِبِلِ ‏.‏",
+        "heading": "باب دِيَةِ الأَسْنَانِ"
+      },
+      "english": {
+        "hadith": "the Prophet (ﷺ) ruled that (the compensatory money) for a tooth was five camels.",
+        "heading": "Chapter: The Compensatory Money For Teeth",
+        "narrator": "It was narrated from Ibn 'Abbas that :"
+      },
+      "chapter": {
+        "number": "21",
+        "arabic": "كتاب الديات",
+        "english": "The Chapters on Blood Money"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2651",
+      "inBookRef": "Book 21, Hadith 37",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27006,
+      "hadithNumber": "2652",
+      "chapterId": "21",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، ح وَحَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، وَمُحَمَّدُ بْنُ جَعْفَرٍ، وَابْنُ أَبِي عَدِيٍّ، قَالُوا حَدَّثَنَا شُعْبَةُ، عَنْ قَتَادَةَ، عَنْ عِكْرِمَةَ، عَنِ ابْنِ عَبَّاسٍ، أَنَّ النَّبِيَّ صلى الله عليه وسلم قَالَ ‏ \"‏ هَذِهِ وَهَذِهِ سَوَاءٌ ‏\"‏ ‏.‏ يَعْنِي الْخِنْصَرَ وَالإِبْهَامَ ‏.‏",
+        "heading": "باب دِيَةِ الأَصَابِعِ"
+      },
+      "english": {
+        "hadith": "“This and this are the same” - meaning the pinky finger, ring finger and thumb.",
+        "heading": "Chapter: The Compensatory Money For Fingers",
+        "narrator": "It was narrated from Ibn 'Abbas that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "21",
+        "arabic": "كتاب الديات",
+        "english": "The Chapters on Blood Money"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2652",
+      "inBookRef": "Book 21, Hadith 38",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27007,
+      "hadithNumber": "2653",
+      "chapterId": "21",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا جَمِيلُ بْنُ الْحَسَنِ الْعَتَكِيُّ، حَدَّثَنَا عَبْدُ الأَعْلَى، حَدَّثَنَا سَعِيدٌ، عَنْ مَطَرٍ، عَنْ عَمْرِو بْنِ شُعَيْبٍ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ الأَصَابِعُ سَوَاءٌ كُلُّهُنَّ فِيهِنَّ عَشْرٌ عَشْرٌ مِنَ الإِبِلِ ‏\"‏ ‏.‏",
+        "heading": "باب دِيَةِ الأَصَابِعِ"
+      },
+      "english": {
+        "hadith": "“The fingers are all same, and (the compensatory money) for each of them is ten camels.",
+        "heading": "Chapter: The Compensatory Money For Fingers",
+        "narrator": "It was narrated from 'Amr bin Shu'aib, from his father, from his grandfather, that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "21",
+        "arabic": "كتاب الديات",
+        "english": "The Chapters on Blood Money"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2653",
+      "inBookRef": "Book 21, Hadith 39",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27008,
+      "hadithNumber": "2654",
+      "chapterId": "21",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا رَجَاءُ بْنُ الْمُرَجَّى السَّمَرْقَنْدِيُّ، حَدَّثَنَا النَّضْرُ بْنُ شُمَيْلٍ، حَدَّثَنَا سَعِيدُ بْنُ أَبِي عَرُوبَةَ، عَنْ غَالِبٍ التَّمَّارِ، عَنْ حُمَيْدِ بْنِ هِلاَلٍ، عَنْ مَسْرُوقِ بْنِ أَوْسٍ، عَنْ أَبِي مُوسَى الأَشْعَرِيِّ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏ \"‏ الأَصَابِعُ سَوَاءٌ ‏\"‏ ‏.‏",
+        "heading": "باب دِيَةِ الأَصَابِعِ"
+      },
+      "english": {
+        "hadith": "“The fingers are the same.”",
+        "heading": "Chapter: The Compensatory Money For Fingers",
+        "narrator": "It was narrated from Abu Musa Al-Ash'ari that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "21",
+        "arabic": "كتاب الديات",
+        "english": "The Chapters on Blood Money"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2654",
+      "inBookRef": "Book 21, Hadith 40",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27009,
+      "hadithNumber": "2655",
+      "chapterId": "21",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا جَمِيلُ بْنُ الْحَسَنِ، حَدَّثَنَا عَبْدُ الأَعْلَى، حَدَّثَنَا سَعِيدُ بْنُ أَبِي عَرُوبَةَ، عَنْ مَطَرٍ، عَنْ عَمْرِو بْنِ شُعَيْبٍ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، أَنَّ النَّبِيَّ صلى الله عليه وسلم قَالَ ‏ \"‏ فِي الْمَوَاضِحِ خَمْسٌ خَمْسٌ مِنَ الإِبِلِ ‏\"‏ ‏.‏",
+        "heading": "باب الْمُوضِحَةِ"
+      },
+      "english": {
+        "hadith": "“For a wound that exposes a bone, is five; (the compensation) is five camels.”",
+        "heading": "Chapter: A Wound That Exposes The Bone.",
+        "narrator": "It was narrated from 'Amr bin Shu'aib, from his father, from his grandfather, that the Prophet (ﷺ) of said:"
+      },
+      "chapter": {
+        "number": "21",
+        "arabic": "كتاب الديات",
+        "english": "The Chapters on Blood Money"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2655",
+      "inBookRef": "Book 21, Hadith 41",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48265,
+      "hadithNumber": "2656",
+      "chapterId": "21",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَبْدُ الرَّحِيمِ بْنُ سُلَيْمَانَ، عَنْ مُحَمَّدِ بْنِ إِسْحَاقَ، عَنْ عَطَاءٍ، عَنْ صَفْوَانَ بْنِ عَبْدِ اللَّهِ، عَنْ عَمَّيْهِ، يَعْلَى وَسَلَمَةَ ابْنَىْ أُمَيَّةَ قَالاَ خَرَجْنَا مَعَ رَسُولِ اللَّهِ صلى الله عليه وسلم فِي غَزْوَةِ تَبُوكَ وَمَعَنَا صَاحِبٌ لَنَا فَاقْتَتَلَ هُوَ وَرَجُلٌ آخَرُ وَنَحْنُ بِالطَّرِيقِ ‏.‏ قَالَ فَعَضَّ الرَّجُلُ يَدَ صَاحِبِهِ فَجَذَبَ صَاحِبُهُ يَدَهُ مِنْ فِيهِ فَطَرَحَ ثَنِيَّتَهُ فَأَتَى رَسُولَ اللَّهِ صلى الله عليه وسلم يَلْتَمِسُ عَقْلَ ثَنِيَّتِهِ ‏.‏ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ يَعْمِدُ أَحَدُكُمْ إِلَى أَخِيهِ فَيَعَضُّهُ كَعِضَاضِ الْفَحْلِ ثُمَّ يَأْتِي يَلْتَمِسُ الْعَقْلَ لاَ عَقْلَ لَهَا ‏\"‏ ‏.‏ قَالَ فَأَبْطَلَهَا رَسُولُ اللَّهِ صلى الله عليه وسلم ‏.‏",
+        "heading": "باب مَنْ عَضَّ رَجُلاً فَنَزَعَ يَدَهُ فَنَدَرَ ثَنَايَاهُ"
+      },
+      "english": {
+        "hadith": "“We went out with the Messenger of Allah (ﷺ) on the military expedition of Tabuk, and with us was a friend of ours. He fought with another man while we were on the road. The man bit the hand on his opponent, who pulled away his hand and the man's tooth fell out. He came to Messenger of Allah (ﷺ) demanding compensatory money for his tooth, and the Messenger of Allah (ﷺ) said: 'Would anyone of you go and bite his brother like a stallion, then come demanding compensatory money? There is no compensatory for this.'” Hence, The Messenger of Allah (ﷺ) invalidated it (i.e compensatory in such case).",
+        "heading": "Chapter: If A Person Bites A Man And He Pulls Away His Hand And His Tooth Comes Out",
+        "narrator": "It was narrated from Ya'la and Salamah the sons of Ummayah said:"
+      },
+      "chapter": {
+        "number": "21",
+        "arabic": "كتاب الديات",
+        "english": "The Chapters on Blood Money"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2656",
+      "inBookRef": "Book 21, Hadith 42",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27011,
+      "hadithNumber": "2657",
+      "chapterId": "21",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ نُمَيْرٍ، عَنْ سَعِيدِ بْنِ أَبِي عَرُوبَةَ، عَنْ قَتَادَةَ، عَنْ زُرَارَةَ بْنِ أَوْفَى، عَنْ عِمْرَانَ بْنِ حُصَيْنٍ، أَنَّ رَجُلاً، عَضَّ رَجُلاً عَلَى ذِرَاعِهِ فَنَزَعَ يَدَهُ فَوَقَعَتْ ثَنِيَّتُهُ فَرُفِعَ إِلَى النَّبِيِّ صلى الله عليه وسلم فَأَبْطَلَهَا ‏.‏ وَقَالَ ‏ \"‏ يَقْضَمُ أَحَدُكُمْ كَمَا يَقْضَمُ الْفَحْلُ ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ عَضَّ رَجُلاً فَنَزَعَ يَدَهُ فَنَدَرَ ثَنَايَاهُ"
+      },
+      "english": {
+        "hadith": "man bit another man on his forearm; he pulled away his arm away and the man’s tooth fell out. The matter was referred to Prophet (ﷺ) who invalidated it and said: 'Would one of you bite (another) like a stallion?'”",
+        "heading": "Chapter: If A Person Bites A Man And He Pulls Away His Hand And His Tooth Comes Out",
+        "narrator": "It was narrated from 'Imran bin Husain that a :"
+      },
+      "chapter": {
+        "number": "21",
+        "arabic": "كتاب الديات",
+        "english": "The Chapters on Blood Money"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2657",
+      "inBookRef": "Book 21, Hadith 43",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48266,
+      "hadithNumber": "2658",
+      "chapterId": "21",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلْقَمَةُ بْنُ عَمْرٍو الدَّارِمِيُّ، حَدَّثَنَا أَبُو بَكْرِ بْنُ عَيَّاشٍ، عَنْ مُطَرِّفٍ، عَنِ الشَّعْبِيِّ، عَنْ أَبِي جُحَيْفَةَ، قَالَ قُلْتُ لِعَلِيِّ بْنِ أَبِي طَالِبٍ هَلْ عِنْدَكُمْ شَىْءٌ مِنَ الْعِلْمِ لَيْسَ عِنْدَ النَّاسِ قَالَ لاَ وَاللَّهِ مَا عِنْدَنَا إِلاَّ مَا عِنْدَ النَّاسِ إِلاَّ أَنْ يَرْزُقَ اللَّهُ رَجُلاً فَهْمًا فِي الْقُرْآنِ أَوْ مَا فِي هَذِهِ الصَّحِيفَةِ فِيهَا الدِّيَاتُ عَنْ رَسُولِ اللَّهِ صلى الله عليه وسلم وَأَنْ لاَ يُقْتَلَ مُسْلِمٌ بِكَافِرٍ ‏.‏",
+        "heading": "باب لاَ يُقْتَلُ مُسْلِمٌ بِكَافِرٍ"
+      },
+      "english": {
+        "hadith": "“I said to 'Ali bin Abu Talib: 'Do you have any knowledge that the people do not have?' He said: 'No, by Allah, we only know what the people know, except that Allah may bless a man with understanding of Qur'an or what is in this sheet, in which are mentioned the rulings on blood money from the Messenger of Allah (ﷺ) and it says that a Muslim should not be killed in retaliation for the murder of disbeliever.'”",
+        "heading": "Chapter: A Muslim Should Not Killed For A Disbeliever",
+        "narrator": "It was narrated that Abu Juhaifah said:"
+      },
+      "chapter": {
+        "number": "21",
+        "arabic": "كتاب الديات",
+        "english": "The Chapters on Blood Money"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2658",
+      "inBookRef": "Book 21, Hadith 44",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27013,
+      "hadithNumber": "2659",
+      "chapterId": "21",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا حَاتِمُ بْنُ إِسْمَاعِيلَ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ عَيَّاشٍ، عَنْ عَمْرِو بْنِ شُعَيْبٍ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ لاَ يُقْتَلُ مُسْلِمٌ بِكَافِرٍ ‏\"‏ ‏.‏",
+        "heading": "باب لاَ يُقْتَلُ مُسْلِمٌ بِكَافِرٍ"
+      },
+      "english": {
+        "hadith": "“A Muslim should not be killed in retaliation for the murder of a disbeliever.”",
+        "heading": "Chapter: A Muslim Should Not Killed For A Disbeliever",
+        "narrator": "It was narrated from 'Amr bin Shu'aib, from his father, from his grandfather, that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "21",
+        "arabic": "كتاب الديات",
+        "english": "The Chapters on Blood Money"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2659",
+      "inBookRef": "Book 21, Hadith 45",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27014,
+      "hadithNumber": "2660",
+      "chapterId": "21",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ الأَعْلَى الصَّنْعَانِيُّ، حَدَّثَنَا مُعْتَمِرُ بْنُ سُلَيْمَانَ، عَنْ أَبِيهِ، عَنْ حَنَشٍ، عَنْ عِكْرِمَةَ، عَنِ ابْنِ عَبَّاسٍ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏ \"‏ لاَ يُقْتَلُ مُؤْمِنٌ بِكَافِرٍ وَلاَ ذُو عَهْدٍ فِي عَهْدِهِ ‏\"‏ ‏.‏",
+        "heading": "باب لاَ يُقْتَلُ مُسْلِمٌ بِكَافِرٍ"
+      },
+      "english": {
+        "hadith": "”A believer should not be killed in retaliation for the murder of a disbeliever, and a person who has a treaty should not be killed during the time of the treaty.”",
+        "heading": "Chapter: A Muslim Should Not Killed For A Disbeliever",
+        "narrator": "It was narrated from Ibn 'Abbas that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "21",
+        "arabic": "كتاب الديات",
+        "english": "The Chapters on Blood Money"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2660",
+      "inBookRef": "Book 21, Hadith 46",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27015,
+      "hadithNumber": "2661",
+      "chapterId": "21",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا سُوَيْدُ بْنُ سَعِيدٍ، حَدَّثَنَا عَلِيُّ بْنُ مُسْهِرٍ، عَنْ إِسْمَاعِيلَ بْنِ مُسْلِمٍ، عَنْ عَمْرِو بْنِ دِينَارٍ، عَنْ طَاوُسٍ، عَنِ ابْنِ عَبَّاسٍ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ لاَ يُقْتَلُ بِالْوَلَدِ الْوَالِدُ ‏\"‏ ‏.‏",
+        "heading": "باب لا يُقْتَلُ الْوَالِدُ بِوَلَدِهِ"
+      },
+      "english": {
+        "hadith": "“A father should not be killed for his son.”",
+        "heading": "Chapter: A Father Should Not Be Killed For His Son",
+        "narrator": "It was narrated from Ibn 'Abbas that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "21",
+        "arabic": "كتاب الديات",
+        "english": "The Chapters on Blood Money"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2661",
+      "inBookRef": "Book 21, Hadith 47",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27016,
+      "hadithNumber": "2662",
+      "chapterId": "21",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَبُو خَالِدٍ الأَحْمَرُ، عَنْ حَجَّاجٍ، عَنْ عَمْرِو بْنِ شُعَيْبٍ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، عَنْ عُمَرَ بْنِ الْخَطَّابِ، قَالَ سَمِعْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ ‏ \"‏ لاَ يُقْتَلُ الْوَالِدُ بِالْوَلَدِ ‏\"‏ ‏.‏",
+        "heading": "باب لا يُقْتَلُ الْوَالِدُ بِوَلَدِهِ"
+      },
+      "english": {
+        "hadith": "“I heard the Messenger of Allah (ﷺ) say: 'A father should not be killed for his son.'”",
+        "heading": "Chapter: A Father Should Not Be Killed For His Son",
+        "narrator": "It was narrated from 'Amr bin Shu'aib, from his father, from his grandfather, that 'Umar bin Khattab said:"
+      },
+      "chapter": {
+        "number": "21",
+        "arabic": "كتاب الديات",
+        "english": "The Chapters on Blood Money"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2662",
+      "inBookRef": "Book 21, Hadith 48",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27017,
+      "hadithNumber": "2663",
+      "chapterId": "21",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، عَنْ سَعِيدِ بْنِ أَبِي عَرُوبَةَ، عَنْ قَتَادَةَ، عَنِ الْحَسَنِ، عَنْ سَمُرَةَ بْنِ جُنْدُبٍ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ مَنْ قَتَلَ عَبْدَهُ قَتَلْنَاهُ وَمَنْ جَدَعَهُ جَدَعْنَاهُ ‏\"‏ ‏.‏",
+        "heading": "باب هَلْ يُقْتَلُ الْحُرُّ بِالْعَبْدِ"
+      },
+      "english": {
+        "hadith": "“Whoever kills his slave, we will kill him, and whoever mutilates (his slave) we will mutilate him.”",
+        "heading": "Chapter: Can A Free Person Be Killed For A Slave?",
+        "narrator": "It was narrated from Samurah bin Jundab that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "21",
+        "arabic": "كتاب الديات",
+        "english": "The Chapters on Blood Money"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2663",
+      "inBookRef": "Book 21, Hadith 49",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48267,
+      "hadithNumber": "2664",
+      "chapterId": "21",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا ابْنُ الطَّبَّاعِ، حَدَّثَنَا إِسْمَاعِيلُ بْنُ عَيَّاشٍ، عَنْ إِسْحَاقَ بْنِ عَبْدِ اللَّهِ بْنِ أَبِي فَرْوَةَ، عَنْ إِبْرَاهِيمَ بْنِ عَبْدِ اللَّهِ بْنِ حُنَيْنٍ، عَنْ أَبِيهِ، عَنْ عَلِيٍّ، وَعَنْ عَمْرِو بْنِ شُعَيْبٍ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، قَالَ قَتَلَ رَجُلٌ عَبْدَهُ عَمْدًا مُتَعَمِّدًا فَجَلَدَهُ رَسُولُ اللَّهِ صلى الله عليه وسلم مِائَةً وَنَفَاهُ سَنَةً وَمَحَا سَهْمَهُ مِنَ الْمُسْلِمِينَ ‏\"‏ ‏.‏",
+        "heading": "باب هَلْ يُقْتَلُ الْحُرُّ بِالْعَبْدِ"
+      },
+      "english": {
+        "hadith": "“A man killed his slave deliberately and with malice aforethought, so the Messenger of Allah (ﷺ) gave him one hundred lashes, banished him for one year, and cancelled his share from among the Muslims.”",
+        "heading": "Chapter: Can A Free Person Be Killed For A Slave?",
+        "narrator": "It was narrated from 'Amr bin Shu'aib, from his father, that his grandfather said:"
+      },
+      "chapter": {
+        "number": "21",
+        "arabic": "كتاب الديات",
+        "english": "The Chapters on Blood Money"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2664",
+      "inBookRef": "Book 21, Hadith 50",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27019,
+      "hadithNumber": "2665",
+      "chapterId": "21",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، عَنْ هَمَّامِ بْنِ يَحْيَى، عَنْ قَتَادَةَ، عَنْ أَنَسِ بْنِ مَالِكٍ، أَنَّ يَهُودِيًّا، رَضَخَ رَأْسَ امْرَأَةٍ بَيْنَ حَجَرَيْنِ فَقَتَلَهَا فَرَضَخَ رَسُولُ اللَّهِ صلى الله عليه وسلم رَأْسَهُ بَيْنَ حَجَرَيْنِ ‏.‏",
+        "heading": "باب يُقْتَادُ مِنَ الْقَاتِلِ كَمَا قَتَلَ"
+      },
+      "english": {
+        "hadith": "a Jew crushed the head of a woman between two rocks and killed her, so the Messenger of Allah (ﷺ) crushed his head between two rocks.",
+        "heading": "Chapter: Retaliation Upon The Killer Will Be Carried Out In The Same Manner As He Killed",
+        "narrator": "It was narrated from Anas bin Malik that :"
+      },
+      "chapter": {
+        "number": "21",
+        "arabic": "كتاب الديات",
+        "english": "The Chapters on Blood Money"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2665",
+      "inBookRef": "Book 21, Hadith 51",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27020,
+      "hadithNumber": "2666",
+      "chapterId": "21",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، ح وَحَدَّثَنَا إِسْحَاقُ بْنُ مَنْصُورٍ، حَدَّثَنَا النَّضْرُ بْنُ شُمَيْلٍ، قَالاَ حَدَّثَنَا شُعْبَةُ، عَنْ هِشَامِ بْنِ زَيْدٍ، عَنْ أَنَسِ بْنِ مَالِكٍ، أَنَّ يَهُودِيًّا، قَتَلَ جَارِيَةً عَلَى أَوْضَاحٍ لَهَا فَقَالَ لَهَا ‏\"‏ أَقَتَلَكِ فُلاَنٌ ‏\"‏ ‏.‏ فَأَشَارَتْ بِرَأْسِهَا أَنْ لاَ ثُمَّ سَأَلَهَا الثَّانِيَةَ فَأَشَارَتْ بِرَأْسِهَا أَنْ لاَ ثُمَّ سَأَلَهَا الثَّالِثَةَ فَأَشَارَتْ بِرَأْسِهَا أَنْ نَعَمْ فَقَتَلَهُ رَسُولُ اللَّهِ صلى الله عليه وسلم بَيْنَ حَجَرَيْنِ ‏.‏",
+        "heading": "باب يُقْتَادُ مِنَ الْقَاتِلِ كَمَا قَتَلَ"
+      },
+      "english": {
+        "hadith": "a Jew killed a girl for her jewelry. He asked her (as she was dying): “Did so-and-so kill you?” and she gestured with her head to say no. Then he asked her again, and she gestured with her head to say no. he asked her a third time and she gestured with her head to say yes. So the Messenger of Allah (ﷺ) killed him (by crushing his head) between two rocks.",
+        "heading": "Chapter: Retaliation Upon The Killer Will Be Carried Out In The Same Manner As He Killed",
+        "narrator": "It was narrated from Anas bin Malik that :"
+      },
+      "chapter": {
+        "number": "21",
+        "arabic": "كتاب الديات",
+        "english": "The Chapters on Blood Money"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2666",
+      "inBookRef": "Book 21, Hadith 52",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27021,
+      "hadithNumber": "2667",
+      "chapterId": "21",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا إِبْرَاهِيمُ بْنُ الْمُسْتَمِرِّ الْعُرُوقِيُّ، حَدَّثَنَا أَبُو عَاصِمٍ، عَنْ سُفْيَانَ، عَنْ جَابِرٍ، عَنْ أَبِي عَازِبٍ، عَنِ النُّعْمَانِ بْنِ بَشِيرٍ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ لاَ قَوَدَ إِلاَّ بِالسَّيْفِ ‏\"‏ ‏.‏",
+        "heading": "باب لاَ قَوَدَ إِلاَّ بِالسَّيْفِ"
+      },
+      "english": {
+        "hadith": "“There is no retaliation except with the sword.”",
+        "heading": "Chapter: There Is No Retaliation Except With The Sword",
+        "narrator": "It was narrated from Nu'man bin Bashir that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "21",
+        "arabic": "كتاب الديات",
+        "english": "The Chapters on Blood Money"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2667",
+      "inBookRef": "Book 21, Hadith 53",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27022,
+      "hadithNumber": "2668",
+      "chapterId": "21",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا إِبْرَاهِيمُ بْنُ الْمُسْتَمِرِّ، حَدَّثَنَا الْحُرُّ بْنُ مَالِكٍ الْعَنْبَرِيُّ، حَدَّثَنَا مُبَارَكُ بْنُ فَضَالَةَ، عَنِ الْحَسَنِ، عَنْ أَبِي بَكْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ لاَ قَوَدَ إِلاَّ بِالسَّيْفِ ‏\"‏ ‏.‏",
+        "heading": "باب لاَ قَوَدَ إِلاَّ بِالسَّيْفِ"
+      },
+      "english": {
+        "hadith": "“There is no retaliation except with the sword.”",
+        "heading": "Chapter: There Is No Retaliation Except With The Sword",
+        "narrator": "It was narrated from Abu Bakrah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "21",
+        "arabic": "كتاب الديات",
+        "english": "The Chapters on Blood Money"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2668",
+      "inBookRef": "Book 21, Hadith 54",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27023,
+      "hadithNumber": "2669",
+      "chapterId": "21",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَبُو الأَحْوَصِ، عَنْ شَبِيبِ بْنِ غَرْقَدَةَ، عَنْ سُلَيْمَانَ بْنِ عَمْرِو بْنِ الأَحْوَصِ، عَنْ أَبِيهِ، قَالَ سَمِعْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ فِي حِجَّةِ الْوَدَاعِ ‏ \"‏ أَلاَ لاَ يَجْنِي جَانٍ إِلاَّ عَلَى نَفْسِهِ لاَ يَجْنِي وَالِدٌ عَلَى وَلَدِهِ وَلاَ مَوْلُودٌ عَلَى وَالِدِهِ ‏\"‏ ‏.‏",
+        "heading": "باب لاَ يَجْنِي أَحَدٌ عَلَى أَحَدٍ"
+      },
+      "english": {
+        "hadith": "I heard the Messenger of Allah (ﷺ) saying during the Farewell pilgrimage: “No criminal commits a crime but he brings. (the punishment for that) upon himself. No father can bring punishment upon his son by his crime, and no son can bring punishment upon his father.”",
+        "heading": "Chapter: No Criminal Can Bring Punishment Upon Anyone Else (For His Crime)",
+        "narrator": "It was narrated from Sulaiman bin Amr bin Ahwas that his father said:"
+      },
+      "chapter": {
+        "number": "21",
+        "arabic": "كتاب الديات",
+        "english": "The Chapters on Blood Money"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2669",
+      "inBookRef": "Book 21, Hadith 55",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27024,
+      "hadithNumber": "2670",
+      "chapterId": "21",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ نُمَيْرٍ، عَنْ يَزِيدَ بْنِ أَبِي زِيَادٍ، حَدَّثَنَا جَامِعُ بْنُ شَدَّادٍ، عَنْ طَارِقٍ الْمُحَارِبِيِّ، قَالَ رَأَيْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم يَرْفَعُ يَدَيْهِ حَتَّى رَأَيْتُ بَيَاضَ إِبْطَيْهِ يَقُولُ ‏\"‏ أَلاَ لاَ تَجْنِي أُمٌّ عَلَى وَلَدٍ أَلاَ لاَ تَجْنِي أُمٌّ عَلَى وَلَدٍ ‏\"‏ ‏.‏",
+        "heading": "باب لاَ يَجْنِي أَحَدٌ عَلَى أَحَدٍ"
+      },
+      "english": {
+        "hadith": "“I saw the Messenger of Allah (ﷺ) raising his hands until I saw the whiteness of his armpits, saying: 'No child should be punished because of his mother's crime, no child should be punished because of his mother's crime.”",
+        "heading": "Chapter: No Criminal Can Bring Punishment Upon Anyone Else (For His Crime)",
+        "narrator": "It was narrated that Tariq Al-Muharibi said:"
+      },
+      "chapter": {
+        "number": "21",
+        "arabic": "كتاب الديات",
+        "english": "The Chapters on Blood Money"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2670",
+      "inBookRef": "Book 21, Hadith 56",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27025,
+      "hadithNumber": "2671",
+      "chapterId": "21",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَمْرُو بْنُ رَافِعٍ، حَدَّثَنَا هُشَيْمٌ، عَنْ يُونُسَ، عَنْ حُصَيْنِ بْنِ أَبِي الْحُرِّ، عَنِ الْخَشْخَاشِ الْعَنْبَرِيِّ، قَالَ أَتَيْتُ النَّبِيَّ صلى الله عليه وسلم وَمَعِي ابْنِي فَقَالَ ‏ \"‏ لاَ تَجْنِي عَلَيْهِ وَلاَ يَجْنِي عَلَيْكَ ‏\"‏ ‏.‏",
+        "heading": "باب لاَ يَجْنِي أَحَدٌ عَلَى أَحَدٍ"
+      },
+      "english": {
+        "hadith": "“I came to the Prophet (ﷺ) and my son was with me. He said: 'You will not be punished because of his crime and he will not be punished because of yours.'”",
+        "heading": "Chapter: No Criminal Can Bring Punishment Upon Anyone Else (For His Crime)",
+        "narrator": "It was narrated that Khashkhash Al-Anbari said:"
+      },
+      "chapter": {
+        "number": "21",
+        "arabic": "كتاب الديات",
+        "english": "The Chapters on Blood Money"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2671",
+      "inBookRef": "Book 21, Hadith 57",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27026,
+      "hadithNumber": "2672",
+      "chapterId": "21",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ عُبَيْدِ بْنِ عَقِيلٍ، حَدَّثَنَا عَمْرُو بْنُ عَاصِمٍ، حَدَّثَنَا أَبُو الْعَوَّامِ الْقَطَّانُ، عَنْ مُحَمَّدِ بْنِ جُحَادَةَ، عَنْ زِيَادِ بْنِ عِلاَقَةَ، عَنْ أُسَامَةَ بْنِ شَرِيكٍ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ لاَ تَجْنِي نَفْسٌ عَلَى أُخْرَى ‏\"‏ ‏.‏",
+        "heading": "باب لاَ يَجْنِي أَحَدٌ عَلَى أَحَدٍ"
+      },
+      "english": {
+        "hadith": "“No person will be punished because of another's crime.”",
+        "heading": "Chapter: No Criminal Can Bring Punishment Upon Anyone Else (For His Crime)",
+        "narrator": "It was narrated from 'Usamah bin Sharik that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "21",
+        "arabic": "كتاب الديات",
+        "english": "The Chapters on Blood Money"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2672",
+      "inBookRef": "Book 21, Hadith 58",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27027,
+      "hadithNumber": "2673",
+      "chapterId": "21",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا سُفْيَانُ، عَنِ الزُّهْرِيِّ، عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ الْعَجْمَاءُ جَرْحُهَا جُبَارٌ وَالْمَعْدِنُ جُبَارٌ وَالْبِئْرُ جُبَارٌ ‏\"‏ ‏.‏",
+        "heading": "باب الْجُبَارِ"
+      },
+      "english": {
+        "hadith": "“The injuries caused by the beast are without liability, and wells are without liability, and mines are without liability.”",
+        "heading": "Chapter: Offences For Which There Is No Liability",
+        "narrator": "It was narrated from Abu Hurairah that the Allah's Messenger (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "21",
+        "arabic": "كتاب الديات",
+        "english": "The Chapters on Blood Money"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2673",
+      "inBookRef": "Book 21, Hadith 59",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27028,
+      "hadithNumber": "2674",
+      "chapterId": "21",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا خَالِدُ بْنُ مَخْلَدٍ، حَدَّثَنَا كَثِيرُ بْنُ عَبْدِ اللَّهِ بْنِ عَمْرِو بْنِ عَوْفٍ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، قَالَ سَمِعْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ ‏ \"‏ الْعَجْمَاءُ جَرْحُهَا جُبَارٌ وَالْمَعْدِنُ جُبَارٌ ‏\"‏ ‏.‏",
+        "heading": "باب الْجُبَارِ"
+      },
+      "english": {
+        "hadith": "“I heard the Messenger of Allah (ﷺ) say: 'The injuries cause by the beast are without liability, and mines are without liability.”",
+        "heading": "Chapter: Offences For Which There Is No Liability",
+        "narrator": "Khathir bin 'Abdullah bin 'Amr bin 'Awf narrated that his grandfather said:"
+      },
+      "chapter": {
+        "number": "21",
+        "arabic": "كتاب الديات",
+        "english": "The Chapters on Blood Money"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2674",
+      "inBookRef": "Book 21, Hadith 60",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27029,
+      "hadithNumber": "2675",
+      "chapterId": "21",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ رَبِّهِ بْنُ خَالِدٍ النُّمَيْرِيُّ، حَدَّثَنَا فُضَيْلُ بْنُ سُلَيْمَانَ، حَدَّثَنِي مُوسَى بْنُ عُقْبَةَ، حَدَّثَنِي إِسْحَاقُ بْنُ يَحْيَى بْنِ الْوَلِيدِ، عَنْ عُبَادَةَ بْنِ الصَّامِتِ، قَالَ قَضَى رَسُولُ اللَّهِ صلى الله عليه وسلم أَنَّ الْمَعْدِنَ جُبَارٌ وَالْبِئْرَ جُبَارٌ وَالْعَجْمَاءُ جَرْحُهَا جُبَارٌ ‏.‏ وَالْعَجْمَاءُ الْبَهِيمَةُ مِنَ الأَنْعَامِ وَغَيْرِهَا ‏.‏ وَالْجُبَارُ هُوَ الْهَدَرُ الَّذِي لاَ يُغَرَّمُ ‏.‏",
+        "heading": "باب الْجُبَارِ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) ruled that there is no liability for injuries caused by falling into a mines or a well, nor those caused by a beast.”",
+        "heading": "Chapter: Offences For Which There Is No Liability",
+        "narrator": "It was narrated that 'Ubadah bin Samit said:"
+      },
+      "chapter": {
+        "number": "21",
+        "arabic": "كتاب الديات",
+        "english": "The Chapters on Blood Money"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2675",
+      "inBookRef": "Book 21, Hadith 61",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27030,
+      "hadithNumber": "2676",
+      "chapterId": "21",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَحْمَدُ بْنُ الأَزْهَرِ، حَدَّثَنَا عَبْدُ الرَّزَّاقِ، عَنْ مَعْمَرٍ، عَنْ هَمَّامٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ النَّارُ جُبَارٌ وَالْبِئْرُ جُبَارٌ ‏\"‏ ‏.‏",
+        "heading": "باب الْجُبَارِ"
+      },
+      "english": {
+        "hadith": "“(The injuries caused by) a fire are without liability, and by falling into a well.”",
+        "heading": "Chapter: Offences For Which There Is No Liability",
+        "narrator": "It was narrated from Abu Hurairah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "21",
+        "arabic": "كتاب الديات",
+        "english": "The Chapters on Blood Money"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2676",
+      "inBookRef": "Book 21, Hadith 62",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48268,
+      "hadithNumber": "2677",
+      "chapterId": "21",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا يَحْيَى بْنُ حَكِيمٍ، حَدَّثَنَا بِشْرُ بْنُ عُمَرَ، سَمِعْتُ مَالِكَ بْنَ أَنَسٍ، حَدَّثَنِي أَبُو لَيْلَى بْنُ عَبْدِ اللَّهِ بْنِ عَبْدِ الرَّحْمَنِ بْنِ سَهْلِ بْنِ حُنَيْفٍ، عَنْ سَهْلِ بْنِ أَبِي حَثْمَةَ، أَنَّهُ أَخْبَرَهُ عَنْ رِجَالٍ، مِنْ كُبَرَاءِ قَوْمِهِ أَنَّ عَبْدَ، اللَّهِ بْنَ سَهْلٍ وَمُحَيِّصَةَ خَرَجَا إِلَى خَيْبَرَ مِنْ جَهْدٍ أَصَابَهُمْ فَأُتِيَ مُحَيِّصَةُ فَأُخْبِرَ أَنَّ عَبْدَ اللَّهِ بْنَ سَهْلٍ قَدْ قُتِلَ وَأُلْقِيَ فِي فَقِيرٍ أَوْ عَيْنٍ بِخَيْبَرَ فَأَتَى يَهُودَ فَقَالَ أَنْتُمْ وَاللَّهِ قَتَلْتُمُوهُ ‏.‏ قَالُوا وَاللَّهِ مَا قَتَلْنَاهُ ‏.‏ ثُمَّ أَقْبَلَ حَتَّى قَدِمَ عَلَى قَوْمِهِ فَذَكَرَ ذَلِكَ لَهُمْ ثُمَّ أَقْبَلَ هُوَ وَأَخُوهُ حُوَيِّصَةُ وَهُوَ أَكْبَرُ مِنْهُ وَعَبْدُ الرَّحْمَنِ بْنُ سَهْلٍ فَذَهَبَ مُحَيِّصَةُ يَتَكَلَّمُ وَهُوَ الَّذِي كَانَ بِخَيْبَرَ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم لِمُحَيِّصَةَ ‏\"‏ كَبِّرْ كَبِّرْ ‏\"‏ ‏.‏ يُرِيدُ السِّنَّ فَتَكَلَّمَ حُوَيِّصَةُ ثُمَّ تَكَلَّمَ مُحَيِّصَةُ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏\"‏ إِمَّا أَنْ يَدُوا صَاحِبَكُمْ وَإِمَّا أَنْ يُؤْذِنُوا بِحَرْبٍ ‏\"‏ ‏.‏ فَكَتَبَ رَسُولُ اللَّهِ صلى الله عليه وسلم إِلَيْهِمْ فِي ذَلِكَ فَكَتَبُوا إِنَّا وَاللَّهِ مَا قَتَلْنَاهُ ‏.‏ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم لِحُوَيِّصَةَ وَمُحَيِّصَةَ وَعَبْدِ الرَّحْمَنِ ‏\"‏ تَحْلِفُونَ وَتَسْتَحِقُّونَ دَمَ صَاحِبِكُمْ ‏\"‏ ‏.‏ قَالُوا لاَ ‏.‏ قَالَ ‏\"‏ فَتَحْلِفُ لَكُمْ يَهُودُ ‏\"‏ ‏.‏ قَالُوا لَيْسُوا بِمُسْلِمِينَ فَوَدَاهُ رَسُولُ اللَّهِ صلى الله عليه وسلم مِنْ عِنْدِهِ فَبَعَثَ إِلَيْهِمْ رَسُولُ اللَّهِ صلى الله عليه وسلم مِائَةَ نَاقَةٍ حَتَّى أُدْخِلَتْ عَلَيْهِمُ الدَّارَ فَقَالَ سَهْلٌ فَلَقَدْ رَكَضَتْنِي مِنْهَا نَاقَةٌ حَمْرَاءُ ‏.‏",
+        "heading": "باب الْقَسَامَةِ"
+      },
+      "english": {
+        "hadith": "'Abdullah bin Sahl and Muhayyishah set out for Khaibar because of some problem that had arisen. Someone came to Muhayyishah, and he told him that Abdullah bin Sahl had been killed and thrown into a pit or well in Khaibar. He came to the Jews and said: “By Allah, you killed him.” They said: “By Allah, we did not kill him.” Then he went back to his people and told them about that. Then he and his brother Huwayyisah, who was older than him, and 'Abdur-Rahman bin Sahl, came (to the Prophet (ﷺ)). Muhayyisah, who was the one who had been at Khaibar, went and he began to speak, but the Messenger of Allah (ﷺ) said: “Let the elder speak first.” So Huwayyisah spoke, then Muhayyisah spoke. The Messenger of Allah (ﷺ) said: “Either (the Jews) will pay the blood money for your companion, or war will be declared on them.” The Messenger of Allah (ﷺ) sent a letter to that effect (to the Jews) and they wrote back saying: “By Allah, we did not kill him.” The Messenger of Allah (ﷺ) said to Huwayyisah, Muhayyisah and Abdur-Rahman: “Will you swear an oath establishing your claim to the blood money of your companion?” They said: “No” He said: “Should the Jews swear an oath for you?” They said: “They are not Muslims.” So the Messenger of Allah (ﷺ) paid the blood money himself, and he sent one hundred she-camels to them and some of them entered the house. Sahl said: “A red she-camels from among them kicked me.”",
+        "heading": "Chapter: Oaths",
+        "narrator": "It was narrated from Sahl bin Abu Hathmah from the elders of his people that :"
+      },
+      "chapter": {
+        "number": "21",
+        "arabic": "كتاب الديات",
+        "english": "The Chapters on Blood Money"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2677",
+      "inBookRef": "Book 21, Hadith 63",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48269,
+      "hadithNumber": "2678",
+      "chapterId": "21",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ سَعِيدٍ، حَدَّثَنَا أَبُو خَالِدٍ الأَحْمَرُ، عَنْ حَجَّاجٍ، عَنْ عَمْرِو بْنِ شُعَيْبٍ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، أَنَّ حُوَيِّصَةَ، وَمُحَيِّصَةَ، ابْنَىْ مَسْعُودٍ وَعَبْدَ اللَّهِ وَعَبْدَ الرَّحْمَنِ ابْنَىْ سَهْلٍ خَرَجُوا يَمْتَارُونَ بِخَيْبَرَ فَعُدِيَ عَلَى عَبْدِ اللَّهِ فَقُتِلَ فَذُكِرَ ذَلِكَ لِرَسُولِ اللَّهِ صلى الله عليه وسلم فَقَالَ ‏ \"‏ تُقْسِمُونَ وَتَسْتَحِقُّونَ ‏\"‏ ‏.‏ فَقَالُوا يَا رَسُولَ اللَّهِ كَيْفَ نُقْسِمُ وَلَمْ نَشْهَدْ قَالَ ‏\"‏ فَتُبْرِئُكُمْ يَهُودُ ‏\"‏ ‏.‏ قَالُوا يَا رَسُولَ اللَّهِ إِذًا تَقْتُلُنَا ‏.‏ قَالَ فَوَدَاهُ رَسُولُ اللَّهِ صلى الله عليه وسلم مِنْ عِنْدِهِ ‏.‏",
+        "heading": "باب الْقَسَامَةِ"
+      },
+      "english": {
+        "hadith": "Huwayyisah and Muhayyisah , the sons of Mas'ud, and 'Abdullah and 'Abdur-Rahman the sons of Sahl, went out to search for food in Khaibar. 'Abdullah was attacked and killed, and mention of that was made to the Messenger of Allah (ﷺ). He said: “Will you swear an oath and establish your right to blood money?” They said: “O Messenger of Allah (ﷺ), how can we swear an oath when we did not witness anything?” He said: “Do you want the Jews to swear that they are innocent?” They said: “O Messenger of Allah (ﷺ), then they will kill us too.” So the Messenger of Allah (ﷺ) paid the blood money himself.",
+        "heading": "Chapter: Oaths",
+        "narrator": "It was narrated from 'Amr bin Shu'aib, from his father, from his grandfather, that :"
+      },
+      "chapter": {
+        "number": "21",
+        "arabic": "كتاب الديات",
+        "english": "The Chapters on Blood Money"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2678",
+      "inBookRef": "Book 21, Hadith 64",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27033,
+      "hadithNumber": "2679",
+      "chapterId": "21",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا إِسْحَاقُ بْنُ مَنْصُورٍ، قَالَ حَدَّثَنَا عَبْدُ السَّلاَمِ، عَنْ إِسْحَاقَ بْنِ عَبْدِ اللَّهِ بْنِ أَبِي فَرْوَةَ، عَنْ سَلَمَةَ بْنِ رَوْحِ بْنِ زِنْبَاعٍ، عَنْ جَدِّهِ، أَنَّهُ قَدِمَ عَلَى النَّبِيِّ صلى الله عليه وسلم وَقَدْ خَصَى غُلاَمًا لَهُ فَأَعْتَقَهُ النَّبِيُّ صلى الله عليه وسلم بِالْمُثْلَةِ ‏.‏",
+        "heading": "باب مَنْ مَثَّلَ بِعَبْدِهِ فَهُوَ حُرٌّ"
+      },
+      "english": {
+        "hadith": "his grandfather came to the Prophet (ﷺ) and he had castrated a slave of his. The Prophet (ﷺ) manumitted the slave in compensation for having been mutilated.",
+        "heading": "Chapter: Whoever Mutilates His Slave, Then He (The Slave) Is Free",
+        "narrator": "It was narrated from Salamah bin Rawh bin Zinba', that :"
+      },
+      "chapter": {
+        "number": "21",
+        "arabic": "كتاب الديات",
+        "english": "The Chapters on Blood Money"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2679",
+      "inBookRef": "Book 21, Hadith 65",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27034,
+      "hadithNumber": "2680",
+      "chapterId": "21",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا رَجَاءُ بْنُ الْمُرَجَّى السَّمَرْقَنْدِيُّ، حَدَّثَنَا النَّضْرُ بْنُ شُمَيْلٍ، حَدَّثَنَا أَبُو حَمْزَةَ الصَّيْرَفِيُّ، حَدَّثَنِي عَمْرُو بْنُ شُعَيْبٍ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، قَالَ جَاءَ رَجُلٌ إِلَى النَّبِيِّ صلى الله عليه وسلم صَارِخًا فَقَالَ لَهُ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏\"‏ مَا لَكَ ‏\"‏ ‏.‏ قَالَ سَيِّدِي رَآنِي أُقَبِّلُ جَارِيَةً لَهُ فَجَبَّ مَذَاكِيرِي ‏.‏ فَقَالَ النَّبِيُّ صلى الله عليه وسلم ‏\"‏ عَلَىَّ بِالرَّجُلِ ‏\"‏ ‏.‏ فَطُلِبَ فَلَمْ يُقْدَرْ عَلَيْهِ ‏.‏ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ اذْهَبْ فَأَنْتَ حُرٌّ ‏\"‏ ‏.‏ قَالَ عَلَى مَنْ نُصْرَتِي يَا رَسُولَ اللَّهِ قَالَ يَقُولُ أَرَأَيْتَ إِنِ اسْتَرَقَّنِي مَوْلاَىَ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏\"‏ عَلَى كُلِّ مُؤْمِنٍ أَوْ مُسْلِمٍ ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ مَثَّلَ بِعَبْدِهِ فَهُوَ حُرٌّ"
+      },
+      "english": {
+        "hadith": "“A man came to the Prophet (ﷺ) screaming. The Messenger of Allah (ﷺ) said to him: 'What is the matter with you?' He said: 'My master saw me kissing a slave woman of his, so he cut off my penis.' The Prophet (ﷺ) said: 'Take me to the man.' He was sought but could not be found, so the Messenger of Allah (ﷺ) said: 'Go, for you are free.' He said: 'Who will protect me, O Messenger of Allah (ﷺ)? What if my master enslaves me again?' The Messenger of Allah (ﷺ) said: 'Your protection will be (incumbent upon) every believer or Muslim.'”",
+        "heading": "Chapter: Whoever Mutilates His Slave, Then He (The Slave) Is Free",
+        "narrator": "'Amr bin Shu'aib narrated from his father that his grandfather said:"
+      },
+      "chapter": {
+        "number": "21",
+        "arabic": "كتاب الديات",
+        "english": "The Chapters on Blood Money"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2680",
+      "inBookRef": "Book 21, Hadith 66",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27035,
+      "hadithNumber": "2681",
+      "chapterId": "21",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا يَعْقُوبُ بْنُ إِبْرَاهِيمَ الدَّوْرَقِيُّ، حَدَّثَنَا هُشَيْمٌ، عَنْ مُغِيرَةَ، عَنْ شِبَاكٍ، عَنْ إِبْرَاهِيمَ، عَنْ عَلْقَمَةَ، قَالَ قَالَ عَبْدُ اللَّهِ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ إِنَّ مِنْ أَعَفِّ النَّاسِ قِتْلَةً أَهْلَ الإِيمَانِ ‏\"‏ ‏.‏",
+        "heading": "باب أَعَفُّ النَّاسِ قِتْلَةً أَهْلُ الإِيمَانِ"
+      },
+      "english": {
+        "hadith": "“The most decent of the people in killing are the people of faith.”",
+        "heading": "Chapter: The Most Decent People In Killing Are The People Of Faith",
+        "narrator": "'Abdullah said that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "21",
+        "arabic": "كتاب الديات",
+        "english": "The Chapters on Blood Money"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2681",
+      "inBookRef": "Book 21, Hadith 67",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48270,
+      "hadithNumber": "2682",
+      "chapterId": "21",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عُثْمَانُ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا غُنْدَرٌ، عَنْ شُعْبَةَ، عَنْ مُغِيرَةَ، عَنْ شِبَاكٍ، عَنْ إِبْرَاهِيمَ، عَنْ هُنَىِّ بْنِ نُوَيْرَةَ، عَنْ عَلْقَمَةَ، عَنْ عَبْدِ اللَّهِ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ إِنَّ أَعَفَّ النَّاسِ قِتْلَةً أَهْلُ الإِيمَانِ ‏\"‏ ‏.‏",
+        "heading": "باب أَعَفُّ النَّاسِ قِتْلَةً أَهْلُ الإِيمَانِ"
+      },
+      "english": {
+        "hadith": "“The most decent people in killing are the people of faith.”",
+        "heading": "Chapter: The Most Decent People In Killing Are The People Of Faith",
+        "narrator": "It was narrated that 'Abdullah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "21",
+        "arabic": "كتاب الديات",
+        "english": "The Chapters on Blood Money"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2682",
+      "inBookRef": "Book 21, Hadith 68",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27037,
+      "hadithNumber": "2683",
+      "chapterId": "21",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ الأَعْلَى الصَّنْعَانِيُّ، حَدَّثَنَا الْمُعْتَمِرُ بْنُ سُلَيْمَانَ، عَنْ أَبِيهِ، عَنْ حَنَشٍ، عَنْ عِكْرِمَةَ، عَنِ ابْنِ عَبَّاسٍ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏ \"‏ الْمُسْلِمُونَ تَتَكَافَأُ دِمَاؤُهُمْ وَهُمْ يَدٌ عَلَى مَنْ سِوَاهُمْ يَسْعَى بِذِمَّتِهِمْ أَدْنَاهُمْ وَيُرَدُّ عَلَى أَقْصَاهُمْ ‏\"‏ ‏.‏",
+        "heading": "باب الْمُسْلِمُونَ تَتَكَافَأُ دِمَاؤُهُمْ"
+      },
+      "english": {
+        "hadith": "“The blood of every Muslims is equal, they are one hand against others. The asylum offered by the lowest of them in status applies to them (all), and the return is granted to the farthest of them.”",
+        "heading": "Chapter: The Lives Of All Muslims Are Equal In Value",
+        "narrator": "It was narrated from Ibn 'Abbas that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "21",
+        "arabic": "كتاب الديات",
+        "english": "The Chapters on Blood Money"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2683",
+      "inBookRef": "Book 21, Hadith 69",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27038,
+      "hadithNumber": "2684",
+      "chapterId": "21",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا إِبْرَاهِيمُ بْنُ سَعِيدٍ الْجَوْهَرِيُّ، حَدَّثَنَا أَنَسُ بْنُ عِيَاضٍ أَبُو ضَمْرَةَ، عَنْ عَبْدِ السَّلاَمِ بْنِ أَبِي الْجَنُوبِ، عَنِ الْحَسَنِ، عَنْ مَعْقِلِ بْنِ يَسَارٍ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ الْمُسْلِمُونَ يَدٌ عَلَى مَنْ سِوَاهُمْ وَتَتَكَافَأُ دِمَاؤُهُمْ ‏\"‏ ‏.‏",
+        "heading": "باب الْمُسْلِمُونَ تَتَكَافَأُ دِمَاؤُهُمْ"
+      },
+      "english": {
+        "hadith": "“The Muslims are one hand against others, and their blood is equal.”",
+        "heading": "Chapter: The Lives Of All Muslims Are Equal In Value",
+        "narrator": "It was narrated from Ma'qil bin Yasar that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "21",
+        "arabic": "كتاب الديات",
+        "english": "The Chapters on Blood Money"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2684",
+      "inBookRef": "Book 21, Hadith 70",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48271,
+      "hadithNumber": "2685",
+      "chapterId": "21",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا حَاتِمُ بْنُ إِسْمَاعِيلَ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ عَيَّاشٍ، عَنْ عَمْرِو بْنِ شُعَيْبٍ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ يَدُ الْمُسْلِمِينَ عَلَى مَنْ سِوَاهُمْ تَتَكَافَأُ دِمَاؤُهُمْ وَيُجِيرُ عَلَى الْمُسْلِمِينَ أَدْنَاهُمْ وَيَرُدُّ عَلَى الْمُسْلِمِينَ أَقْصَاهُمْ ‏\"‏ ‏.‏",
+        "heading": "باب الْمُسْلِمُونَ تَتَكَافَأُ دِمَاؤُهُمْ"
+      },
+      "english": {
+        "hadith": "“The hand of the Muslims is over others, and their blood and wealth is equal in value. The (asylum granted by) the lowest of them applies to the Muslims, and the Muslims return (the spoils of war) to the farthest of them.”",
+        "heading": "Chapter: The Lives Of All Muslims Are Equal In Value",
+        "narrator": "It was narrated from 'Amr bin Shu'aib, from his father, from his grandfather that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "21",
+        "arabic": "كتاب الديات",
+        "english": "The Chapters on Blood Money"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2685",
+      "inBookRef": "Book 21, Hadith 71",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27040,
+      "hadithNumber": "2686",
+      "chapterId": "21",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، عَنِ الْحَسَنِ بْنِ عَمْرٍو، عَنْ مُجَاهِدٍ، عَنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو، قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ مَنْ قَتَلَ مُعَاهِدًا لَمْ يَرَحْ رَائِحَةَ الْجَنَّةِ وَإِنَّ رِيحَهَا لَيُوجَدُ مِنْ مَسِيرَةِ أَرْبَعِينَ عَامًا ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ قَتَلَ مُعَاهِدًا"
+      },
+      "english": {
+        "hadith": "“Whoever kills a Mu'ahid, will not smell the fragrance of Paradise, even though its fragrance may be detected from a distance of forty years.”",
+        "heading": "Chapter: One Who Kills Mu'ahid",
+        "narrator": "It was narrated from 'Abdullah bin 'Amr that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "21",
+        "arabic": "كتاب الديات",
+        "english": "The Chapters on Blood Money"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2686",
+      "inBookRef": "Book 21, Hadith 72",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27041,
+      "hadithNumber": "2687",
+      "chapterId": "21",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا مَعْدِيُّ بْنُ سُلَيْمَانَ، أَنْبَأَنَا ابْنُ عَجْلاَنَ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏ \"‏ مَنْ قَتَلَ مُعَاهِدًا لَهُ ذِمَّةُ اللَّهِ وَذِمَّةُ رَسُولِهِ لَمْ يَرَحْ رَائِحَةَ الْجَنَّةِ وَإِنَّ رِيحَهَا لَيُوجَدُ مِنْ مَسِيرَةِ سَبْعِينَ عَامًا ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ قَتَلَ مُعَاهِدًا"
+      },
+      "english": {
+        "hadith": "“Whoever kills a Mu'ahid who has the protection of Allah and the protection of his Messenger, will not smell the fragrance of Paradise, even though its fragrance may be detected from a distance of Seventy years.”",
+        "heading": "Chapter: One Who Kills Mu'ahid",
+        "narrator": "It was narrated from Abu Hurairah that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "21",
+        "arabic": "كتاب الديات",
+        "english": "The Chapters on Blood Money"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2687",
+      "inBookRef": "Book 21, Hadith 73",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27042,
+      "hadithNumber": "2688",
+      "chapterId": "21",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ الْمَلِكِ بْنِ أَبِي الشَّوَارِبِ، حَدَّثَنَا أَبُو عَوَانَةَ، عَنْ عَبْدِ الْمَلِكِ بْنِ عُمَيْرٍ، عَنْ رِفَاعَةَ بْنِ شَدَّادٍ الْقِتْبَانِيِّ، قَالَ لَوْلاَ كَلِمَةٌ سَمِعْتُهَا مِنْ، عَمْرِو بْنِ الْحَمِقِ الْخُزَاعِيِّ لَمَشَيْتُ فِيمَا بَيْنَ رَأْسِ الْمُخْتَارِ وَجَسَدِهِ سَمِعْتُهُ يَقُولُ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ مَنْ أَمِنَ رَجُلاً عَلَى دَمِهِ فَقَتَلَهُ فَإِنَّهُ يَحْمِلُ لِوَاءَ غَدْرٍ يَوْمَ الْقِيَامَةِ ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ أَمِنَ رَجُلاً عَلَى دَمِهِ فَقَتَلَهُ ‏"
+      },
+      "english": {
+        "hadith": "“Were it not for a word that I heard from 'Amr bin Hamiq Khuza'i, I would have separated the head of Al-Mukhtar from his body. I heard him saying: “The Messenger of Allah (ﷺ) said: 'If a man trusts someone with his life then he kills him, he will carry a banner of treachery on the day of Resurrection.'”",
+        "heading": "Chapter: One Who Offers Protection To A Man Then Kills Him",
+        "narrator": "It was narrated that Rifa'ah bin Shaddad Al-Qitbani said:"
+      },
+      "chapter": {
+        "number": "21",
+        "arabic": "كتاب الديات",
+        "english": "The Chapters on Blood Money"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2688",
+      "inBookRef": "Book 21, Hadith 74",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27043,
+      "hadithNumber": "2689",
+      "chapterId": "21",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا أَبُو لَيْلَى، عَنْ أَبِي عُكَّاشَةَ، عَنْ رِفَاعَةَ، قَالَ دَخَلْتُ عَلَى الْمُخْتَارِ فِي قَصْرِهِ فَقَالَ قَامَ جِبْرَائِيلُ مِنْ عِنْدِي السَّاعَةَ ‏.‏ فَمَا مَنَعَنِي مِنْ ضَرْبِ عُنُقِهِ إِلاَّ حَدِيثٌ سَمِعْتُهُ مِنْ سُلَيْمَانَ بْنِ صُرَدٍ عَنِ النَّبِيِّ صلى الله عليه وسلم أَنَّهُ قَالَ ‏ \"‏ إِذَا أَمِنَكَ الرَّجُلُ عَلَى دَمِهِ فَلاَ تَقْتُلْهُ ‏\"‏ ‏.‏ فَذَاكَ الَّذِي مَنَعَنِي مِنْهُ ‏.‏",
+        "heading": "باب مَنْ أَمِنَ رَجُلاً عَلَى دَمِهِ فَقَتَلَهُ ‏"
+      },
+      "english": {
+        "hadith": "“I entered upon Mukhtar in his palace and he said: 'Jibril has just left me.' Nothing stopped me from striking his neck (i.e, killing him) but a Hadith that I heard from Sulaiman bin Surad, according to which the Prophet (ﷺ) said: 'If a man trusts you with his life, then do not kill him.' That is what stopped me.”",
+        "heading": "Chapter: One Who Offers Protection To A Man Then Kills Him",
+        "narrator": "It was narrated that Rifa'ah said:"
+      },
+      "chapter": {
+        "number": "21",
+        "arabic": "كتاب الديات",
+        "english": "The Chapters on Blood Money"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2689",
+      "inBookRef": "Book 21, Hadith 75",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27044,
+      "hadithNumber": "2690",
+      "chapterId": "21",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَعَلِيُّ بْنُ مُحَمَّدٍ، قَالاَ حَدَّثَنَا أَبُو مُعَاوِيَةَ، عَنِ الأَعْمَشِ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَتَلَ رَجُلٌ عَلَى عَهْدِ رَسُولِ اللَّهِ صلى الله عليه وسلم فَرُفِعَ ذَلِكَ إِلَى النَّبِيِّ صلى الله عليه وسلم فَدَفَعَهُ إِلَى وَلِيِّ الْمَقْتُولِ فَقَالَ الْقَاتِلُ يَا رَسُولَ اللَّهِ وَاللَّهِ مَا أَرَدْتُ قَتْلَهُ ‏.‏ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم لِلْوَلِيِّ ‏ \"‏ أَمَا إِنَّهُ إِنْ كَانَ صَادِقًا ثُمَّ قَتَلْتَهُ دَخَلْتَ النَّارَ ‏\" ‏ ‏.‏ قَالَ فَخَلَّى سَبِيلَهُ ‏.‏ قَالَ وَكَانَ مَكْتُوفًا بِنِسْعَةٍ فَخَرَجَ يَجُرُّ نِسْعَتَهُ فَسُمِّيَ ذَا النِّسْعَةِ ‏.‏",
+        "heading": "باب الْعَفْوِ عَنِ الْقَاتِلِ"
+      },
+      "english": {
+        "hadith": "“A man killed (another) during the time of the Messenger of Allah (ﷺ) and was referred to the Prophet (ﷺ). He handed him over to the victim's next of kin, but the killer said: 'O Messenger of Allah (ﷺ), by Allah I did not mean to kill him.' The Messenger of Allah (ﷺ) said to the next of kin, 'If he is telling the truth and you kill him, you will go to Hell.' So he let him go. He had been tied with a rope, and he went out dragging his rope, so he became known as Dhan-Nis'ah (the one with the rope).",
+        "heading": "Chapter: Pardoning A Killer",
+        "narrator": "It was narrated that Abu Hurairah said:"
+      },
+      "chapter": {
+        "number": "21",
+        "arabic": "كتاب الديات",
+        "english": "The Chapters on Blood Money"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2690",
+      "inBookRef": "Book 21, Hadith 76",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48272,
+      "hadithNumber": "2691",
+      "chapterId": "21",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو عُمَيْرٍ، عِيسَى بْنُ مُحَمَّدٍ النَّحَّاسُ وَعِيسَى بْنُ يُونُسَ وَالْحُسَيْنُ بْنُ أَبِي السَّرِيِّ الْعَسْقَلاَنِيُّ قَالُوا حَدَّثَنَا ضَمْرَةُ بْنُ رَبِيعَةَ، عَنِ ابْنِ شَوْذَبٍ، عَنْ ثَابِتٍ الْبُنَانِيِّ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ أَتَى رَجُلٌ بِقَاتِلِ وَلِيِّهِ إِلَى رَسُولِ اللَّهِ صلى الله عليه وسلم فَقَالَ النَّبِيُّ صلى الله عليه وسلم ‏\"‏ اعْفُ ‏\"‏ ‏.‏ فَأَبَى فَقَالَ ‏\"‏ خُذْ أَرْشَكَ ‏\"‏ ‏.‏ فَأَبَى ‏.‏ قَالَ ‏ \"‏ اذْهَبْ فَاقْتُلْهُ فَإِنَّكَ مِثْلُهُ ‏\"‏ ‏.‏ قَالَ فَلُحِقَ بِهِ فَقِيلَ لَهُ إِنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَدْ قَالَ ‏\"‏ اقْتُلْهُ فَإِنَّكَ مِثْلُهُ ‏\"‏ ‏.‏ فَخَلَّى سَبِيلَهُ ‏.‏ قَالَ فَرُئِيَ يَجُرُّ نِسْعَتَهُ ذَاهِبًا إِلَى أَهْلِهِ ‏.‏ قَالَ كَأَنَّهُ قَدْ كَانَ أَوْثَقَهُ ‏.‏\nقَالَ أَبُو عُمَيْرٍ فِي حَدِيثِهِ قَالَ ابْنُ شَوْذَبٍ عَنْ عَبْدِ الرَّحْمَنِ بْنِ الْقَاسِمِ، فَلَيْسَ لأَحَدٍ بَعْدَ النَّبِيِّ صلى الله عليه وسلم أَنْ يَقُولَ ‏\"‏ اقْتُلْهُ فَإِنَّكَ مِثْلُهُ ‏\"‏ ‏.‏ قَالَ ابْنُ مَاجَهْ هَذَا حَدِيثُ الرَّمْلِيِّينَ لَيْسَ إِلاَّ عِنْدَهُمْ ‏.‏",
+        "heading": "باب الْعَفْوِ عَنِ الْقَاتِلِ"
+      },
+      "english": {
+        "hadith": "“A man brought the killer of his relative to the Messenger of Allah (ﷺ) and the Messenger of Allah (ﷺ) said: 'Pardon him,' but the refused. He said: 'Take the blood money,' but he refused. He said: 'Go and kill him, but then you will be like him.’ Someone caught up with him and reminded him that the Messenger of Allah (ﷺ) had said: 'Go and kill him, but then you will be like him.’ So he let him go. He said: So he was seen dragging his strap going to his family. He said: It seemed that he had tied him up.\nIt's narrated that AbdurRahman bin AlQasim said \"Then it is not (permissible) for anyone after the Prophet ﷺ to say 'Go and kill him, but then you will be like him.' \"",
+        "heading": "Chapter: Pardoning A Killer",
+        "narrator": "It was narrated that Anas bin Malik said:"
+      },
+      "chapter": {
+        "number": "21",
+        "arabic": "كتاب الديات",
+        "english": "The Chapters on Blood Money"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2691",
+      "inBookRef": "Book 21, Hadith 77",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48273,
+      "hadithNumber": "2692",
+      "chapterId": "21",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا إِسْحَاقُ بْنُ مَنْصُورٍ، أَنْبَأَنَا حَبَّانُ بْنُ هِلاَلٍ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ بَكْرٍ الْمُزَنِيُّ، عَنْ عَطَاءِ بْنِ أَبِي مَيْمُونَةَ، قَالَ لاَ أَعْلَمُهُ إِلاَّ عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ مَا رُفِعَ إِلَى رَسُولِ اللَّهِ صلى الله عليه وسلم شَىْءٌ فِيهِ الْقِصَاصُ إِلاَّ أَمَرَ فِيهِ بِالْعَفْوِ ‏.‏",
+        "heading": "باب الْعَفْوِ فِي الْقِصَاصِ"
+      },
+      "english": {
+        "hadith": "“I only know it from Anas bin Malik who said: 'No case involving retaliation was referred to the Messenger of Allah (ﷺ) but he enjoined forgiveness.”",
+        "heading": "Chapter: Pardoning In Cases of Retaliation",
+        "narrator": "It was narrated that 'Ata bin Abu Maimunah said:"
+      },
+      "chapter": {
+        "number": "21",
+        "arabic": "كتاب الديات",
+        "english": "The Chapters on Blood Money"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2692",
+      "inBookRef": "Book 21, Hadith 78",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48274,
+      "hadithNumber": "2693",
+      "chapterId": "21",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، عَنْ يُونُسَ بْنِ أَبِي إِسْحَاقَ، عَنْ أَبِي السَّفَرِ، قَالَ قَالَ أَبُو الدَّرْدَاءِ سَمِعْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ ‏ \"‏ مَا مِنْ رَجُلٍ يُصَابُ بِشَىْءٍ مِنْ جَسَدِهِ فَيَتَصَدَّقُ بِهِ إِلاَّ رَفَعَهُ اللَّهُ بِهِ دَرَجَةً أَوْ حَطَّ عَنْهُ بِهِ خَطِيئَةً ‏\" ‏ ‏.‏ سَمِعَتْهُ أُذُنَاىَ وَوَعَاهُ قَلْبِي ‏.‏",
+        "heading": "باب الْعَفْوِ فِي الْقِصَاصِ"
+      },
+      "english": {
+        "hadith": "“I heard the Messenger of Allah (ﷺ) say: 'There is no man who suffers some (injury) on his body and forgives (the perpetrator), but Allah (SWT) will raise him one degree in status thereby, or erase from him one sin.'My own ears heard it and my heart memorized it.”",
+        "heading": "Chapter: Pardoning In Cases of Retaliation",
+        "narrator": "Abu Darda said:"
+      },
+      "chapter": {
+        "number": "21",
+        "arabic": "كتاب الديات",
+        "english": "The Chapters on Blood Money"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2693",
+      "inBookRef": "Book 21, Hadith 79",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48275,
+      "hadithNumber": "2694",
+      "chapterId": "21",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا أَبُو صَالِحٍ، عَنِ ابْنِ لَهِيعَةَ، عَنِ ابْنِ أَنْعُمٍ، عَنْ عُبَادَةَ بْنِ نُسَىٍّ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ غَنْمٍ، حَدَّثَنَا مُعَاذُ بْنُ جَبَلٍ، وَأَبُو عُبَيْدَةَ بْنُ الْجَرَّاحِ وَعُبَادَةُ بْنُ الصَّامِتِ وَشَدَّادُ بْنُ أَوْسٍ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ الْمَرْأَةُ إِذَا قَتَلَتْ عَمْدًا لاَ تُقْتَلُ حَتَّى تَضَعَ مَا فِي بَطْنِهَا إِنْ كَانَتْ حَامِلاً وَحَتَّى تُكَفِّلَ وَلَدَهَا وَإِنْ زَنَتْ لَمْ تُرْجَمْ حَتَّى تَضَعَ مَا فِي بَطْنِهَا وَحَتَّى تُكَفِّلَ وَلَدَهَا ‏\"‏ ‏.‏",
+        "heading": "باب الْحَامِلِ يَجِبُ عَلَيْهَا الْقَوَدُ"
+      },
+      "english": {
+        "hadith": "“If a woman kills someone deliberately, she should not be killed until she delivers what is in her womb, if she is pregnant, and until the child's sponsorship is guaranteed. And if a woman commits illegal sex, she should not be stoned until she delivers what is in her womb and until her child's sponsorship is guaranteed.”",
+        "heading": "Chapter: A Pregnant Woman Deserving Retaliation",
+        "narrator": "Mu'adh bin Jabal, Abu Ubaidah bin Jararah, Ubadah bin Samit and Shaddad bin Aws narrated that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "21",
+        "arabic": "كتاب الديات",
+        "english": "The Chapters on Blood Money"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2694",
+      "inBookRef": "Book 21, Hadith 80",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27049,
+      "hadithNumber": "2695",
+      "chapterId": "22",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ نُمَيْرٍ، حَدَّثَنَا أَبِي وَأَبُو مُعَاوِيَةَ ح وَحَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَعَلِيُّ بْنُ مُحَمَّدٍ، قَالاَ حَدَّثَنَا أَبُو مُعَاوِيَةَ، - قَالَ أَبُو بَكْرٍ وَعَبْدُ اللَّهِ بْنُ نُمَيْرٍ - عَنِ الأَعْمَشِ، عَنْ شَقِيقٍ، عَنْ مَسْرُوقٍ، عَنْ عَائِشَةَ، قَالَتْ مَا تَرَكَ رَسُولُ اللَّهِ صلى الله عليه وسلم دِينَارًا وَلاَ دِرْهَمًا وَلاَ شَاةً وَلاَ بَعِيرًا وَلاَ أَوْصَى بِشَىْءٍ ‏.‏",
+        "heading": "باب هَلْ أَوْصَى رَسُولُ اللَّهِ صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) did not leave behind a Dinar nor a Dirham, nor a sheep, nor a camel, and he did not make a will concerning anything.”",
+        "heading": "Chapter: Did The Messenger of Allah (SAW) Make A Will?",
+        "narrator": "It was narrated that Aishah said:"
+      },
+      "chapter": {
+        "number": "22",
+        "arabic": "كتاب الوصايا",
+        "english": "The Chapters on Wills"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2695",
+      "inBookRef": "Book 22, Hadith 1",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48276,
+      "hadithNumber": "2696",
+      "chapterId": "22",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، عَنْ مَالِكِ بْنِ مِغْوَلٍ، عَنْ طَلْحَةَ بْنِ مُصَرِّفٍ، قَالَ قُلْتُ لِعَبْدِ اللَّهِ بْنِ أَبِي أَوْفَى أَوْصَى رَسُولُ اللَّهِ صلى الله عليه وسلم بِشَىْءٍ قَالَ لاَ ‏.‏ قُلْتُ فَكَيْفَ أَمَرَ الْمُسْلِمِينَ بِالْوَصِيَّةِ قَالَ أَوْصَى بِكِتَابِ اللَّهِ ‏.‏\nقَالَ مَالِكٌ وَقَالَ طَلْحَةُ بْنُ مُصَرِّفٍ قَالَ الْهُزَيْلُ بْنُ شُرَحْبِيلَ أَبُو بَكْرٍ كَانَ يَتَأَمَّرُ عَلَى وَصِيِّ رَسُولِ اللَّهِ صلى الله عليه وسلم وَدَّ أَبُو بَكْرٍ أَنَّهُ وَجَدَ مِنْ رَسُولِ اللَّهِ صلى الله عليه وسلم عَهْدًا فَخَزَمَ أَنْفَهُ بِخِزَامٍ ‏.‏",
+        "heading": "باب هَلْ أَوْصَى رَسُولُ اللَّهِ صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "“I said to Abdullah bin Abu Awfa: 'Did the Messenger of Allah (ﷺ) make a will concerning anything?' He said: 'No.' I said: 'How come he told the Muslims to make wills?' He said: 'He enjoined (them to adhere to) the book of Allah (SWT).” Malik said: “Talhah bin Musarrif said: 'Huzail bin Shurahbil said: “Abu Bakr was granted leadership according to the will of Allah's Messenger (ﷺ)?” (Rather) Abu Bakr wished that the found a covenant (in that regard) from Allah's Messenger (ﷺ), so he could fetter his nose with a (camel's) nose ring.”",
+        "heading": "Chapter: Did The Messenger of Allah (SAW) Make A Will?",
+        "narrator": "It was narrated from Malik bin Mighwal that Talhah bin Musarrif said:"
+      },
+      "chapter": {
+        "number": "22",
+        "arabic": "كتاب الوصايا",
+        "english": "The Chapters on Wills"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2696",
+      "inBookRef": "Book 22, Hadith 2",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27051,
+      "hadithNumber": "2697",
+      "chapterId": "22",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَحْمَدُ بْنُ الْمِقْدَامِ، حَدَّثَنَا الْمُعْتَمِرُ بْنُ سُلَيْمَانَ، سَمِعْتُ أَبِي يُحَدِّثُ، عَنْ قَتَادَةَ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ كَانَتْ عَامَّةُ وَصِيَّةِ رَسُولِ اللَّهِ صلى الله عليه وسلم حِينَ حَضَرَتْهُ الْوَفَاةُ وَهُوَ يُغَرْغِرُ بِنَفْسِهِ ‏ \"‏ الصَّلاَةَ وَمَا مَلَكَتْ أَيْمَانُكُمْ ‏\"‏ ‏.‏",
+        "heading": "باب هَلْ أَوْصَى رَسُولُ اللَّهِ صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "“What the Messenger of Allah (ﷺ) most enjoined when he was dying and breathing his last was: The prayer; and those whom your right hands possess.”",
+        "heading": "Chapter: Did The Messenger of Allah (SAW) Make A Will?",
+        "narrator": "It was narrated that Anas bin Malik said:"
+      },
+      "chapter": {
+        "number": "22",
+        "arabic": "كتاب الوصايا",
+        "english": "The Chapters on Wills"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2697",
+      "inBookRef": "Book 22, Hadith 3",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27052,
+      "hadithNumber": "2698",
+      "chapterId": "22",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا سَهْلُ بْنُ أَبِي سَهْلٍ، حَدَّثَنَا مُحَمَّدُ بْنُ فُضَيْلٍ، عَنْ مُغِيرَةَ، عَنْ أُمِّ مُوسَى، عَنْ عَلِيِّ بْنِ أَبِي طَالِبٍ، قَالَ كَانَ آخِرُ كَلاَمِ النَّبِيِّ صلى الله عليه وسلم ‏\"‏ الصَّلاَةَ وَمَا مَلَكَتْ أَيْمَانُكُمْ ‏\"‏ ‏.‏",
+        "heading": "باب هَلْ أَوْصَى رَسُولُ اللَّهِ صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "“The last words of the Prophet (ﷺ) were: The prayer; and those whom your right hands prossess.”",
+        "heading": "Chapter: Did The Messenger of Allah (SAW) Make A Will?",
+        "narrator": "It was narrated that 'Ali bin Abu Talib said:"
+      },
+      "chapter": {
+        "number": "22",
+        "arabic": "كتاب الوصايا",
+        "english": "The Chapters on Wills"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2698",
+      "inBookRef": "Book 22, Hadith 4",
+      "gradeArabic": ""
+    }
+  ]
+}

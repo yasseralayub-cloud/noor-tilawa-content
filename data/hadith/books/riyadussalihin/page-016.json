@@ -1,0 +1,1265 @@
+{
+  "book": {
+    "slug": "riyadussalihin",
+    "name": "Riyad as-Salihin",
+    "arabicName": "رياض الصالحين",
+    "languagePair": "arabic_english",
+    "hadithCount": 1896
+  },
+  "page": 16,
+  "perPage": 50,
+  "total": 1896,
+  "totalPages": 38,
+  "hadiths": [
+    {
+      "id": 751,
+      "hadithNumber": "751",
+      "chapterId": "2",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏إن الشيطان يحضر أحدكم عند كل شئ من شأنه، حتى يحضره عند طعامه؛ فإذا سقطت لقمة أحدكم فليأخذها فليمط ما كان بها من أذى، ثم ليأكلها ولا يدعها للشيطان، فإذا فرغ فليلعق أصابعه؛ فإنه لا يدرى في أي طعامه البركة‏\"‏‏‏.‏‏‏((رواه مسلم))‏",
+        "heading": "- باب استحباب الأكل بثلاث أصابع واستحباب لعق الأصابع، وكراهة مسحها قبل لعقها واستحباب لعق القصعة وأخذ اللقمة التي تسقط منه وأكلها ومسحها بعد اللعق بالساعد والقدم وغيرها"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Satan appears at every thing done by you; he appears even at one's dinner. When a morsel of any of you falls, he should pick it up and remove any dirt on it, and then eat it. He should not leave it for Satan, nor should he wipe his hand with the towel until he has licked his fingers, for he does not know in what portion of the food the blessing lies.\"\n[Muslim].",
+        "heading": "Chapter: Excellence of Eating with Three Fingers and Licking Them",
+        "narrator": "Jabir (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتـــــاب أدب الطعام",
+        "english": "The Book About the Etiquette of Eating"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 751",
+      "inBookRef": "Book 2, Hadith 25",
+      "gradeArabic": ""
+    },
+    {
+      "id": 752,
+      "hadithNumber": "752",
+      "chapterId": "2",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أنس رضى الله عنه قال‏:‏ كان رسول الله صلى الله عليه وسلم إذا أكل طعاماً، لعق أصابعه الثلاث، وقال‏:‏‏\"‏إذا سقطت لقمة أحدكم فليأخذها، وليمط عنها الأذى، وليأكلها،ولا يدعها للشيطان‏\"‏ وأمرنا أن نسلت القصعة وقال‏:‏ ‏\"‏إنكم لا تدرون في أي طعامكم البركة‏\"‏ ‏.‏‏‏((رواه مسلم))‏",
+        "heading": "- باب استحباب الأكل بثلاث أصابع واستحباب لعق الأصابع، وكراهة مسحها قبل لعقها واستحباب لعق القصعة وأخذ اللقمة التي تسقط منه وأكلها ومسحها بعد اللعق بالساعد والقدم وغيرها"
+      },
+      "english": {
+        "hadith": "Whenever the Messenger of Allah (ﷺ) ate food, he would lick his three fingers and say, \"If anyone of you drops a morsel of food, he should remove any dirt that may have stuck on it and then eat it, and should not leave it for Satan.\" He (ﷺ) also commanded us that we should glean the pot, saying, \"You do not know in which part of your food the blessings lies.\"\n[Muslim].",
+        "heading": "Chapter: Excellence of Eating with Three Fingers and Licking Them",
+        "narrator": "Anas (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتـــــاب أدب الطعام",
+        "english": "The Book About the Etiquette of Eating"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 752",
+      "inBookRef": "Book 2, Hadith 26",
+      "gradeArabic": ""
+    },
+    {
+      "id": 753,
+      "hadithNumber": "753",
+      "chapterId": "2",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن سعيد بن الحارث أنه سأل جابراً رضى الله عنه عن الوضوء مما مست النار، فقال‏:‏ لا ، قد كنا زمن النبي صلى الله عليه وسلم لا نجد مثل ذلك الطعام إلا قليلاً، فإذا نحن وجدناه، لم يكن لنا مناديل إلا أكفنا وسواعدنا وأقدامنا، ثم نصلى ولا نتوضأ‏.‏ ‏‏((‏رواه البخارى‏)‏‏)‏‏",
+        "heading": "- باب استحباب الأكل بثلاث أصابع واستحباب لعق الأصابع، وكراهة مسحها قبل لعقها واستحباب لعق القصعة وأخذ اللقمة التي تسقط منه وأكلها ومسحها بعد اللعق بالساعد والقدم وغيرها"
+      },
+      "english": {
+        "hadith": "I asked Jabir (May Allah be pleased with him) whether it was obligatory to make Wudu' for Salat (prayer) after eating cooked food. He said: \"No, because in the lifetime of Messenger of Allah (ﷺ), such food was rarely available. We had no handkerchiefs, so when we ate such food we would wipe our fingers against our palms, forearms or (the sole of our) feet, and would offer Salat without fresh Wudu' (for prayer).\"\n[Al- Bukhari].",
+        "heading": "Chapter: Excellence of Eating with Three Fingers and Licking Them",
+        "narrator": "Sa'id bin Al-Harith reported:"
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتـــــاب أدب الطعام",
+        "english": "The Book About the Etiquette of Eating"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 753",
+      "inBookRef": "Book 2, Hadith 27",
+      "gradeArabic": ""
+    },
+    {
+      "id": 754,
+      "hadithNumber": "754",
+      "chapterId": "2",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن أبى هريرة رضى الله عنه قال ‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏طعام الاثنين كافي الثلاثة، وطعام الثلاثة كافي الأربعة‏\"‏.‏ ((متفق عليه))",
+        "heading": "- باب تكثير الأيدي على الطعام"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"The food of two persons suffices for three persons, and the food of three persons suffices for four persons.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Merit of Sharing Food",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتـــــاب أدب الطعام",
+        "english": "The Book About the Etiquette of Eating"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 754",
+      "inBookRef": "Book 2, Hadith 28",
+      "gradeArabic": ""
+    },
+    {
+      "id": 755,
+      "hadithNumber": "755",
+      "chapterId": "2",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن جابر رضى الله عنه قال‏:‏ سمعت رسول الله صلى الله عليه وسلم يقول‏:‏ ‏ \"‏طعام الواحد يكفى الاثنين، وطعام الاثنين يكفى الأربعة، وطعام الأربعة يكفى الثمانية‏\"‏.‏‏‏((رواه مسلم))‏",
+        "heading": "- باب تكثير الأيدي على الطعام"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"The food of one person suffices for two, the food of two persons suffices for four persons, and the food of four persons suffices for eight persons.\"\n[Muslim].",
+        "heading": "Chapter: Merit of Sharing Food",
+        "narrator": "Jabir bin 'Abdullah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتـــــاب أدب الطعام",
+        "english": "The Book About the Etiquette of Eating"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 755",
+      "inBookRef": "Book 2, Hadith 29",
+      "gradeArabic": ""
+    },
+    {
+      "id": 756,
+      "hadithNumber": "756",
+      "chapterId": "2",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن أنس رضى الله عنه أن رسول الله صلى الله عليه وسلم كان يتنفس في الشراب ثلاثاً‏.‏((متفق عليه))",
+        "heading": "- باب أدب الشرب واستحباب التنفس ثلاثاً خارج الإناء وكراهة التنفس في الإناء واستحباب إدارة الإناء على الأيمن فالأيمن بعد المبتدئ"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) used to breathe three times in the course of a drink (he used to drink in three gulps).\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Etiquette of Drinking Water",
+        "narrator": "Anas (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتـــــاب أدب الطعام",
+        "english": "The Book About the Etiquette of Eating"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 756",
+      "inBookRef": "Book 2, Hadith 30",
+      "gradeArabic": ""
+    },
+    {
+      "id": 757,
+      "hadithNumber": "757",
+      "chapterId": "2",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن عباس رضى الله عنهما قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ ‏ \"‏لا تشربوا واحداً كشرب البعير، ولكن اشربوا مثنى وثلاث، وسموا إذا أنتم شربتم،واحمدوا إذا أنتم رفعتم‏\"‏‏.‏((رواه الترمذي))",
+        "heading": "- باب أدب الشرب واستحباب التنفس ثلاثاً خارج الإناء وكراهة التنفس في الإناء واستحباب إدارة الإناء على الأيمن فالأيمن بعد المبتدئ"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Do not drink in one gulp like a camel, but in two or three (gulps). Mention the Name of Allah (i.e., say Bismillah) when you start drinking and praise Him (i.e., say Al-hamdu lillah) after you have finished (drinking).\"\n[At- Tirmidhi].",
+        "heading": "Chapter: Etiquette of Drinking Water",
+        "narrator": "Ibn 'Abbas (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتـــــاب أدب الطعام",
+        "english": "The Book About the Etiquette of Eating"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 757",
+      "inBookRef": "Book 2, Hadith 31",
+      "gradeArabic": ""
+    },
+    {
+      "id": 758,
+      "hadithNumber": "758",
+      "chapterId": "2",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبى قتادة رضى الله عنه أن النبي صلى الله عليه وسلم نهى أن يتنفس في الإناء‏.‏‏((متفق عليه))",
+        "heading": "- باب أدب الشرب واستحباب التنفس ثلاثاً خارج الإناء وكراهة التنفس في الإناء واستحباب إدارة الإناء على الأيمن فالأيمن بعد المبتدئ"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) forbade breathing into the vessel while drinking.\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Etiquette of Drinking Water",
+        "narrator": "Abu Qatadah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتـــــاب أدب الطعام",
+        "english": "The Book About the Etiquette of Eating"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 758",
+      "inBookRef": "Book 2, Hadith 32",
+      "gradeArabic": ""
+    },
+    {
+      "id": 759,
+      "hadithNumber": "759",
+      "chapterId": "2",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أنس رضى الله عنه أن رسول الله صلى الله عليه وسلم أتى بلبن قد شيب بماء، وعن يمينه أعرابي، وعن يساره أبو بكر رضى الله عنه ، فشرب، ثم أعطى الأعرابي وقال‏:‏ ‏ \"‏الأيمن فالأيمن‏\"‏.((متفق عليه))",
+        "heading": "- باب أدب الشرب واستحباب التنفس ثلاثاً خارج الإناء وكراهة التنفس في الإناء واستحباب إدارة الإناء على الأيمن فالأيمن بعد المبتدئ"
+      },
+      "english": {
+        "hadith": "Milk mixed with water was brought to the Messenger of Allah (ﷺ). On his right side was sitting a bedouin and on his left was sitting Abu Bakr (May Allah be pleased with him). He (ﷺ) drank from it and handed the rest to the bedouin saying, \"One who is on the right has preference, then again the one who is on the right.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Etiquette of Drinking Water",
+        "narrator": "Anas (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتـــــاب أدب الطعام",
+        "english": "The Book About the Etiquette of Eating"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 759",
+      "inBookRef": "Book 2, Hadith 33",
+      "gradeArabic": ""
+    },
+    {
+      "id": 760,
+      "hadithNumber": "760",
+      "chapterId": "2",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن سهل بن سعد رضى الله عنه أن رسول الله صلى الله عليه وسلم أتى بشراب، فشرب منه وعن يمينه غلام، وعن يساره أشياخ، فقال للغلام‏:‏ ‏ \"‏أتأذن لي أن أعطى هؤلاء‏.‏‏؟‏‏\"‏ فقال الغلام‏:‏ لا والله ، لا أوثر بنصيبي منك أحدا، فتله رسول الله صلى الله عليه وسلم في يده‏.‏((متفق عليه)) ‏",
+        "heading": "- باب أدب الشرب واستحباب التنفس ثلاثاً خارج الإناء وكراهة التنفس في الإناء واستحباب إدارة الإناء على الأيمن فالأيمن بعد المبتدئ"
+      },
+      "english": {
+        "hadith": "A drink was brought to the Messenger of Allah (ﷺ) and he drank (some) from it. On his right was a boy and on his left were some elderly people. He (ﷺ) said to the boy, \"Would you permit me to give rest of this drink to these on my left?\" The boy said: \"O Messenger of Allah, I would certainly not give preference to anyone in anything that might come to me from you.\" So he (ﷺ) handed over the rest of the drink to him.\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Etiquette of Drinking Water",
+        "narrator": "Sahl bin Sa'd (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتـــــاب أدب الطعام",
+        "english": "The Book About the Etiquette of Eating"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 760",
+      "inBookRef": "Book 2, Hadith 34",
+      "gradeArabic": ""
+    },
+    {
+      "id": 761,
+      "hadithNumber": "761",
+      "chapterId": "2",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن أبى سعيد الخدرى رضى الله عنه قال ‏:‏ نهى رسول الله عن اختناث الأسقية ‏:‏ يعنى‏:‏ أن تكسر أفواهها، ويشرب منها‏.‏((متفق عليه))",
+        "heading": "- باب كراهة الشرب من فم القربة ونحوها وبيان أنه كراهة تنزيه لا تحريم"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) forbade turning the water-skin upside down and drinking directly from its mouth.\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Undesirability of Drinking Directly from the Mouth of a Water-Skin",
+        "narrator": "Abu Sa'id Al-Khudri (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتـــــاب أدب الطعام",
+        "english": "The Book About the Etiquette of Eating"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 761",
+      "inBookRef": "Book 2, Hadith 35",
+      "gradeArabic": ""
+    },
+    {
+      "id": 762,
+      "hadithNumber": "762",
+      "chapterId": "2",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبى هريرة رضى الله عنه قال‏:‏ نهى رسول الله صلى الله عليه وسلم أن يشرب من في السقاء أو القربة.‏((متفق عليه))",
+        "heading": "- باب كراهة الشرب من فم القربة ونحوها وبيان أنه كراهة تنزيه لا تحريم"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) prohibited drinking directly out of the mouth of a water- skin.\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Undesirability of Drinking Directly from the Mouth of a Water-Skin",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتـــــاب أدب الطعام",
+        "english": "The Book About the Etiquette of Eating"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 762",
+      "inBookRef": "Book 2, Hadith 36",
+      "gradeArabic": ""
+    },
+    {
+      "id": 763,
+      "hadithNumber": "763",
+      "chapterId": "2",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أم ثابت كبشة بنت ثابت أخت حسان بن ثابت رضى الله عنه وعنها قالت‏:‏ دخل عليَّ رسول الله صلى الله عليه وسلم، فشرب من فيّ قربة معلقة قائماً، فقمت إلى فيها فقطعته‏ ‏((رواه الترمذي وقال: حديث حسن صحيح)).\nوإنما قطعتها لتحفظ موضع فم رَسُول اللَّهِ ﷺ وتتبرك به وتصونه عن الابتذال. وهذا الحديث محمول على بيان الجواز، والحديثان السابقان لبيان الأفضل والأكمل، والله أعلم.",
+        "heading": "- باب كراهة الشرب من فم القربة ونحوها وبيان أنه كراهة تنزيه لا تحريم"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) visited me and drank some water from a hanging water-skin while he was in a standing posture. So, I stood up and cut off the mouth (of that water-skin).\n[At- Tirmidhi].\nAn-Nawawi said that the reason why she did this was to preserve the part of the water-skin which the lips of Messenger of Allah (ﷺ) touched, gain blessings from it, and preserve it from dishonor. This narration is understood to show permissibility whereas the previous two narrations are to show what is better and closer to perfection. Allah knows best.",
+        "heading": "Chapter: Undesirability of Drinking Directly from the Mouth of a Water-Skin",
+        "narrator": "Umm Thabit Kabshah (May Allah be pleased with her), daughter of Thabit (May Allah be pleased with him) and the sister of Hassan bin Thabit, the Prophet's poet) reported:"
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتـــــاب أدب الطعام",
+        "english": "The Book About the Etiquette of Eating"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 763",
+      "inBookRef": "Book 2, Hadith 37",
+      "gradeArabic": ""
+    },
+    {
+      "id": 764,
+      "hadithNumber": "764",
+      "chapterId": "2",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن أبى سعيد الخدرى رضى الله عنه أن النبي صلى الله عليه وسلم نهى عن النفخ في الشراب، فقال رجل ‏:‏ القذاة أراها في الإناء‏؟‏ فقالب‏:‏ ‏\"‏أهرقها‏\"‏ قال‏:‏ إني لا أروى من نفس واحد‏؟‏ قال‏:‏ ‏\"‏فأبن القدح إذاً عن فيك‏\"‏.‏((رواه الترمذي))",
+        "heading": "- باب كراهة النفخ في الشراب"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) prohibited us blowing in the drinking water. A man said: \"O Messenger of Allah! Sometimes I see some litter floating about on the surface. What should I do then?\" He (ﷺ) replied, \"Pour them out.\" Then the man said: \"My thirst is not quenched with one draught.\" Messenger of Allah (ﷺ) said, \"Then put away the cup from your mouth (in between three gulps), and take breath.\"\n[At-Tirmidhi].",
+        "heading": "Chapter: Undesirability of Blowing into the Vessel while Drinking",
+        "narrator": "Abu Sa'id Al-Khudri (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتـــــاب أدب الطعام",
+        "english": "The Book About the Etiquette of Eating"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 764",
+      "inBookRef": "Book 2, Hadith 38",
+      "gradeArabic": ""
+    },
+    {
+      "id": 765,
+      "hadithNumber": "765",
+      "chapterId": "2",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن عباس رضى الله عنهما أن النبي صلى الله عليه وسلم نهى أن يتنفس في الإناء، أو ينفخ فيه‏.‏((رواه الترمذي))",
+        "heading": "- باب كراهة النفخ في الشراب"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) prohibited us from breathing into the drinking vessel or blowing in it.\n[At-Tirmidhi].",
+        "heading": "Chapter: Undesirability of Blowing into the Vessel while Drinking",
+        "narrator": "Ibn 'Abbas (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتـــــاب أدب الطعام",
+        "english": "The Book About the Etiquette of Eating"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 765",
+      "inBookRef": "Book 2, Hadith 39",
+      "gradeArabic": ""
+    },
+    {
+      "id": 766,
+      "hadithNumber": "766",
+      "chapterId": "2",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن عباس رضى الله عنهما قال‏:‏ سقيت النبي صلى الله عليه وسلم من زمزم، فشرب وهو قائم ‏.‏((متفق عليه))",
+        "heading": "- باب بيان جواز الشرب قائماً وبيان الأكمل والأفضل الشرب قاعداً"
+      },
+      "english": {
+        "hadith": "I served the Messenger of Allah (ﷺ) Zamzam water to drink and he drank it while he was standing.\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Permission to Drink While Standing",
+        "narrator": "Ibn 'Abbas (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتـــــاب أدب الطعام",
+        "english": "The Book About the Etiquette of Eating"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 766",
+      "inBookRef": "Book 2, Hadith 40",
+      "gradeArabic": ""
+    },
+    {
+      "id": 767,
+      "hadithNumber": "767",
+      "chapterId": "2",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن النزال بن سبرة رضى الله عنه قال‏:‏ أتى علي رضى الله عنه باب الرحبة فشرب قائماً، وقال‏:‏ إني رأيت رسول الله صلى الله عليه وسلم فعل كما رأيتموني فعلت‏.‏‏‏((‏رواه البخارى‏)‏‏)‏‏",
+        "heading": "- باب بيان جواز الشرب قائماً وبيان الأكمل والأفضل الشرب قاعداً"
+      },
+      "english": {
+        "hadith": "'Ali bin Abu Talib (May Allah be pleased with him) arrived at Bab Ar-Rahbah (in Kufah) and drank water in a standing posture. Then he said: \"I saw the Messenger of Allah (ﷺ) doing what you have seen me doing.\"\n[Al-Bukhari].",
+        "heading": "Chapter: Permission to Drink While Standing",
+        "narrator": "An-Nazzal bin Sabrah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتـــــاب أدب الطعام",
+        "english": "The Book About the Etiquette of Eating"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 767",
+      "inBookRef": "Book 2, Hadith 41",
+      "gradeArabic": ""
+    },
+    {
+      "id": 768,
+      "hadithNumber": "768",
+      "chapterId": "2",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن عمر رضى الله عنهما قال‏:‏كنا نأكل على عهد رسول الله صلى الله عليه وسلم ونحن نمشى ، ونشرب ونحن قيام‏.‏((رواه الترمذي))",
+        "heading": "- باب بيان جواز الشرب قائماً وبيان الأكمل والأفضل الشرب قاعداً"
+      },
+      "english": {
+        "hadith": "During the lifetime of the Messenger of Allah (ﷺ) we would eat while walking and would drink while standing.\n[At- Tirmidhi].",
+        "heading": "Chapter: Permission to Drink While Standing",
+        "narrator": "Ibn 'Umar (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتـــــاب أدب الطعام",
+        "english": "The Book About the Etiquette of Eating"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 768",
+      "inBookRef": "Book 2, Hadith 42",
+      "gradeArabic": ""
+    },
+    {
+      "id": 769,
+      "hadithNumber": "769",
+      "chapterId": "2",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عمرو بن شعيب عن أبيه عن جده رضى الله عنه قال‏:‏ رأيت رسول الله صلى الله عليه وسلم يشرب قائماً أو قاعداً‏.‏ ((رواه الترمذي))",
+        "heading": "- باب بيان جواز الشرب قائماً وبيان الأكمل والأفضل الشرب قاعداً"
+      },
+      "english": {
+        "hadith": "I saw Messenger of Allah (ﷺ) drink standing, or sitting.\n[At-Tirmidhi].",
+        "heading": "Chapter: Permission to Drink While Standing",
+        "narrator": "'Amr bin Shu'aib on the authority of his father and grandfather reported:"
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتـــــاب أدب الطعام",
+        "english": "The Book About the Etiquette of Eating"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 769",
+      "inBookRef": "Book 2, Hadith 43",
+      "gradeArabic": ""
+    },
+    {
+      "id": 770,
+      "hadithNumber": "770",
+      "chapterId": "2",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أنس رضى الله عنه عن النبي صلى الله عليه وسلم أنه نهى أن يشرب الرجل قائماً‏.‏ قال قتادة‏:‏ فقلنا لأنس‏:‏ فالأكل‏؟‏ قال‏:‏ ذلك أشر -أو أخبث- ‏.‏ وفى رواية له أن النبي صلى الله عليه وسلم زجر عن الشرب قائما.‏‏((رواه مسلم))‏\nوفى رواية له أن النبي صلى الله عليه وسلم زجر عن الشرب قائماً‏.‏",
+        "heading": "- باب بيان جواز الشرب قائماً وبيان الأكمل والأفضل الشرب قاعداً"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) forbade us from drinking while standing. Qatadah reported: \"We asked him: 'What about eating?\"' He said: \"That is even worse, (or may be he said) more detestable.\"\nAnother narration is: The Messenger of Allah (ﷺ) reprimanded [us] for drinking while standing.\n[Muslim].",
+        "heading": "Chapter: Permission to Drink While Standing",
+        "narrator": "Anas (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتـــــاب أدب الطعام",
+        "english": "The Book About the Etiquette of Eating"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 770",
+      "inBookRef": "Book 2, Hadith 44",
+      "gradeArabic": ""
+    },
+    {
+      "id": 771,
+      "hadithNumber": "771",
+      "chapterId": "2",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبى هريرة رضى الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ لا يشربن أحد منكم قائماً، فمن نسى فليستقئ‏\"‏‏‏‏. ((رواه مسلم))‏",
+        "heading": "- باب بيان جواز الشرب قائماً وبيان الأكمل والأفضل الشرب قاعداً"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"None of you should drink standing; and if any one forgets, he must vomit.\"\n[Muslim].",
+        "heading": "Chapter: Permission to Drink While Standing",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتـــــاب أدب الطعام",
+        "english": "The Book About the Etiquette of Eating"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 771",
+      "inBookRef": "Book 2, Hadith 45",
+      "gradeArabic": ""
+    },
+    {
+      "id": 772,
+      "hadithNumber": "772",
+      "chapterId": "2",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن أبى قتادة رضى الله عنه عن النبي صلى الله عليه وسلم قال‏:‏ ‏ \"‏ ساقي القوم آخرهم شرباً‏\"‏. ((رواه الترمذي))",
+        "heading": "- باب استحباب كون ساقي القوم آخرهم شرباً"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"He who serves others with drinking water should be the last to drink himself.\"\n[At-Tirmidhi].",
+        "heading": "Chapter: Excellence of the Cupbearer Drinking Last",
+        "narrator": "Abu Qatadah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتـــــاب أدب الطعام",
+        "english": "The Book About the Etiquette of Eating"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 772",
+      "inBookRef": "Book 2, Hadith 46",
+      "gradeArabic": ""
+    },
+    {
+      "id": 773,
+      "hadithNumber": "773",
+      "chapterId": "2",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن أنس رضى الله عنه قال‏:‏ حضرت الصلاة، فقام من كان قريب الدار إلى أهله، وبقى قوم فأتى رسول الله صلى الله عليه وسلم بمخضب من حجارة، فصغر المخضب أن يبسط فيه كفه، فتوضأ القوم كلهم‏.‏ قالوا‏:‏ كم كنتم‏؟‏ قال‏:‏ ثمانين وزيادة‏.‏((متفق عليه))، هذه رواية البخاري.\nوفي رواية مسلم:‏ أن النبي صلى الله عليه وسلم دعا بإناء من ماء، فأتى بقدح رحراح فيه شئ من ماء، فوضع أصابعه فيه‏.‏ قال أنس ‏:‏ فجعلت أنظر إلى الماء ينبع من بين أصابعه ‎، فحزرت من توضأ ما بين السبعين إلى الثمانين‏.‏",
+        "heading": "- باب جواز الشرب من جميع الأواني الطاهرة غير الذهب والفضة وجواز الكرع - وهو الشرب بالفم من النهر وغيره- بغير إناء ولا يد وتحريم استعمال إناء الذهب والفضة في الشرب والأكل والطهارة وسائر وجوه الاستعمال"
+      },
+      "english": {
+        "hadith": "Once the time for As-Salat (the prayer) approached. Those whose houses were near, went to their houses (to perform Wudu') while some of the people remained with the Messenger of Allah (ﷺ). A stone (containing some water) bowl was brought for him. It was too small for him to spread his hand over it. He performed his Wudu' and it (the water) sufficed for all the others also. Anas was asked: \"How many of you were present there?\" He said: \"Eighty or more.\"\n[Al-Bukhari and Muslim]. This is Al-Bukhari's version.\nIn Muslim's version \"'that Allah's Apostle (ﷺ) called for a container of water so he was given a vessel that had some water.' Anas said 'Then I started looking at the water spouting from his fingers. Then I estimated (the persons) and they were between seventy and eighty.'\"",
+        "heading": "Chapter: Permissibility of Drinking Water from all Types of Clean Vessels Except Those of Gold and Silver",
+        "narrator": "Anas bin Malik (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتـــــاب أدب الطعام",
+        "english": "The Book About the Etiquette of Eating"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 773",
+      "inBookRef": "Book 2, Hadith 47",
+      "gradeArabic": ""
+    },
+    {
+      "id": 774,
+      "hadithNumber": "774",
+      "chapterId": "2",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عبد الله بن زيد رضى الله عنه قال‏:‏ أتانا النبي صلى الله عليه وسلم، فأخرجنا له ماء في نور من صفر فتوضأ‏.‏‏‏((‏رواه البخارى‏)‏‏)‏‏",
+        "heading": "- باب جواز الشرب من جميع الأواني الطاهرة غير الذهب والفضة وجواز الكرع - وهو الشرب بالفم من النهر وغيره- بغير إناء ولا يد وتحريم استعمال إناء الذهب والفضة في الشرب والأكل والطهارة وسائر وجوه الاستعمال"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) visited us and we brought water for him in a brass vessel for his ablution and he performed ablution.\n[Al- Bukhari].",
+        "heading": "Chapter: Permissibility of Drinking Water from all Types of Clean Vessels Except Those of Gold and Silver",
+        "narrator": "'Abdullah bin Zaid (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتـــــاب أدب الطعام",
+        "english": "The Book About the Etiquette of Eating"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 774",
+      "inBookRef": "Book 2, Hadith 48",
+      "gradeArabic": ""
+    },
+    {
+      "id": 775,
+      "hadithNumber": "775",
+      "chapterId": "2",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن جابر رضى الله عنه أن رسول الله صلى الله عليه وسلم دخل على رجل من الأنصار، ومعه صاحب له، فقال رسول الله صلى الله عليه وسلم‏:‏ ‏ \"‏إن كان عندك ماء بات هذه الليلة في سنة وإلا كرعنا‏\"‏‏‏.‏‏‏((‏رواه البخارى‏)‏‏)‏‏",
+        "heading": "- باب جواز الشرب من جميع الأواني الطاهرة غير الذهب والفضة وجواز الكرع - وهو الشرب بالفم من النهر وغيره- بغير إناء ولا يد وتحريم استعمال إناء الذهب والفضة في الشرب والأكل والطهارة وسائر وجوه الاستعمال"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) visited the house of a man of the Ansar with one of his Companions and said to him, \"If you have some water in the water-skin left over from last night, give it to us for drinking; otherwise, we shall drink from some stream directly.\"\n[Al- Bukhari].",
+        "heading": "Chapter: Permissibility of Drinking Water from all Types of Clean Vessels Except Those of Gold and Silver",
+        "narrator": "Jabir (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتـــــاب أدب الطعام",
+        "english": "The Book About the Etiquette of Eating"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 775",
+      "inBookRef": "Book 2, Hadith 49",
+      "gradeArabic": ""
+    },
+    {
+      "id": 776,
+      "hadithNumber": "776",
+      "chapterId": "2",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن حذيفة رضى الله عنه قال‏:‏ إن النبي صلى الله عليه وسلم نهانا عن الحرير والديباج والشرب في آنية الذهب والفضة، وقال‏:‏ ‏ \"‏هي لهم في الدنيا، وهى لكم في الآخرة‏\"‏‏.((متفق عليه)) ‏",
+        "heading": "- باب جواز الشرب من جميع الأواني الطاهرة غير الذهب والفضة وجواز الكرع - وهو الشرب بالفم من النهر وغيره- بغير إناء ولا يد وتحريم استعمال إناء الذهب والفضة في الشرب والأكل والطهارة وسائر وجوه الاستعمال"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) prohibited us from wearing brocade or silk and drinking out of gold or silver vessels and said, \"These are meant for them (disbelievers) in this world and for you in the Hereafter.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Permissibility of Drinking Water from all Types of Clean Vessels Except Those of Gold and Silver",
+        "narrator": "Hudhaifah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتـــــاب أدب الطعام",
+        "english": "The Book About the Etiquette of Eating"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 776",
+      "inBookRef": "Book 2, Hadith 50",
+      "gradeArabic": ""
+    },
+    {
+      "id": 777,
+      "hadithNumber": "777",
+      "chapterId": "2",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أم سلمة رضى الله عنها أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏\"‏الذي يشرب في آنية الفضة إنما يجرجر في بطنه نار جهنم‏\"‏‏.((متفق عليه)) ‏ وفى ‏:‏ ‏\"‏إن الذي يأكل أو يشرب في آنية الفضة والذهب‏\"‏\nوفى رواية له‏:‏ ‏\"‏ من شرب في إناءٍ من ذهب أو فضة فإنما يجرجر في بطنه ناراً من جهنم‏.‏",
+        "heading": "- باب جواز الشرب من جميع الأواني الطاهرة غير الذهب والفضة وجواز الكرع - وهو الشرب بالفم من النهر وغيره- بغير إناء ولا يد وتحريم استعمال إناء الذهب والفضة في الشرب والأكل والطهارة وسائر وجوه الاستعمال"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"He who drinks from the vessel of silver kindles the Fire (of Hell) in his belly.\"\n[Al-Bukhari and Muslim].\nA narration in Muslim is: The Messenger of Allah (ﷺ) said, \"Surely, he who eats or drinks in gold and silver vessels fills his belly with Hell-fire.\"",
+        "heading": "Chapter: Permissibility of Drinking Water from all Types of Clean Vessels Except Those of Gold and Silver",
+        "narrator": "Umm Salamah (May Allah be pleased with her) reported:"
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتـــــاب أدب الطعام",
+        "english": "The Book About the Etiquette of Eating"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 777",
+      "inBookRef": "Book 2, Hadith 51",
+      "gradeArabic": ""
+    },
+    {
+      "id": 778,
+      "hadithNumber": "778",
+      "chapterId": "3",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن عباس رضى الله عنهما أن رسول الله صلى الله عليه وسلم قال‏:‏ إلبسوا من ثيابكم البياض؛ فإنها من خير ثيابكم، وكفنوا فيها موتاكم‏\"‏.‏((رواه أبو داود والترمذي))",
+        "heading": "- باب استحباب الثوب الأبيض وجواز الأحمر والأخضر والأصفر والأسود وجوازه من قطن وكتان وشعر وصوف وغيرها إلا الحرير"
+      },
+      "english": {
+        "hadith": "I heard the Messenger of Allah (ﷺ) saying, \"Put on white clothes because they are the best; and use them for shrouding your dead.\"\n[Abu Dawud and At- Tirmidhi].",
+        "heading": "Chapter: The Excellence of Wearing White Clothes and the Permissibility of Wearing Red, Green, Yellow and Black Clothes Made from Cotton and Linen but not Silk",
+        "narrator": "Ibn 'Abbas (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "3",
+        "arabic": "كتــــاب اللباس",
+        "english": "The Book of Dress"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 778",
+      "inBookRef": "Book 3, Hadith 1",
+      "gradeArabic": ""
+    },
+    {
+      "id": 779,
+      "hadithNumber": "779",
+      "chapterId": "3",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن سمرة رضى الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏‏ \"‏إلبسوا البياض؛ فإنها أطهر وأطيب، وكفنوا فيها موتاكم‏\"‏.‏ ((رواه النسائي والحاكم))",
+        "heading": "- باب استحباب الثوب الأبيض وجواز الأحمر والأخضر والأصفر والأسود وجوازه من قطن وكتان وشعر وصوف وغيرها إلا الحرير"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, 'Wear white clothes because they are the purest and they are closest to modesty; and shroud the dead in it.\"\n[An- Nasa'i and Al-Hakim].",
+        "heading": "Chapter: The Excellence of Wearing White Clothes and the Permissibility of Wearing Red, Green, Yellow and Black Clothes Made from Cotton and Linen but not Silk",
+        "narrator": "Samurah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "3",
+        "arabic": "كتــــاب اللباس",
+        "english": "The Book of Dress"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 779",
+      "inBookRef": "Book 3, Hadith 2",
+      "gradeArabic": ""
+    },
+    {
+      "id": 780,
+      "hadithNumber": "780",
+      "chapterId": "3",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن البراء رضى الله عنه قال‏:‏ كان رسول الله صلى الله عليه وسلم مربوعاً، ولقد رأيته في حلةٍ حمراء ما رأيت شيئاً قط أحسن منه.((متفق عليه)) ‏‏",
+        "heading": "- باب استحباب الثوب الأبيض وجواز الأحمر والأخضر والأصفر والأسود وجوازه من قطن وكتان وشعر وصوف وغيرها إلا الحرير"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) was of medium stature. I saw him wearing a red mantle. I have never seen anything more graceful than that.\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: The Excellence of Wearing White Clothes and the Permissibility of Wearing Red, Green, Yellow and Black Clothes Made from Cotton and Linen but not Silk",
+        "narrator": "Bara' (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "3",
+        "arabic": "كتــــاب اللباس",
+        "english": "The Book of Dress"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 780",
+      "inBookRef": "Book 3, Hadith 3",
+      "gradeArabic": ""
+    },
+    {
+      "id": 781,
+      "hadithNumber": "781",
+      "chapterId": "3",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبى جحيفة وهب بن عبد الله رضى الله عنه قال‏:‏ رأيت النبي صلى الله عليه وسلم بمكة وهو بالأبطح في قبة له حمراء من آدم، فخرج بلال بوضوئه، فمن ناضح ونائل، فخرج النبي صلى الله عليه وسلم وعليه حلة حمراء، كأني أنظر إلى بياض ساقيه، فتوضأ وأذن بلال، فجعلت أتتبع فاه ههنا وههنا، يقول يمينا وشمالاً‏:‏ حي على الصلاة، حي على الفلاح، ثم ركزت له عنزة، فتقدم فصلى يمر بين يديه الكلب والحمار لا يمنع‏.((متفق عليه))",
+        "heading": "- باب استحباب الثوب الأبيض وجواز الأحمر والأخضر والأصفر والأسود وجوازه من قطن وكتان وشعر وصوف وغيرها إلا الحرير"
+      },
+      "english": {
+        "hadith": "I saw the Prophet (ﷺ) by Al-Abtah valley in Makkah, in a red tent made from tanned skin. Bilal brought him ablution water. Then the Messenger of Allah (ﷺ) came out wearing a red mantle; and I can still remember looking at whiteness of his shanks. So he made his ablution, and Bilal (ﷺ) pronounced the call for prayer (Adhan). I kept following the movement of his (Bilal's) face to the right and to the left when he recited: 'Come to the prayer; come to the success.' Then a spear was fixed (as a Sutrah) in front of Messenger of Allah (ﷺ) who then stepped forward and led the prayer. Dogs and donkeys passed in front of him (beyond the spear) and no one prevented them from doing so.\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: The Excellence of Wearing White Clothes and the Permissibility of Wearing Red, Green, Yellow and Black Clothes Made from Cotton and Linen but not Silk",
+        "narrator": "Abu Juhaifah Wahb bin 'Abdullah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "3",
+        "arabic": "كتــــاب اللباس",
+        "english": "The Book of Dress"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 781",
+      "inBookRef": "Book 3, Hadith 4",
+      "gradeArabic": ""
+    },
+    {
+      "id": 782,
+      "hadithNumber": "782",
+      "chapterId": "3",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبى رمثة رفاعة التيمى رضى الله عنه قال‏:‏ رأيت رسول الله صلى الله عليه وسلم وعليه ثوبان أخضران‏.‏((رواه أبو داود والترمذي))",
+        "heading": "- باب استحباب الثوب الأبيض وجواز الأحمر والأخضر والأصفر والأسود وجوازه من قطن وكتان وشعر وصوف وغيرها إلا الحرير"
+      },
+      "english": {
+        "hadith": "I saw the Messenger of Allah (ﷺ) wearing two green garments.\n[Abu Dawud and At- Tirmidhi].",
+        "heading": "Chapter: The Excellence of Wearing White Clothes and the Permissibility of Wearing Red, Green, Yellow and Black Clothes Made from Cotton and Linen but not Silk",
+        "narrator": "Abu Rimthah Rifa'ah At-Taimi (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "3",
+        "arabic": "كتــــاب اللباس",
+        "english": "The Book of Dress"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 782",
+      "inBookRef": "Book 3, Hadith 5",
+      "gradeArabic": ""
+    },
+    {
+      "id": 783,
+      "hadithNumber": "783",
+      "chapterId": "3",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن جابر رضى الله عنه ، أن رسول الله صلى الله عليه وسلم دخل يوم فتح مكة وعليه عمامة سوداء‏.‏‏‏((رواه مسلم))‏",
+        "heading": "- باب استحباب الثوب الأبيض وجواز الأحمر والأخضر والأصفر والأسود وجوازه من قطن وكتان وشعر وصوف وغيرها إلا الحرير"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) entered Makkah on the day of its conquest and he was wearing a black turban.\n[Muslim].",
+        "heading": "Chapter: The Excellence of Wearing White Clothes and the Permissibility of Wearing Red, Green, Yellow and Black Clothes Made from Cotton and Linen but not Silk",
+        "narrator": "Jabir (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "3",
+        "arabic": "كتــــاب اللباس",
+        "english": "The Book of Dress"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 783",
+      "inBookRef": "Book 3, Hadith 6",
+      "gradeArabic": ""
+    },
+    {
+      "id": 784,
+      "hadithNumber": "784",
+      "chapterId": "3",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبى سعيد عمرو بن حريث رضى الله عنه قال‏:‏ كأني انظر إلى رسول الله صلى الله عليه وسلم وعليه عمامة سوداء، قد أرخى طرفيها بين كتفيه‏.‏‏‏((رواه مسلم))‏ ‏ وفى رواية له ‏:‏ أن رسول الله صلى الله عليه وسلم خطب الناس، وعليه عمامة سوداء‏.",
+        "heading": "- باب استحباب الثوب الأبيض وجواز الأحمر والأخضر والأصفر والأسود وجوازه من قطن وكتان وشعر وصوف وغيرها إلا الحرير"
+      },
+      "english": {
+        "hadith": "It was as if I am seeing the Messenger of Allah (ﷺ) wearing a black turban and both ends of it are falling over his shoulders.\n[Muslim].\nAnother narration is: The Messenger of Allah (ﷺ) was delivering a Khutbah wearing a black turban.",
+        "heading": "Chapter: The Excellence of Wearing White Clothes and the Permissibility of Wearing Red, Green, Yellow and Black Clothes Made from Cotton and Linen but not Silk",
+        "narrator": "Abu Sa'id 'Amr bin Huraith (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "3",
+        "arabic": "كتــــاب اللباس",
+        "english": "The Book of Dress"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 784",
+      "inBookRef": "Book 3, Hadith 7",
+      "gradeArabic": ""
+    },
+    {
+      "id": 785,
+      "hadithNumber": "785",
+      "chapterId": "3",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عائشة رضى الله عنها قالت‏:‏ كفن رسول الله صلى الله عليه وسلم في ثلاثة أثواب بيض سحولية من كرسف، ليس فيها قميص ولا عمامة‏.((متفق عليه)) ‏ ‏",
+        "heading": "- باب استحباب الثوب الأبيض وجواز الأحمر والأخضر والأصفر والأسود وجوازه من قطن وكتان وشعر وصوف وغيرها إلا الحرير"
+      },
+      "english": {
+        "hadith": "The body of Messenger of Allah (ﷺ) was shrouded in three white Yemeni cotton garments, among which was neither a gown nor a turban.\n[Al- Bukhari and Muslim].",
+        "heading": "Chapter: The Excellence of Wearing White Clothes and the Permissibility of Wearing Red, Green, Yellow and Black Clothes Made from Cotton and Linen but not Silk",
+        "narrator": "'Aishah (May Allah be pleased with her) reported:"
+      },
+      "chapter": {
+        "number": "3",
+        "arabic": "كتــــاب اللباس",
+        "english": "The Book of Dress"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 785",
+      "inBookRef": "Book 3, Hadith 8",
+      "gradeArabic": ""
+    },
+    {
+      "id": 786,
+      "hadithNumber": "786",
+      "chapterId": "3",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنها قالت‏:‏ خرج رسول الله صلى الله عليه وسلم ذات غداة، وعليه مرط مرحل من شعر أسود‏.‏‏‏((رواه مسلم))‏",
+        "heading": "- باب استحباب الثوب الأبيض وجواز الأحمر والأخضر والأصفر والأسود وجوازه من قطن وكتان وشعر وصوف وغيرها إلا الحرير"
+      },
+      "english": {
+        "hadith": "One morning the Messenger of Allah (ﷺ) went out wearing a black blanket made of a camel or sheep's black hair with patterns of camel's bags upon it.\n[Muslim].",
+        "heading": "Chapter: The Excellence of Wearing White Clothes and the Permissibility of Wearing Red, Green, Yellow and Black Clothes Made from Cotton and Linen but not Silk",
+        "narrator": "'Aishah (May Allah be pleased with her) reported:"
+      },
+      "chapter": {
+        "number": "3",
+        "arabic": "كتــــاب اللباس",
+        "english": "The Book of Dress"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 786",
+      "inBookRef": "Book 3, Hadith 9",
+      "gradeArabic": ""
+    },
+    {
+      "id": 787,
+      "hadithNumber": "787",
+      "chapterId": "3",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن المغيرة بن شعبة رضى الله عنه قال‏:‏ كنت مع رسول الله صلى الله عليه وسلم ذات ليلة في مسير، فقال لي‏:‏ ‏\"‏أمعك ماء‏\"‏ ‏؟‏ قلت‏:‏ نعم، فنزل عن راحلته فمشى حتى توارى في سواد الليل ثم جاء فأفرغت علي من الإداواة، فغسل وجهه وعليه جبة من صوف،فلم يستطع أن يخرج ذراعيه منها حتى أخرجهما من أسفل الجبة، فغسل ذراعيه ومسح برأسه، ثم أهويت لأنزع خفيه فقال‏:‏‏\"‏دعهما فإني أدخلتهما طاهرتين‏\"‏ ومسح عليهما‏.‏((متفق عليه))\nوفى رواية‏:‏وعليه جبة شامية ضيقة الكمين‏.‏ وفى رواية‏:‏ أن هذه القضية كانت في غزوة تبوك‏.‏",
+        "heading": "- باب استحباب الثوب الأبيض وجواز الأحمر والأخضر والأصفر والأسود وجوازه من قطن وكتان وشعر وصوف وغيرها إلا الحرير"
+      },
+      "english": {
+        "hadith": "I was with the Messenger of Allah (ﷺ) in a journey one night, and he asked me, \"Do you have any water with you?\" I said, \"Yes.\" So he dismounted from his riding camel and walked away (to answer the call of nature) until he disappeared in the darkness. When he returned, I poured out some water from a vessel and he washed his face. He was wearing a long woolen cloak and could not take out his forearms from his sleeves, so he brought them out from below the cloak and then washed them, and then passed his (wet) hands over his head. I stretched out my hand to take off his Khuff (leather socks), but he said, \"Leave them. I put them on after performing Wudu',\" and he passed his (wet) hands over them.\n[Al-Bukhari and Muslim].\nAnother narration is: The Messenger of Allah (ﷺ) was wearing a Syrian cloak with tight sleeves.\nAnother narration is: This incident took place during the battle of Tabuk.",
+        "heading": "Chapter: The Excellence of Wearing White Clothes and the Permissibility of Wearing Red, Green, Yellow and Black Clothes Made from Cotton and Linen but not Silk",
+        "narrator": "Al-Mughirah bin Shu'bah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "3",
+        "arabic": "كتــــاب اللباس",
+        "english": "The Book of Dress"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 787",
+      "inBookRef": "Book 3, Hadith 10",
+      "gradeArabic": ""
+    },
+    {
+      "id": 788,
+      "hadithNumber": "788",
+      "chapterId": "3",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن أم سلمة رضى الله عنها قالت‏:‏ كان أحب الثياب إلى رسول الله صلى الله عليه وسلم القميص‏.‏((رواه أبو داود والترمذي))",
+        "heading": "- باب استحباب القميص"
+      },
+      "english": {
+        "hadith": "Out of all garments, the Messenger of Allah (ﷺ) liked the Qamees the best.\n[Abu Dawud and At-Tirmidhi ].\nEditor's note: The Qamees is a modest, traditional outfit thought to resemble what is now referred to as a thawb.",
+        "heading": "Chapter: The Excellence of the Qamees",
+        "narrator": "Umm Salamah (May Allah be pleased with her) reported:"
+      },
+      "chapter": {
+        "number": "3",
+        "arabic": "كتــــاب اللباس",
+        "english": "The Book of Dress"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 788",
+      "inBookRef": "Book 3, Hadith 11",
+      "gradeArabic": ""
+    },
+    {
+      "id": 789,
+      "hadithNumber": "789",
+      "chapterId": "3",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن أسماء بنت يزيد الأنصارية رضى الله عنها قالت‏:‏ كان كم قميص رسول الله صلى الله عليه وسلم إلى الرسغ.‏((رواه أبو داود والترمذي))",
+        "heading": "- باب صفة طول القميص والكم والإزار وطرف العمامة وتحريم إسبال شئ من ذلك على سبيل الخيلاء وكراهته من غير خيلاء"
+      },
+      "english": {
+        "hadith": "The sleeves of the Messenger of Allah (ﷺ)'s Qamees reached down to his wrists.\n[Abu Dawud and At-Tirmidhi].",
+        "heading": "Chapter: The Description of the Length of the Qamees' Sleeves, the End of the Turban, and Prohibition of Wearing Long Garments Out of Pride and Undesirability of Wearing Them Without Pride",
+        "narrator": "Asma' bint Yazid (May Allah be pleased with her) reported:"
+      },
+      "chapter": {
+        "number": "3",
+        "arabic": "كتــــاب اللباس",
+        "english": "The Book of Dress"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 789",
+      "inBookRef": "Book 3, Hadith 12",
+      "gradeArabic": ""
+    },
+    {
+      "id": 790,
+      "hadithNumber": "790",
+      "chapterId": "3",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن عمر رضى الله عنهما أن النبي صلى الله عليه وسلم قال‏:‏ ‏\"‏من جر ثوبه خيلاء لم ينظر الله إليه يوم القيامة‏\"‏ فقال أبو بكر‏:‏ يا رسول الله إن إزاري يسترخي إلى أن أتعاهده، فقال له رسول الله صلى الله عليه وسلم‏:‏ ‏\"‏إنك لست ممن يفعله خيلاء‏\"‏‏.‏‏‏((‏رواه البخارى‏)‏‏)‏‏",
+        "heading": "- باب صفة طول القميص والكم والإزار وطرف العمامة وتحريم إسبال شئ من ذلك على سبيل الخيلاء وكراهته من غير خيلاء"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"Whoever allows his lower garment to drag out of vanity will find that Allah will not look at him on the Day of Resurrection.\" On this Abu Bakr (May Allah be pleased with him) replied: \"O Messenger of Allah! My lower garment keeps sliding down though I take care to pull it and wrap it.\" The Messenger of Allah (ﷺ) said, \"You are not of those who do it out of vanity.\"\n[Al- Bukhari].",
+        "heading": "Chapter: The Description of the Length of the Qamees' Sleeves, the End of the Turban, and Prohibition of Wearing Long Garments Out of Pride and Undesirability of Wearing Them Without Pride",
+        "narrator": "Ibn 'Umar (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "3",
+        "arabic": "كتــــاب اللباس",
+        "english": "The Book of Dress"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 790",
+      "inBookRef": "Book 3, Hadith 13",
+      "gradeArabic": ""
+    },
+    {
+      "id": 791,
+      "hadithNumber": "791",
+      "chapterId": "3",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبى هريرة رضى الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏لا ينظر الله يوم القيامة إلى من جر إزاره بطراً‏\"‏.‏((متفق عليه))",
+        "heading": "- باب صفة طول القميص والكم والإزار وطرف العمامة وتحريم إسبال شئ من ذلك على سبيل الخيلاء وكراهته من غير خيلاء"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"On the Day of Resurrection, Allah will not look at him who trails his lower garment out of pride.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: The Description of the Length of the Qamees' Sleeves, the End of the Turban, and Prohibition of Wearing Long Garments Out of Pride and Undesirability of Wearing Them Without Pride",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "3",
+        "arabic": "كتــــاب اللباس",
+        "english": "The Book of Dress"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 791",
+      "inBookRef": "Book 3, Hadith 14",
+      "gradeArabic": ""
+    },
+    {
+      "id": 792,
+      "hadithNumber": "792",
+      "chapterId": "3",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه عن النبي صلى الله عليه وسلم قال‏:‏ ‏ \"‏ما أسفل من الكعبين من الإزار ففي النار‏\"‏.‏‏‏((‏رواه البخارى‏)‏‏)‏‏",
+        "heading": "- باب صفة طول القميص والكم والإزار وطرف العمامة وتحريم إسبال شئ من ذلك على سبيل الخيلاء وكراهته من غير خيلاء"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"What is below the ankles of a lower garment is condemned to the Fire (Hell).\"\n[Al-Bukhari].",
+        "heading": "Chapter: The Description of the Length of the Qamees' Sleeves, the End of the Turban, and Prohibition of Wearing Long Garments Out of Pride and Undesirability of Wearing Them Without Pride",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "3",
+        "arabic": "كتــــاب اللباس",
+        "english": "The Book of Dress"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 792",
+      "inBookRef": "Book 3, Hadith 15",
+      "gradeArabic": ""
+    },
+    {
+      "id": 793,
+      "hadithNumber": "793",
+      "chapterId": "3",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبى ذر رضى الله عنه عن النبي صلى الله عليه وسلم قال‏:‏ ‏\"‏ثلاثة لا يكلمهم الله يوم القيامة، ولا ينظر إليهم ، ولا يزكيهم، ولهم عذاب أليم‏\"‏ قال‏:‏ فقرأها رسول الله صلى الله عليه وسلم ثلاث مرار‏.‏ قال أبو ذر ‏:‏ خابوا وخسروا ‍ من هم يا رسول الله ‏؟‏ قال‏:‏ ‏\"‏المسبل، والمنان، والمنفق سلعته بالحلف الكاذب‏\"‏‏‏‏.‏ وفى رواية له‏:‏ ‏\"‏المسبل إزاره‏\"‏‏‏.((رواه مسلم))‏",
+        "heading": "- باب صفة طول القميص والكم والإزار وطرف العمامة وتحريم إسبال شئ من ذلك على سبيل الخيلاء وكراهته من غير خيلاء"
+      },
+      "english": {
+        "hadith": "I heard the Prophet (ﷺ) saying, \"There are three to whom Allah will neither speak on the Day of Resurrection nor will look at them nor purify them (i.e., of their sins), and they will be severely tormented.\" When he repeated this (statement) thrice, Abu Dharr (May Allah be pleased with him) said: \"They are doomed and destroyed! (But) who are they, O Messenger of Allah (ﷺ)?\" He said, \"One whose lower garment trails, one who boasts of kindness shown to another; and one who promotes sale of his business by taking false oaths.\"\n[Muslim].",
+        "heading": "Chapter: The Description of the Length of the Qamees' Sleeves, the End of the Turban, and Prohibition of Wearing Long Garments Out of Pride and Undesirability of Wearing Them Without Pride",
+        "narrator": "Abu Dharr (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "3",
+        "arabic": "كتــــاب اللباس",
+        "english": "The Book of Dress"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 793",
+      "inBookRef": "Book 3, Hadith 16",
+      "gradeArabic": ""
+    },
+    {
+      "id": 794,
+      "hadithNumber": "794",
+      "chapterId": "3",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن عمر رضى الله عنهما ، عن النبي صلى الله عليه وسلم قال‏:‏ ‏ \"‏الإسبال من الإزار، والقميص، والعمامة؛ من جر شيئاً خيلاء لم ينظر الله إليه يوم القيامة‏\"‏‏‏‏.‏((رواه أبو داود والنسائي))",
+        "heading": "- باب صفة طول القميص والكم والإزار وطرف العمامة وتحريم إسبال شئ من ذلك على سبيل الخيلاء وكراهته من غير خيلاء"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"On the Day of Resurrection, Allah will not look at one who trails his lower garment, Qamees or turban arrogantly.\"\n[Abu Dawud and An- Nasa'i].",
+        "heading": "Chapter: The Description of the Length of the Qamees' Sleeves, the End of the Turban, and Prohibition of Wearing Long Garments Out of Pride and Undesirability of Wearing Them Without Pride",
+        "narrator": "Ibn 'Umar (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "3",
+        "arabic": "كتــــاب اللباس",
+        "english": "The Book of Dress"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 794",
+      "inBookRef": "Book 3, Hadith 17",
+      "gradeArabic": ""
+    },
+    {
+      "id": 795,
+      "hadithNumber": "795",
+      "chapterId": "3",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبى جرى جابر بن سليم رضى الله عنه قال‏:‏ رأيت رجلا يصدر الناس عن رأيه ؛ لا يقول شيئاً إلا صدروا عنه؛ قلت‏:‏ من هذا قالوا‏:‏ رسول الله صلى الله عليه وسلم‏.‏قلت‏:‏ عليك السلام يا رسول الله - مرتين- قال‏:‏ ‏\"‏لا تقل عليك السلام، عليك السلام تحية الموتى -قلت ‏:‏ السلام عليك‏\"‏ قال‏:‏ قلت‏:‏ أنت رسول الله ‏؟‏ قال‏:‏ ‏\"‏أنا رسول الله إذا أصابك ضر فدعوته كشفه عنك،وإذا أصابك عام سنة فدعوته أنبتها لك، وإذا كنت بأرض قفر أو فلاة، فضلت راحلتك، فدعوته ردها عليك‏\"‏ قال‏:‏ قلت‏:‏ اعهد إلى‏.‏ قال‏:‏ ‏\"‏لا تسبن أحداً‏\"‏ قال‏:‏ فما سببت بعده حراً، ولا عبداً، ولا بعيراً، ولا شاة ‏\"‏ولا تحقرن من المعروف شيئاً، وأن تكلم أخاك وأنت منبسط إليه وجهك؛ إن ذلك من المعروف‏.‏ وارفع إزارك إلى نصف الساق، فإن أبيت فإلى الكعبين، وإياك وإسبال الإزار فإنها من المخيلة وإن الله لا يحب المخيلة، وإن امرؤا شتمك وعيرك، بما يعلم فيك فلا تعيره بما تعلم فيه، فإنما وبال ذلك عليه‏\"‏.‏((رواه أبو داود والترمذي))",
+        "heading": "- باب صفة طول القميص والكم والإزار وطرف العمامة وتحريم إسبال شئ من ذلك على سبيل الخيلاء وكراهته من غير خيلاء"
+      },
+      "english": {
+        "hadith": "I noticed a man whose opinion was followed by everyone, and no one acted contrary to what he said. I asked who he was, and I was informed that he was the Messenger of Allah (ﷺ). I said to him twice: \"Alaikas- salam ya Rasul-Allah (May Allah render you safe).\" He said, \"Do not say: 'Alaikas-salamu.' This is the salutation to the dead (during the time of Jahiliyyah). Say, instead: 'As-salamu 'alaika (May Allah render you safe).\"' I asked: \"Are you the Messenger of Allah?\" He replied, \"(Yes) I am the Messenger of Allah, The One Who (Allah) will remove your affliction when you are in trouble and call upon Him, Who will cause food to grow for you when you are famine-stricken and call upon Him, and Who will restore to you your lost riding animal in the desert when you call upon Him.\" I said to him: \"Give me instructions (to act upon).\" He (ﷺ) said, \"Do not abuse anyone.\" (Since then I have never abused anyone, neither a freeman, nor a slave, nor a camel, nor a sheep). He (ﷺ) continued, \"Do not hold in contempt even an insignificant act of goodness because even talking to your brother with a cheerful countenance is an act of goodness. Hold up your lower garment half way to the leg, and at least above the ankles; for trailing it is arrogance, and Allah dislikes pride. And if a man attributes to you bad things he knows you possess, do not attribute to him bad things that you know he has for he will assume the evil consequences of his abuse.\"\n[Abu Dawud and At-Tirmidhi].",
+        "heading": "Chapter: The Description of the Length of the Qamees' Sleeves, the End of the Turban, and Prohibition of Wearing Long Garments Out of Pride and Undesirability of Wearing Them Without Pride",
+        "narrator": "Abu Juraiy Jabir bin Sulaim (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "3",
+        "arabic": "كتــــاب اللباس",
+        "english": "The Book of Dress"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 795",
+      "inBookRef": "Book 3, Hadith 18",
+      "gradeArabic": ""
+    },
+    {
+      "id": 796,
+      "hadithNumber": "796",
+      "chapterId": "3",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبى هريرة رضى الله عنه قال‏:‏ بينما رجل يصلى مسبل إزاره، قال له رسول الله صلى الله عليه وسلم‏:‏ ‏\"‏اذهب فتوضأ‏\"‏ فذهب فتوضأ، ثم جاء فقال ‏:‏‏\"‏ اذهب فتوضأ‏\"‏ فقال رجل يا رسول الله ما لك أمرته أن يتوضأ ثم سكت عنه‏؟‏ قال‏:‏ ‏\"‏إنه كان يصلى وهو مسبل إزاره، وإن الله لا يقبل صلاة رجل مسبل‏\"‏‏.‏((رواه أبو داود))",
+        "heading": "- باب صفة طول القميص والكم والإزار وطرف العمامة وتحريم إسبال شئ من ذلك على سبيل الخيلاء وكراهته من غير خيلاء"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said to a man who was performing Salah while his lower garment was trailing, \"Go and perform your Wudu' again.\" The man went and came back having performed it. The Messenger of Allah (ﷺ) said (again), \"Go and perform your Wudu'.\" Someone present said to the Messenger of Allah (ﷺ): \"O Messenger of Allah! You ask him to perform his Wudu' and then you kept silent (without saying the reason for it).\" He (ﷺ) said, \"He performed Salah while his lower garment was below his ankles. Allah does not accept the Salah of a man who trails his lower garment.\"\n[Abu Dawud].",
+        "heading": "Chapter: The Description of the Length of the Qamees' Sleeves, the End of the Turban, and Prohibition of Wearing Long Garments Out of Pride and Undesirability of Wearing Them Without Pride",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "3",
+        "arabic": "كتــــاب اللباس",
+        "english": "The Book of Dress"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 796",
+      "inBookRef": "Book 3, Hadith 19",
+      "gradeArabic": ""
+    },
+    {
+      "id": 797,
+      "hadithNumber": "797",
+      "chapterId": "3",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن قيس بن بشر التغلبى قال‏:‏ أخبرني أبى - وكان جليساً لأبى الدرداء-قال‏:‏ كان بدمشق رجل من أصحاب النبي صلى الله عليه وسلم يقال له سهل بن الحنظلية، وكان رجلاً متوحداً قلما يجالس الناس، إنما هو في صلاة ، فإذا فرغ فإنما هو تسبيح وتكبير حتى يأتى أهله، فمر بنا ونحن عند أبى الدرداء فقال أبو الدرداء‏:‏ كلمةً تنفعنا ولا تضرك‏.‏ قال‏:‏ بعث رسول الله صلى الله عليه وسلم سرية فقدمت ، فجاء رجل منهم فجلس في المجلس الذي يجلس فيه رسول الله صلى الله عليه وسلم ، فقال لرجل إلى جنبه‏:‏ لو رأيتنا حين التقينا نحن والعدو،فحمل فلان وطعن، فقال‏:‏ خذها منى،وأنا الغلام الغفارى، كيف ترى في قوله‏؟‏ قال‏:‏ ما أراه إلا قد بطل أجره‏.‏ فسمع بذلك آخر فقال‏:‏ ما أرى بذلك بأساً ، فتنازعا حتى سمع رسول الله صلى الله عليه وسلم فقال‏:‏ ‏\"‏سبحان الله‏؟‏لا بأس أن يؤجر ويحمد‏\"‏ فرأيت أبا الدرداء سر بذلك، وجعل يرفع رأسه إليه ويقول‏:‏ أنت سمعت ذلك من رسول الله صلى الله عليه وسلم ‍‍‍‍‍‍‏؟‏ فيقول‏:‏ نعم‏.‏ فما زال يعيد عليه حتى إني لأقول ليبركن على ركبتيه‏.‏ قال‏:‏ فمر بنا يوماً آخر، فقال له الدرداء‏:‏ كلمة تنفعنا ولا تضرك، قال‏:‏ قال لنا رسول الله صلى الله عليه وسلم‏:‏ ‏\"‏المنفق على الخير كالباسط يده بالصدقة ولا يقبضها‏\"‏‏.‏ثم مر بنا يوماً آخر، فقال له أبو الدرداء‏:‏ كلمة تنفعنا ولا تضرك، قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ ‏:‏‏\"‏نعم الرجل خريم الأسدى ‍‏!‏ لولا طول جمته وإسبال إزاره ‏!‏‏:‏ فبلغ خريما، فجعل، فأخذ شفرة فقطع بها جمته إلى أذنيه ، ورفع إزاره إلى أنصاف ساقية‏.‏ ثم مر بنا يوماً آخر فقال له أبو الدرداء‏:‏ كلمةً تنفعنا ولا تضرك، قال‏:‏ سمعت رسول الله صلى الله عليه وسلم يقول‏:‏ ‏\"‏إنكم قادمون على إخوانكم، فأصلحوا رحالكم، وأصلحوا لباسكم حتى تكونوا كأنكم شامة في الناس، فإن الله لا يحب الفحش ولا التفحش‏\"‏‏.‏((رواه أبو داود))",
+        "heading": "- باب صفة طول القميص والكم والإزار وطرف العمامة وتحريم إسبال شئ من ذلك على سبيل الخيلاء وكراهته من غير خيلاء"
+      },
+      "english": {
+        "hadith": "There was a man in Damascus who was a Companion of the Messenger of Allah (ﷺ). He was called Ibn Al-Hanzaliyyah. He was a lonesome person and would rarely spend some time in the company of people. He would spend most of his time performing Salah and when he finished, he would engage himself in Tasbih (Subhan-Allah) and Takbir (Allahu Akbar), until he would go home. He passed by us one day when we were sitting with Abud-Darda' (May Allah be pleased with him). The latter said to him: \"Tell us something which will benefit for us and will not harm you.\" He said: \"The Messenger of Allah (ﷺ) sent a detachment. When they returned, one of them came to the assemblage in which the Messenger of Allah (ﷺ) was present and said to his neighbor during the conversation: 'I wish you had seen us when we encountered the enemy. So-and-so (a believer) took up his spear, struck and said: Take this from me and I am the Ghifari boy. Now what do you think of this?' The neighbor said: 'I think that he lost his reward because of boasting.' He said: 'I see no harm in it.' They began to exchange arguments till the Messenger of Allah (ﷺ) heard them and said, 'Subhan-Allah (Allah is free from every imperfection). He would be rewarded (in the Hereafter) and praised (in this world)'. I noticed that Abud-Darda' (May Allah be pleased with him) felt a great pleasure at this remark and, raising his head began to repeat: \"Have you heard the Messenger of Allah (ﷺ) say this!\" Ibn Al-Hanzaliyyah (May Allah be pleased with him) continued responding until I asked Abud-Darda' (May Allah be pleased with him) not to annoy him.\nIbn Al-Hanzaliyyah (May Allah be pleased with him) happened to pass by us another day and Abud-Darda' said to him: \"Tell us something which will benefit us and will not harm you.\" He said: \"The Messenger of Allah (ﷺ) told us, 'He who spends to purchase a horse (for Jihad) is like one who extends his hand for spending out of charity without withholding it.\"'\nHe passed by us another day and Abud-Darda' (May Allah be pleased with him) said to him: \"Tell us something which might benefit us, and will not harm you.\" He said: \"The Messenger of Allah (ﷺ) once said, 'Khuraim Al-Usaidi is an excellent man were it not for his long hair and his lower garment which is hanging down.' When Khuraim heard about what the Prophet had said about him, he trimmed his long hair up to his ears with a knife and raised his lower garment half way to his shanks.\"\nOn another occasion he passed by us and Abud-Darda' (May Allah be pleased with him) said to him: \"Tell us something that will benefit us and will not harm you.\" He said that he heard the Messenger of Allah (ﷺ) say, while coming back from an expedition: \"You are returning to your brothers, so set your saddles and clothes in order so that you look tidy and graceful. Allah hates untidiness.\"\n[Abu Dawud].",
+        "heading": "Chapter: The Description of the Length of the Qamees' Sleeves, the End of the Turban, and Prohibition of Wearing Long Garments Out of Pride and Undesirability of Wearing Them Without Pride",
+        "narrator": "Qais bin Bishr At-Taghlibi reported that his father, who attended the company of 'Abud-Darda' (May Allah be pleased with him) told him:"
+      },
+      "chapter": {
+        "number": "3",
+        "arabic": "كتــــاب اللباس",
+        "english": "The Book of Dress"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 797",
+      "inBookRef": "Book 3, Hadith 20",
+      "gradeArabic": ""
+    },
+    {
+      "id": 798,
+      "hadithNumber": "798",
+      "chapterId": "3",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبى سعيد الخدرى رضى الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ ‏ \"‏إزارة المسلم إلى نصف الساق، ولا حرج -أو لا جناح- فيما بينه وبين الكعبين، فما كان أسفل من الكعبين فهو في النار، ومن جر إزاره بطرا لم ينظر الله إليه‏\"‏‏.((رواه أبو داود))",
+        "heading": "- باب صفة طول القميص والكم والإزار وطرف العمامة وتحريم إسبال شئ من ذلك على سبيل الخيلاء وكراهته من غير خيلاء"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"The lower garment of a believer should be half way below the knees. He is guilty of no sin if they are up to the ankles. That which is below the ankles is in the Fire (of Hell). Allah will not look at one who allows his lower garment to trail out of vanity.\n[Abu Dawud].",
+        "heading": "Chapter: The Description of the Length of the Qamees' Sleeves, the End of the Turban, and Prohibition of Wearing Long Garments Out of Pride and Undesirability of Wearing Them Without Pride",
+        "narrator": "Abu Sa'id Al-Khudri (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "3",
+        "arabic": "كتــــاب اللباس",
+        "english": "The Book of Dress"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 798",
+      "inBookRef": "Book 3, Hadith 21",
+      "gradeArabic": ""
+    },
+    {
+      "id": 799,
+      "hadithNumber": "799",
+      "chapterId": "3",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن عمر رضى الله عنهما قال‏:‏ مررت على رسول الله صلى الله عليه وسلم وفى إزاري استرخاء، فقال‏:‏ ‏\"‏يا عبد الله، ارفع إزارك‏\"‏ فرفعت ثم قال‏:‏ ‏\"‏زد‏\"‏، فزدت، فما زلت أتحراها بعد‏.‏ فقال بعض القوم‏:‏ إلى أين ‏؟‏ فقال‏:‏ إلى أنصاف الساقين‏\"‏‏.‏‏((رواه مسلم))‏",
+        "heading": "- باب صفة طول القميص والكم والإزار وطرف العمامة وتحريم إسبال شئ من ذلك على سبيل الخيلاء وكراهته من غير خيلاء"
+      },
+      "english": {
+        "hadith": "My lower garment was trailing as I passed by the Messenger of Allah (ﷺ) so he said, \"Raise your lower garment, Abdullah.\" I lifted it up and he told me to raise it higher. I complied with his orders and as I was still trying to find the best place (for it), one of the people asked where it should reach and he (ﷺ) replied, \"Half way down the knees.\"\n[Muslim].",
+        "heading": "Chapter: The Description of the Length of the Qamees' Sleeves, the End of the Turban, and Prohibition of Wearing Long Garments Out of Pride and Undesirability of Wearing Them Without Pride",
+        "narrator": "Ibn 'Umar (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "3",
+        "arabic": "كتــــاب اللباس",
+        "english": "The Book of Dress"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 799",
+      "inBookRef": "Book 3, Hadith 22",
+      "gradeArabic": ""
+    },
+    {
+      "id": 800,
+      "hadithNumber": "800",
+      "chapterId": "3",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ من جر ثوبه خيلاء لم ينظر الله إليه يوم القيامة‏\"‏ فقالت أم سلمة‏:‏ فكيف تصنع النساء بذيولهن، قال‏:‏ ‏\"‏يرخين شبراً‏\"‏ قالت‏:‏ ِإذاً تنكشف أقدامهن‏.‏ قال‏:‏ ‏\"‏فيرخينه ذراعاً لا يزدن‏\"‏‏.((رواه أبو داود والترمذي))",
+        "heading": "- باب صفة طول القميص والكم والإزار وطرف العمامة وتحريم إسبال شئ من ذلك على سبيل الخيلاء وكراهته من غير خيلاء"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"On the Day of Resurrection, Allah will not look at the one who trails his lower garment out of arrogance.\" Umm Salamah (May Allah be pleased with her) asked: \"What should women do with the hem of their clothes?\" He (ﷺ) said, \"They might lower them a hand's span.\" She said: \"But their feet would still remain exposed.\" He said, \"Let them lower them equal to arm's length but not more than that.\"\n[Abu Dawud and At-Tirmidhi].",
+        "heading": "Chapter: The Description of the Length of the Qamees' Sleeves, the End of the Turban, and Prohibition of Wearing Long Garments Out of Pride and Undesirability of Wearing Them Without Pride",
+        "narrator": "Ibn 'Umar (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "3",
+        "arabic": "كتــــاب اللباس",
+        "english": "The Book of Dress"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 800",
+      "inBookRef": "Book 3, Hadith 23",
+      "gradeArabic": ""
+    }
+  ]
+}

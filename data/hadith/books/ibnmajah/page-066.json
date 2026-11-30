@@ -1,0 +1,1265 @@
+{
+  "book": {
+    "slug": "ibnmajah",
+    "name": "Sunan Ibn Majah",
+    "arabicName": "سنن ابن ماجه",
+    "languagePair": "arabic_english",
+    "hadithCount": 4345
+  },
+  "page": 66,
+  "perPage": 50,
+  "total": 4345,
+  "totalPages": 87,
+  "hadiths": [
+    {
+      "id": 48592,
+      "hadithNumber": "3249",
+      "chapterId": "28",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا الأَنْصَارِيُّ، حَدَّثَنَا الْمَسْعُودِيُّ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ الْقَاسِمِ بْنِ مُحَمَّدِ بْنِ أَبِي بَكْرٍ الصِّدِّيقِ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ الْحَيَّةُ فَاسِقَةٌ وَالْعَقْرَبُ فَاسِقَةٌ وَالْفَأْرَةُ فَاسِقَةٌ وَالْغُرَابُ فَاسِقٌ ‏\" ‏ ‏.‏ فَقِيلَ لِلْقَاسِمِ أَيُؤْكَلُ الْغُرَابُ قَالَ مَنْ يَأْكُلُهُ بَعْدَ قَوْلِ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ ‏\"‏ فَاسِقٌ ‏\"‏ ‏.‏",
+        "heading": "باب الْغُرَابِ"
+      },
+      "english": {
+        "hadith": "“Snakes are vermin, scorpions are vermin, mice are vermin and crows are vermin.”",
+        "heading": "Chapter: Crows",
+        "narrator": "It was narrated from ‘Aishah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "28",
+        "arabic": "كتاب الصيد",
+        "english": "Chapters on Hunting"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3249",
+      "inBookRef": "Book 28, Hadith 50",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48593,
+      "hadithNumber": "3250",
+      "chapterId": "28",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا الْحُسَيْنُ بْنُ مَهْدِيٍّ، أَنْبَأَنَا عَبْدُ الرَّزَّاقِ، أَنْبَأَنَا عُمَرُ بْنُ زَيْدٍ، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرٍ، قَالَ نَهَى رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ عَنْ أَكْلِ الْهِرَّةِ وَثَمَنِهَا‏.‏",
+        "heading": "باب الْهِرَّةِ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) forbade eating cats and he forbade their price.”",
+        "heading": "Chapter: Cats",
+        "narrator": "It was narrated that Jabir said:"
+      },
+      "chapter": {
+        "number": "28",
+        "arabic": "كتاب الصيد",
+        "english": "Chapters on Hunting"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3250",
+      "inBookRef": "Book 28, Hadith 51",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48594,
+      "hadithNumber": "3251",
+      "chapterId": "29",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَبُو أُسَامَةَ، عَنْ عَوْفٍ، عَنْ زُرَارَةَ بْنِ أَوْفَى، حَدَّثَنِي عَبْدُ اللَّهِ بْنُ سَلاَمٍ، قَالَ لَمَّا قَدِمَ النَّبِيُّ ـ صلى الله عليه وسلم ـ الْمَدِينَةَ انْجَفَلَ النَّاسُ قِبَلَهُ وَقِيلَ قَدْ قَدِمَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ قَدْ قَدِمَ رَسُولُ اللَّهِ قَدْ قَدِمَ رَسُولُ اللَّهِ ‏.‏ ثَلاَثًا فَجِئْتُ فِي النَّاسِ لأَنْظُرَ فَلَمَّا تَبَيَّنْتُ وَجْهَهُ عَرَفْتُ أَنَّ وَجْهَهُ لَيْسَ بِوَجْهِ كَذَّابٍ فَكَانَ أَوَّلَ شَىْءٍ سَمِعْتُهُ تَكَلَّمَ بِهِ أَنْ قَالَ ‏\"‏ يَا أَيُّهَا النَّاسُ أَفْشُوا السَّلاَمَ وَأَطْعِمُوا الطَّعَامَ وَصِلُوا الأَرْحَامَ وَصَلُّوا بِاللَّيْلِ وَالنَّاسُ نِيَامٌ تَدْخُلُوا الْجَنَّةَ بِسَلاَمٍ ‏\"‏ ‏.‏",
+        "heading": "باب إِطْعَامِ الطَّعَامِ"
+      },
+      "english": {
+        "hadith": "“When the Prophet (ﷺ) came to Al-Madinah, the people rushed to meet him, and it was said: ‘The Messenger of Allah (ﷺ) has come! The Messenger of Allah (ﷺ) has come! The Messenger of Allah (ﷺ) has come!’ Three times. I came with the people to see him, and when I saw his face clearly, I knew that his face was not the face of a liar. The first thing I heard him say was when he said: ‘O people! Spread (the greeting of) Salam, feed others, uphold the ties of kinship, and pray during the night when people are sleeping, and you will enter Paradise with Salam.”*",
+        "heading": "Chapter: Feeding others",
+        "narrator": "‘Abdullah bin Salam said:"
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الأطعمة",
+        "english": "Chapters on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3251",
+      "inBookRef": "Book 29, Hadith 1",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48595,
+      "hadithNumber": "3252",
+      "chapterId": "29",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى الأَزْدِيُّ، حَدَّثَنَا حَجَّاجُ بْنُ مُحَمَّدٍ، عَنِ ابْنِ جُرَيْجٍ، قَالَ سُلَيْمَانُ بْنُ مُوسَى حُدِّثْنَا عَنْ نَافِعٍ، أَنَّ عَبْدَ اللَّهِ بْنَ عُمَرَ، كَانَ يَقُولُ إِنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ أَفْشُوا السَّلاَمَ وَأَطْعِمُوا الطَّعَامَ وَكُونُوا إِخْوَانًا كَمَا أَمَرَكُمُ اللَّهُ عَزَّ وَجَلَّ ‏\"‏ ‏.‏",
+        "heading": "باب إِطْعَامِ الطَّعَامِ"
+      },
+      "english": {
+        "hadith": "“Spread (the greeting og) Salam, offer food (to the needy), and be brothers as Allah, the Mighty and Sublime, has honored you.”",
+        "heading": "Chapter: Feeding others",
+        "narrator": "‘Abdullah bin ‘Umar used to say that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الأطعمة",
+        "english": "Chapters on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3252",
+      "inBookRef": "Book 29, Hadith 2",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48596,
+      "hadithNumber": "3253",
+      "chapterId": "29",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ رُمْحٍ، أَنْبَأَنَا اللَّيْثُ بْنُ سَعْدٍ، عَنْ يَزِيدَ بْنِ أَبِي حَبِيبٍ، عَنْ أَبِي الْخَيْرِ، عَنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو، ‏.‏ أَنَّ رَجُلاً، سَأَلَ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ فَقَالَ يَا رَسُولَ اللَّهِ أَىُّ الإِسْلاَمِ خَيْرٌ قَالَ ‏ \"‏ تُطْعِمُ الطَّعَامَ وَتَقْرَأُ السَّلاَمَ عَلَى مَنْ عَرَفْتَ وَمَنْ لَمْ تَعْرِفْ ‏\"‏ ‏.‏",
+        "heading": "باب إِطْعَامِ الطَّعَامِ"
+      },
+      "english": {
+        "hadith": "“O Messenger of Allah, which (aspect) of Islam is the best?” He said: “Offering food (to the needy) and greeting with Salam those whom you know and those whom you do not know.”",
+        "heading": "Chapter: Feeding others",
+        "narrator": "It was narrated from ‘Abdullah bin ‘Amr that a man asked the Messenger of Allah (ﷺ):"
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الأطعمة",
+        "english": "Chapters on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3253",
+      "inBookRef": "Book 29, Hadith 3",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48597,
+      "hadithNumber": "3254",
+      "chapterId": "29",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ الرَّقِّيُّ، حَدَّثَنَا يَحْيَى بْنُ زِيَادٍ الأَسَدِيُّ، أَنْبَأَنَا ابْنُ جُرَيْجٍ، أَنْبَأَنَا أَبُو الزُّبَيْرِ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ طَعَامُ الْوَاحِدِ يَكْفِي الاِثْنَيْنِ وَطَعَامُ الاِثْنَيْنِ يَكْفِي الأَرْبَعَةَ وَطَعَامُ الأَرْبَعَةِ يَكْفِي الثَّمَانِيَةَ ‏\"‏ ‏.‏",
+        "heading": "باب طَعَامُ الْوَاحِدِ يَكْفِي الاِثْنَيْنِ"
+      },
+      "english": {
+        "hadith": "“The food of one person is sufficient for two, the food of two is sufficient for four, and the food for four is sufficient for eight.”",
+        "heading": "Chapter: The food of one is sufficient for two",
+        "narrator": "It was narrated from Jabir bin ‘Abdullah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الأطعمة",
+        "english": "Chapters on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3254",
+      "inBookRef": "Book 29, Hadith 4",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48598,
+      "hadithNumber": "3255",
+      "chapterId": "29",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا الْحَسَنُ بْنُ عَلِيٍّ الْخَلاَّلُ، حَدَّثَنَا الْحَسَنُ بْنُ مُوسَى، حَدَّثَنَا سَعِيدُ بْنُ زَيْدٍ، حَدَّثَنَا عَمْرُو بْنُ دِينَارٍ، قَهْرَمَانُ آلِ الزُّبَيْرِ قَالَ سَمِعْتُ سَالِمَ بْنَ عَبْدِ اللَّهِ بْنِ عُمَرَ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، عُمَرَ بْنِ الْخَطَّابِ قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِنَّ طَعَامَ الْوَاحِدِ يَكْفِي الاِثْنَيْنِ وَإِنَّ طَعَامَ الاِثْنَيْنِ يَكْفِي الثَّلاَثَةَ وَالأَرْبَعَةَ وَإِنَّ طَعَامَ الأَرْبَعَةِ يَكْفِي الْخَمْسَةَ وَالسِّتَّةَ ‏\"‏ ‏.‏",
+        "heading": "باب طَعَامُ الْوَاحِدِ يَكْفِي الاِثْنَيْنِ"
+      },
+      "english": {
+        "hadith": "“The food of one is sufficient for two, and the food of two is sufficient for three or four, and the food of four is sufficient for five or six.’”",
+        "heading": "Chapter: The food of one is sufficient for two",
+        "narrator": "It was narrated from ‘Umar bin Khattab that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الأطعمة",
+        "english": "Chapters on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3255",
+      "inBookRef": "Book 29, Hadith 5",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48599,
+      "hadithNumber": "3256",
+      "chapterId": "29",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَفَّانُ، ح وَحَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، قَالاَ حَدَّثَنَا شُعْبَةُ، عَنْ عَدِيِّ بْنِ ثَابِتٍ، عَنْ أَبِي حَازِمٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ الْمُؤْمِنُ يَأْكُلُ فِي مِعًى وَاحِدٍ وَالْكَافِرُ يَأْكُلُ فِي سَبْعَةِ أَمْعَاءٍ ‏\"‏ ‏.‏",
+        "heading": "باب الْمُؤْمِنُ يَأْكُلُ فِي مِعًى وَاحِدٍ وَالْكَافِرُ يَأْكُلُ فِي سَبْعَةِ أَمْعَاءٍ"
+      },
+      "english": {
+        "hadith": "“The believer eats with one intestine and the disbeliever eats with seven intestines.’”",
+        "heading": "Chapter: The believer eats with one intestine and the disbeliever eats with seven intestines",
+        "narrator": "It was narrated from Abu Hurairah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الأطعمة",
+        "english": "Chapters on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3256",
+      "inBookRef": "Book 29, Hadith 6",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48600,
+      "hadithNumber": "3257",
+      "chapterId": "29",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ نُمَيْرٍ، عَنْ عُبَيْدِ اللَّهِ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ الْكَافِرُ يَأْكُلُ فِي سَبْعَةِ أَمْعَاءٍ وَالْمُؤْمِنُ يَأْكُلُ فِي مِعًى وَاحِدٍ ‏\"‏ ‏.‏",
+        "heading": "باب الْمُؤْمِنُ يَأْكُلُ فِي مِعًى وَاحِدٍ وَالْكَافِرُ يَأْكُلُ فِي سَبْعَةِ أَمْعَاءٍ"
+      },
+      "english": {
+        "hadith": "“The disbeliever eats with seven intestines and the believer eats with one intestine.”",
+        "heading": "Chapter: The believer eats with one intestine and the disbeliever eats with seven intestines",
+        "narrator": "It was narrated from Ibn ‘Umar that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الأطعمة",
+        "english": "Chapters on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3257",
+      "inBookRef": "Book 29, Hadith 7",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48601,
+      "hadithNumber": "3258",
+      "chapterId": "29",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا أَبُو أُسَامَةَ، عَنْ بُرَيْدِ بْنِ عَبْدِ اللَّهِ، عَنْ جَدِّهِ أَبِي بُرْدَةَ، عَنْ أَبِي مُوسَى، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ الْمُؤْمِنُ يَأْكُلُ فِي مِعًى وَاحِدٍ وَالْكَافِرُ يَأْكُلُ فِي سَبْعَةِ أَمْعَاءٍ ‏\"‏ ‏.‏",
+        "heading": "باب الْمُؤْمِنُ يَأْكُلُ فِي مِعًى وَاحِدٍ وَالْكَافِرُ يَأْكُلُ فِي سَبْعَةِ أَمْعَاءٍ"
+      },
+      "english": {
+        "hadith": "“The believer eats with one intestine and the disbeliever eats with seven intestines.”",
+        "heading": "Chapter: The believer eats with one intestine and the disbeliever eats with seven intestines",
+        "narrator": "It was narrated from Abu Musa that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الأطعمة",
+        "english": "Chapters on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3258",
+      "inBookRef": "Book 29, Hadith 8",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48602,
+      "hadithNumber": "3259",
+      "chapterId": "29",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ، حَدَّثَنَا سُفْيَانُ، عَنِ الأَعْمَشِ، عَنْ أَبِي حَازِمٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ مَا عَابَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ طَعَامًا قَطُّ إِنْ رَضِيَهُ أَكَلَهُ وَإِلاَّ تَرَكَهُ ‏.‏\nحَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، عَنِ الأَعْمَشِ، عَنْ أَبِي يَحْيَى، عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ مِثْلَهُ ‏.‏ قَالَ أَبُو بَكْرٍ نُخَالِفُ فِيهِ يَقُولُونَ عَنْ أَبِي حَازِمٍ ‏.‏",
+        "heading": "باب النَّهْىِ أَنْ يُعَابَ الطَّعَامُ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) never criticized any food. If it pleased him, he would eat it and if it did not he would leave it.”\nAnother chain reports the same.",
+        "heading": "Chapter: The prohibition of criticizing food",
+        "narrator": "It was narrated from Abu Hazim that Abu Hurairah said:"
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الأطعمة",
+        "english": "Chapters on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3259",
+      "inBookRef": "Book 29, Hadith 9",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48603,
+      "hadithNumber": "3260",
+      "chapterId": "29",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا جُبَارَةُ بْنُ الْمُغَلِّسِ، حَدَّثَنَا كَثِيرُ بْنُ سُلَيْمٍ، سَمِعْتُ أَنَسَ بْنَ مَالِكٍ، يَقُولُ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ مَنْ أَحَبَّ أَنْ يُكْثِرَ اللَّهُ خَيْرَ بَيْتِهِ فَلْيَتَوَضَّأْ إِذَا حَضَرَ غَدَاؤُهُ وَإِذَا رُفِعَ ‏\"‏ ‏.‏",
+        "heading": "باب الْوُضُوءِ عِنْدَ الطَّعَامِ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) said: ‘Whoever would like Allah to increase the goodness of his house, should perform ablution (wash hands) when his breakfast is brought to him and when it is taken away.’”",
+        "heading": "Chapter: Ablution (washing hands) when eating",
+        "narrator": "Kathir bin Sulaim narrated that he heard Anas bin Malik say:"
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الأطعمة",
+        "english": "Chapters on Food"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3260",
+      "inBookRef": "Book 29, Hadith 10",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48604,
+      "hadithNumber": "3261",
+      "chapterId": "29",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا جَعْفَرُ بْنُ مُسَافِرٍ، حَدَّثَنَا صَاعِدُ بْنُ عُبَيْدٍ الْجَزَرِيُّ، حَدَّثَنَا زُهَيْرُ بْنُ مُعَاوِيَةَ، حَدَّثَنَا مُحَمَّدُ بْنُ جُحَادَةَ، حَدَّثَنَا عَمْرُو بْنُ دِينَارٍ الْمَكِّيُّ، عَنْ عَطَاءِ بْنِ يَسَارٍ، عَنْ أَبِي هُرَيْرَةَ، عَنْ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ أَنَّهُ خَرَجَ مِنَ الْغَائِطِ فَأُتِيَ بِطَعَامٍ فَقَالَ رَجُلٌ يَا رَسُولَ اللَّهِ أَلاَ آتِيكَ بِوَضُوءٍ قَالَ ‏ \"‏ أُرِيدُ الصَّلاَةَ ‏\"‏ ‏.‏",
+        "heading": "باب الْوُضُوءِ عِنْدَ الطَّعَامِ"
+      },
+      "english": {
+        "hadith": "“O Messenger of Allah, are you not going to perform ablution?” He said: ‘Am I going to pray?’",
+        "heading": "Chapter: Ablution (washing hands) when eating",
+        "narrator": "It was narrated from Abu Hurairah that the Messenger of Allah (ﷺ) went out to toilet, then food was brought. A man said:"
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الأطعمة",
+        "english": "Chapters on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3261",
+      "inBookRef": "Book 29, Hadith 11",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48605,
+      "hadithNumber": "3262",
+      "chapterId": "29",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الصَّبَّاحِ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنِ مِسْعَرٍ، عَنْ عَلِيِّ بْنِ الأَقْمَرِ، عَنْ أَبِي جُحَيْفَةَ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ لاَ آكُلُ مُتَّكِئًا ‏\"‏ ‏.‏",
+        "heading": "باب الأَكْلِ مُتَّكِئًا"
+      },
+      "english": {
+        "hadith": "“I do not eat while reclining.”",
+        "heading": "Chapter: Eating while reclining",
+        "narrator": "It was narrated from Abu Juhaifah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الأطعمة",
+        "english": "Chapters on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3262",
+      "inBookRef": "Book 29, Hadith 12",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48606,
+      "hadithNumber": "3263",
+      "chapterId": "29",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَمْرُو بْنُ عُثْمَانَ بْنِ سَعِيدِ بْنِ كَثِيرِ بْنِ دِينَارٍ الْحِمْصِيُّ، حَدَّثَنَا أَبِي، أَنْبَأَنَا مُحَمَّدُ بْنُ عَبْدِ الرَّحْمَنِ بْنِ عِرْقٍ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ بُسْرٍ، قَالَ أَهْدَيْتُ لِلنَّبِيِّ ـ صلى الله عليه وسلم ـ شَاةً فَجَثَى رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ عَلَى رُكْبَتَيْهِ يَأْكُلُ فَقَالَ أَعْرَابِيٌّ مَا هَذِهِ الْجِلْسَةُ فَقَالَ ‏ \"‏ إِنَّ اللَّهَ جَعَلَنِي عَبْدًا كَرِيمًا وَلَمْ يَجْعَلْنِي جَبَّارًا عَنِيدًا ‏\"‏ ‏.‏",
+        "heading": "باب الأَكْلِ مُتَّكِئًا"
+      },
+      "english": {
+        "hadith": "“I gave the Prophet (ﷺ) a gift of a sheep, and the Messenger of Allah (ﷺ) sat on his knees to eat. A Bedouin said: ‘What is this sitting?’ He said: ‘Allah has made me a humble and generous slave (of Allah) and has not made me arrogant and stubborn.’”",
+        "heading": "Chapter: Eating while reclining",
+        "narrator": "‘Abdullah bin Busr said:"
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الأطعمة",
+        "english": "Chapters on Food"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3263",
+      "inBookRef": "Book 29, Hadith 13",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48607,
+      "hadithNumber": "3264",
+      "chapterId": "29",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا يَزِيدُ بْنُ هَارُونَ، عَنِ هِشَامٍ الدَّسْتَوَائِيِّ، عَنْ بُدَيْلِ بْنِ مَيْسَرَةَ، عَنْ عَبْدِ اللَّهِ بْنِ عُبَيْدِ بْنِ عُمَيْرٍ، عَنْ عَائِشَةَ، قَالَتْ كَانَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ يَأْكُلُ طَعَامًا فِي سِتَّةِ نَفَرٍ مِنْ أَصْحَابِهِ فَجَاءَ أَعْرَابِيٌّ فَأَكَلَهُ بِلُقْمَتَيْنِ فَقَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ أَمَا أَنَّهُ لَوْ كَانَ قَالَ بِسْمِ اللَّهِ لَكَفَاكُمْ فَإِذَا أَكَلَ أَحَدُكُمْ طَعَامًا فَلْيَقُلْ بِسْمِ اللَّهِ فَإِنْ نَسِيَ أَنْ يَقُولَ بِسْمِ اللَّهِ فِي أَوَّلِهِ فَلْيَقُلْ بِسْمِ اللَّهِ فِي أَوَّلِهِ وَآخِرِهِ ‏\"‏ ‏.‏",
+        "heading": "باب التَّسْمِيَةِ عِنْدَ الطَّعَامِ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) was eating food with six of his Companions when a Bedouin came and ate it all in two bites. The Messenger of Allah (ﷺ) said: ‘If he had said Bismillah, it would have sufficed you (all). When any one of you eats food, let him say Bismillah, and if he forgets to say Bismillah at the beginning, let him say Bismillah fi awwalihi wa akhirih (In the Name of Allah at the beginning and at the end).’”",
+        "heading": "Chapter: Saying bismillah when eating",
+        "narrator": "It was narrated that ‘Aishah said:"
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الأطعمة",
+        "english": "Chapters on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3264",
+      "inBookRef": "Book 29, Hadith 14",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48608,
+      "hadithNumber": "3265",
+      "chapterId": "29",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الصَّبَّاحِ، حَدَّثَنَا سُفْيَانُ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، عَنْ عُمَرَ بْنِ أَبِي سَلَمَةَ، قَالَ قَالَ لِيَ النَّبِيُّ ـ صلى الله عليه وسلم ـ وَأَنَا آكُلُ ‏ \"‏ سَمِّ اللَّهَ عَزَّ وَجَلَّ ‏\"‏ ‏.‏",
+        "heading": "باب التَّسْمِيَةِ عِنْدَ الطَّعَامِ"
+      },
+      "english": {
+        "hadith": "“The Prophet (ﷺ) said to me, when I was eating: ‘Say the Name of Allah, the Glorified and Exalted.’”",
+        "heading": "Chapter: Saying bismillah when eating",
+        "narrator": "It was narrated that ‘Umar bin Abu Salamah said:"
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الأطعمة",
+        "english": "Chapters on Food"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3265",
+      "inBookRef": "Book 29, Hadith 15",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48609,
+      "hadithNumber": "3266",
+      "chapterId": "29",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا الْهِقْلُ بْنُ زِيَادٍ، حَدَّثَنَا هِشَامُ بْنُ حَسَّانَ، عَنْ يَحْيَى بْنِ أَبِي كَثِيرٍ، عَنْ أَبِي سَلَمَةَ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ لِيَأْكُلْ أَحَدُكُمْ بِيَمِينِهِ وَلْيَشْرَبْ بِيَمِينِهِ وَلْيَأْخُذْ بِيَمِينِهِ وَلْيُعْطِ بِيَمِينِهِ فَإِنَّ الشَّيْطَانَ يَأْكُلُ بِشِمَالِهِ وَيَشْرَبُ بِشِمَالِهِ وَيُعْطِي بِشِمَالِهِ وَيَأْخُذُ بِشِمَالِهِ ‏\"‏ ‏.‏",
+        "heading": "باب الأَكْلِ بِالْيَمِينِ"
+      },
+      "english": {
+        "hadith": "“Let one of you eat with his right hand and drink with his right hand, and take with his right hand and give with his right hand, for Satan eats with his left hand, drinks with his left hand, gives with his left hand and takes with his left hand.”",
+        "heading": "Chapter: Eating with the right hand",
+        "narrator": "It was narrated from Abu Hurairah that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الأطعمة",
+        "english": "Chapters on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3266",
+      "inBookRef": "Book 29, Hadith 16",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48610,
+      "hadithNumber": "3267",
+      "chapterId": "29",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَمُحَمَّدُ بْنُ الصَّبَّاحِ، قَالاَ حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنِ الْوَلِيدِ بْنِ كَثِيرٍ، عَنْ وَهْبِ بْنِ كَيْسَانَ، سَمِعَهُ مِنْ، عُمَرَ بْنِ أَبِي سَلَمَةَ قَالَ كُنْتُ غُلاَمًا فِي حِجْرِ النَّبِيِّ ـ صلى الله عليه وسلم ـ وَكَانَتْ يَدِي تَطِيشُ فِي الصَّحْفَةِ فَقَالَ لِي ‏\"‏ يَا غُلاَمُ سَمِّ اللَّهَ وَكُلْ بِيَمِينِكَ وَكُلْ مِمَّا يَلِيكَ ‏\"‏ ‏.‏",
+        "heading": "باب الأَكْلِ بِالْيَمِينِ"
+      },
+      "english": {
+        "hadith": "“I was a boy in the care of the Prophet (ﷺ) and my hand used to wander all over the plate. He said to me: ‘O boy! Say the Name of Allah, eat with your right hand, and eat from what is in front of you.’”",
+        "heading": "Chapter: Eating with the right hand",
+        "narrator": "It was narrated from Wahb bin Kaisan that he heard ‘Umar bin Abu Salamah say:"
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الأطعمة",
+        "english": "Chapters on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3267",
+      "inBookRef": "Book 29, Hadith 17",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48611,
+      "hadithNumber": "3268",
+      "chapterId": "29",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ رُمْحٍ، أَنْبَأَنَا اللَّيْثُ بْنُ سَعْدٍ، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرٍ، عَنْ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ لاَ تَأْكُلُوا بِالشِّمَالِ فَإِنَّ الشَّيْطَانَ يَأْكُلُ بِالشِّمَالِ ‏\"‏ ‏.‏",
+        "heading": "باب الأَكْلِ بِالْيَمِينِ"
+      },
+      "english": {
+        "hadith": "“Do not eat with your left hand, for Satan eats with his left hand.”",
+        "heading": "Chapter: Eating with the right hand",
+        "narrator": "It was narrated from Jabir that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الأطعمة",
+        "english": "Chapters on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3268",
+      "inBookRef": "Book 29, Hadith 18",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48612,
+      "hadithNumber": "3269",
+      "chapterId": "29",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ أَبِي عُمَرَ الْعَدَنِيُّ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ عَمْرِو بْنِ دِينَارٍ، عَنْ عَطَاءٍ، عَنِ ابْنِ عَبَّاسٍ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ إِذَا أَكَلَ أَحَدُكُمْ طَعَامًا فَلاَ يَمْسَحْ يَدَهُ حَتَّى يَلْعَقَهَا أَوْ يُلْعِقَهَا ‏\" ‏ ‏.‏\nقَالَ سُفْيَانُ سَمِعْتُ عُمَرَ بْنَ قَيْسٍ، يَسْأَلُ عَمْرَو بْنَ دِينَارٍ أَرَأَيْتَ حَدِيثَ عَطَاءٍ ‏\"‏ لاَ يَمْسَحْ أَحَدُكُمْ يَدَهُ حَتَّى يَلْعَقَهَا أَوْ يُلْعِقَهَا ‏\"‏ ‏.‏ عَمَّنْ هُوَ قَالَ عَنِ ابْنِ عَبَّاسٍ ‏.‏ قَالَ فَإِنَّهُ حُدِّثْنَاهُ عَنْ جَابِرٍ ‏.‏ قَالَ حَفِظْنَاهُ مِنْ عَطَاءٍ عَنِ ابْنِ عَبَّاسٍ قَبْلَ أَنْ يَقْدَمَ جَابِرٌ عَلَيْنَا وَإِنَّمَا لَقِيَ عَطَاءٌ جَابِرًا فِي سَنَةٍ جَاوَرَ فِيهَا بِمَكَّةَ ‏.‏",
+        "heading": "باب لَعْقِ الأَصَابِعِ"
+      },
+      "english": {
+        "hadith": "“When one of you eats food, let him not wipe his hand until he has licked it or has someone else to lick it.”",
+        "heading": "Chapter: Licking the fingers",
+        "narrator": "It was narrated from Ibn ‘Abbas that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الأطعمة",
+        "english": "Chapters on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3269",
+      "inBookRef": "Book 29, Hadith 19",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48613,
+      "hadithNumber": "3270",
+      "chapterId": "29",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُوسَى بْنُ عَبْدِ الرَّحْمَنِ، أَنْبَأَنَا أَبُو دَاوُدَ الْحَفَرِيُّ، عَنْ سُفْيَانَ، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ لاَ يَمْسَحْ أَحَدُكُمْ يَدَهُ حَتَّى يَلْعَقَهَا فَإِنَّهُ لاَ يَدْرِي فِي أَىِّ طَعَامِهِ الْبَرَكَةُ ‏\"‏ ‏.‏",
+        "heading": "باب لَعْقِ الأَصَابِعِ"
+      },
+      "english": {
+        "hadith": "“None of you should wipe his hand until he has licked it, for he does not know where the blessing if in his food.’”",
+        "heading": "Chapter: Licking the fingers",
+        "narrator": "It was narrated from Jabir that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الأطعمة",
+        "english": "Chapters on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3270",
+      "inBookRef": "Book 29, Hadith 20",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48614,
+      "hadithNumber": "3271",
+      "chapterId": "29",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا يَزِيدُ بْنُ هَارُونَ، أَنْبَأَنَا أَبُو الْيَمَانِ الْبَرَّاءُ، قَالَ حَدَّثَتْنِي جَدَّتِي أَمُّ عَاصِمٍ، قَالَتْ دَخَلَ عَلَيْنَا نُبَيْشَةُ مَوْلَى رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ وَنَحْنُ نَأْكُلُ فِي قَصْعَةٍ فَقَالَ قَالَ النَّبِيُّ ـ صلى الله عليه وسلم ـ ‏ \"‏ مَنْ أَكَلَ فِي قَصْعَةٍ فَلَحِسَهَا اسْتَغْفَرَتْ لَهُ الْقَصْعَةُ ‏\"‏ ‏.‏",
+        "heading": "باب تَنْقِيَةِ الصَّحْفَةِ"
+      },
+      "english": {
+        "hadith": "“Nubaishah, the freed slave of the Messenger of Allah (ﷺ), entered upon us when we were eating from a bowl. He said that the Messenger of Allah (ﷺ) said: “Whoever eats from a bowl and cleans it, the bowl will pray for forgiveness for him.”",
+        "heading": "Chapter: Cleaning the plate",
+        "narrator": "It was narrated that Umm ‘Asim said:"
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الأطعمة",
+        "english": "Chapters on Food"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3271",
+      "inBookRef": "Book 29, Hadith 21",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48615,
+      "hadithNumber": "3272",
+      "chapterId": "29",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بِشْرٍ، بَكْرُ بْنُ خَلَفٍ وَنَصْرُ بْنُ عَلِيٍّ قَالاَ حَدَّثَنَا الْمُعَلَّى بْنُ رَاشِدٍ أَبُو الْيَمَانِ، حَدَّثَتْنِي جَدَّتِي، عَنْ رَجُلٍ، مِنْ هُذَيْلٍ يُقَالُ لَهُ نُبَيْشَةُ الْخَيْرِ قَالَتْ دَخَلَ عَلَيْنَا نُبَيْشَةُ وَنَحْنُ نَأْكُلُ فِي قَصْعَةٍ لَنَا فَقَالَ حَدَّثَنَا رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ مَنْ أَكَلَ فِي قَصْعَةٍ ثُمَّ لَحِسَهَا اسْتَغْفَرَتْ لَهُ الْقَصْعَةُ ‏\"‏ ‏.‏",
+        "heading": "باب تَنْقِيَةِ الصَّحْفَةِ"
+      },
+      "english": {
+        "hadith": "“My grandmother narrated to me from a man of Hudhail who was called Nubaishah Al-Khair. She said: ‘Nubaishah entered upon us when we were eating from a bowl of ours. He said: “The Messenger of Allah (ﷺ) said: ‘Whoever eats from a bowl then cleans it, the bowl will pray for forgiveness for him.’”",
+        "heading": "Chapter: Cleaning the plate",
+        "narrator": "Mu’alla bin Rashid Abu Yaman said:"
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الأطعمة",
+        "english": "Chapters on Food"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3272",
+      "inBookRef": "Book 29, Hadith 22",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48616,
+      "hadithNumber": "3273",
+      "chapterId": "29",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ خَلَفٍ الْعَسْقَلاَنِيُّ، حَدَّثَنَا عُبَيْدُ اللَّهِ، حَدَّثَنَا عَبْدُ الأَعْلَى، عَنْ يَحْيَى بْنِ أَبِي كَثِيرٍ، عَنْ عُرْوَةَ بْنِ الزُّبَيْرِ، عَنِ ابْنِ عُمَرَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِذَا وُضِعَتِ الْمَائِدَةُ فَلْيَأْكُلْ مِمَّا يَلِيهِ وَلاَ يَتَنَاوَلْ مِنْ بَيْنِ يَدَىْ جَلِيسِهِ ‏\"‏ ‏.‏",
+        "heading": "باب الأَكْلِ مِمَّا يَلِيكَ"
+      },
+      "english": {
+        "hadith": "“When food is served, eat from that which is in front of you, and do not take from what is in front of your companion.’”",
+        "heading": "Chapter: Eating from that which is in front of you",
+        "narrator": "It was narrated from Ibn ‘Umar that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الأطعمة",
+        "english": "Chapters on Food"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3273",
+      "inBookRef": "Book 29, Hadith 23",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48617,
+      "hadithNumber": "3274",
+      "chapterId": "29",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا الْعَلاَءُ بْنُ الْفَضْلِ بْنِ عَبْدِ الْمَلِكِ بْنِ أَبِي السَّوِيَّةِ، حَدَّثَنِي عُبَيْدُ اللَّهِ بْنُ عِكْرَاشٍ، عَنْ أَبِيهِ، عِكْرَاشِ بْنِ ذُؤَيْبٍ قَالَ أُتِيَ النَّبِيُّ ـ صلى الله عليه وسلم ـ بِجَفْنَةٍ كَثِيرَةِ الثَّرِيدِ وَالْوَدَكِ فَأَقْبَلْنَا نَأْكُلُ مِنْهَا فَخَبَطْتُ يَدِي فِي نَوَاحِيهَا فَقَالَ ‏\"‏ يَا عِكْرَاشُ كُلْ مِنْ مَوْضِعٍ وَاحِدٍ فَإِنَّهُ طَعَامٌ وَاحِدٌ ‏\"‏ ‏.‏ ثُمَّ أُتِينَا بِطَبَقٍ فِيهِ أَلْوَانٌ مِنَ الرُّطَبِ فَجَالَتْ يَدُ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ فِي الطَّبَقِ وَقَالَ ‏\"‏ يَا عِكْرَاشُ كُلْ مِنْ حَيْثُ شِئْتَ فَإِنَّهُ غَيْرُ لَوْنٍ وَاحِدٍ ‏\"‏ ‏.‏",
+        "heading": "باب الأَكْلِ مِمَّا يَلِيكَ"
+      },
+      "english": {
+        "hadith": "“The Prophet (ﷺ) was brought a bowl filled with Tharid and fatty meat, and we started to eat from it. My hand was wandering all over, so he said: ‘O ‘Ikrash, eat from one spot, for it is all the same food.’ Then we were brought a plate on which were different kinds of fresh dates, and he hand of the Messenger of Allah (ﷺ) went all around the plate. He said: ‘O ‘Ikrash, eat from wherever you want, for they are not all the same.’”",
+        "heading": "Chapter: Eating from that which is in front of you",
+        "narrator": "It was narrated that ‘Ikrash bin Dhu’aib said:"
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الأطعمة",
+        "english": "Chapters on Food"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3274",
+      "inBookRef": "Book 29, Hadith 24",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48618,
+      "hadithNumber": "3275",
+      "chapterId": "29",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَمْرُو بْنُ عُثْمَانَ بْنِ سَعِيدِ بْنِ كَثِيرِ بْنِ دِينَارٍ الْحِمْصِيُّ، حَدَّثَنَا أَبِي، حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ الرَّحْمَنِ بْنِ عِرْقٍ الْيَحْصُبِيُّ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ بُسْرٍ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ أُتِيَ بِقَصْعَةٍ فَقَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ كُلُوا مِنْ جَوَانِبِهَا وَدَعُوا ذُرْوَتَهَا يُبَارَكْ فِيهَا ‏\"‏ ‏.‏",
+        "heading": "باب النَّهْىِ عَنِ الأَكْلِ، مِنْ ذُرْوَةِ الثَّرِيدِ"
+      },
+      "english": {
+        "hadith": "“Eat from the sides and leave the top, so that it may be blessed.”",
+        "heading": "Chapter: The prohibition of eating from the top of the tharid",
+        "narrator": "‘Abdullah bin Busr narrated that the Messenger of Allah (ﷺ) was brought a bowl (of food). The Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الأطعمة",
+        "english": "Chapters on Food"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3275",
+      "inBookRef": "Book 29, Hadith 25",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48619,
+      "hadithNumber": "3276",
+      "chapterId": "29",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا أَبُو حَفْصٍ، عُمَرُ بْنُ الدَّرَفْسِ حَدَّثَنِي عَبْدُ الرَّحْمَنِ بْنُ أَبِي قَسِيمَةَ، عَنْ وَاثِلَةَ بْنِ الأَسْقَعِ اللَّيْثِيِّ، قَالَ أَخَذَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ بِرَأْسِ الثَّرِيدِ فَقَالَ ‏ \"‏ كُلُوا بِسْمِ اللَّهِ مِنْ حَوَالَيْهَا وَاعْفُوا رَأْسَهَا فَإِنَّ الْبَرَكَةَ تَأْتِيهَا مِنْ فَوْقِهَا ‏\"‏ ‏.‏",
+        "heading": "باب النَّهْىِ عَنِ الأَكْلِ، مِنْ ذُرْوَةِ الثَّرِيدِ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) took hold of the top of the Tharid and said: ‘Eat in the Name of Allah from its sides and leave the top, for the blessing comes from its top.’”",
+        "heading": "Chapter: The prohibition of eating from the top of the tharid",
+        "narrator": "It was narrated that Wathilah bin Asqa’ Al-Laithi said:"
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الأطعمة",
+        "english": "Chapters on Food"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3276",
+      "inBookRef": "Book 29, Hadith 26",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48620,
+      "hadithNumber": "3277",
+      "chapterId": "29",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ الْمُنْذِرِ، حَدَّثَنَا مُحَمَّدُ بْنُ فُضَيْلٍ، حَدَّثَنَا عَطَاءُ بْنُ السَّائِبِ، عَنْ سَعِيدِ بْنِ جُبَيْرٍ، عَنِ ابْنِ عَبَّاسٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِذَا وُضِعَ الطَّعَامُ فَخُذُوا مِنْ حَافَتِهِ وَذَرُوا وَسَطَهُ فَإِنَّ الْبَرَكَةَ تَنْزِلُ فِي وَسَطِهِ ‏\"‏ ‏.‏",
+        "heading": "باب النَّهْىِ عَنِ الأَكْلِ، مِنْ ذُرْوَةِ الثَّرِيدِ"
+      },
+      "english": {
+        "hadith": "“When food is served, take from the sides and leave the middle, for the blessing descends in the middle.”",
+        "heading": "Chapter: The prohibition of eating from the top of the tharid",
+        "narrator": "It was narrated from Ibn ‘Abbas that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الأطعمة",
+        "english": "Chapters on Food"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3277",
+      "inBookRef": "Book 29, Hadith 27",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27632,
+      "hadithNumber": "3278",
+      "chapterId": "29",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا سُوَيْدُ بْنُ سَعِيدٍ، حَدَّثَنَا يَزِيدُ بْنُ زُرَيْعٍ، عَنْ يُونُسَ، عَنِ الْحَسَنِ، عَنْ مَعْقِلِ بْنِ يَسَارٍ، قَالَ بَيْنَمَا هُوَ يَتَغَدَّى إِذْ سَقَطَتْ مِنْهُ لُقْمَةٌ فَتَنَاوَلَهَا فَأَمَاطَ مَا كَانَ فِيهَا مِنْ أَذًى فَأَكَلَهَا فَتَغَامَزَ بِهِ الدَّهَاقِينُ فَقِيلَ أَصْلَحَ اللَّهُ الأَمِيرَ إِنَّ هَؤُلاَءِ الدَّهَاقِينَ يَتَغَامَزُونَ مِنْ أَخْذِكَ اللُّقْمَةَ وَبَيْنَ يَدَيْكَ هَذَا الطَّعَامُ ‏.‏ قَالَ إِنِّي لَمْ أَكُنْ لأَدَعَ مَا سَمِعْتُ مِنْ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ لِهَذِهِ الأَعَاجِمِ إِنَّا كُنَّا نَأْمُرُ أَحَدَنَا إِذَا سَقَطَتْ لُقْمَتُهُ أَنْ يَأْخُذَهَا فَيُمِيطَ مَا كَانَ فِيهَا مِنْ أَذًى وَيَأْكُلَهَا وَلاَ يَدَعَهَا لِلشَّيْطَانِ ‏.‏",
+        "heading": "باب اللُّقْمَةِ إِذَا سَقَطَتْ"
+      },
+      "english": {
+        "hadith": "“While (he) was eating lunch, a morsel of food fell on the floor. He picked it up, removed whatever dirt had gotten onto it, and ate it. The villagers and farmers winked at one another (finding it odd) and it was said: ‘May Allah help the chief! These villagers and farmers are winking at one another because you picked up a morsel (from the ground) when you have this food in front of you.’ He said: ‘I am not going to give up something I heard from the Messenger of Allah (ﷺ) for these non- Arabs. We were told, if one of us dropped a morsel of food, to pick it up, remove whatever dirt was on it, and eat it, and not to leave it for Satan.’”",
+        "heading": "Chapter: When a morsel falls",
+        "narrator": "It was narrated from Hasan about Ma’qil bin Yasar:"
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الأطعمة",
+        "english": "Chapters on Food"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3278",
+      "inBookRef": "Book 29, Hadith 28",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48621,
+      "hadithNumber": "3279",
+      "chapterId": "29",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ الْمُنْذِرِ، حَدَّثَنَا مُحَمَّدُ بْنُ فُضَيْلٍ، حَدَّثَنَا الأَعْمَشُ، عَنْ أَبِي سُفْيَانَ، عَنْ جَابِرٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِذَا وَقَعَتِ اللُّقْمَةُ مِنْ يَدِ أَحَدِكُمْ فَلْيَمْسَحْ مَا عَلَيْهَا مِنَ الأَذَى وَلْيَأْكُلْهَا ‏\"‏ ‏.‏",
+        "heading": "باب اللُّقْمَةِ إِذَا سَقَطَتْ"
+      },
+      "english": {
+        "hadith": "“If a morsel falls from the hand of anyone of you, let him wipe off whatever dirt that is on it and eat it.”",
+        "heading": "Chapter: When a morsel falls",
+        "narrator": "It was narrated from Jabir that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الأطعمة",
+        "english": "Chapters on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3279",
+      "inBookRef": "Book 29, Hadith 29",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48622,
+      "hadithNumber": "3280",
+      "chapterId": "29",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، حَدَّثَنَا شُعْبَةُ، عَنْ عَمْرِو بْنِ مُرَّةَ، عَنْ مُرَّةَ الْهَمْدَانِيِّ، عَنْ أَبِي مُوسَى الأَشْعَرِيِّ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ كَمَلَ مِنَ الرِّجَالِ كَثِيرٌ وَلَمْ يَكْمُلْ مِنَ النِّسَاءِ إِلاَّ مَرْيَمُ بِنْتُ عِمْرَانَ وَآسِيَةُ امْرَأَةُ فِرْعَوْنَ وَإِنَّ فَضْلَ عَائِشَةَ عَلَى النِّسَاءِ كَفَضْلِ الثَّرِيدِ عَلَى سَائِرِ الطَّعَامِ ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ الثَّرِيدِ عَلَى الطَّعَامِ"
+      },
+      "english": {
+        "hadith": "“Many men have attained perfection but no women have attained perfection except Maryam bint ‘Imran (Mary) and Asiyah the wife of Fir’awn. And the superiority of ‘Aishah over other women is like the superiority of Tharid over all other foods.”",
+        "heading": "Chapter: The superiority of tharid over other foods",
+        "narrator": "It was narrated from Abu Musa Al-Ash’ari that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الأطعمة",
+        "english": "Chapters on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3280",
+      "inBookRef": "Book 29, Hadith 30",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48623,
+      "hadithNumber": "3281",
+      "chapterId": "29",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا حَرْمَلَةُ بْنُ يَحْيَى، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ وَهْبٍ، أَنْبَأَنَا مُسْلِمُ بْنُ خَالِدٍ، عَنْ عَبْدِ اللَّهِ بْنِ عَبْدِ الرَّحْمَنِ، أَنَّهُ سَمِعَ أَنَسَ بْنَ مَالِكٍ، يَقُولُ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ فَضْلُ عَائِشَةَ عَلَى النِّسَاءِ كَفَضْلِ الثَّرِيدِ عَلَى سَائِرِ الطَّعَامِ ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ الثَّرِيدِ عَلَى الطَّعَامِ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) said: ‘The superiority of ‘Aishah over other women is like the superiority of Tharid over all other foods.’”",
+        "heading": "Chapter: The superiority of tharid over other foods",
+        "narrator": "It was narrated from ‘Abdullah bin ‘Abdur-Rahman that he heard Anas bin Malik say:"
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الأطعمة",
+        "english": "Chapters on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3281",
+      "inBookRef": "Book 29, Hadith 31",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48624,
+      "hadithNumber": "3282",
+      "chapterId": "29",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ سَلَمَةَ الْمِصْرِيُّ أَبُو الْحَارِثِ الْمُرَادِيُّ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ وَهْبٍ، عَنْ مُحَمَّدِ بْنِ أَبِي يَحْيَى، عَنْ أَبِيهِ، عَنْ سَعِيدِ بْنِ الْحَارِثِ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، قَالَ كُنَّا زَمَانَ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ وَقَلِيلٌ مَا نَجِدُ الطَّعَامَ فَإِذَا نَحْنُ وَجَدْنَاهُ لَمْ يَكُنْ لَنَا مَنَادِيلُ إِلاَّ أَكُفَّنَا وَسَوَاعِدَنَا وَأَقْدَامَنَا ثُمَّ نُصَلِّي وَلاَ نَتَوَضَّأْ ‏.‏ قَالَ أَبُو عَبْدِ اللَّهِ غَرِيبٌ لَيْسَ إِلاَّ عَنْ مُحَمَّدِ بْنِ سَلَمَةَ ‏.‏",
+        "heading": "باب مَسْحِ الْيَدِ بَعْدَ الطَّعَامِ"
+      },
+      "english": {
+        "hadith": "“During the time of the Messenger of Allah (ﷺ) we often did not find anything to eat, and if we did, we did not have handkerchiefs, except our hands, arms and feet. Then we would pray without performing ablution.”",
+        "heading": "Chapter: Wiping the hands after eating",
+        "narrator": "It was narrated that Jabir bin ‘Abdullah said:"
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الأطعمة",
+        "english": "Chapters on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3282",
+      "inBookRef": "Book 29, Hadith 32",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48625,
+      "hadithNumber": "3283",
+      "chapterId": "29",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَبُو خَالِدٍ الأَحْمَرُ، عَنْ حَجَّاجٍ، عَنْ رِيَاحِ بْنِ عَبِيدَةَ، عَنْ مَوْلًى، لأَبِي سَعِيدٍ عَنْ أَبِي سَعِيدٍ، قَالَ كَانَ النَّبِيُّ ـ صلى الله عليه وسلم ـ إِذَا أَكَلَ طَعَامًا قَالَ ‏ \"‏ الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنَا وَسَقَانَا وَجَعَلَنَا مُسْلِمِينَ ‏\"‏ ‏.‏",
+        "heading": "باب مَا يُقَالُ إِذَا فَرَغَ مِنَ الطَّعَامِ"
+      },
+      "english": {
+        "hadith": "“Whenever the Prophet (ﷺ) ate, he would say: Al-hamdu lillahil-ladhi at’amana wa saqana wa ja’alana Muslimin (Praise is to Allah Who has fed us, given us to drink, and made us Muslims).”",
+        "heading": "Chapter: What is to be said when one has finished eating",
+        "narrator": "It was narrated that Abu Sa’eed said:"
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الأطعمة",
+        "english": "Chapters on Food"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3283",
+      "inBookRef": "Book 29, Hadith 33",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48626,
+      "hadithNumber": "3284",
+      "chapterId": "29",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ إِبْرَاهِيمَ، حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ، حَدَّثَنَا ثَوْرُ بْنُ يَزِيدَ، عَنْ خَالِدِ بْنِ مَعْدَانَ، عَنْ أَبِي أُمَامَةَ الْبَاهِلِيِّ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ أَنَّهُ كَانَ يَقُولُ إِذَا رُفِعَ طَعَامُهُ أَوْ مَا بَيْنَ يَدَيْهِ قَالَ ‏ \"‏ الْحَمْدُ لِلَّهِ حَمْدًا كَثِيرًا طَيِّبًا مُبَارَكًا غَيْرَ مَكْفِيٍّ وَلاَ مُوَدَّعٍ وَلاَ مُسْتَغْنًى عَنْهُ رَبَّنَا ‏\"‏ ‏.‏",
+        "heading": "باب مَا يُقَالُ إِذَا فَرَغَ مِنَ الطَّعَامِ"
+      },
+      "english": {
+        "hadith": "“Al-hamdu lillahi hamdan kathiran tayyiban mubarakan ghaira makfiyyin wa la muwadda’in wa la mustaghnan ‘anhu, Rabbana (Praise is to Allah, abundant good and blessed praise, a never-ending praise, a praise that we will never bid farewell to and an indispensible praise, He is our Lord).”",
+        "heading": "Chapter: What is to be said when one has finished eating",
+        "narrator": "It was narrated from Abu Umamah Al-Bahili that when his food, or whatever was in front of him was cleared away, the Prophet (ﷺ) used to say:"
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الأطعمة",
+        "english": "Chapters on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3284",
+      "inBookRef": "Book 29, Hadith 34",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48627,
+      "hadithNumber": "3285",
+      "chapterId": "29",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا حَرْمَلَةُ بْنُ يَحْيَى، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ وَهْبٍ، أَخْبَرَنِي سَعِيدُ بْنُ أَبِي أَيُّوبَ، عَنْ أَبِي مَرْحُومٍ عَبْدِ الرَّحِيمِ، عَنْ سَهْلِ بْنِ مُعَاذِ بْنِ أَنَسٍ الْجُهَنِيِّ، عَنْ أَبِيهِ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ مَنْ أَكَلَ طَعَامًا فَقَالَ الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنِي هَذَا وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ مِنِّي وَلاَ قُوَّةٍ غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ ‏\"‏ ‏.‏",
+        "heading": "باب مَا يُقَالُ إِذَا فَرَغَ مِنَ الطَّعَامِ"
+      },
+      "english": {
+        "hadith": "“Whoever eats food and said: Al- hamdu lillahil-ladhi at’amani hadha wa razaqanihi min ghayri hawlin minni wa la quwwatin (Praise is to Allah Who has fed me this and provided it for me without any strength or power on my part), - his previous sins will be forgiven.”",
+        "heading": "Chapter: What is to be said when one has finished eating",
+        "narrator": "It was narrated from Sahl bin Mu’adh bin Anas Al-Juhani, from his father, that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الأطعمة",
+        "english": "Chapters on Food"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3285",
+      "inBookRef": "Book 29, Hadith 35",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27640,
+      "hadithNumber": "3286",
+      "chapterId": "29",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، وَدَاوُدُ بْنُ رُشَيْدٍ، وَمُحَمَّدُ بْنُ الصَّبَّاحِ، قَالُوا حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ، حَدَّثَنَا وَحْشِيُّ بْنُ حَرْبِ بْنِ وَحْشِيِّ بْنِ حَرْبٍ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، وَحْشِيٍّ، أَنَّهُمْ قَالُوا يَا رَسُولَ اللَّهِ إِنَّا نَأْكُلُ وَلاَ نَشْبَعُ ‏.‏ قَالَ ‏ \"‏ فَلَعَلَّكُمْ تَأْكُلُونَ مُتَفَرِّقِينَ ‏\"‏ ‏.‏ قَالُوا نَعَمْ ‏.‏ قَالَ ‏\"‏ فَاجْتَمِعُوا عَلَى طَعَامِكُمْ وَاذْكُرُوا اسْمَ اللَّهِ عَلَيْهِ يُبَارَكْ لَكُمْ فِيهِ ‏\"‏ ‏.‏",
+        "heading": "باب الاِجْتِمَاعِ عَلَى الطَّعَامِ"
+      },
+      "english": {
+        "hadith": "“O Messenger of Allah, we eat and do not feel full.” He said: “Perhaps you eat separately?” They said: “Yes.” He said: “Gather to eat together, and mention the Name of Allah over it, then it will be blessed for you.”",
+        "heading": "Chapter: Gathering to eat together",
+        "narrator": "Wahshi bin Harb bin Wahshi bin Harb narrated from his father, from his grandfather, that they said:"
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الأطعمة",
+        "english": "Chapters on Food"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3286",
+      "inBookRef": "Book 29, Hadith 36",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48628,
+      "hadithNumber": "3287",
+      "chapterId": "29",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا الْحَسَنُ بْنُ عَلِيٍّ الْخَلاَّلُ، حَدَّثَنَا الْحَسَنُ بْنُ مُوسَى، حَدَّثَنَا سَعِيدُ بْنُ زَيْدٍ، حَدَّثَنَا عَمْرُو بْنُ دِينَارٍ، قَهْرَمَانُ آلِ الزُّبَيْرِ قَالَ سَمِعْتُ سَالِمَ بْنَ عَبْدِ اللَّهِ بْنِ عُمَرَ، قَالَ سَمِعْتُ أَبِي يَقُولُ، سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ، يَقُولُ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ كُلُوا جَمِيعًا وَلاَ تَفَرَّقُوا فَإِنَّ الْبَرَكَةَ مَعَ الْجَمَاعَةِ ‏\"‏ ‏.‏",
+        "heading": "باب الاِجْتِمَاعِ عَلَى الطَّعَامِ"
+      },
+      "english": {
+        "hadith": "“I heard my father say: ‘I heard ‘Umar bin Khattab say: “The Messenger of Allah (ﷺ) said: ‘Eat together and do not eat separately, for the blessing is in being together.’”",
+        "heading": "Chapter: Gathering to eat together",
+        "narrator": "Salim bin ‘Abdullah bin ‘Umar said:"
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الأطعمة",
+        "english": "Chapters on Food"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3287",
+      "inBookRef": "Book 29, Hadith 37",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48629,
+      "hadithNumber": "3288",
+      "chapterId": "29",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا عَبْدُ الرَّحِيمِ بْنُ عَبْدِ الرَّحْمَنِ الْمُحَارِبِيُّ، حَدَّثَنَا شَرِيكٌ، عَنْ عَبْدِ الْكَرِيمِ، عَنْ عِكْرِمَةَ، عَنِ ابْنِ عَبَّاسٍ، قَالَ لَمْ يَكُنْ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ يَنْفُخُ فِي طَعَامٍ وَلاَ شَرَابٍ وَلاَ يَتَنَفَّسُ فِي الإِنَاءِ ‏\"‏ ‏.‏",
+        "heading": "باب النَّفْخِ فِي الطَّعَامِ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) never blew onto his food or drink, and he did not breathe into the vessel.”",
+        "heading": "Chapter: Blowing on food",
+        "narrator": "It was narrated that Ibn ‘Abbas said:"
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الأطعمة",
+        "english": "Chapters on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3288",
+      "inBookRef": "Book 29, Hadith 38",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48630,
+      "hadithNumber": "3289",
+      "chapterId": "29",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ نُمَيْرٍ، حَدَّثَنَا أَبِي، حَدَّثَنَا إِسْمَاعِيلُ بْنُ أَبِي خَالِدٍ، عَنْ أَبِيهِ، سَمِعْتُ أَبَا هُرَيْرَةَ، يَقُولُ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِذَا جَاءَ أَحَدَكُمْ خَادِمُهُ بِطَعَامِهِ فَلْيُجْلِسْهُ فَلْيَأْكُلْ مَعَهُ فَإِنْ أَبَى فَلْيُنَاوِلْهُ مِنْهُ ‏\"‏ ‏.‏",
+        "heading": "باب إِذَا أَتَى أَحَدَكُمْ خَادِمُهُ بِطَعَامِهِ فَلْيُنَاوِلْهُ مِنْهُ"
+      },
+      "english": {
+        "hadith": "“I heard Abu Hurairah say: ‘The Messenger of Allah (ﷺ) said: “When the servant of anyone of you brings him his food, let him make him sit by his side and eat with him, and if he refuses then let him give him some.”",
+        "heading": "Chapter: When one’s servant brings his food or drink, let him give him some of it",
+        "narrator": "Isma’il bin Abu Khalid narrated from his father:"
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الأطعمة",
+        "english": "Chapters on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3289",
+      "inBookRef": "Book 29, Hadith 39",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48631,
+      "hadithNumber": "3290",
+      "chapterId": "29",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عِيسَى بْنُ حَمَّادٍ الْمِصْرِيُّ، أَنْبَأَنَا اللَّيْثُ بْنُ سَعْدٍ، عَنْ جَعْفَرِ بْنِ رَبِيعَةَ، عَنْ عَبْدِ الرَّحْمَنِ الأَعْرَجِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِذَا أَحَدُكُمْ قَرَّبَ إِلَيْهِ مَمْلُوكُهُ طَعَامًا قَدْ كَفَاهُ عَنَاءَهُ وَحَرَّهُ فَلْيَدْعُهُ فَلْيَأْكُلْ مَعَهُ فَإِنْ لَمْ يَفْعَلْ فَلْيَأْخُذْ لُقْمَةً فَلْيَجْعَلْهَا فِي يَدِهِ ‏\"‏ ‏.‏",
+        "heading": "باب إِذَا أَتَى أَحَدَكُمْ خَادِمُهُ بِطَعَامِهِ فَلْيُنَاوِلْهُ مِنْهُ"
+      },
+      "english": {
+        "hadith": "“When the slave of anyone of you brings his food to him, for which he (the slave) has worked hard and endured heat, let him invite him to eat with him, and if he does not do that then let him take a morsel and put it in his hand.”",
+        "heading": "Chapter: When one’s servant brings his food or drink, let him give him some of it",
+        "narrator": "It was narrated from Abu Hurairah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الأطعمة",
+        "english": "Chapters on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3290",
+      "inBookRef": "Book 29, Hadith 40",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48632,
+      "hadithNumber": "3291",
+      "chapterId": "29",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ الْمُنْذِرِ، حَدَّثَنَا مُحَمَّدُ بْنُ فُضَيْلٍ، حَدَّثَنَا إِبْرَاهِيمُ الْهَجَرِيُّ، عَنْ أَبِي الأَحْوَصِ، عَنْ عَبْدِ اللَّهِ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِذَا جَاءَ خَادِمُ أَحَدِكُمْ بِطَعَامِهِ فَلْيُقْعِدْهُ مَعَهُ أَوْ لِيُنَاوِلْهُ مِنْهُ فَإِنَّهُ هُوَ الَّذِي وَلِيَ حَرَّهُ وَدُخَانَهُ ‏\"‏ ‏.‏",
+        "heading": "باب إِذَا أَتَى أَحَدَكُمْ خَادِمُهُ بِطَعَامِهِ فَلْيُنَاوِلْهُ مِنْهُ"
+      },
+      "english": {
+        "hadith": "“When the servant of anyone of you brings his food, let him make him sit down with him or give him some of it, for he is the one who put up with its heat and smoke.”",
+        "heading": "Chapter: When one’s servant brings his food or drink, let him give him some of it",
+        "narrator": "It was narrated from ‘Abdullah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الأطعمة",
+        "english": "Chapters on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3291",
+      "inBookRef": "Book 29, Hadith 41",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48633,
+      "hadithNumber": "3292",
+      "chapterId": "29",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا مُعَاذُ بْنُ هِشَامٍ، حَدَّثَنَا أَبِي، عَنْ يُونُسَ بْنِ أَبِي الْفُرَاتِ الإِسْكَافِ، عَنْ قَتَادَةَ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ مَا أَكَلَ النَّبِيُّ ـ صلى الله عليه وسلم ـ عَلَى خِوَانٍ وَلاَ فِي سُكُرُّجَةٍ ‏.‏ قَالَ فَعَلاَمَ كَانُوا يَأْكُلُونَ قَالَ عَلَى السُّفَرِ ‏.‏",
+        "heading": "باب الأَكْلِ عَلَى الْخِوَانِ وَالسُّفْرَةِ"
+      },
+      "english": {
+        "hadith": "“The Prophet (ﷺ) never ate from a dish or from an individual plate.” He said: “From where did he eat?” He said: “From the dining sheet.”",
+        "heading": "Chapter: Eating at a dining sheet or an eating cloth",
+        "narrator": "It was narrated from Qatadah, that Anas bin Malik said:"
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الأطعمة",
+        "english": "Chapters on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3292",
+      "inBookRef": "Book 29, Hadith 42",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48634,
+      "hadithNumber": "3293",
+      "chapterId": "29",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عُبَيْدُ اللَّهِ بْنُ يُوسُفَ الْجُبَيْرِيُّ، حَدَّثَنَا أَبُو بَحْرٍ، حَدَّثَنَا سَعِيدُ بْنُ أَبِي عَرُوبَةَ، حَدَّثَنَا قَتَادَةُ، عَنْ أَنَسٍ، قَالَ مَا رَأَيْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ أَكَلَ عَلَى خِوَانٍ حَتَّى مَاتَ ‏.‏",
+        "heading": "باب الأَكْلِ عَلَى الْخِوَانِ وَالسُّفْرَةِ"
+      },
+      "english": {
+        "hadith": "“I never saw the Messenger of Allah (ﷺ) eat from a dish until he died.”",
+        "heading": "Chapter: Eating at a dining sheet or an eating cloth",
+        "narrator": "It was narrated that Anas said:"
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الأطعمة",
+        "english": "Chapters on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3293",
+      "inBookRef": "Book 29, Hadith 43",
+      "gradeArabic": ""
+    },
+    {
+      "id": 27648,
+      "hadithNumber": "3294",
+      "chapterId": "29",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ أَحْمَدَ بْنِ بَشِيرِ بْنِ ذَكْوَانَ الدِّمَشْقِيُّ، حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ، عَنْ مُنِيرِ بْنِ الزُّبَيْرِ، عَنْ مَكْحُولٍ، عَنْ عَائِشَةَ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ نَهَى أَنْ يُقَامَ عَنِ الطَّعَامِ حَتَّى يُرْفَعَ ‏.‏",
+        "heading": "باب النَّهْىِ أَنْ يُقَامَ عَنِ الطَّعَامِ، حَتَّى يُرْفَعَ وَأَنْ يَكُفَّ يَدَهُ حَتَّى يَفْرُغَ الْقَوْمُ"
+      },
+      "english": {
+        "hadith": "It was narrated from ‘Aishah that the Messenger of Allah (ﷺ) forbade standing up before the food had been cleared away.",
+        "heading": "Chapter: Prohibition of standing up until the food has been cleared away, and that one take his hand away until the people have finished eating",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الأطعمة",
+        "english": "Chapters on Food"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3294",
+      "inBookRef": "Book 29, Hadith 44",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48635,
+      "hadithNumber": "3295",
+      "chapterId": "29",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ خَلَفٍ الْعَسْقَلاَنِيُّ، حَدَّثَنَا عُبَيْدُ اللَّهِ، أَنْبَأَنَا عَبْدُ الأَعْلَى، عَنْ يَحْيَى بْنِ أَبِي كَثِيرٍ، عَنْ عُرْوَةَ بْنِ الزُّبَيْرِ، عَنِ ابْنِ عُمَرَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِذَا وُضِعَتِ الْمَائِدَةُ فَلاَ يَقُومُ رَجُلٌ حَتَّى تُرْفَعَ الْمَائِدَةُ وَلاَ يَرْفَعُ يَدَهُ وَإِنْ شَبِعَ حَتَّى يَفْرُغَ الْقَوْمُ وَلْيُعْذِرْ فَإِنَّ الرَّجُلَ يُخْجِلُ جَلِيسَهُ فَيَقْبِضُ يَدَهُ وَعَسَى أَنْ يَكُونَ لَهُ فِي الطَّعَامِ حَاجَةٌ ‏\"‏ ‏.‏",
+        "heading": "باب النَّهْىِ أَنْ يُقَامَ عَنِ الطَّعَامِ، حَتَّى يُرْفَعَ وَأَنْ يَكُفَّ يَدَهُ حَتَّى يَفْرُغَ الْقَوْمُ"
+      },
+      "english": {
+        "hadith": "“When a meal is served, a man should not stand up until it is removed, and he should not take his hand away, even if he is full, until the people have finished. And let him continue eating.* For a man may make his companion shy, causing him to withhold his hand, and perhaps he has a need for the food.”",
+        "heading": "Chapter: Prohibition of standing up until the food has been cleared away, and that one take his hand away until the people have finished eating",
+        "narrator": "It was narrated from Ibn ‘Umar that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الأطعمة",
+        "english": "Chapters on Food"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3295",
+      "inBookRef": "Book 29, Hadith 45",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48636,
+      "hadithNumber": "3296",
+      "chapterId": "29",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا جُبَارَةُ بْنُ الْمُغَلِّسِ، حَدَّثَنَا عُبَيْدُ بْنُ وَسِيمٍ الْجَمَّالُ، حَدَّثَنِي الْحَسَنُ بْنُ الْحَسَنِ، عَنْ أُمِّهِ، فَاطِمَةَ بِنْتِ الْحُسَيْنِ عَنِ الْحُسَيْنِ بْنِ عَلِيٍّ، عَنْ أُمِّهِ، فَاطِمَةَ ابْنَةِ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَتْ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ أَلاَ لاَ يَلُومَنَّ امْرُؤٌ إِلاَّ نَفْسَهُ يَبِيتُ وَفِي يَدِهِ رِيحُ غَمَرٍ ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ بَاتَ وَفِي يَدِهِ رِيحُ غَمَرٍ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) said: ‘A man has no one to blame but himself, if he goes to bed with a smell emanating from his hand.’”",
+        "heading": "Chapter: One who goes to bed with smell emanating from his hand",
+        "narrator": "It was narrated from Husain bin ‘Ali that his mother, Fatimah the daughter of the Messenger of Allah (ﷺ), said:"
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الأطعمة",
+        "english": "Chapters on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3296",
+      "inBookRef": "Book 29, Hadith 46",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48637,
+      "hadithNumber": "3297",
+      "chapterId": "29",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ الْمَلِكِ بْنِ أَبِي الشَّوَارِبِ، حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ الْمُخْتَارِ، حَدَّثَنَا سُهَيْلُ بْنُ أَبِي صَالِحٍ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ إِذَا نَامَ أَحَدُكُمْ وَفِي يَدِهِ رِيحُ غَمَرٍ فَلَمْ يَغْسِلْ يَدَهُ فَأَصَابَهُ شَىْءٌ فَلاَ يَلُومَنَّ إِلاَّ نَفْسَهُ ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ بَاتَ وَفِي يَدِهِ رِيحُ غَمَرٍ"
+      },
+      "english": {
+        "hadith": "“If anyone of you goes to bed with a smell emanating from his hand, and he does not wash his hand, and something happens to him, he should not blame anyone but himself.”",
+        "heading": "Chapter: One who goes to bed with smell emanating from his hand",
+        "narrator": "It was narrated from Abu Hurairah that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الأطعمة",
+        "english": "Chapters on Food"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3297",
+      "inBookRef": "Book 29, Hadith 47",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48638,
+      "hadithNumber": "3298",
+      "chapterId": "29",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَعَلِيُّ بْنُ مُحَمَّدٍ، قَالاَ حَدَّ ثَنَا وَكِيعٌ، عَنْ سُفْيَانَ، عَنِ ابْنِ أَبِي حُسَيْنٍ، عَنْ شَهْرِ بْنِ حَوْشَبٍ، عَنْ أَسْمَاءَ بِنْتِ يَزِيدَ، قَالَتْ أُتِيَ النَّبِيُّ ـ صلى الله عليه وسلم ـ بِطَعَامٍ فَعُرِضَ عَلَيْنَا فَقُلْنَا لاَ نَشْتَهِيهِ ‏.‏ فَقَالَ ‏ \"‏ لاَ تَجْمَعْنَ جُوعًا وَكَذِبًا ‏\"‏ ‏.‏",
+        "heading": "باب عَرْضِ الطَّعَامِ"
+      },
+      "english": {
+        "hadith": "“Some food was brought to the Prophet (ﷺ) and it was offered to us. We said: ‘We do not have any appetite for it.’ He said: ‘Do not combine hunger and lies.’”",
+        "heading": "Chapter: When food is served",
+        "narrator": "It was narrated that Asma’ bint Yazid said:"
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الأطعمة",
+        "english": "Chapters on Food"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3298",
+      "inBookRef": "Book 29, Hadith 48",
+      "gradeArabic": ""
+    }
+  ]
+}

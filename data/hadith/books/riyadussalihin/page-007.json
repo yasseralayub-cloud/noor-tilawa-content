@@ -1,0 +1,1265 @@
+{
+  "book": {
+    "slug": "riyadussalihin",
+    "name": "Riyad as-Salihin",
+    "arabicName": "رياض الصالحين",
+    "languagePair": "arabic_english",
+    "hadithCount": 1896
+  },
+  "page": 7,
+  "perPage": 50,
+  "total": 1896,
+  "totalPages": 38,
+  "hadiths": [
+    {
+      "id": 301,
+      "hadithNumber": "301",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عمرو بن شعيب، عن أبيه، عن جده رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏ \"‏ مروا أولادكم بالصلاة وهم أبناء سبع سنين، واضربوهم عليها، وهم أبناء عشر، وفرقوا بينهم في المضاجع‏\"‏ ‏(‏‏(‏حديث حسن رواه أبو داود بإسناد حسن‏)‏‏)‏‏.‏",
+        "heading": "- باب وجوب أمر أهله وأولاده المميزين وسائر من في رعيته بطاعة الله تعالى، ونهيهم عن المخالفة وتأديبهم، ومنعهم من ارتكاب منهي عنه"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"Command your children to perform Salat (prayer) when they are seven years old, and beat them for (not offering) it when they are ten, and do not let (boys and girls) sleep together\".\n[Abu Dawud, who categorized it as Hadith Hasan with a Hasan Chain].",
+        "heading": "Chapter: Urging one's kith and kin to Obey Allah and refrain from evils",
+        "narrator": "'Amr bin Shu'aib reported on his father's authority that his grandfather (May Allah be pleased with him) said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 301",
+      "inBookRef": "Introduction, Hadith 301",
+      "gradeArabic": ""
+    },
+    {
+      "id": 302,
+      "hadithNumber": "302",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "و عن أبي ثرية سبرة بن معبد الجهني رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏\"‏ علموا الصبي الصلاة لسبع سنين‏\"‏ واضربوه عليها ابن عشر سنين‏\"‏ حديث حسن رواه أبو داود، والترمذي وقال حديث حسن‏.‏ ولفظ أبي داود‏:‏ ‏\"‏ مروا الصبي بالصلاة إذا بلغ سبع سنين‏\"‏‏.‏",
+        "heading": "- باب وجوب أمر أهله وأولاده المميزين وسائر من في رعيته بطاعة الله تعالى، ونهيهم عن المخالفة وتأديبهم، ومنعهم من ارتكاب منهي عنه"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"Teach a boy Salat (the prayer) when he attains the age of seven years, and punish him (if he does not offer it) at ten\".\n[Abu Dawud and Tirmidhi, who categorized it as Hadith Hasan].\nThe narration in Abu Dawud is: Messenger of Allah (ﷺ) said, \"Order a boy to perform Salat (the prayer) when he is seven years old\".",
+        "heading": "Chapter: Urging one's kith and kin to Obey Allah and refrain from evils",
+        "narrator": "Sabrah bin Ma'bad Al-Juhani (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 302",
+      "inBookRef": "Introduction, Hadith 302",
+      "gradeArabic": ""
+    },
+    {
+      "id": 303,
+      "hadithNumber": "303",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن عمر وعائشة رضي الله عنهما قالا‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏ \"‏ ما زال جبريل يوصيني بالجار حتى ظننت أنه سيورثه‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب حق الجار والوصية به"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"Jibril kept recommending treating neighbours with kindness until I thought he would assign a share of inheritance\".\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Rights of Neighbors",
+        "narrator": "Ibn 'Umar and 'Aishah (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 303",
+      "inBookRef": "Introduction, Hadith 303",
+      "gradeArabic": ""
+    },
+    {
+      "id": 304,
+      "hadithNumber": "304",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي ذر رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏\"‏يا أبا ذر إذا طبخت مرقة، فأكثر ماءها، وتعاهد جيرانك‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏\nوفي رواية له عن أبي ذر قال‏:‏ إن خليلي صلى الله عليه وسلم أوصاني‏:‏ ‏\"‏ إذا طبخت مرقًا فأكثر ماءها، ثم انظر أهل بيت من جيرانك، فأصبهم منها بمعروف‏\"‏‏.‏",
+        "heading": "- باب حق الجار والوصية به"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) commanded me thus, \"O Abu Dharr! Whenever you prepare a broth, put plenty of water in it, and and give some of it to your neighbours\".\n[Muslim].\nIn another narration of Muslim, narrated Abu Dharr (May Allah be pleased with him): My friend, (Messenger of Allah (ﷺ)) advised me saying, \"Whenever you prepare a broth, put plenty of water in it, and give some to your neighbours and then give them out of this with courtesy.\"",
+        "heading": "Chapter: Rights of Neighbors",
+        "narrator": "Abu Dharr (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 304",
+      "inBookRef": "Introduction, Hadith 304",
+      "gradeArabic": ""
+    },
+    {
+      "id": 305,
+      "hadithNumber": "305",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه أن النبي صلى الله عليه وسلم قال‏:‏ ‏\"‏ والله لا يؤمن، والله لايؤمن، والله لا يؤمن‏!‏‏\"‏ قيل‏:‏ من يا رسول الله‏؟‏ قال‏:‏ ‏\"‏ الذي لا يأمن جاره بوائقه ‏!‏ ‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏\nوفي رواية لمسلم‏:‏ ‏\"‏ لايدخل الجنة من لا يأمن جاره بوائقه‏\"‏‏.‏",
+        "heading": "- باب حق الجار والوصية به"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"By Allah, he is not a believer! By Allah, he is not a believer! By Allah, he is not a believer.\" It was asked, \"Who is that, O Messenger of Allah?\" He said, \"One whose neighbour does not feel safe from his evil\".\n[Al-Bukhari and Muslim].\nAnother narration of Muslim is: Messenger of Allah (ﷺ) said, \"He will not enter Jannah whose neighbour is not secure from his wrongful conduct\".",
+        "heading": "Chapter: Rights of Neighbors",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 305",
+      "inBookRef": "Introduction, Hadith 305",
+      "gradeArabic": ""
+    },
+    {
+      "id": 306,
+      "hadithNumber": "306",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏ \"‏ يا نساء المسلمات لا تحقرن جارة لجارتها ولو فرسن شاة‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب حق الجار والوصية به"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"O Muslim women! No one of you should consider insignificant (a gift) to give to her neighbour even if it is (a gift of) the trotters of a sheep\".\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Rights of Neighbors",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 306",
+      "inBookRef": "Introduction, Hadith 306",
+      "gradeArabic": ""
+    },
+    {
+      "id": 307,
+      "hadithNumber": "307",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏ لا يمنع جار جارة أن يغرز خشبة في جداره‏\"‏ ثم يقول أبو هريرة‏:‏ ما لي أراكم عنها معرضين‏!‏ والله لأرمين بها بين أكتافكم‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب حق الجار والوصية به"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"No one should prohibit his neighbour from placing a peg in his wall\". Abu Hurairah (May Allah be pleased with him) added: Now I see you turning away from this (Sunnah), but by Allah, I shall go on proclaiming it.\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Rights of Neighbors",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 307",
+      "inBookRef": "Introduction, Hadith 307",
+      "gradeArabic": ""
+    },
+    {
+      "id": 308,
+      "hadithNumber": "308",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏ من كان يؤمن بالله واليوم الآخر، فلا يؤذِ جاره، ومن كان يؤمن بالله واليوم الآخر، فليكرم ضيفه، ومن كان يؤمن بالله واليوم الآخر، فليقل خيرًا أو ليسكت‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب حق الجار والوصية به"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"He who believes in Allah and the Last Day let him not harm his neighbour; and he who believes in Allah and the Last Day let him show hospitality to his guest; and he who believes in Allah and the Last Day let him speak good or remain silent\".\n[Al- Bukhari and Muslim].",
+        "heading": "Chapter: Rights of Neighbors",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 308",
+      "inBookRef": "Introduction, Hadith 308",
+      "gradeArabic": ""
+    },
+    {
+      "id": 309,
+      "hadithNumber": "309",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "و عن أبي شريح الخزاعي رضي الله عنه أن النبي صلى الله عليه وسلم قال‏:‏ ‏ \"‏ من كان يؤمن بالله واليوم الآخر، فليكرم ضيفه، ومن كان يؤمن بالله واليوم الآخر، فليقل خيرًا أو ليسكت‏\"‏ ‏(‏‏(‏رواه مسلم بهذا اللفظ، وروى البخاري بعضه‏)‏‏)‏‏.‏",
+        "heading": "- باب حق الجار والوصية به"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"He who believes in Allah and the Last Day, let him be kind to his neighbour; and he who believes in Allah and the Last Day, let him show hospitality to his guest; and he who believes in Allah and the Last Day, let him either speak good or remain silent\".\n[Muslim].",
+        "heading": "Chapter: Rights of Neighbors",
+        "narrator": "Abu Shuraih Al-Khuza'i (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 309",
+      "inBookRef": "Introduction, Hadith 309",
+      "gradeArabic": ""
+    },
+    {
+      "id": 310,
+      "hadithNumber": "310",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عائشة رضي الله عنها قالت‏:‏ قلت‏:‏ يارسول الله إن لي جارين، فإلى أيهما أُهْدِي‏؟‏ قال‏:‏ ‏ \"‏ إلى أقربهما منك بابًا‏\"‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب حق الجار والوصية به"
+      },
+      "english": {
+        "hadith": "I said, \"O Messenger of Allah (ﷺ), I have two neighbours, to which of them should I send a present?\" He (ﷺ) replied, \"To the one whose door is nearer to you\".\n[Al-Bukhari]",
+        "heading": "Chapter: Rights of Neighbors",
+        "narrator": "'Aishah (May Allah be pleased with her) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 310",
+      "inBookRef": "Introduction, Hadith 310",
+      "gradeArabic": ""
+    },
+    {
+      "id": 311,
+      "hadithNumber": "311",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عبد الله بن عمر رضي الله عنهما قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ \"‏خير الأصحاب عند الله تعالى خيرهم لصاحبه، وخير الجيران عند الله تعالى خيرهم لجاره‏\"‏ ‏(‏‏(‏رواه الترمذي وقال‏:‏ حديث حسن‏)‏‏)‏‏.‏",
+        "heading": "- باب حق الجار والوصية به"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"The best of companions with Allah is the one who is best to his companions, and the best of neighbours to Allah is the one who is the best of them to his neighbour\".\n[At-Tirmidhi, who classified it as Hadith Hasan].",
+        "heading": "Chapter: Rights of Neighbors",
+        "narrator": "'Abdullah bin 'Umar (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 311",
+      "inBookRef": "Introduction, Hadith 311",
+      "gradeArabic": ""
+    },
+    {
+      "id": 312,
+      "hadithNumber": "312",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن أبي عبد الرحمن عبد الله بن مسعود رضي الله عنه قال‏:‏ سألت النبي صلى الله عليه وسلم ‏:‏ أي العمل أحب إلى الله تعالى‏؟‏ قال ‏\"‏ الصلاة على وقتها‏\"‏ قلت‏:‏ ثم أي‏؟‏ قال‏:‏ ‏\"‏ بر الوالدين‏\"‏ قلت‏:‏ ثم أي‏؟‏ قال‏:‏ ‏\"‏ الجهاد في سبيل الله‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب بر الوالدين وصلة الأرحام"
+      },
+      "english": {
+        "hadith": "I asked the Prophet (ﷺ) , \"Which of the deeds is loved most by Allah?\" Messenger of Allah (ﷺ) said, \"Salat at its proper time.\" I asked, ''What next?\" He (ﷺ) replied, ''Kindness to parents.\" I asked, ''What next?\" He replied, ''Jihad in the way of Allah.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Kind Treatment towards Parents and establishment of the ties of Blood Relationship",
+        "narrator": "'Abdullah bin Mas'ud (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 312",
+      "inBookRef": "Introduction, Hadith 312",
+      "gradeArabic": ""
+    },
+    {
+      "id": 313,
+      "hadithNumber": "313",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عَنْ أَبِي هُرَيْرَةَ رضي الله عنه، قَالَ: قَالَ رَسُولُ الله صلى الله عليه وسلم ‏ \"‏لاَ يَجْزِي وَلَدٌ وَالِدًا إِلاَّ أَنْ يَجِدَهُ مَمْلُوكًا فَيَشْتَرِيَهُ فَيُعْتِقَهُ‏\" ‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب بر الوالدين وصلة الأرحام"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"No son can repay (the kindness shown by his father) unless he finds him a slave and buys him and emancipates him\".\n[Muslim].",
+        "heading": "Chapter: Kind Treatment towards Parents and establishment of the ties of Blood Relationship",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 313",
+      "inBookRef": "Introduction, Hadith 313",
+      "gradeArabic": ""
+    },
+    {
+      "id": 314,
+      "hadithNumber": "314",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه أيضاً أن رسول الله قَالَ : « مَنْ كَانَ يُؤْمِنُ باللهِ وَاليَومِ الآخِرِ ، فَلْيُكْرِمْ ضَيْفَهُ ، وَمَنْ كَانَ يُؤْمِنُ باللهِ وَاليَومِ الآخِرِ ، فَلْيَصِلْ رَحِمَهُ ، وَمَنْ كَانَ يُؤْمِنُ بِاللهِ وَاليَومِ الآخِرِ ، فَلْيَقُلْ خَيْراً أَوْ لِيَصْمُتْ » . مُتَّفَقٌ عَلَيهِ .",
+        "heading": "- باب بر الوالدين وصلة الأرحام"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"He who believes in Allah and the Last Day, let him be hospitable to his guest; and he who believes in Allah and the Last Day, let him maintain good the ties of blood relationship; and he who believes in Allah and the Last Day, must speak good or remain silent\".\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Kind Treatment towards Parents and establishment of the ties of Blood Relationship",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 314",
+      "inBookRef": "Introduction, Hadith 314",
+      "gradeArabic": ""
+    },
+    {
+      "id": 315,
+      "hadithNumber": "315",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏\"‏ إن الله تعالى خلق الخلق حتى إذا فرغ منهم قامت الرحم، فقالت‏:‏ هذا مقام العائذ بك من القطيعة، قال‏:‏ نعم أما ترضين أن أصل من وصلك، وأقطع من قطعك‏؟‏ قالت‏:‏ بلى، قال‏:‏ فذلك لك، ثم قال رسول الله صلى الله عليه وسلم ‏:‏ ‏\"‏ اقرءوا إن شئتم‏:‏ ‏(‏فهل عسيتم إن توليتم أن تفسدوا في الأرض وتقطعوا أرحامكم‏.‏ أولئك الذين لعنهم الله فأصمهم وأعمى أبصارهم‏)‏ ‏[‏محمد‏:‏ 22،32 ‏]‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏ وفي رواية للبخاري‏:‏ فقال الله تعالى‏:‏ ‏\"‏ من وصلك، وصلته، ومن قطعك، قطعته‏\"‏‏.‏",
+        "heading": "- باب بر الوالدين وصلة الأرحام"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"Allah created all the creatures and when He finished the task of His creation, Ar-Rahm (ties of relationship) said: '(O Allah) at this place I seek refuge with You against severing my ties.' Allah said: 'That I treat with kindness those who treat you with kindness and sever ties with those who sever ties with you.' It said: 'I am satisfied.' Allah said: 'Then this is yours\". Then Messenger of Allah (ﷺ) said, \"Recite this Ayah if you like: 'Would you then, if you were given the authority, do mischief in the land, and sever your ties of kinship? Such are they whom Allah has cursed, so that He has made them deaf and blinded their sight\". (47:22,23).\n[Al-Bukhari and Muslim].\nThe words in Al-Bukhari are: Messenger of Allah (ﷺ) said, \"Allah (SWT) says: 'He who maintains good ties with you, I maintain good ties with him; and he who severs your ties, I sever ties with him\".",
+        "heading": "Chapter: Kind Treatment towards Parents and establishment of the ties of Blood Relationship",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 315",
+      "inBookRef": "Introduction, Hadith 315",
+      "gradeArabic": ""
+    },
+    {
+      "id": 316,
+      "hadithNumber": "316",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه رضي الله عنه قال‏:‏ جاء رجل إلى رسول الله صلى الله عليه وسلم فقال‏:‏ يا رسول الله من أحق الناس بحسن صحابتي‏؟‏ قال‏:‏ ‏\"‏ أمك‏\"‏ قال‏:‏ ثم من‏؟‏ قال‏:‏ ‏\"‏ أمك‏\"‏ قال‏:‏ ثم من‏؟‏ قال‏:‏ ‏\"‏أمك‏\"‏ قال‏:‏ ثم من‏؟‏ قال‏:‏ ‏\"‏ أبوك‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏\nوفي رواية‏:‏ يارسول الله من أحق بحسن الصحبة‏؟‏ قال‏:‏ ‏\"‏ أمك، ثم أمك، ثم أمك، ثم أباك، ثم أدناك أدناك‏\"‏‏.‏",
+        "heading": "- باب بر الوالدين وصلة الأرحام"
+      },
+      "english": {
+        "hadith": "A person came to Messenger of Allah (ﷺ) and asked, \"Who among people is most deserving of my fine treatment?\" He (ﷺ) said, \"Your mother\". He again asked, ''Who next?\" \"Your mother\", the Prophet (ﷺ) replied again. He asked, \"Who next?\" He (the Prophet (ﷺ)) said again, \"Your mother.\" He again asked, \"Then who?\" Thereupon he (ﷺ) said,\" Then your father.\"\nIn another narration: \"O Messenger of Allah! Who is most deserving of my fine treatment?\" He (ﷺ) said, \"Your mother, then your mother, then your mother, then your father, then your nearest, then nearest\".\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Kind Treatment towards Parents and establishment of the ties of Blood Relationship",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 316",
+      "inBookRef": "Introduction, Hadith 316",
+      "gradeArabic": ""
+    },
+    {
+      "id": 317,
+      "hadithNumber": "317",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه عن النبي صلى الله عليه وسلم قال‏:‏ ‏ \"‏ رغم أنف، ثم رغم أنف، ثم رغم أنف من أدرك أبويه عند الكبر، أحدهما أو كليهما، فلم يدخل الجنة‏\"‏ ((رواه مسلم))",
+        "heading": "- باب بر الوالدين وصلة الأرحام"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"May he be disgraced! May he be disgraced! May he be disgraced, whose parents, one or both, attain old age during his life time, and he does not enter Jannah (by rendering being dutiful to them)\".\n[Muslim].",
+        "heading": "Chapter: Kind Treatment towards Parents and establishment of the ties of Blood Relationship",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 317",
+      "inBookRef": "Introduction, Hadith 317",
+      "gradeArabic": ""
+    },
+    {
+      "id": 318,
+      "hadithNumber": "318",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه أن رجلاً قَالَ : يَا رَسُول الله ! إنّ لِي قَرابةً أصِلُهُمْ وَيَقْطَعُوني ، وَأُحْسِنُ إلَيْهِمْ وَيُسِيئُونَ إلَيَّ ، وَأحْلَمُ عَنْهُمْ وَيَجْهَلُونَ عَلَيَّ ، فَقَالَ : \" لَئِنْ كُنْتَ كَمَا قُلْتَ ، فَكأنَّمَا تُسِفُّهُمْ الْمَلَّ ، وَلا يَزَالُ مَعَكَ مِنَ اللهِ ظَهِيرٌ عَلَيْهِمْ مَا دُمْتَ عَلَى ذلِكَ \". ((رواه مسلم)).",
+        "heading": "- باب بر الوالدين وصلة الأرحام"
+      },
+      "english": {
+        "hadith": "A man said to Messenger of Allah (ﷺ): \"I have relatives with whom I try to keep the ties of relationship but they sever relations with me; and whom I treat kindly but they treat me badly, I am gentle with them but they are rough to me.\" He (ﷺ) replied, \"If you are as you say, it is as if you are feeding them hot ashes, and you will be with a supporter against them from Allah as long as you continue to do so\".\n[Muslim].",
+        "heading": "Chapter: Kind Treatment towards Parents and establishment of the ties of Blood Relationship",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 318",
+      "inBookRef": "Introduction, Hadith 318",
+      "gradeArabic": ""
+    },
+    {
+      "id": 319,
+      "hadithNumber": "319",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أنس رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏ من أحب أن يبسط له في رزقه، وينسأ له في أثره، فليصل رحمه‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب بر الوالدين وصلة الأرحام"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"He who desires ample provisions and his life be prolonged, should maintain good ties with his blood relations\".\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Kind Treatment towards Parents and establishment of the ties of Blood Relationship",
+        "narrator": "Anas (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 319",
+      "inBookRef": "Introduction, Hadith 319",
+      "gradeArabic": ""
+    },
+    {
+      "id": 320,
+      "hadithNumber": "320",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه قال‏:‏ كان أبو طلحة أكثر الأنصار بالمدينة مالاً من نخل، وكان أحب أمواله إليه بيرحاء، وكانت مستقبلة المسجد، وكان رسول الله صلى الله عليه وسلم يدخلها، ويشرب من ماء فيها طيب، فلما نزلت هذه الآية‏:‏ ‏{‏لن تنالوا البر حتى تنفقوا مما تحبون‏}‏ ‏(‏‏(‏آل عمران‏:‏ 92‏)‏‏)‏ قام أبو طلحة إلى رسول الله صلى الله عليه وسلم فقال‏:‏ يا رسول الله إن الله تبارك وتعالى يقول‏:‏ ‏{‏لن تنالوا البر حتى تنفقوا مما تحبون‏} وإن أحب مالي إلي بيرحاء، وإنها صدقة لله تعالى، وأرجو برها وذخرها عند الله تعالى، فضعها يا رسول الله حيث أراك الله‏.‏ فقال رسول الله صلى الله عليه وسلم‏:‏ ‏ \"‏بخ‏!‏ ذلك مال رابح، وذلك مال رابح‏!‏ وقد سمعت ما قلت، وإني أرى أن تجعلها في الأقربين‏\"‏ فقال أبو طلحة‏:‏ أفعل يا رسول الله، فقسمها أبو طلحة في أقاربه وبني عمه‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏\nوسبق بيان ألفاظه في‏:‏ باب الإنفاق مما يحب‏.‏",
+        "heading": "- باب بر الوالدين وصلة الأرحام"
+      },
+      "english": {
+        "hadith": "Abu Talhah (May Allah be pleased with him) was the richest among the Ansar of Al-Madinah and possessed the largest property; and among his possessions what he loved most was his garden known as Bairuha' which was opposite the mosque, and Messenger of Allah (ﷺ) often visited it and drank from its fresh water. When this ayah was revealed: \"By no means shall you attain Al-Birr (piety, righteousness - here it means Allah's reward, i.e., Jannah), unless you spend (in Allah's Cause) of that which you love,\" (3:92). Abu Talhah came to Messenger of Allah (ﷺ), and said: \"Allah says in His Book: 'By no means shall you attain Al-Birr, unless you spend (in Allah's Cause) of that which you love,' and the dearest of my property is Bairuha' so I have given it as Sadaqah (charity) for Allah's sake, and I anticipate its reward with Him; so spend it, O Messenger of Allah, as Allah guides you\". Messenger of Allah (ﷺ) said, \"Well-done! That is profitable property. I have heard what you have said, but I think you should spend it on your nearest relatives.\" So Abu Talhah distributed it among his nearest relatives and cousins.\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Kind Treatment towards Parents and establishment of the ties of Blood Relationship",
+        "narrator": "Anas (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 320",
+      "inBookRef": "Introduction, Hadith 320",
+      "gradeArabic": ""
+    },
+    {
+      "id": 321,
+      "hadithNumber": "321",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عبد الله بن عمرو بن العاص رضي الله عنهما قال‏:‏ أقبل رجل إلى نبي الله صلى الله عليه وسلم، فقال‏:‏ أبايعك على الهجرة والجهاد أبتغي الأجر من الله تعالى‏.‏ قال‏:‏ ‏\"‏فهل لك من والديك أحد حي‏؟‏‏\"‏ قال‏:‏ نعم بل كلاهما قال‏:‏ ‏\"‏فتبتغي الأجر من الله تعالى‏؟‏‏\"‏ قال‏:‏ نعم‏.‏ قال ‏\"‏فارجع إلى والديك، فأحسن صحبتهما‏\"‏ ‏(‏‏(‏متفق عليه‏.‏ وهذا لفظ مسلم‏)‏‏)‏‏.‏\nوفي رواية لهما‏:‏ جاء رجل فاستأذنه في الجهاد فقال ‏\"‏أحي والداك‏؟‏ قال‏:‏ نعم، قال‏:‏ ‏\"‏ففيهما فجاهد‏\"‏‏.‏",
+        "heading": "- باب بر الوالدين وصلة الأرحام"
+      },
+      "english": {
+        "hadith": "A man came to the Prophet (ﷺ) of Allah and said, \"I swear allegiance to you for emigration and Jihad, seeking reward from Allah.\" He (ﷺ) said, \"Is any of your parents alive?\" He said, \"Yes, both of them are alive.\" He (ﷺ) then asked, \"Do you want to seek reward from Allah?\" He replied in the affirmative. Thereupon Messenger of Allah (ﷺ) said, \"Go back to your parents and keep good company with them\".\n[Al-Bukhari and Muslim].\nIn another narration it is reported that a person came to Messenger of Allah (ﷺ) and sought his permission to participate in Jihad. The Prophet (ﷺ) asked, \"Are your parents alive?\" He replied in the affirmative. The Prophet a(ﷺ) said, \"(You should) consider their service as Jihad.\"",
+        "heading": "Chapter: Kind Treatment towards Parents and establishment of the ties of Blood Relationship",
+        "narrator": "'Abdullah bin 'Amr bin Al-'as (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 321",
+      "inBookRef": "Introduction, Hadith 321",
+      "gradeArabic": ""
+    },
+    {
+      "id": 322,
+      "hadithNumber": "322",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه النبي صلى الله عليه وسلم قال‏:‏ ‏ \"‏ليس الواصل بالمكافئ ولكن الواصل الذي إذا قَطَعت رحمُه وصلها‏\"‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب بر الوالدين وصلة الأرحام"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"The person who perfectly maintains the ties of kinship is not the one who does it because he gets recompensed by his relatives (for being kind and good to them), but the one who truly maintains the bonds of kinship is the one who persists in doing so even though the latter has severed the ties of kinship with him\".\n[Al-Bukhari].",
+        "heading": "Chapter: Kind Treatment towards Parents and establishment of the ties of Blood Relationship",
+        "narrator": "'Abdullah bin 'Amr Al-'as (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 322",
+      "inBookRef": "Introduction, Hadith 322",
+      "gradeArabic": ""
+    },
+    {
+      "id": 323,
+      "hadithNumber": "323",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عائشة قالت‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ ‏ \"‏الرحم معلقة بالعرش تقول‏:‏ من وصلني، وصله الله، ومن قطعني، قطعه الله‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب بر الوالدين وصلة الأرحام"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"The bond of relationship is suspending from the Throne, and says: 'He who keeps good relations with me, Allah will keep connection with him, but whosoever severs relations with me, Allah will sever connection with him\".\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Kind Treatment towards Parents and establishment of the ties of Blood Relationship",
+        "narrator": "'Aishah (May Allah be pleased with her) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 323",
+      "inBookRef": "Introduction, Hadith 323",
+      "gradeArabic": ""
+    },
+    {
+      "id": 324,
+      "hadithNumber": "324",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أم المؤمنين ميمونة بنت الحارث رضي الله عنها أنها أعتقت وليدة ولم تستأذن النبي صلى الله عليه وسلم، فلما كان يومها الذي يدور عليها فيه، قالت‏:‏ أشعرت يا رسول الله أني أعتقت وليدتي‏؟‏ قال‏:‏ ‏\"‏أو فعلت‏؟‏‏\"‏ قالت‏:‏ نعم‏.‏\nقال‏:‏ ‏\"‏أما إنك لو أعطيتها أخوالك كان أعظم لأجرك‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب بر الوالدين وصلة الأرحام"
+      },
+      "english": {
+        "hadith": "It has been narrated that Maimuna bint Al-Harith (May Allah be pleased with her) had set free a slave-girl without the Prophet's permission. When her turn came (the Prophet (ﷺ) used to visit his wives in turns), she made mention of that to him saying, \"Did you know I have set slave-girl free?\" He said, \"Have you, indeed?\" She replied, \"Yes\". He (ﷺ) then remarked, \"Had you given her to your maternal uncles, you would have your reward increased\".\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Kind Treatment towards Parents and establishment of the ties of Blood Relationship",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 324",
+      "inBookRef": "Introduction, Hadith 324",
+      "gradeArabic": ""
+    },
+    {
+      "id": 325,
+      "hadithNumber": "325",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أسماء بنت أبي بكر الصديق رضي الله عنهما قالت‏:‏ قدمت على أمي وهي مشركة في عهد رسول الله صلى الله عليه وسلم، فاستفتيت رسول الله صلى الله عليه وسلم قلت‏:‏ قدمت علي أمي وهي راغبة، أفأصل أمي‏؟‏ قال‏:‏ ‏ \"‏نعم صلي أمك‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب بر الوالدين وصلة الأرحام"
+      },
+      "english": {
+        "hadith": "My mother came to me while she was still a polytheist, so I asked Messenger of Allah (ﷺ), \"My mother, who is ill-disposed to Islam, has come to visit me. Shall I maintain relations with her?\" He (ﷺ) replied, \"Yes, maintain relations with your mother\".\n[Al- Bukhari and Muslim].",
+        "heading": "Chapter: Kind Treatment towards Parents and establishment of the ties of Blood Relationship",
+        "narrator": "Asma' bint Abu Bakr As-Siddiq (May Allah be pleased with her) said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 325",
+      "inBookRef": "Introduction, Hadith 325",
+      "gradeArabic": ""
+    },
+    {
+      "id": 326,
+      "hadithNumber": "326",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن زينب الثقفية امرأة عبد الله بن مسعود رضي الله عنه وعنها قالت‏:‏ قال رسول الله صلى الله عليه وسلم ‏\"‏تصدقن يا معشر النساء ولو من حليكن‏\"‏ قالت‏:‏ فرجعت إلى عبد الله بن مسعود فقلت له‏:‏ إنك رجل خفيف ذات اليد وإن رسول الله صلى الله عليه وسلم قد أمرنا بالصدقة فأته، فاسأله، فإن كان ذلك يجزئ عني وإلا صرفتها إلى غيركم‏.‏ فقال عبد الله‏:‏ بل ائتيه أنت، فانطلقت، فإذا امرأة من الأنصار بباب رسول الله صلى الله عليه وسلم حاجتي حاجتها، وكان رسول الله صلى الله عليه وسلم قد ألقيت عليه المهابة، فخرج علينا بلال، فقلنا له‏:‏ ائت رسول الله صلى الله عليه وسلم، فأخبره أن امرأتين بالباب تسألانك‏:‏ أتجزئ الصدقة عنهما على أزواجهما وعلى أيتام في حجورهما‏؟‏ ولا تخبره من نحن، فدخل على أزواجهما وعلى أيتام في حجورهما‏؟‏ ولا تخبره من نحن، فدخل بلال على رسول الله صلى الله عليه وسلم، فسأله، فقال له رسول الله صلى الله عليه وسلم ‏\"‏من هما‏؟‏‏\"‏ قال‏:‏ امرأة من الأنصار وزينب‏.‏ فقال رسول الله صلى الله عليه وسلم ‏\"‏أي الزيانب هي ‏؟‏‏\"‏ قال‏:‏ امرأة عبد الله، فقال رسول الله صلى الله عليه وسلم‏:‏ ‏\"‏لهما أجران‏:‏ أجر القرابة وأجر الصدقة‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب بر الوالدين وصلة الأرحام"
+      },
+      "english": {
+        "hadith": "When Messenger of Allah (ﷺ) told the women that they should give Sadaqah (charity), even if it should be some of their jewellery, I returned to 'Abdullah bin Mas'ud and said, \"You are a man who does not possess much, and Messenger of Allah (ﷺ) has commanded us to give Sadaqah. So go and ask him if giving to you will serve the purpose; otherwise, I shall give it to someone else.\" He asked me that I should better go myself. I went and found a woman of the Ansar at the door of Messenger of Allah (ﷺ), waiting to ask a similar question as mine. The Prophet (ﷺ) was endowed with dignity, and so we could not go in. When Bilal (May Allah be pleased with him) came out to us, we said to him: \"Go to Messenger of Allah (ﷺ) and tell him that there are two women at the door who have come to ask him whether it will serve them to give Sadaqah to their husbands and to orphans who are in their charge, but do not tell him who we are. Bilal (May Allah be pleased with him) went in and asked him, and Messenger of Allah (ﷺ) asked him who the women were. When he told him that they were a woman of the Ansar and Zainab, he asked him which Zainab it was, and when he was told it was the wife of 'Abdullah bin Mas'ud, he (ﷺ) said, \"They will have a double reward, one for maintaining the ties of kinship and another for Sadaqah\".\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Kind Treatment towards Parents and establishment of the ties of Blood Relationship",
+        "narrator": "Zainab Ath-Thaqafiyah (May Allah be pleased with her) the wife of 'Abdullah bin Mas'ud (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 326",
+      "inBookRef": "Introduction, Hadith 326",
+      "gradeArabic": ""
+    },
+    {
+      "id": 327,
+      "hadithNumber": "327",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي سفيان صخر بن حرب رضي الله عنه في حديثه الطويل في قصة هرقل أن هرقل قال لأبي سفيان‏:‏ فماذا يأمركم به‏؟‏ يعني النبي صلى الله عليه وسلم قال‏:‏ قلت‏:‏ يقول‏:‏ ‏ \"‏اعبدوا الله وحده، ولا تشركوا به شيئًا، واتركوا ما يقول آباؤكم، ويأمرنا بالصلاة، والصدق، والعفاف، والصلة‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب بر الوالدين وصلة الأرحام"
+      },
+      "english": {
+        "hadith": "Heraclius asked me, \"What does this Prophet (ﷺ) teach you?\" I said, \"He orders us to worship Allah Alone and not to associate a thing with Him in worship, to discard what our ancestors said, to perform the Salat (prayer), speak the truth, and maintain the ties of kinship\".\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Kind Treatment towards Parents and establishment of the ties of Blood Relationship",
+        "narrator": "Abu Sufyan Sakhr bin Harb (May Allah be pleased with him) mentioned Heraclius in a long Hadith and said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 327",
+      "inBookRef": "Introduction, Hadith 327",
+      "gradeArabic": ""
+    },
+    {
+      "id": 328,
+      "hadithNumber": "328",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي ذر رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ ‏\"‏إنكم ستفتحون أرضًا يذكر فيها القيراط‏\"‏‏.‏\nوفي رواية‏:‏ ‏\"‏ستفتحون مصر وهي أرض يسمى فيها القيراط، فاستوصوا بأهلها خيرًا، فإن لهم ذمة ورحمًا‏\"‏‏.‏\nوفي رواية‏:‏ ‏\"‏فإذا افتتحتموها، فأحسنوا إلى أهلها، فإن لهم ذمة ورحمًا‏\"‏ أو قال‏:‏ ‏\"‏ذمة وصهرًا‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب بر الوالدين وصلة الأرحام"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"You will soon conquer a land where people deal with Qirat.\"\nAnd according to another version: Messenger of Allah (ﷺ) said, \"You will soon conquer Egypt where Al-Qirat is frequently mentioned. So when you conquer it, treat its inhabitants well. For there lies upon you the responsibility because of blood ties or relationship (with them)\".\n[Muslim].",
+        "heading": "Chapter: Kind Treatment towards Parents and establishment of the ties of Blood Relationship",
+        "narrator": "Abu Dharr (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 328",
+      "inBookRef": "Introduction, Hadith 328",
+      "gradeArabic": ""
+    },
+    {
+      "id": 329,
+      "hadithNumber": "329",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه قال‏:‏ لما نزلت هذه الآية‏:‏ ‏(‏وأنذر عشيرتك الأقربين‏)‏ ‏(‏‏(‏الشعراء‏:‏ 214‏)‏‏)‏ دعا رسول الله صلى الله عليه وسلم قريشًا، فاجتمعوا فعم، وخص وقال‏:‏ ‏ \"‏يا بني عبد شمس، يا بني كعب بن لؤي، أنقذوا أنفسكم من النار، يا بني مرة بن كعب، أنقذوا أنفسكم من النار، يا بني عبد مناف، أنقذوا أنفسكم من النار، يا بني هاشم أنقذوا أنفسكم من النار، يا بني عبد المطلب أنقذوا أنفسكم من النار، يا فاطمة أنقذي نفسك من النار، فإني لا أملك لكم من الله شيئًا، غير أن لكم رحما سأبلها ببلالها‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب بر الوالدين وصلة الأرحام"
+      },
+      "english": {
+        "hadith": "When this Verse was revealed: \"And warn your tribe (O Muhammad (ﷺ)) of near kindred\". (26:214) Messenger of Allah (ﷺ) called the Quraish; when they gathered, he said to them: \"O sons of 'Abd Shams; O sons of Ka'b bin Lu'ai, rescue yourselves from the Fire! O sons of Murrah bin Ka'b, rescue yourselves from the Fire! O sons of 'Abd Manaf, rescue yourselves from the Fire! O sons of 'Abdul-Muttalib, rescue yourselves from the Fire! O Fatimah, rescue yourself from the Fire, for I have no power (to protect you) from Allah in anything except that I would sustain relationship with you\".\n[Muslim].",
+        "heading": "Chapter: Kind Treatment towards Parents and establishment of the ties of Blood Relationship",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 329",
+      "inBookRef": "Introduction, Hadith 329",
+      "gradeArabic": ""
+    },
+    {
+      "id": 330,
+      "hadithNumber": "330",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي عبد الله عمرو بن العاص رضي الله عنهما قال‏:‏ سمعت رسول الله صلى الله عليه وسلم جهارًا غير سر يقول‏:‏ ‏ \"‏إن آل بني فلان ليسوا بأوليائي، إنما وليي الله وصالح المؤمنين، ولكن لهم رحم أبلها ببلالها‏\"‏ ‏(‏‏(‏متفق عليه‏.‏ واللفظ البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب بر الوالدين وصلة الأرحام"
+      },
+      "english": {
+        "hadith": "I heard Messenger of Allah (ﷺ) saying openly not secretly, \"The family of so-and-so (i.e., Abu Talib) are not my supporters. My supporter is Allah and the righteous believing people. But they (that family) have kinship (Rahm) with whom I will maintain good the ties of kinship\".\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Kind Treatment towards Parents and establishment of the ties of Blood Relationship",
+        "narrator": "Abu Abdullah 'Amr bin Al-'as (May Allah be pleased with them) said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 330",
+      "inBookRef": "Introduction, Hadith 330",
+      "gradeArabic": ""
+    },
+    {
+      "id": 331,
+      "hadithNumber": "331",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي أيوب خالد بن زيد الأنصاري رضي الله عنه أن رجلاً قال‏:‏ يا رسول الله أخبرني بعمل يدخلني الجنة، ويباعدني من النار‏.‏ فقال النبي صلى الله عليه وسلم‏:‏ ‏ \"‏تعبد الله، ولاتشرك به شيئًا، وتقيم الصلاة، وتؤتي الزكاة، وتصل الرحم‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب بر الوالدين وصلة الأرحام"
+      },
+      "english": {
+        "hadith": "A man came to Messenger of Allah (ﷺ) and said, \"Direct me to a deed which will admit me to Jannah and take me away from the Fire\". The Messenger of Allah (ﷺ) said, \"Worship Allah and associate no partner with Him, perform As-Salat, pay Zakat, and maintain the ties of kinship\".\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Kind Treatment towards Parents and establishment of the ties of Blood Relationship",
+        "narrator": "Abu Ayyub Khalid bin Zaid Al-Ansari (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 331",
+      "inBookRef": "Introduction, Hadith 331",
+      "gradeArabic": ""
+    },
+    {
+      "id": 332,
+      "hadithNumber": "332",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن سلمان بن عامر رضي الله عنه، عن النبي صلى الله عليه وسلم قال‏:‏ ‏\"‏إذا أفطر أحدكم، فليفطر على تمر، فإنه بركة، فإن لم يجد تمرًا، فالماء، فإنه طهور‏\"‏ وقال‏:‏ ‏\"‏الصدقة على المسكين صدقة، وعلى ذي الرحم ثنتان‏:‏ صدقة وصلة‏\"‏‏.‏\n‏(‏‏(‏رواه الترمذي وقال‏:‏ حديث حسن‏)‏‏)‏‏.‏",
+        "heading": "- باب بر الوالدين وصلة الأرحام"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"When you break fast, you should do it with a date-fruit for there is blessing in it, and if you do not find a date- fruit, break it with water for it is pure.\" Messenger of Allah (ﷺ) added: \"Charity towards a poor person is charity, and towards a relation is both charity and maintaining the ties (of kinship)\".\n[At-Tirmidhi, who classified it as Hadith Hasan].",
+        "heading": "Chapter: Kind Treatment towards Parents and establishment of the ties of Blood Relationship",
+        "narrator": "Salman bin 'Amir (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 332",
+      "inBookRef": "Introduction, Hadith 332",
+      "gradeArabic": ""
+    },
+    {
+      "id": 333,
+      "hadithNumber": "333",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن عمر رضي الله عنهما قال‏:‏ كانت تحتي امرأة، وكنت أحبها، وكان عمر يكرهها، فقال لي‏:‏ طلقها، فأبيت، فأتى عمر رضي الله عنه النبي صلى الله عليه وسلم، فذكر ذلك له، فقال النبي صلى الله عليه وسلم‏:‏ ‏ \"‏طلقها‏\"‏‏.‏\n‏(‏‏(‏رواه أبو داود، والترمذي وقال‏:‏ حديث حسن صحيح‏)‏‏)‏‏.‏",
+        "heading": "- باب بر الوالدين وصلة الأرحام"
+      },
+      "english": {
+        "hadith": "I had a wife whom I loved but 'Umar (May Allah be pleased with him) disliked her. He asked me to divorce her and when I refused, 'Umar (May Allah be pleased with him) went to Messenger of Allah (ﷺ) and mentioned the matter to him. Messenger of Allah (ﷺ) asked me to divorce her.\n[Abu Dawud and At-Tirmidhi, who classified it as Hadith Hasan Sahih].",
+        "heading": "Chapter: Kind Treatment towards Parents and establishment of the ties of Blood Relationship",
+        "narrator": "Ibn 'Umar (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 333",
+      "inBookRef": "Introduction, Hadith 333",
+      "gradeArabic": ""
+    },
+    {
+      "id": 334,
+      "hadithNumber": "334",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي الدرداء رضي الله عنه أن رجلاً أتاه فقال‏:‏ إن لي امرأة وإن أمي تأمرني بطلاقها‏؟‏ فقال‏:‏ سمعت رسول الله صلى الله عليه وسلم يقول ‏ \"‏الوالد أوسط أبواب الجنة، فإن شئت، فأضع ذلك الباب، أو أحفظه‏\"‏ ‏(‏‏(‏رواه الترمذي وقال‏:‏ حديث حسن صحيح‏)‏‏)‏‏.‏",
+        "heading": "- باب بر الوالدين وصلة الأرحام"
+      },
+      "english": {
+        "hadith": "A man came to me and said, \"I have a wife whom my mother commands me to divorce\". I replied him that I had heard Messenger of Allah (ﷺ) saying, \"A parent is the best of the gates of Jannah; so if you wish, keep to the gate, or lose it.\"\n[At-Tirmidhi, who classified it as Hadith Hasan Sahih].",
+        "heading": "Chapter: Kind Treatment towards Parents and establishment of the ties of Blood Relationship",
+        "narrator": "Abud-Darda' (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 334",
+      "inBookRef": "Introduction, Hadith 334",
+      "gradeArabic": ""
+    },
+    {
+      "id": 335,
+      "hadithNumber": "335",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن البراء بن عازب رضي الله عنهما، عن النبي صلى الله عليه وسلم قال‏:‏ ‏\"‏الخالة بمنزلة الأم‏\"‏ ‏(‏‏(‏رواه الترمذي وقال‏:‏ حديث حسن صحيح‏)‏‏)‏‏.‏\nوفي الباب أحاديث كثيرة في الصحيح مشهورة؛ ومنها حديث أصحاب الغار، وحديث جريج وقد سبقا، وأحاديث مشهورة في الصحيح حذفتها اختصارًا، ومن أهمها حديث عمرو بن عبسة رضي الله عنه الطويل المشتمل على جمل كثيرة من قواعد الإسلام وآدابه، وسأذكره بتمامه إن شاء الله تعالى في باب الرجاء، قال فيه‏:‏\nدخلت على النبي صلى الله عليه وسلم بمكة، يعني في أول النبوة، فقلت له‏:‏ ما أنت‏؟‏ قال‏:‏ ‏\"‏نبي‏\"‏ فقلت‏:‏ وما نبي‏؟‏ قال‏:‏ ‏\"‏أرسلني الله تعالى‏\"‏ فقلت‏:‏ بأي شيء أرسلك‏؟‏ قال‏:‏ ‏\"‏أرسلني بصلة الأرحام، وكسر الأوثان، وأن يوحد الله لا يشرك به شيء‏\"‏ ‏(‏‏(‏وذكر تمام الحديث‏.‏ والله أعلم‏)‏‏)‏‏.‏",
+        "heading": "- باب بر الوالدين وصلة الأرحام"
+      },
+      "english": {
+        "hadith": "I heard the Prophet (ﷺ) saying: \"A mother's sister is equivalent to (real) mother (in status)\".\n[At-Tirmidhi, who classified it as Hadith Hasan Sahih]",
+        "heading": "Chapter: Kind Treatment towards Parents and establishment of the ties of Blood Relationship",
+        "narrator": "Al-Bara' bin 'Azib (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 335",
+      "inBookRef": "Introduction, Hadith 335",
+      "gradeArabic": ""
+    },
+    {
+      "id": 336,
+      "hadithNumber": "336",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "و عن أبي بكرة نفيع بن الحارث رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ ‏\"‏ألا أنبئكم بأكبر الكبائر‏؟‏‏\"‏ ثلاثًا قلنا‏:‏ بلى يا رسول الله‏:‏ قال‏:‏ ‏\"‏الإشراك بالله، وعقوق الوالدين\" وكان متكئاً فجلس، فقال: \"ألا و قول الزور و شهادة الزور\" فما زال يكررها حتى قلنا: ليته سكتز‏ ‏(‏‏(‏متفق عليه‏)‏‏)",
+        "heading": "- باب تحريم العقوق وقطيعة الرحم"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"Shall I not inform you of the biggest of the major sins?\" Messenger of Allah (ﷺ) asked this question thrice. We said, \"Yes, O Messenger of Allah. (Please inform us.)\". He said, \"Ascribing partners to Allah, and to be undutiful to your parents\". Messenger of Allah (ﷺ) sat up from his reclining position and said, \"And I warn you against giving forged statement and a false testimony; I warn you against giving forged statement and a false testimony\". Messenger of Allah (ﷺ) kept on repeating that warning till we wished he would stop.\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Prohibition of Disobeying Parents and severance of Relations",
+        "narrator": "Abu Bakrah Nufai' bin Al-Harith (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 336",
+      "inBookRef": "Introduction, Hadith 336",
+      "gradeArabic": ""
+    },
+    {
+      "id": 337,
+      "hadithNumber": "337",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عبد الله بن عمرو بن العاص رضي الله عنهما عن النَّبيّ قَالَ : \"الكَبَائِرُ : الإشْرَاكُ بالله ، وَعُقُوقُ الوَالِدَيْنِ ، وَقَتْلُ النَّفْس ، وَاليَمِينُ الغَمُوسُ\" . ((رواه البخاري)) .",
+        "heading": "- باب تحريم العقوق وقطيعة الرحم"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"(Of the) major sins are: to ascribe partners to Allah, disobey parents, murder someone, and to take a false oath (intentionally)\".\n[Al- Bukhari].",
+        "heading": "Chapter: Prohibition of Disobeying Parents and severance of Relations",
+        "narrator": "Abdullah bin 'Amr bin Al-'as (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 337",
+      "inBookRef": "Introduction, Hadith 337",
+      "gradeArabic": ""
+    },
+    {
+      "id": 338,
+      "hadithNumber": "338",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏\"‏من الكبائر شتم الرجل والديه‏!‏‏\"‏ قالوا‏:‏ يا رسول الله وهل يشتم الرجل والديه‏؟‏ ‏!‏ قال‏:‏ ‏\"‏نعم؛ يسب أبا الرجل، فيسب أباه، ويسب أمه، فيسب أمه‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏\nوفي رواية ‏\"‏إن من أكبر الكبائر أن يلعن الرجل والديه‏!‏‏\"‏ قيل ‏:‏ يا رسول الله كيف يلعن الرجل والديه‏؟‏ ‏!‏ قال‏ \"‏يسب أبا الرجل ، فيسب أباه، ويسب أمه، فيسب أمه‏\"‏‏.‏",
+        "heading": "- باب تحريم العقوق وقطيعة الرحم"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"It is one of the gravest sins to abuse one's parents.\" It was asked (by the people): \"O Messenger of Allah, can a man abuse his own parents?\" Messenger of Allah (ﷺ) said, \"He abuses the father of somebody who, in return, abuses the former's father; he then abuses the mother of somebody who, in return, abuses his mother\".\n[Al-Bukhari and Muslim].\nAnother narration is: Messenger of Allah (ﷺ) said, \"One of the major sins is to curse one's parents\". It was submitted: \"O Messenger of Allah! How can a man curse his own parents?\" He (ﷺ) said, \"When someone curses the parents of another man who in return abuses the former's father; and when someone abuses the mother of another man who in return abuses his mother.\"",
+        "heading": "Chapter: Prohibition of Disobeying Parents and severance of Relations",
+        "narrator": "'Abdullah bin 'Amr bin Al-'as (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 338",
+      "inBookRef": "Introduction, Hadith 338",
+      "gradeArabic": ""
+    },
+    {
+      "id": 339,
+      "hadithNumber": "339",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي محمد جبير من مطعم رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏لايدخل الجنة قاطع‏\"‏ قال سفيان في روايته‏:‏ يعني ‏:‏ قاطع رحم ‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب تحريم العقوق وقطيعة الرحم"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"The person who severs the bond of kinship will not enter Jannah\".\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Prohibition of Disobeying Parents and severance of Relations",
+        "narrator": "Abu Muhammad Jubair bin Mut'im (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 339",
+      "inBookRef": "Introduction, Hadith 339",
+      "gradeArabic": ""
+    },
+    {
+      "id": 340,
+      "hadithNumber": "340",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي عيسى المغيرة بن شعبة رضي الله عنه عن النبي صلى الله عليه وسلم قال‏:‏ ‏ \"‏إن الله تعالى حرم عليكم عقوق الأمهات، ومنعًا وهات، ووأد البنات، وكره لكم قيل وقال، وكثرة السؤال ، وإضاعة المال‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب تحريم العقوق وقطيعة الرحم"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"Allah has forbidden you: disobedience to your mothers, to withhold (what you should give), or demand (what you do not deserve), and to bury your daughters alive. And Allah dislikes idle talk, to ask too many questions (for things which will be of no benefit to one), and to waste your wealth\".\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Prohibition of Disobeying Parents and severance of Relations",
+        "narrator": "Abu 'Isa Al-Mughirah bin Shu'bah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 340",
+      "inBookRef": "Introduction, Hadith 340",
+      "gradeArabic": ""
+    },
+    {
+      "id": 341,
+      "hadithNumber": "341",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن ابن عمر رضي الله عنهما أن النبي صلى الله عليه وسلم قال‏:‏ ‏ \"‏إن أبر البر أن يصل الرجل ود أبيه‏\"‏‏.‏",
+        "heading": "- باب فضل بر أصدقاء الأب والأم والأقارب والزوجة وسائر من يندب إكرامه"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"The finest act of goodness is that a person should treat kindly the loved ones of his father\".",
+        "heading": "Chapter: Excellence in doing Good to the Friends of Parents and other Relatives",
+        "narrator": "'Abdullah bin 'Umar (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 341",
+      "inBookRef": "Introduction, Hadith 341",
+      "gradeArabic": ""
+    },
+    {
+      "id": 342,
+      "hadithNumber": "342",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عبد الله بن دينار عن عبد الله بن عمر رضي الله عنهما أن رجلاً من الأعراب لقيه بطريق مكة، فسلم عليه عبد الله بن عمر، وحمله على حمار كان يركبه، وأعطاه عمامة كانت على رأسه، قال ابن دينار‏:‏ فقلنا له‏:‏ أصلحك الله إنهم الأعراب وهم يرضون اليسير فقال عبد الله بن عمر‏:‏ إن أبا هذا كان ودًا لعمر بن الخطاب رضي الله عنه وإني سمعت رسول الله صلى الله عليه وسلم يقول‏:‏ ‏\"‏إن أبر البر صلة الرجل أهل ود أبيه‏\"‏‏.‏\nوفي رواية عن ابن دينار عن ابن عمر أنه كان إذا خرج إلى مكة كان له حمار يتروح عليه إذا مل ركوب الراحلة، وعمامة يشد بها رأسه، فبينا هو يومًا على ذلك الحمار إذ مر به أعرابي، فقال‏:‏ ألست ابن فلان بن فلان‏؟‏ قال‏:‏ بلى‏.‏ فأعطاه الحمار، فقال‏:‏ اركب هذا، وأعطاه العمامة وقال‏:‏ اشدد بها رأسك ، فقال له بعض أصحابه‏:‏ غفر الله لك أعطيت هذا الأعرابي حمارًا كنت تروح عليه، وعمامة كنت تشد بها رأسك‏؟‏ فقال‏:‏إني سمعت رسول الله صلى الله عليه وسلم يقول‏:‏ ‏\"‏إن من أبر البر أن يصل الرجل أهل ود أبيه بعد أن يولي‏\"‏ وإن أباه كان صديقًا لعمر رضي الله عنه ،",
+        "heading": "- باب فضل بر أصدقاء الأب والأم والأقارب والزوجة وسائر من يندب إكرامه"
+      },
+      "english": {
+        "hadith": "'Abdullah bin 'Umar (May Allah be pleased with them) met a bedouin on his way to Makkah, he greeted him, offered him to mount the donkey he was riding and gave him the turban he was wearing on his head. Ibn Dinar said to him: \"May Allah make you pious! Bedouins can be satisfied with anything you give them (i.e., what you have given the bedouin is too much). Upon this, 'Abdullah bin 'Umar said, the father of this man was one of 'Umar's friends whom he loved best, and I heard Messenger of Allah saying, \"The finest act of goodness is the good treatment of someone whom one's father loves\".\nAnother narration goes: When 'Abdullah bin 'Umar (May Allah be pleased with them) set out to Makkah, he kept a donkey with him to ride when he would get tired from the riding of the camel, and had a turban which he tied round his head. One day, as he was riding the donkey, a bedouin happened to pass by him. He ('Abdullah bin 'Umar) said, \"Aren't you so-and-so?\" The bedouin said, \"Yes\". He ('Abdullah bin 'Umar) gave him his donkey and his turban and said, \"Ride this donkey, and tie this turban round your head\". Some of his companions said, \"May Allah forgive you, you gave to this bedouin the donkey which you enjoyed to ride for change, and the turban which you tied round your head\".'Abdullah bin 'Umar said,\"I heard Messenger of Allah (ﷺ) saying, 'The finest act of goodness is the kind treatment of a person to the loved ones of his father after his death,' and the father of this person was a friend of 'Umar (May Allah be pleased with him).\n[Muslim].",
+        "heading": "Chapter: Excellence in doing Good to the Friends of Parents and other Relatives",
+        "narrator": "'Abdullah bin Dinar reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 342",
+      "inBookRef": "Introduction, Hadith 342",
+      "gradeArabic": ""
+    },
+    {
+      "id": 343,
+      "hadithNumber": "343",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "و عن أبي أُسَيد- بضم الهمزة وفتح السين- مالك بن ربيعة الساعدي رضي الله عنه قال‏:‏ بينا نحن جلوس عند رسول الله صلى الله عليه وسلم إذ جاءه رجل من بني سلمة فقال‏:‏ يا رسول الله هل بقي من بر أبوي شيء أبرهما به بعد موتهما‏؟‏ فقال‏:‏ ‏ \"‏ نعم، الصلاة عليهما، والاستغفار لهما، وإنفاذ عهدهما من بعدهما، وصلة الرحم التي لا توصل إلا بهما، وإكرام صديقهما‏\"‏ ‏(‏‏(‏رواه أبو داود‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل بر أصدقاء الأب والأم والأقارب والزوجة وسائر من يندب إكرامه"
+      },
+      "english": {
+        "hadith": "We were sitting with Messenger of Allah (ﷺ) when a man of Banu Salamah came to him and asked, \"O Messenger of Allah! Is there any obedience to parents left that I can show to them after their death?\" He (ﷺ) replied, \"Yes, to pray for them, to supplicate for their forgiveness, to fulfill their promises after their death, to maintain the ties of kinship which cannot be maintained except through them, and honour their friends.\"\n[Abu Dawud].",
+        "heading": "Chapter: Excellence in doing Good to the Friends of Parents and other Relatives",
+        "narrator": "Abu Usaid Malik bin Rabi'ah As-Sa'idi (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 343",
+      "inBookRef": "Introduction, Hadith 343",
+      "gradeArabic": ""
+    },
+    {
+      "id": 344,
+      "hadithNumber": "344",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عائشة رضي الله عنها قالت‏:‏ ما غرت على أحد من نساء النبي صلى الله عليه وسلم ما غرت على خديجة رضي الله عنها، وما رأيتها قط، ولكن كان يكثر ذكرها، وربما ذبح الشاة، ثم يقطعها أعضاء، ثم يبعثها في صدائق خديجة، فربما قلت له‏:‏ كأن لم يكن في الدنيا إلا خديجة‏!‏ فيقول‏:‏ ‏\"‏إنها كانت وكانت وكان لي منها ولد‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏\nوفي رواية وإن كان ليذبح الشاء، فيُهدي في خلائلها منها ما يسعهن‏.‏\nوفي رواية كان إذا ذبح الشاة يقول‏:‏ ‏\"‏أرسلوا بها إلى أصدقاء خديجة‏\"‏‏.‏\nوفي رواية قالت‏:‏ استأذنت هالة بنت خويلد أخت خديجة على رسول الله صلى الله عليه وسلم، فعرف استئذان خديجة، فارتاح لذلك فقال‏:‏ اللهم هالة بنت خويلد‏\"‏‏.‏",
+        "heading": "- باب فضل بر أصدقاء الأب والأم والأقارب والزوجة وسائر من يندب إكرامه"
+      },
+      "english": {
+        "hadith": "I never felt jealous of any of the wives of the Prophet (ﷺ) as much as I did of Khadijah (May Allah be pleased with her), although I have never seen her, but the Prophet (ﷺ) used to mention her very often. Whenever he slaughtered a sheep, he would cut it into pieces and send them to the women friends of Khadijah (May Allah be pleased with her). When I sometimes said to him: \"You treat Khadijah in such a way as if there is no woman on earth except her\". He (ﷺ) would say, \"Khadijah was such and such (commending her and speaking well of her), and I had children from her\".\n[Al-Bukhari and Muslim].\nAnother narration is: And if he (ﷺ) slaughtered a sheep, he would send meat to the friends of Khadijah (May Allah be pleased with her) as a present as much as would suffice them.\nAnother narration is: When a sheep was slaughtered, he (ﷺ) would say, \"Send this meat to Khadijah's friends.\" Once, Halah bint Khuwailid (May Allah be pleased with her), sister of Khadijah (May Allah be pleased with her), sought permission of Messenger of Allah (ﷺ) to enter. He recognized and recalled to his mind the manner of Khadijah (May Allah be pleased with her) and was deeply moved. He said, \"O Allah, she must be Halah bint Khuwailid\".\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Excellence in doing Good to the Friends of Parents and other Relatives",
+        "narrator": "'Aishah (May Allah be pleased with her) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 344",
+      "inBookRef": "Introduction, Hadith 344",
+      "gradeArabic": ""
+    },
+    {
+      "id": 345,
+      "hadithNumber": "345",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أنس بن مالك رضي الله عنه قال‏:‏ خرجت مع جرير بن عبد الله البجلي رضي الله عنه في سفر، فكان يخدمني فقلت له‏:‏ لا تفعل، فقال‏:‏ إني قد رأيت الأنصار تصنع برسول الله صلى الله عليه وسلم شيئًا آليت على نفسي أن لا أصحب أحدًا منهم إلا خدمته‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب فضل بر أصدقاء الأب والأم والأقارب والزوجة وسائر من يندب إكرامه"
+      },
+      "english": {
+        "hadith": "I set out along with Jarir bin 'Abdullah Al-Bajali (May Allah be pleased with him) on a journey and he served me. I said to him: \"Don't do that.\" Thereupon, he said, \"I have seen the Ansar doing this with Messenger of Allah (ﷺ), and I swore by Allah, whenever I accompany anyone of the Ansar, I would serve him\".\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Excellence in doing Good to the Friends of Parents and other Relatives",
+        "narrator": "Anas bin Malik (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 345",
+      "inBookRef": "Introduction, Hadith 345",
+      "gradeArabic": ""
+    },
+    {
+      "id": 346,
+      "hadithNumber": "346",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن يزيد بن حيان قال‏:‏ انطلقت أنا وحصين بن سبرة، وعمرو بن مسلم إلى زيد بن أرقم رضي الله عنهم، فلما جلسنا إليه قال له حصين‏:‏ لقد لقيت يا زيد خيرًا كثيرًا، رأيت رسول الله صلى الله عليه وسلم وسمعت حديثه، وغزوت معه، وصليت خلفه‏:‏ لقد لقيت يا زيد خيرًا كثيرًا، حدثنا يا زيد ما سمعت من رسول الله صلى الله عليه وسلم قال‏:‏ يا ابن أخى والله لقد كبرت سني، وقدم عهدي، ونسيت بعض الذي كنت أعي من رسول الله صلى الله عليه وسلم، فماحدثتكم ، فاقبلوا، وما لا فلا تكلفونيه ثم قال‏:‏ قام رسول الله صلى الله عليه وسلم يومًا فينا خطيبًا بماء يدعى خماء بين مكة والمدينة، فحمد الله، وأثنى عليه، ووعظ، وذكر، ثم قال‏:‏ ‏\"‏أما بعد، ألا أيها الناس، فإنما أنا بشر يوشك أن يأتي رسول ربي فأجيب، وأنا تارك فيكم ثقلين‏.‏ أولهما كتاب الله، فيه الهدى والنور، فخذوا بكتاب الله، واستمسكوا به‏.‏ فحث على كتاب الله، ورغب فيه ثم قال‏:‏ ‏\"‏وأهل بيتي أذكركم الله في أهل بيتي، أذكركم الله في أهل بيتي‏\"‏، فقال له حصين‏:‏ ومن أهل بيته يا زيد، أليس نساؤه من أهل بيته‏؟‏ قال‏:‏ نساؤه من أهل بيته، ولكن أهل بيته من حرم الصدقة بعده، قال‏:‏ ومن هم‏؟‏ قال‏:‏ هم آل علي، وآل عقيل، وآل جعفر، وآل عباس قال‏:‏ كل هؤلاء حرم الصدقة‏؟‏ قال‏:‏ نعم‏.‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏ وفي رواية ‏\"‏ ألا وإني تارك فيكم ثقلين‏:‏ أحدهما كتاب الله وحبل الله، ومن أتبعه كان على الهدى، ومن تركه كان على ضلالة‏\"‏‏.‏",
+        "heading": "- باب إكرام أهل بيت رسول الله صلى الله عليه وسلم وبيان فضلهم"
+      },
+      "english": {
+        "hadith": "I went along with Husain bin Sabrah and 'Amr bin Muslim to Zaid bin Arqam (May Allah be pleased with them) and, as we sat by his side, Husain said to him, \"Zaid, you acquired great merits, you saw Messenger of Allah (ﷺ), listened to him talking, fought by his side in (different) battles, and offered Salat (prayer) behind him. Zaid, you have indeed earned great merits. Could you narrate to us what you heard from Messenger of Allah (ﷺ)?\" Zaid said, \"By Allah! I have grown old and have almost spent up my age and I have forgotten some of the things which I remembered in connection with Messenger of Allah (ﷺ), so accept what I narrate to you, do not compel me to narrate what I fail to narrate\". He then said, \"One day Messenger of Allah (ﷺ) stood up to deliver a Khutbah at a watering place known as Khumm between Makkah and Al-Madinah. He praised Allah, extolled Him, and exhorted (us) and said, 'Amma Ba'du. O people, I am a human being. I am about to receive a messenger (the angel of death) from my Rubb and I will respond to Allah's Call, but I am leaving with you two weighty things: the first is the Book of Allah, in which there is right guidance and light, so hold fast to the Book of Allah and adhere to it.' He exhorted (us to hold fast) to the Book of Allah and then said, 'The second is the members of my household, I remind you (to be kind) to the members of my family. I remind you (to be kind) to the members of my family. Husain said to Zaid, \"Who are the members of his household, O Zaid? Aren't his wives the members of his family?\" Thereupon Zaid said, \"His wives are the members of his family. (But here) the members of his family are those for whom Zakat is forbidden\". He asked, \"Who are they?\" Zaid said, \"Ali and the offspring of 'Ali, 'Aqil and the offspring of 'Aqil and the offspring of Ja'far and the offspring of 'Abbas.\" Husain asked, \"For all of them the acceptance of Zakat is forbidden?\" Zaid (May Allah be pleased with him) said, \"Yes\".\n[Muslim].\nAnother narration is: Messenger of Allah (ﷺ) said, \"I am leaving behind me two weighty things. One of them is the Book of Allah; that is the strong rope of Allah. Whosoever holds firmly to it, will be the guided, and whosoever leaves it goes astray\".",
+        "heading": "Chapter: Showing reverence to the Family of Allah's Messenger (pbuh)",
+        "narrator": "Yazid bin Haiyan reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 346",
+      "inBookRef": "Introduction, Hadith 346",
+      "gradeArabic": ""
+    },
+    {
+      "id": 347,
+      "hadithNumber": "347",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن عمر رضي الله عنهما، عن أبي بكر رضي الله عنه موقوفًا عليه أنه قال ‏:‏ ارقبوا محمدًا صلى الله عليه وسلم في أهل بيته، ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب إكرام أهل بيت رسول الله صلى الله عليه وسلم وبيان فضلهم"
+      },
+      "english": {
+        "hadith": "Abu Bakr (May Allah be pleased with him) said: \"Show reverence to Messenger of Allah (ﷺ) by honouring the members of his family.\"\n[Al- Bukhari].",
+        "heading": "Chapter: Showing reverence to the Family of Allah's Messenger (pbuh)",
+        "narrator": "Ibn 'Umar (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 347",
+      "inBookRef": "Introduction, Hadith 347",
+      "gradeArabic": ""
+    },
+    {
+      "id": 348,
+      "hadithNumber": "348",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي مسعود عقبة بن عمرو البدري الأنصاري رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏\"‏يؤم القوم أقرؤهم لكتاب الله، فإن كانوا في القراءة سواء، فأعلمهم بالسنة، فإن كانوا في السنة سواء، فأقدمهم هجرة، فإن كانوا في الهجرة سواء، فأقدمهم سنًا، ولا يؤمن الرجل الرجل في سلطانه، ولا يقعد في بيته على تكرمته إلا بإذنه‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏\nوفي رواية له‏:‏ ‏\"‏فأقدمهم سلمًا‏\"‏ بدل ‏\"‏سنًا‏\"‏ ‏:‏ أو إسلامًا‏.‏\nوفي رواية‏:‏ يؤم القوم أقرؤهم لكتاب الله، وأقدمهم قراءة، فإن كانت قراءتهم فيؤمهم أقدمهم هجرة، فإن كانوا في الهجرة سواء، فليؤمهم أكبرهم سنًا‏\"‏‏.‏",
+        "heading": "- باب توقير العلماء والكبار وأهل الفضل وتقديمهم على غيرهم، ورفع مجالسهم، وإظهار مرتبتهم"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"The person who is best versed in the recitation of the Book of Allah, should lead the prayer; but if all those present are equally versed in it, then the one who has most knowledge of the Sunnah; if they are equal in that respect too, then the one who has emigrated (to Al-Madinah) first, if they are equal in this respect also, then the oldest of them. No man should lead another in prayer where the latter has authority, or sit in his house, without his permission\".\n[Muslim].\nIn another narration in Muslim: Messenger of Allah (ﷺ) said, \"One who is senior most in accepting Islam, should lead the Salat (prayer)\".\nYet another narration is: Messenger of Allah (ﷺ) said, \"A man who is well versed in the Book of Allah and can recite it better, should lead the Salat (prayer); if (all those present) are equal in this respect, then the man who is senior most in respect of emigration, if they are equal in that respect too, then the oldest of them should lead the prayer\".\n[Muslim].",
+        "heading": "Chapter: Revering the Scholars and Elders, Preferring them to others and raising their Status",
+        "narrator": "Abu Mas'ud 'Uqbah bin 'Amr Al-Badri Al-Ansari (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 348",
+      "inBookRef": "Introduction, Hadith 348",
+      "gradeArabic": ""
+    },
+    {
+      "id": 349,
+      "hadithNumber": "349",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه قال‏:‏ كان رسول الله صلى الله عليه وسلم يمسح مناكبنا في الصلاة ويقول‏:‏ ‏ \"‏استووا ولا تختلفوا، فتختلف قلوبكم، ليلني منكم أولو الأحلام والنهى، ثم الذين يلونهم‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب توقير العلماء والكبار وأهل الفضل وتقديمهم على غيرهم، ورفع مجالسهم، وإظهار مرتبتهم"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) would place his hands upon our shoulders when we would form rows for As-Salat (the prayer) and say, \"Stand in straight rows and do not differ among yourselves, or else your hearts will differ due to disaccord. Let those be nearest to me who are mature and endowed with understanding (of the religion), then those who are nearest to them in these respects and then those who are nearest to them\".\n[Muslim].",
+        "heading": "Chapter: Revering the Scholars and Elders, Preferring them to others and raising their Status",
+        "narrator": "Abu Mas'ud Al-Ansari (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 349",
+      "inBookRef": "Introduction, Hadith 349",
+      "gradeArabic": ""
+    },
+    {
+      "id": 350,
+      "hadithNumber": "350",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عبد الله بن مسعود رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ ‏\"‏ليلني منكم أولو الأحلام والنهى، ثم الذين يلونهم‏\"‏ ثلاثًا ‏\"‏وإياكم وهيشات الأسوق‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب توقير العلماء والكبار وأهل الفضل وتقديمهم على غيرهم، ورفع مجالسهم، وإظهار مرتبتهم"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"Let those be nearest to me in Salat (prayer) who are mature and possess (religious) knowledge, then those who are nearest to them in these respects\". He repeated this three times and then added, \"Beware of indulging in the loose talks of the markets (when you are in the mosque)\".\n[Muslim].",
+        "heading": "Chapter: Revering the Scholars and Elders, Preferring them to others and raising their Status",
+        "narrator": "'Abdullah bin Mas'ud (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 350",
+      "inBookRef": "Introduction, Hadith 350",
+      "gradeArabic": ""
+    }
+  ]
+}

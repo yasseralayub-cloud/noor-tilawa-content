@@ -1,0 +1,1265 @@
+{
+  "book": {
+    "slug": "riyadussalihin",
+    "name": "Riyad as-Salihin",
+    "arabicName": "رياض الصالحين",
+    "languagePair": "arabic_english",
+    "hadithCount": 1896
+  },
+  "page": 18,
+  "perPage": 50,
+  "total": 1896,
+  "totalPages": 38,
+  "hadiths": [
+    {
+      "id": 851,
+      "hadithNumber": "851",
+      "chapterId": "5",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عائشة رضي الله عنه قالت‏:‏ قال لي رسول الله صلى الله عليه وسلم‏:‏ “هذا جبريل يقرأ عليك السلام‏\"‏ قالت‏:‏ قلت‏:‏ ‏\"‏وعليه السلام ورحمة الله وبركاته‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏\nوهكذا وقع في بعض روايات الصحيحين‏:‏ \"وبركاته\" وفي بعضها بحذفها وزيادة الثقة مقبولة",
+        "heading": "- باب كيفية السلام"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said to me, \"This is Jibril (Gabriel) who is conveying you greetings of peace.\" I responded: \"Wa 'Alaihis-Salamu wa Rahmatullahi wa Barakatuhu (May peace be upon him and the Mercy of Allah and His Blessings).\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Words to be Used for Offering Greetings",
+        "narrator": "'Aishah (May Allah be pleased with her) reported:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب السلام",
+        "english": "The Book of Greetings"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 851",
+      "inBookRef": "Book 5, Hadith 8",
+      "gradeArabic": ""
+    },
+    {
+      "id": 852,
+      "hadithNumber": "852",
+      "chapterId": "5",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أنس رضي الله عنه أن النبي صلى الله عليه وسلم، كان إذا تكلم بكلمة أعادها ثلاثًا حتى تفهم عنه، وإذا أتى على قوم فسلم عليهم سلم عليهم ثلاثًا‏.‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏\nوهذا محمول على ما إذا كان الجمع كثيرًا‏.‏",
+        "heading": "- باب كيفية السلام"
+      },
+      "english": {
+        "hadith": "Anas (May Allah be pleased with him) reported the Prophet (ﷺ) used to repeat his words thrice so that the meaning thereof would be fully understood, and whenever he came upon a gathering of people, he would greet them. He would repeat Salam thrice.\n[Al- Bukhari].",
+        "heading": "Chapter: Words to be Used for Offering Greetings",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب السلام",
+        "english": "The Book of Greetings"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 852",
+      "inBookRef": "Book 5, Hadith 9",
+      "gradeArabic": ""
+    },
+    {
+      "id": 853,
+      "hadithNumber": "853",
+      "chapterId": "5",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن المقداد رضي الله عنه في حديثه الطويل قال‏:‏ كنا نرفع للنبي صلى الله عليه وسلم نصيبه من اللبن، فيجيء من الليل، فيسلم تسليمًا لا يوقظ نائمًا، ويسمع اليقظان، فجاء النبي صلى الله عليه وسلم فسلم كما كان يُسلم‏.‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب كيفية السلام"
+      },
+      "english": {
+        "hadith": "We used to reserve for the Prophet (ﷺ) his share of the milk, and he would come at night and offer greetings in such a manner as did not disturb those asleep and was heard only by those who were awake. In fact, the Prophet (ﷺ) came and offered greetings as usual.\n[Muslim].",
+        "heading": "Chapter: Words to be Used for Offering Greetings",
+        "narrator": "Al-Miqdad (May Allah be pleased with him) reported in a long Hadith:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب السلام",
+        "english": "The Book of Greetings"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 853",
+      "inBookRef": "Book 5, Hadith 10",
+      "gradeArabic": ""
+    },
+    {
+      "id": 854,
+      "hadithNumber": "854",
+      "chapterId": "5",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أسماء بنت يزيد رضي الله عنه عنها أن رسول الله صلى الله عليه وسلم، مر في المسجد يومًا، وعصبة من النساء قعود، فألوى بيده بالتسليم‏.‏ ‏(‏‏(‏رواه الترمذي وقال‏:‏ حديث حسن‏)‏‏)‏‏",
+        "heading": "- باب كيفية السلام"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) passed through the mosque one day and there was a group of women (about ten of them) sitting in the mosque. He raised his hand to offer greetings.\n[At- Tirmidhi, who classified it as Hasan].",
+        "heading": "Chapter: Words to be Used for Offering Greetings",
+        "narrator": "Asma' bint Yazid (May Allah be pleased with her) reported:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب السلام",
+        "english": "The Book of Greetings"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 854",
+      "inBookRef": "Book 5, Hadith 11",
+      "gradeArabic": ""
+    },
+    {
+      "id": 855,
+      "hadithNumber": "855",
+      "chapterId": "5",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي أمامة رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ ‏ \"‏إن أولى الناس بالله من بدأهم بالسلام‏\"‏ ‏(‏‏(‏رواه أبو داود بإسناد جيد، ورواه الترمذي بنحوه وقال‏:‏ حديث حسن، وقد ذكر بعده‏)‏‏)‏‏.‏",
+        "heading": "- باب كيفية السلام"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said: Those who are nearest to Allah are they who are first to give a salutation.\n[Abu Dawud] And At- Tirmidhi narrated its meaning and classified it as Hasan.",
+        "heading": "Chapter: Words to be Used for Offering Greetings",
+        "narrator": "Narrated Abu Umamah:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب السلام",
+        "english": "The Book of Greetings"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 855",
+      "inBookRef": "Book 5, Hadith 12",
+      "gradeArabic": ""
+    },
+    {
+      "id": 856,
+      "hadithNumber": "856",
+      "chapterId": "5",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي جري الهجيمي رضي الله عنه قال‏:‏ أتيت رسول الله صلى الله عليه وسلم فقلت‏:‏ عليك السلام يا رسول الله قال‏:‏ ‏ \"‏لا تقل عليك السلام؛ فإن عليك السلام تحية الموتى‏\"‏‏.‏\n‏(‏‏(‏رواه أبو داود، والترمذي وقال‏:‏ حديث حسن صحيح‏.‏ وقد سبق بطوله‏)‏‏)‏‏.‏",
+        "heading": "- باب كيفية السلام"
+      },
+      "english": {
+        "hadith": "I saw the Messenger of Allah (ﷺ) and said: \"Alaikas-Salamu ya Rasulallah! (Upon you be peace, O Messenger of Allah)!\" He said, \"Do not say: 'Alaikas-Salamu (Upon you be peace).' This is the Salam to the dead.\"\n[Abu Dawud and At-Tirmidhi, who classified the hadith as Hasan Sahih].",
+        "heading": "Chapter: Words to be Used for Offering Greetings",
+        "narrator": "Abu Juraiy Al-Hujaimi (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب السلام",
+        "english": "The Book of Greetings"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 856",
+      "inBookRef": "Book 5, Hadith 13",
+      "gradeArabic": ""
+    },
+    {
+      "id": 857,
+      "hadithNumber": "857",
+      "chapterId": "5",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن أبي هريرة رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏\"‏يسلم الراكب على الماشي، والماشي على القاعد، والقليل على الكثير” ‏(‏‏(‏متفق عليه‏)‏‏)‏\nوفي رواية للبخاري‏:‏ ‏\"‏والصغير على الكبير‏\"‏",
+        "heading": "- باب آداب السلام"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, 'A rider should greet a pedestrian; a pedestrian should greet one who is sitting; and a small group should greet a large group (of people).''\n[Al-Bukhari and Muslim].\nThe narration in Al-Bukhari adds: The Messenger of Allah (ﷺ) said, \"The young should greet the elderly.''",
+        "heading": "Chapter: The Etiquette of Offering Greetings",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب السلام",
+        "english": "The Book of Greetings"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 857",
+      "inBookRef": "Book 5, Hadith 14",
+      "gradeArabic": ""
+    },
+    {
+      "id": 858,
+      "hadithNumber": "858",
+      "chapterId": "5",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي أمامة صُدي بن عجلان الباهلي رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ “إن أولى الناس بالله من بدأهم بالسلام‏\"‏ ‏(‏‏(‏رواه أبو داود بإسناد جيد‏)‏‏)‏‏.‏\nورواه الترمذي عن أبي أمامة رضي الله عنه‏:‏ قيل‏:‏ يا رسول الله، الرجلان يلتقيان، أيهما يبدأ بالسلام‏؟‏ قال‏:‏ ‏\"‏أولاهما بالله تعالى‏\"‏ قال الترمذي ‏:‏ حديث حسن‏.‏",
+        "heading": "- باب آداب السلام"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"The person nearest to Allah is one who is the first to offer greeting.\"\n[Abu Dawud, with a sound chain].\nThe narration in At-Tirmidhi is: The Messenger of Allah (ﷺ) was asked: \"O Messenger of Allah! When two persons meet, who should greet the other first?'' The Messenger of Allah (ﷺ) said, \"The person nearest to Allah (i.e., one who is more obedient and therefore closer to Allah will say: As-Salam first).\"",
+        "heading": "Chapter: The Etiquette of Offering Greetings",
+        "narrator": "Abu Umamah Sudaiy bin `Ajlan Al-Bahili (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب السلام",
+        "english": "The Book of Greetings"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 858",
+      "inBookRef": "Book 5, Hadith 15",
+      "gradeArabic": ""
+    },
+    {
+      "id": 859,
+      "hadithNumber": "859",
+      "chapterId": "5",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن أبي هريرة رضي الله عنه في حديث المسيء صلاته أنه جاء فصلى، ثم جاء النبي صلى الله عليه وسلم، فسلم عليه، فرد عليه السلام، فقال‏:‏ ‏ \"‏ارجع فصلِ، فإنك لم تصلِ‏\"‏ فرجع فصلى، ثم جاء فسلم على النبي صلى الله عليه وسلم، حتى فعل ذلك ثلاث مرات” ‏(‏‏(‏متفق عليه‏)‏‏)‏",
+        "heading": "- باب استحباب إعادة السلام على من تكرر لقاؤه على قرب بأن دخل ثم خرج ثم دخل في الحال، أو حال بينهما شجرة ونحوها"
+      },
+      "english": {
+        "hadith": "He came to the Prophet (ﷺ) and greeted him. The Prophet (ﷺ) responded to the greeting and said, \"Go back and repeat your Salat because you have not performed the Salat (properly).'' He again performed Salat as he had prayed before and came to the Prophet (ﷺ) and greeted him. The Prophet (ﷺ) responded to the greetings (and repeated his words to him). This act of repeating (the Salat and the Salam) was done thrice.\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: The Excellence of Greeting the Acquaintance Repeatedly",
+        "narrator": "Abu Hurairah (May Allah be pleased with him)reported in the Hadith concerning the person who was at fault in performing his Salat (prayer):"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب السلام",
+        "english": "The Book of Greetings"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 859",
+      "inBookRef": "Book 5, Hadith 16",
+      "gradeArabic": ""
+    },
+    {
+      "id": 860,
+      "hadithNumber": "860",
+      "chapterId": "5",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه عن رسول الله صلى الله عليه وسلم، قال‏:‏ ‏ \"‏إذا لقي أحدكم أخاه، فليسلم عليه، فإن حالت بينهما شجرة، أو جدار، أو حجر، ثم لقيه، فليسلم عليه‏\"‏ ‏(‏‏(‏رواه أبو داود‏)‏‏)‏‏.‏",
+        "heading": "- باب استحباب إعادة السلام على من تكرر لقاؤه على قرب بأن دخل ثم خرج ثم دخل في الحال، أو حال بينهما شجرة ونحوها"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"When one of you meets a brother (in Faith) he should greet him. Then if a tree or a wall or a stone intervenes between them and then he meets him again, he should greet him.\"\n[Abu Dawud].",
+        "heading": "Chapter: The Excellence of Greeting the Acquaintance Repeatedly",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب السلام",
+        "english": "The Book of Greetings"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 860",
+      "inBookRef": "Book 5, Hadith 17",
+      "gradeArabic": ""
+    },
+    {
+      "id": 861,
+      "hadithNumber": "861",
+      "chapterId": "5",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أنس رضي الله عنه قال‏:‏ قال لي رسول الله صلى الله عليه وسلم ‏:‏ ‏ \"‏يا بُني، إذا دخلت على أهلك، فسلم، يكن بركة عليك، وعلى أهل بيتك‏\"‏ ‏(‏‏(‏رواه الترمذي وقال‏:‏ حديث حسن صحيح‏)‏‏)‏‏.‏",
+        "heading": "- باب استحباب السلام إذا دخل بيته"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said to me, \"Dear son, when you enter your house, say As- Salamu 'Alaikum to your family, for it will be a blessing both to you and to your family.\"\n[At-Tirmidhi, who classified it as Hasan Sahih].",
+        "heading": "Chapter: The Excellence of Greeting Upon Entering the House",
+        "narrator": "Anas bin Malik (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب السلام",
+        "english": "The Book of Greetings"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 861",
+      "inBookRef": "Book 5, Hadith 18",
+      "gradeArabic": ""
+    },
+    {
+      "id": 862,
+      "hadithNumber": "862",
+      "chapterId": "5",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن أنس رضي الله عنه أنه مر على صبيان، فسلم عليهم، وقال‏:‏ كان رسول الله صلى الله عليه وسلم يفعله” ‏(‏‏(‏متفق عليه‏)‏‏)‏",
+        "heading": "- باب السلام على الصبيان"
+      },
+      "english": {
+        "hadith": "\"Messenger of Allah (ﷺ) used to do the same.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Greeting Children",
+        "narrator": "Anas (May Allah be pleased with him) reported that he passed by some children and greeted them. Then he said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب السلام",
+        "english": "The Book of Greetings"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 862",
+      "inBookRef": "Book 5, Hadith 19",
+      "gradeArabic": ""
+    },
+    {
+      "id": 863,
+      "hadithNumber": "863",
+      "chapterId": "5",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن سهل بن سعد رضي الله عنه قال‏:‏ كانت فينا امرأة -وفي رواية‏:‏ كانت لنا عجوز- تأخذ من أصول السلق فتطرحه في القدر، وتكركر حبات من شعير، فإذا صلينا الجمعة، وانصرفنا، نُسلم عليها، فتقدمه إلينا‏\"‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب سلام الرجل على زوجته والمرأة من محارمه وعلى أجنبية وأجنبيات لا يخاف الفتنة بهن وسلامهن بهذا الشرط"
+      },
+      "english": {
+        "hadith": "There was a woman (in another narration; an old woman) among us who would put beet root in a pot and add to it some ground barley. She used to cook them together. On returning from the Friday prayer, we would greet her and she would offer it to us.\n[Al-Bukhari].",
+        "heading": "Chapter: A man sayinig salam to his wife or a mahram woman or non-mahrmam woman or women not fearing tribulation by them and giving them salam with this condition",
+        "narrator": "Sahl bin Sa`d (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب السلام",
+        "english": "The Book of Greetings"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 863",
+      "inBookRef": "Book 5, Hadith 20",
+      "gradeArabic": ""
+    },
+    {
+      "id": 864,
+      "hadithNumber": "864",
+      "chapterId": "5",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أم هانئ فاختة بنت أبي طالب رضي الله عنه قالت‏:‏ أتيت النبي صلى الله عليه وسلم يوم الفتح وهو يغتسل، وفاطمة تستره بثوب، فسلمت، وذكرت الحديث” ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب سلام الرجل على زوجته والمرأة من محارمه وعلى أجنبية وأجنبيات لا يخاف الفتنة بهن وسلامهن بهذا الشرط"
+      },
+      "english": {
+        "hadith": "I went to the Prophet (ﷺ) on the day of the conquest of Makkah. He was taking a bath and Fatimah was screening him with a cloth. I greeted him. And she mentioned the rest of the Hadith.\n[Muslim].",
+        "heading": "Chapter: A man sayinig salam to his wife or a mahram woman or non-mahrmam woman or women not fearing tribulation by them and giving them salam with this condition",
+        "narrator": "Umm Hani (May Allah be pleased with her), the daughter of Abu Talib reported:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب السلام",
+        "english": "The Book of Greetings"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 864",
+      "inBookRef": "Book 5, Hadith 21",
+      "gradeArabic": ""
+    },
+    {
+      "id": 865,
+      "hadithNumber": "865",
+      "chapterId": "5",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أسماء بنت يزيد رضي الله عنه قالت‏:‏ مر علينا النبي صلى الله عليه وسلم في نسوة فسلم علينا‏.‏\n‏(‏‏(‏رواه أبو داود، والترمذي وقال‏:‏ حديث حسن، وهذا لفظ أبي داود))\nولفظ الترمذي‏:‏ أن رسول الله صلى الله عليه وسلم مر في المسجد يومًا، وعصبة من النساء قعود، فألوى بيده بالتسليم‏‏‏.‏",
+        "heading": "- باب سلام الرجل على زوجته والمرأة من محارمه وعلى أجنبية وأجنبيات لا يخاف الفتنة بهن وسلامهن بهذا الشرط"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) passed by us when we were with a party of women, and he greeted us with salam.\n[Abu Dawud and At-Tirmidhi who classified it as Hasan]. This is the wording of Abu Dawud.\nIn At-Tirmidhi: that the Messenger of Allah (ﷺ) passed through the Masjid one day, and a group of women were sitting, so he motioned his hand with the salam.",
+        "heading": "Chapter: A man sayinig salam to his wife or a mahram woman or non-mahrmam woman or women not fearing tribulation by them and giving them salam with this condition",
+        "narrator": "Asma bint Yazid (May Allah be pleased with her) reported:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب السلام",
+        "english": "The Book of Greetings"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 865",
+      "inBookRef": "Book 5, Hadith 22",
+      "gradeArabic": ""
+    },
+    {
+      "id": 866,
+      "hadithNumber": "866",
+      "chapterId": "5",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن أبي هريرة رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏ لا تبدءوا اليهود ولا النصارى بالسلام، فإذا لقيتم أحدهم في طريق فاضطروه إلى أضيقه‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب تحريم ابتدائنا الكافر بالسلام وكيفية الرد عليهم واستحباب السلام على أهل مجلس فيهم مسلمون وكفار"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Do not greet the Jews and the Christians before they greet you; and when you meet any one of them on the road, force him to go to the narrowest part of it.\"\n[Muslim].",
+        "heading": "Chapter: Greeting Non-Muslims and the Prohibition of Taking Initiative in Doing So",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب السلام",
+        "english": "The Book of Greetings"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 866",
+      "inBookRef": "Book 5, Hadith 23",
+      "gradeArabic": ""
+    },
+    {
+      "id": 867,
+      "hadithNumber": "867",
+      "chapterId": "5",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أنس رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ ‏\"‏إذا سلم عليكم أهل الكتاب فقولوا‏:‏ وعليكم” ‏(‏‏(‏متفق عليه‏)‏‏)‏",
+        "heading": "- باب تحريم ابتدائنا الكافر بالسلام وكيفية الرد عليهم واستحباب السلام على أهل مجلس فيهم مسلمون وكفار"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"When the people of the Book greet you, respond with: 'Wa 'alaikum' (And upon you)\".\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Greeting Non-Muslims and the Prohibition of Taking Initiative in Doing So",
+        "narrator": "Anas (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب السلام",
+        "english": "The Book of Greetings"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 867",
+      "inBookRef": "Book 5, Hadith 24",
+      "gradeArabic": ""
+    },
+    {
+      "id": 868,
+      "hadithNumber": "868",
+      "chapterId": "5",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أسامة رضي الله عنه أن النبي صلى الله عليه وسلم مر على مجلس فيه أخلاط من المسلمين والمشركين -عبدة الأوثان واليهود- فسلم عليهم النبي صلى الله عليه وسلم‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب تحريم ابتدائنا الكافر بالسلام وكيفية الرد عليهم واستحباب السلام على أهل مجلس فيهم مسلمون وكفار"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) passed by a mixed company of people which included Muslims, polytheists and Jews, and he gave them the greeting (i.e., saying As- Salamu 'Alaikum).\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Greeting Non-Muslims and the Prohibition of Taking Initiative in Doing So",
+        "narrator": "Usamah bin Zaid (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب السلام",
+        "english": "The Book of Greetings"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 868",
+      "inBookRef": "Book 5, Hadith 25",
+      "gradeArabic": ""
+    },
+    {
+      "id": 869,
+      "hadithNumber": "869",
+      "chapterId": "5",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ ‏\"‏إذا انتهى أحدكم إلى المجلس فليسلم، فإذا أراد أن يقوم فليسلم، فليست الأولى بأحق من الآخرة‏\"‏ ‏(‏‏(‏رواه أبو داود، والترمذي وقال‏:‏ حديث حسن‏\"‏‏)‏‏)‏‏.‏",
+        "heading": "- باب استحباب السلام إذا قام من المجلس وفارق جلساءه أو جليسه"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"When one of you arrives in a gathering, he should offer Salam to those who are already there, and he should also do so when he intends to depart. The first act of greeting is not more meritorious than the last.''\n[Abu Dawud and At-Tirmidhi].",
+        "heading": "Chapter: The Excellence of Greeting Upon Arrival and Departure",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب السلام",
+        "english": "The Book of Greetings"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 869",
+      "inBookRef": "Book 5, Hadith 26",
+      "gradeArabic": ""
+    },
+    {
+      "id": 870,
+      "hadithNumber": "870",
+      "chapterId": "5",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي موسي الأشعري رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ “ الاستئذان ثلاث، فإن أذن لك وإلا فارجع‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏",
+        "heading": "- باب الاستئذان وآدابه"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Permission is to be sought thrice. If permission is granted, you may enter; otherwise, go back.\"\n[Al- Bukhari and Muslim].",
+        "heading": "Chapter: Seeking Permission to Enter (Someone's House) and Manners Relating to It",
+        "narrator": "Abu Musa Al-Ash'ari (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب السلام",
+        "english": "The Book of Greetings"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 870",
+      "inBookRef": "Book 5, Hadith 27",
+      "gradeArabic": ""
+    },
+    {
+      "id": 871,
+      "hadithNumber": "871",
+      "chapterId": "5",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن سهل بن سعد قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏ \"‏إنما جعل الاستئذان من أجل البصر‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب الاستئذان وآدابه"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Seeking permission to enter (somebody's house) has been prescribed in order to restrain the eyes (from looking at something we are not supposed to look at).\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Seeking Permission to Enter (Someone's House) and Manners Relating to It",
+        "narrator": "Sahl bin Sa'd (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب السلام",
+        "english": "The Book of Greetings"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 871",
+      "inBookRef": "Book 5, Hadith 28",
+      "gradeArabic": ""
+    },
+    {
+      "id": 872,
+      "hadithNumber": "872",
+      "chapterId": "5",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ربعي بن حراش قال‏:‏ حدثنا رجل من بني عامر استأذن علي النبي صلى الله عليه وسلم وهو في بيت، فقال‏:‏ أألج‏؟‏ فقال رسول الله صلى الله عليه وسلم لخادمه‏:‏ ‏\"‏أخرج إلي هذا وعلمه الاستئذان، فقل له‏:‏ قل‏:‏ السلام عليكم، أأدخل‏؟‏” فسمعه الرجل فقال‏:‏ السلام عليكم، أأدخل‏؟‏ فأذن له النبي صلى الله عليه وسلم ، فدخل‏.‏ ‏(‏‏(‏رواه أبو داود بإسناد صحيح‏)‏‏)‏‏.‏",
+        "heading": "- باب الاستئذان وآدابه"
+      },
+      "english": {
+        "hadith": "A man of Banu 'Amir tribe has told us that he had asked the Prophet (ﷺ) for permission to enter when he was at home. He said: \"May I enter?\" the Messenger of Allah (ﷺ) said to the servant, \"Go out and instruct him about the manner of seeking permission. Tell him to say: As-Salamu 'Alaikum (may peace be upon you). May I come in?\" The man heard this and said: \"As-Salamu 'Alaikum (may peace be upon you). May I come in?\" The Prophet (ﷺ) then granted him permission and he entered.\n[Abu Dawud].",
+        "heading": "Chapter: Seeking Permission to Enter (Someone's House) and Manners Relating to It",
+        "narrator": "Rib'i bin Hirash (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب السلام",
+        "english": "The Book of Greetings"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 872",
+      "inBookRef": "Book 5, Hadith 29",
+      "gradeArabic": ""
+    },
+    {
+      "id": 873,
+      "hadithNumber": "873",
+      "chapterId": "5",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن كلدة بن الحنبل رضي الله عنه قال‏:‏ أتيت النبي صلى الله عليه وسلم ، فدخلت عليه ولم أسلم، فقال النبي صلى الله عليه وسلم ‏:‏ ‏ \"‏ارجع فقل السلام عليكم أأدخل‏؟‏‏\"‏\n‏(‏‏(‏رواه أبو داود، والترمذي وقال‏:‏ حديث حسن‏)‏‏)‏‏.‏",
+        "heading": "- باب الاستئذان وآدابه"
+      },
+      "english": {
+        "hadith": "I visited the Prophet (ﷺ) and I entered his house without seeking permission. So he said, \"Go back and say: 'As-Salamu 'alaikum (may peace be upon you). May I come in?\"'\n[Abu Dawud and At- Tirmidhi].",
+        "heading": "Chapter: Seeking Permission to Enter (Someone's House) and Manners Relating to It",
+        "narrator": "Kildah bin Al-Hanbal (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب السلام",
+        "english": "The Book of Greetings"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 873",
+      "inBookRef": "Book 5, Hadith 30",
+      "gradeArabic": ""
+    },
+    {
+      "id": 874,
+      "hadithNumber": "874",
+      "chapterId": "5",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن أنس رضي الله عنه في حديثه المشهور في الإسراء قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏ \"‏ثم صعد بي جبريل إلي السماء الدنيا فاستفتح، فقيل‏:‏ من هذا‏؟‏ قال‏:‏ جبريل، قيل‏:‏ومن معك‏؟‏ قال‏:‏ محمد‏.‏ ثم صعد إلي السماء الثانية والثالثة والرابعة وسائرهن، ويقال في باب كل سماء‏:‏ من هذا‏؟‏ فيقول‏:‏ جبريل‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب بيان أن السُّنة إذا قيل للمستأذن من أنت أن يقول‏:‏ فلان فيسمي نفسه بما يعرف به من اسم أو كنية وكراهة قوله ‏\"‏أنا‏\"‏ ونحوها"
+      },
+      "english": {
+        "hadith": "`Who is there?' He replied: `Jibril.' He was asked: `Who is with you?' He said: `Muhammad.' Then he ascended to the second heaven and requested for the opening of the gate. He was asked: `Who is there?' He said: `Jibril.' He was asked: `Who is with you?' He replied: `Muhammad.' In the same way he ascended to the third, fourth and all the heavens (i.e., until the seventh). At all of the gates he was asked: `Who is there?' He replied: Jibril.'''\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Seeking Permission to Enter by Stating One's Name",
+        "narrator": "Anas (May Allah be pleased with him) reported in the course of his famous Hadith pertaining to Al-Isra' (the Ascension) that Messenger of Allah (ﷺ) said, \"Then Jibril (Gabriel) ascended along with me to the nearest heaven and requested for the gate to be opened. He was asked:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب السلام",
+        "english": "The Book of Greetings"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 874",
+      "inBookRef": "Book 5, Hadith 31",
+      "gradeArabic": ""
+    },
+    {
+      "id": 875,
+      "hadithNumber": "875",
+      "chapterId": "5",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي ذر رضي الله عنه قال‏:‏ خرجت ليلة من الليالي، فإذا رسول الله صلى الله عليه وسلم يمشي وحده، فجعلت أمشي في ظل القمر، فالتفت فرآني فقال‏:‏ ‏ \"‏من هذا‏؟‏‏\"‏ فقلت‏:‏ أبو ذر، ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب بيان أن السُّنة إذا قيل للمستأذن من أنت أن يقول‏:‏ فلان فيسمي نفسه بما يعرف به من اسم أو كنية وكراهة قوله ‏\"‏أنا‏\"‏ ونحوها"
+      },
+      "english": {
+        "hadith": "I stepped out one night and saw the Messenger of Allah (ﷺ) walking by himself. I began to walk in the moonlit night. He turned round and saw me and asked, \"Who is there?\" I replied: \"Abu Dharr.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Seeking Permission to Enter by Stating One's Name",
+        "narrator": "Abu Dharr (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب السلام",
+        "english": "The Book of Greetings"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 875",
+      "inBookRef": "Book 5, Hadith 32",
+      "gradeArabic": ""
+    },
+    {
+      "id": 876,
+      "hadithNumber": "876",
+      "chapterId": "5",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أم هانيء رضي الله عنها قالت‏:‏ أتيت النبي صلى الله عليه وسلم وهو يغتسل وفاطمة تستره فقال ‏ \"‏ من هذه‏؟‏‏\"‏ فقلت‏:‏ أنا أم هانيء‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب بيان أن السُّنة إذا قيل للمستأذن من أنت أن يقول‏:‏ فلان فيسمي نفسه بما يعرف به من اسم أو كنية وكراهة قوله ‏\"‏أنا‏\"‏ ونحوها"
+      },
+      "english": {
+        "hadith": "I went to the Prophet (ﷺ) who was taking a bath while Fatimah was screening him. He asked, \"Who is there?\" I replied: \"I am Umm Hani.\"\n[Al- Bukhari and Muslim].",
+        "heading": "Chapter: Seeking Permission to Enter by Stating One's Name",
+        "narrator": "Umm Hani (May Allah be pleased with her) reported:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب السلام",
+        "english": "The Book of Greetings"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 876",
+      "inBookRef": "Book 5, Hadith 33",
+      "gradeArabic": ""
+    },
+    {
+      "id": 877,
+      "hadithNumber": "877",
+      "chapterId": "5",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن جابر رضي الله عنه قال‏:‏ أتيت النبي صلى الله عليه وسلم فدققت الباب، فقال ‏\"‏من ذا‏؟‏‏\"‏ فقلت‏:‏ أنا، فقال‏:‏ ‏\"‏أنا أنا‏؟‏‏!‏‏\"‏ كـأنه كرهها ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب بيان أن السُّنة إذا قيل للمستأذن من أنت أن يقول‏:‏ فلان فيسمي نفسه بما يعرف به من اسم أو كنية وكراهة قوله ‏\"‏أنا‏\"‏ ونحوها"
+      },
+      "english": {
+        "hadith": "I went to the Prophet (ﷺ) and knocked at the door (to seek permission). He asked, \"Who is there?\" I said: \"I\". He repeated, \" I, I?!\" as if he disliked it.\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Seeking Permission to Enter by Stating One's Name",
+        "narrator": "Jabir (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب السلام",
+        "english": "The Book of Greetings"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 877",
+      "inBookRef": "Book 5, Hadith 34",
+      "gradeArabic": ""
+    },
+    {
+      "id": 878,
+      "hadithNumber": "878",
+      "chapterId": "5",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن أبي هريرة رضي الله عنه أن النبي صلى الله عليه وسلم قال‏:‏ ‏ \"‏إن الله يحب العطاس، ويكره التثاؤب، فإذا عطس أحدكم وحمد الله تعالي كان حقاً علي كل مسلم سمعه أن يقول له‏:‏يرحمك الله، وأما التثاؤب فإنما هو من الشيطان، فإذا تثاءب أحدكم فليرده ما استطاع، فإن أحدكم إذا تثاءب ضحك منه الشيطان‏\"‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب استحباب تشميت العاطس إذا حمد الله تعالى وكراهة تشميته إذا لم يحمد الله تعالى و بيان آداب التشميت و العطاس والتثاؤب"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"Allah likes sneezing and dislikes yawning. When any one of you sneezes and says `Al-hamdu lillah (praise be to Allah)', it becomes obligatory upon every Muslim who hears him to respond with `Yarhamuk-Allah (may Allah have mercy on you)'. Yawning is from the devil. When one of you feels like yawning, he should restrain it as much as possible, for the devil laughs when one of you yawns.\"\n[Al-Bukhari].",
+        "heading": "Chapter: Saying \"Al-Hamdulillah\" When Sneezing, Its Reply, and Manners Relating to Sneezing and Yawning",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب السلام",
+        "english": "The Book of Greetings"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 878",
+      "inBookRef": "Book 5, Hadith 35",
+      "gradeArabic": ""
+    },
+    {
+      "id": 879,
+      "hadithNumber": "879",
+      "chapterId": "5",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه عن النبي صلى الله عليه وسلم الله قال‏:‏ ‏ \"‏إذا عطس أحدكم فليقل‏:‏ الحمد لله؛ وليقل له أخوه أو أصحابه‏:‏ يرحمك الله، فإذا قال له‏:‏ يرحمك الله، فليقل‏:‏ يهديكم الله ويصلح بالكم‏\"‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب استحباب تشميت العاطس إذا حمد الله تعالى وكراهة تشميته إذا لم يحمد الله تعالى و بيان آداب التشميت و العطاس والتثاؤب"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"When one of you sneezes he should say: 'Al-hamdu lillah (praise be to Allah),' and his brother or his companion should say to him: 'Yarhamuk-Allah (may Allah have mercy on you).' When he says this he should reply: 'Yahdikum-ullah wa yuslihu balakum (may Allah guide you and render sound your state of affairs).\"'\n[Al- Bukhari].",
+        "heading": "Chapter: Saying \"Al-Hamdulillah\" When Sneezing, Its Reply, and Manners Relating to Sneezing and Yawning",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب السلام",
+        "english": "The Book of Greetings"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 879",
+      "inBookRef": "Book 5, Hadith 36",
+      "gradeArabic": ""
+    },
+    {
+      "id": 880,
+      "hadithNumber": "880",
+      "chapterId": "5",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي موسي رضي الله عنه قال‏:‏ سمعت رسول الله صلى الله عليه وسلم يقول‏:‏ ‏ \"‏إذا عطس أحدكم فحمد الله فشمتوه، فإن لم يحمد الله فلا تشمتوه‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب استحباب تشميت العاطس إذا حمد الله تعالى وكراهة تشميته إذا لم يحمد الله تعالى و بيان آداب التشميت و العطاس والتثاؤب"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"When one of you sneezes and praises Allah (i.e., says Al-hamdu lillah), you should invoke Allah's Mercy upon him (i.e., say Yarhamuk-Allah); but if he does not praise Allah, you should not respond.\" [Muslim].",
+        "heading": "Chapter: Saying \"Al-Hamdulillah\" When Sneezing, Its Reply, and Manners Relating to Sneezing and Yawning",
+        "narrator": "Abu Musa (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب السلام",
+        "english": "The Book of Greetings"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 880",
+      "inBookRef": "Book 5, Hadith 37",
+      "gradeArabic": ""
+    },
+    {
+      "id": 881,
+      "hadithNumber": "881",
+      "chapterId": "5",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أنس رضي الله عنه قال‏:‏ عطس رجلان عند النبي صلى الله عليه وسلم ، فشمت أحدهما ولم يشمت الآخر، فقال الذي لم يشمته‏:‏ عطس فلان فشمته، وعطست فلم تشمتني‏؟‏ فقال‏:‏ ‏ \"‏هذا حمد الله، وإنك لم تحمد الله‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏",
+        "heading": "- باب استحباب تشميت العاطس إذا حمد الله تعالى وكراهة تشميته إذا لم يحمد الله تعالى و بيان آداب التشميت و العطاس والتثاؤب"
+      },
+      "english": {
+        "hadith": "When two men sneezed in the presence of the Prophet (ﷺ), he responded to one with \"Yarhamuk-Allah (may Allah have mercy on you)\" and did not respond to the other. The latter said to him: \"You invoked a blessing on this man but did not do so in my case.\" The Prophet (ﷺ) replied, \"He praised Allah (i.e., he said 'Al-hamdu lillah') but you did not.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Saying \"Al-Hamdulillah\" When Sneezing, Its Reply, and Manners Relating to Sneezing and Yawning",
+        "narrator": "Anas (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب السلام",
+        "english": "The Book of Greetings"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 881",
+      "inBookRef": "Book 5, Hadith 38",
+      "gradeArabic": ""
+    },
+    {
+      "id": 882,
+      "hadithNumber": "882",
+      "chapterId": "5",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه قال‏:‏ كان رسول الله صلى الله عليه وسلم إذا عطس وضع يده أو ثوبه علي فيه، وخفض -أو غض- بها صوته‏.‏ شك الراوي‏.‏ ‏(‏‏(‏رواه أبو داود، والترمذي وقال‏:‏ حديث حسن صحيح‏)‏‏)‏‏.‏",
+        "heading": "- باب استحباب تشميت العاطس إذا حمد الله تعالى وكراهة تشميته إذا لم يحمد الله تعالى و بيان آداب التشميت و العطاس والتثاؤب"
+      },
+      "english": {
+        "hadith": "Whenever the Messenger of Allah (ﷺ) sneezed, he would cover his mouth with his hand or a piece of cloth - thereby suppressing the sound.\n[Abu Dawud and At-Tirmidhi].",
+        "heading": "Chapter: Saying \"Al-Hamdulillah\" When Sneezing, Its Reply, and Manners Relating to Sneezing and Yawning",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب السلام",
+        "english": "The Book of Greetings"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 882",
+      "inBookRef": "Book 5, Hadith 39",
+      "gradeArabic": ""
+    },
+    {
+      "id": 883,
+      "hadithNumber": "883",
+      "chapterId": "5",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي موسي رضي الله عنه قال‏:‏ كان اليهود يتعاطسون عند رسول الله صلى الله عليه وسلم يرجون أن يقول لهم‏:‏ يرحمكم الله، فيقول‏:‏ ‏\"‏‏\"‏يهديكم الله ويصلح بالكم‏\"‏ ‏(‏‏(‏رواه أبو داود، والترمذي وقال‏:‏ حديث حسن صحيح‏)‏‏)‏‏.‏",
+        "heading": "- باب استحباب تشميت العاطس إذا حمد الله تعالى وكراهة تشميته إذا لم يحمد الله تعالى و بيان آداب التشميت و العطاس والتثاؤب"
+      },
+      "english": {
+        "hadith": "The Jews used to intentionally sneeze in the presence of the Messenger of Allah (ﷺ) hoping that he would say to them: 'Yarhamukum-ullah (may Allah have mercy on you),' but he would respond with: \"Yahdikum-ullahu wa yuslihu balakum (may Allah guide you and render sound your state of affairs).\"\n[Abu Dawud and At- Tirmidhi].",
+        "heading": "Chapter: Saying \"Al-Hamdulillah\" When Sneezing, Its Reply, and Manners Relating to Sneezing and Yawning",
+        "narrator": "Abu Musa (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب السلام",
+        "english": "The Book of Greetings"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 883",
+      "inBookRef": "Book 5, Hadith 40",
+      "gradeArabic": ""
+    },
+    {
+      "id": 884,
+      "hadithNumber": "884",
+      "chapterId": "5",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي سعيد الخدري رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏ \"‏إذا تثاءب أحدكم فليمسك بيده علي فيه، فإن الشيطان يدخل‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب استحباب تشميت العاطس إذا حمد الله تعالى وكراهة تشميته إذا لم يحمد الله تعالى و بيان آداب التشميت و العطاس والتثاؤب"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"When one yawns, he should put his hand over his mouth, otherwise the devil will enter.\"\n[Muslim].",
+        "heading": "Chapter: Saying \"Al-Hamdulillah\" When Sneezing, Its Reply, and Manners Relating to Sneezing and Yawning",
+        "narrator": "Abu Sa'id Al-Khudri (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب السلام",
+        "english": "The Book of Greetings"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 884",
+      "inBookRef": "Book 5, Hadith 41",
+      "gradeArabic": ""
+    },
+    {
+      "id": 885,
+      "hadithNumber": "885",
+      "chapterId": "5",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن أبي الخطاب قتادة قال‏:‏ قلت لأنس‏:‏ أكانت المصافحة في أصحاب رسول الله صلى الله عليه وسلم ‏؟‏ قال‏:‏ نعم‏\"‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب استحباب المصافحة عند اللقاء وبشاشة الوجه وتقبيل يد الرجل الصالح وتقبيل ولده شفقة ومعانقة القادم من سفر وكراهية الانحناء"
+      },
+      "english": {
+        "hadith": "I asked Anas: \"Did the Companions of the Messenger of Allah (ﷺ) use to shake hands?'' He said: \"Yes.''\n[Al-Bukhari].",
+        "heading": "Chapter: The Excellence of Shaking Hands When Greeting Someone",
+        "narrator": "Abu Khattab Qatadah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب السلام",
+        "english": "The Book of Greetings"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 885",
+      "inBookRef": "Book 5, Hadith 42",
+      "gradeArabic": ""
+    },
+    {
+      "id": 886,
+      "hadithNumber": "886",
+      "chapterId": "5",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أنس رضي الله عنه قال‏:‏ لما جاء أهل اليمن قال رسول الله صلى الله عليه وسلم ‏:‏ “قد جاءكم أهل اليمن، وهم أول من جاء بالمصافحة‏\"‏ ‏(‏‏(‏رواه أبو داود بإسناد صحيح‏)‏‏)‏‏.‏",
+        "heading": "- باب استحباب المصافحة عند اللقاء وبشاشة الوجه وتقبيل يد الرجل الصالح وتقبيل ولده شفقة ومعانقة القادم من سفر وكراهية الانحناء"
+      },
+      "english": {
+        "hadith": "When the people of Yemen came, the Messenger of Allah (ﷺ) said, \"The people of Yemen have visited you. They are the first to introduce the tradition of handshaking.\"\n[Abu Dawud].",
+        "heading": "Chapter: The Excellence of Shaking Hands When Greeting Someone",
+        "narrator": "Anas (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب السلام",
+        "english": "The Book of Greetings"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 886",
+      "inBookRef": "Book 5, Hadith 43",
+      "gradeArabic": ""
+    },
+    {
+      "id": 887,
+      "hadithNumber": "887",
+      "chapterId": "5",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن البراء رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏ \"‏ما من مسلمين يلتقيان فيتصافحان إلا غفر لهما قبل أن يفترقا‏\"‏ ‏(‏‏(‏رواه أبو داود‏)‏‏)‏‏.‏",
+        "heading": "- باب استحباب المصافحة عند اللقاء وبشاشة الوجه وتقبيل يد الرجل الصالح وتقبيل ولده شفقة ومعانقة القادم من سفر وكراهية الانحناء"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Two Muslims will not meet and shake hands without having their sins forgiven (by Allah ) before they depart.\"\n[Abu Dawud].",
+        "heading": "Chapter: The Excellence of Shaking Hands When Greeting Someone",
+        "narrator": "Al-Bara' (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب السلام",
+        "english": "The Book of Greetings"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 887",
+      "inBookRef": "Book 5, Hadith 44",
+      "gradeArabic": ""
+    },
+    {
+      "id": 888,
+      "hadithNumber": "888",
+      "chapterId": "5",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أنس رضي الله عنه قال‏:‏ قال رجل‏:‏ يا رسول الله، الرجل منا يلقي أخاه أو صديقه، أينحني له قال‏:‏ ‏\"‏لا‏\"‏ قال‏:‏ أفيلتزمه ويقبله‏؟‏فال‏:‏ ‏\"‏لا‏\"‏ قال‏:‏ فيأخذ بيده ويصافحه‏؟‏ قال‏:‏‏\"‏نعم‏\"‏ ‏(‏‏(‏رواه الترمذي وقال‏:‏ حديث حسن‏)‏‏)‏‏.‏",
+        "heading": "- باب استحباب المصافحة عند اللقاء وبشاشة الوجه وتقبيل يد الرجل الصالح وتقبيل ولده شفقة ومعانقة القادم من سفر وكراهية الانحناء"
+      },
+      "english": {
+        "hadith": "A man asked: \"O Messenger of Allah! When a man meets a brother or a friend, should he bow to him?\" He said, \"No.\" The man asked whether he should embrace and kiss him? The Messenger of Allah (ﷺ) replied, \"No.\" He asked whether he should hold his hand and shake it? The Messenger of Allah (ﷺ) replied, \"Yes.\"\n[At-Tirmidhi].",
+        "heading": "Chapter: The Excellence of Shaking Hands When Greeting Someone",
+        "narrator": "Anas (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب السلام",
+        "english": "The Book of Greetings"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 888",
+      "inBookRef": "Book 5, Hadith 45",
+      "gradeArabic": ""
+    },
+    {
+      "id": 889,
+      "hadithNumber": "889",
+      "chapterId": "5",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن صفوان بن عسال رضي الله عنه قال‏:‏ قال يهودي لصاحبه‏:‏ اذهب بنا إلي هذا النبي صلى الله عليه وسلم فأتيا رسول الله صلى الله عليه وسلم ، فسألاه عن تسع آيات بينات؛ فذكر الحديث إلي قوله‏:‏ فقبلا يده ورجله، وقالا‏:‏ نشهد أنك نبي‏.‏ ‏(‏‏(‏رواه الترمذي وغيره بأسانيد صحيحة‏)‏‏)‏‏.‏",
+        "heading": "- باب استحباب المصافحة عند اللقاء وبشاشة الوجه وتقبيل يد الرجل الصالح وتقبيل ولده شفقة ومعانقة القادم من سفر وكراهية الانحناء"
+      },
+      "english": {
+        "hadith": "A Jew asked his companion to take him to the Prophet (ﷺ); and when they came to the Messenger of Allah (ﷺ), they asked him about the nine clear signs (given to Prophet Musa). Safwan narrated the long Hadith which concludes: They kissed the hands and feet of the Messenger of Allah (ﷺ) and said: \"We testify that you are a Prophet.\"\n[At-Tirmidhi]",
+        "heading": "Chapter: The Excellence of Shaking Hands When Greeting Someone",
+        "narrator": "Safwan bin 'Assal (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب السلام",
+        "english": "The Book of Greetings"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 889",
+      "inBookRef": "Book 5, Hadith 46",
+      "gradeArabic": ""
+    },
+    {
+      "id": 890,
+      "hadithNumber": "890",
+      "chapterId": "5",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن عمر، رضي الله عنهما، قصة قال فيها‏:‏ فدنونا من النبي صلى الله عليه وسلم فقبلنا يده‏\"‏ ‏(‏‏(‏رواه أبو داود‏)‏‏)‏‏.‏",
+        "heading": "- باب استحباب المصافحة عند اللقاء وبشاشة الوجه وتقبيل يد الرجل الصالح وتقبيل ولده شفقة ومعانقة القادم من سفر وكراهية الانحناء"
+      },
+      "english": {
+        "hadith": "\"We came near the Prophet (ﷺ) and kissed his hand.\"\n[Abu Dawud]",
+        "heading": "Chapter: The Excellence of Shaking Hands When Greeting Someone",
+        "narrator": "In a narration of Ibn Umar (May Allah be pleased with them) at the end of the narration of the Hadith ) he said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب السلام",
+        "english": "The Book of Greetings"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 890",
+      "inBookRef": "Book 5, Hadith 47",
+      "gradeArabic": ""
+    },
+    {
+      "id": 891,
+      "hadithNumber": "891",
+      "chapterId": "5",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عائشة رضي الله عنها قالت‏:‏ قدم زيد بن حارثة المدينة ورسول الله صلى الله عليه وسلم في بيتي، فأتاه فقرع الباب، فقام إليه النبي صلى الله عليه وسلم يجر ثوبه، فاعتنقه وقبله‏\"‏ ‏(‏‏(‏رواه الترمذي وقال‏:‏ حديث حسن‏)‏‏)‏‏.‏",
+        "heading": "- باب استحباب المصافحة عند اللقاء وبشاشة الوجه وتقبيل يد الرجل الصالح وتقبيل ولده شفقة ومعانقة القادم من سفر وكراهية الانحناء"
+      },
+      "english": {
+        "hadith": "Zaid bin Harithah came to the Messenger of Allah (ﷺ) when he was in my house. Zaid knocked at the door. The Prophet (ﷺ) rose to receive him, trailing his garment. He embraced and kissed him.\n[At- Tirmidhi].",
+        "heading": "Chapter: The Excellence of Shaking Hands When Greeting Someone",
+        "narrator": "'Aishah (May Allah be pleased with her) reported:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب السلام",
+        "english": "The Book of Greetings"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 891",
+      "inBookRef": "Book 5, Hadith 48",
+      "gradeArabic": ""
+    },
+    {
+      "id": 892,
+      "hadithNumber": "892",
+      "chapterId": "5",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي ذر، رضي الله عنه، قال‏:‏ قال لي رسول الله صلى الله عليه وسلم ‏:‏ ‏ \"‏لا تحقرن من المعروف شيئاً، ولو أن تلقي أخاك بوجه طلق‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب استحباب المصافحة عند اللقاء وبشاشة الوجه وتقبيل يد الرجل الصالح وتقبيل ولده شفقة ومعانقة القادم من سفر وكراهية الانحناء"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said to me, \"Do not belittle any good deed, even your meeting with your brother (Muslim) with a cheerful face.\"\n[Muslim].",
+        "heading": "Chapter: The Excellence of Shaking Hands When Greeting Someone",
+        "narrator": "Abu Dharr (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب السلام",
+        "english": "The Book of Greetings"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 892",
+      "inBookRef": "Book 5, Hadith 49",
+      "gradeArabic": ""
+    },
+    {
+      "id": 893,
+      "hadithNumber": "893",
+      "chapterId": "5",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه قال‏:‏ قبل النبي،صلى الله عليه وسلم الحسن بن على، رضي الله عنهما، فقال الأقرع بن حابس‏:‏ إن لي عشرة من الولد ما قبلت منهم أحداً‏.‏ فقال رسول الله صلى الله عليه وسلم ‏:‏ ‏ \"‏من لا يرحم لا يرحم‏!‏‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏",
+        "heading": "- باب استحباب المصافحة عند اللقاء وبشاشة الوجه وتقبيل يد الرجل الصالح وتقبيل ولده شفقة ومعانقة القادم من سفر وكراهية الانحناء"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) kissed his grandson Hasan bin 'Ali in the presence of Aqra' bin Habis. Thereupon Aqra' remarked: \"I have ten children and I have never kissed any one of them.\" The Messenger of Allah (ﷺ) cast a glance upon him and said, \"He who does not show mercy to others, will not be shown mercy.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: The Excellence of Shaking Hands When Greeting Someone",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب السلام",
+        "english": "The Book of Greetings"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 893",
+      "inBookRef": "Book 5, Hadith 50",
+      "gradeArabic": ""
+    },
+    {
+      "id": 894,
+      "hadithNumber": "894",
+      "chapterId": "6",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن البراء بن عازب رضي الله عنهما قال‏:‏ أمرنا رسول الله صلى الله عليه وسلم بعيادة المريض، واتباع الجنازة، وتشميت العاطس، وإبرار المقسم، ونصر المظلوم، وإجابة الداعى، وإفشاء السلام” ‏(‏‏(‏متفق عليه‏)‏‏)‏",
+        "heading": "- باب عيادة المريض"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) has ordered us to visit the sick, to follow the funeral (of a dead believer), respond to the sneezer (i.e., by saying to him: Yarhamuk-Allah after he says: Al-hamdu lillah), to help those who vow to fulfill it, to help the oppressed, to accept the invitation extended by the inviter; and to promote greetings (i.e., saying As-Salamu `Alaikum).\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Visiting the Sick",
+        "narrator": "Al-Bara' bin `Azib (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب عيادة المريض وتشييع الميت والصلاة عليه وحضور دفنه المكث عند قبره بعد دفنه",
+        "english": "The Book of Visiting the Sick"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 894",
+      "inBookRef": "Book 6, Hadith 1",
+      "gradeArabic": ""
+    },
+    {
+      "id": 895,
+      "hadithNumber": "895",
+      "chapterId": "6",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏\"‏حق المسلم علي المسلم خمس‏:‏ رد السلام، وعيادة المريض، واتباع الجنائز، وإجابة الدعوة، وتشميت العاطس” ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب عيادة المريض"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Every Muslim has five rights over another Muslim (i.e., he has to perform five duties for another Muslim): to return the greetings, to visit the sick, to accompany funeral processions, to accept an invitation, to respond to the sneezer [i.e., to say: 'Yarhamuk-Allah (may Allah bestow His Mercy on you),' when the sneezer praises Allah].\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Visiting the Sick",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب عيادة المريض وتشييع الميت والصلاة عليه وحضور دفنه المكث عند قبره بعد دفنه",
+        "english": "The Book of Visiting the Sick"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 895",
+      "inBookRef": "Book 6, Hadith 2",
+      "gradeArabic": ""
+    },
+    {
+      "id": 896,
+      "hadithNumber": "896",
+      "chapterId": "6",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه قالك قال رسول الله صلى الله عليه وسلم ‏:‏ ‏\"‏عن الله عزو جل يقول يوم القيامة‏:‏ ‏\"‏يا ابن آدم مرضت فلم تعدني‏!‏ قال‏:‏ يا رب كيف أعودك وأنت رب العالمين‏؟‏‏!‏ قال‏:‏ أما علمت أن عبدي فلاناً مرض فلم تعده‏؟‏ أما علمت أنك لو عدته لوجدتني عنده‏؟‏ يا ابن آدم استطعمتك فلم تطعمني‏!‏ قال‏:‏ يا رب كيف أطعمك وأنت رب العالمين‏؟‏‏!‏ قال‏:‏ أما علمت أنه استطعمك عبدي فلان فلم تطعمه، أما علمت أنك لو أطعمته لوجدت ذلك عندي‏؟‏ يا ابن آدم استسقيتك فلم تسقني‏!‏ قال‏:‏ يارب كيف أسقيك وأنت رب العالمين‏؟‏‏!‏ قال‏:‏ استسقاك عبدي فلان فلم تسقه‏!‏ أما علمت أنك لو سقيته لوجدت ذلك عندي‏؟‏‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب عيادة المريض"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Verily, Allah, the Exalted, and Glorious will say on the Day of Resurrection: 'O son of Adam, I was ill but you did not visit Me.' He would say: 'O my Rubb, how could I visit you and You are the Rubb of the worlds?' Thereupon He would say: 'Did you not know that such and such a slave of Mine was ill but you did not visit him? Did you not realize that if you had visited him (you would have known that I was aware of your visit to him, for which I would reward you) you would have found Me with him? O son of Adam, I asked food from you but you did not feed Me.' He would submit: 'My Rubb, how could I feed You and You are the Rubb of the worlds?' He would say: 'Did you not know that such and such a slave of Mine asked you for food but you did not feed him? Did you not realize that if you had fed him, you would certainly have found (its reward) with Me? O son of Adam, I asked water from you but you did not give it to Me.' He would say: 'My Rubb, how could I give You (water) and You are the Rubb of the worlds?' Thereupon He would say: 'Such and such a slave of Mine asked you for water to drink but you did not give it to him. Did you not realize that if you had given him to drink you would have found (its reward) with Me?\"'\n[Muslim].",
+        "heading": "Chapter: Visiting the Sick",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب عيادة المريض وتشييع الميت والصلاة عليه وحضور دفنه المكث عند قبره بعد دفنه",
+        "english": "The Book of Visiting the Sick"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 896",
+      "inBookRef": "Book 6, Hadith 3",
+      "gradeArabic": ""
+    },
+    {
+      "id": 897,
+      "hadithNumber": "897",
+      "chapterId": "6",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي موسي الأشعري رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ، “ عودوا المريض، وأطعموا الجائع، وفكوا العاني‏\"‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب عيادة المريض"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Visit the sick, feed the hungry, and (arrange for the) release of the captive.''\n[Al-Bukhari].",
+        "heading": "Chapter: Visiting the Sick",
+        "narrator": "Abu Musa (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب عيادة المريض وتشييع الميت والصلاة عليه وحضور دفنه المكث عند قبره بعد دفنه",
+        "english": "The Book of Visiting the Sick"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 897",
+      "inBookRef": "Book 6, Hadith 4",
+      "gradeArabic": ""
+    },
+    {
+      "id": 898,
+      "hadithNumber": "898",
+      "chapterId": "6",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ثوبان، رضي الله عنه، عن النبي صلى الله عليه وسلم الله عليه وسلم الله عليه وسلم ، قال‏:‏ ‏\"‏إن المسلم إذا عاد أخاه المسلم لم يزل في خرفة الجنة حتي يرجع‏\"‏ قيل‏:‏ يا رسول الله وما خرفة الجنة‏؟‏ قال‏:‏ ‏\"‏جناها” ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب عيادة المريض"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"He who visits his brother in Faith, will remain engaged in picking the fresh fruits from the garden of Jannah till he returns.\"\n[Muslim].",
+        "heading": "Chapter: Visiting the Sick",
+        "narrator": "Thauban (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب عيادة المريض وتشييع الميت والصلاة عليه وحضور دفنه المكث عند قبره بعد دفنه",
+        "english": "The Book of Visiting the Sick"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 898",
+      "inBookRef": "Book 6, Hadith 5",
+      "gradeArabic": ""
+    },
+    {
+      "id": 899,
+      "hadithNumber": "899",
+      "chapterId": "6",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن علي رضي الله عنه قال‏:‏ سمعت رسول الله صلى الله عليه وسلم يقول‏:‏ ‏\"‏ما من مسلم يعود مسلماً غدوة إلا صلى عليه سبعون ألف ملك حتي يمسي، وإن عاده عشية إلا صلى عليه سبعون ألف ملك حتي يصبح، وكان له خريف في الجنة” ‏(‏‏(‏رواه الترمذي وقال‏:‏ حديث حسن‏)‏‏)‏‏.‏",
+        "heading": "- باب عيادة المريض"
+      },
+      "english": {
+        "hadith": "I heard the Messenger of Allah (ﷺ) saying, \"When a Muslim visits a sick Muslim at dawn, seventy thousand angels keep on praying for him till dusk. If he visits him in the evening, seventy thousand angels keep on praying for him till the morning; and he will have (his share of) reaped fruits in Jannah.\"\n[At- Tirmidhi].",
+        "heading": "Chapter: Visiting the Sick",
+        "narrator": "'Ali bin Abu Talib (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب عيادة المريض وتشييع الميت والصلاة عليه وحضور دفنه المكث عند قبره بعد دفنه",
+        "english": "The Book of Visiting the Sick"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 899",
+      "inBookRef": "Book 6, Hadith 6",
+      "gradeArabic": ""
+    },
+    {
+      "id": 900,
+      "hadithNumber": "900",
+      "chapterId": "6",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أنس رضي الله عنه قال‏:‏ كان غلام يهودي يخدم النبي صلى الله عليه وسلمى الله عليه وسلم الله عليه وسلم فمرض فأتاه النبي صلى الله عليه وسلم الله عليه وسلم الله عليه وسلم يعوده، فقعد عند رأسه فقال له‏:‏ ‏ \"‏أسلم‏\"‏ فنظر إلي أبيه وهو عنده‏؟‏ فقال‏:‏ أطع أبا القاسم، فأسلم، فخرج النبي صلى الله عليه وسلمى الله عليه وسلم الله عليه وسلم وهو يقول‏:‏ “الحمد لله الذي أنقذه من النار” ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب عيادة المريض"
+      },
+      "english": {
+        "hadith": "A young Jewish boy who was in the service of the Prophet (ﷺ) fell ill. The Prophet (ﷺ) went to visit him. He sat down by his head and said to him, \"Embrace Islam.\" The little boy looked at his father who was sitting beside him. He said: \"Obey Abul-Qasim (i.e., the Messenger of Allah (ﷺ)).\" So he embraced Islam and the Prophet (ﷺ) stepped out saying, \"Praise be to Allah Who has saved\nhim from Hell-fire.\"\n[Al-Bukhari].",
+        "heading": "Chapter: Visiting the Sick",
+        "narrator": "Anas (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب عيادة المريض وتشييع الميت والصلاة عليه وحضور دفنه المكث عند قبره بعد دفنه",
+        "english": "The Book of Visiting the Sick"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 900",
+      "inBookRef": "Book 6, Hadith 7",
+      "gradeArabic": ""
+    }
+  ]
+}

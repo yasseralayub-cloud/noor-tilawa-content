@@ -1,0 +1,1265 @@
+{
+  "book": {
+    "slug": "ibnmajah",
+    "name": "Sunan Ibn Majah",
+    "arabicName": "سنن ابن ماجه",
+    "languagePair": "arabic_english",
+    "hadithCount": 4345
+  },
+  "page": 26,
+  "perPage": 50,
+  "total": 4345,
+  "totalPages": 87,
+  "hadiths": [
+    {
+      "id": 47271,
+      "hadithNumber": "1251",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا غُنْدَرٌ، عَنْ شُعْبَةَ، عَنْ يَعْلَى بْنِ عَطَاءٍ، عَنْ يَزِيدَ بْنِ طَلْقٍ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ الْبَيْلَمَانِيِّ، عَنْ عَمْرِو بْنِ عَبَسَةَ، قَالَ أَتَيْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ فَقُلْتُ هَلْ مِنْ سَاعَةٍ أَحَبُّ إِلَى اللَّهِ مِنْ أُخْرَى قَالَ ‏ \"‏ نَعَمْ. جَوْفُ اللَّيْلِ الأَوْسَطُ. فَصَلِّ مَا بَدَا لَكَ حَتَّى يَطْلُعَ الصُّبْحُ. ثُمَّ انْتَهِ حَتَّى تَطْلُعَ الشَّمْسُ، وَمَا دَامَتْ كَأَنَّهَا حَجَفَةٌ حَتَّى تَنْتَشِرَ. ثُمَّ صَلِّ مَا بَدَا لَكَ حَتَّى يَقُومَ الْعَمُودُ عَلَى ظِلِّهِ. ثُمَّ انْتَهِ حَتَّى تَزُولَ الشَّمْسُ فَإِنَّ جَهَنَّمَ تُسْجَرُ نِصْفَ النَّهَارِ. ثُمَّ صَلِّ مَا بَدَا لَكَ حَتَّى تُصَلِّيَ الْعَصْرَ. ثُمَّ انْتَهِ حَتَّى تَغْرُبَ الشَّمْسُ، فَإِنَّهَا تَغْرُبُ بَيْنَ قَرْنَىِ الشَّيْطَانِ وَتَطْلُعُ بَيْنَ قَرْنَىِ الشَّيْطَانِ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي السَّاعَاتِ الَّتِي تُكْرَهُ فِيهَا الصَّلاَةُ"
+      },
+      "english": {
+        "hadith": "“I came to the Messenger of Allah (ﷺ) and said: ‘Is there any time that is more beloved to Allah than another?’ He said: ‘Yes, the middle of the night, so pray as much as you want until dawn comes. Then refrain from praying until the sun has risen, and as long as it looks like a shield until it becomes apparent. Then pray as much as you want until a pole stands on its shadow (i.e., noon), then refrain from praying until it has crossed the zenith, for Hell is heated up at midday. Then pray as much as you want until you pray ‘Asr, then refrain from praying until the sun has set, for it sets between the two horns of Satan and it rises between the two horns of Satan.’”",
+        "heading": "Chapter: What was narrated concerning the times when it is disliked to perform Prayer",
+        "narrator": "It was narrated that ‘Amr bin ‘Abasah said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1251",
+      "inBookRef": "Book 5, Hadith 449",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47272,
+      "hadithNumber": "1252",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا الْحَسَنُ بْنُ دَاوُدَ الْمُنْكَدِرِيُّ، حَدَّثَنَا ابْنُ أَبِي فُدَيْكٍ، عَنِ الضَّحَّاكِ بْنِ عُثْمَانَ، عَنِ الْمَقْبُرِيِّ، عَنْ أَبِي هُرَيْرَةَ، قَالَ سَأَلَ صَفْوَانُ بْنُ الْمُعَطَّلِ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ فَقَالَ يَا رَسُولَ اللَّهِ إِنِّي سَائِلُكَ عَنْ أَمْرٍ أَنْتَ بِهِ عَالِمٌ وَأَنَا بِهِ جَاهِلٌ ‏.‏ قَالَ ‏\"‏ وَمَا هُوَ ‏\"‏ ‏.‏ قَالَ هَلْ مِنْ سَاعَاتِ اللَّيْلِ وَالنَّهَارِ سَاعَةٌ تُكْرَهُ فِيهَا الصَّلاَةُ قَالَ ‏ \"‏ نَعَمْ. إِذَا صَلَّيْتَ الصُّبْحَ، فَدَعِ الصَّلاَةَ حَتَّى تَطْلُعَ الشَّمْسُ. فَإِنَّهَا تَطْلُعُ بِقَرْنَىِ الشَّيْطَانِ. ثُمَّ صَلِّ فَالصَّلاَةُ مَحْضُورَةٌ مُتَقَبَّلَةٌ حَتَّى تَسْتَوِيَ الشَّمْسُ عَلَى رَأْسِكَ كَالرُّمْحِ. فَإِذَا كَانَتْ عَلَى رَأْسِكَ كَالرُّمْحِ فَدَعِ الصَّلاَةَ. فَإِنَّ تِلْكَ السَّاعَةَ تُسْجَرُ فِيهَا جَهَنَّمُ وَتُفْتَحُ فِيهَا أَبْوَابُهَا. حَتَّى تَزِيغَ الشَّمْسُ عَنْ حَاجِبِكَ الأَيْمَنِ. فَإِذَا زَالَتْ فَالصَّلاَةُ مَحْضُورَةٌ مُتَقَبَّلَةٌ حَتَّى تُصَلِّيَ الْعَصْرَ. ثُمَّ دَعِ الصَّلاَةَ حَتَّى تَغِيبَ الشَّمْسُ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي السَّاعَاتِ الَّتِي تُكْرَهُ فِيهَا الصَّلاَةُ"
+      },
+      "english": {
+        "hadith": "“Safwan bin Mu’attal asked the Messenger of Allah (ﷺ): ‘O Messenger of Allah, I want to ask you about something of which you have knowledge and I know nothing.’ He said: ‘What is it?’ He said: ‘Is there any time of the night or day when it is disliked to perform prayer? He said: ‘Yes, when you have prayed the Subh, then do not pray until the sun has risen, for it rises between the two horns of Satan. Then pray, for the prayer is attended (by the angels) and is acceptable (to Allah) until the sun is right overhead like a spear. For at that time Hell is heated up and its gates are opened. (Then refrain from prayer) until the sun passes the zenith. Then when it has passed the zenith, the prayer is attended (by the angels) and is acceptable (to Allah) until you pray the ‘Asr. Then stop praying until the sun has set.’”",
+        "heading": "Chapter: What was narrated concerning the times when it is disliked to perform Prayer",
+        "narrator": "It was narrated that Abu Hurairah said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1252",
+      "inBookRef": "Book 5, Hadith 450",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47273,
+      "hadithNumber": "1253",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا إِسْحَاقُ بْنُ مَنْصُورٍ، أَنْبَأَنَا عَبْدُ الرَّزَّاقِ، أَنْبَأَنَا مَعْمَرٌ، عَنْ زَيْدِ بْنِ أَسْلَمَ، عَنْ عَطَاءِ بْنِ يَسَارٍ، عَنْ أَبِي عَبْدِ اللَّهِ الصُّنَابِحِيِّ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ إِنَّ الشَّمْسَ تَطْلُعُ بَيْنَ قَرْنَىِ الشَّيْطَانِ أَوْ قَالَ: يَطْلُعُ مَعَهَا قَرْنَا الشَّيْطَانِ فَإِذَا ارْتَفَعَتْ فَارَقَهَا. فَإِذَا كَانَتْ فِي وَسَطِ السَّمَاءِ قَارَنَهَا. فَإِذَا دَلَكَتْ أَوْ قَالَ: زَالَتْ فَارَقَهَا. فَإِذَا دَنَتْ لِلْغُرُوبِ قَارَنَهَا. فَإِذَا غَرَبَتْ فَارَقَهَا. فَلاَ تُصَلُّوا هَذِهِ السَّاعَاتِ الثَّلاَثَ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي السَّاعَاتِ الَّتِي تُكْرَهُ فِيهَا الصَّلاَةُ"
+      },
+      "english": {
+        "hadith": "“The sun rises between the two horns of Satan” or he said “The two horns of Satan rise with it, and when it has risen, Satan parts from it. When it is in the middle of the sky he accompanies it, then when it has crossed the zenith he parts from it. When it is about to set, he accompanies it, and when it has set he parts from it. So do no pray at these three times.”",
+        "heading": "Chapter: What was narrated concerning the times when it is disliked to perform Prayer",
+        "narrator": "It was narrated from Abu ‘Abdullah As-Sunabihi that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1253",
+      "inBookRef": "Book 5, Hadith 451",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47274,
+      "hadithNumber": "1254",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا يَحْيَى بْنُ حَكِيمٍ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ أَبِي الزُّبَيْرِ، عَنْ عَبْدِ اللَّهِ بْنِ بَابَيْهِ، عَنْ جُبَيْرِ بْنِ مُطْعِمٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏\"‏ يَا بَنِي عَبْدِ مَنَافٍ لاَ تَمْنَعُوا أَحَدًا طَافَ بِهَذَا الْبَيْتِ وَصَلَّى أَيَّةَ سَاعَةٍ شَاءَ مِنَ اللَّيْلِ وَالنَّهَارِ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الرُّخْصَةِ فِي الصَّلاَةِ بِمَكَّةَ فِي كُلِّ وَقْتٍ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) said: ‘O Banu ‘Abd Manaf! Do not prevent anyone from circumambulating this House or praying at any time he wants of the day or night.”",
+        "heading": "Chapter: What was narrated concerning the concession allowing Prayer in Makkah at any time",
+        "narrator": "It was narrated that Jubair bin Mut’im said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1254",
+      "inBookRef": "Book 5, Hadith 452",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47275,
+      "hadithNumber": "1255",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الصَّبَّاحِ، أَنْبَأَنَا أَبُو بَكْرِ بْنُ عَيَّاشٍ، عَنْ عَاصِمٍ، عَنْ زِرٍّ، عَنْ عَبْدِ اللَّهِ بْنِ مَسْعُودٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ لَعَلَّكُمْ سَتُدْرِكُونَ أَقْوَامًا يُصَلُّونَ الصَّلاَةَ لِغَيْرِ وَقْتِهَا. فَإِنْ أَدْرَكْتُمُوهُمْ فَصَلُّوا فِي بُيُوتِكُمْ لِلْوَقْتِ الَّذِي تَعْرِفُونَ. ثُمَّ صَلُّوا مَعَهُمْ وَاجْعَلُوهَا سُبْحَةً ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِيمَا إِذَا أَخَّرُوا الصَّلاَةَ عَنْ وَقْتِهَا"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) said: ‘You may come across people who offer a prayer at the wrong time. If you meet them, then perform prayer in your houses at the time that you know, then pray with them and make that voluntary.”",
+        "heading": "Chapter: What was narrated concerning delaying the Prayer beyond its time",
+        "narrator": "It was narrated that ‘Abdullah bin Mas’ud said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1255",
+      "inBookRef": "Book 5, Hadith 453",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47276,
+      "hadithNumber": "1256",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، حَدَّثَنَا شُعْبَةُ، عَنْ أَبِي عِمْرَانَ الْجَوْنِيِّ، عَنْ عَبْدِ اللَّهِ بْنِ الصَّامِتِ، عَنْ أَبِي ذَرٍّ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ صَلِّ الصَّلاَةَ لِوَقْتِهَا. فَإِنْ أَدْرَكْتَ الإِمَامَ يُصَلِّي بِهِمْ فَصَلِّ مَعَهُمْ، وَقَدْ أَحْرَزْتَ صَلاَتَكَ. وَإِلاَّ فَهِيَ نَافِلَةٌ لَكَ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِيمَا إِذَا أَخَّرُوا الصَّلاَةَ عَنْ وَقْتِهَا"
+      },
+      "english": {
+        "hadith": "“Offer prayer on time, and if you reached the Imam leading them in prayers (on time), then perform it with them, and you will be safe with your prayer, otherwise it will be voluntary for you.”",
+        "heading": "Chapter: What was narrated concerning delaying the Prayer beyond its time",
+        "narrator": "It was narrated from Abu Dharr that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1256",
+      "inBookRef": "Book 5, Hadith 454",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47277,
+      "hadithNumber": "1257",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا أَبُو أَحْمَدَ، حَدَّثَنَا سُفْيَانُ، عَنْ مَنْصُورٍ، عَنْ هِلاَلِ بْنِ يِسَافٍ، عَنْ أَبِي الْمُثَنَّى، عَنْ أَبِي أُبَىٍّ ابْنِ امْرَأَةِ، عُبَادَةَ بْنِ الصَّامِتِ يَعْنِي عَنْ عُبَادَةَ بْنِ الصَّامِتِ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ سَيَكُونُ أُمَرَاءُ تَشْغَلُهُمْ أَشْيَاءُ يُؤَخِّرُونَ الصَّلاَةَ عَنْ وَقْتِهَا فَاجْعَلُوا صَلاَتَكُمْ مَعَهُمْ تَطَوُّعًا ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِيمَا إِذَا أَخَّرُوا الصَّلاَةَ عَنْ وَقْتِهَا"
+      },
+      "english": {
+        "hadith": "“There will be leaders who will be distracted by matters and they will delay the prayer until after its proper time. So make your prayer with them voluntary.”",
+        "heading": "Chapter: What was narrated concerning delaying the Prayer beyond its time",
+        "narrator": "It was narrated from ‘Ubadah bin Samit that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1257",
+      "inBookRef": "Book 5, Hadith 455",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47278,
+      "hadithNumber": "1258",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الصَّبَّاحِ، أَنْبَأَنَا جَرِيرٌ، عَنْ عُبَيْدِ اللَّهِ بْنِ عُمَرَ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ فِي صَلاَةِ الْخَوْفِ ‏ \"‏ أَنْ يَكُونَ الإِمَامُ يُصَلِّي بِطَائِفَةٍ مَعَهُ فَيَسْجُدُونَ سَجْدَةً وَاحِدَةً وَتَكُونُ طَائِفَةٌ مِنْهُمْ بَيْنَهُمْ وَبَيْنَ الْعَدُوِّ ثُمَّ يَنْصَرِفُ الَّذِينَ سَجَدُوا السَّجْدَةَ مَعَ أَمِيرِهِمْ ثُمَّ يَكُونُونَ مَكَانَ الَّذِينَ لَمْ يُصَلُّوا وَيَتَقَدَّمُ الَّذِينَ لَمْ يُصَلُّوا فَيُصَلُّوا مَعَ أَمِيرِهِمْ سَجْدَةً وَاحِدَةً ثُمَّ يَنْصَرِفُ أَمِيرُهُمْ وَقَدْ صَلَّى صَلاَتَهُ وَيُصَلِّي كُلُّ وَاحِدَةٍ مِنَ الطَّائِفَتَيْنِ بِصَلاَتِهِ سَجْدَةً لِنَفْسِهِ فَإِنْ كَانَ خَوْفٌ أَشَدَّ مِنْ ذَلِكَ فَرِجَالاً أَوْ رُكْبَانًا ‏\" ‏ ‏.‏ قَالَ يَعْنِي بِالسَّجْدَةِ الرَّكْعَةَ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي صَلاَةِ الْخَوْفِ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) said concerning the fear prayer: “The Imam should lead one group in prayer, and they should perform one prostration, and there should be another group between them and the enemy (guarding them). Then those who did the prostration with their leader should move away, and take the place of those who have not yet prayed. Then those who have not yet prayed should come forward and perform one prostration with their leader. Then their leader should move away, and his prayer will be complete. Then each group should perform one prostration by itself. If the fear is too great, then (they should pray) on foot or riding.’” He said: What is meant by prostration here is a Rak’ah.",
+        "heading": "Chapter: What was narrated concerning the fear Prayer",
+        "narrator": "It was narrated that Ibn ‘Umar said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1258",
+      "inBookRef": "Book 5, Hadith 456",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25613,
+      "hadithNumber": "1259",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ الْقَطَّانُ، حَدَّثَنِي يَحْيَى بْنُ سَعِيدٍ الأَنْصَارِيُّ، عَنِ الْقَاسِمِ بْنِ مُحَمَّدٍ، عَنْ صَالِحِ بْنِ خَوَّاتٍ، عَنْ سَهْلِ بْنِ أَبِي حَثْمَةَ، أَنَّهُ قَالَ فِي صَلاَةِ الْخَوْفِ قَالَ يَقُومُ الإِمَامُ مُسْتَقْبِلَ الْقِبْلَةِ وَتَقُومُ طَائِفَةٌ مِنْهُمْ مَعَهُ وَطَائِفَةٌ مِنْ قِبَلِ الْعَدُوِّ وَوُجُوهُهُمْ إِلَى الصَّفِّ فَيَرْكَعُ بِهِمْ رَكْعَةً وَيَرْكَعُونَ لأَنْفُسِهِمْ وَيَسْجُدُونَ لأَنْفُسِهِمْ سَجْدَتَيْنِ فِي مَكَانِهِمْ ثُمَّ يَذْهَبُونَ إِلَى مُقَامِ أُولَئِكَ وَيَجِيءُ أُولَئِكَ فَيَرْكَعُ بِهِمْ رَكْعَةً وَيَسْجُدُ بِهِمْ سَجْدَتَيْنِ فَهِيَ لَهُ ثِنْتَانِ وَلَهُمْ وَاحِدَةٌ ثُمَّ يَرْكَعُونَ رَكْعَةً وَاحِدَةً وَيَسْجُدُونَ سَجْدَتَيْنِ ‏.‏\nقَالَ مُحَمَّدُ بْنُ بَشَّارٍ فَسَأَلْتُ يَحْيَى بْنَ سَعِيدٍ الْقَطَّانَ عَنْ هَذَا الْحَدِيثِ فَحَدَّثَنِي عَنْ شُعْبَةَ عَنْ عَبْدِ الرَّحْمَنِ بْنِ الْقَاسِمِ عَنْ أَبِيهِ عَنْ صَالِحِ بْنِ خَوَّاتٍ عَنْ سَهْلِ بْنِ أَبِي حَثْمَةَ عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ بِمِثْلِ حَدِيثِ يَحْيَى بْنِ سَعِيدٍ ‏.‏\nقَالَ قَالَ لِي يَحْيَى اكْتُبْهُ إِلَى جَنْبِهِ وَلَسْتُ أَحْفَظُ الْحَدِيثَ وَلَكِنْ مِثْلُ حَدِيثِ يَحْيَى ‏.‏",
+        "heading": "باب مَا جَاءَ فِي صَلاَةِ الْخَوْفِ"
+      },
+      "english": {
+        "hadith": "“The Imam should stand facing the Qiblah, and a group of them should stand with him, and another group should stand in the direction of the enemy, facing towards the row (of worshippers). He should lead them in one Rak’ah, then they should bow and do two prostrations by themselves where they are. Then they should go and take the place of the others, and the others should come and pray one Rak’ah, bowing and prostrating with the leader. Then he will have prayed two Rak’ah and they will have prayed one; then they should perform another Rak’ah, bowing and performing two prostrations.”",
+        "heading": "Chapter: What was narrated concerning the fear Prayer",
+        "narrator": "It was narrated from Sahl bin Abu Hathmah that he said concerning the fear prayer:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1259",
+      "inBookRef": "Book 5, Hadith 457",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25614,
+      "hadithNumber": "1260",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَحْمَدُ بْنُ عَبْدَةَ، حَدَّثَنَا عَبْدُ الْوَارِثِ بْنُ سَعِيدٍ، حَدَّثَنَا أَيُّوبُ، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ صَلَّى بِأَصْحَابِهِ صَلاَةَ الْخَوْفِ فَرَكَعَ بِهِمْ جَمِيعًا ثُمَّ سَجَدَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ وَالصَّفُّ الَّذِينَ يَلُونَهُ وَالآخَرُونَ قِيَامٌ حَتَّى إِذَا نَهَضَ سَجَدَ أُولَئِكَ بِأَنْفُسِهِمْ سَجْدَتَيْنِ ثُمَّ تَأَخَّرَ الصَّفُّ الْمُقَدَّمُ حَتَّى قَامُوا مُقَامَ أُولَئِكَ وَتَخَلَّلَ أُولَئِكَ حَتَّى قَامُوا مُقَامَ الصَّفِّ الْمُقَدَّمِ فَرَكَعَ بِهِمُ النَّبِيُّ ـ صلى الله عليه وسلم ـ جَمِيعًا ثُمَّ سَجَدَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ وَالصَّفُّ الَّذِي يَلُونَهُ فَلَمَّا رَفَعُوا رُءُوسَهُمْ سَجَدَ أُولَئِكَ سَجْدَتَيْنِ فَكُلُّهُمْ قَدْ رَكَعَ مَعَ النَّبِيِّ ـ صلى الله عليه وسلم ـ وَسَجَدَتْ طَائِفَةٌ بِأَنْفُسِهِمْ سَجْدَتَيْنِ وَكَانَ الْعَدُوُّ مِمَّا يَلِي الْقِبْلَةَ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي صَلاَةِ الْخَوْفِ"
+      },
+      "english": {
+        "hadith": "It was narrated from Jabir bin ‘Abdullah that the Prophet (ﷺ) led his Companions in the fear prayer. He led them all in bowing, then the Messenger of Allah (ﷺ) and the row nearest him prostrated, and the others stood up, then when he stood up, they prostrated twice by themselves. Then the front row moved back and took their place, and they moved forward until they formed the front row. Then the Prophet (ﷺ) led them all in bowing, then the Messenger of Allah (ﷺ) and the row nearest to him prostrated, and when they raised their heads, the others prostrated twice. So all of them bowed with the Prophet (ﷺ) and some of them prostrated by themselves, and the enemy was in the direction of the Qiblah.",
+        "heading": "Chapter: What was narrated concerning the fear Prayer",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1260",
+      "inBookRef": "Book 5, Hadith 458",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47279,
+      "hadithNumber": "1261",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ نُمَيْرٍ، حَدَّثَنَا أَبِي، حَدَّثَنَا إِسْمَاعِيلُ بْنُ أَبِي خَالِدٍ، عَنْ قَيْسِ بْنِ أَبِي حَازِمٍ، عَنْ أَبِي مَسْعُودٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِنَّ الشَّمْسَ وَالْقَمَرَ لاَ يَنْكَسِفَانِ لِمَوْتِ أَحَدٍ مِنَ النَّاسِ. فَإِذَا رَأَيْتُمُوهُ فَقُومُوا فَصَلُّوا ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي صَلاَةِ الْكُسُوفِ"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said: “The sun and the moon do not become eclipsed for the death of anyone among mankind. If you see that, then stand and perform prayer.”",
+        "heading": "Chapter: What was narrated concerning the eclipse Prayer",
+        "narrator": "It was narrated that Abu Mas’ud said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1261",
+      "inBookRef": "Book 5, Hadith 459",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47280,
+      "hadithNumber": "1262",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، وَأَحْمَدُ بْنُ ثَابِتٍ، وَجَمِيلُ بْنُ الْحَسَنِ، قَالُوا حَدَّثَنَا عَبْدُ الْوَهَّابِ، حَدَّثَنَا خَالِدٌ الْحَذَّاءُ، عَنْ أَبِي قِلاَبَةَ، عَنِ النُّعْمَانِ بْنِ بَشِيرٍ، قَالَ انْكَسَفَتِ الشَّمْسُ عَلَى عَهْدِ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ فَخَرَجَ فَزِعًا يَجُرُّ ثَوْبَهُ حَتَّى أَتَى الْمَسْجِدَ فَلَمْ يَزَلْ يُصَلِّي حَتَّى انْجَلَتْ ثُمَّ قَالَ ‏ \"‏ إِنَّ أُنَاسًا يَزْعُمُونَ أَنَّ الشَّمْسَ وَالْقَمَرَ لاَ يَنْكَسِفَانِ إِلاَّ لِمَوْتِ عَظِيمٍ مِنَ الْعُظَمَاءِ وَلَيْسَ كَذَلِكَ إِنَّ الشَّمْسَ وَالْقَمَرَ لاَ يَنْكَسِفَانِ لِمَوْتِ أَحَدٍ وَلاَ لِحَيَاتِهِ فَإِذَا تَجَلَّى اللَّهُ لِشَىْءٍ مِنْ خَلْقِهِ خَشَعَ لَهُ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي صَلاَةِ الْكُسُوفِ"
+      },
+      "english": {
+        "hadith": "“The sun was eclipsed at the time of the Messenger of Allah (ﷺ), and he came out alarmed, dragging his lower garment, until he reached the mosque. He continued to perform prayer until the eclipse was over, then he said: ‘Some people claim that the sun and moon only become eclipsed because of the death of a great leader. That is not so. The sun and the moon do not become eclipsed for the death or birth of anyone. When Allah manifests Himself to anything in His creation, it humbles itself before Him.’”",
+        "heading": "Chapter: What was narrated concerning the eclipse Prayer",
+        "narrator": "It was narrated that Nu’man bin Bashir said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1262",
+      "inBookRef": "Book 5, Hadith 460",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47281,
+      "hadithNumber": "1263",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَحْمَدُ بْنُ عَمْرِو بْنِ السَّرْحِ الْمِصْرِيُّ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ وَهْبٍ، أَخْبَرَنِي يُونُسُ، عَنِ ابْنِ شِهَابٍ، أَخْبَرَنِي عُرْوَةُ بْنُ الزُّبَيْرِ، عَنْ عَائِشَةَ، قَالَتْ كَسَفَتِ الشَّمْسُ فِي حَيَاةِ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ فَخَرَجَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ إِلَى الْمَسْجِدِ فَقَامَ فَكَبَّرَ فَصَفَّ النَّاسُ وَرَاءَهُ فَقَرَأَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ قِرَاءَةً طَوِيلَةً ثُمَّ كَبَّرَ فَرَكَعَ رُكُوعًا طَوِيلاً ثُمَّ رَفَعَ رَأْسَهُ فَقَالَ ‏\"‏ سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ رَبَّنَا وَلَكَ الْحَمْدُ ‏\"‏ ‏.‏ ثُمَّ قَامَ فَقَرَأَ قِرَاءَةً طَوِيلَةً هِيَ أَدْنَى مِنَ الْقِرَاءَةِ الأُولَى ثُمَّ كَبَّرَ فَرَكَعَ رُكُوعًا طَوِيلاً هُوَ أَدْنَى مِنَ الرُّكُوعِ الأَوَّلِ ثُمَّ قَالَ ‏\"‏ سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ رَبَّنَا وَلَكَ الْحَمْدُ ‏\"‏ ‏.‏ ثُمَّ فَعَلَ فِي الرَّكْعَةِ الأُخْرَى مِثْلَ ذَلِكَ فَاسْتَكْمَلَ أَرْبَعَ رَكَعَاتٍ وَأَرْبَعَ سَجَدَاتٍ وَانْجَلَتِ الشَّمْسُ قَبْلَ أَنْ يَنْصَرِفَ ثُمَّ قَامَ فَخَطَبَ النَّاسَ فَأَثْنَى عَلَى اللَّهِ بِمَا هُوَ أَهْلُهُ ثُمَّ قَالَ ‏ \"‏ إِنَّ الشَّمْسَ وَالْقَمَرَ آيَتَانِ مِنْ آيَاتِ اللَّهِ. لاَ يَنْكَسِفَانِ لِمَوْتِ أَحَدٍ وَلاَ لِحَيَاتِهِ. فَإِذَا رَأَيْتُمُوهُمَا فَافْزَعُوا إِلَى الصَّلاَةِ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي صَلاَةِ الْكُسُوفِ"
+      },
+      "english": {
+        "hadith": "“The sun was eclipsed during the life of the Messenger of Allah (ﷺ). The Messenger of Allah (ﷺ) went out to the mosque and stood and said the Takbir, and the people formed rows behind him. The Messenger of Allah (ﷺ) recited for a long time, then he said the Takbir and bowed for a long time. Then he raised his head and said: ‘Sami’ Allahu liman hamidah, Rabban was lakal-hamd.’ Then he stood and recited for a long time, but shorter than the first recitation. Then he said the Takbir and bowed for a long time, but less than the first bowing. Then he said: ‘Sami’ Allahu liman hamidah, Rabbana wa lakal-hamd.’ Then he did the same in the next Rak’ah, and he completed four Rak’ah and four sets of prostration, and the eclipse ended before he finished. Then he stood and addressed the people. He praised Allah as He deserves to be praised, then he said: ‘The sun and the moon are two of the signs of Allah. They do not become eclipsed for the death or birth of anyone. If you see that then seek help in prayer.’”",
+        "heading": "Chapter: What was narrated concerning the eclipse Prayer",
+        "narrator": "It was narrated that ‘Aishah said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1263",
+      "inBookRef": "Book 5, Hadith 461",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47282,
+      "hadithNumber": "1264",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، وَمُحَمَّدُ بْنُ إِسْمَاعِيلَ، قَالاَ حَدَّثَنَا وَكِيعٌ، عَنْ سُفْيَانَ، عَنِ الأَسْوَدِ بْنِ قَيْسٍ، عَنْ ثَعْلَبَةَ بْنِ عِبَادٍ، عَنْ سَمُرَةَ بْنِ جُنْدُبٍ، قَالَ صَلَّى بِنَا رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ فِي الْكُسُوفِ فَلاَ نَسْمَعُ لَهُ صَوْتًا ‏.‏",
+        "heading": "باب مَا جَاءَ فِي صَلاَةِ الْكُسُوفِ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) led us in the eclipse prayer, and we did not hear his voice.”",
+        "heading": "Chapter: What was narrated concerning the eclipse Prayer",
+        "narrator": "It was narrated that Samurah bin Jundab said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1264",
+      "inBookRef": "Book 5, Hadith 462",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47283,
+      "hadithNumber": "1265",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحْرِزُ بْنُ سَلَمَةَ الْعَدَنِيُّ، حَدَّثَنَا نَافِعُ بْنُ عُمَرَ الْجُمَحِيُّ، عَنِ ابْنِ أَبِي مُلَيْكَةَ، عَنْ أَسْمَاءَ بِنْتِ أَبِي بَكْرٍ، قَالَتْ صَلَّى رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ صَلاَةَ الْكُسُوفِ فَقَامَ فَأَطَالَ الْقِيَامَ ثُمَّ رَكَعَ فَأَطَالَ الرُّكُوعَ ثُمَّ رَفَعَ فَقَامَ فَأَطَالَ الْقِيَامَ ثُمَّ رَكَعَ فَأَطَالَ الرُّكُوعَ ثُمَّ رَفَعَ ثُمَّ سَجَدَ فَأَطَالَ السُّجُودَ ثُمَّ رَفَعَ ثُمَّ سَجَدَ فَأَطَالَ السُّجُودَ ثُمَّ رَفَعَ فَقَامَ فَأَطَالَ الْقِيَامَ ثُمَّ رَكَعَ فَأَطَالَ الرُّكُوعَ ثُمَّ رَفَعَ فَقَامَ فَأَطَالَ الْقِيَامَ ثُمَّ رَكَعَ فَأَطَالَ الرُّكُوعَ ثُمَّ رَفَعَ ثُمَّ سَجَدَ فَأَطَالَ السُّجُودَ ثُمَّ رَفَعَ ثُمَّ سَجَدَ فَأَطَالَ السُّجُودَ ثُمَّ انْصَرَفَ فَقَالَ ‏ \"‏ لَقَدْ دَنَتْ مِنِّي الْجَنَّةُ حَتَّى لَوِ اجْتَرَأْتُ عَلَيْهَا لَجِئْتُكُمْ بِقِطَافٍ مِنْ قِطَافِهَا وَدَنَتْ مِنِّي النَّارُ حَتَّى قُلْتُ أَىْ رَبِّ وَأَنَا فِيهِمْ ‏\" ‏ ‏.‏\nقَالَ نَافِعٌ حَسِبْتُ أَنَّهُ قَالَ ‏\"‏ وَرَأَيْتُ امْرَأَةً تَخْدِشُهَا هِرَّةٌ لَهَا فَقُلْتُ مَا شَأْنُ هَذِهِ قَالُوا حَبَسَتْهَا حَتَّى مَاتَتْ جُوعًا لاَ هِيَ أَطْعَمَتْهَا وَلاَ هِيَ أَرْسَلَتْهَا تَأْكُلُ مِنْ خِشَاشِ الأَرْضِ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي صَلاَةِ الْكُسُوفِ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) performed the eclipse prayer. He stood for a long time, then he bowed for a long time, then he stood up for a long time, then he bowed for a long time, then he stood up, then he prostrated for a long time, then he sat up, then he prostrated for a long time. He stood for a long time, then he bowed for a long time, then he stood up for a long time, then he bowed for a long time, then he stood up, then he prostrated for a long time, then he sat up, then he prostrated for a long time. Then he finished and said: ‘Paradise was brought close to me, so that if I had dared, I could have brought you some of its fruits. And Hell was brought near to me, until I said: “O Lord, am I one of them?” Nafi’ said: “I think that he said: ‘And I saw a woman being scratched by a cat that belonged to her. I said: “What is wrong with this woman?” They said: “She detained it until it died of hunger; she did not feed it and she did not let it loose to eat of the vermin of the earth.”",
+        "heading": "Chapter: What was narrated concerning the eclipse Prayer",
+        "narrator": "It was narrated that Asma’ bint Abu Bakr said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1265",
+      "inBookRef": "Book 5, Hadith 463",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25620,
+      "hadithNumber": "1266",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، وَمُحَمَّدُ بْنُ إِسْمَاعِيلَ، قَالاَ حَدَّثَنَا وَكِيعٌ، عَنْ سُفْيَانَ، عَنْ هِشَامِ بْنِ إِسْحَاقَ بْنِ عَبْدِ اللَّهِ بْنِ كِنَانَةَ، عَنْ أَبِيهِ، قَالَ أَرْسَلَنِي أَمِيرٌ مِنَ الأُمَرَاءِ إِلَى ابْنِ عَبَّاسٍ أَسْأَلُهُ عَنِ الصَّلاَةِ، فِي الاِسْتِسْقَاءِ فَقَالَ ابْنُ عَبَّاسٍ مَا مَنَعَهُ أَنْ يَسْأَلَنِي، قَالَ خَرَجَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ مُتَوَاضِعًا مُتَبَذِّلاً مُتَخَشِّعًا مُتَرَسِّلاً مُتَضَرِّعًا فَصَلَّى رَكْعَتَيْنِ كَمَا يُصَلِّي فِي الْعِيدِ وَلَمْ يَخْطُبْ خُطْبَتَكُمْ هَذِهِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي صَلاَةِ الاِسْتِسْقَاءِ"
+      },
+      "english": {
+        "hadith": "“One of the chiefs* sent me to Ibn ‘Abbas to ask him about the prayer for rain. Ibn ‘Abbas said: ‘What kept him from asking me?’ He said: ‘The Messenger of Allah (ﷺ) went out humbly, walking with a humble and moderate gait, imploring, and he performed two Rak’ah as he used to pray for ‘Eid, but he did not give a sermon like this sermon of yours.’”",
+        "heading": "Chapter: What was narrated concerning the Prayer for rain",
+        "narrator": "It was narrated from Hisham bin Ishaq bin ‘Abdullah bin Kinanah that his father said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1266",
+      "inBookRef": "Book 5, Hadith 464",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47284,
+      "hadithNumber": "1267",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الصَّبَّاحِ، حَدَّثَنَا سُفْيَانُ، عَنْ عَبْدِ اللَّهِ بْنِ أَبِي بَكْرٍ، قَالَ سَمِعْتُ عَبَّادَ بْنَ تَمِيمٍ، يُحَدِّثُ أَبِي عَنْ عَمِّهِ، أَنَّهُ شَهِدَ النَّبِيَّ ـ صلى الله عليه وسلم ـ خَرَجَ إِلَى الْمُصَلَّى لِيَسْتَسْقِيَ فَاسْتَقْبَلَ الْقِبْلَةَ وَقَلَبَ رِدَاءَهُ وَصَلَّى رَكْعَتَيْنِ ‏.‏ حَدَّثَنَا مُحَمَّدُ بْنُ الصَّبَّاحِ، أَنْبَأَنَا سُفْيَانُ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ أَبِي بَكْرِ بْنِ مُحَمَّدِ بْنِ عَمْرِو بْنِ حَزْمٍ، عَنْ عَبَّادِ بْنِ تَمِيمٍ، عَنْ عَمِّهِ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ بِمِثْلِهِ ‏.‏ قَالَ سُفْيَانُ عَنِ الْمَسْعُودِيِّ قَالَ سَأَلْتُ أَبَا بَكْرِ بْنَ مُحَمَّدِ بْنِ عَمْرٍو أَجَعَلَ أَعْلاَهُ أَسْفَلَهُ أَوِ الْيَمِينَ عَلَى الشِّمَالِ قَالَ لاَ بَلِ الْيَمِينَ عَلَى الشِّمَالِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي صَلاَةِ الاِسْتِسْقَاءِ"
+      },
+      "english": {
+        "hadith": "“I heard ‘Abbad bin Tamim narrating to my father that his paternal uncle had seen the Prophet (ﷺ) going out to the prayer place to pray for rain. He faced the Qiblah and turned his cloak around, and prayed two Rak’ah.” (One of the narrators) Muhammad bin Sabbah said: “Sufyan told us something similar, narrating from Yahya bin Sa`eed, from Abu Bakr bin Muhammad bin `Amr bin Hazm. from `Abbad bin Tamim, from his paternal uncle, from the Prophet (ﷺ).” Sufyan narrated that Al-Mas`udi said: “I asked Abu Bakr bin Muhammad bin `Amr: 'Did he turn it upside down or right to left?' He said: 'No, it was right to left.'”",
+        "heading": "Chapter: What was narrated concerning the Prayer for rain",
+        "narrator": "It was narrated that ‘Abdullah bin Abu Bakr said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1267",
+      "inBookRef": "Book 5, Hadith 465",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47285,
+      "hadithNumber": "1268",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَحْمَدُ بْنُ الأَزْهَرِ، وَالْحَسَنُ بْنُ أَبِي الرَّبِيعِ، قَالاَ حَدَّثَنَا وَهْبُ بْنُ جَرِيرٍ، حَدَّثَنَا أَبِي قَالَ، سَمِعْتُ النُّعْمَانَ، يُحَدِّثُ عَنِ الزُّهْرِيِّ، عَنْ حُمَيْدِ بْنِ عَبْدِ الرَّحْمَنِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ خَرَجَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ يَوْمًا يَسْتَسْقِي فَصَلَّى بِنَا رَكْعَتَيْنِ بِلاَ أَذَانٍ وَلاَ إِقَامَةٍ ثُمَّ خَطَبَنَا وَدَعَا اللَّهَ وَحَوَّلَ وَجْهَهُ نَحْوَ الْقِبْلَةِ رَافِعًا يَدَيْهِ ثُمَّ قَلَبَ رِدَاءَهُ فَجَعَلَ الأَيْمَنَ عَلَى الأَيْسَرِ وَالأَيْسَرَ عَلَى الأَيْمَنِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي صَلاَةِ الاِسْتِسْقَاءِ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) went out one day to pray for rain. He led us in praying two Rak’ah without any Adhan or Iqamah, then he addressed us and supplicated to Allah. He turned to face the Qiblah, raising his hands, then he turned his cloak around, putting its right on the left and its left on the right.”",
+        "heading": "Chapter: What was narrated concerning the Prayer for rain",
+        "narrator": "It was narrated that Abu Hurairah said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1268",
+      "inBookRef": "Book 5, Hadith 466",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47286,
+      "hadithNumber": "1269",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، عَنِ الأَعْمَشِ، عَنْ عَمْرِو بْنِ مُرَّةَ، عَنْ سَالِمِ بْنِ أَبِي الْجَعْدِ، عَنْ شُرَحْبِيلَ بْنِ السِّمْطِ، أَنَّهُ قَالَ لِكَعْبٍ يَا كَعْبُ بْنَ مُرَّةَ حَدِّثْنَا عَنْ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ وَاحْذَرْ ‏.‏ قَالَ جَاءَ رَجُلٌ إِلَى النَّبِيِّ ـ صلى الله عليه وسلم ـ فَقَالَ يَا رَسُولَ اللَّهِ اسْتَسْقِ اللَّهَ فَرَفَعَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ يَدَيْهِ فَقَالَ ‏ \"‏ اللَّهُمَّ اسْقِنَا غَيْثًا مَرِيئًا مَرِيعًا طَبَقًا عَاجِلاً غَيْرَ رَائِثٍ نَافِعًا غَيْرَ ضَارٍّ ‏\"‏ ‏.‏ قَالَ فَمَا جَمَّعُوا حَتَّى أُجِيبُوا ‏.‏ قَالَ فَأَتَوْهُ فَشَكَوْا إِلَيْهِ الْمَطَرَ فَقَالُوا يَا رَسُولَ اللَّهِ تَهَدَّمَتِ الْبُيُوتُ ‏.‏ فَقَالَ ‏\"‏ اللَّهُمَّ حَوَالَيْنَا وَلاَ عَلَيْنَا ‏\"‏ ‏.‏ قَالَ فَجَعَلَ السَّحَابُ يَنْقَطِعُ يَمِينًا وَشِمَالاً ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الدُّعَاءِ فِي الاِسْتِسْقَاءِ"
+      },
+      "english": {
+        "hadith": "“O Ka’b bin Murrah, narrate to us a Hadith from the Messenger of Allah (ﷺ), but be careful.” He said: “A man came to the Prophet (ﷺ) and said: ‘O Messenger of Allah, ask Allah for rain!’ So the Messenger of Allah (ﷺ) raised his hands and said: ‘O Allah! Send wholesome, productive rain upon all of us, sooner rather than later, beneficial and not harmful.’ No sooner had they finished performing Friday (prayer) but they were revived. Then they came to him and complained to him about the rain, saying: ‘O Allah, around us and not upon us.’ Then the clouds began to disperse right and left.”",
+        "heading": "Chapter: What was narrated concerning supplication for rain",
+        "narrator": "It was narrated from Shurahbil bin Simt that he said to Ka’b:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1269",
+      "inBookRef": "Book 5, Hadith 467",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47287,
+      "hadithNumber": "1270",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ أَبِي الْقَاسِمِ أَبُو الأَحْوَصِ، حَدَّثَنَا الْحَسَنُ بْنُ الرَّبِيعِ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ إِدْرِيسَ، حَدَّثَنَا حُصَيْنٌ، عَنْ حَبِيبِ بْنِ أَبِي ثَابِتٍ، عَنِ ابْنِ عَبَّاسٍ، قَالَ جَاءَ أَعْرَابِيٌّ إِلَى النَّبِيِّ ـ صلى الله عليه وسلم ـ فَقَالَ يَا رَسُولَ اللَّهِ لَقَدْ جِئْتُكَ مِنْ عِنْدِ قَوْمٍ مَا يَتَزَوَّدُ لَهُمْ رَاعٍ وَلاَ يَخْطِرُ لَهُمْ فَحْلٌ ‏.‏ فَصَعِدَ الْمِنْبَرَ فَحَمِدَ اللَّهَ ثُمَّ قَالَ ‏ \"‏ اللَّهُمَّ اسْقِنَا غَيْثًا مُغِيثًا مَرِيئًا طَبَقًا مَرِيعًا غَدَقًا عَاجِلاً غَيْرَ رَائِثٍ ‏\"‏ ‏.‏ ثُمَّ نَزَلَ فَمَا يَأْتِيهِ أَحَدٌ مِنْ وَجْهٍ مِنَ الْوُجُوهِ إِلاَّ قَالُوا قَدْ أُحْيِينَا ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الدُّعَاءِ فِي الاِسْتِسْقَاءِ"
+      },
+      "english": {
+        "hadith": "“A Bedouin came to the Prophet (ﷺ) and said: ‘O Messenger of Allah, I have come to you from people who have no place to graze their flocks and even their male camels have become weak. He mounted the pulpit and praised Allah, then he said: ‘O Allah, send upon us all abundant, wholesome rain, productive and plentiful, sooner rather than later.’ Then the rain came down, and no one came to him from any direction but they said: ‘We have been revived.’”",
+        "heading": "Chapter: What was narrated concerning supplication for rain",
+        "narrator": "It was narrated that Ibn ‘Abbas said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1270",
+      "inBookRef": "Book 5, Hadith 468",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47288,
+      "hadithNumber": "1271",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَفَّانُ، حَدَّثَنَا مُعْتَمِرٌ، عَنْ أَبِيهِ، عَنْ بَرَكَةَ، عَنْ بَشِيرِ بْنِ نَهِيكٍ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ اسْتَسْقَى حَتَّى رَأَيْتُ - أَوْ رُؤِيَ - بَيَاضُ إِبْطَيْهِ ‏.‏\nقَالَ مُعْتَمِرٌ أُرَاهُ فِي الاِسْتِسْقَاءِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الدُّعَاءِ فِي الاِسْتِسْقَاءِ"
+      },
+      "english": {
+        "hadith": "“The Prophet (ﷺ) supplicated for rain (raising his hands) until I saw or one could see the whiteness of his armpits.”",
+        "heading": "Chapter: What was narrated concerning supplication for rain",
+        "narrator": "Mu’tamir narrated from his father, from Barakah, from Bashir bin Nahik, from Abu Hurairah:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1271",
+      "inBookRef": "Book 5, Hadith 469",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47289,
+      "hadithNumber": "1272",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَحْمَدُ بْنُ الأَزْهَرِ، حَدَّثَنَا أَبُو النَّضْرِ، حَدَّثَنَا أَبُو عَقِيلٍ، عَنْ عُمَرَ بْنِ حَمْزَةَ، حَدَّثَنَا سَالِمٌ، عَنْ أَبِيهِ، قَالَ رُبَّمَا ذَكَرْتُ قَوْلَ الشَّاعِرِ وَأَنَا أَنْظُرُ، إِلَى وَجْهِ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ عَلَى الْمِنْبَرِ فَمَا نَزَلَ حَتَّى جَيَّشَ كُلُّ مِيزَابٍ بِالْمَدِينَةِ فَأَذْكُرُ قَوْلَ الشَّاعِرِ وَأَبْيَضَ يُسْتَسْقَى الْغَمَامُ بِوَجْهِهِ ثِمَالُ الْيَتَامَى عِصْمَةٌ لِلأَرَامِلِ وَهُوَ قَوْلُ أَبِي طَالِبٍ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الدُّعَاءِ فِي الاِسْتِسْقَاءِ"
+      },
+      "english": {
+        "hadith": "“Sometimes I remember the words of the poet when I was looking at the face of the Messenger of Allah (ﷺ) on the pulpit. He did not come down until all the waterspouts in Al-Madinah were filled with rain. And I remember what the poet said:\n‘He has a white complexion and rain is sought by virtue of his countenance,\nHe cares for the orphans, and protects the widows,\nThese are the words of Abu Talib.”",
+        "heading": "Chapter: What was narrated concerning supplication for rain",
+        "narrator": "Salim narrated that his father said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1272",
+      "inBookRef": "Book 5, Hadith 470",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47290,
+      "hadithNumber": "1273",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الصَّبَّاحِ، أَنْبَأَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ أَيُّوبَ، عَنْ عَطَاءٍ، قَالَ سَمِعْتُ ابْنَ عَبَّاسٍ، يَقُولُ أَشْهَدُ عَلَى رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ أَنَّهُ صَلَّى قَبْلَ الْخُطْبَةِ ثُمَّ خَطَبَ فَرَأَى أَنَّهُ لَمْ يُسْمِعِ النِّسَاءَ فَأَتَاهُنَّ فَذَكَّرَهُنَّ وَوَعَظَهُنَّ وَأَمَرَهُنَّ بِالصَّدَقَةِ وَبِلاَلٌ قَائِلٌ بِيَدَيْهِ هَكَذَا فَجَعَلَتِ الْمَرْأَةُ تُلْقِي الْخُرْصَ وَالْخَاتَمَ وَالشَّىْءَ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي صَلاَةِ الْعِيدَيْنِ"
+      },
+      "english": {
+        "hadith": "“I heard Ibn ‘Abbas say: ‘I bear witness that the Messenger of Allah (ﷺ) prayed before the sermon, then he delivered the sermon. And he thought that the women had not heard, so he went over to them and reminded them (of Allah) and preached to them and enjoined them to give in charity, and Bilal was spreading his hands like this, and the women started giving their earrings, rings and things.’”",
+        "heading": "Chapter: What was narrated concerning the ‘Eid Prayers",
+        "narrator": "It was narrated that ‘Ata’ said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1273",
+      "inBookRef": "Book 5, Hadith 471",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25628,
+      "hadithNumber": "1274",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ خَلاَّدٍ الْبَاهِلِيُّ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، عَنِ ابْنِ جُرَيْجٍ، عَنِ الْحَسَنِ بْنِ مُسْلِمٍ، عَنْ طَاوُسٍ، عَنِ ابْنِ عَبَّاسٍ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ صَلَّى يَوْمَ الْعِيدِ بِغَيْرِ أَذَانٍ وَلاَ إِقَامَةٍ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي صَلاَةِ الْعِيدَيْنِ"
+      },
+      "english": {
+        "hadith": "It was narrated from Ibn ‘Abbas that the Prophet (ﷺ) prayed on the day of ‘Eid with no Adhan and no Iqamah.",
+        "heading": "Chapter: What was narrated concerning the ‘Eid Prayers",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1274",
+      "inBookRef": "Book 5, Hadith 472",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25629,
+      "hadithNumber": "1275",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، عَنِ الأَعْمَشِ، عَنْ إِسْمَاعِيلَ بْنِ رَجَاءٍ، عَنْ أَبِيهِ، عَنْ أَبِي سَعِيدٍ، وَعَنْ قَيْسِ بْنِ مُسْلِمٍ، عَنْ طَارِقِ بْنِ شِهَابٍ، عَنْ أَبِي سَعِيدٍ، قَالَ أَخْرَجَ مَرْوَانُ الْمِنْبَرَ يَوْمَ الْعِيدِ فَبَدَأَ بِالْخُطْبَةِ قَبْلَ الصَّلاَةِ فَقَامَ رَجُلٌ فَقَالَ يَا مَرْوَانُ خَالَفْتَ السُّنَّةَ أَخْرَجْتَ الْمِنْبَرَ يَوْمَ عِيدٍ وَلَمْ يَكُنْ يُخْرَجُ بِهِ وَبَدَأْتَ بِالْخُطْبَةِ قَبْلَ الصَّلاَةِ وَلَمْ يَكُنْ يُبْدَأُ بِهَا ‏.‏ فَقَالَ أَبُو سَعِيدٍ أَمَّا هَذَا فَقَدْ قَضَى مَا عَلَيْهِ سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ مَنْ رَأَى مُنْكَرًا فَاسْتَطَاعَ أَنْ يُغَيِّرَهُ بِيَدِهِ فَلْيُغَيِّرْهُ بِيَدِهِ. فَإِنْ لَمْ يَسْتَطِعْ فَبِلِسَانِهِ. فَإِنْ لَمْ يَسْتَطِعْ بِلِسَانِهِ، فَبِقَلْبِهِ. وَذَلِكَ أَضْعَفُ الإِيمَانِ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي صَلاَةِ الْعِيدَيْنِ"
+      },
+      "english": {
+        "hadith": "“Marwan brought the pulpit out one ‘Eid day and started to deliver the sermon before the prayer. A man stood up and said: ‘O Commander of the Believers, you have gone against the Sunnah. You have brought the pulpit out on the day of ‘Eid and it was not brought out before, and you started with the sermon before the prayer, when this was not done before.’ Abu Sa’eed said: ‘As for this man, he has done his duty. I heard the Messenger of Allah (ﷺ) say: “Whoever among you sees an evil action, and he is able to change it with his hand, then change it with his hand (by taking action); if he cannot, (do so) with his tongue then with his tongue (by speaking out); and if he cannot then with his heart (by hating it and feeling that it is wrong), and that is the weakest of faith.”",
+        "heading": "Chapter: What was narrated concerning the ‘Eid Prayers",
+        "narrator": "It was narrated that Abu Sa’eed said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1275",
+      "inBookRef": "Book 5, Hadith 473",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47291,
+      "hadithNumber": "1276",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا حَوْثَرَةُ بْنُ مُحَمَّدٍ، حَدَّثَنَا أَبُو أُسَامَةَ، حَدَّثَنَا عُبَيْدُ اللَّهِ بْنُ عُمَرَ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، قَالَ كَانَ النَّبِيُّ ـ صلى الله عليه وسلم ـ ثُمَّ أَبُو بَكْرٍ ثُمَّ عُمَرُ يُصَلُّونَ الْعِيدَ قَبْلَ الْخُطْبَةِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي صَلاَةِ الْعِيدَيْنِ"
+      },
+      "english": {
+        "hadith": "“The Prophet (ﷺ), then Abu Bakr, then ‘Umar, used to pray the ‘Eid prayer before delivering the sermon.”",
+        "heading": "Chapter: What was narrated concerning the ‘Eid Prayers",
+        "narrator": "It was narrated that Ibn ‘Umar said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1276",
+      "inBookRef": "Book 5, Hadith 474",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25631,
+      "hadithNumber": "1277",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ سَعْدِ بْنِ عَمَّارِ بْنِ سَعْدٍ، مُؤَذِّنِ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ حَدَّثَنِي أَبِي عَنْ أَبِيهِ عَنْ جَدِّهِ أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ كَانَ يُكَبِّرُ فِي الْعِيدَيْنِ فِي الأُولَى سَبْعًا قَبْلَ الْقِرَاءَةِ وَفِي الآخِرَةِ خَمْسًا قَبْلَ الْقِرَاءَةِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي كَمْ يُكَبِّرُ الإِمَامُ فِي صَلاَةِ الْعِيدَيْنِ"
+      },
+      "english": {
+        "hadith": "‘Abdur-Rahman bin Sa’d bin ‘Ammar bin Sa’d, the Mu’adhdhin of the Messenger of Allah (ﷺ), narrated from his father, from his father, from his grandfather, that the Messenger of Allah (ﷺ) used to say the Takbir in the ‘Eid prayer, seven times in the first (Rak’ah) before reciting Qur’an, and five times in the second before reciting Qur’an.",
+        "heading": "Chapter: What was narrated concerning how many times the Imam should say the Takbir in the Eid Prayers",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1277",
+      "inBookRef": "Book 5, Hadith 475",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25632,
+      "hadithNumber": "1278",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو كُرَيْبٍ، مُحَمَّدُ بْنُ الْعَلاَءِ حَدَّثَنَا عَبْدُ اللَّهِ بْنُ الْمُبَارَكِ، عَنْ عَبْدِ اللَّهِ بْنِ عَبْدِ الرَّحْمَنِ بْنِ يَعْلَى، عَنْ عَمْرِو بْنِ شُعَيْبٍ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ كَبَّرَ فِي صَلاَةِ الْعِيدِ سَبْعًا وَخَمْسًا ‏.‏",
+        "heading": "باب مَا جَاءَ فِي كَمْ يُكَبِّرُ الإِمَامُ فِي صَلاَةِ الْعِيدَيْنِ"
+      },
+      "english": {
+        "hadith": "It was narrated from ‘Amr bin Shu’aib, from his father, from his grandfather, that the Prophet (ﷺ) said the Takbir seven times and five times in the ‘Eid prayer.",
+        "heading": "Chapter: What was narrated concerning how many times the Imam should say the Takbir in the Eid Prayers",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1278",
+      "inBookRef": "Book 5, Hadith 476",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25633,
+      "hadithNumber": "1279",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو مَسْعُودٍ، مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ عُبَيْدِ بْنِ عَقِيلٍ حَدَّثَنَا مُحَمَّدُ بْنُ خَالِدِ بْنِ عَثْمَةَ، حَدَّثَنَا كَثِيرُ بْنُ عَبْدِ اللَّهِ بْنِ عَمْرِو بْنِ عَوْفٍ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ كَبَّرَ فِي الْعِيدَيْنِ سَبْعًا فِي الأُولَى وَخَمْسًا فِي الآخِرَةِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي كَمْ يُكَبِّرُ الإِمَامُ فِي صَلاَةِ الْعِيدَيْنِ"
+      },
+      "english": {
+        "hadith": "Kathir bin ‘Abdullah bin ‘Amr bin ‘Awf narrated, from his father, from his grandfather, that the Messenger of Allah (ﷺ) said the Takbir in the ‘Eid prayers, seven times in the first Rak’ah and five times in the second.",
+        "heading": "Chapter: What was narrated concerning how many times the Imam should say the Takbir in the Eid Prayers",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1279",
+      "inBookRef": "Book 5, Hadith 477",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25634,
+      "hadithNumber": "1280",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا حَرْمَلَةُ بْنُ يَحْيَى، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ وَهْبٍ، أَخْبَرَنِي ابْنُ لَهِيعَةَ، عَنْ خَالِدِ بْنِ يَزِيدَ، وَعُقَيْلٍ، عَنِ ابْنِ شِهَابٍ، عَنْ عُرْوَةَ، عَنْ عَائِشَةَ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ كَبَّرَ فِي الْفِطْرِ وَالأَضْحَى سَبْعًا وَخَمْسًا سِوَى تَكْبِيرَتَىِ الرُّكُوعِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي كَمْ يُكَبِّرُ الإِمَامُ فِي صَلاَةِ الْعِيدَيْنِ"
+      },
+      "english": {
+        "hadith": "It was narrated from ‘Aishah that the Messenger of Allah (ﷺ) said the Takbir seven and five times in (the prayer for ‘Eid) Fitr and Adha, apart from the Takbir for Ruku’ (bowing).",
+        "heading": "Chapter: What was narrated concerning how many times the Imam should say the Takbir in the Eid Prayers",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1280",
+      "inBookRef": "Book 5, Hadith 478",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25635,
+      "hadithNumber": "1281",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الصَّبَّاحِ، أَنْبَأَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ إِبْرَاهِيمَ بْنِ مُحَمَّدِ بْنِ الْمُنْتَشِرِ، عَنْ أَبِيهِ، عَنْ حَبِيبِ بْنِ سَالِمٍ، عَنِ النُّعْمَانِ بْنِ بَشِيرٍ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ كَانَ يَقْرَأُ فِي الْعِيدَيْنِ بِـ ‏‏{سَبِّحِ اسْمَ رَبِّكَ الأَعْلَى}‏ وَ ‏‏{هَلْ أَتَاكَ حَدِيثُ الْغَاشِيَةِ}‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْقِرَاءَةِ فِي صَلاَةِ الْعِيدَيْنِ"
+      },
+      "english": {
+        "hadith": "It was narrated from Nu’man bin Bashir that the Messenger of Allah (ﷺ) used to recite “Glorify the Name of your Lord, the Most High,” [Al-A’la (87)] and “Has there come to you the narration of the overwhelming?” [Al-Ghashiyah (88)] in the ‘Eid prayer.",
+        "heading": "Chapter: What was narrated concerning the recitation in the ‘Eid Prayers",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1281",
+      "inBookRef": "Book 5, Hadith 479",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47292,
+      "hadithNumber": "1282",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الصَّبَّاحِ، أَنْبَأَنَا سُفْيَانُ، عَنْ ضَمْرَةَ بْنِ سَعِيدٍ، عَنْ عُبَيْدِ اللَّهِ بْنِ عَبْدِ اللَّهِ، قَالَ خَرَجَ عُمَرُ يَوْمَ عِيدٍ فَأَرْسَلَ إِلَى أَبِي وَاقِدٍ اللَّيْثِيِّ بِأَىِّ شَىْءٍ كَانَ النَّبِيُّ ـ صلى الله عليه وسلم ـ يَقْرَأُ فِي مِثْلِ هَذَا الْيَوْمِ؟ قَالَ بِـ ‏{ق}‏ وَاقْتَرَبَتْ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْقِرَاءَةِ فِي صَلاَةِ الْعِيدَيْنِ"
+      },
+      "english": {
+        "hadith": "“Umar went out on the day of ‘Eid and sent word to Abu Waqid Al-Laithi asking what the Prophet (ﷺ) used to recite on this day. He said: ‘Qaf [Qaf (50)] and ‘Iqtarabat’.” [Al-Qamar (54)]",
+        "heading": "Chapter: What was narrated concerning the recitation in the ‘Eid Prayers",
+        "narrator": "It was narrated that ‘Ubaidullah bin ‘Abdullah said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1282",
+      "inBookRef": "Book 5, Hadith 480",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25637,
+      "hadithNumber": "1283",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ خَلاَّدٍ الْبَاهِلِيُّ، حَدَّثَنَا وَكِيعُ بْنُ الْجَرَّاحِ، حَدَّثَنَا مُوسَى بْنُ عُبَيْدَةَ، عَنْ مُحَمَّدِ بْنِ عَمْرِو بْنِ عَطَاءٍ، عَنِ ابْنِ عَبَّاسٍ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ كَانَ يَقْرَأُ فِي الْعِيدَيْنِ بِـ ‏‏{سَبِّحِ اسْمَ رَبِّكَ الأَعْلَى }‏ وَ ‏‏{هَلْ أَتَاكَ حَدِيثُ الْغَاشِيَةِ }‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْقِرَاءَةِ فِي صَلاَةِ الْعِيدَيْنِ"
+      },
+      "english": {
+        "hadith": "It was narrated from Ibn ‘Abbas that the Prophet (ﷺ) used to recite in the ‘Eid prayer “Glorify the Name of your Lord, the Most High.” [Al-A’la (87)] and “Has there come to you the narration of the overwhelming?” [Al-Ghashiyah (88)]",
+        "heading": "Chapter: What was narrated concerning the recitation in the ‘Eid Prayers",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1283",
+      "inBookRef": "Book 5, Hadith 481",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47293,
+      "hadithNumber": "1284",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ نُمَيْرٍ، حَدَّثَنَا وَكِيعٌ، عَنْ إِسْمَاعِيلَ بْنِ أَبِي خَالِدٍ، قَالَ رَأَيْتُ أَبَا كَاهِلٍ وَكَانَتْ لَهُ صُحْبَةٌ فَحَدَّثَنِي أَخِي، عَنْهُ قَالَ رَأَيْتُ النَّبِيَّ ـ صلى الله عليه وسلم ـ يَخْطُبُ عَلَى نَاقَةٍ وَحَبَشِيٌّ آخِذٌ بِخِطَامِهَا ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْخُطْبَةِ فِي الْعِيدَيْنِ"
+      },
+      "english": {
+        "hadith": "“I saw Abu Kahil, and he was a Companions, and my brother narrated to me that he said: ‘I saw the Prophet (ﷺ) delivering the sermon atop his she-camel, and an Ethiopian was holding onto its reins.’”",
+        "heading": "Chapter: What was narrated concerning the sermon for ‘Eid",
+        "narrator": "It was narrated that Isma’il bin Abu Khalid said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1284",
+      "inBookRef": "Book 5, Hadith 482",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47294,
+      "hadithNumber": "1285",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ نُمَيْرٍ، حَدَّثَنَا مُحَمَّدُ بْنُ عُبَيْدٍ، حَدَّثَنَا إِسْمَاعِيلُ بْنُ أَبِي خَالِدٍ، عَنْ قَيْسِ بْنِ عَائِذٍ، - هُوَ أَبُو كَاهِلٍ - قَالَ رَأَيْتُ النَّبِيَّ ـ صلى الله عليه وسلم ـ يَخْطُبُ عَلَى نَاقَةٍ حَسْنَاءَ وَحَبَشِيٌّ آخِذٌ بِخِطَامِهَا ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْخُطْبَةِ فِي الْعِيدَيْنِ"
+      },
+      "english": {
+        "hadith": "“I saw the Prophet (ﷺ) delivering the sermon atop a beautiful she-camel, and an Ethiopian was holding onto its reins.”",
+        "heading": "Chapter: What was narrated concerning the sermon for ‘Eid",
+        "narrator": "It was narrated that Qais bin ‘Aidh, who was Abu Kahil, said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1285",
+      "inBookRef": "Book 5, Hadith 483",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47295,
+      "hadithNumber": "1286",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا وَكِيعٌ، عَنْ سَلَمَةَ بْنِ نُبَيْطٍ، عَنْ أَبِيهِ، أَنَّهُ حَجَّ فَقَالَ رَأَيْتُ النَّبِيَّ ـ صلى الله عليه وسلم ـ يَخْطُبُ عَلَى بَعِيرِهِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْخُطْبَةِ فِي الْعِيدَيْنِ"
+      },
+      "english": {
+        "hadith": "“I saw the Prophet (ﷺ) delivering the sermon atop his camel.”",
+        "heading": "Chapter: What was narrated concerning the sermon for ‘Eid",
+        "narrator": "It was narrated from Salamah bin Nubait that his father performed Hajj and said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1286",
+      "inBookRef": "Book 5, Hadith 484",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47296,
+      "hadithNumber": "1287",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ سَعْدِ بْنِ عَمَّارِ بْنِ سَعْدٍ الْمُؤَذِّنِ، حَدَّثَنِي أَبِي، عَنْ أَبِيهِ، عَنْ جَدِّهِ، قَالَ كَانَ النَّبِيُّ ـ صلى الله عليه وسلم ـ يُكَبِّرُ بَيْنَ أَضْعَافِ الْخُطْبَةِ يُكْثِرُ التَّكْبِيرَ فِي خُطْبَةِ الْعِيدَيْنِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْخُطْبَةِ فِي الْعِيدَيْنِ"
+      },
+      "english": {
+        "hadith": "“The Prophet (ﷺ) used to say the Takbir between the two sermons and he used to say the Takbir a great deal in the sermon of ‘Eid.”",
+        "heading": "Chapter: What was narrated concerning the sermon for ‘Eid",
+        "narrator": "It was narrated from ‘Abdur-Rahman bin Sa’d bin ‘Ammar bin Sa’d, the Mu’adhdhin, that his father narrated, from his father, that his grandfather said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1287",
+      "inBookRef": "Book 5, Hadith 485",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47297,
+      "hadithNumber": "1288",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا أَبُو أُسَامَةَ، حَدَّثَنَا دَاوُدُ بْنُ قَيْسٍ، عَنْ عِيَاضِ بْنِ عَبْدِ اللَّهِ، أَخْبَرَنِي أَبُو سَعِيدٍ الْخُدْرِيُّ، قَالَ كَانَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ يَخْرُجُ يَوْمَ الْعِيدِ فَيُصَلِّي بِالنَّاسِ رَكْعَتَيْنِ ثُمَّ يُسَلِّمُ فَيَقِفُ عَلَى رِجْلَيْهِ فَيَسْتَقْبِلُ النَّاسَ وَهُمْ جُلُوسٌ فَيَقُولُ ‏ \"‏ تَصَدَّقُوا تَصَدَّقُوا ‏\"‏ ‏.‏ فَأَكْثَرُ مَنْ يَتَصَدَّقُ النِّسَاءُ بِالْقُرْطِ وَالْخَاتَمِ وَالشَّىْءِ فَإِنْ كَانَتْ حَاجَةٌ يُرِيدُ أَنْ يَبْعَثَ بَعْثًا ذَكَرَهُ لَهُمْ وَإِلاَّ انْصَرَفَ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْخُطْبَةِ فِي الْعِيدَيْنِ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) used to go out on the day of ‘Eid and lead the people in praying two Rak’ah, then he would say the Salam and stand on his two feet facing the people while they were sitting down. He would say: ‘Give in charity. Give in charity.’ Those who gave most in charity were the women, (they would give) earrings and rings and things. If he wanted to send out an expedition he would mention it, otherwise he would leave.”",
+        "heading": "Chapter: What was narrated concerning the sermon for ‘Eid",
+        "narrator": "Abu Sa’eed Al-Khudri said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1288",
+      "inBookRef": "Book 5, Hadith 486",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47298,
+      "hadithNumber": "1289",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا يَحْيَى بْنُ حَكِيمٍ، حَدَّثَنَا أَبُو بَحْرٍ، حَدَّثَنَا إِسْمَاعِيلُ بْنُ مُسْلِمٍ، حَدَّثَنَا أَبُو الزُّبَيْرِ، عَنْ جَابِرٍ، قَالَ خَرَجَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ يَوْمَ فِطْرٍ أَوْ أَضْحًى فَخَطَبَ قَائِمًا ثُمَّ قَعَدَ قَعْدَةً ثُمَّ قَامَ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْخُطْبَةِ فِي الْعِيدَيْنِ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) went out on the Day of Al-Fitr or Al-Adha, and delivered a sermon standing up. Then he sat down briefly, then stood up again.”",
+        "heading": "Chapter: What was narrated concerning the sermon for ‘Eid",
+        "narrator": "It was narrated that Jabir said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1289",
+      "inBookRef": "Book 5, Hadith 487",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47299,
+      "hadithNumber": "1290",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هَدِيَّةُ بْنُ عَبْدِ الْوَهَّابِ، وَعَمْرُو بْنُ رَافِعٍ الْبَجَلِيُّ، قَالاَ حَدَّثَنَا الْفَضْلُ بْنُ مُوسَى، حَدَّثَنَا ابْنُ جُرَيْجٍ، عَنْ عَطَاءٍ، عَنْ عَبْدِ اللَّهِ بْنِ السَّائِبِ، قَالَ حَضَرْتُ الْعِيدَ مَعَ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ فَصَلَّى بِنَا الْعِيدَ ثُمَّ قَالَ ‏ \"‏ قَدْ قَضَيْنَا الصَّلاَةَ. فَمَنْ أَحَبَّ أَنْ يَجْلِسَ لِلْخُطْبَةِ فَلْيَجْلِسْ. وَمَنْ أَحَبَّ أَنْ يَذْهَبَ فَلْيَذْهَبْ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي انْتِظَارِ الْخُطْبَةِ بَعْدَ الصَّلاَةِ"
+      },
+      "english": {
+        "hadith": "“I attended the ‘Eid prayer with the Messenger of Allah (ﷺ). He led us in offering the ‘Eid prayer, then he said: ‘I have finished the prayer. Whoever wants to sit (and listen to) the sermon, then let him sit, and whoever wants to leave, then let him leave.’”",
+        "heading": "Chapter: What was narrated concerning waiting for the sermon after the Prayer",
+        "narrator": "It was narrated that ‘Abdullah bin Sa’ib said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1290",
+      "inBookRef": "Book 5, Hadith 488",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25645,
+      "hadithNumber": "1291",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، حَدَّثَنَا شُعْبَةُ، حَدَّثَنِي عَدِيُّ بْنُ ثَابِتٍ، عَنْ سَعِيدِ بْنِ جُبَيْرٍ، عَنِ ابْنِ عَبَّاسٍ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ خَرَجَ فَصَلَّى بِهِمُ الْعِيدَ لَمْ يُصَلِّ قَبْلَهَا وَلاَ بَعْدَهَا ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الصَّلاَةِ قَبْلَ صَلاَةِ الْعِيدِ وَبَعْدَهَا"
+      },
+      "english": {
+        "hadith": "It was narrated from Ibn ‘Abbas that the Messenger of Allah (ﷺ) went out and led them in the ‘Eid prayer, and he did not pray before it or after it.",
+        "heading": "Chapter: What was narrated concerning Praying before or after the ‘Eid Prayer",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1291",
+      "inBookRef": "Book 5, Hadith 489",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25646,
+      "hadithNumber": "1292",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ عَبْدِ الرَّحْمَنِ الطَّائِفِيُّ، عَنْ عَمْرِو بْنِ شُعَيْبٍ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ لَمْ يُصَلِّ قَبْلَهَا وَلاَ بَعْدَهَا فِي عِيدٍ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الصَّلاَةِ قَبْلَ صَلاَةِ الْعِيدِ وَبَعْدَهَا"
+      },
+      "english": {
+        "hadith": "It was narrated from ‘Amr bin Shu’aib, from his father, from his grandfather, that the Prophet (ﷺ) did not pray before or after the ‘Eid prayer.",
+        "heading": "Chapter: What was narrated concerning Praying before or after the ‘Eid Prayer",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1292",
+      "inBookRef": "Book 5, Hadith 490",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47300,
+      "hadithNumber": "1293",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا الْهَيْثَمُ بْنُ جَمِيلٍ، عَنْ عُبَيْدِ اللَّهِ بْنِ عَمْرٍو الرَّقِّيِّ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ مُحَمَّدِ بْنِ عَقِيلٍ، عَنْ عَطَاءِ بْنِ يَسَارٍ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، قَالَ كَانَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ لاَ يُصَلِّي قَبْلَ الْعِيدِ شَيْئًا فَإِذَا رَجَعَ إِلَى مَنْزِلِهِ صَلَّى رَكْعَتَيْنِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الصَّلاَةِ قَبْلَ صَلاَةِ الْعِيدِ وَبَعْدَهَا"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) did not pray before the ‘Eid prayer, but when he went back to his house he would pray two Rak’ah.”",
+        "heading": "Chapter: What was narrated concerning Praying before or after the ‘Eid Prayer",
+        "narrator": "It was narrated that Abu Sa’eed Al-Khudri said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1293",
+      "inBookRef": "Book 5, Hadith 491",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47301,
+      "hadithNumber": "1294",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ سَعْدِ بْنِ عَمَّارِ بْنِ سَعْدٍ، حَدَّثَنِي أَبِي، عَنْ أَبِيهِ، عَنْ جَدِّهِ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ كَانَ يَخْرُجُ إِلَى الْعِيدِ مَاشِيًا وَيَرْجِعُ مَاشِيًا ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْخُرُوجِ إِلَى الْعِيدِ مَاشِيًا"
+      },
+      "english": {
+        "hadith": "“My father told me, from his father, from his grandfather, that the Prophet (ﷺ) used to go out to the ‘Eid prayers walking, and he would come back walking.”",
+        "heading": "Chapter: What was narrated concerning going out to the ‘Eid Prayer walking",
+        "narrator": "‘Abdur-Rahman bin Sa’d bin ‘Ammar bin Sa’d said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1294",
+      "inBookRef": "Book 5, Hadith 492",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47302,
+      "hadithNumber": "1295",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الصَّبَّاحِ، أَنْبَأَنَا عَبْدُ الرَّحْمَنِ بْنُ عَبْدِ اللَّهِ الْعُمَرِيُّ، عَنْ أَبِيهِ، وَعُبَيْدُ اللَّهِ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، قَالَ كَانَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ يَخْرُجُ إِلَى الْعِيدِ مَاشِيًا وَيَرْجِعُ مَاشِيًا ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْخُرُوجِ إِلَى الْعِيدِ مَاشِيًا"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) used to go out to the ‘Eid prayers walking, and come back walking.”",
+        "heading": "Chapter: What was narrated concerning going out to the ‘Eid Prayer walking",
+        "narrator": "It was narrated that Ibn ‘Umar said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1295",
+      "inBookRef": "Book 5, Hadith 493",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47303,
+      "hadithNumber": "1296",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا يَحْيَى بْنُ حَكِيمٍ، حَدَّثَنَا أَبُو دَاوُدَ، حَدَّثَنَا زُهَيْرٌ، عَنْ أَبِي إِسْحَاقَ، عَنِ الْحَارِثِ، عَنْ عَلِيٍّ، قَالَ إِنَّ مِنَ السُّنَّةِ أَنْ يَمْشِيَ إِلَى الْعِيدِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْخُرُوجِ إِلَى الْعِيدِ مَاشِيًا"
+      },
+      "english": {
+        "hadith": "“It is part of the Sunnah to walk to ‘Eid (prayers).”",
+        "heading": "Chapter: What was narrated concerning going out to the ‘Eid Prayer walking",
+        "narrator": "It was narrated that ‘Ali said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1296",
+      "inBookRef": "Book 5, Hadith 494",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25651,
+      "hadithNumber": "1297",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الصَّبَّاحِ، حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ الْخَطَّابِ، حَدَّثَنَا مِنْدَلٌ، عَنْ مُحَمَّدِ بْنِ عُبَيْدِ اللَّهِ بْنِ أَبِي رَافِعٍ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ كَانَ يَأْتِي الْعِيدَ مَاشِيًا ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْخُرُوجِ إِلَى الْعِيدِ مَاشِيًا"
+      },
+      "english": {
+        "hadith": "It was narrated from Muhammad bin ‘Ubaidullah bin Abu Rafi’, from his father, from his grandfather, that the Messenger of Allah (ﷺ) used to come to ‘Eid prayers walking.",
+        "heading": "Chapter: What was narrated concerning going out to the ‘Eid Prayer walking",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1297",
+      "inBookRef": "Book 5, Hadith 495",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47304,
+      "hadithNumber": "1298",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ سَعْدِ بْنِ عَمَّارِ بْنِ سَعْدٍ، أَخْبَرَنِي أَبِي، عَنْ أَبِيهِ، عَنْ جَدِّهِ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ كَانَ إِذَا خَرَجَ إِلَى الْعِيدَيْنِ سَلَكَ عَلَى دَارَىْ سَعِيدِ بْنِ أَبِي الْعَاصِ ثُمَّ عَلَى أَصْحَابِ الْفَسَاطِيطِ ثُمَّ انْصَرَفَ فِي الطَّرِيقِ الأُخْرَى طَرِيقِ بَنِي زُرَيْقٍ ثُمَّ يَخْرُجُ عَلَى دَارِ عَمَّارِ بْنِ يَاسِرٍ وَدَارِ أَبِي هُرَيْرَةَ إِلَى الْبَلاَطِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْخُرُوجِ يَوْمَ الْعِيدِ مِنْ طَرِيقٍ وَالرُّجُوعِ مِنْ غَيْرِهِ"
+      },
+      "english": {
+        "hadith": "“My father told me, from his father, from his grandfather, that when the Prophet (ﷺ) went out on the two ‘Eid, he would pass by the house of Sa’eed bin Abul-‘As, then by the people of the tent, then he would leave by a different route, via Banu Zuraiq, then he would go out by the house of ‘Ammar bin Yasir and the house of Abu Hurairah to Balat.”",
+        "heading": "Chapter: What was narrated concerning going out on the day of ‘Eid via one route and returning via another route",
+        "narrator": "‘Abdur-Rahman bin Sa’d bin ‘Ammar bin Sa’d said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1298",
+      "inBookRef": "Book 5, Hadith 496",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47305,
+      "hadithNumber": "1299",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا يَحْيَى بْنُ حَكِيمٍ، حَدَّثَنَا أَبُو قُتَيْبَةَ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ عُمَرَ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، أَنَّهُ كَانَ يَخْرُجُ إِلَى الْعِيدِ فِي طَرِيقٍ وَيَرْجِعُ فِي أُخْرَى وَيَزْعُمُ أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ كَانَ يَفْعَلُ ذَلِكَ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْخُرُوجِ يَوْمَ الْعِيدِ مِنْ طَرِيقٍ وَالرُّجُوعِ مِنْ غَيْرِهِ"
+      },
+      "english": {
+        "hadith": "It was narrated from Ibn ‘Umar that he used to go out to the ‘Eid prayers via one route, and return via another, and he said that the Messenger of Allah (ﷺ) used to do that.",
+        "heading": "Chapter: What was narrated concerning going out on the day of ‘Eid via one route and returning via another route",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1299",
+      "inBookRef": "Book 5, Hadith 497",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25654,
+      "hadithNumber": "1300",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَحْمَدُ بْنُ الأَزْهَرِ، حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ الْخَطَّابِ، حَدَّثَنَا مِنْدَلٌ، عَنْ مُحَمَّدِ بْنِ عُبَيْدِ اللَّهِ بْنِ أَبِي رَافِعٍ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ كَانَ يَأْتِي الْعِيدَ مَاشِيًا وَيَرْجِعُ مَاشِيًا فِي غَيْرِ الطَّرِيقِ الَّذِي ابْتَدَأَ فِيهِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْخُرُوجِ يَوْمَ الْعِيدِ مِنْ طَرِيقٍ وَالرُّجُوعِ مِنْ غَيْرِهِ"
+      },
+      "english": {
+        "hadith": "It was narrated from Muhammad bin ‘Ubaidullah bin Abu Rafi’, from his father, from his grandfather, that the Messenger of Allah (ﷺ) used to come to ‘Eid prayers walking, and that he would go back via a different route than the one he began with.",
+        "heading": "Chapter: What was narrated concerning going out on the day of ‘Eid via one route and returning via another route",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1300",
+      "inBookRef": "Book 5, Hadith 498",
+      "gradeArabic": ""
+    }
+  ]
+}

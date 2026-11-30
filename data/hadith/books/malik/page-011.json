@@ -1,0 +1,1265 @@
+{
+  "book": {
+    "slug": "malik",
+    "name": "Muwatta Malik",
+    "arabicName": "موطأ مالك",
+    "languagePair": "arabic_english",
+    "hadithCount": 1985
+  },
+  "page": 11,
+  "perPage": 50,
+  "total": 1985,
+  "totalPages": 40,
+  "hadiths": [
+    {
+      "id": 501,
+      "hadithNumber": "495",
+      "chapterId": "15",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ عُمَارَةَ بْنِ صَيَّادٍ، عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، أَنَّهُ سَمِعَهُ يَقُولُ فِي الْبَاقِيَاتِ الصَّالِحَاتِ إِنَّهَا قَوْلُ الْعَبْدِ اللَّهُ أَكْبَرُ وَسُبْحَانَ اللَّهِ وَالْحَمْدُ لِلَّهِ وَلاَ إِلَهَ إِلاَّ اللَّهُ وَلاَ حَوْلَ وَلاَ قُوَّةَ إِلاَّ بِاللَّهِ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that Umara ibn Sayyad had heard Said ibn al Musayyab say about abiding good deeds that they were a slave's saying 'Allah is greater' (Allahu akbar) and 'Glory be to Allah' (Subahana'llah) and 'Praise be to Allah' (al-hamdu lillah) and 'There is no god but Allah and there is no power and no strength except by Allah.' (La ilaha illa'llah wa la hawla wa la quwwata illa bi'llah.)",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "15",
+        "arabic": "كتاب القرآن",
+        "english": "The Qur'an"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 15, Hadith 25",
+      "inBookRef": "Book 15, Hadith 25",
+      "gradeArabic": ""
+    },
+    {
+      "id": 502,
+      "hadithNumber": "496",
+      "chapterId": "15",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ زِيَادِ بْنِ أَبِي زِيَادٍ، أَنَّهُ قَالَ قَالَ أَبُو الدَّرْدَاءِ أَلاَ أُخْبِرُكُمْ بِخَيْرِ، أَعْمَالِكُمْ وَأَرْفَعِهَا فِي دَرَجَاتِكُمْ وَأَزْكَاهَا عِنْدَ مَلِيكِكُمْ وَخَيْرٍ لَكُمْ مِنْ إِعْطَاءِ الذَّهَبِ وَالْوَرِقِ وَخَيْرٍ لَكُمْ مِنْ أَنْ تَلْقَوْا عَدُوَّكُمْ فَتَضْرِبُوا أَعْنَاقَهُمْ وَيَضْرِبُوا أَعْنَاقَكُمْ قَالُوا بَلَى ‏.‏ قَالَ ذِكْرُ اللَّهِ تَعَالَى ‏.‏ قَالَ زِيَادُ بْنُ أَبِي زِيَادٍ وَقَالَ أَبُو عَبْدِ الرَّحْمَنِ مُعَاذُ بْنُ جَبَلٍ مَا عَمِلَ ابْنُ آدَمَ مِنْ عَمَلٍ أَنْجَى لَهُ مِنْ عَذَابِ اللَّهِ مِنْ ذِكْرِ اللَّهِ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that Ziyad ibn Abi Ziyad said that Abu'd-Darda had said, \"Shall I not tell you the best of your deeds, and those that give you the highest rank, and those that are the purest with your King, and are better for you than giving gold and silver, and better for you than meeting your enemy and striking their necks?\" They said, \"Of course.\" He said, \"Remembrance (dhikr) of Allah ta ala.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "15",
+        "arabic": "كتاب القرآن",
+        "english": "The Qur'an"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 15, Hadith 26",
+      "inBookRef": "Book 15, Hadith 26",
+      "gradeArabic": ""
+    },
+    {
+      "id": 503,
+      "hadithNumber": "497",
+      "chapterId": "15",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي مَالِكٌ، عَنْ نُعَيْمِ بْنِ عَبْدِ اللَّهِ الْمُجْمِرِ، عَنْ عَلِيِّ بْنِ يَحْيَى الزُّرَقِيِّ، عَنْ أَبِيهِ، عَنْ رِفَاعَةَ بْنِ رَافِعٍ، أَنَّهُ قَالَ كُنَّا يَوْمًا نُصَلِّي وَرَاءَ رَسُولِ اللَّهِ صلى الله عليه وسلم فَلَمَّا رَفَعَ رَسُولُ اللَّهِ صلى الله عليه وسلم رَأْسَهُ مِنَ الرَّكْعَةِ وَقَالَ ‏\"‏ سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ ‏\"‏ ‏.‏ قَالَ رَجُلٌ وَرَاءَهُ رَبَّنَا وَلَكَ الْحَمْدُ حَمْدًا كَثِيرًا طَيِّبًا مُبَارَكًا فِيهِ ‏.‏ فَلَمَّا انْصَرَفَ رَسُولُ اللَّهِ صلى الله عليه وسلم قَالَ ‏\"‏ مَنِ الْمُتَكَلِّمُ آنِفًا ‏\"‏ ‏.‏ فَقَالَ الرَّجُلُ أَنَا يَا رَسُولَ اللَّهِ ‏.‏ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏\"‏ لَقَدْ رَأَيْتُ بِضْعَةً وَثَلاَثِينَ مَلَكًا يَبْتَدِرُونَهَا أَيُّهُمْ يَكْتُبُهُنَّ أَوَّلاً ‏\"‏ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Malik related to me from Nuaym ibn Abdullah ibn al-Mujmir from AIi ibn Yahya az-Zuraqi from his father that Rifaa ibn Rafi said, \"One day we were praying behind the Messenger of Allah, may Allah bless him and grant him peace, when the Messenger of Allah, may Allah bless him and grant him peace, raised his head from ruku and said, 'Allah hears the one who praises Him' (Sami Allahu liman hamidah). A man behind him said, 'Our Lord, praise belongs to you - blessed, pure and abundant praise' (Rabbana wa laka'l hamd, hamdan kathiran tayiban mubarakan fihi). When the Messenger of Allah, may Allah bless him and grant him peace, had finished, he said, 'Who was it who spoke just now?' The man said, 'I did, Messenger of Allah,' and the Messenger of Allah, may Allah bless him and grant him peace, said, 'I saw more than thirty angels rushing to it to see which one of them would record it first.' \"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "15",
+        "arabic": "كتاب القرآن",
+        "english": "The Qur'an"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 15, Hadith 27",
+      "inBookRef": "Book 15, Hadith 27",
+      "gradeArabic": ""
+    },
+    {
+      "id": 504,
+      "hadithNumber": "498",
+      "chapterId": "15",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ أَبِي الزِّنَادِ، عَنِ الأَعْرَجِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ لِكُلِّ نَبِيٍّ دَعْوَةٌ يَدْعُو بِهَا فَأُرِيدُ أَنْ أَخْتَبِئَ دَعْوَتِي شَفَاعَةً لأُمَّتِي فِي الآخِرَةِ ‏\"‏ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Abu'z-Zinad from al-Araj from Abu Hurayra that the Messenger of Allah, may Allah bless him and grant him peace, said, \"Every prophet is given a supplication (dua), and I wish to preserve my dua as intercession for my community in the next world.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "15",
+        "arabic": "كتاب القرآن",
+        "english": "The Qur'an"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 15, Hadith 28",
+      "inBookRef": "Book 15, Hadith 28",
+      "gradeArabic": ""
+    },
+    {
+      "id": 505,
+      "hadithNumber": "499",
+      "chapterId": "15",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، أَنَّهُ بَلَغَهُ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم كَانَ يَدْعُو فَيَقُولُ ‏ \"‏ اللَّهُمَّ فَالِقَ الإِصْبَاحِ وَجَاعِلَ اللَّيْلِ سَكَنًا وَالشَّمْسِ وَالْقَمَرِ حُسْبَانًا اقْضِ عَنِّي الدَّيْنَ وَأَغْنِنِي مِنَ الْفَقْرِ وَأَمْتِعْنِي بِسَمْعِي وَبَصَرِي وَقُوَّتِي فِي سَبِيلِكَ ‏\"‏ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Yahya ibn Said that he had heard that the Messenger of Allah, may Allah bless him and grant him peace, used to say the following dua, \"O Allah, it is You who makes the dawn break and makes the night a time for rest and appoints the sun and moon to reckon by. Relieve me of debt and enrich me from poverty and let me enjoy my hearing, my sight and my strength in Your way.\"\nAllahumma faliqa'l isbah, wa ja ila'l-layli sakana, wa 'sh-shamsi wa'l-qamari husbana. Iqda anniy addayna, wa'ghnaniy mina'l faqr. Na'mti aniy bi samiy wa basariy, wa quwwatiy fi sabilik.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "15",
+        "arabic": "كتاب القرآن",
+        "english": "The Qur'an"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 15, Hadith 29",
+      "inBookRef": "Book 15, Hadith 29",
+      "gradeArabic": ""
+    },
+    {
+      "id": 506,
+      "hadithNumber": "500",
+      "chapterId": "15",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ أَبِي الزِّنَادِ، عَنِ الأَعْرَجِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ لاَ يَقُلْ أَحَدُكُمْ إِذَا دَعَا اللَّهُمَّ اغْفِرْ لِي إِنْ شِئْتَ اللَّهُمَّ ارْحَمْنِي إِنْ شِئْتَ لِيَعْزِمِ الْمَسْأَلَةَ فَإِنَّهُ لاَ مُكْرِهَ لَهُ ‏\"‏ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Abu'z Zinad from al-Araj from Abu Hurayra that the Messenger of Allah, may Allah bless him and grant him peace, said, ''When you are making dua do not say; 'O Allah, forgive me if You wish. O Allah, forgive me if you wish.' You should be firm in your asking, for there is no compelling Him.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "15",
+        "arabic": "كتاب القرآن",
+        "english": "The Qur'an"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 15, Hadith 30",
+      "inBookRef": "Book 15, Hadith 30",
+      "gradeArabic": ""
+    },
+    {
+      "id": 507,
+      "hadithNumber": "501",
+      "chapterId": "15",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، عَنْ أَبِي عُبَيْدٍ، مَوْلَى ابْنِ أَزْهَرَ عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ يُسْتَجَابُ لأَحَدِكُمْ مَا لَمْ يَعْجَلْ فَيَقُولُ قَدْ دَعَوْتُ فَلَمْ يُسْتَجَبْ لِي ‏\"‏ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Ibn Shihab from Abu Ubayd, the mawla of Ibn Azhar, from Abu Hurayra that the Messenger of Allah, may Allah bless him and grant him peace, said, \"You will be answered as long as you are not impatient and say, 'I have made a dua and I have not been answered .' \"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "15",
+        "arabic": "كتاب القرآن",
+        "english": "The Qur'an"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 15, Hadith 31",
+      "inBookRef": "Book 15, Hadith 31",
+      "gradeArabic": ""
+    },
+    {
+      "id": 508,
+      "hadithNumber": "502",
+      "chapterId": "15",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، عَنْ أَبِي عَبْدِ اللَّهِ الأَغَرِّ، وَعَنْ أَبِي سَلَمَةَ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ يَنْزِلُ رَبُّنَا تَبَارَكَ وَتَعَالَى كُلَّ لَيْلَةٍ إِلَى السَّمَاءِ الدُّنْيَا حِينَ يَبْقَى ثُلُثُ اللَّيْلِ الآخِرُ فَيَقُولُ مَنْ يَدْعُونِي فَأَسْتَجِيبَ لَهُ مَنْ يَسْأَلُنِي فَأُعْطِيَهُ مَنْ يَسْتَغْفِرُنِي فَأَغْفِرَ لَهُ ‏\"‏ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Ibn Shihab from Abu Abdullah al-Agharr and from Abu Salama from Abu Hurayra that the Messenger of Allah, may Allah bless him and grant him peace, said, \"Our Lord, the Blessed and Exalted, descends every night to the heaven of this world when the last third of the night is still to come and says, 'Who will call on Me so that I may answer him? Who will ask Me so that I may give him? Who will ask forgiveness of Me so that I may forgive him?' \"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "15",
+        "arabic": "كتاب القرآن",
+        "english": "The Qur'an"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 15, Hadith 32",
+      "inBookRef": "Book 15, Hadith 32",
+      "gradeArabic": ""
+    },
+    {
+      "id": 509,
+      "hadithNumber": "503",
+      "chapterId": "15",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ بْنِ الْحَارِثِ التَّيْمِيِّ، أَنَّ عَائِشَةَ أُمَّ الْمُؤْمِنِينَ، قَالَتْ كُنْتُ نَائِمَةً إِلَى جَنْبِ رَسُولِ اللَّهِ صلى الله عليه وسلم فَفَقَدْتُهُ مِنَ اللَّيْلِ فَلَمَسْتُهُ بِيَدِي فَوَضَعْتُ يَدِي عَلَى قَدَمَيْهِ وَهُوَ سَاجِدٌ يَقُولُ ‏ \"‏ أَعُوذُ بِرِضَاكَ مِنْ سَخَطِكَ وَبِمُعَافَاتِكَ مِنْ عُقُوبَتِكَ وَبِكَ مِنْكَ لاَ أُحْصِي ثَنَاءً عَلَيْكَ أَنْتَ كَمَا أَثْنَيْتَ عَلَى نَفْسِكَ ‏\"‏ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Yahya ibn Said from Muhammad ibn Ibrahim ibn al-Harith at-Taymi that A'isha, umm al-muminin said, \"I was sleeping by the side of the Messenger of Allah, mayAllah bless him and grant him peace, and I missed him in the night, so I felt for him with my hand and I put my hand on his feet and he was in sajda saying, 'I seek refuge in Your pleasure from Your wrath, and in Your pardon from Your punishment, and in You from You. I cannot enumerate Your praises as You praise Yourself.' \"\nAudhu bi ridaka min sakhatika, wa bi muafatika min uqubatika wa bika minka, la uhsiy thana'an alayka, anta kama athnayta ala nafsika.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "15",
+        "arabic": "كتاب القرآن",
+        "english": "The Qur'an"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 15, Hadith 33",
+      "inBookRef": "Book 15, Hadith 33",
+      "gradeArabic": ""
+    },
+    {
+      "id": 510,
+      "hadithNumber": "504",
+      "chapterId": "15",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ زِيَادِ بْنِ أَبِي زِيَادٍ، عَنْ طَلْحَةَ بْنِ عُبَيْدِ اللَّهِ بْنِ كَرِيزٍ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ أَفْضَلُ الدُّعَاءِ دُعَاءُ يَوْمِ عَرَفَةَ وَأَفْضَلُ مَا قُلْتُ أَنَا وَالنَّبِيُّونَ مِنْ قَبْلِي لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ ‏\"‏ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Ziyad ibn Abi Ziyad from Talha ibn Ubaydullah ibn Kariz that the Messenger of Allah, may Allah bless him and grant him peace, said, \"The best dua is dua on the day of Arafa, and the best thing that I or the Prophets before me have said is 'There is no god but Allah, alone, without any partner' (La ilaha illa'llah, wahdahu la sharika lah.)\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "15",
+        "arabic": "كتاب القرآن",
+        "english": "The Qur'an"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 15, Hadith 34",
+      "inBookRef": "Book 15, Hadith 34",
+      "gradeArabic": ""
+    },
+    {
+      "id": 511,
+      "hadithNumber": "505",
+      "chapterId": "15",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ أَبِي الزُّبَيْرِ الْمَكِّيِّ، عَنْ طَاوُسٍ الْيَمَانِيِّ، عَنْ عَبْدِ اللَّهِ بْنِ عَبَّاسٍ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم كَانَ يُعَلِّمُهُمْ هَذَا الدُّعَاءَ كَمَا يُعَلِّمُهُمُ السُّورَةَ مِنَ الْقُرْآنِ يَقُولُ ‏ \"‏ اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عَذَابِ جَهَنَّمَ وَأَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ وَأَعُوذُ بِكَ مِنْ فِتْنَةِ الْمَسِيحِ الدَّجَّالِ وَأَعُوذُ بِكَ مِنْ فِتْنَةِ الْمَحْيَا وَالْمَمَاتِ ‏\"‏ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Abu'zZubayr al-Makki from Tawus al-Yamani from Abdullah ibn Abbas that the Messenger of Allah, may Allah bless him and grant him peace, used to teach this dua in the same way that he would teach them a sura of the Qur'an, \"O Allah, I seek refuge in You from the torment of Jahannam, and I seek refuge in You from the trial of the Dajjal, and I seek refuge in You from the trial of life and death.\"\nAllahumma inniy audhu bika min adhabi jahannama, wa audhu bika min adhabi'l-qabri, wa audhu bika min fitnati'l-mahya wa mamati.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "15",
+        "arabic": "كتاب القرآن",
+        "english": "The Qur'an"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 15, Hadith 35",
+      "inBookRef": "Book 15, Hadith 35",
+      "gradeArabic": ""
+    },
+    {
+      "id": 512,
+      "hadithNumber": "506",
+      "chapterId": "15",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ أَبِي الزُّبَيْرِ الْمَكِّيِّ، عَنْ طَاوُسٍ الْيَمَانِيِّ، عَنْ عَبْدِ اللَّهِ بْنِ عَبَّاسٍ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم كَانَ إِذَا قَامَ إِلَى الصَّلاَةِ مِنْ جَوْفِ اللَّيْلِ يَقُولُ ‏ \"‏ اللَّهُمَّ لَكَ الْحَمْدُ أَنْتَ نُورُ السَّمَوَاتِ وَالأَرْضِ وَلَكَ الْحَمْدُ أَنْتَ قَيَّامُ السَّمَوَاتِ وَالأَرْضِ وَلَكَ الْحَمْدُ أَنْتَ رَبُّ السَّمَوَاتِ وَالأَرْضِ وَمَنْ فِيهِنَّ أَنْتَ الْحَقُّ وَقَوْلُكَ الْحَقُّ وَوَعْدُكَ الْحَقُّ وَلِقَاؤُكَ حَقٌّ وَالْجَنَّةُ حَقٌّ وَالنَّارُ حَقٌّ وَالسَّاعَةُ حَقٌّ اللَّهُمَّ لَكَ أَسْلَمْتُ وَبِكَ آمَنْتُ وَعَلَيْكَ تَوَكَّلْتُ وَإِلَيْكَ أَنَبْتُ وَبِكَ خَاصَمْتُ وَإِلَيْكَ حَاكَمْتُ فَاغْفِرْ لِي مَا قَدَّمْتُ وَأَخَّرْتُ وَأَسْرَرْتُ وَأَعْلَنْتُ أَنْتَ إِلَهِي لاَ إِلَهَ إِلاَّ أَنْتَ ‏\"‏ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Abu'z Zubayr al-Makki from Tawus al-Yamani from Abdullah ibn Abbas that the Messenger of Allah, may Allah bless him and grant him peace, used to say, when he rose for prayer in the middle of the night, \"O Allah, praise belongs to You. You are the light of the heavens and the earth and praise belongs toYou.You are the Sustainer of the heavens and the earth and praise belongs to You. You are the Lord of the heavens and the earth and whoever is in them. You are the Truth, and Your words are true. Your promise is true, and the meeting with You is true. The Garden is true and the Fire is true and the Hour is true. O Allah, I submit toYou and I accept You and I trust in You and I turn to You and I argue by You and I summon toYou for judgement. Forgive me what I have sent before me and what I have left behind, what I have kept secret and what I have proclaimed, You are my god - there is no god but You.\"\nAllahumma laka'l-hamdu anta nuru's-samawati wa'l-ardi, wa laka'l-hamdu anta qayamu's-Samawati wa'l-ardi, wa laka'l-hamdu anta rabbu's-Samawati wa'l-ardi,wamanfihina.Anta'l-haqqu,waqawluka'lhaqqu, wa waduka'l-haqqu, wa liqa'uka haqqun, wa jannatu haqqun, wa naru haqqun, wa sactu haqqun. Allahumma laka aslamtu, wa bikaamantu, waalayka tawakaltu, wa ilayka anabtu, wa bika khasamtu, wa ilayka hakamtu, fa'ghfirliy ma qadamtu wa akhartu wa asrartu, wa alantu. Anta ilahiy, la ilaha illa ant.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "15",
+        "arabic": "كتاب القرآن",
+        "english": "The Qur'an"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 15, Hadith 36",
+      "inBookRef": "Book 15, Hadith 36",
+      "gradeArabic": ""
+    },
+    {
+      "id": 513,
+      "hadithNumber": "507",
+      "chapterId": "15",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ عَبْدِ اللَّهِ بْنِ عَبْدِ اللَّهِ بْنِ جَابِرِ بْنِ عَتِيكٍ، أَنَّهُ قَالَ جَاءَنَا عَبْدُ اللَّهِ بْنُ عُمَرَ فِي بَنِي مُعَاوِيَةَ - وَهِيَ قَرْيَةٌ مِنْ قُرَى الأَنْصَارِ - فَقَالَ هَلْ تَدْرُونَ أَيْنَ صَلَّى رَسُولُ اللَّهِ صلى الله عليه وسلم مِنْ مَسْجِدِكُمْ هَذَا فَقُلْتُ لَهُ نَعَمْ وَأَشَرْتُ لَهُ إِلَى نَاحِيَةٍ مِنْهُ فَقَالَ هَلْ تَدْرِي مَا الثَّلاَثُ الَّتِي دَعَا بِهِنَّ فِيهِ فَقُلْتُ نَعَمْ ‏.‏ قَالَ فَأَخْبِرْنِي بِهِنَّ ‏.‏ فَقُلْتُ دَعَا بِأَنْ لاَ يُظْهِرَ عَلَيْهِمْ عَدُوًّا مِنْ غَيْرِهِمْ وَلاَ يُهْلِكَهُمْ بِالسِّنِينَ فَأُعْطِيَهُمَا وَدَعَا بِأَنْ لاَ يَجْعَلَ بَأْسَهُمْ بَيْنَهُمْ فَمُنِعَهَا ‏.‏ قَالَ صَدَقْتَ ‏.‏ قَالَ ابْنُ عُمَرَ فَلَنْ يَزَالَ الْهَرْجُ إِلَى يَوْمِ الْقِيَامَةِ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that Abdullah ibn Abdullah ibn Jabir ibn Atik said that Abdullah ibn Umar had come to them in Bani Muawiya, one of the villages of the Ansar, and said, \"Do you know where the Messenger of Allah, may Allah bless him and grant him peace, prayed in this mosque of yours? \"I told him, \"Yes,\" and I pointed out a place near where he was. He said, \"Do you know the three things for which he made dua here?\" I said \"Yes.\" He said, \"Tell me them then.\" I said, \"He asked that He would not make an enemy from among the non- believers triumph over the believers and that He would not destroy the believers by bad harvests, and he was given both these things. And he asked that He would not make the believers fight among themselves, and that was refused.\" Ibn Umar said, \"You have told the truth,\" and he added, \"Turmoil will not cease until the day of rising.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "15",
+        "arabic": "كتاب القرآن",
+        "english": "The Qur'an"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 15, Hadith 37",
+      "inBookRef": "Book 15, Hadith 37",
+      "gradeArabic": ""
+    },
+    {
+      "id": 514,
+      "hadithNumber": "508",
+      "chapterId": "15",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ زَيْدِ بْنِ أَسْلَمَ، أَنَّهُ كَانَ يَقُولُ مَا مِنْ دَاعٍ يَدْعُو إِلاَّ كَانَ بَيْنَ إِحْدَى ثَلاَثٍ إِمَّا أَنْ يُسْتَجَابَ لَهُ وَإِمَّا أَنْ يُدَّخَرَ لَهُ وَإِمَّا أَنْ يُكَفَّرَ عَنْهُ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that Zayd ibn Aslam used to say, \"No-one makes a dua without one of three things happening. Either it is answered, or it is stored up for him, or wrong actions are atoned for by it.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "15",
+        "arabic": "كتاب القرآن",
+        "english": "The Qur'an"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 15, Hadith 38",
+      "inBookRef": "Book 15, Hadith 38",
+      "gradeArabic": ""
+    },
+    {
+      "id": 515,
+      "hadithNumber": "509",
+      "chapterId": "15",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ عَبْدِ اللَّهِ بْنِ دِينَارٍ، قَالَ رَآنِي عَبْدُ اللَّهِ بْنُ عُمَرَ وَأَنَا أَدْعُو، وَأُشِيرُ، بِأَصْبُعَيْنِ أَصْبُعٍ مِنْ كُلِّ يَدٍ فَنَهَانِي ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that Abdullah ibn Dinar said, \"Abdullah ibn Umar saw me when I was making dua and I was pointing with two fingers, one from each hand, and he forbade me.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "15",
+        "arabic": "كتاب القرآن",
+        "english": "The Qur'an"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 15, Hadith 39",
+      "inBookRef": "Book 15, Hadith 39",
+      "gradeArabic": ""
+    },
+    {
+      "id": 516,
+      "hadithNumber": "510",
+      "chapterId": "15",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، أَنَّ سَعِيدَ بْنَ الْمُسَيَّبِ، كَانَ يَقُولُ إِنَّ الرَّجُلَ لَيُرْفَعُ بِدُعَاءِ وَلَدِهِ مِنْ بَعْدِهِ وَقَالَ بِيَدَيْهِ نَحْوَ السَّمَاءِ فَرَفَعَهُمَا ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Yahya ibn Said that Said ibn al-Musayyab used to say, \"A man is raised by the dua of his son after his death.\" He spoke with his hands turned upwards, and then lifted them up.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "15",
+        "arabic": "كتاب القرآن",
+        "english": "The Qur'an"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 15, Hadith 40",
+      "inBookRef": "Book 15, Hadith 40",
+      "gradeArabic": ""
+    },
+    {
+      "id": 517,
+      "hadithNumber": "511",
+      "chapterId": "15",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، أَنَّهُ قَالَ إِنَّمَا أُنْزِلَتْ هَذِهِ الآيَةُ ‏{‏وَلاَ تَجْهَرْ بِصَلاَتِكَ وَلاَ تُخَافِتْ بِهَا وَابْتَغِ بَيْنَ ذَلِكَ سَبِيلاً‏}‏ فِي الدُّعَاءِ ‏.‏ قَالَ يَحْيَى وَسُئِلَ مَالِكٌ عَنِ الدُّعَاءِ فِي الصَّلاَةِ الْمَكْتُوبَةِ فَقَالَ لاَ بَأْسَ بِالدُّعَاءِ فِيهَا ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Hisham ibn Urwa that his father said, \"The following ayat was sent down about dua - 'And do not be loud in your prayer and do not be silent in it, but seek a way between these.' \" (Sura 17 ayat 110)\nYahya said that Malik was asked about making dua in obligatory prayers and he said, \"There is no harm in making dua in them.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "15",
+        "arabic": "كتاب القرآن",
+        "english": "The Qur'an"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 15, Hadith 41",
+      "inBookRef": "Book 15, Hadith 41",
+      "gradeArabic": ""
+    },
+    {
+      "id": 518,
+      "hadithNumber": "512",
+      "chapterId": "15",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، أَنَّهُ بَلَغَهُ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم كَانَ يَدْعُو فَيَقُولُ ‏ \"‏ اللَّهُمَّ إِنِّي أَسْأَلُكَ فِعْلَ الْخَيْرَاتِ وَتَرْكَ الْمُنْكَرَاتِ وَحُبَّ الْمَسَاكِينِ وَإِذَا أَرَدْتَ فِي النَّاسِ فِتْنَةً فَاقْبِضْنِي إِلَيْكَ غَيْرَ مَفْتُونٍ ‏\"‏ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that he had heard that the Messenger of Allah, may Allah bless him and grant him peace, used to make dua saying, \"O Allah, I askYou for good actions and for leaving what is disapproved of and for love of the poor. And if You wish to try people, then bring me to You without being tried.\"\nAllahumma inniy asa'luka fala'l-khayrati, wa tarqa'l-munqarati, wa hubba'l-masakin, wa idha aradta fi'n-nasi fitnatan fa'qbithni ilayka ghayra maftun.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "15",
+        "arabic": "كتاب القرآن",
+        "english": "The Qur'an"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 15, Hadith 42",
+      "inBookRef": "Book 15, Hadith 42",
+      "gradeArabic": ""
+    },
+    {
+      "id": 519,
+      "hadithNumber": "513",
+      "chapterId": "15",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، أَنَّهُ بَلَغَهُ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ مَا مِنْ دَاعٍ يَدْعُو إِلَى هُدًى إِلاَّ كَانَ لَهُ مِثْلُ أَجْرِ مَنِ اتَّبَعَهُ لاَ يَنْقُصُ ذَلِكَ مِنْ أُجُورِهِمْ شَيْئًا وَمَا مِنْ دَاعٍ يَدْعُو إِلَى ضَلاَلَةٍ إِلاَّ كَانَ عَلَيْهِ مِثْلُ أَوْزَارِهِمْ لاَ يَنْقُصُ ذَلِكَ مِنْ أَوْزَارِهِمْ شَيْئًا ‏\"‏ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that he had heard that the Messenger of Allah, may Allah bless him and grant him peace, said, \"No one calls to guidance without having the same reward as those who follow him without diminishing their rewards at all. And no one calls to error without having the same burdens as they do without diminishing their burdens at all.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "15",
+        "arabic": "كتاب القرآن",
+        "english": "The Qur'an"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 15, Hadith 43",
+      "inBookRef": "Book 15, Hadith 43",
+      "gradeArabic": ""
+    },
+    {
+      "id": 520,
+      "hadithNumber": "514",
+      "chapterId": "15",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، أَنَّهُ بَلَغَهُ أَنَّ عَبْدَ اللَّهِ بْنَ عُمَرَ، قَالَ اللَّهُمَّ اجْعَلْنِي مِنْ أَئِمَّةِ الْمُتَّقِينَ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that he had heard that Abdullah ibn Umar said, \"O Allah, make me one of the leaders of the people of taqwa .\"\nAllahumma jalniy min a'imati'l-mutaqin.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "15",
+        "arabic": "كتاب القرآن",
+        "english": "The Qur'an"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 15, Hadith 44",
+      "inBookRef": "Book 15, Hadith 44",
+      "gradeArabic": ""
+    },
+    {
+      "id": 521,
+      "hadithNumber": "515",
+      "chapterId": "15",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، أَنَّهُ بَلَغَهُ أَنَّ أَبَا الدَّرْدَاءِ، كَانَ يَقُومُ مِنْ جَوْفِ اللَّيْلِ فَيَقُولُ نَامَتِ الْعُيُونُ وَغَارَتِ النُّجُومُ وَأَنْتَ الْحَىُّ الْقَيُّومُ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that he had heard that Abu'd-Darda used to rise in the middle of the night and say, \"Eyes have slept, and stars have set, and You are the Living and Self Subsistent.\"\nNamat'l uyun wa ghariti'n-nujum wa anta'lhayyu-l-qayyum.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "15",
+        "arabic": "كتاب القرآن",
+        "english": "The Qur'an"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 15, Hadith 45",
+      "inBookRef": "Book 15, Hadith 45",
+      "gradeArabic": ""
+    },
+    {
+      "id": 522,
+      "hadithNumber": "516",
+      "chapterId": "15",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ زَيْدِ بْنِ أَسْلَمَ، عَنْ عَطَاءِ بْنِ يَسَارٍ، عَنْ عَبْدِ اللَّهِ الصُّنَابِحِيِّ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ إِنَّ الشَّمْسَ تَطْلُعُ وَمَعَهَا قَرْنُ الشَّيْطَانِ فَإِذَا ارْتَفَعَتْ فَارَقَهَا ثُمَّ إِذَا اسْتَوَتْ قَارَنَهَا فَإِذَا زَالَتْ فَارَقَهَا فَإِذَا دَنَتْ لِلْغُرُوبِ قَارَنَهَا فَإِذَا غَرَبَتْ فَارَقَهَا ‏\"‏ ‏.‏ وَنَهَى رَسُولُ اللَّهِ صلى الله عليه وسلم عَنِ الصَّلاَةِ فِي تِلْكَ السَّاعَاتِ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Zayd ibn Aslam from Ata ibn Yasar from Abdullah as-Sunabihi that the Messenger of Allah, may Allah bless him and grant him peace, said, \"The sun rises and with it is a horn of Shaytan and when the sun gets higher the horn leaves it. Then when the sun reaches the meridian the horn joins it and when the sun declines the horn leaves it, and when the sun has nearly set it joins it again.\" The Messenger of Allah, may Allah bless him and grant him peace, forbade prayer at these times.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "15",
+        "arabic": "كتاب القرآن",
+        "english": "The Qur'an"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 15, Hadith 46",
+      "inBookRef": "Book 15, Hadith 46",
+      "gradeArabic": ""
+    },
+    {
+      "id": 523,
+      "hadithNumber": "517",
+      "chapterId": "15",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، أَنَّهُ قَالَ كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم يَقُولُ ‏ \"‏ إِذَا بَدَا حَاجِبُ الشَّمْسِ فَأَخِّرُوا الصَّلاَةَ حَتَّى تَبْرُزَ وَإِذَا غَابَ حَاجِبُ الشَّمْسِ فَأَخِّرُوا الصَّلاَةَ حَتَّى تَغِيبَ ‏\"‏ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Hisham ibn Urwa that his father said that the Messenger of Allah, may Allah bless him and grant him peace, used to say, \"Delay the prayer when the edge of the sun appears until it is completely in view, and delay the prayer when the edge of the sun is disappearing until it has completely disappeared.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "15",
+        "arabic": "كتاب القرآن",
+        "english": "The Qur'an"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 15, Hadith 47",
+      "inBookRef": "Book 15, Hadith 47",
+      "gradeArabic": ""
+    },
+    {
+      "id": 524,
+      "hadithNumber": "518",
+      "chapterId": "15",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنِ الْعَلاَءِ بْنِ عَبْدِ الرَّحْمَنِ، قَالَ دَخَلْنَا عَلَى أَنَسِ بْنِ مَالِكٍ بَعْدَ الظُّهْرِ فَقَامَ يُصَلِّي الْعَصْرَ فَلَمَّا فَرَغَ مِنْ صَلاَتِهِ ذَكَرْنَا تَعْجِيلَ الصَّلاَةِ أَوْ ذَكَرَهَا فَقَالَ سَمِعْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ ‏ \"‏ تِلْكَ صَلاَةُ الْمُنَافِقِينَ تِلْكَ صَلاَةُ الْمُنَافِقِينَ تِلْكَ صَلاَةُ الْمُنَافِقِينَ يَجْلِسُ أَحَدُهُمْ حَتَّى إِذَا اصْفَرَّتِ الشَّمْسُ وَكَانَتْ بَيْنَ قَرْنَىِ الشَّيْطَانِ - أَوْ عَلَى قَرْنِ الشَّيْطَانِ - قَامَ فَنَقَرَ أَرْبَعًا لاَ يَذْكُرُ اللَّهَ فِيهَا إِلاَّ قَلِيلاً ‏\"‏ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that al-Ala ibn Abd ar-Rahman said, \"We visited Anas ibn Malik after dhuhr and he stood up and prayed asr. When he had finished his prayer, we mentioned doing prayers early in their time, or he mentioned it, and he said that he had heard the Messenger of Allah, may Allah bless him and grant him peace, say, the prayer of the hypocrites, the prayer of the hypocrites, the prayer of the hypocrites is that one of them sits until the sun becomes yellow and is between the horns of Shaytan, or on the horn of Shaytan, and then gets up and rattles off four rakas, hardly remembering Allah in them at all.' \"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "15",
+        "arabic": "كتاب القرآن",
+        "english": "The Qur'an"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 15, Hadith 48",
+      "inBookRef": "Book 15, Hadith 48",
+      "gradeArabic": ""
+    },
+    {
+      "id": 525,
+      "hadithNumber": "519",
+      "chapterId": "15",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ نَافِعٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ لاَ يَتَحَرَّ أَحَدُكُمْ فَيُصَلِّيَ عِنْدَ طُلُوعِ الشَّمْسِ وَلاَ عِنْدَ غُرُوبِهَا ‏\"‏ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Nafi from Abdullah ibn Umar that the Messenger of Allah, may Allah bless him and grant him peace, said, \"You should not intend to pray either at sunrise or sunset.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "15",
+        "arabic": "كتاب القرآن",
+        "english": "The Qur'an"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 15, Hadith 49",
+      "inBookRef": "Book 15, Hadith 49",
+      "gradeArabic": ""
+    },
+    {
+      "id": 526,
+      "hadithNumber": "520",
+      "chapterId": "15",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ مُحَمَّدِ بْنِ يَحْيَى بْنِ حَبَّانَ، عَنِ الأَعْرَجِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم نَهَى عَنِ الصَّلاَةِ بَعْدَ الْعَصْرِ حَتَّى تَغْرُبَ الشَّمْسُ وَعَنِ الصَّلاَةِ بَعْدَ الصُّبْحِ حَتَّى تَطْلُعَ الشَّمْسُ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Muhammad ibn Yahya ibn Habban from al Araj from Abu Hurayra that the Messenger of Allah, may Allah bless him and grant him peace, forbade prayer after asr until the sun had set, and prayer after subh until the sun had risen.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "15",
+        "arabic": "كتاب القرآن",
+        "english": "The Qur'an"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 15, Hadith 50",
+      "inBookRef": "Book 15, Hadith 50",
+      "gradeArabic": ""
+    },
+    {
+      "id": 527,
+      "hadithNumber": "521",
+      "chapterId": "15",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ عَبْدِ اللَّهِ بْنِ دِينَارٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ، أَنَّ عُمَرَ بْنَ الْخَطَّابِ، كَانَ يَقُولُ لاَ تَحَرَّوْا بِصَلاَتِكُمْ طُلُوعَ الشَّمْسِ وَلاَ غُرُوبَهَا فَإِنَّ الشَّيْطَانَ يَطْلُعُ قَرْنَاهُ مَعَ طُلُوعِ الشَّمْسِ وَيَغْرُبَانِ مَعَ غُرُوبِهَا وَكَانَ يَضْرِبُ النَّاسَ عَلَى تِلْكَ الصَّلاَةِ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Abdullah ibn Dinar from Abdullah ibn Umar that Umar ibn al-Khattab used to say, \"Do not intend to do your prayer at either sunrise or sunset, for the horns of Shaytan rise with the rising of the sun and set with its setting.\"\nUmar used to beat people for that kind of prayer.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "15",
+        "arabic": "كتاب القرآن",
+        "english": "The Qur'an"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 15, Hadith 51",
+      "inBookRef": "Book 15, Hadith 51",
+      "gradeArabic": ""
+    },
+    {
+      "id": 528,
+      "hadithNumber": "522",
+      "chapterId": "15",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، عَنِ السَّائِبِ بْنِ يَزِيدَ، أَنَّهُ رَأَى عُمَرَ بْنَ الْخَطَّابِ يَضْرِبُ الْمُنْكَدِرَ فِي الصَّلاَةِ بَعْدَ الْعَصْرِ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Ibn Shihab from as-Sa'ib ibn Yazid that he saw Umar ibn al-Khattab beating al-Munkadir for praying after asr.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "15",
+        "arabic": "كتاب القرآن",
+        "english": "The Qur'an"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 15, Hadith 52",
+      "inBookRef": "Book 15, Hadith 52",
+      "gradeArabic": ""
+    },
+    {
+      "id": 529,
+      "hadithNumber": "523",
+      "chapterId": "16",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ جَعْفَرِ بْنِ مُحَمَّدٍ، عَنْ أَبِيهِ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم غُسِّلَ فِي قَمِيصٍ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Jafar ibn Muhammad from his father that the Messenger of Allah, may Allah bless him and grant him peace, was washed in a long shirt.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الجنائز",
+        "english": "Burials"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 16, Hadith 523",
+      "inBookRef": "Book 16, Hadith 1",
+      "gradeArabic": ""
+    },
+    {
+      "id": 530,
+      "hadithNumber": "524",
+      "chapterId": "16",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ أَيُّوبَ بْنِ أَبِي تَمِيمَةَ السَّخْتِيَانِيِّ، عَنْ مُحَمَّدِ بْنِ سِيرِينَ، عَنْ أُمِّ عَطِيَّةَ الأَنْصَارِيَّةِ، قَالَتْ دَخَلَ عَلَيْنَا رَسُولُ اللَّهِ صلى الله عليه وسلم حِينَ تُوُفِّيَتِ ابْنَتُهُ فَقَالَ ‏\"‏ اغْسِلْنَهَا ثَلاَثًا أَوْ خَمْسًا أَوْ أَكْثَرَ مِنْ ذَلِكَ إِنْ رَأَيْتُنَّ ذَلِكَ بِمَاءٍ وَسِدْرٍ وَاجْعَلْنَ فِي الآخِرَةِ كَافُورًا أَوْ شَيْئًا مِنْ كَافُورٍ فَإِذَا فَرَغْتُنَّ فَآذِنَّنِي ‏\"‏ ‏.‏ قَالَتْ فَلَمَّا فَرَغْنَا آذَنَّاهُ فَأَعْطَانَا حِقْوَهُ فَقَالَ ‏\"‏ أَشْعِرْنَهَا إِيَّاهُ ‏\"‏ ‏.‏ تَعْنِي بِحِقْوِهِ إِزَارَهُ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Ayyub ibn Abi Tamima as- Sakhtayani from Muhammad ibn Sirin that Umm Atiyya al-Ansariyya said, \"The Messenger of Allah, may Allah bless him and grant him peace, came to us when his daughter died and said, 'Wash her three times, or five, or more than that if you think it necessary, with water and lotus leaves, and at the end put on some camphor, or a little camphor, and when you have finished let me know.' When we finished we told him, and he gave us his waist-wrapper and said, 'Shroud her with this.' \"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الجنائز",
+        "english": "Burials"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 16, Hadith 524",
+      "inBookRef": "Book 16, Hadith 2",
+      "gradeArabic": ""
+    },
+    {
+      "id": 531,
+      "hadithNumber": "525",
+      "chapterId": "16",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ عَبْدِ اللَّهِ بْنِ أَبِي بَكْرٍ، أَنَّ أَسْمَاءَ بِنْتَ عُمَيْسٍ، غَسَّلَتْ أَبَا بَكْرٍ الصِّدِّيقَ حِينَ تُوُفِّيَ ثُمَّ خَرَجَتْ فَسَأَلَتْ مَنْ حَضَرَهَا مِنَ الْمُهَاجِرِينَ فَقَالَتْ إِنِّي صَائِمَةٌ وَإِنَّ هَذَا يَوْمٌ شَدِيدُ الْبَرْدِ فَهَلْ عَلَىَّ مِنْ غُسْلٍ فَقَالُوا لاَ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Abdullah ibn Abi Bakr that Asma bint Umays washed Abu Bakr as-Siddiq when he died. Then she went out and asked some of the muhajirun who were there, \"I am fasting and this is an extremely cold day. Do I have to do ghusl?\" They said, \"No.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الجنائز",
+        "english": "Burials"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 16, Hadith 525",
+      "inBookRef": "Book 16, Hadith 3",
+      "gradeArabic": ""
+    },
+    {
+      "id": 532,
+      "hadithNumber": "525",
+      "chapterId": "16",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ أَنَّهُ سَمِعَ أَهْلَ الْعِلْمِ يَقُولُونَ إِذَا مَاتَتِ الْمَرْأَةُ وَلَيْسَ مَعَهَا نِسَاءٌ يُغَسِّلْنَهَا وَلاَ مِنْ ذَوِي الْمَحْرَمِ أَحَدٌ يَلِي ذَلِكَ مِنْهَا وَلاَ زَوْجٌ يَلِي ذَلِكَ مِنْهَا يُمِّمَتْ فَمُسِحَ بِوَجْهِهَا وَكَفَّيْهَا مِنَ الصَّعِيدِ ‏.‏ قَالَ مَالِكٌ وَإِذَا هَلَكَ الرَّجُلُ وَلَيْسَ مَعَهُ أَحَدٌ إِلاَّ نِسَاءٌ يَمَّمْنَهُ أَيْضًا ‏.‏ قَالَ مَالِكٌ وَلَيْسَ لِغُسْلِ الْمَيِّتِ عِنْدَنَا شَىْءٌ مَوْصُوفٌ وَلَيْسَ لِذَلِكَ صِفَةٌ مَعْلُومَةٌ وَلَكِنْ يُغَسَّلُ فَيُطَهَّرُ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that he had heard people of knowledge say, \"When a woman dies and there are no women with her to wash her and no man who has the right by blood ties to take charge of that for her and no husband to take charge of it for her, she should be purified by tayammum ,that is, by wiping her face and hands with earth.\"\nMalik said, \"When a man dies and there are only women with him, they also should purify him with earth .\"\nMalik said, \"There is no particular way with us for washing the dead nor any recognised way to do it. They are just washed and purified.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الجنائز",
+        "english": "Burials"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 16, Hadith 525",
+      "inBookRef": "Book 16, Hadith 4",
+      "gradeArabic": ""
+    },
+    {
+      "id": 533,
+      "hadithNumber": "526",
+      "chapterId": "16",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ، زَوْجِ النَّبِيِّ صلى الله عليه وسلم أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم كُفِّنَ فِي ثَلاَثَةِ أَثْوَابٍ بِيضٍ سَحُولِيَّةٍ لَيْسَ فِيهَا قَمِيصٌ وَلاَ عِمَامَةٌ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Hisham ibn Urwa from his father from A'isha, the wife of the Prophet, may Allah bless him and grant him peace, that the Messenger of Allah, may Allah bless him and grant him peace, was shrouded in three pure white cotton garments, none of which was a long shirt or a turban.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الجنائز",
+        "english": "Burials"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 16, Hadith 526",
+      "inBookRef": "Book 16, Hadith 5",
+      "gradeArabic": ""
+    },
+    {
+      "id": 534,
+      "hadithNumber": "527",
+      "chapterId": "16",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم كُفِّنَ فِي ثَلاَثَةِ أَثْوَابٍ بِيضٍ سَحُولِيَّةٍ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الجنائز",
+        "english": "Burials"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 16, Hadith 527",
+      "inBookRef": "",
+      "gradeArabic": ""
+    },
+    {
+      "id": 535,
+      "hadithNumber": "528",
+      "chapterId": "16",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، أَنَّهُ قَالَ بَلَغَنِي أَنَّ أَبَا بَكْرٍ الصِّدِّيقَ، قَالَ لِعَائِشَةَ وَهُوَ مَرِيضٌ فِي كَمْ كُفِّنَ رَسُولُ اللَّهِ صلى الله عليه وسلم فَقَالَتْ فِي ثَلاَثَةِ أَثْوَابٍ بِيضٍ سَحُولِيَّةٍ ‏.‏ فَقَالَ أَبُو بَكْرٍ خُذُوا هَذَا الثَّوْبَ - لِثَوْبٍ عَلَيْهِ قَدْ أَصَابَهُ مِشْقٌ أَوْ زَعْفَرَانٌ - فَاغْسِلُوهُ ثُمَّ كَفِّنُونِي فِيهِ مَعَ ثَوْبَيْنِ آخَرَيْنِ ‏.‏ فَقَالَتْ عَائِشَةُ وَمَا هَذَا فَقَالَ أَبُو بَكْرٍ الْحَىُّ أَحْوَجُ إِلَى الْجَدِيدِ مِنَ الْمَيِّتِ وَإِنَّمَا هَذَا لِلْمُهْلَةِ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that Yahya ibn Said said that he had heard that when Abu Bakr as-Siddiq was ill he asked A'isha, \"How many shrouds did the Messenger of Allah, may Allah bless him and grant him peace, have?\" and she replied, \"Three pure white cotton garments.\" Abu Bakr said, \"Take this garment (a garment he was wearing on which red clay or saffron had fallen) and wash it. Then shroud me in it with two other garments.\" A'isha said, \"Why's that?\", and Abu Bakr replied, \"The living have greater need of the new than the dead. This is only for the body fluids that come out as the body decays.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الجنائز",
+        "english": "Burials"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 16, Hadith 528",
+      "inBookRef": "Book 16, Hadith 6",
+      "gradeArabic": ""
+    },
+    {
+      "id": 536,
+      "hadithNumber": "529",
+      "chapterId": "16",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، عَنْ حُمَيْدِ بْنِ عَبْدِ الرَّحْمَنِ بْنِ عَوْفٍ، عَنْ عَبْدِ اللَّهِ بْنِ عَمْرِو بْنِ الْعَاصِ، أَنَّهُ قَالَ الْمَيِّتُ يُقَمَّصُ وَيُؤَزَّرُ وَيُلَفُّ فِي الثَّوْبِ الثَّالِثِ فَإِنْ لَمْ يَكُنْ إِلاَّ ثَوْبٌ وَاحِدٌ كُفِّنَ فِيهِ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Ibn Shihab from Humayd ibn Abdar-Rahman ibn Awf that Abdullah ibn Amr ibn al-As said, \"A dead man is clothed in a shirt and a waist-wrapper and then wrapped in a third, and if he only has one garment he is shrouded in that.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الجنائز",
+        "english": "Burials"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 16, Hadith 529",
+      "inBookRef": "Book 16, Hadith 7",
+      "gradeArabic": ""
+    },
+    {
+      "id": 537,
+      "hadithNumber": "530",
+      "chapterId": "16",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم وَأَبَا بَكْرٍ وَعُمَرَ كَانُوا يَمْشُونَ أَمَامَ الْجَنَازَةِ وَالْخُلَفَاءُ هَلُمَّ جَرًّا وَعَبْدُ اللَّهِ بْنُ عُمَرَ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Ibn Shihab that the Messenger of Allah, may Allah bless him and grant him peace, and Abu Bakr and Umar as well as the khalifas up until this time and Abdullah ibn Umar, would walk in front of the bier.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الجنائز",
+        "english": "Burials"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 16, Hadith 530",
+      "inBookRef": "Book 16, Hadith 8",
+      "gradeArabic": ""
+    },
+    {
+      "id": 538,
+      "hadithNumber": "531",
+      "chapterId": "16",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ مُحَمَّدِ بْنِ الْمُنْكَدِرِ، عَنْ رِبِيعَةَ بْنِ عَبْدِ اللَّهِ بْنِ الْهَدِيرِ، أَنَّهُ أَخْبَرَهُ أَنَّهُ، رَأَى عُمَرَ بْنَ الْخَطَّابِ يَقْدُمُ النَّاسَ أَمَامَ الْجَنَازَةِ فِي جَنَازَةِ زَيْنَبَ بِنْتِ جَحْشٍ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Muhammad ibn alMunkadir that Rabia ibn Abdullah ibn alHadir told him that he had seen Umar ibn al-Khattab leading people in front of the bier at the funeral of Zaynab bint Jahsh.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الجنائز",
+        "english": "Burials"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 16, Hadith 531",
+      "inBookRef": "Book 16, Hadith 9",
+      "gradeArabic": ""
+    },
+    {
+      "id": 539,
+      "hadithNumber": "532",
+      "chapterId": "16",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ هِشَامِ بْنِ عُرْوَةَ، قَالَ مَا رَأَيْتُ أَبِي قَطُّ فِي جَنَازَةٍ إِلاَّ أَمَامَهَا - قَالَ - ثُمَّ يَأْتِي الْبَقِيعَ فَيَجْلِسُ حَتَّى يَمُرُّوا عَلَيْهِ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that Hisham ibn Urwa said, \"I only ever saw my father in front of a funeral procession.\" He added, \"Then he would come to al-Baqi and sit down until the procession passed him.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الجنائز",
+        "english": "Burials"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 16, Hadith 532",
+      "inBookRef": "Book 16, Hadith 10",
+      "gradeArabic": ""
+    },
+    {
+      "id": 540,
+      "hadithNumber": "533",
+      "chapterId": "16",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، أَنَّهُ قَالَ الْمَشْىُ خَلْفَ الْجَنَازَةِ مِنْ خَطَإِ السُّنَّةِ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that Ibn Shihab said, \"Walking behind the bier is in contradiction to the sunna.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الجنائز",
+        "english": "Burials"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 16, Hadith 533",
+      "inBookRef": "Book 16, Hadith 11",
+      "gradeArabic": ""
+    },
+    {
+      "id": 541,
+      "hadithNumber": "534",
+      "chapterId": "16",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَسْمَاءَ بِنْتِ أَبِي بَكْرٍ، أَنَّهَا قَالَتْ لأَهْلِهَا أَجْمِرُوا ثِيَابِي إِذَا مِتُّ ثُمَّ حَنِّطُونِي وَلاَ تَذُرُّوا عَلَى كَفَنِي حِنَاطًا وَلاَ تَتْبَعُونِي بِنَارٍ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Hisham ibn Urwa that Asma bint Abi Bakr said to her family, \"Perfume my clothes with incense when I die and then embalm me. Do not put any of the embalming substance on my shroud, and do not follow me with a burning torch.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الجنائز",
+        "english": "Burials"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 16, Hadith 534",
+      "inBookRef": "Book 16, Hadith 12",
+      "gradeArabic": ""
+    },
+    {
+      "id": 542,
+      "hadithNumber": "535",
+      "chapterId": "16",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ سَعِيدِ بْنِ أَبِي سَعِيدٍ الْمَقْبُرِيِّ، عَنْ أَبِي هُرَيْرَةَ، أَنَّهُ نَهَى أَنْ يُتْبَعَ، بَعْدَ مَوْتِهِ بِنَارٍ ‏.‏ قَالَ يَحْيَى سَمِعْتُ مَالِكًا يَكْرَهُ ذَلِكَ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Said ibn Abi Said al-Maqburi that Abu Hurayra forbade anyone to follow him with a burning torch after his death.\nYahya said, \"I heard Malik disapprove of that.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الجنائز",
+        "english": "Burials"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 16, Hadith 535",
+      "inBookRef": "Book 16, Hadith 13",
+      "gradeArabic": ""
+    },
+    {
+      "id": 543,
+      "hadithNumber": "536",
+      "chapterId": "16",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم نَعَى النَّجَاشِيَّ لِلنَّاسِ فِي الْيَوْمِ الَّذِي مَاتَ فِيهِ وَخَرَجَ بِهِمْ إِلَى الْمُصَلَّى فَصَفَّ بِهِمْ وَكَبَّرَ أَرْبَعَ تَكْبِيرَاتٍ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Ibn Shihab from Said ibn al- Musayyab from Abu Hurayra that the Messenger of Allah, may Allah bless him and grant him peace, announced the death of an Najashi to everyone on the day that he died, and went out with them to the place of prayer, and then formed them into rows and said \"Allah is greater\" four times.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الجنائز",
+        "english": "Burials"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 16, Hadith 536",
+      "inBookRef": "Book 16, Hadith 14",
+      "gradeArabic": ""
+    },
+    {
+      "id": 544,
+      "hadithNumber": "537",
+      "chapterId": "16",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، عَنْ أَبِي أُمَامَةَ بْنِ سَهْلِ بْنِ حُنَيْفٍ، أَنَّهُ أَخْبَرَهُ أَنَّ مِسْكِينَةً مَرِضَتْ فَأُخْبِرَ رَسُولُ اللَّهِ صلى الله عليه وسلم - بِمَرَضِهَا وَكَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم يَعُودُ الْمَسَاكِينَ وَيَسْأَلُ عَنْهُمْ - فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏\"‏ إِذَا مَاتَتْ فَآذِنُونِي بِهَا ‏\"‏ ‏.‏ فَخُرِجَ بِجَنَازَتِهَا لَيْلاً فَكَرِهُوا أَنْ يُوقِظُوا رَسُولَ اللَّهِ صلى الله عليه وسلم فَلَمَّا أَصْبَحَ رَسُولُ اللَّهِ صلى الله عليه وسلم أُخْبِرَ بِالَّذِي كَانَ مِنْ شَأْنِهَا فَقَالَ ‏\"‏ أَلَمْ آمُرْكُمْ أَنْ تُؤْذِنُونِي بِهَا ‏\"‏ ‏.‏ فَقَالُوا يَا رَسُولَ اللَّهِ كَرِهْنَا أَنْ نُخْرِجَكَ لَيْلاً وَنُوقِظَكَ ‏.‏ فَخَرَجَ رَسُولُ اللَّهِ صلى الله عليه وسلم حَتَّى صَفَّ بِالنَّاسِ عَلَى قَبْرِهَا وَكَبَّرَ أَرْبَعَ تَكْبِيرَاتٍ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Ibn Shihab that Abu Umama ibn Sahl ibn Hunayf told him that once a poor woman fell ill and the Messenger of Allah, may Allah bless him and grant him peace, was told of her illness, and the Messenger of Allah, may Allah bless him and grant him peace, used to visit poor people frequently and ask after them. The Messenger of Allah, may Allah bless him and grant him peace, said, \"Let me know if she dies.\" Her bier was brought out at night- time and they did not want to wake up the Messenger of Allah, may Allah bless him and grant him peace. In the morning the Messenger of Allah, may Allah bless him and grant him peace, was told what had happened to her and he said, \"Didn't I tell you to let me know if she died?\" They replied, \"Messenger of Allah, we did not want to wake you up and make you come out in the night.\" Then the Messenger of Allah, may Allah bless him and grant him peace, went out and formed everyone into rows by her grave and said \"Allah is greater\" four times.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الجنائز",
+        "english": "Burials"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 16, Hadith 537",
+      "inBookRef": "Book 16, Hadith 15",
+      "gradeArabic": ""
+    },
+    {
+      "id": 545,
+      "hadithNumber": "538",
+      "chapterId": "16",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، أَنَّهُ سَأَلَ ابْنَ شِهَابٍ عَنِ الرَّجُلِ، يُدْرِكُ بَعْضَ التَّكْبِيرِ عَلَى الْجَنَازَةِ وَيَفُوتُهُ بَعْضُهُ فَقَالَ يَقْضِي مَا فَاتَهُ مِنْ ذَلِكَ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me that Malik asked Ibn Shihab about a man who caught some of the takbirs said over the corpse and missed the rest, and Ibn Shihab said, \"He completes what he has missed.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الجنائز",
+        "english": "Burials"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 16, Hadith 538",
+      "inBookRef": "Book 16, Hadith 16",
+      "gradeArabic": ""
+    },
+    {
+      "id": 546,
+      "hadithNumber": "539",
+      "chapterId": "16",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ سَعِيدِ بْنِ أَبِي سَعِيدٍ الْمَقْبُرِيِّ، عَنْ أَبِيهِ، أَنَّهُ سَأَلَ أَبَا هُرَيْرَةَ كَيْفَ تُصَلِّي عَلَى الْجَنَازَةِ فَقَالَ أَبُو هُرَيْرَةَ أَنَا لَعَمْرُ اللَّهِ، أُخْبِرُكَ أَتَّبِعُهَا، مِنْ أَهْلِهَا فَإِذَا وُضِعَتْ كَبَّرْتُ وَحَمِدْتُ اللَّهَ وَصَلَّيْتُ عَلَى نَبِيِّهِ ثُمَّ أَقُولُ اللَّهُمَّ إِنَّهُ عَبْدُكَ وَابْنُ عَبْدِكَ وَابْنُ أَمَتِكَ كَانَ يَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ أَنْتَ وَأَنَّ مُحَمَّدًا عَبْدُكَ وَرَسُولُكَ وَأَنْتَ أَعْلَمُ بِهِ اللَّهُمَّ إِنْ كَانَ مُحْسِنًا فَزِدْ فِي إِحْسَانِهِ وَإِنْ كَانَ مُسِيئًا فَتَجَاوَزْ عَنْ سَيِّئَاتِهِ اللَّهُمَّ لاَ تَحْرِمْنَا أَجْرَهُ وَلاَ تَفْتِنَّا بَعْدَهُ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Said ibn Abi Said al-Maqburi from his father that he had asked Abu Hurayra, \"How do you pray over the dead?\" and Abu Hurayra replied, \"By the Life of Allah, I will tell you! I follow with the family and when the corpse is put down I say 'Allah is greater' and praise Allah and ask for blessings on His Prophet. Then I say, 'O Allah, he is Your slave and the son of Your male slave and Your female slave. He used to testify that there is no god but You and that Muhammad is Your slave and Your Messenger, and You know that best. O Allah, if he acted well, then increase for him his good action, and if he acted wrongly, then overlook his wrong actions. O Allah, do not deprive us of his reward, and do not try us after him.'\"\nAllahumma inna huwa abduka wa'bnu abdika wa'bnu amatika. Kana yash-hadu an la ilaha illa ant wa anna Muhammadan abduka wa rasooluka, wa anta alamu bihi. Allahumma in kana muhsinan zid fi ihsanihi, wa in kana musiyan fa tajawaz an sayatihi. Allahumma la tahrimna ajrahu wa lataftina badahu.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الجنائز",
+        "english": "Burials"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 16, Hadith 539",
+      "inBookRef": "Book 16, Hadith 17",
+      "gradeArabic": ""
+    },
+    {
+      "id": 547,
+      "hadithNumber": "540",
+      "chapterId": "16",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، أَنَّهُ قَالَ سَمِعْتُ سَعِيدَ بْنَ الْمُسَيَّبِ، يَقُولُ صَلَّيْتُ وَرَاءَ أَبِي هُرَيْرَةَ عَلَى صَبِيٍّ لَمْ يَعْمَلْ خَطِيئَةً قَطُّ فَسَمِعْتُهُ يَقُولُ اللَّهُمَّ أَعِذْهُ مِنْ عَذَابِ الْقَبْرِ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that Yahya ibn Said said that he heard Said ibn al-Musayyab say, \"I once prayed behind Abu Hurayra over a child who had never done a wrong action and I heard him say, 'O Allah, give him protection from the torment of the grave.' \"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الجنائز",
+        "english": "Burials"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 16, Hadith 540",
+      "inBookRef": "Book 16, Hadith 18",
+      "gradeArabic": ""
+    },
+    {
+      "id": 548,
+      "hadithNumber": "541",
+      "chapterId": "16",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ نَافِعٍ، أَنَّ عَبْدَ اللَّهِ بْنَ عُمَرَ، كَانَ لاَ يَقْرَأُ فِي الصَّلاَةِ عَلَى الْجَنَازَةِ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Nafi that Abdullah ibn Umar used not to recite when praying over a dead person.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الجنائز",
+        "english": "Burials"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 16, Hadith 541",
+      "inBookRef": "Book 16, Hadith 19",
+      "gradeArabic": ""
+    },
+    {
+      "id": 549,
+      "hadithNumber": "542",
+      "chapterId": "16",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ مُحَمَّدِ بْنِ أَبِي حَرْمَلَةَ، مَوْلَى عَبْدِ الرَّحْمَنِ بْنِ أَبِي سُفْيَانَ بْنِ حُوَيْطِبٍ أَنَّ زَيْنَبَ بِنْتَ أَبِي سَلَمَةَ، تُوُفِّيَتْ - وَطَارِقٌ أَمِيرُ الْمَدِينَةِ - فَأُتِيَ بِجَنَازَتِهَا بَعْدَ صَلاَةِ الصُّبْحِ فَوُضِعَتْ بِالْبَقِيعِ ‏.‏ قَالَ وَكَانَ طَارِقٌ يُغَلِّسُ بِالصُّبْحِ ‏.‏ قَالَ ابْنُ أَبِي حَرْمَلَةَ فَسَمِعْتُ عَبْدَ اللَّهِ بْنَ عُمَرَ يَقُولُ لأَهْلِهَا إِمَّا أَنْ تُصَلُّوا عَلَى جَنَازَتِكُمُ الآنَ وَإِمَّا أَنْ تَتْرُكُوهَا حَتَّى تَرْتَفِعَ الشَّمْسُ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Muhammad ibn Abi Harmala, the mawla of Abd ar-Rahman ibn Abi Sufyan ibn Huwaytib, that Zaynab bint Abi Salama died during the time that Tariq was amir of Madina and her bier was brought out after subh and put in al-Baqi. He said that Tariq used to pray subh right at the beginning of its time. He added, \"I heard Abdullah ibn Umar say to the family, 'You can either pray over your dead now or you can wait until the sun comes up.' \"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الجنائز",
+        "english": "Burials"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 16, Hadith 542",
+      "inBookRef": "Book 16, Hadith 20",
+      "gradeArabic": ""
+    },
+    {
+      "id": 550,
+      "hadithNumber": "543",
+      "chapterId": "16",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ نَافِعٍ، أَنَّ عَبْدَ اللَّهِ بْنَ عُمَرَ، قَالَ يُصَلَّى عَلَى الْجَنَازَةِ بَعْدَ الْعَصْرِ وَبَعْدَ الصُّبْحِ إِذَا صُلِّيَتَا لِوَقْتِهِمَا ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Nafi that Abdullah ibn Umar said, \"The prayer for a dead person can be done after asr and subh if these have been prayed at their times.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الجنائز",
+        "english": "Burials"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 16, Hadith 543",
+      "inBookRef": "Book 16, Hadith 21",
+      "gradeArabic": ""
+    }
+  ]
+}

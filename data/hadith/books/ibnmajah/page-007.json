@@ -1,0 +1,1265 @@
+{
+  "book": {
+    "slug": "ibnmajah",
+    "name": "Sunan Ibn Majah",
+    "arabicName": "سنن ابن ماجه",
+    "languagePair": "arabic_english",
+    "hadithCount": 4345
+  },
+  "page": 7,
+  "perPage": 50,
+  "total": 4345,
+  "totalPages": 87,
+  "hadiths": [
+    {
+      "id": 46436,
+      "hadithNumber": "301",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هَارُونُ بْنُ إِسْحَاقَ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ الْمُحَارِبِيُّ، عَنْ إِسْمَاعِيلَ بْنِ مُسْلِمٍ، عَنِ الْحَسَنِ، وَقَتَادَةَ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ كَانَ النَّبِيُّ ـ صلى الله عليه وسلم ـ إِذَا خَرَجَ مِنَ الْخَلاَءِ قَالَ ‏ \"‏ الْحَمْدُ لِلَّهِ الَّذِي أَذْهَبَ عَنِّي الأَذَى وَعَافَانِي ‏\"‏ ‏.‏",
+        "heading": "باب مَا يَقُولُ إِذَا خَرَجَ مِنَ الْخَلاَءِ"
+      },
+      "english": {
+        "hadith": "\"Whenever the Prophet exited the toilet, he would say: 'Al-hamdu lillahilladhi adhhaba 'annial-adha wa 'afani (Praise is to Allah Who has relieved me of impurity and given me good health).'\"",
+        "heading": "Chapter: What is to be said when exiting the toilet",
+        "narrator": "It was narrated that Anas bin Malik said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 301",
+      "inBookRef": "Book 1, Hadith 35",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46437,
+      "hadithNumber": "302",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا سُوَيْدُ بْنُ سَعِيدٍ، حَدَّثَنَا يَحْيَى بْنُ زَكَرِيَّا بْنِ أَبِي زَائِدَةَ، عَنْ أَبِيهِ، عَنْ خَالِدِ بْنِ سَلَمَةَ، عَنْ عَبْدِ اللَّهِ الْبَهِيِّ، عَنْ عُرْوَةَ، عَنْ عَائِشَةَ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ كَانَ يَذْكُرُ اللَّهَ عَلَى كُلِّ أَحْيَانِهِ ‏.‏",
+        "heading": "باب ذِكْرِ اللَّهِ عَزَّ وَجَلَّ عَلَى الْخَلاَءِ وَالْخَاتَمِ فِي الْخَلاَءِ"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah used to remember Allah in all circumstances.",
+        "heading": "Chapter: Remembrance of Allah the Mighty and Sublime while on the toilet and rings in the toilet",
+        "narrator": "'Urwah narrated from 'Aishah that:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 302",
+      "inBookRef": "Book 1, Hadith 36",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46438,
+      "hadithNumber": "303",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا نَصْرُ بْنُ عَلِيٍّ الْجَهْضَمِيُّ، حَدَّثَنَا أَبُو بَكْرٍ الْحَنَفِيُّ، حَدَّثَنَا هَمَّامُ بْنُ يَحْيَى، عَنِ ابْنِ جُرَيْجٍ، عَنِ الزُّهْرِيِّ، عَنْ أَنَسِ بْنِ مَالِكٍ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ كَانَ إِذَا دَخَلَ الْخَلاَءَ وَضَعَ خَاتَمَهُ ‏.‏",
+        "heading": "باب ذِكْرِ اللَّهِ عَزَّ وَجَلَّ عَلَى الْخَلاَءِ وَالْخَاتَمِ فِي الْخَلاَءِ"
+      },
+      "english": {
+        "hadith": "When the Prophet entered the toilet, he would take off his ring.",
+        "heading": "Chapter: Remembrance of Allah the Mighty and Sublime while on the toilet and rings in the toilet",
+        "narrator": "It was narrated from Anas bin Malik that:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 303",
+      "inBookRef": "Book 1, Hadith 37",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46439,
+      "hadithNumber": "304",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا عَبْدُ الرَّزَّاقِ، أَنْبَأَنَا مَعْمَرٌ، عَنْ أَشْعَثَ بْنِ عَبْدِ اللَّهِ، عَنِ الْحَسَنِ، عَنْ عَبْدِ اللَّهِ بْنِ مُغَفَّلٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ لاَ يَبُولَنَّ أَحَدُكُمْ فِي مُسْتَحَمِّهِ فَإِنَّ عَامَّةَ الْوَسْوَاسِ مِنْهُ ‏\" ‏ ‏.‏\nقَالَ أَبُو عَبْدِ اللَّهِ بْنُ مَاجَهْ سَمِعْتُ عَلِيَّ بْنَ مُحَمَّدٍ الطَّنَافِسِيَّ يَقُولُ إِنَّمَا هَذَا فِي الْحَفِيرَةِ فَأَمَّا الْيَوْمَ فَلاَ ‏.‏ فَمُغْتَسَلاَتُهُمُ الْجَصُّ وَالصَّارُوجُ وَالْقِيرُ فَإِذَا بَالَ فَأَرْسَلَ عَلَيْهِ الْمَاءَ لاَ بَأْسَ بِهِ ‏.‏",
+        "heading": "باب كَرَاهِيَةِ الْبَوْلِ فِي الْمُغْتَسَلِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah said: 'None of you should urinate in his wash area for most of the insinuating thoughts come from that.'\" (Da'if) Abu 'Abdullah bin Majah said: (\"Abul-Hasan said: 'I heard Muhammed bin Yazid saying:) ''Ali bin Muhammed At-Tanafisi said: 'This (prohibition) applies to cases where the ground (in the place used for washing) was soft. But nowadays this does not apply, because the baths you use now are built of plaster, Saruj and tar; so if a person urinates there then pours water over it, that clears it away, and that is fine.'\"",
+        "heading": "Chapter: It is undesirable (Makruh) to urinate in the place for washing",
+        "narrator": "It was narrated that 'Abdullah bin Mughaffal said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 304",
+      "inBookRef": "Book 1, Hadith 38",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46440,
+      "hadithNumber": "305",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا شَرِيكٌ، وَهُشَيْمٌ، وَوَكِيعٌ، عَنِ الأَعْمَشِ، عَنْ أَبِي وَائِلٍ، عَنْ حُذَيْفَةَ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ أَتَى سُبَاطَةَ قَوْمٍ فَبَالَ عَلَيْهَا قَائِمًا ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْبَوْلِ قَائِمًا"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah came to the garbage dump of some people and he urinated on it standing up.",
+        "heading": "Chapter: Urinating while standing",
+        "narrator": "It was narrated from Hudhaifah that:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 305",
+      "inBookRef": "Book 1, Hadith 39",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46441,
+      "hadithNumber": "306",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا إِسْحَاقُ بْنُ مَنْصُورٍ، حَدَّثَنَا أَبُو دَاوُدَ، حَدَّثَنَا شُعْبَةُ، عَنْ عَاصِمٍ، عَنْ أَبِي وَائِلٍ، عَنِ الْمُغِيرَةِ بْنِ شُعْبَةَ ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ أَتَى سُبَاطَةَ قَوْمٍ فَبَالَ قَائِمًا ‏.‏\nقَالَ شُعْبَةُ قَالَ عَاصِمٌ يَوْمَئِذٍ وَهَذَا الأَعْمَشُ يَرْوِيهِ عَنْ أَبِي وَائِلٍ عَنْ حُذَيْفَةَ وَمَا حَفِظَهُ ‏.‏ فَسَأَلْتُ عَنْهُ مَنْصُورًا فَحَدَّثَنِيهِ عَنْ أَبِي وَائِلٍ عَنْ حُذَيْفَةَ أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ أَتَى سُبَاطَةَ قَوْمٍ فَبَالَ قَائِمًا ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْبَوْلِ قَائِمًا"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah came to the garbage dump of some people and urinated while standing up. (Hasan) Shu'bah said: \"That day, 'Asim said: 'Amash reported this from Abu Wa'il, from Hudhaifah, but he did not remember it (correctly). So I asked Mansur about it, and he narrated it to me from Abu Wa'il, from Hudhaifah, that the Prophet came to a dump of some people and urinated while standing.'\"",
+        "heading": "Chapter: Urinating while standing",
+        "narrator": "Shu'bah narrated from 'Asim from Abu Wa'il from Mughirah bin Shu'bah that:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 306",
+      "inBookRef": "Book 1, Hadith 40",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46442,
+      "hadithNumber": "307",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَسُوَيْدُ بْنُ سَعِيدٍ، وَإِسْمَاعِيلُ بْنُ مُوسَى السُّدِّيُّ، قَالُوا حَدَّثَنَا شَرِيكٌ، عَنِ الْمِقْدَامِ بْنِ شُرَيْحِ بْنِ هَانِئٍ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ، قَالَتْ مَنْ حَدَّثَكَ أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ بَالَ قَائِمًا فَلاَ تُصَدِّقْهُ أَنَا رَأَيْتُهُ يَبُولُ قَاعِدًا ‏.‏",
+        "heading": "باب فِي الْبَوْلِ قَاعِدًا"
+      },
+      "english": {
+        "hadith": "\"If anyone tells you that the Messenger of Allah urinated while standing, do not believe him, for I (always) saw him urinating while sitting down.\"",
+        "heading": "Chapter: Urinating while sitting",
+        "narrator": "It was narrated that 'Aishah said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 307",
+      "inBookRef": "Book 1, Hadith 41",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46443,
+      "hadithNumber": "308",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا عَبْدُ الرَّزَّاقِ، حَدَّثَنَا ابْنُ جُرَيْجٍ، عَنْ عَبْدِ الْكَرِيمِ بْنِ أَبِي أُمَيَّةَ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، عَنْ عُمَرَ، قَالَ رَآنِي رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ وَأَنَا أَبُولُ قَائِمًا فَقَالَ ‏ \"‏ يَا عُمَرُ لاَ تَبُلْ قَائِمًا ‏\"‏ ‏.‏ فَمَا بُلْتُ قَائِمًا بَعْدُ ‏.‏",
+        "heading": "باب فِي الْبَوْلِ قَاعِدًا"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah saw me urinating while standing, and he said: 'O 'Umar, do not urinate standing up.' So I never urinated whilst standing after that.\"",
+        "heading": "Chapter: Urinating while sitting",
+        "narrator": "It was narrated that 'Umar said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 308",
+      "inBookRef": "Book 1, Hadith 42",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46444,
+      "hadithNumber": "309",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا يَحْيَى بْنُ الْفَضْلِ، حَدَّثَنَا أَبُو عَامِرٍ، حَدَّثَنَا عَدِيُّ بْنُ الْفَضْلِ، عَنْ عَلِيِّ بْنِ الْحَكَمِ، عَنْ أَبِي نَضْرَةَ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، قَالَ نَهَى رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ أَنْ يَبُولَ قَائِمًا ‏.‏\nسَمِعْتُ مُحَمَّدَ بْنَ يَزِيدَ أَبَا عَبْدِ اللَّهِ يَقُولُ سَمِعْتُ أَحْمَدَ بْنَ عَبْدِ الرَّحْمَنِ الْمَخْزُومِيَّ يَقُولُ قَالَ سُفْيَانُ الثَّوْرِيُّ - فِي حَدِيثِ عَائِشَةَ أَنَا رَأَيْتُهُ يَبُولُ قَاعِدًا - قَالَ الرَّجُلُ أَعْلَمُ بِهَذَا مِنْهَا ‏.‏\nقَالَ أَحْمَدُ بْنُ عَبْدِ الرَّحْمَنِ كَانَ مِنْ شَأْنِ الْعَرَبِ الْبَوْلُ قَائِمًا أَلاَ تَرَاهُ فِي حَدِيثِ عَبْدِ الرَّحْمَنِ ابْنِ حَسَنَةَ يَقُولُ قَعَدَ يَبُولُ كَمَا تَبُولُ الْمَرْأَةُ ‏.‏",
+        "heading": "باب فِي الْبَوْلِ قَاعِدًا"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah forbade us to urinate while standing.\" (Da'if) I heard Muhammed bin Yazid, Abu 'Abdullah, say: \"I heard Ahmad bin 'Abdur-Rahman Al-Makhzumi say: 'Sufyan Ath-Thawri said concerning the Hadith of 'Aisha- 'I (always) saw him urinating whilst sitting down' - a man knows more about that (about such matters) than she.' Ahmad bin 'Abdur-Rahman said: 'It was the custom of the Arabs to urinate standing up. Do you not see that in the Hadith of 'Abdur-Rahman bin Hasanah it was said: 'He sits down to urinate as a woman does.'\"",
+        "heading": "Chapter: Urinating while sitting",
+        "narrator": "It was narrated that Jabir bin 'Abdullah said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 309",
+      "inBookRef": "Book 1, Hadith 43",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46445,
+      "hadithNumber": "310",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا عَبْدُ الْحَمِيدِ بْنُ حَبِيبِ بْنِ أَبِي الْعِشْرِينَ، حَدَّثَنَا الأَوْزَاعِيُّ، عَنْ يَحْيَى بْنِ أَبِي كَثِيرٍ، حَدَّثَنِي عَبْدُ اللَّهِ بْنُ أَبِي قَتَادَةَ، أَخْبَرَنِي أَبِي أَنَّهُ، سَمِعَ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ إِذَا بَالَ أَحَدُكُمْ فَلاَ يَمَسَّ ذَكَرَهُ بِيَمِينِهِ وَلاَ يَسْتَنْجِ بِيَمِينِهِ ‏\" ‏ ‏.‏ حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ إِبْرَاهِيمَ، حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ، حَدَّثَنَا الأَوْزَاعِيُّ، بِإِسْنَادِهِ نَحْوَهُ ‏.‏",
+        "heading": "باب كَرَاهَةِ مَسِّ الذَّكَرِ بِالْيَمِينِ وَالاِسْتِنْجَاءِ بِالْيَمِينِ"
+      },
+      "english": {
+        "hadith": "\"My father told me that he heard the Messenger of Allah say: 'When anyone of you urinates, let him not touch his penis with his right hand nor clean himself with his right hand.'\"\nAnother chain with similar wording.",
+        "heading": "Chapter: It is undesirable (Makruh) to touch the penis and to clean oneself from the call of nature with the right hand",
+        "narrator": "'Abdullah bin Abu Qatadah said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 310",
+      "inBookRef": "Book 1, Hadith 44",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46446,
+      "hadithNumber": "311",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا الصَّلْتُ بْنُ دِينَارٍ، عَنْ عُقْبَةَ بْنِ صُهْبَانَ، قَالَ سَمِعْتُ عُثْمَانَ بْنَ عَفَّانَ، يَقُولُ مَا تَغَنَّيْتُ وَلاَ تَمَنَّيْتُ وَلاَ مَسِسْتُ ذَكَرِي بِيَمِينِي مُنْذُ بَايَعْتُ بِهَا رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ ‏.‏",
+        "heading": "باب كَرَاهَةِ مَسِّ الذَّكَرِ بِالْيَمِينِ وَالاِسْتِنْجَاءِ بِالْيَمِينِ"
+      },
+      "english": {
+        "hadith": "\"I heard 'Uthman bin 'Affan say: 'I never sang a song or told a lie or touched my penis with my right hand after I swore on oath of allegiance to the Messenger of Allah to that effect.'\"",
+        "heading": "Chapter: It is undesirable (Makruh) to touch the penis and to clean oneself from the call of nature with the right hand",
+        "narrator": "It was narrated that 'Uqbah bin Suhban said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 311",
+      "inBookRef": "Book 1, Hadith 45",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46447,
+      "hadithNumber": "312",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا يَعْقُوبُ بْنُ حُمَيْدِ بْنِ كَاسِبٍ، حَدَّثَنَا الْمُغِيرَةُ بْنُ عَبْدِ الرَّحْمَنِ، وَعَبْدُ اللَّهِ بْنُ رَجَاءٍ الْمَكِّيُّ، عَنْ مُحَمَّدِ بْنِ عَجْلاَنَ، عَنِ الْقَعْقَاعِ بْنِ حَكِيمٍ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِذَا اسْتَطَابَ أَحَدُكُمْ فَلاَ يَسْتَطِبْ بِيَمِينِهِ لِيَسْتَنْجِ بِشِمَالِهِ ‏\"‏ ‏.‏",
+        "heading": "باب كَرَاهَةِ مَسِّ الذَّكَرِ بِالْيَمِينِ وَالاِسْتِنْجَاءِ بِالْيَمِينِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah said: 'When anyone of you cleans himself, he should not clean himself with his right hand. Let him clean himself with his left hand.'\"",
+        "heading": "Chapter: It is undesirable (Makruh) to touch the penis and to clean oneself from the call of nature with the right hand",
+        "narrator": "It was narrated that Abu Hurairah said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 312",
+      "inBookRef": "Book 1, Hadith 46",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46448,
+      "hadithNumber": "313",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الصَّبَّاحِ، أَنْبَأَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنِ ابْنِ عَجْلاَنَ، عَنِ الْقَعْقَاعِ بْنِ حَكِيمٍ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِنَّمَا أَنَا لَكُمْ مِثْلُ الْوَالِدِ لِوَلَدِهِ أُعَلِّمُكُمْ إِذَا أَتَيْتُمُ الْغَائِطَ فَلاَ تَسْتَقْبِلُوا الْقِبْلَةَ وَلاَ تَسْتَدْبِرُوهَا ‏\"‏ ‏.‏ وَأَمَرَ بِثَلاَثَةِ أَحْجَارٍ وَنَهَى عَنِ الرَّوْثِ وَالرِّمَّةِ وَنَهَى أَنْ يَسْتَطِيبَ الرَّجُلُ بِيَمِينِهِ ‏.‏",
+        "heading": "باب الاِسْتِنْجَاءِ بِالْحِجَارَةِ وَالنَّهْىِ عَنِ الرَّوْثِ، وَالرِّمَّةِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah said: 'I am to you like a father to his son, and I teach you. So when you go to relieve yourselves, do not face the Qiblah or turn your backs towards it.' He ordered us to use three pebbles, and he forbade us to use dung and bones, and he forbade cleaning oneself with the right hand.\"",
+        "heading": "Chapter: Cleaning oneself with stones, and the prohibition of using dung and bones",
+        "narrator": "It was narrated that Abu Hurairah said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 313",
+      "inBookRef": "Book 1, Hadith 47",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46449,
+      "hadithNumber": "314",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ خَلاَّدٍ الْبَاهِلِيُّ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ الْقَطَّانُ، عَنْ زُهَيْرٍ، عَنْ أَبِي إِسْحَاقَ، - قَالَ لَيْسَ أَبُو عُبَيْدَةَ ذَكَرَهُ وَلَكِنْ عَبْدُ الرَّحْمَنِ بْنُ الأَسْوَدِ - عَنِ الأَسْوَدِ، عَنْ عَبْدِ اللَّهِ بْنِ مَسْعُودٍ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ أَتَى الْخَلاَءَ فَقَالَ ‏ \"‏ ائْتِنِي بِثَلاَثَةِ أَحْجَارٍ ‏\"‏ ‏.‏ فَأَتَيْتُهُ بِحَجَرَيْنِ وَرَوْثَةٍ فَأَخَذَ الْحَجَرَيْنِ وَأَلْقَى الرَّوْثَةَ وَقَالَ ‏\"‏ هِيَ رِجْسٌ ‏\"‏ ‏.‏",
+        "heading": "باب الاِسْتِنْجَاءِ بِالْحِجَارَةِ وَالنَّهْىِ عَنِ الرَّوْثِ، وَالرِّمَّةِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah went to the toilet and said: 'Bring me three stones.' So I brought him two stones and a piece of dung. He took the two stones and threw the dung away, saying: 'It is impure.'\"",
+        "heading": "Chapter: Cleaning oneself with stones, and the prohibition of using dung and bones",
+        "narrator": "It was narrated from 'Abdullah bin Mas'ud:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 314",
+      "inBookRef": "Book 1, Hadith 48",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46450,
+      "hadithNumber": "315",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الصَّبَّاحِ، أَنْبَأَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، ح وَحَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، جَمِيعًا عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِي خُزَيْمَةَ، عَنْ عُمَارَةَ بْنِ خُزَيْمَةَ، عَنْ خُزَيْمَةَ بْنِ ثَابِتٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ فِي الاِسْتِنْجَاءِ ثَلاَثَةُ أَحْجَارٍ لَيْسَ فِيهَا رَجِيعٌ ‏\"‏ ‏.‏",
+        "heading": "باب الاِسْتِنْجَاءِ بِالْحِجَارَةِ وَالنَّهْىِ عَنِ الرَّوْثِ، وَالرِّمَّةِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah said: 'For cleaning yourself you need three stones, no one of them being dung.'\"",
+        "heading": "Chapter: Cleaning oneself with stones, and the prohibition of using dung and bones",
+        "narrator": "It was narrated that Khuzaimah bin Thabit said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 315",
+      "inBookRef": "Book 1, Hadith 49",
+      "gradeArabic": ""
+    },
+    {
+      "id": 24670,
+      "hadithNumber": "316",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، عَنِ الأَعْمَشِ، ح وَحَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ، حَدَّثَنَا سُفْيَانُ، عَنْ مَنْصُورٍ، وَالأَعْمَشِ، عَنْ إِبْرَاهِيمَ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ يَزِيدَ، عَنْ سَلْمَانَ، قَالَ قَالَ لَهُ بَعْضُ الْمُشْرِكِينَ وَهُمْ يَسْتَهْزِئُونَ بِهِ إِنِّي أَرَى صَاحِبَكُمْ يُعَلِّمُكُمْ كُلَّ شَىْءٍ حَتَّى الْخِرَاءَةِ ‏.‏ قَالَ أَجَلْ أَمَرَنَا أَنْ لاَ نَسْتَقْبِلَ الْقِبْلَةَ وَأَنْ لاَ نَسْتَنْجِيَ بِأَيْمَانِنَا وَلاَ نَكْتَفِيَ بِدُونِ ثَلاَثَةِ أَحْجَارٍ لَيْسَ فِيهَا رَجِيعٌ وَلاَ عَظْمٌ ‏.‏",
+        "heading": "باب الاِسْتِنْجَاءِ بِالْحِجَارَةِ وَالنَّهْىِ عَنِ الرَّوْثِ، وَالرِّمَّةِ"
+      },
+      "english": {
+        "hadith": "\"I see that your companion (the Prophet) is teaching you everything, even how to relieve yourselves?\" He said: \"Yes indeed. He has ordered us not to face the Qiblah (prayer direction) nor to clean ourselves with our right hands, and not to be content with anything less than three stones, which are not to include any excrement or bones.\"",
+        "heading": "Chapter: Cleaning oneself with stones, and the prohibition of using dung and bones",
+        "narrator": "Salman said that one of the idolaters said to him, while they were making fun of him:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 316",
+      "inBookRef": "Book 1, Hadith 50",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46451,
+      "hadithNumber": "317",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ رُمْحٍ الْمِصْرِيُّ، أَنْبَأَنَا اللَّيْثُ بْنُ سَعْدٍ، عَنْ يَزِيدَ بْنِ أَبِي حَبِيبٍ، أَنَّهُ سَمِعَ عَبْدَ اللَّهِ بْنَ الْحَارِثِ بْنِ جَزْءٍ الزُّبَيْدِيَّ، يَقُولُ أَنَا أَوَّلُ، مَنْ سَمِعَ النَّبِيَّ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ لاَ يَبُولَنَّ أَحَدُكُمْ مُسْتَقْبِلَ الْقِبْلَةِ ‏\" ‏ ‏.‏ وَأَنَا أَوَّلُ مَنْ حَدَّثَ النَّاسَ بِذَلِكَ ‏.‏",
+        "heading": "باب النَّهْىِ عَنِ اسْتِقْبَالِ الْقِبْلَةِ بِالْغَائِطِ وَالْبَوْلِ"
+      },
+      "english": {
+        "hadith": "\"I am the first one who heard the Prophet say: 'No one among you should urinate facing towards the Qiblah,' and I am the first one who told the people of that.\"",
+        "heading": "Chapter: The prohibition of facing the Qiblah when defecating or urinating",
+        "narrator": "'Abdullah bin Harith bin Jaz' Az-Zubaidi said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 317",
+      "inBookRef": "Book 1, Hadith 51",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46452,
+      "hadithNumber": "318",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو الطَّاهِرِ، أَحْمَدُ بْنُ عَمْرِو بْنِ السَّرْحِ أَنْبَأَنَا عَبْدُ اللَّهِ بْنُ وَهْبٍ، أَخْبَرَنِي يُونُسُ، عَنِ ابْنِ شِهَابٍ، عَنْ عَطَاءِ بْنِ يَزِيدَ، أَنَّهُ سَمِعَ أَبَا أَيُّوبَ الأَنْصَارِيَّ، يَقُولُ نَهَى رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ أَنْ يَسْتَقْبِلَ الَّذِي يَذْهَبُ إِلَى الْغَائِطِ الْقِبْلَةَ وَقَالَ ‏\"‏ شَرِّقُوا أَوْ غَرِّبُوا ‏\"‏ ‏.‏",
+        "heading": "باب النَّهْىِ عَنِ اسْتِقْبَالِ الْقِبْلَةِ بِالْغَائِطِ وَالْبَوْلِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah forbade the person who went to the Gha'it to face the Qiblah. He said: 'face towards the east or the west.'\"",
+        "heading": "Chapter: The prohibition of facing the Qiblah when defecating or urinating",
+        "narrator": "It was narrated that Abu Ayyub Ansari said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 318",
+      "inBookRef": "Book 1, Hadith 52",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46453,
+      "hadithNumber": "319",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا خَالِدُ بْنُ مَخْلَدٍ، عَنْ سُلَيْمَانَ بْنِ بِلاَلٍ، حَدَّثَنِي عَمْرُو بْنُ يَحْيَى الْمَازِنِيُّ، عَنْ أَبِي زَيْدٍ، مَوْلَى الثَّعْلَبِيِّينَ عَنْ مَعْقِلِ بْنِ أَبِي مَعْقِلٍ الأَسَدِيِّ، وَقَدْ صَحِبَ النَّبِيَّ ـ صلى الله عليه وسلم ـ قَالَ نَهَى رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ أَنْ نَسْتَقْبِلَ الْقِبْلَتَيْنِ بِغَائِطٍ أَوْ بِبَوْلٍ ‏.‏",
+        "heading": "باب النَّهْىِ عَنِ اسْتِقْبَالِ الْقِبْلَةِ بِالْغَائِطِ وَالْبَوْلِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah forbade us from facing either of the two Qiblah when defecating or urinating.\"",
+        "heading": "Chapter: The prohibition of facing the Qiblah when defecating or urinating",
+        "narrator": "It was narrated that Ma'qil bin Abu Ma'qil Al-Asadi, who was a Companion of the Prophet, said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 319",
+      "inBookRef": "Book 1, Hadith 53",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46454,
+      "hadithNumber": "320",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا الْعَبَّاسُ بْنُ الْوَلِيدِ الدِّمَشْقِيُّ، حَدَّثَنَا مَرْوَانُ بْنُ مُحَمَّدٍ، حَدَّثَنَا ابْنُ لَهِيعَةَ، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، حَدَّثَنِي أَبُو سَعِيدٍ الْخُدْرِيُّ، أَنَّهُ شَهِدَ عَلَى رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ أَنَّهُ نَهَى أَنْ نَسْتَقْبِلَ الْقِبْلَةَ بِغَائِطٍ أَوْ بِبَوْلٍ ‏.‏",
+        "heading": "باب النَّهْىِ عَنِ اسْتِقْبَالِ الْقِبْلَةِ بِالْغَائِطِ وَالْبَوْلِ"
+      },
+      "english": {
+        "hadith": "\"Abu Sa'eed Al-Khudri narrated to me, that he bears witness that the Messenger of Allah forbade facing the Qiblah when defecating or urinating.'\"",
+        "heading": "Chapter: The prohibition of facing the Qiblah when defecating or urinating",
+        "narrator": "It was narrated from Jabir bin 'Abdullah:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 320",
+      "inBookRef": "Book 1, Hadith 54",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46455,
+      "hadithNumber": "321",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "قَالَ أَبُو الْحَسَنِ بْنُ سَلَمَةَ وَحَدَّثَنَاهُ أَبُو سَعْدٍ، عُمَيْرُ بْنُ مِرْدَاسٍ الدَّوْنَقِيُّ حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ إِبْرَاهِيمَ أَبُو يَحْيَى الْبَصْرِيُّ، حَدَّثَنَا ابْنُ لَهِيعَةَ، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرٍ، أَنَّهُ سَمِعَ أَبَا سَعِيدٍ الْخُدْرِيَّ، يَقُولُ إِنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ نَهَانِي أَنْ أَشْرَبَ قَائِمًا وَأَنْ أَبُولَ مُسْتَقْبِلَ الْقِبْلَةِ ‏.‏",
+        "heading": "باب النَّهْىِ عَنِ اسْتِقْبَالِ الْقِبْلَةِ بِالْغَائِطِ وَالْبَوْلِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah forbade me from drinking while standing and from urinating while facing the Qiblah.\"",
+        "heading": "Chapter: The prohibition of facing the Qiblah when defecating or urinating",
+        "narrator": "It was narrated that Jabir heard Abu Sa'eed Al-Khudri say:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 321",
+      "inBookRef": "Book 1, Hadith 55",
+      "gradeArabic": ""
+    },
+    {
+      "id": 24676,
+      "hadithNumber": "322",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا عَبْدُ الْحَمِيدِ بْنُ حَبِيبٍ، حَدَّثَنَا الأَوْزَاعِيُّ، حَدَّثَنِي يَحْيَى بْنُ سَعِيدٍ الأَنْصَارِيُّ، ح وَحَدَّثَنَا أَبُو بَكْرِ بْنُ خَلاَّدٍ، وَمُحَمَّدُ بْنُ يَحْيَى، قَالاَ حَدَّثَنَا يَزِيدُ بْنُ هَارُونَ، أَنْبَأَنَا يَحْيَى بْنُ سَعِيدٍ، أَنَّ مُحَمَّدَ بْنَ يَحْيَى بْنِ حَبَّانَ، أَخْبَرَهُ أَنَّ عَمَّهُ وَاسِعَ بْنَ حَبَّانَ أَخْبَرَهُ أَنَّ عَبْدَ اللَّهِ بْنَ عُمَرَ قَالَ يَقُولُ أُنَاسٌ إِذَا قَعَدْتَ لِلْغَائِطِ فَلاَ تَسْتَقْبِلِ الْقِبْلَةَ وَلَقَدْ ظَهَرْتُ ذَاتَ يَوْمٍ مِنَ الأَيَّامِ عَلَى ظَهْرِ بَيْتِنَا فَرَأَيْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَاعِدًا عَلَى لَبِنَتَيْنِ مُسْتَقْبِلَ بَيْتِ الْمَقْدِسِ ‏.‏ هَذَا حَدِيثُ يَزِيدَ بْنِ هَارُونَ ‏.‏",
+        "heading": "باب الرُّخْصَةِ فِي ذَلِكَ فِي الْكُنُفِ وَإِبَاحَتِهِ دُونَ الصَّحَارَى"
+      },
+      "english": {
+        "hadith": "\"People say: 'When you sit to relieve yourself, do not face the Qiblah.' But one day I climbed up onto the roof of our house, and I saw the Messenger of Allah sitting on two bricks (to relieve himself), facing the direction of Baitul-Maqdis (Jerusalem).\" This is a Hadith narrated by Yazid bin Harun.",
+        "heading": "Chapter: Permission concerning that in the toilet with walls and its permissiblity, not in deserts",
+        "narrator": "'Abdullah bin 'Umar said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 322",
+      "inBookRef": "Book 1, Hadith 56",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46456,
+      "hadithNumber": "323",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا عُبَيْدُ اللَّهِ بْنُ مُوسَى، عَنْ عِيسَى الْحَنَّاطِ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، قَالَ رَأَيْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ فِي كَنِيفِهِ مُسْتَقْبِلَ الْقِبْلَةِ ‏.\n‏ قَالَ عِيسَى فَقُلْتُ ذَلِكَ لِلشَّعْبِيِّ فَقَالَ صَدَقَ ابْنُ عُمَرَ وَصَدَقَ أَبُو هُرَيْرَةَ أَمَّا قَوْلُ أَبِي هُرَيْرَةَ فَقَالَ فِي الصَّحْرَاءِ لاَ يَسْتَقْبِلِ الْقِبْلَةَ وَلاَ يَسْتَدْبِرْهَا وَأَمَّا قَوْلُ ابْنِ عُمَرَ فَإِنَّ الْكَنِيفَ لَيْسَ فِيهِ قِبْلَةٌ اسْتَقْبِلْ فِيهِ حَيْثُ شِئْتَ ‏.‏ قَالَ أَبُو الْحَسَنِ بْنُ سَلَمَةَ وَحَدَّثَنَا أَبُو حَاتِمٍ، حَدَّثَنَا عُبَيْدُ اللَّهِ بْنُ مُوسَى، فَذَكَرَ نَحْوَهُ ‏.‏",
+        "heading": "باب الرُّخْصَةِ فِي ذَلِكَ فِي الْكُنُفِ وَإِبَاحَتِهِ دُونَ الصَّحَارَى"
+      },
+      "english": {
+        "hadith": "\"I saw the Messenger of Allah in his (constructed) toilet, facing towards the Qiblah.\" (Da'if) (One of the narrators) 'Eisa said: \"I told that to Sha'bi, and he said: 'Ibn 'Umar spoke the truth. As for the words of Abu Hurairah, he said: \"In the desert do not face the Qiblah nor turn one's back towards it.\" As for the words of Ibn 'Umar, he said: \"In the (constructed) toilet there is no Qiblah so turn in whatever direction you want.\" Another chain with similar wording.",
+        "heading": "Chapter: Permission concerning that in the toilet with walls and its permissiblity, not in deserts",
+        "narrator": "It was narrated that Ibn 'Umar said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 323",
+      "inBookRef": "Book 1, Hadith 57",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46457,
+      "hadithNumber": "324",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَعَلِيُّ بْنُ مُحَمَّدٍ، قَالاَ حَدَّثَنَا وَكِيعٌ، عَنْ حَمَّادِ بْنِ سَلَمَةَ، عَنْ خَالِدٍ الْحَذَّاءِ، عَنْ خَالِدِ بْنِ أَبِي الصَّلْتِ، عَنْ عِرَاكِ بْنِ مَالِكٍ، عَنْ عَائِشَةَ، قَالَتْ ذُكِرَ عِنْدَ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ قَوْمٌ يَكْرَهُونَ أَنْ يَسْتَقْبِلُوا بِفُرُوجِهِمُ الْقِبْلَةَ فَقَالَ ‏ \"‏ أُرَاهُمْ قَدْ فَعَلُوهَا اسْتَقْبِلُوا بِمَقْعَدَتِي الْقِبْلَةَ ‏\" ‏ ‏. ‏ قَالَ أَبُو الْحَسَنِ الْقَطَّانُ حَدَّثَنَا يَحْيَى بْنُ عُبَيْدٍ، حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ الْمُغِيرَةِ، عَنْ خَالِدٍ الْحَذَّاءِ، عَنْ خَالِدِ بْنِ أَبِي الصَّلْتِ، مِثْلَهُ ‏.‏",
+        "heading": "باب الرُّخْصَةِ فِي ذَلِكَ فِي الْكُنُفِ وَإِبَاحَتِهِ دُونَ الصَّحَارَى"
+      },
+      "english": {
+        "hadith": "\"Mention was made in the presence of the Messenger of Allah of some people who did not like to face towards the Qiblah with their private parts. He said: 'I think that they do that. Turn my seat (in the toilet) to face the Qiblah.'\" (Da'if) Another chain with similar wording.",
+        "heading": "Chapter: Permission concerning that in the toilet with walls and its permissiblity, not in deserts",
+        "narrator": "It was narrated that 'Aishah said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 324",
+      "inBookRef": "Book 1, Hadith 58",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46458,
+      "hadithNumber": "325",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا وَهْبُ بْنُ جَرِيرٍ، حَدَّثَنَا أَبِي قَالَ، سَمِعْتُ مُحَمَّدَ بْنَ إِسْحَاقَ، عَنْ أَبَانَ بْنِ صَالِحٍ، عَنْ مُجَاهِدٍ، عَنْ جَابِرٍ، قَالَ نَهَى رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ أَنْ نَسْتَقْبِلَ الْقِبْلَةَ بِبَوْلٍ فَرَأَيْتُهُ قَبْلَ أَنْ يُقْبَضَ بِعَامٍ يَسْتَقْبِلُهَا ‏.‏",
+        "heading": "باب الرُّخْصَةِ فِي ذَلِكَ فِي الْكُنُفِ وَإِبَاحَتِهِ دُونَ الصَّحَارَى"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah forbade facing the Qiblah when urinating. But I saw him, one year before he died, facing the Qiblah (while urinating).\"",
+        "heading": "Chapter: Permission concerning that in the toilet with walls and its permissiblity, not in deserts",
+        "narrator": "It was narrated that Jabir said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 325",
+      "inBookRef": "Book 1, Hadith 59",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46459,
+      "hadithNumber": "326",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، ح وَحَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا أَبُو نُعَيْمٍ، قَالَ حَدَّثَنَا زَمْعَةُ بْنُ صَالِحٍ، عَنْ عِيسَى بْنِ يَزْدَادَ الْيَمَانِيِّ، عَنْ أَبِيهِ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِذَا بَالَ أَحَدُكُمْ فَلْيَنْتُرْ ذَكَرَهُ ثَلاَثَ مَرَّاتٍ ‏\" ‏ ‏. ‏ قَالَ أَبُو الْحَسَنِ بْنُ سَلَمَةَ حَدَّثَنَا عَلِيُّ بْنُ عَبْدِ الْعَزِيزِ، حَدَّثَنَا أَبُو نُعَيْمٍ، حَدَّثَنَا زَمْعَةُ، فَذَكَرَ نَحْوَهُ ‏.‏",
+        "heading": "باب الاِسْتِبْرَاءِ بَعْدَ الْبَوْلِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah said: 'When anyone of you urinates, let him squeeze his penis three times (to remove the remaining urine drops).\" (Da'if) Another chain with similar wording.",
+        "heading": "Chapter: Making sure of being free (of urine) after urinating",
+        "narrator": "It was narrated from 'Eisa bin Yazdad Al-Yamani that his father said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 326",
+      "inBookRef": "Book 1, Hadith 60",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46460,
+      "hadithNumber": "327",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَبُو أُسَامَةَ، عَنْ عَبْدِ اللَّهِ بْنِ يَحْيَى التَّوْأَمِ، عَنِ ابْنِ أَبِي مُلَيْكَةَ، عَنْ أُمِّهِ، عَنْ عَائِشَةَ، قَالَتِ انْطَلَقَ النَّبِيُّ ـ صلى الله عليه وسلم ـ يَبُولُ فَاتَّبَعَهُ عُمَرُ بِمَاءٍ فَقَالَ ‏ \"‏ مَا هَذَا يَا عُمَرُ ‏\"‏ ‏.‏ قَالَ مَاءٌ ‏.‏ قَالَ ‏\"‏ مَا أُمِرْتُ كُلَّمَا بُلْتُ أَنْ أَتَوَضَّأَ وَلَوْ فَعَلْتُ لَكَانَتْ سُنَّةً ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ بَالَ وَلَمْ يَمَسَّ مَاءً"
+      },
+      "english": {
+        "hadith": "\"The Prophet went out to urinate, and 'Umar followed him with water. He said: 'What is this, O 'Umar?' He said: 'Water.' He said: 'I have not been commanded to perform ablution every time I urinate. If I did that it would have become a Sunnah.'\"",
+        "heading": "Chapter: One who urinated and did not touch water",
+        "narrator": "It was narrated that 'Aishah said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 327",
+      "inBookRef": "Book 1, Hadith 61",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46461,
+      "hadithNumber": "328",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا حَرْمَلَةُ بْنُ يَحْيَى، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ وَهْبٍ، أَخْبَرَنِي نَافِعُ بْنُ يَزِيدَ، عَنْ حَيْوَةَ بْنِ شُرَيْحٍ، أَنَّ أَبَا سَعِيدٍ الْحِمْيَرِيَّ، حَدَّثَهُ قَالَ كَانَ مُعَاذُ بْنُ جَبَلٍ يَتَحَدَّثُ بِمَا لَمْ يَسْمَعْ أَصْحَابُ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ وَيَسْكُتُ عَمَّا سَمِعُوا فَبَلَغَ عَبْدَ اللَّهِ بْنَ عَمْرٍو مَا يَتَحَدَّثُ بِهِ فَقَالَ وَاللَّهِ مَا سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ هَذَا وَأَوْشَكَ مُعَاذٌ أَنْ يَفْتِنَكُمْ فِي الْخَلاَءِ ‏.‏ فَبَلَغَ ذَلِكَ مُعَاذًا فَلَقِيَهُ فَقَالَ مُعَاذٌ يَا عَبْدَ اللَّهِ بْنَ عَمْرٍو إِنَّ التَّكْذِيبَ بِحَدِيثٍ عَنْ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ نِفَاقٌ وَإِنَّمَا إِثْمُهُ عَلَى مَنْ قَالَهُ لَقَدْ سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ اتَّقُوا الْمَلاَعِنَ الثَّلاَثَ الْبَرَازَ فِي الْمَوَارِدِ وَالظِّلِّ وَقَارِعَةِ الطَّرِيقِ ‏\"‏ ‏.‏",
+        "heading": "باب النَّهْىِ عَنِ الْخَلاَءِ عَلَى قَارِعَةِ الطَّرِيقِ"
+      },
+      "english": {
+        "hadith": "Mu'adh bin Jabal used to narrate something that the Companions of the Messenger of Allah had not heard, and he used to keep quiet about what they had heard. News of this report reached 'Abdullah bin 'Amr, and he said: \"By Allah, I never heard the Messenger of Allah say this, and Mu'adh will put you into difficulty with regard to relieving yourself.\" News of that reached Mu'adh, so he met with him ('Abdullah). Mu'adh said: \"O 'Abdullah! Denying a Hadith from the Messenger of Allah is hypocrisy, and its sn is upon the one who said it (if it is not true). I did indeed hear the Messenger of Allah say: 'Beware of the three things which provoke curses: Relieving oneself in watering places, in places of shade and in the middle of the street.'\"",
+        "heading": "Chapter: Prohibition of relieving oneself in the middle of the road",
+        "narrator": "Abu Sa'eed Al-Himyari narrated that :"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 328",
+      "inBookRef": "Book 1, Hadith 62",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46462,
+      "hadithNumber": "329",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا عَمْرُو بْنُ أَبِي سَلَمَةَ، عَنْ زُهَيْرٍ، قَالَ قَالَ سَالِمٌ سَمِعْتُ الْحَسَنَ، يَقُولُ حَدَّثَنَا جَابِرُ بْنُ عَبْدِ اللَّهِ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِيَّاكُمْ وَالتَّعْرِيسَ عَلَى جَوَادِّ الطَّرِيقِ وَالصَّلاَةَ عَلَيْهَا فَإِنَّهَا مَأْوَى الْحَيَّاتِ وَالسِّبَاعِ وَقَضَاءَ الْحَاجَةِ عَلَيْهَا فَإِنَّهَا مِنَ الْمَلاَعِنِ ‏\"‏ ‏.‏",
+        "heading": "باب النَّهْىِ عَنِ الْخَلاَءِ عَلَى قَارِعَةِ الطَّرِيقِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah said: 'Beware of stopping to rest and praying in the middle of the road, for it is the refuge of snakes and carnivorous animals, and beware of relieving yourselves in the middle of the road, for this is an act that provokes curses.'\"",
+        "heading": "Chapter: Prohibition of relieving oneself in the middle of the road",
+        "narrator": "It was narrated that Jabir bin 'Abdullah said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 329",
+      "inBookRef": "Book 1, Hadith 63",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46463,
+      "hadithNumber": "330",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا عَمْرُو بْنُ خَالِدٍ، حَدَّثَنَا ابْنُ لَهِيعَةَ، عَنْ قُرَّةَ، عَنِ ابْنِ شِهَابٍ، عَنْ سَالِمٍ، عَنْ أَبِيهِ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ نَهَى أَنْ يُصَلَّى عَلَى قَارِعَةِ الطَّرِيقِ أَوْ يُضْرَبَ الْخَلاَءُ عَلَيْهَا أَوْ يُبَالَ فِيهَا ‏.‏",
+        "heading": "باب النَّهْىِ عَنِ الْخَلاَءِ عَلَى قَارِعَةِ الطَّرِيقِ"
+      },
+      "english": {
+        "hadith": "The Prophet forbade praying in the middle of the road, or defecating there, or urinating.",
+        "heading": "Chapter: Prohibition of relieving oneself in the middle of the road",
+        "narrator": "Salim narrated from his father that:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 330",
+      "inBookRef": "Book 1, Hadith 64",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46464,
+      "hadithNumber": "331",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا إِسْمَاعِيلُ ابْنُ عُلَيَّةَ، عَنْ مُحَمَّدِ بْنِ عَمْرٍو، عَنْ أَبِي سَلَمَةَ، عَنِ الْمُغِيرَةِ بْنِ شُعْبَةَ، قَالَ كَانَ النَّبِيُّ ـ صلى الله عليه وسلم ـ إِذَا ذَهَبَ الْمَذْهَبَ أَبْعَدَ ‏.‏",
+        "heading": "باب التَّبَاعُدِ لِلْبَرَازِ فِي الْفَضَاءِ"
+      },
+      "english": {
+        "hadith": "\"Whenever the Prophet went to relieve himself, he would go far away.\"",
+        "heading": "Chapter: Distancing oneself for defecating outside",
+        "narrator": "It was narrated that Mugirah bin Shu'bah said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 331",
+      "inBookRef": "Book 1, Hadith 65",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46465,
+      "hadithNumber": "332",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ نُمَيْرٍ، حَدَّثَنَا عُمَرُ بْنُ عُبَيْدٍ، عَنْ عُمَرَ بْنِ الْمُثَنَّى، عَنْ عَطَاءٍ الْخُرَاسَانِيِّ، عَنْ أَنَسٍ، قَالَ كُنْتُ مَعَ النَّبِيِّ ـ صلى الله عليه وسلم ـ فِي سَفَرٍ فَتَنَحَّى لِحَاجَتِهِ ثُمَّ جَاءَ فَدَعَا بِوَضُوءٍ فَتَوَضَّأَ ‏.‏",
+        "heading": "باب التَّبَاعُدِ لِلْبَرَازِ فِي الْفَضَاءِ"
+      },
+      "english": {
+        "hadith": "\"I was with the Prophet on a journey. He went away to relieve himself, then he came and called for water and performed ablution.\"",
+        "heading": "Chapter: Distancing oneself for defecating outside",
+        "narrator": "It was narrated that Anas said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 332",
+      "inBookRef": "Book 1, Hadith 66",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46466,
+      "hadithNumber": "333",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا يَعْقُوبُ بْنُ حُمَيْدِ بْنِ كَاسِبٍ، حَدَّثَنَا يَحْيَى بْنُ سُلَيْمٍ، عَنِ ابْنِ خُثَيْمٍ، عَنْ يُونُسَ بْنِ خَبَّابٍ، عَنْ يَعْلَى بْنِ مُرَّةَ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ كَانَ إِذَا ذَهَبَ إِلَى الْغَائِطِ أَبْعَدَ ‏.‏",
+        "heading": "باب التَّبَاعُدِ لِلْبَرَازِ فِي الْفَضَاءِ"
+      },
+      "english": {
+        "hadith": "When the Prophet went to relieve himself, he would go far away.",
+        "heading": "Chapter: Distancing oneself for defecating outside",
+        "narrator": "It was narrated from Ya'la bin Murrah that:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 333",
+      "inBookRef": "Book 1, Hadith 67",
+      "gradeArabic": ""
+    },
+    {
+      "id": 24688,
+      "hadithNumber": "334",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَمُحَمَّدُ بْنُ بَشَّارٍ، قَالاَ حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ الْقَطَّانُ، عَنْ أَبِي جَعْفَرٍ الْخَطْمِيِّ، - قَالَ أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ وَاسْمُهُ عُمَيْرُ بْنُ يَزِيدَ - عَنْ عُمَارَةَ بْنِ خُزَيْمَةَ، وَالْحَارِثِ بْنِ فُضَيْلٍ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ أَبِي قُرَادٍ، قَالَ حَجَجْتُ مَعَ النَّبِيِّ ـ صلى الله عليه وسلم ـ فَذَهَبَ لِحَاجَتِهِ فَأَبْعَدَ ‏.‏",
+        "heading": "باب التَّبَاعُدِ لِلْبَرَازِ فِي الْفَضَاءِ"
+      },
+      "english": {
+        "hadith": "\"I went for Hajj with the Prophet and he went far away to relieve himself.\"",
+        "heading": "Chapter: Distancing oneself for defecating outside",
+        "narrator": "It was narrated that 'Abdur-Rahman bin Abu Qurad said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 334",
+      "inBookRef": "Book 1, Hadith 68",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46467,
+      "hadithNumber": "335",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عُبَيْدُ اللَّهِ بْنُ مُوسَى، أَنْبَأَنَا إِسْمَاعِيلُ بْنُ عَبْدِ الْمَلِكِ، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرٍ، قَالَ خَرَجْنَا مَعَ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ فِي سَفَرٍ وَكَانَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ لاَ يَأْتِي الْبَرَازَ حَتَّى يَتَغَيَّبَ فَلاَ يُرَى ‏.‏",
+        "heading": "باب التَّبَاعُدِ لِلْبَرَازِ فِي الْفَضَاءِ"
+      },
+      "english": {
+        "hadith": "\"We went out on a journey with the Messenger of Allah, and the Messenger of Allah would not relieve himself until he had disappeared and could not be seen by anyone.\"",
+        "heading": "Chapter: Distancing oneself for defecating outside",
+        "narrator": "It was narrated that Jabir said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 335",
+      "inBookRef": "Book 1, Hadith 69",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46468,
+      "hadithNumber": "336",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا الْعَبَّاسُ بْنُ عَبْدِ الْعَظِيمِ الْعَنْبَرِيُّ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ كَثِيرِ بْنِ جَعْفَرٍ، حَدَّثَنَا كَثِيرُ بْنُ عَبْدِ اللَّهِ الْمُزَنِيُّ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، عَنْ بِلاَلِ بْنِ الْحَارِثِ الْمُزَنِيِّ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ كَانَ إِذَا أَرَادَ الْحَاجَةَ أَبْعَدَ ‏.‏",
+        "heading": "باب التَّبَاعُدِ لِلْبَرَازِ فِي الْفَضَاءِ"
+      },
+      "english": {
+        "hadith": "When the Messenger of Allah wanted to relieve himself, he would go far away.",
+        "heading": "Chapter: Distancing oneself for defecating outside",
+        "narrator": "It was narrated from Bilal bin Al-Harith Al-Muzani that:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 336",
+      "inBookRef": "Book 1, Hadith 70",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46469,
+      "hadithNumber": "337",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا عَبْدُ الْمَلِكِ بْنُ الصَّبَّاحِ، حَدَّثَنَا ثَوْرُ بْنُ يَزِيدَ، عَنْ حُصَيْنٍ الْحِمْيَرِيِّ، عَنْ أَبِي سَعِيدِ الْخَيْرِ، عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ مَنِ اسْتَجْمَرَ فَلْيُوتِرْ مَنْ فَعَلَ ذَلِكَ فَقَدْ أَحْسَنَ وَمَنْ لاَ فَلاَ حَرَجَ وَمَنْ تَخَلَّلَ فَلْيَلْفِظْ وَمَنْ لاَكَ فَلْيَبْتَلِعْ مَنْ فَعَلَ ذَلِكَ فَقَدْ أَحْسَنَ وَمَنْ لاَ فَلاَ حَرَجَ وَمَنْ أَتَى الْخَلاَءَ فَلْيَسْتَتِرْ فَإِنْ لَمْ يَجِدْ إِلاَّ كَثِيبًا مِنْ رَمْلٍ فَلْيَمْدُدْهُ عَلَيْهِ فَإِنَّ الشَّيْطَانَ يَلْعَبُ بِمَقَاعِدِ ابْنِ آدَمَ مَنْ فَعَلَ فَقَدْ أَحْسَنَ وَمَنْ لاَ فَلاَ حَرَجَ ‏\" ‏ ‏.‏",
+        "heading": "باب الاِرْتِيَادِ لِلْغَائِطِ وَالْبَوْلِ"
+      },
+      "english": {
+        "hadith": "The Prophet said: \"Whoever uses stones to clean himself, let him use an odd number of stones. Whoever does that has done well, and whoever does not, there is no harm in it. Whoever uses a tooth stick should spit out (whatever he removes) and whoever removes (the particle of food) by dislodging it with his tongue should swallow it. Whoever does that has done well, and whoever does not, tere is no harm in it. Whoever goes to the toilet should conceal himself, and if he cannot find anything except a pile of sand (behind which to conceal himself), then he should use that, for the Shaitan plays with the backside of the son of Adam. Whoever does that has done well, and whoever does not, there is no harm in it.\"",
+        "heading": "Chapter: Looking for a place to defecate or urinate",
+        "narrator": "It was narrated from Abu Hurairah that:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 337",
+      "inBookRef": "Book 1, Hadith 71",
+      "gradeArabic": ""
+    },
+    {
+      "id": 24692,
+      "hadithNumber": "338",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ عُمَرَ، حَدَّثَنَا عَبْدُ الْمَلِكِ بْنُ الصَّبَّاحِ، بِإِسْنَادِهِ نَحْوَهُ وَزَادَ فِيهِ ‏\"‏ وَمَنِ اكْتَحَلَ فَلْيُوتِرْ مَنْ فَعَلَ فَقَدْ أَحْسَنَ وَمَنْ لاَ فَلاَ حَرَجَ وَمَنْ لاَكَ فَلْيَبْتَلِعْ ‏\"‏ ‏.‏",
+        "heading": "باب الاِرْتِيَادِ لِلْغَائِطِ وَالْبَوْلِ"
+      },
+      "english": {
+        "hadith": "\"Whoever applies kohl to his eyes, let him add it an odd number of times. Whoever does that has done well, and whoever does not, there is no harm in it. And whoever dislodges (a particle of food from between the teeth) by dislodging it with his tongue, let him swallow it.\"",
+        "heading": "Chapter: Looking for a place to defecate or urinate",
+        "narrator": "A similar report was narrated by 'Abdul-Malik bin As-Sabbah with a similar chain, with the additional words:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 338",
+      "inBookRef": "Book 1, Hadith 72",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46470,
+      "hadithNumber": "339",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، عَنِ الأَعْمَشِ، عَنِ الْمِنْهَالِ بْنِ عَمْرٍو، عَنْ يَعْلَى بْنِ مُرَّةَ، عَنْ أَبِيهِ، قَالَ كُنْتُ مَعَ النَّبِيِّ ـ صلى الله عليه وسلم ـ فِي سَفَرٍ فَأَرَادَ أَنْ يَقْضِيَ حَاجَتَهُ فَقَالَ لِي ‏ \"‏ ائْتِ تِلْكَ الأَشَاءَتَيْنِ ‏\"‏ ‏.‏ - قَالَ وَكِيعٌ يَعْنِي النَّخْلَ الصِّغَارَ ‏.‏ قَالَ أَبُو بَكْرٍ الْقِصَارَ - ‏\"‏ فَقُلْ لَهُمَا إِنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَأْمُرُكُمَا أَنْ تَجْتَمِعَا ‏\"‏ ‏.‏ فَاجْتَمَعَتَا فَاسْتَتَرَ بِهِمَا فَقَضَى حَاجَتَهُ ثُمَّ قَالَ لِي ‏\"‏ ائْتِهِمَا فَقُلْ لَهُمَا لِتَرْجِعْ كُلُّ وَاحِدَةٍ مِنْكُمَا إِلَى مَكَانِهَا ‏\"‏ ‏.‏ فَقُلْتُ لَهُمَا فَرَجَعَتَا ‏.‏",
+        "heading": "باب الاِرْتِيَادِ لِلْغَائِطِ وَالْبَوْلِ"
+      },
+      "english": {
+        "hadith": "\"I was with the Prophet on a journey, and he wanted to relieve himself. He said to me: 'Go to those two small date-palm trees and tell them: \"The Messenger of Allah orders you to come together.'\" So they came together and he concealed himself behind them, and relieved himself. Then he said to me: 'Go to them and tell them: \"Go back, each one of you, to your places.'\" So I said that to them and they went back.\"",
+        "heading": "Chapter: Looking for a place to defecate or urinate",
+        "narrator": "It was narrated from Ya'la bin Murrah that his father said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 339",
+      "inBookRef": "Book 1, Hadith 73",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46471,
+      "hadithNumber": "340",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا أَبُو النُّعْمَانِ، حَدَّثَنَا مَهْدِيُّ بْنُ مَيْمُونٍ، حَدَّثَنَا مُحَمَّدُ بْنُ أَبِي يَعْقُوبَ، عَنِ الْحَسَنِ بْنِ سَعْدٍ، عَنْ عَبْدِ اللَّهِ بْنِ جَعْفَرٍ، قَالَ كَانَ أَحَبَّ مَا اسْتَتَرَ بِهِ النَّبِيُّ ـ صلى الله عليه وسلم ـ لِحَاجَتِهِ هَدَفٌ أَوْ حَائِشُ نَخْلٍ ‏.‏",
+        "heading": "باب الاِرْتِيَادِ لِلْغَائِطِ وَالْبَوْلِ"
+      },
+      "english": {
+        "hadith": "\"The thing that the Prophet most liked to conceal himself behind when relieving himself was a hillock or a stand of date-palm trees.\"",
+        "heading": "Chapter: Looking for a place to defecate or urinate",
+        "narrator": "It was narrated that 'Abdullah bin Ja'far said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 340",
+      "inBookRef": "Book 1, Hadith 74",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46472,
+      "hadithNumber": "341",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَقِيلِ بْنِ خُوَيْلِدٍ، حَدَّثَنِي حَفْصُ بْنُ عَبْدِ اللَّهِ، حَدَّثَنِي إِبْرَاهِيمُ بْنُ طَهْمَانَ، عَنْ مُحَمَّدِ بْنِ ذَكْوَانَ، عَنْ يَعْلَى بْنِ حَكِيمٍ، عَنْ سَعِيدِ بْنِ جُبَيْرٍ، عَنِ ابْنِ عَبَّاسٍ، قَالَ عَدَلَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ إِلَى الشِّعْبِ فَبَالَ حَتَّى أَنِّي آوِي لَهُ مِنْ فَكِّ وَرِكَيْهِ حِينَ بَالَ ‏.‏",
+        "heading": "باب الاِرْتِيَادِ لِلْغَائِطِ وَالْبَوْلِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah turned towards a mountain pass and urinated, until I took pity on him because of the way he parted his legs when he urinated.\"",
+        "heading": "Chapter: Looking for a place to defecate or urinate",
+        "narrator": "It was narrated that Ibn 'Abbas said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 341",
+      "inBookRef": "Book 1, Hadith 75",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46473,
+      "hadithNumber": "342",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ رَجَاءٍ، أَنْبَأَنَا عِكْرِمَةُ بْنُ عَمَّارٍ، عَنْ يَحْيَى بْنِ أَبِي كَثِيرٍ، عَنْ هِلاَلِ بْنِ عِيَاضٍ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ لاَ يَتَنَاجَى اثْنَانِ عَلَى غَائِطِهِمَا يَنْظُرُ كُلُّ وَاحِدٍ مِنْهُمَا إِلَى عَوْرَةِ صَاحِبِهِ فَإِنَّ اللَّهَ عَزَّ وَجَلَّ يَمْقُتُ عَلَى ذَلِكَ ‏\" ‏ ‏.‏ حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا سَلْمُ بْنُ إِبْرَاهِيمَ الْوَرَّاقُ، حَدَّثَنَا عِكْرِمَةُ، عَنْ يَحْيَى بْنِ أَبِي كَثِيرٍ، عَنْ عِيَاضِ بْنِ هِلاَلٍ، ‏.‏ قَالَ مُحَمَّدُ بْنُ يَحْيَى هُوَ الصَّوَابُ ‏. ‏ حَدَّثَنَا مُحَمَّدُ بْنُ حُمَيْدٍ، حَدَّثَنَا عَلِيُّ بْنُ أَبِي بَكْرٍ، عَنْ سُفْيَانَ الثَّوْرِيِّ، عَنْ عِكْرِمَةَ بْنِ عَمَّارٍ، عَنْ يَحْيَى بْنِ أَبِي كَثِيرٍ، عَنْ عِيَاضِ بْنِ عَبْدِ اللَّهِ، نَحْوَهُ ‏.‏",
+        "heading": "باب النَّهْىِ عَنْ الاِجْتِمَاعِ، عَلَى الْخَلاَءِ وَالْحَدِيثِ عِنْدَهُ"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah said: \"No two people should converse while relieving themselves, each of them looking at the private parts of the other, for Allah, the Mighty and Sublime, hates that.\" (Da'if) Other chains with similar wording.",
+        "heading": "Chapter: The prohibition of gathering or talking at the toilet",
+        "narrator": "It was narrated from Abu Sa`eed al-Khudri that:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 342",
+      "inBookRef": "Book 1, Hadith 76",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46474,
+      "hadithNumber": "343",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ رُمْحٍ، أَنْبَأَنَا اللَّيْثُ بْنُ سَعْدٍ، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرٍ، عَنْ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ أَنَّهُ نَهَى عَنْ أَنْ يُبَالَ فِي الْمَاءِ الرَّاكِدِ ‏.‏",
+        "heading": "باب النَّهْىِ عَنِ الْبَوْلِ فِي الْمَاءِ الرَّاكِدِ"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah forbade urinating into standing water.",
+        "heading": "Chapter: The prohibition of urinating into standing water",
+        "narrator": "It was narrated from Jabir that:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 343",
+      "inBookRef": "Book 1, Hadith 77",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46475,
+      "hadithNumber": "344",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَبُو خَالِدٍ الأَحْمَرُ، عَنِ ابْنِ عَجْلاَنَ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ لاَ يَبُولَنَّ أَحَدُكُمْ فِي الْمَاءِ الرَّاكِدِ ‏\"‏ ‏.‏",
+        "heading": "باب النَّهْىِ عَنِ الْبَوْلِ فِي الْمَاءِ الرَّاكِدِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah said: 'No one among you should urinate into standing water.'\"",
+        "heading": "Chapter: The prohibition of urinating into standing water",
+        "narrator": "It was narrated that Abu Hurairah said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 344",
+      "inBookRef": "Book 1, Hadith 78",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46476,
+      "hadithNumber": "345",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا مُحَمَّدُ بْنُ الْمُبَارَكِ، حَدَّثَنَا يَحْيَى بْنُ حَمْزَةَ، حَدَّثَنَا ابْنُ أَبِي فَرْوَةَ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ لاَ يَبُولَنَّ أَحَدُكُمْ فِي الْمَاءِ النَّاقِعِ ‏\"‏ ‏.‏",
+        "heading": "باب النَّهْىِ عَنِ الْبَوْلِ فِي الْمَاءِ الرَّاكِدِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah said: 'No one among you should urinate into standing water.'\"",
+        "heading": "Chapter: The prohibition of urinating into standing water",
+        "narrator": "It was narrated that Ibn 'Umar said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 345",
+      "inBookRef": "Book 1, Hadith 79",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46477,
+      "hadithNumber": "346",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، عَنِ الأَعْمَشِ، عَنْ زَيْدِ بْنِ وَهْبٍ، عَنْ عَبْدِ الرَّحْمَنِ ابْنِ حَسَنَةَ، قَالَ خَرَجَ عَلَيْنَا رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ وَفِي يَدِهِ الدَّرَقَةُ فَوَضَعَهَا ثُمَّ جَلَسَ فَبَالَ إِلَيْهَا فَقَالَ بَعْضُهُمُ انْظُرُوا إِلَيْهِ يَبُولُ كَمَا تَبُولُ الْمَرْأَةُ ‏.‏ فَسَمِعَهُ النَّبِيُّ ـ صلى الله عليه وسلم ـ فَقَالَ ‏ \"‏ وَيْحَكَ أَمَا عَلِمْتَ مَا أَصَابَ صَاحِبَ بَنِي إِسْرَائِيلَ كَانُوا إِذَا أَصَابَهُمُ الْبَوْلُ قَرَضُوهُ بِالْمَقَارِيضِ فَنَهَاهُمْ عَنْ ذَلِكَ فَعُذِّبَ فِي قَبْرِهِ ‏\" ‏ ‏.‏ قَالَ أَبُو الْحَسَنِ بْنُ سَلَمَةَ حَدَّثَنَا أَبُو حَاتِمٍ، حَدَّثَنَا عُبَيْدُ اللَّهِ بْنُ مُوسَى، أَنْبَأَنَا الأَعْمَشُ، فَذَكَرَ نَحْوَهُ ‏.‏",
+        "heading": "باب التَّشْدِيدِ فِي الْبَوْلِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah came out to us holding a small shield in his hand. He put it down, then he sat down and urinated towards it. Some of the people said: 'Look at him, he urinates like a woman!' The Prophet heard that and said: 'Woe to you! Do you not know what happened to one of the children of Israel? If any urine touched any part of their clothes, they would cut that out with scissors. He told them not to do that, so he was tormented in his grave.'\" (Da'if) Another chain with similar wording.",
+        "heading": "Chapter: Strictness concerning urination",
+        "narrator": "It was narrated that `Abdur-Rahman bin Hasanah said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 346",
+      "inBookRef": "Book 1, Hadith 80",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46478,
+      "hadithNumber": "347",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، وَوَكِيعٌ، عَنِ الأَعْمَشِ، عَنْ مُجَاهِدٍ، عَنْ طَاوُسٍ، عَنِ ابْنِ عَبَّاسٍ، قَالَ مَرَّ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ بِقَبْرَيْنِ جَدِيدَيْنِ فَقَالَ ‏ \"‏ إِنَّهُمَا لَيُعَذَّبَانِ وَمَا يُعَذَّبَانِ فِي كَبِيرٍ أَمَّا أَحَدُهُمَا فَكَانَ لاَ يَسْتَنْزِهُ مِنْ بَوْلِهِ وَأَمَّا الآخَرُ فَكَانَ يَمْشِي بِالنَّمِيمَةِ ‏\"‏ ‏.‏",
+        "heading": "باب التَّشْدِيدِ فِي الْبَوْلِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah passed by two new graves, and he said: 'They are being punished, but they are not being punished for anything major. One of them was heedless about preventing urine from getting on his clothes, and the other used to walk about spreading malicious gossip.'\"",
+        "heading": "Chapter: Strictness concerning urination",
+        "narrator": "It was narrated that Ibn 'Abbas said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 347",
+      "inBookRef": "Book 1, Hadith 81",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46479,
+      "hadithNumber": "348",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَفَّانُ، حَدَّثَنَا أَبُو عَوَانَةَ، عَنِ الأَعْمَشِ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ أَكْثَرُ عَذَابِ الْقَبْرِ مِنَ الْبَوْلِ ‏\"‏ ‏.‏",
+        "heading": "باب التَّشْدِيدِ فِي الْبَوْلِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah said: 'Most of the torment of the grave is because of urine.'\"",
+        "heading": "Chapter: Strictness concerning urination",
+        "narrator": "It was narrated that Abu Hurairah said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 348",
+      "inBookRef": "Book 1, Hadith 82",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46480,
+      "hadithNumber": "349",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا الأَسْوَدُ بْنُ شَيْبَانَ، حَدَّثَنِي بَحْرُ بْنُ مَرَّارٍ، عَنْ جَدِّهِ أَبِي بَكْرَةَ، قَالَ مَرَّ النَّبِيُّ ـ صلى الله عليه وسلم ـ بِقَبْرَيْنِ فَقَالَ ‏ \"‏ إِنَّهُمَا لَيُعَذَّبَانِ وَمَا يُعَذَّبَانِ فِي كَبِيرٍ أَمَّا أَحَدُهُمَا فَيُعَذَّبُ فِي الْبَوْلِ وَأَمَّا الآخَرُ فَيُعَذَّبُ فِي الْغِيبَةِ ‏\"‏ ‏.‏",
+        "heading": "باب التَّشْدِيدِ فِي الْبَوْلِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah passed by two graves, and he said: 'They are being punished but they are not being punished for anything major. One of them is being punished because of urine, and the other is being punished because of backbiting.'\"",
+        "heading": "Chapter: Strictness concerning urination",
+        "narrator": "Bahr bin Marrar narrated that his grandfather Abu Bakrah said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 349",
+      "inBookRef": "Book 1, Hadith 83",
+      "gradeArabic": ""
+    },
+    {
+      "id": 24704,
+      "hadithNumber": "350",
+      "chapterId": "1",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا إِسْمَاعِيلُ بْنُ مُحَمَّدٍ الطَّلْحِيُّ، وَأَحْمَدُ بْنُ سَعِيدٍ الدَّارِمِيُّ، قَالاَ حَدَّثَنَا رَوْحُ بْنُ عُبَادَةَ، عَنْ سَعِيدٍ، عَنْ قَتَادَةَ، عَنِ الْحَسَنِ، عَنْ حُضَيْنِ بْنِ الْمُنْذِرِ بْنِ الْحَارِثِ بْنِ وَعْلَةَ أَبِي سَاسَانَ الرَّقَاشِيِّ، عَنِ الْمُهَاجِرِ بْنِ قُنْفُذِ بْنِ عُمَيْرِ بْنِ جُدْعَانَ، قَالَ أَتَيْتُ النَّبِيَّ ـ صلى الله عليه وسلم ـ وَهُوَ يَتَوَضَّأُ فَسَلَّمْتُ عَلَيْهِ فَلَمْ يَرُدَّ عَلَىَّ السَّلاَمَ فَلَمَّا فَرَغَ مِنْ وُضُوئِهِ قَالَ ‏ \"‏ إِنَّهُ لَمْ يَمْنَعْنِي مِنْ أَنْ أَرُدَّ عَلَيْكَ إِلاَّ أَنِّي كُنْتُ عَلَى غَيْرِ وُضُوءٍ ‏\" ‏ ‏.‏\nقَالَ أَبُو الْحَسَنِ بْنُ سَلَمَةَ حَدَّثَنَا أَبُو حَاتِمٍ، حَدَّثَنَا الأَنْصَارِيُّ، عَنْ سَعِيدِ بْنِ أَبِي عَرُوبَةَ، فَذَكَرَ نَحْوَهُ ‏.‏",
+        "heading": "باب الرَّجُلِ يُسَلَّمُ عَلَيْهِ وَهُوَ يَبُولُ"
+      },
+      "english": {
+        "hadith": "\"I came to the Prophet when he was performing ablution and greeted him with the Salam, but he did not return (the greeting). When he had finished his ablution he said: 'Nothing prevented me from returning your greeting but the fact that I need to have ablution.'\" (Da'if) Another chain with similar wording.",
+        "heading": "Chapter: A man who is greeted while he is urinating",
+        "narrator": "It was narrated that Muhajir bin Qunfudh bin (Umair) bin Jud'an said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الطهارة وسننها",
+        "english": "The Book of Purification and its Sunnah"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 350",
+      "inBookRef": "Book 1, Hadith 84",
+      "gradeArabic": ""
+    }
+  ]
+}

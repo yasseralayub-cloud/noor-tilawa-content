@@ -1,0 +1,1265 @@
+{
+  "book": {
+    "slug": "ibnmajah",
+    "name": "Sunan Ibn Majah",
+    "arabicName": "سنن ابن ماجه",
+    "languagePair": "arabic_english",
+    "hadithCount": 4345
+  },
+  "page": 22,
+  "perPage": 50,
+  "total": 4345,
+  "totalPages": 87,
+  "hadiths": [
+    {
+      "id": 47109,
+      "hadithNumber": "1051",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا مُحَمَّدُ بْنُ بِشْرٍ، حَدَّثَنَا عَمْرُو بْنُ كَثِيرٍ، حَدَّثَنَا ابْنُ كَيْسَانَ، عَنْ أَبِيهِ، قَالَ رَأَيْتُ النَّبِيَّ ـ صلى الله عليه وسلم ـ يُصَلِّي الظُّهْرَ وَالْعَصْرَ فِي ثَوْبٍ وَاحِدٍ مُتَلَبِّبًا بِهِ ‏.‏",
+        "heading": "باب الصَّلاَةِ فِي الثَّوْبِ الْوَاحِدِ"
+      },
+      "english": {
+        "hadith": "“I saw the Prophet (ﷺ) performing the Zuhr and the ‘Asr in a single garment, wrapping it around his chest.”",
+        "heading": "Chapter: Prayer in a single garment",
+        "narrator": "Ibn Kaisan narrated that his father said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1051",
+      "inBookRef": "Book 5, Hadith 249",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47110,
+      "hadithNumber": "1052",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، عَنِ الأَعْمَشِ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِذَا قَرَأَ ابْنُ آدَمَ السَّجْدَةَ فَسَجَدَ اعْتَزَلَ الشَّيْطَانُ يَبْكِي يَقُولُ يَا وَيْلَهُ أُمِرَ ابْنُ آدَمَ بِالسُّجُودِ فَسَجَدَ فَلَهُ الْجَنَّةُ وَأُمِرْتُ بِالسُّجُودِ فَأَبَيْتُ فَلِيَ النَّارُ ‏\"‏ ‏.‏",
+        "heading": "باب سُجُودِ الْقُرْآنِ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) said: ‘When a son of Adam recites a Sajdah* and prostrates, Satan withdraws weeping, saying: ‘Woe is me! The son of Adam was commanded to prostrate and he prostrated, and Paradise will be his; I was commanded to prostrate and I refused, so I am doomed to Hell.’”\n* An Ayah indicating prostration.",
+        "heading": "Chapter: Prostrations for reading the Qur’an",
+        "narrator": "It was narrated that Abu Hurairah said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1052",
+      "inBookRef": "Book 5, Hadith 250",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47111,
+      "hadithNumber": "1053",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ خَلاَّدٍ الْبَاهِلِيُّ، حَدَّثَنَا مُحَمَّدُ بْنُ يَزِيدَ بْنِ خُنَيْسٍ، عَنِ الْحَسَنِ بْنِ مُحَمَّدِ بْنِ عُبَيْدِ اللَّهِ بْنِ أَبِي يَزِيدَ، قَالَ قَالَ لِي ابْنُ جُرَيْجٍ يَا حَسَنُ أَخْبَرَنِي جَدُّكَ، عُبَيْدُ اللَّهِ بْنُ أَبِي يَزِيدَ عَنِ ابْنِ عَبَّاسٍ، قَالَ كُنْتُ عِنْدَ النَّبِيِّ ـ صلى الله عليه وسلم ـ فَأَتَاهُ رَجُلٌ فَقَالَ إِنِّي رَأَيْتُ الْبَارِحَةَ فِيمَا يَرَى النَّائِمُ كَأَنِّي أُصَلِّي إِلَى أَصْلِ شَجَرَةٍ فَقَرَأْتُ السَّجْدَةَ فَسَجَدْتُ فَسَجَدَتِ الشَّجَرَةُ لِسُجُودِي فَسَمِعْتُهَا تَقُولُ اللَّهُمَّ احْطُطْ عَنِّي بِهَا وِزْرًا وَاكْتُبْ لِي بِهَا أَجْرًا وَاجْعَلْهَا لِي عِنْدَكَ ذُخْرًا.‏\nقَالَ ابْنُ عَبَّاسٍ فَرَأَيْتُ النَّبِيَّ ـ صلى الله عليه وسلم ـ قَرَأَ السَّجْدَةَ فَسَجَدَ فَسَمِعْتُهُ يَقُولُ فِي سُجُودِهِ مِثْلَ الَّذِي أَخْبَرَهُ الرَّجُلُ عَنْ قَوْلِ الشَّجَرَةِ.‏",
+        "heading": "باب سُجُودِ الْقُرْآنِ"
+      },
+      "english": {
+        "hadith": "“I was with the Prophet (ﷺ), and a man came to him and said: ‘Last night while I was sleeping, I saw that I was praying towards the base of a tree. I recited (an Ayah of) prostration and prostrated, and the tree prostrated when I did, and I heard it saying: Allahummah-tut anni biha wizran, waktub li biha ajran, waj’al-ha li ‘indaka dhukhran (O Allah, reduce my burden of sin thereby, reward me for it and store it for me with You).’ Ibn ‘Abbas said: “I saw the Prophet (ﷺ) recite (an Ayah of) prostration and then prostrate, and I heard him saying in his prostration something like that which the man had told him the tree said.”",
+        "heading": "Chapter: Prostrations for reading the Qur’an",
+        "narrator": "It was narrated that Ibn ‘Abbas said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1053",
+      "inBookRef": "Book 5, Hadith 251",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47112,
+      "hadithNumber": "1054",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ عَمْرٍو الأَنْصَارِيُّ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ الأُمَوِيُّ، عَنِ ابْنِ جُرَيْجٍ، عَنْ مُوسَى بْنِ عُقْبَةَ، عَنْ عَبْدِ اللَّهِ بْنِ الْفَضْلِ، عَنِ الأَعْرَجِ، عَنِ ابْنِ أَبِي رَافِعٍ، عَنْ عَلِيٍّ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ كَانَ إِذَا سَجَدَ قَالَ ‏ \"‏ اللَّهُمَّ لَكَ سَجَدْتُ وَبِكَ آمَنْتُ وَلَكَ أَسْلَمْتُ أَنْتَ رَبِّي سَجَدَ وَجْهِي لِلَّذِي شَقَّ سَمْعَهُ وَبَصَرَهُ تَبَارَكَ اللَّهُ أَحْسَنُ الْخَالِقِينَ ‏\"‏ ‏.‏",
+        "heading": "باب سُجُودِ الْقُرْآنِ"
+      },
+      "english": {
+        "hadith": "“Allahumma laka sajadtu, wa bika amantu, wa laka aslamtu, Anta rabbi, sajada wajhi lilladhi shaqqa sam’ahu wa basarahu, tabarak Allah ahsanul-khaliqin (O Allah, to You I have prostrated, and in You I have believed, and to You I have submitted. You are my Lord; my face has prostrated to the One Who gave it hearing and sight. Blessed is Allah the best of Creators).”",
+        "heading": "Chapter: Prostrations for reading the Qur’an",
+        "narrator": "It was narrated from ‘Ali that whenever the Prophet (ﷺ) prostrated he would say:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1054",
+      "inBookRef": "Book 5, Hadith 252",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47113,
+      "hadithNumber": "1055",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا حَرْمَلَةُ بْنُ يَحْيَى الْمِصْرِيُّ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ وَهْبٍ، أَخْبَرَنِي عَمْرُو بْنُ الْحَارِثِ، عَنِ ابْنِ أَبِي هِلاَلٍ، عَنْ عُمَرَ الدِّمَشْقِيِّ، عَنْ أُمِّ الدَّرْدَاءِ، قَالَتْ حَدَّثَنِي أَبُو الدَّرْدَاءِ، أَنَّهُ سَجَدَ مَعَ النَّبِيِّ ـ صلى الله عليه وسلم ـ إِحْدَى عَشْرَةَ سَجْدَةً مِنْهُنَّ النَّجْمُ ‏.‏",
+        "heading": "باب عَدَدِ سُجُودِ الْقُرْآنِ"
+      },
+      "english": {
+        "hadith": "“Abu Darda’ told me that he did eleven prostrations* with the Prophet (ﷺ), including An-Najm.”\n*Eleven Ayaat of prostrations.",
+        "heading": "Chapter: The number of prostrations in the Qur’an",
+        "narrator": "It was narrated that Umm Darda’ said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1055",
+      "inBookRef": "Book 5, Hadith 253",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47114,
+      "hadithNumber": "1056",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا سُلَيْمَانُ بْنُ عَبْدِ الرَّحْمَنِ الدِّمَشْقِيُّ، حَدَّثَنَا عُثْمَانُ بْنُ فَائِدٍ، حَدَّثَنَا عَاصِمُ بْنُ رَجَاءِ بْنِ حَيْوَةَ، عَنِ الْمَهْدِيِّ بْنِ عَبْدِ الرَّحْمَنِ بْنِ عُيَيْنَةَ بْنِ خَاطِرٍ، قَالَ حَدَّثَتْنِي عَمَّتِي أُمُّ الدَّرْدَاءِ، عَنْ أَبِي الدَّرْدَاءِ، قَالَ سَجَدْتُ مَعَ النَّبِيِّ ـ صلى الله عليه وسلم ـ إِحْدَى عَشْرَةَ سَجْدَةً لَيْسَ فِيهَا مِنَ الْمُفَصَّلِ شَىْءٌ الأَعْرَافُ وَالرَّعْدُ وَالنَّحْلُ وَبَنِي إِسْرَائِيلَ وَمَرْيَمُ وَالْحَجُّ وَسَجْدَةُ الْفُرْقَانِ وَسُلَيْمَانُ سُورَةُ النَّمْلِ وَالسَّجْدَةُ وَفِي ص وَسَجْدَةُ الْحَوَامِيمِ ‏.‏",
+        "heading": "باب عَدَدِ سُجُودِ الْقُرْآنِ"
+      },
+      "english": {
+        "hadith": "“I performed eleven prostrations with the Prophet (ﷺ) of which there were none in the Mufassal. Al-A’raf, Ar-Ra’d, An-Nahl, Bani Isra’il, Maryam, Al-Hajj, the prostration in Al-Furqan, Surat An-Naml (mentioning) Sulaiman, As- Sajdah, Sad, and the Ha-Mim Surah.”",
+        "heading": "Chapter: The number of prostrations in the Qur’an",
+        "narrator": "It was narrated that Abu Darda’ said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1056",
+      "inBookRef": "Book 5, Hadith 254",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25411,
+      "hadithNumber": "1057",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا ابْنُ أَبِي مَرْيَمَ، عَنْ نَافِعِ بْنِ يَزِيدَ، حَدَّثَنَا الْحَارِثُ بْنُ سَعِيدٍ الْعُتَقِيُّ، عَنْ عَبْدِ اللَّهِ بْنِ مُنَيْنٍ، - مِنْ بَنِي عَبْدِ كِلاَلٍ - عَنْ عَمْرِو بْنِ الْعَاصِ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ أَقْرَأَهُ خَمْسَ عَشْرَةَ سَجْدَةً فِي الْقُرْآنِ مِنْهَا ثَلاَثٌ فِي الْمُفَصَّلِ وَفِي الْحَجِّ سَجْدَتَيْنِ ‏.‏",
+        "heading": "باب عَدَدِ سُجُودِ الْقُرْآنِ"
+      },
+      "english": {
+        "hadith": "It was narrated from ‘Amr bin ‘As that the Messenger of Allah (ﷺ) taught him fifteen prostrations in the Qur’an, including three in the Mufassal and two in Al-Hajj.",
+        "heading": "Chapter: The number of prostrations in the Qur’an",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1057",
+      "inBookRef": "Book 5, Hadith 255",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47115,
+      "hadithNumber": "1058",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ أَيُّوبَ بْنِ مُوسَى، عَنْ عَطَاءِ بْنِ مِينَاءَ، عَنْ أَبِي هُرَيْرَةَ، قَالَ سَجَدْنَا مَعَ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ فِي ‏‏{إِذَا السَّمَاءُ انْشَقَّتْ}‏ وَ ‏‏{اقْرَأْ بِاسْمِ رَبِّكَ}‏",
+        "heading": "باب عَدَدِ سُجُودِ الْقُرْآنِ"
+      },
+      "english": {
+        "hadith": "“We prostrated with the Messenger of Allah (ﷺ) in “When the heaven is split asunder” [84:1] and “Read! In the Name of your Lord.” [96:1]",
+        "heading": "Chapter: The number of prostrations in the Qur’an",
+        "narrator": "It was narrated that Abu Hurairah said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1058",
+      "inBookRef": "Book 5, Hadith 256",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47116,
+      "hadithNumber": "1059",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ أَبِي بَكْرِ بْنِ مُحَمَّدِ بْنِ عَمْرِو بْنِ حَزْمٍ، عَنْ عُمَرَ بْنِ عَبْدِ الْعَزِيزِ، عَنْ أَبِي بَكْرِ بْنِ عَبْدِ الرَّحْمَنِ بْنِ الْحَارِثِ بْنِ هِشَامٍ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ سَجَدَ فِي ‏‏{إِذَا السَّمَاءُ انْشَقَّتْ}‏.‏\nقَالَ أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ هَذَا الْحَدِيثُ مِنْ حَدِيثِ يَحْيَى بْنِ سَعِيدٍ مَا سَمِعْتُ أَحَدًا يَذْكُرُهُ غَيْرَهُ.‏",
+        "heading": "باب عَدَدِ سُجُودِ الْقُرْآنِ"
+      },
+      "english": {
+        "hadith": "\"This Hadith was narrated from Yahya bin Sa'eed; I did not hear it from anyone but him.\"",
+        "heading": "Chapter: The number of prostrations in the Qur’an",
+        "narrator": "It was narrated from Abu Hurairah that the Prophet (ﷺ) prostrated in “When the heaven is split asunder.” [84:1] Abu Bakr bin Abu Shaibah said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1059",
+      "inBookRef": "Book 5, Hadith 257",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47117,
+      "hadithNumber": "1060",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ نُمَيْرٍ، عَنْ عُبَيْدِ اللَّهِ بْنِ عُمَرَ، عَنْ سَعِيدِ بْنِ أَبِي سَعِيدٍ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَجُلاً، دَخَلَ الْمَسْجِدَ فَصَلَّى وَرَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ فِي نَاحِيَةٍ مِنَ الْمَسْجِدِ فَجَاءَ فَسَلَّمَ فَقَالَ ‏\"‏ وَعَلَيْكَ فَارْجِعْ فَصَلِّ فَإِنَّكَ لَمْ تُصَلِّ ‏\"‏ ‏.‏ فَرَجَعَ فَصَلَّى ثُمَّ جَاءَ فَسَلَّمَ عَلَى النَّبِيِّ ـ صلى الله عليه وسلم ـ فَقَالَ ‏\"‏ وَعَلَيْكَ فَارْجِعْ فَصَلِّ فَإِنَّكَ لَمْ تُصَلِّ بَعْدُ ‏\"‏ ‏.‏ قَالَ فِي الثَّالِثَةَ فَعَلِّمْنِي يَا رَسُولَ اللَّهِ ‏.‏ قَالَ ‏ \"‏إِذَا قُمْتَ إِلَى الصَّلاَةِ فَأَسْبِغِ الْوُضُوءَ ثُمَّ اسْتَقْبِلِ الْقِبْلَةَ وَكَبِّرْ، ثُمَّ اقْرَأْ مَا تَيَسَّرَ مَعَكَ مِنَ الْقُرْآنِ، ثُمَّ ارْكَعْ حَتَّى تَطْمَئِنَّ رَاكِعًا، ثُمَّ ارْفَعْ حَتَّى تَطْمَئِنَّ قَائِمًا، ثُمَّ اسْجُدْ حَتَّى تَطْمَئِنَّ سَاجِدًا، ثُمَّ ارْفَعْ رَأْسَكَ حَتَّى تَسْتَوِيَ قَاعِدًا، ثُمَّ افْعَلْ ذَلِكَ فِي صَلاَتِكَ كُلِّهَا\"‏ ‏.‏",
+        "heading": "باب إِتْمَامِ الصَّلاَةِ"
+      },
+      "english": {
+        "hadith": "“And also upon you. Go back and repeat your prayer, for you have not prayed.” So he went back and repeated his prayer, then he came and greeted the Prophet (ﷺ). He said: “And also upon you. Go back and repeat your prayer, for you have not prayed.” On the third occasion, the man said: “Teach me, O Messenger of Allah!” He said: “When you stand up to offer the prayer, perform ablution properly, then stand to face the prayer direction and say Allahu Akbar. Then recite whatever you can of Qur’an, and then bow until you can feel at ease bowing. Then stand up until you feel at ease standing, then prostrate until you feel at ease prostrating. Then raise your head until you are sitting up straight. Do that throughout your prayer.”",
+        "heading": "Chapter: Completing the Prayer",
+        "narrator": "It was narrated from Abu Hurairah that a man entered the mosque and performed prayer, and the Prophet (ﷺ) was in a corner of the mosque. The man came and greeted him, and he said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1060",
+      "inBookRef": "Book 5, Hadith 258",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47118,
+      "hadithNumber": "1061",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا أَبُو عَاصِمٍ، حَدَّثَنَا عَبْدُ الْحَمِيدِ بْنُ جَعْفَرٍ، حَدَّثَنَا مُحَمَّدُ بْنُ عَمْرِو بْنِ عَطَاءٍ، قَالَ سَمِعْتُ أَبَا حُمَيْدٍ السَّاعِدِيَّ، فِي عَشْرَةٍ مِنْ أَصْحَابِ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ فِيهِمْ أَبُو قَتَادَةَ فَقَالَ أَبُو حُمَيْدٍ أَنَا أَعْلَمُكُمْ بِصَلاَةِ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ ‏.‏ قَالُوا لِمَ فَوَاللَّهِ مَا كُنْتَ بِأَكْثَرِنَا لَهُ تَبَعَةً وَلاَ أَقْدَمَنَا لَهُ صُحْبَةً ‏.‏ قَالَ بَلَى ‏.‏ قَالُوا فَاعْرِضْ ‏.‏ قَالَ كَانَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ إِذَا قَامَ إِلَى الصَّلاَةِ كَبَّرَ ثُمَّ رَفَعَ يَدَيْهِ حَتَّى يُحَاذِيَ بِهِمَا مَنْكِبَيْهِ وَيَقِرَّ كُلُّ عُضْوٍ مِنْهُ فِي مَوْضِعِهِ ثُمَّ يَقْرَأُ ثُمَّ يُكَبِّرُ وَيَرْفَعُ يَدَيْهِ حَتَّى يُحَاذِيَ بِهِمَا مَنْكِبَيْهِ ثُمَّ يَرْكَعُ وَيَضَعُ رَاحَتَيْهِ عَلَى رُكْبَتَيْهِ مُعْتَمِدًا لاَ يَصُبُّ رَأْسَهُ وَلاَ يُقْنِعُ مُعْتَدِلاً ثُمَّ يَقُولُ ‏\"‏ سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ ‏\"‏ ‏.‏ وَيَرْفَعُ يَدَيْهِ حَتَّى يُحَاذِيَ بِهِمَا مَنْكِبَيْهِ حَتَّى يَقِرَّ كُلُّ عَظْمٍ إِلَى مَوْضِعِهِ ثُمَّ يَهْوِي إِلَى الأَرْضِ وَيُجَافِي يَدَيْهِ عَنْ جَنْبَيْهِ ثُمَّ يَرْفَعُ رَأْسَهُ وَيَثْنِي رِجْلَهُ الْيُسْرَى فَيَقْعُدُ عَلَيْهَا وَيَفْتَخُ أَصَابِعَ رِجْلَيْهِ إِذَا سَجَدَ ثُمَّ يَسْجُدُ ثُمَّ يُكَبِّرُ وَيَجْلِسُ عَلَى رِجْلِهِ الْيُسْرَى حَتَّى يَرْجِعَ كُلُّ عَظْمٍ مِنْهُ إِلَى مَوْضِعِهِ ثُمَّ يَقُومُ فَيَصْنَعُ فِي الرَّكْعَةِ الأُخْرَى مِثْلَ ذَلِكَ ثُمَّ إِذَا قَامَ مِنَ الرَّكْعَتَيْنِ رَفَعَ يَدَيْهِ حَتَّى يُحَاذِيَ بِهِمَا مَنْكِبَيْهِ كَمَا صَنَعَ عِنْدَ افْتِتَاحِ الصَّلاَةِ ثُمَّ يُصَلِّي بَقِيَّةَ صَلاَتِهِ هَكَذَا حَتَّى إِذَا كَانَتِ السَّجْدَةُ الَّتِي يَنْقَضِي فِيهَا التَّسْلِيمُ أَخَّرَ إِحْدَى رِجْلَيْهِ وَجَلَسَ عَلَى شِقِّهِ الأَيْسَرِ مُتَوَرِّكًا ‏.‏ قَالُوا صَدَقْتَ هَكَذَا كَانَ يُصَلِّي رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏.‏",
+        "heading": "باب إِتْمَامِ الصَّلاَةِ"
+      },
+      "english": {
+        "hadith": "‘While he was among ten of the Companions of the Messenger of Allah (ﷺ) including Abu Qatadah: “I heard Abu Humaid As-Sa’idi say: ‘I am the most knowledgeable of you concerning the prayer of the Messenger of Allah (ﷺ).’ They said: ‘Why? By Allah, you did not follow him more than we did, and you did not accompany him for longer.’ He said: ‘Yes I am.’ They said: ‘Show us.’ He said: ‘When the Messenger of Allah (ﷺ) stood up for prayer, he would say the Takbir, then he would raise his hands parallel to his shoulders, and every part of his body would settle in place. Then he would recite, then he would raise his hands parallel to his shoulders and bow, placing his palms on his knees and supporting his weight on them. He neither lowered his head, nor raised it up, it was evenly balanced (between either extreme). Then he would say: “Sami’ Allahu liman hamidah (Allah hears those who praise Him); and he would raise his hands parallel with his shoulders, until every bone returned to its place. Then he would prostrate himself on the ground, keeping his arms away from his sides. Then he would raise his head and tuck his left foot under him and sit on it, and he would spread his toes when he prostrated.* Then he would prostrate, then say the Takbir and sit on his left foot, until every bone returned to its place. Then he would stand up and do the same in the next Rak’ah. Then when he stood up after two Rak’ah, he would raise his hands level with his shoulders as he did at the beginning of the prayer. Then he would offer the rest of his prayer in like manner until, when he did the prostration after which the Taslim comes, he would push one of his feet back and sit with his weight on his left side, Mutawarrikan.’** They said: ‘You have spoken the truth; this is how the Messenger of Allah (ﷺ) used to perform the prayer.’”\n* Meaning that he would plant them in such a way that they were facing the Qiblah.\n** Mutawarrikan: i.e., sitting with the left foot brought forward so that one's buttocks are in direct contact with the ground.",
+        "heading": "Chapter: Completing the Prayer",
+        "narrator": "Muhammad bin ‘Amr bin ‘Ata’ said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1061",
+      "inBookRef": "Book 5, Hadith 259",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47119,
+      "hadithNumber": "1062",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَبْدَةُ بْنُ سُلَيْمَانَ، عَنْ حَارِثَةَ بْنِ أَبِي الرِّجَالِ، عَنْ عَمْرَةَ، قَالَتْ سَأَلْتُ عَائِشَةَ كَيْفَ كَانَتْ صَلاَةُ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَتْ كَانَ النَّبِيُّ ـ صلى الله عليه وسلم ـ إِذَا تَوَضَّأَ فَوَضَعَ يَدَيْهِ فِي الإِنَاءِ سَمَّى اللَّهَ وَيُسْبِغُ الْوُضُوءَ ثُمَّ يَقُومُ فَيَسْتَقْبِلُ الْقِبْلَةَ فَيُكَبِّرُ وَيَرْفَعُ يَدَيْهِ حِذَاءَ مَنْكِبَيْهِ ثُمَّ يَرْكَعُ فَيَضَعُ يَدَيْهِ عَلَى رُكْبَتَيْهِ وَيُجَافِي بِعَضُدَيْهِ ثُمَّ يَرْفَعُ رَأْسَهُ فَيُقِيمُ صُلْبَهُ وَيَقُومُ قِيَامًا هُوَ أَطْوَلُ مِنْ قِيَامِكُمْ قَلِيلاً ثُمَّ يَسْجُدُ فَيَضَعُ يَدَيْهِ تِجَاهَ الْقِبْلَةِ وَيُجَافِي بِعَضُدَيْهِ مَا اسْتَطَاعَ فِيمَا رَأَيْتُ ثُمَّ يَرْفَعُ رَأْسَهُ فَيَجْلِسُ عَلَى قَدَمِهِ الْيُسْرَى وَيَنْصِبُ الْيُمْنَى وَيَكْرَهُ أَنْ يَسْقُطَ عَلَى شِقِّهِ الأَيْسَرِ ‏.‏",
+        "heading": "باب إِتْمَامِ الصَّلاَةِ"
+      },
+      "english": {
+        "hadith": "“I asked ‘Aishah: ‘How did the Messenger of Allah (ﷺ) perform prayer?’ She said: ‘When the Prophet (ﷺ) performed ablution, he would put his hand in the vessel and say Bismillah, and he would perform ablution properly. Then he would stand and face the Qiblah. He would say the Takbir raising his hands parallel to his shoulders. Then he would bow, putting his hands on his knees and keeping his arms away from his sides. Then he would raise his head and straighten his back, and he would stand a little longer than your standing. Then he would prostrate, pointing his hands towards the Qiblah, keeping his arms away (from his sides) as much as possible, according to what I have seen. Then he would raise his head and sit on his left foot with his right foot held upright, and he disliked leaning towards his left side.’”",
+        "heading": "Chapter: Completing the Prayer",
+        "narrator": "It was narrated that ‘Amrah said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1062",
+      "inBookRef": "Book 5, Hadith 260",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47120,
+      "hadithNumber": "1063",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا شَرِيكٌ، عَنْ زُبَيْدٍ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ أَبِي لَيْلَى، عَنْ عُمَرَ، قَالَ صَلاَةُ السَّفَرِ رَكْعَتَانِ وَالْجُمُعَةُ رَكْعَتَانِ وَالْعِيدُ رَكْعَتَانِ تَمَامٌ غَيْرُ قَصْرٍ عَلَى لِسَانِ مُحَمَّدٍ ـ صلى الله عليه وسلم ـ ‏.‏",
+        "heading": "باب تَقْصِيرِ الصَّلاَةِ فِي السَّفَرِ"
+      },
+      "english": {
+        "hadith": "“The prayer while traveling is two Rak’ah, and Friday is two Rak’ah, and ‘Eid is two Rak’ah. They are complete and are not shortened, as told by Muhammad (ﷺ).”",
+        "heading": "Chapter: Shortening the Prayer while traveling",
+        "narrator": "It was narrated that ‘Umar said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1063",
+      "inBookRef": "Book 5, Hadith 261",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25418,
+      "hadithNumber": "1064",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ نُمَيْرٍ، حَدَّثَنَا مُحَمَّدُ بْنُ بِشْرٍ، أَنْبَأَنَا يَزِيدُ بْنُ زِيَادِ بْنِ أَبِي الْجَعْدِ، عَنْ زُبَيْدٍ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ أَبِي لَيْلَى، عَنْ كَعْبِ بْنِ عُجْرَةَ، عَنْ عُمَرَ، قَالَ صَلاَةُ السَّفَرِ رَكْعَتَانِ وَصَلاَةُ الْجُمُعَةِ رَكْعَتَانِ وَالْفِطْرُ وَالأَضْحَى رَكْعَتَانِ تَمَامٌ غَيْرُ قَصْرٍ عَلَى لِسَانِ مُحَمَّدٍ ـ صلى الله عليه وسلم ـ ‏.‏",
+        "heading": "باب تَقْصِيرِ الصَّلاَةِ فِي السَّفَرِ"
+      },
+      "english": {
+        "hadith": "“The prayer when traveling is two Rak’ah, and Friday is two Rak’ah, and Al-Fitr and Al-Adha are two Rak’ah, complete, not shortened, as told by Muhammad (ﷺ).”",
+        "heading": "Chapter: Shortening the Prayer while traveling",
+        "narrator": "‘Umar said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1064",
+      "inBookRef": "Book 5, Hadith 262",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25419,
+      "hadithNumber": "1065",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ إِدْرِيسَ، عَنِ ابْنِ جُرَيْجٍ، عَنِ ابْنِ أَبِي عَمَّارٍ، عَنْ عَبْدِ اللَّهِ بْنِ بَابَيْهِ، عَنْ يَعْلَى بْنِ أُمَيَّةَ، قَالَ سَأَلْتُ عُمَرَ بْنَ الْخَطَّابِ قُلْتُ لَيْسَ عَلَيْكُمْ جُنَاحٌ أَنْ تَقْصُرُوا مِنَ الصَّلاَةِ إِنْ خِفْتُمْ أَنْ يَفْتِنَكُمُ الَّذِينَ كَفَرُوا وَقَدْ أَمِنَ النَّاسُ فَقَالَ عَجِبْتُ مِمَّا عَجِبْتَ مِنْهُ فَسَأَلْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ عَنْ ذَلِكَ فَقَالَ ‏ \"‏ صَدَقَةٌ تَصَدَّقَ اللَّهُ بِهَا عَلَيْكُمْ، فَاقْبَلُوا صَدَقَتَهُ ‏\"‏ ‏.‏",
+        "heading": "باب تَقْصِيرِ الصَّلاَةِ فِي السَّفَرِ"
+      },
+      "english": {
+        "hadith": "“I asked ‘Umar bin Khattab: ‘Allah says: “And when you travel in the land, there is no sin on you if you shorten the prayer if you fear that the disbelievers may put you in trial (attack you), verily, the disbelievers are ever to you open enemies,” [4:101] but now there is security and people are safe.’ He said: ‘I found it strange just as you do, so I asked the Messenger of Allah (ﷺ) about that, and he said: “It is charity that Allah has bestowed upon you, so accept His charity.”",
+        "heading": "Chapter: Shortening the Prayer while traveling",
+        "narrator": "It was narrated that Ya’la bin Umayyah said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1065",
+      "inBookRef": "Book 5, Hadith 263",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25420,
+      "hadithNumber": "1066",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ رُمْحٍ، أَنْبَأَنَا اللَّيْثُ بْنُ سَعْدٍ، عَنِ ابْنِ شِهَابٍ، عَنْ عَبْدِ اللَّهِ بْنِ أَبِي بَكْرِ بْنِ عَبْدِ الرَّحْمَنِ، عَنْ أُمَيَّةَ بْنِ عَبْدِ اللَّهِ بْنِ خَالِدٍ، أَنَّهُ قَالَ لِعَبْدِ اللَّهِ بْنِ عُمَرَ إِنَّا نَجِدُ صَلاَةَ الْحَضَرِ وَصَلاَةَ الْخَوْفِ فِي الْقُرْآنِ وَلاَ نَجِدُ صَلاَةَ السَّفَرِ فَقَالَ لَهُ عَبْدُ اللَّهِ إِنَّ اللَّهَ بَعَثَ إِلَيْنَا مُحَمَّدًا ـ صلى الله عليه وسلم ـ وَلاَ نَعْلَمُ شَيْئًا فَإِنَّمَا نَفْعَلُ كَمَا رَأَيْنَا مُحَمَّدًا ـ صلى الله عليه وسلم ـ يَفْعَلُ ‏.‏",
+        "heading": "باب تَقْصِيرِ الصَّلاَةِ فِي السَّفَرِ"
+      },
+      "english": {
+        "hadith": "“We find (mention of) the prayer of the resident and the prayer in a state of fear in the Qur’an, but we do not find any mention of the prayer of the traveler. ‘Abdullah said to him: “Allah sent Muhammad (ﷺ) to us, and we did not know anything, rather we do what we saw Muhammad (ﷺ) doing.”",
+        "heading": "Chapter: Shortening the Prayer while traveling",
+        "narrator": "It was narrated from Umayyah bin ‘Abdullah bin Khalid that he said to ‘Abdullah bin ‘Umar:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1066",
+      "inBookRef": "Book 5, Hadith 264",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47121,
+      "hadithNumber": "1067",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَحْمَدُ بْنُ عَبْدَةَ، أَنْبَأَنَا حَمَّادُ بْنُ زَيْدٍ، عَنْ بِشْرِ بْنِ حَرْبٍ، عَنِ ابْنِ عُمَرَ، قَالَ كَانَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ إِذَا خَرَجَ مِنْ هَذِهِ الْمَدِينَةِ لَمْ يَزِدْ عَلَى رَكْعَتَيْنِ، حَتَّى يَرْجِعَ إِلَيْهَا ‏.‏",
+        "heading": "باب تَقْصِيرِ الصَّلاَةِ فِي السَّفَرِ"
+      },
+      "english": {
+        "hadith": "“When the Messenger of Allah (ﷺ) went out from this city (Al-Madinah) he did not perform more than two Rak’ah for prayer until he returned.”",
+        "heading": "Chapter: Shortening the Prayer while traveling",
+        "narrator": "It was narrated that Ibn ‘Umar said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1067",
+      "inBookRef": "Book 5, Hadith 265",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47122,
+      "hadithNumber": "1068",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ الْمَلِكِ بْنِ أَبِي الشَّوَارِبِ، وَجُبَارَةُ بْنُ الْمُغَلِّسِ، قَالاَ حَدَّثَنَا أَبُو عَوَانَةَ، عَنْ بُكَيْرِ بْنِ الأَخْنَسِ، عَنْ مُجَاهِدٍ، عَنِ ابْنِ عَبَّاسٍ، قَالَ: افْتَرَضَ اللَّهُ الصَّلاَةَ عَلَى لِسَانِ نَبِيِّكُمْ ـ صلى الله عليه وسلم ـ فِي الْحَضَرِ أَرْبَعًا وَفِي السَّفَرِ رَكْعَتَيْنِ ‏.‏",
+        "heading": "باب تَقْصِيرِ الصَّلاَةِ فِي السَّفَرِ"
+      },
+      "english": {
+        "hadith": "“Allah enjoined the prayer upon the tongue of your Prophet (ﷺ): Four Rak’ah while a resident and two Rak’ah when traveling.”",
+        "heading": "Chapter: Shortening the Prayer while traveling",
+        "narrator": "It was narrated that Ibn ‘Abbas said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1068",
+      "inBookRef": "Book 5, Hadith 266",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25423,
+      "hadithNumber": "1069",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحْرِزُ بْنُ سَلَمَةَ الْعَدَنِيُّ، حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ أَبِي حَازِمٍ، عَنْ إِبْرَاهِيمَ بْنِ إِسْمَاعِيلَ، عَنْ عَبْدِ الْكَرِيمِ، عَنْ مُجَاهِدٍ، وَسَعِيدِ بْنِ جُبَيْرٍ، وَعَطَاءِ بْنِ أَبِي رَبَاحٍ، وَطَاوُسٍ، أَخْبَرُوهُ عَنِ ابْنِ عَبَّاسٍ، أَنَّهُ أَخْبَرَهُمْ أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ كَانَ يَجْمَعُ بَيْنَ الْمَغْرِبِ وَالْعِشَاءِ فِي السَّفَرِ مِنْ غَيْرِ أَنْ يُعْجِلَهُ شَىْءٌ وَلاَ يَطْلُبَهُ عَدُوٌّ وَلاَ يَخَافَ شَيْئًا ‏.‏",
+        "heading": "باب الْجَمْعِ بَيْنَ الصَّلاَتَيْنِ فِي السَّفَرِ"
+      },
+      "english": {
+        "hadith": "It was narrated from Mujahid, Sa’eed bin Jubair, ‘Ata’ bin Abi Rabah and Tawus that Ibn ‘Abbas told them that the Messenger of Allah (ﷺ) used to combine the Maghrib and ‘Isha’ when traveling, although there was nothing to make him hurry and no enemy pursuing him, and he was not afraid of anything.",
+        "heading": "Chapter: Combining Prayer while traveling",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1069",
+      "inBookRef": "Book 5, Hadith 267",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25424,
+      "hadithNumber": "1070",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، عَنْ سُفْيَانَ، عَنْ أَبِي الزُّبَيْرِ، عَنْ أَبِي الطُّفَيْلِ، عَنْ مُعَاذِ بْنِ جَبَلٍ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ جَمَعَ بَيْنَ الظُّهْرِ وَالْعَصْرِ وَالْمَغْرِبِ وَالْعِشَاءِ فِي غَزْوَةِ تَبُوكَ فِي السَّفَرِ ‏.‏",
+        "heading": "باب الْجَمْعِ بَيْنَ الصَّلاَتَيْنِ فِي السَّفَرِ"
+      },
+      "english": {
+        "hadith": "It was narrated from Mu’adh bin Jabal that the Prophet (ﷺ) combined the Zuhr and ‘Asr, and the Maghrib and ‘Isha’ when traveling during the campaign of Tabuk.",
+        "heading": "Chapter: Combining Prayer while traveling",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1070",
+      "inBookRef": "Book 5, Hadith 268",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25425,
+      "hadithNumber": "1071",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ خَلاَّدٍ الْبَاهِلِيُّ، حَدَّثَنَا أَبُو عَامِرٍ، عَنْ عِيسَى بْنِ حَفْصِ بْنِ عَاصِمِ بْنِ عُمَرَ بْنِ الْخَطَّابِ، حَدَّثَنِي أَبِي قَالَ، كَنَّا مَعَ ابْنِ عُمَرَ فِي سَفَرٍ فَصَلَّى بِنَا ثُمَّ انْصَرَفْنَا مَعَهُ وَانْصَرَفَ ‏.‏ قَالَ فَالْتَفَتَ فَرَأَى أُنَاسًا يُصَلُّونَ فَقَالَ مَا يَصْنَعُ هَؤُلاَءِ قُلْتُ يُسَبِّحُونَ ‏.‏ قَالَ لَوْ كُنْتُ مُسَبِّحًا لأَتْمَمْتُ صَلاَتِي يَا ابْنَ أَخِي إِنِّي صَحِبْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ فَلَمْ يَزِدْ عَلَى رَكْعَتَيْنِ فِي السَّفَرِ حَتَّى قَبَضَهُ اللَّهُ ثُمَّ صَحِبْتُ أَبَا بَكْرٍ فَلَمْ يَزِدْ عَلَى رَكْعَتَيْنِ ثُمَّ صَحِبْتُ عُمَرَ فَلَمْ يَزِدْ عَلَى رَكْعَتَيْنِ ثُمَّ صَحِبْتُ عُثْمَانَ فَلَمْ يَزِدْ عَلَى رَكْعَتَيْنِ حَتَّى قَبَضَهُمُ اللَّهُ وَاللَّهُ يَقُولُ ‏‏{لَقَدْ كَانَ لَكُمْ فِي رَسُولِ اللَّهِ أُسْوَةٌ حَسَنَةٌ ‏}‏ ‏.‏",
+        "heading": "باب التَّطَوُّعِ فِي السَّفَرِ"
+      },
+      "english": {
+        "hadith": "“We were with Ibn ‘Umar on a journey, and he led us in prayer. Then we finished with him and he finished turning around, and saw some people praying. He said: ‘What are these people doing?’ I said: ‘Glorifying Allah.’* He said: ‘If I wanted to glorify Allah (perform voluntary prayer) I would have completed my prayer. O son of my brother! I accompanied the Messenger of Allah (ﷺ) and he never prayed more than two Rak’ah when he was traveling, until Allah took his soul. Then I accompanied Abu Bakr and he never prayed more than two Rak’ah (when he was traveling), until Allah took his soul. Then I accompanied ‘Umar and he never prayed more than two Rak’ah, until Allah took his soul. Then I accompanied ‘Uthman and he never prayed more than two Rak’ah, until Allah took his soul. Allah says: ‘Indeed in the Messenger of Allah (Muhammad (ﷺ)) you have a good example to follow.’” [33:21]\n* Meaning, they were offering voluntary prayer.",
+        "heading": "Chapter: Voluntary Prayer while traveling",
+        "narrator": "It was narrated from ‘Isa bin Hafs bin ‘Asim bin ‘Umar bin Khattab that his father told him:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1071",
+      "inBookRef": "Book 5, Hadith 269",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47123,
+      "hadithNumber": "1072",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ خَلاَّدٍ، حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا أُسَامَةُ بْنُ زَيْدٍ، قَالَ سَأَلْتُ طَاوُسًا عَنِ السُّبْحَةِ، فِي السَّفَرِ - وَالْحَسَنُ بْنُ مُسْلِمِ بْنِ يَنَّاقٍ جَالِسٌ عِنْدَهُ - فَقَالَ حَدَّثَنِي طَاوُسٌ، أَنَّهُ سَمِعَ ابْنَ عَبَّاسٍ، يَقُولُ فَرَضَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ صَلاَةَ الْحَضَرِ وَصَلاَةَ السَّفَرِ فَكُنَّا نُصَلِّي فِي الْحَضَرِ قَبْلَهَا وَبَعْدَهَا وَكُنَّا نُصَلِّي فِي السَّفَرِ قَبْلَهَا وَبَعْدَهَا ‏.‏",
+        "heading": "باب التَّطَوُّعِ فِي السَّفَرِ"
+      },
+      "english": {
+        "hadith": "“I asked Tawus about performing voluntary prayer while traveling. Al-Hasan bin Muslim bin Yannaq was sitting with him and he said: ‘Tawus told me that he heard Ibn ‘Abbas say: “The Messenger of Allah (ﷺ) enjoined prayer while a resident and prayer when one is traveling. We used to pray when we were residents both before and after (the obligatory prayer), and we used to pray both before and after (the obligatory prayer) when we were traveling.’”",
+        "heading": "Chapter: Voluntary Prayer while traveling",
+        "narrator": "Usamah bin Zaid said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1072",
+      "inBookRef": "Book 5, Hadith 270",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47124,
+      "hadithNumber": "1073",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا حَاتِمُ بْنُ إِسْمَاعِيلَ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ حُمَيْدٍ الزُّهْرِيِّ، قَالَ سَأَلْتُ السَّائِبَ بْنَ يَزِيدَ مَاذَا سَمِعْتَ فِي، سُكْنَى مَكَّةَ قَالَ سَمِعْتُ الْعَلاَءَ بْنَ الْحَضْرَمِيِّ، يَقُولُ قَالَ النَّبِيُّ ـ صلى الله عليه وسلم ـ ‏ \"‏ ثَلاَثًا لِلْمُهَاجِرِ بَعْدَ الصَّدَرِ ‏\"‏ ‏.‏",
+        "heading": "باب كَمْ يَقْصُرُ الصَّلاَةَ الْمُسَافِرُ إِذَا أَقَامَ بِبَلْدَةٍ"
+      },
+      "english": {
+        "hadith": "“I asked Sa’ib bin Yazid: ‘What have you heard about staying in Makkah?’ He said: ‘I heard ‘Ala’ bin Hadrami say: “The Prophet (ﷺ) said: ‘Three (days) for the Muhajir after departing (from Mina).’”*\n* The meaning of it is: being hished from the rites (of Hajj).",
+        "heading": "Chapter: For how long may a traveler shorten his Prayer if he stays in a town?",
+        "narrator": "It was narrated that ‘Abdur-Rahman bin Humaid Az-Zuhri said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1073",
+      "inBookRef": "Book 5, Hadith 271",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47125,
+      "hadithNumber": "1074",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا أَبُو عَاصِمٍ، وَقَرَأْتُهُ، عَلَيْهِ أَنْبَأَنَا ابْنُ جُرَيْجٍ، أَخْبَرَنِي عَطَاءٌ، حَدَّثَنِي جَابِرُ بْنُ عَبْدِ اللَّهِ، فِي أُنَاسٍ مَعِي قَالَ قَدِمَ النَّبِيُّ ـ صلى الله عليه وسلم ـ مَكَّةَ صُبْحَ رَابِعَةٍ مَضَتْ مِنْ شَهْرِ ذِي الْحِجَّةِ ‏.‏",
+        "heading": "باب كَمْ يَقْصُرُ الصَّلاَةَ الْمُسَافِرُ إِذَا أَقَامَ بِبَلْدَةٍ"
+      },
+      "english": {
+        "hadith": "“Jabir bin ‘Abdullah, who was among the people with me, told me that the Prophet (ﷺ) arrived in Makkah in the morning of the fourth day of Dhul-Hijjah.”",
+        "heading": "Chapter: For how long may a traveler shorten his Prayer if he stays in a town?",
+        "narrator": "‘Ata’ narrated:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1074",
+      "inBookRef": "Book 5, Hadith 272",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47126,
+      "hadithNumber": "1075",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ الْمَلِكِ بْنِ أَبِي الشَّوَارِبِ، حَدَّثَنَا عَبْدُ الْوَاحِدِ بْنُ زِيَادٍ، حَدَّثَنَا عَاصِمٌ الأَحْوَلُ، عَنْ عِكْرِمَةَ، عَنِ ابْنِ عَبَّاسٍ، قَالَ أَقَامَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ تِسْعَةَ عَشَرَ يَوْمًا يُصَلِّي رَكْعَتَيْنِ رَكْعَتَيْنِ، فَنَحْنُ إِذَا أَقَمْنَا تِسْعَةَ عَشَرَ يَوْمًا، نُصَلِّي رَكْعَتَيْنِ رَكْعَتَيْنِ، فَإِذَا أَقَمْنَا أَكْثَرَ مِنْ ذَلِكَ، صَلَّيْنَا أَرْبَعًا ‏.‏",
+        "heading": "باب كَمْ يَقْصُرُ الصَّلاَةَ الْمُسَافِرُ إِذَا أَقَامَ بِبَلْدَةٍ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) stayed for nineteen days in which he shortened his prayer to two Rak’ah. So, whenever we stayed for nineteen days we would shorten our prayer to two Rak’ah, but if we stayed more than that we would pray four Rak’ah.”",
+        "heading": "Chapter: For how long may a traveler shorten his Prayer if he stays in a town?",
+        "narrator": "It was narrated that Ibn ‘Abbas said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1075",
+      "inBookRef": "Book 5, Hadith 273",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25430,
+      "hadithNumber": "1076",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو يُوسُفَ الصَّيْدَلاَنِيُّ، مُحَمَّدُ بْنُ أَحْمَدَ الرَّقِّيُّ حَدَّثَنَا مُحَمَّدُ بْنُ سَلَمَةَ، عَنْ مُحَمَّدِ بْنِ إِسْحَاقَ، عَنِ الزُّهْرِيِّ، عَنْ عُبَيْدِ اللَّهِ بْنِ عَبْدِ اللَّهِ بْنِ عُتْبَةَ، عَنِ ابْنِ عَبَّاسٍ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ أَقَامَ بِمَكَّةَ عَامَ الْفَتْحِ خَمْسَ عَشْرَةَ لَيْلَةً يَقْصُرُ الصَّلاَةَ ‏.‏",
+        "heading": "باب كَمْ يَقْصُرُ الصَّلاَةَ الْمُسَافِرُ إِذَا أَقَامَ بِبَلْدَةٍ"
+      },
+      "english": {
+        "hadith": "It was narrated from Ibn ‘Abbas that the Messenger of Allah (ﷺ) stayed in Makkah for fifteen nights during the year of the Conquest, (during which time) he shortened his prayer.",
+        "heading": "Chapter: For how long may a traveler shorten his Prayer if he stays in a town?",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1076",
+      "inBookRef": "Book 5, Hadith 274",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47127,
+      "hadithNumber": "1077",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا نَصْرُ بْنُ عَلِيٍّ الْجَهْضَمِيُّ، حَدَّثَنَا يَزِيدُ بْنُ زُرَيْعٍ، وَعَبْدُ الأَعْلَى، قَالاَ حَدَّثَنَا يَحْيَى بْنُ أَبِي إِسْحَاقَ، عَنْ أَنَسٍ قَالَ: خَرَجْنَا مَعَ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ مِنَ الْمَدِينَةِ إِلَى مَكَّةَ. فَصَلَّى رَكْعَتَيْنِ رَكْعَتَيْنِ، حَتَّى رَجَعْنَا ‏.‏\nقُلْتُ: كَمْ أَقَامَ بِمَكَّةَ؟ قَالَ: عَشْرًا ‏.‏",
+        "heading": "باب كَمْ يَقْصُرُ الصَّلاَةَ الْمُسَافِرُ إِذَا أَقَامَ بِبَلْدَةٍ"
+      },
+      "english": {
+        "hadith": "“We went out with the Messenger of Allah (ﷺ) from Al-Madinah to Makkah, during which time we shortened our prayer to two Rak’ah, until we came back.” I asked: “How long did he stay in Makkah?” He said: “Ten (days).”",
+        "heading": "Chapter: For how long may a traveler shorten his Prayer if he stays in a town?",
+        "narrator": "Yahya bin Abu Ishaq narrated that Anas said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1077",
+      "inBookRef": "Book 5, Hadith 275",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47128,
+      "hadithNumber": "1078",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا سُفْيَانُ، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ بَيْنَ الْعَبْدِ وَبَيْنَ الْكُفْرِ تَرْكُ الصَّلاَةِ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِيمَنْ تَرَكَ الصَّلاَةَ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) said: ‘Between a person and Kufr (disbelief) is abandoning the prayer.’”",
+        "heading": "Chapter: Concerning one who does not perform Prayer",
+        "narrator": "It was narrated that Jabir bin ‘Abdullah said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1078",
+      "inBookRef": "Book 5, Hadith 276",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47129,
+      "hadithNumber": "1079",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا إِسْمَاعِيلُ بْنُ إِبْرَاهِيمَ الْبَالِسِيُّ، حَدَّثَنَا عَلِيُّ بْنُ الْحَسَنِ بْنِ شَقِيقٍ، حَدَّثَنَا حُسَيْنُ بْنُ وَاقِدٍ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ بُرَيْدَةَ، عَنْ أَبِيهِ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ الْعَهْدُ الَّذِي بَيْنَنَا وَبَيْنَهُمُ الصَّلاَةُ، فَمَنْ تَرَكَهَا فَقَدْ كَفَرَ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِيمَنْ تَرَكَ الصَّلاَةَ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) said: ‘The covenant that distinguishes between us and them is prayer; so whoever leaves it, he has committed Kufr.’”",
+        "heading": "Chapter: Concerning one who does not perform Prayer",
+        "narrator": "‘Abdullah bin Buraidah narrated that his father said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1079",
+      "inBookRef": "Book 5, Hadith 277",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47130,
+      "hadithNumber": "1080",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ إِبْرَاهِيمَ الدِّمَشْقِيُّ، حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ، حَدَّثَنَا الأَوْزَاعِيُّ، عَنْ عَمْرِو بْنِ سَعْدٍ، عَنْ يَزِيدَ الرَّقَاشِيِّ، عَنْ أَنَسِ بْنِ مَالِكٍ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ لَيْسَ بَيْنَ الْعَبْدِ وَالشِّرْكِ إِلاَّ تَرْكُ الصَّلاَةِ، فَإِذَا تَرَكَهَا فَقَدْ أَشْرَكَ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِيمَنْ تَرَكَ الصَّلاَةَ"
+      },
+      "english": {
+        "hadith": "“There is nothing standing between a person and Shirk (polytheism) except leaving the prayer, so if he leaves it he has committed Shirk.”",
+        "heading": "Chapter: Concerning one who does not perform Prayer",
+        "narrator": "It was narrated from Anas bin Malik that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1080",
+      "inBookRef": "Book 5, Hadith 278",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47131,
+      "hadithNumber": "1081",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ نُمَيْرٍ، حَدَّثَنَا الْوَلِيدُ بْنُ بُكَيْرٍ أَبُو خَبَّابٍ، حَدَّثَنِي عَبْدُ اللَّهِ بْنُ مُحَمَّدٍ الْعَدَوِيُّ، عَنْ عَلِيِّ بْنِ زَيْدٍ، عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، قَالَ خَطَبَنَا رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ فَقَالَ ‏\"‏ يَا أَيُّهَا النَّاسُ تُوبُوا إِلَى اللَّهِ قَبْلَ أَنْ تَمُوتُوا وَبَادِرُوا بِالأَعْمَالِ الصَّالِحَةِ قَبْلَ أَنْ تُشْغَلُوا وَصِلُوا الَّذِي بَيْنَكُمْ وَبَيْنَ رَبِّكُمْ بِكَثْرَةِ ذِكْرِكُمْ لَهُ وَكَثْرَةِ الصَّدَقَةِ فِي السِّرِّ وَالْعَلاَنِيَةِ تُرْزَقُوا وَتُنْصَرُوا وَتُجْبَرُوا وَاعْلَمُوا أَنَّ اللَّهَ قَدِ افْتَرَضَ عَلَيْكُمُ الْجُمُعَةَ فِي مَقَامِي هَذَا فِي يَوْمِي هَذَا فِي شَهْرِي هَذَا مِنْ عَامِي هَذَا إِلَى يَوْمِ الْقِيَامَةِ فَمَنْ تَرَكَهَا فِي حَيَاتِي أَوْ بَعْدِي وَلَهُ إِمَامٌ عَادِلٌ أَوْ جَائِرٌ اسْتِخْفَافًا بِهَا أَوْ جُحُودًا بِهَا فَلاَ جَمَعَ اللَّهُ لَهُ شَمْلَهُ وَلاَ بَارَكَ لَهُ فِي أَمْرِهِ أَلاَ وَلاَ صَلاَةَ لَهُ وَلاَ زَكَاةَ لَهُ وَلاَ حَجَّ لَهُ وَلاَ صَوْمَ لَهُ وَلاَ بِرَّ لَهُ حَتَّى يَتُوبَ فَمَنْ تَابَ تَابَ اللَّهُ عَلَيْهِ أَلاَ لاَ تَؤُمَّنَّ امْرَأَةٌ رَجُلاً وَلاَ يَؤُمَّنَّ أَعْرَابِيٌّ مُهَاجِرًا وَلاَ يَؤُمَّ فَاجِرٌ مُؤْمِنًا إِلاَّ أَنْ يَقْهَرَهُ بِسُلْطَانٍ يَخَافُ سَيْفَهُ وَسَوْطَهُ ‏\"‏ ‏.‏",
+        "heading": "باب فِي فَرْضِ الْجُمُعَةِ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) delivered a sermon to us and said: ‘O people! Repent to Allah before you die. Hasten to do good deeds before you become preoccupied (because of sickness and old age). Uphold the relationship that exists between you and your Lord by remembering Him a great deal and by giving a great deal of charity in secret and openly. (Then) you will be granted provision and Divine support, and your condition will improve. Know that Allah has enjoined Friday upon you in this place of mine, on this day, in this month, in this year, until the Day of Resurrection. Whoever abandons it, whether during my lifetime or after I am gone, whether he has a just or an unjust ruler, whether he takes it lightly or denies (that it is obligatory), may Allah cause him to lose all sense of tranquility and contentment, and may He not bless him in his affairs. Indeed, his prayer will not be valid, his Zakat will not be valid, his Hajj will not be valid, his fasting will not be valid, and his righteous deeds will not be accepted, until he repents. Whoever repents, Allah will accept his repentance. No woman should be appointed as Imam over a man, no Bedouin should be appointed as Imam over a Muhajir, no immoral person should be appointed as Imam over a (true) believer, unless that is forced upon him and he fears his sword or whip.’”",
+        "heading": "Chapter: The obligation of Friday",
+        "narrator": "It was narrated that Jabir bin ‘Abdullah said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1081",
+      "inBookRef": "Book 5, Hadith 279",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25436,
+      "hadithNumber": "1082",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا يَحْيَى بْنُ خَلَفٍ أَبُو سَلَمَةَ، حَدَّثَنَا عَبْدُ الأَعْلَى، عَنْ مُحَمَّدِ بْنِ إِسْحَاقَ، عَنْ مُحَمَّدِ بْنِ أَبِي أُمَامَةَ بْنِ سَهْلِ بْنِ حُنَيْفٍ، عَنْ أَبِيهِ أَبِي أُمَامَةَ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ كَعْبِ بْنِ مَالِكٍ، قَالَ: كُنْتُ قَائِدَ أَبِي حِينَ ذَهَبَ بَصَرُهُ، وَكُنْتُ إِذَا خَرَجْتُ بِهِ إِلَى الْجُمُعَةِ فَسَمِعَ الأَذَانَ اسْتَغْفَرَ لأَبِي أُمَامَةَ، أَسْعَدَ بْنِ زُرَارَةَ، وَدَعَا لَهُ، فَمَكَثْتُ حِينًا أَسْمَعُ ذَلِكَ مِنْهُ، ثُمَّ قُلْتُ فِي نَفْسِي: وَاللَّهِ إِنَّ ذَا لَعَجْزٌ، إِنِّي أَسْمَعُهُ كُلَّمَا سَمِعَ أَذَانَ الْجُمُعَةِ يَسْتَغْفِرُ لأَبِي أُمَامَةَ وَيُصَلِّي عَلَيْهِ، وَلاَ أَسْأَلُهُ عَنْ ذَلِكَ لِمَ هُوَ؟ فَخَرَجْتُ بِهِ كَمَا كُنْتُ أَخْرُجُ بِهِ إِلَى الْجُمُعَةِ. فَلَمَّا سَمِعَ الأَذَانَ اسْتَغْفَرَ كَمَا كَانَ يَفْعَلُ. فَقُلْتُ لَهُ: يَا أَبَتَاهُ أَرَأَيْتَكَ صَلاَتَكَ عَلَى أَسْعَدَ بْنِ زُرَارَةَ كُلَّمَا سَمِعْتَ النِّدَاءَ بِالْجُمُعَةِ لِمَ هُوَ؟ قَالَ: أَىْ بُنَىَّ كَانَ أَوَّلَ مَنْ صَلَّى بِنَا صَلاَةَ الْجُمُعَةِ قَبْلَ مَقْدَمِ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ مِنْ مَكَّةَ، فِي نَقِيعِ الْخَضِمَاتِ، فِي هَزْمٍ مِنْ حَرَّةِ بَنِي بَيَاضَةَ ‏.‏ قُلْتُ: كَمْ كُنْتُمُ يَوْمَئِذٍ؟ قَالَ: أَرْبَعِينَ رَجُلاً ‏.‏",
+        "heading": "باب فِي فَرْضِ الْجُمُعَةِ"
+      },
+      "english": {
+        "hadith": "“I used to guide my father after he lost his sight, and when I took him out for the Friday (prayer), when he heard the Adhan he would pray for forgiveness for Abu Umamah As’ad bin Zurarah, and supplicate for him. I heard that from him for a while, then I said to myself: ‘By Allah! What is this weakness? Every time he heard the Adhan for Friday (prayer) I hear him praying for forgiveness for Abu Umamah and supplicate for him, and I do not ask him about why he does that.’ Then I took him out for Friday (prayer), as I used to take him out, and when he heard the Adhan he prayed for forgiveness as he used to do. I said to him: ‘O my father! I see you supplicating for As’ad bin Zurarah every time you hear the call for Friday; why is that?’ He said: ‘O my son, he was the first one who led us for the Friday prayer before the Messenger of Allah (ﷺ) came from Makkah, in Naqi’ Al- Khadamat (a place near Al-Madinah), in the plain of Harrah Banu Bayadah.’ I asked: ‘How many of you were there at that time?’ He said: ‘Forty men.’”",
+        "heading": "Chapter: The obligation of Friday",
+        "narrator": "It was narrated that ‘Abdur-Rahman bin Ka’b bin Malik said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1082",
+      "inBookRef": "Book 5, Hadith 280",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47132,
+      "hadithNumber": "1083",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ الْمُنْذِرِ، حَدَّثَنَا ابْنُ فُضَيْلٍ، حَدَّثَنَا أَبُو مَالِكٍ الأَشْجَعِيُّ، عَنْ رِبْعِيِّ بْنِ حِرَاشٍ، عَنْ حُذَيْفَةَ، وَعَنْ أَبِي حَازِمٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ أَضَلَّ اللَّهُ عَنِ الْجُمُعَةِ مَنْ كَانَ قَبْلَنَا. كَانَ لِلْيَهُودِ يَوْمُ السَّبْتِ. وَالأَحَدُ لِلنَّصَارَى. فَهُمْ لَنَا تَبَعٌ إِلَى يَوْمِ الْقِيَامَةِ. نَحْنُ الآخِرُونَ مِنْ أَهْلِ الدُّنْيَا، وَالأَوَّلُونَ الْمَقْضِيُّ لَهُمْ قَبْلَ الْخَلاَئِقِ ‏\"‏ ‏.‏",
+        "heading": "باب فِي فَرْضِ الْجُمُعَةِ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) said: ‘Allah led those who came before us astray from Friday. Saturday was for the Jews and Sunday was for the Christians. And they will lag behind us until the Day of Resurrection. We are the last of the people of this world but we will be the first to be judged among all of creation.’”",
+        "heading": "Chapter: The obligation of Friday",
+        "narrator": "It was narrated that Abu Hurairah said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1083",
+      "inBookRef": "Book 5, Hadith 281",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47133,
+      "hadithNumber": "1084",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا يَحْيَى بْنُ أَبِي بُكَيْرٍ، حَدَّثَنَا زُهَيْرُ بْنُ مُحَمَّدٍ، عَنْ عَبْدِ اللَّهِ بْنِ مُحَمَّدِ بْنِ عَقِيلٍ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ يَزِيدَ الأَنْصَارِيِّ، عَنْ أَبِي لُبَابَةَ بْنِ عَبْدِ الْمُنْذِرِ، قَالَ قَالَ النَّبِيُّ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِنَّ يَوْمَ الْجُمُعَةِ سَيِّدُ الأَيَّامِ، وَأَعْظَمُهَا عِنْدَ اللَّهِ. وَهُوَ أَعْظَمُ عِنْدَ اللَّهِ مِنْ يَوْمِ الأَضْحَى وَيَوْمِ الْفِطْرِ. فِيهِ خَمْسُ خِلاَلٍ. خَلَقَ اللَّهُ فِيهِ آدَمَ. وَأَهْبَطَ اللَّهُ فِيهِ آدَمَ إِلَى الأَرْضِ. وَفِيهِ تَوَفَّى اللَّهُ آدَمَ. وَفِيهِ سَاعَةٌ لاَ يَسْأَلُ اللَّهَ فِيهَا الْعَبْدُ شَيْئًا إِلاَّ أَعْطَاهُ. مَا لَمْ يَسْأَلْ حَرَامًا. وَفِيهِ تَقُومُ السَّاعَةُ. مَا مِنْ مَلَكٍ مُقَرَّبٍ وَلاَ سَمَاءٍ وَلاَ أَرْضٍ وَلاَ رِيَاحٍ وَلاَ جِبَالٍ وَلاَ بَحْرٍ إِلاَّ وَهُنَّ يُشْفِقْنَ مِنْ يَوْمِ الْجُمُعَةِ ‏\"‏ ‏.‏",
+        "heading": "باب فِي فَضْلِ الْجُمُعَةِ"
+      },
+      "english": {
+        "hadith": "“The Prophet (ﷺ) said: ‘Friday is the chief of days, the greatest day before Allah. It is greater before Allah then the Day of Adha and the Day of Fitr. It has five characteristics: On it Allah created Adam; on it Allah sent down Adam to this earth; on it there is a time during which a person does not ask Allah for anything but He will give it to him, so long as he does not ask for anything that is forbidden; on it the Hour will begin. There is no angel who is close to Allah, no heaven, no earth, no wind, no mountain, and no sea that does not fear Friday.’”",
+        "heading": "Chapter: The virtues of Friday",
+        "narrator": "It was narrated that Abu Lubabah bin ‘Abdul-Mundhir said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1084",
+      "inBookRef": "Book 5, Hadith 282",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47134,
+      "hadithNumber": "1085",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا الْحُسَيْنُ بْنُ عَلِيٍّ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ يَزِيدَ بْنِ جَابِرٍ، عَنْ أَبِي الأَشْعَثِ الصَّنْعَانِيِّ، عَنْ شَدَّادِ بْنِ أَوْسٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِنَّ مِنْ أَفْضَلِ أَيَّامِكُمْ يَوْمَ الْجُمُعَةِ فِيهِ خُلِقَ آدَمُ وَفِيهِ النَّفْخَةُ وَفِيهِ الصَّعْقَةُ فَأَكْثِرُوا عَلَىَّ مِنَ الصَّلاَةِ فِيهِ فَإِنَّ صَلاَتَكُمْ مَعْرُوضَةٌ عَلَىَّ ‏\"‏ ‏.‏ فَقَالَ رَجُلٌ يَا رَسُولَ اللَّهِ كَيْفَ تُعْرَضُ صَلاَتُنَا عَلَيْكَ وَقَدْ أَرَمْتَ - يَعْنِي بَلِيتَ - ‏.‏ فَقَالَ ‏\"‏ إِنَّ اللَّهَ قَدْ حَرَّمَ عَلَى الأَرْضِ أَنْ تَأْكُلَ أَجْسَادَ الأَنْبِيَاءِ ‏\"‏ ‏.‏",
+        "heading": "باب فِي فَضْلِ الْجُمُعَةِ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) said: ‘The best of your days is Friday. On it Adam was created, on it the Trumpet will be blown, on it all creatures will swoon. So send a great deal of peace and blessings upon me on that day, for your peace and blessings will be presented to me.’ A man said: ‘O Messenger of Allah, how will our peace and blessings be shown to you when you will have disintegrated?’ He said: ‘Allah has forbidden the earth to consume the bodies of the Prophets.’”",
+        "heading": "Chapter: The virtues of Friday",
+        "narrator": "It was narrated that Shaddad bin Aws said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1085",
+      "inBookRef": "Book 5, Hadith 283",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47135,
+      "hadithNumber": "1086",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحْرِزُ بْنُ سَلَمَةَ الْعَدَنِيُّ، حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ أَبِي حَازِمٍ، عَنِ الْعَلاَءِ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ الْجُمُعَةُ إِلَى الْجُمُعَةِ كَفَّارَةُ مَا بَيْنَهُمَا. مَا لَمْ تُغْشَ الْكَبَائِرُ ‏\"‏ ‏.‏",
+        "heading": "باب فِي فَضْلِ الْجُمُعَةِ"
+      },
+      "english": {
+        "hadith": "“From one Friday to the next is an expiation for whatever was committed in between, so long as one does not commit any major sin.”",
+        "heading": "Chapter: The virtues of Friday",
+        "narrator": "It was narrated from Abu Hurairah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1086",
+      "inBookRef": "Book 5, Hadith 284",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47136,
+      "hadithNumber": "1087",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ الْمُبَارَكِ، عَنِ الأَوْزَاعِيِّ، حَدَّثَنَا حَسَّانُ بْنُ عَطِيَّةَ، حَدَّثَنِي أَبُو الأَشْعَثِ، حَدَّثَنِي أَوْسُ بْنُ أَوْسٍ الثَّقَفِيُّ، قَالَ سَمِعْتُ النَّبِيَّ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ مَنْ غَسَّلَ يَوْمَ الْجُمُعَةِ وَاغْتَسَلَ، وَبَكَّرَ وَابْتَكَرَ، وَمَشَى وَلَمْ يَرْكَبْ، وَدَنَا مِنَ الإِمَامِ، فَاسْتَمَعَ، وَلَمْ يَلْغُ، كَانَ لَهُ بِكُلِّ خَطْوَةٍ عَمَلُ سَنَةٍ، أَجْرُ صِيَامِهَا وَقِيَامِهَا ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْغُسْلِ يَوْمَ الْجُمُعَةِ"
+      },
+      "english": {
+        "hadith": "“I heard the Prophet (ﷺ) say: ‘Whoever takes a bath on Friday, and bathes completely, and goes early, arriving early,* and walks and does not ride (to the mosque), and sits close to the Imam and listens to him, and does not engage in idle talk; for every step he takes he will have the reward of one year, the reward of a year’s fasting and praying (at night).”",
+        "heading": "Chapter: What was narrated concerning bath on Friday",
+        "narrator": "Aws bin Aws Ath-Thaqafi said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1087",
+      "inBookRef": "Book 5, Hadith 285",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47137,
+      "hadithNumber": "1088",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ نُمَيْرٍ، حَدَّثَنَا عُمَرُ بْنُ عُبَيْدٍ، عَنْ أَبِي إِسْحَاقَ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، قَالَ سَمِعْتُ النَّبِيَّ ـ صلى الله عليه وسلم ـ يَقُولُ عَلَى الْمِنْبَرِ ‏ \"‏ مَنْ أَتَى الْجُمُعَةَ فَلْيَغْتَسِلْ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْغُسْلِ يَوْمَ الْجُمُعَةِ"
+      },
+      "english": {
+        "hadith": "“I heard the Prophet (ﷺ) say from the pulpit: ‘Whoever comes to Friday, let him take a bath.’”",
+        "heading": "Chapter: What was narrated concerning bath on Friday",
+        "narrator": "It was narrated that Ibn ‘Umar said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1088",
+      "inBookRef": "Book 5, Hadith 286",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47138,
+      "hadithNumber": "1089",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا سَهْلُ بْنُ أَبِي سَهْلٍ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ صَفْوَانَ بْنِ سُلَيْمٍ، عَنْ عَطَاءِ بْنِ يَسَارٍ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ غُسْلُ يَوْمِ الْجُمُعَةِ وَاجِبٌ عَلَى كُلِّ مُحْتَلِمٍ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الْغُسْلِ يَوْمَ الْجُمُعَةِ"
+      },
+      "english": {
+        "hadith": "“Bath on Fridays is obligatory for every male who has reached the age of puberty.”",
+        "heading": "Chapter: What was narrated concerning bath on Friday",
+        "narrator": "It was narrated from Abu Sa’eed Al-Khudri that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1089",
+      "inBookRef": "Book 5, Hadith 287",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47139,
+      "hadithNumber": "1090",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، عَنِ الأَعْمَشِ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ مَنْ تَوَضَّأَ فَأَحْسَنَ الْوُضُوءَ، ثُمَّ أَتَى الْجُمُعَةَ، فَدَنَا وَأَنْصَتَ وَاسْتَمَعَ، غُفِرَ لَهُ مَا بَيْنَهُ وَبَيْنَ الْجُمُعَةِ الأُخْرَى، وَزِيَادَةُ ثَلاَثَةِ أَيَّامٍ. وَمَنْ مَسَّ الْحَصَى فَقَدْ لَغَا ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الرُّخْصَةِ فِي ذَلِكَ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) said: ‘Whoever performs ablution and performs ablution well, then comes to Friday (prayer) and sits near (the Imam), and keeps quiet and listens, he will be forgiven for what was between that and the previous Friday (of sins), and three days more. And whoever touches the pebbles then he has engaged in Laghw (idle talk or behaviour).”",
+        "heading": "Chapter: What was narrated concerning the concession for that",
+        "narrator": "It was narrated that Abu Hurairah said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1090",
+      "inBookRef": "Book 5, Hadith 288",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47140,
+      "hadithNumber": "1091",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا نَصْرُ بْنُ عَلِيٍّ الْجَهْضَمِيُّ، حَدَّثَنَا يَزِيدُ بْنُ هَارُونَ، أَنْبَأَنَا إِسْمَاعِيلُ بْنُ مُسْلِمٍ الْمَكِّيُّ، عَنْ يَزِيدَ الرَّقَاشِيِّ، عَنْ أَنَسِ بْنِ مَالِكٍ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ مَنْ تَوَضَّأَ يَوْمَ الْجُمُعَةِ فَبِهَا وَنِعْمَتْ يُجْزِئُ عَنْهُ الْفَرِيضَةُ وَمَنِ اغْتَسَلَ فَالْغُسْلُ أَفْضَلُ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الرُّخْصَةِ فِي ذَلِكَ"
+      },
+      "english": {
+        "hadith": "“Whoever performs ablution on Friday, it is well and good for him, and he has done what is obligatory for him. But whoever takes a bath, bath is better.”",
+        "heading": "Chapter: What was narrated concerning the concession for that",
+        "narrator": "It was narrated from Anas bin Malik that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1091",
+      "inBookRef": "Book 5, Hadith 289",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47141,
+      "hadithNumber": "1092",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، وَسَهْلُ بْنُ أَبِي سَهْلٍ، قَالاَ حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنِ الزُّهْرِيِّ، عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ إِذَا كَانَ يَوْمُ الْجُمُعَةِ، كَانَ عَلَى كُلِّ بَابٍ مِنْ أَبْوَابِ الْمَسْجِدِ مَلاَئِكَةٌ يَكْتُبُونَ النَّاسَ عَلَى قَدْرِ مَنَازِلِهِمُ. الأَوَّلَ فَالأَوَّلَ. فَإِذَا خَرَجَ الإِمَامُ طَوَوُا الصُّحُفَ، وَاسْتَمَعُوا الْخُطْبَةَ. فَالْمُهَجِّرُ إِلَى الصَّلاَةِ كَالْمُهْدِي بَدَنَةً. ثُمَّ الَّذِي يَلِيهِ كَمُهْدِي بَقَرَةٍ. ثُمَّ الَّذِي يَلِيهِ كَمُهْدِي كَبْشٍ ‏\"‏ ‏.‏ حَتَّى ذَكَرَ الدَّجَاجَةَ وَالْبَيْضَةَ زَادَ سَهْلٌ فِي حَدِيثِهِ ‏\"‏ فَمَنْ جَاءَ بَعْدَ ذَلِكَ فَإِنَّمَا يَجِيءُ بِحَقٍّ إِلَى الصَّلاَةِ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي التَّهْجِيرِ إِلَى الْجُمُعَةِ"
+      },
+      "english": {
+        "hadith": "“When Friday comes, angels stand at every door of the mosque and record the names of the people who come, in order of arrival. When the Imam comes out, they close their records and listen to the sermon. The first one who comes to the prayer is like one who sacrifices a camel; the one who comes after him is like one who sacrifices a cow; the one who comes after him is like one who sacrifices a ram,” (and so on) until he made mention of a hen and an egg. Sahl added in his Hadith: “And whoever comes after that comes only to do his duty with regard to the prayer.”",
+        "heading": "Chapter: What was narrated about setting out early for Friday",
+        "narrator": "It was narrated from Abu Hurairah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1092",
+      "inBookRef": "Book 5, Hadith 290",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25447,
+      "hadithNumber": "1093",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا وَكِيعٌ، عَنْ سَعِيدِ بْنِ بَشِيرٍ، عَنْ قَتَادَةَ، عَنِ الْحَسَنِ، عَنْ سَمُرَةَ بْنِ جُنْدُبٍ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ ضَرَبَ مَثَلَ الْجُمُعَةِ ثُمَّ التَّبْكِيرِ، كَنَاحِرِ الْبَدَنَةِ، كَنَاحِرِ الْبَقَرَةِ، كَنَاحِرِ الشَّاةِ، حَتَّى ذَكَرَ الدَّجَاجَةَ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي التَّهْجِيرِ إِلَى الْجُمُعَةِ"
+      },
+      "english": {
+        "hadith": "It was narrated from Samurah bin Jundab that the Messenger of Allah (ﷺ) described the likeness of Friday, saying that those who come earliest are like the one who sacrifices a camel, then like one who sacrifices a cow, then like one who sacrifices a sheep, until he made mention of a chicken.",
+        "heading": "Chapter: What was narrated about setting out early for Friday",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1093",
+      "inBookRef": "Book 5, Hadith 291",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47142,
+      "hadithNumber": "1094",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا كَثِيرُ بْنُ عُبَيْدٍ الْحِمْصِيُّ، حَدَّثَنَا عَبْدُ الْمَجِيدِ بْنُ عَبْدِ الْعَزِيزِ، عَنْ مَعْمَرٍ، عَنِ الأَعْمَشِ، عَنْ إِبْرَاهِيمَ، عَنْ عَلْقَمَةَ، قَالَ خَرَجْتُ مَعَ عَبْدِ اللَّهِ إِلَى الْجُمُعَةِ فَوَجَدَ ثَلاَثَةً قَدْ سَبَقُوهُ فَقَالَ رَابِعُ أَرْبَعَةٍ وَمَا رَابِعُ أَرْبَعَةٍ بِبَعِيدٍ إِنِّي سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ إِنَّ النَّاسَ يَجْلِسُونَ مِنَ اللَّهِ يَوْمَ الْقِيَامَةِ عَلَى قَدْرِ رَوَاحِهِمْ إِلَى الْجُمُعَاتِ الأَوَّلَ وَالثَّانِيَ وَالثَّالِثَ ‏\"‏ ‏.‏ ثُمَّ قَالَ رَابِعُ أَرْبَعَةٍ وَمَا رَابِعُ أَرْبَعَةٍ بِبَعِيدٍ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي التَّهْجِيرِ إِلَى الْجُمُعَةِ"
+      },
+      "english": {
+        "hadith": "“I went out with ‘Abdullah to Friday (prayer), and he found three men who arrived before him. He said: ‘The fourth of four, and the fourth of four is not far away. I heard the Messenger of Allah (ﷺ) say: “On the Day of Resurrection people will gather near Allah according to how early they came to Friday (prayer), the first, second, and third.’” Then he said: ‘The fourth of four, and the fourth of four is not far away.’”",
+        "heading": "Chapter: What was narrated about setting out early for Friday",
+        "narrator": "It was narrated that ‘Alqamah said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1094",
+      "inBookRef": "Book 5, Hadith 292",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47143,
+      "hadithNumber": "1095",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا حَرْمَلَةُ بْنُ يَحْيَى، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ وَهْبٍ، أَخْبَرَنِي عَمْرُو بْنُ الْحَارِثِ، عَنْ يَزِيدَ بْنِ أَبِي حَبِيبٍ، عَنْ مُوسَى بْنِ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ يَحْيَى بْنِ حَبَّانَ، عَنْ عَبْدِ اللَّهِ بْنِ سَلاَمٍ، أَنَّهُ سَمِعَ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ عَلَى الْمِنْبَرِ فِي يَوْمِ الْجُمُعَةِ ‏ \"‏ مَا عَلَى أَحَدِكُمْ لَوِ اشْتَرَى ثَوْبَيْنِ لِيَوْمِ الْجُمُعَةِ، سِوَى ثَوْبِ مِهْنَتِهِ ‏\" ‏ ‏.‏\nحَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا شَيْخٌ، لَنَا عَنْ عَبْدِ الْحَمِيدِ بْنِ جَعْفَرٍ، عَنْ مُحَمَّدِ بْنِ يَحْيَى بْنِ حَبَّانَ، عَنْ يُوسُفَ بْنِ عَبْدِ اللَّهِ بْنِ سَلاَمٍ، عَنْ أَبِيهِ، قَالَ خَطَبَنَا النَّبِيُّ ـ صلى الله عليه وسلم ـ ‏.‏ فَذَكَرَ ذَلِكَ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الزِّينَةِ يَوْمَ الْجُمُعَةِ"
+      },
+      "english": {
+        "hadith": "“There is nothing wrong with anyone of you buying two garments for Friday (prayer), other than his daily work clothes.” (Another chain) from Yusuf bin Abdullah bin Salam that his father said: \"The Prophet delivered a sermon to us\" and he mentioned that.",
+        "heading": "Chapter: What was narrated about adornment on Fridays",
+        "narrator": "It was narrated from ‘Abdullah bin Salam that he heard the Messenger of Allah (ﷺ) saying on the pulpit one Friday:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1095",
+      "inBookRef": "Book 5, Hadith 293",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47144,
+      "hadithNumber": "1096",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا عَمْرُو بْنُ أَبِي سَلَمَةَ، عَنْ زُهَيْرٍ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ خَطَبَ النَّاسَ يَوْمَ الْجُمُعَةِ فَرَأَى عَلَيْهِمْ ثِيَابَ النِّمَارِ فَقَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ مَا عَلَى أَحَدِكُمْ، إِنْ وَجَدَ سَعَةً، أَنْ يَتَّخِذَ ثَوْبَيْنِ لِجُمُعَتِهِ، سِوَى ثَوْبَىْ مِهْنَتِهِ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الزِّينَةِ يَوْمَ الْجُمُعَةِ"
+      },
+      "english": {
+        "hadith": "“There is nothing wrong with any one of you, if he can afford it, buying two garments for Friday, other than his daily work clothes.”",
+        "heading": "Chapter: What was narrated about adornment on Fridays",
+        "narrator": "It was narrated from ‘Aishah that the Prophet (ﷺ) delivered a sermon to the people one Friday, and he saw them wearing woollen clothes. The Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1096",
+      "inBookRef": "Book 5, Hadith 294",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47145,
+      "hadithNumber": "1097",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا سَهْلُ بْنُ أَبِي سَهْلٍ، وَحَوْثَرَةُ بْنُ مُحَمَّدٍ، قَالاَ حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ الْقَطَّانُ، عَنِ ابْنِ عَجْلاَنَ، عَنْ سَعِيدٍ الْمَقْبُرِيِّ، عَنْ أَبِيهِ، عَنْ عَبْدِ اللَّهِ بْنِ وَدِيعَةَ، عَنْ أَبِي ذَرٍّ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ مَنِ اغْتَسَلَ يَوْمَ الْجُمُعَةِ فَأَحْسَنَ غُسْلَهُ، وَتَطَهَّرَ فَأَحْسَنَ طُهُورَهُ، وَلَبِسَ مِنْ أَحْسَنِ ثِيَابِهِ، وَمَسَّ مَا كَتَبَ اللَّهُ لَهُ مِنْ طِيبِ أَهْلِهِ، ثُمَّ أَتَى الْجُمُعَةَ وَلَمْ يَلْغُ وَلَمْ يُفَرِّقْ بَيْنَ اثْنَيْنِ، غُفِرَ لَهُ مَا بَيْنَهُ وَبَيْنَ الْجُمُعَةِ الأُخْرَى ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الزِّينَةِ يَوْمَ الْجُمُعَةِ"
+      },
+      "english": {
+        "hadith": "“Whoever takes a bath on a Friday and does it well, and purifies himself and does it well, and puts on his best clothes, and puts on whatever Allah decrees for him of the perfume of his family, then comes to the mosque and does not engage in idle talk or separate (pushing between) two people; he will be forgiven for (his sins) between that day and the previous Friday.”",
+        "heading": "Chapter: What was narrated about adornment on Fridays",
+        "narrator": "It was narrated from Abu Dharr that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1097",
+      "inBookRef": "Book 5, Hadith 295",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47146,
+      "hadithNumber": "1098",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَمَّارُ بْنُ خَالِدٍ الْوَاسِطِيُّ، حَدَّثَنَا عَلِيُّ بْنُ غُرَابٍ، عَنْ صَالِحِ بْنِ أَبِي الأَخْضَرِ، عَنِ الزُّهْرِيِّ، عَنْ عُبَيْدِ بْنِ السَّبَّاقِ، عَنِ ابْنِ عَبَّاسٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِنَّ هَذَا يَوْمُ عِيدٍ، جَعَلَهُ اللَّهُ لِلْمُسْلِمِينَ. فَمَنْ جَاءَ إِلَى الْجُمُعَةِ فَلْيَغْتَسِلْ. وَإِنْ كَانَ طِيبٌ فَلْيَمَسَّ مِنْهُ. وَعَلَيْكُمْ بِالسِّوَاكِ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الزِّينَةِ يَوْمَ الْجُمُعَةِ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) said: ‘This day is an ‘Eid (festival) which Allah has ordained for the Muslims. Whoever comes to Friday (prayer), let him take a bath and if he has perfume then let him put some on. And upon you (I urge to use) is the tooth stick.”",
+        "heading": "Chapter: What was narrated about adornment on Fridays",
+        "narrator": "It was narrated that Ibn ‘Abbas said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1098",
+      "inBookRef": "Book 5, Hadith 296",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25453,
+      "hadithNumber": "1099",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الصَّبَّاحِ، حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ أَبِي حَازِمٍ، حَدَّثَنِي أَبِي، عَنْ سَهْلِ بْنِ سَعْدٍ، قَالَ مَا كُنَّا نَقِيلُ وَلاَ نَتَغَدَّى إِلاَّ بَعْدَ الْجُمُعَةِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي وَقْتِ الْجُمُعَةِ"
+      },
+      "english": {
+        "hadith": "“We did not take a Qailulah nor eat Ghada’ until after Friday (prayer).”*",
+        "heading": "Chapter: What was narrated concerning the time of Friday (Prayer)",
+        "narrator": "It was narrated that Sahl bin Sa’d said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1099",
+      "inBookRef": "Book 5, Hadith 297",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47147,
+      "hadithNumber": "1100",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ مَهْدِيٍّ، حَدَّثَنَا يَعْلَى بْنُ الْحَارِثِ، قَالَ سَمِعْتُ إِيَاسَ بْنَ سَلَمَةَ بْنِ الأَكْوَعِ، عَنْ أَبِيهِ، قَالَ كُنَّا نُصَلِّي مَعَ النَّبِيِّ ـ صلى الله عليه وسلم ـ الْجُمُعَةَ ثُمَّ نَرْجِعُ، فَلاَ نَرَى لِلْحِيطَانِ فَيْئًا نَسْتَظِلُّ بِهِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي وَقْتِ الْجُمُعَةِ"
+      },
+      "english": {
+        "hadith": "“We used to perform Friday (prayer) with the Prophet (ﷺ), then we would return, and we would not see any shadow from the walls in which we could seek shade.”",
+        "heading": "Chapter: What was narrated concerning the time of Friday (Prayer)",
+        "narrator": "Iyas bin Salamah bin Akwa’ narrated that his father said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1100",
+      "inBookRef": "Book 5, Hadith 298",
+      "gradeArabic": ""
+    }
+  ]
+}

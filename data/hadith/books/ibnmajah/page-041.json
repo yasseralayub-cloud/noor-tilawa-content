@@ -1,0 +1,1265 @@
+{
+  "book": {
+    "slug": "ibnmajah",
+    "name": "Sunan Ibn Majah",
+    "arabicName": "سنن ابن ماجه",
+    "languagePair": "arabic_english",
+    "hadithCount": 4345
+  },
+  "page": 41,
+  "perPage": 50,
+  "total": 4345,
+  "totalPages": 87,
+  "hadiths": [
+    {
+      "id": 47928,
+      "hadithNumber": "2001",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بِشْرٍ، بَكْرُ بْنُ خَلَفٍ وَمُحَمَّدُ بْنُ بَشَّارٍ قَالاَ حَدَّثَنَا مَرْحُومُ بْنُ عَبْدِ الْعَزِيزِ، حَدَّثَنَا ثَابِتٌ، قَالَ كُنَّا جُلُوسًا مَعَ أَنَسِ بْنِ مَالِكٍ وَعِنْدَهُ ابْنَةٌ لَهُ فَقَالَ أَنَسٌ جَاءَتِ امْرَأَةٌ إِلَى النَّبِيِّ ـ صلى الله عليه وسلم ـ فَعَرَضَتْ نَفْسَهَا عَلَيْهِ ‏.‏ فَقَالَتْ يَا رَسُولَ اللَّهِ هَلْ لَكَ فِيَّ حَاجَةٌ فَقَالَتِ ابْنَتُهُ مَا أَقَلَّ حَيَاءَهَا ‏.‏ فَقَالَ هِيَ خَيْرٌ مِنْكِ رَغِبَتْ فِي رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ فَعَرَضَتْ نَفْسَهَا عَلَيْهِ ‏.‏",
+        "heading": "باب الَّتِي وَهَبَتْ نَفْسَهَا لِلنَّبِيِّ ـ صلى الله عليه وسلم ـ"
+      },
+      "english": {
+        "hadith": "“We were sitting with Anas bin Mahk, and a daughter of his was with him. Anas said: 'A woman came to the Prophet and offered herself to him. She said: \" O Messenger of Allah, do you have any need of me?\"' His daughter said: 'How little modesty she had!' He said: 'She was better than you, because she wanted (to marry) the Messenger of Allah, and she offered herself to him. \"",
+        "heading": "Chapter: The woman who offered herself (in marriage) to the Prophet (saws)",
+        "narrator": "Thabit said:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2001",
+      "inBookRef": "Book 9, Hadith 157",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47929,
+      "hadithNumber": "2002",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَمُحَمَّدُ بْنُ الصَّبَّاحِ، قَالاَ حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنِ الزُّهْرِيِّ، عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ جَاءَ رَجُلٌ مِنْ بَنِي فَزَارَةَ إِلَى رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ ‏.‏ فَقَالَ يَا رَسُولَ اللَّهِ إِنَّ امْرَأَتِي وَلَدَتْ غُلاَمًا أَسْوَدَ ‏.‏ فَقَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ هَلْ لَكَ مِنْ إِبِلٍ ‏\"‏ ‏.‏ قَالَ نَعَمْ ‏.‏ قَالَ ‏\"‏ فَمَا أَلْوَانُهَا ‏\"‏ ‏.‏ قَالَ حُمْرٌ ‏.‏ قَالَ ‏\"‏ هَلْ فِيهَا مِنْ أَوْرَقَ ‏\"‏ ‏.‏ قَالَ إِنَّ فِيهَا لَوُرْقًا ‏.‏ قَالَ ‏\"‏ فَأَنَّى أَتَاهَا ذَلِكَ ‏\"‏ ‏.‏ قَالَ عَسَى عِرْقٌ نَزَعَهَا ‏.‏ قَالَ ‏\"‏ وَهَذَا لَعَلَّ عِرْقًا نَزَعَهُ ‏\"‏ ‏.‏ وَاللَّفْظُ لاِبْنِ الصَّبَّاحِ ‏.‏",
+        "heading": "باب الرَّجُلِ يَشُكُّ فِي وَلَدِهِ"
+      },
+      "english": {
+        "hadith": "\"A man from Banu Fazdrah came to the Messenger of Allah, and said: 'O Messenger of Allah, my wife has given birth to a black boy! The Messenger of Allah said: 'Do you have camels?' He said: 'Yes.' He said: 'What color are they?' He said: 'Red.' He said: 'Are there any grey ones among them?' He said: 'Yes, there are some grey ones among them.' He said: 'Where does that come from?' He said: 'Perhaps it is hereditary.' He said: 'Likewise, perhaps this is hereditary! \"",
+        "heading": "Chapter: A man who has doubts concerning his child",
+        "narrator": "It was narrated that Abu Hurairah said:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2002",
+      "inBookRef": "Book 9, Hadith 158",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47930,
+      "hadithNumber": "2003",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا عَبَاءَةُ بْنُ كُلَيْبٍ اللَّيْثِيُّ أَبُو غَسَّانَ، عَنْ جُوَيْرِيَةَ بْنِ أَسْمَاءَ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، ‏.‏ أَنَّ رَجُلاً، مِنْ أَهْلِ الْبَادِيَةِ أَتَى النَّبِيَّ ـ صلى الله عليه وسلم ـ فَقَالَ يَا رَسُولَ اللَّهِ إِنَّ امْرَأَتِي وَلَدَتْ عَلَى فِرَاشِي غُلاَمًا أَسْوَدَ وَإِنَّا أَهْلُ بَيْتٍ لَمْ يَكُنْ فِينَا أَسْوَدُ قَطُّ ‏.‏ قَالَ ‏ \"‏ هَلْ لَكَ مِنَ إِبِلٍ ‏\"‏ ‏.‏ قَالَ نَعَمْ ‏.‏ قَالَ ‏\"‏ فَمَا أَلْوَانُهَا ‏\"‏ ‏.‏ قَالَ حُمْرٌ ‏.‏ قَالَ ‏\"‏ هَلْ فِيهَا أَسْوَدُ ‏\"‏ ‏.‏ قَالَ لاَ ‏.‏ قَالَ ‏\"‏ فَهَلْ فِيهَا أَوْرَقُ ‏\"‏ ‏.‏ قَالَ نَعَمْ ‏.‏ قَالَ ‏\"‏ فَأَنَّى كَانَ ذَلِكَ ‏\"‏ ‏.‏ قَالَ عَسَى أَنْ يَكُونَ نَزَعَهُ عِرْقٌ ‏.‏ قَالَ ‏\"‏ فَلَعَلَّ ابْنَكَ هَذَا نَزَعَهُ عِرْقٌ ‏\"‏ ‏.‏",
+        "heading": "باب الرَّجُلِ يَشُكُّ فِي وَلَدِهِ"
+      },
+      "english": {
+        "hadith": "a man frorn the desert people came to the Prophet and said: \"O Messenger of Allah, my wife has given birth on my bed to a black boy, and there are no black people among my family.\" He said: \"Do you have camels?\" He said: \"Yes.\" He said: \"What color are they?\" He said: \"Red.\" He said: are there any black ones among them?\" He said, \"No.\" He said: \"Are there any grey ones among them?\" He said- \"Yes.\" He said \"How is that?\" He said: \"Perhaps it is hereditary.\" He said: \"Perhaps (the color of) this son of yours is also hereditary.\"",
+        "heading": "Chapter: A man who has doubts concerning his child",
+        "narrator": "It was narrated from Ibn 'Umar that:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2003",
+      "inBookRef": "Book 9, Hadith 159",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47931,
+      "hadithNumber": "2004",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنِ الزُّهْرِيِّ، عَنْ عُرْوَةَ، عَنْ عَائِشَةَ، قَالَتْ إِنَّ عَبْدَ بْنَ زَمْعَةَ وَسَعْدًا اخْتَصَمَا إِلَى النَّبِيِّ ـ صلى الله عليه وسلم ـ فِي ابْنِ أَمَةِ زَمْعَةَ ‏.‏ فَقَالَ سَعْدٌ يَا رَسُولَ اللَّهِ أَوْصَانِي أَخِي إِذَا قَدِمْتُ مَكَّةَ أَنْ أَنْظُرَ إِلَى ابْنِ أَمَةِ زَمْعَةَ فَأَقْبِضَهُ ‏.‏ وَقَالَ عَبْدُ بْنُ زَمْعَةَ أَخِي وَابْنُ أَمَةِ أَبِي وُلِدَ عَلَى فِرَاشِ أَبِي ‏.‏ فَرَأَى النَّبِيُّ ـ صلى الله عليه وسلم ـ شَبَهَهُ بِعُتْبَةَ فَقَالَ ‏ \"‏ هُوَ لَكَ يَا عَبْدُ بْنُ زَمْعَةَ ‏.‏ الْوَلَدُ لِلْفِرَاشِ وَاحْتَجِبِي عَنْهُ يَا سَوْدَةُ ‏\"‏ ‏.‏",
+        "heading": "باب الْوَلَدِ لِلْفِرَاشِ وَلِلْعَاهِرِ الْحَجَرُ"
+      },
+      "english": {
+        "hadith": "Ibn Zam'ah and Sa'd (Ibn Abu Waqqas) referred a dispute to the Prophet concerning the son of Zam'ah's slave woman. Sa'd said : \" O Messenger of Allah my brother (Utbah bin Abu Waqqas) left instructions in his will that when I come to Makkah, I should look for the son of the slave woman of Zam'ah and take him into my care.\" 'Abd bin Zam’ah said: \"He is my brother and the son of the slave woman of my father; he was born on my father's bed.\" The Prophet ffi saw that he resembled 'Utbah, and said: \"He belongs to you, O 'Abd bin Zam'ah. The child is for the bed. Observe Hijab before him, O Saudah.\" (sahih)",
+        "heading": "Chapter: The child is for the bed and the fornicator gets nothing",
+        "narrator": "It was narrated that 'Aishah said:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2004",
+      "inBookRef": "Book 9, Hadith 160",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47932,
+      "hadithNumber": "2005",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ عُبَيْدِ اللَّهِ بْنِ أَبِي يَزِيدَ، عَنْ أَبِيهِ، عَنْ عُمَرَ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَضَى بِالْوَلَدِ لِلْفِرَاشِ ‏.‏",
+        "heading": "باب الْوَلَدِ لِلْفِرَاشِ وَلِلْعَاهِرِ الْحَجَرُ"
+      },
+      "english": {
+        "hadith": "the Messenger of Allah ruled that the child belonged to the bed.",
+        "heading": "Chapter: The child is for the bed and the fornicator gets nothing",
+        "narrator": "It was narrated from 'Umar that:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2005",
+      "inBookRef": "Book 9, Hadith 161",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47933,
+      "hadithNumber": "2006",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنِ الزُّهْرِيِّ، عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ الْوَلَدُ لِلْفِرَاشِ ‏.‏ وَلِلْعَاهِرِ الْحَجَرُ ‏\"‏ ‏.‏",
+        "heading": "باب الْوَلَدِ لِلْفِرَاشِ وَلِلْعَاهِرِ الْحَجَرُ"
+      },
+      "english": {
+        "hadith": "the Prophet said: \"The child is for the bed (i.e., belongs to the husband) and the fornicator gets nothing!'",
+        "heading": "Chapter: The child is for the bed and the fornicator gets nothing",
+        "narrator": "It was narrated from Abu Hurairah that:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2006",
+      "inBookRef": "Book 9, Hadith 162",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47934,
+      "hadithNumber": "2007",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا إِسْمَاعِيلُ بْنُ عَيَّاشٍ، حَدَّثَنَا شُرَحْبِيلُ بْنُ مُسْلِمٍ، قَالَ سَمِعْتُ أَبَا أُمَامَةَ الْبَاهِلِيَّ، يَقُولُ سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ الْوَلَدُ لِلْفِرَاشِ وَلِلْعَاهِرِ الْحَجَرُ ‏\"‏ ‏.‏",
+        "heading": "باب الْوَلَدِ لِلْفِرَاشِ وَلِلْعَاهِرِ الْحَجَرُ"
+      },
+      "english": {
+        "hadith": "\"I heard Abu Um Amah Al-Bahili say: 'I heard the Messenger of Allah say: \"The child is for the bed and the fornicator gets nothing.\"",
+        "heading": "Chapter: The child is for the bed and the fornicator gets nothing",
+        "narrator": "Shurahbil bin Muslim said:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2007",
+      "inBookRef": "Book 9, Hadith 163",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47935,
+      "hadithNumber": "2008",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَحْمَدُ بْنُ عَبْدَةَ، حَدَّثَنَا حَفْصُ بْنُ جُمَيْعٍ، حَدَّثَنَا سِمَاكٌ، عَنْ عِكْرِمَةَ، عَنِ ابْنِ عَبَّاسٍ، أَنَّ امْرَأَةً، جَاءَتْ إِلَى النَّبِيِّ ـ صلى الله عليه وسلم ـ فَأَسْلَمَتْ ‏.‏ فَتَزَوَّجَهَا رَجُلٌ ‏.‏ قَالَ فَجَاءَ زَوْجُهَا الأَوَّلُ فَقَالَ يَا رَسُولَ اللَّهِ إِنِّي قَدْ كُنْتُ أَسْلَمْتُ مَعَهَا وَعَلِمَتْ بِإِسْلاَمِي ‏.‏ قَالَ فَانْتَزَعَهَا رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ مِنْ زَوْجِهَا الآخَرِ وَرَدَّهَا إِلَى زَوْجِهَا الأَوَّلِ ‏.‏",
+        "heading": "باب فِي الزَّوْجَيْنِ يُسْلِمُ أَحَدُهُمَا قَبْلَ الآخَرِ"
+      },
+      "english": {
+        "hadith": "a woman came to the Prophet and became Muslim, and a man married her. Then her first husband came and said: \"O Messenger of Allah, I became Muslim with her, and she knew that I was Muslim.\" So the Messenger of Allah took her away from her second husband and returned her to her first husband.",
+        "heading": "Chapter: When one spouse becomes Muslim before the other",
+        "narrator": "It was narrated from Ibn 'Abbas that:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2008",
+      "inBookRef": "Book 9, Hadith 164",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47936,
+      "hadithNumber": "2009",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ خَلاَّدٍ، وَيَحْيَى بْنُ حَكِيمٍ، قَالاَ حَدَّثَنَا يَزِيدُ بْنُ هَارُونَ، أَنْبَأَنَا مُحَمَّدُ بْنُ إِسْحَاقَ، عَنْ دَاوُدَ بْنِ الْحُصَيْنِ، عَنْ عِكْرِمَةَ، عَنِ ابْنِ عَبَّاسٍ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ رَدَّ ابْنَتَهُ عَلَى أَبِي الْعَاصِ بْنِ الرَّبِيعِ بَعْدَ سَنَتَيْنِ بِنِكَاحِهَا الأَوَّلِ ‏.‏",
+        "heading": "باب فِي الزَّوْجَيْنِ يُسْلِمُ أَحَدُهُمَا قَبْلَ الآخَرِ"
+      },
+      "english": {
+        "hadith": "the Messenger of Allah returned his daughter to Abul-'As bin Rabi' after two years, on the basis of the first marriage contract.",
+        "heading": "Chapter: When one spouse becomes Muslim before the other",
+        "narrator": "It was narrated from Ibn 'Abbas that:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2009",
+      "inBookRef": "Book 9, Hadith 165",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47937,
+      "hadithNumber": "2010",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، عَنْ حَجَّاجٍ، عَنْ عَمْرِو بْنِ شُعَيْبٍ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ رَدَّ ابْنَتَهُ زَيْنَبَ عَلَى أَبِي الْعَاصِ بْنِ الرَّبِيعِ بِنِكَاحٍ جَدِيدٍ ‏.‏",
+        "heading": "باب فِي الزَّوْجَيْنِ يُسْلِمُ أَحَدُهُمَا قَبْلَ الآخَرِ"
+      },
+      "english": {
+        "hadith": "the Messenger of Allah, returned his daughter Zainab to Abul-As bin Rabi', with a new marriage contract.",
+        "heading": "Chapter: When one spouse becomes Muslim before the other",
+        "narrator": "It was narrated from 'Amr bin Shu'aib, from his father, from his grand father, that:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2010",
+      "inBookRef": "Book 9, Hadith 166",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47938,
+      "hadithNumber": "2011",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا يَحْيَى بْنُ إِسْحَاقَ، حَدَّثَنَا يَحْيَى بْنُ أَيُّوبَ، عَنْ مُحَمَّدِ بْنِ عَبْدِ الرَّحْمَنِ بْنِ نَوْفَلٍ الْقُرَشِيِّ، عَنْ عُرْوَةَ، عَنْ عَائِشَةَ، عَنْ جُدَامَةَ بِنْتِ وَهْبٍ الأَسَدِيَّةِ، أَنَّهَا قَالَتْ سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ قَدْ أَرَدْتُ أَنْ أَنْهَى عَنِ الْغِيَالِ فَإِذَا فَارِسُ وَالرُّومُ يُغِيلُونَ فَلاَ يَقْتُلُونَ أَوْلاَدَهُمْ ‏\"‏ ‏.‏ وَسَمِعْتُهُ يَقُولُ وَسُئِلَ عَنِ الْعَزْلِ فَقَالَ ‏\"‏ هُوَ الْوَأْدُ الْخَفِيُّ ‏\"‏ ‏.‏",
+        "heading": "باب الْغَيْلِ"
+      },
+      "english": {
+        "hadith": "\"I heard the Messenger of Allah say: 'I wanted to forbid intercourse with a nursing mother, but then (I saw that) the Persians and the Romans do this, and it does not kill their children.' And I heard him say/when he was asked about coitus interruptus: 'It is the disguised form of b.rryirg children alive.\"",
+        "heading": "Chapter: Intercourse with a nursing mother",
+        "narrator": "It was narrated that Judamah bint Wahb Al-Asadiyyah said:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2011",
+      "inBookRef": "Book 9, Hadith 167",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47939,
+      "hadithNumber": "2012",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا يَحْيَى بْنُ حَمْزَةَ، عَنْ عَمْرِو بْنِ مُهَاجِرٍ، أَنَّهُ سَمِعَ أَبَاهُ الْمُهَاجِرَ بْنَ أَبِي مُسْلِمٍ، يُحَدِّثُ عَنْ أَسْمَاءَ بِنْتِ يَزِيدَ بْنِ السَّكَنِ، وَكَانَتْ، مَوْلاَتَهُ أَنَّهَا سَمِعَتْ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ لاَ تَقْتُلُوا أَوْلاَدَكُمْ سِرًّا فَوَالَّذِي نَفْسِي بِيَدِهِ إِنَّ الْغَيْلَ لَيُدْرِكُ الْفَارِسَ عَلَى ظَهْرِ فَرَسِهِ حَتَّى يَصْرَعَهُ ‏\"‏ ‏.‏",
+        "heading": "باب الْغَيْلِ"
+      },
+      "english": {
+        "hadith": "she heard the Messenger of Allah say: \"Do not kill your children secretly, for by the One in Whose Hand is my soul, intercourse with a breastfeeding woman catches up with people when they are riding their horses (in battle) and wrestles them to the ground.\"",
+        "heading": "Chapter: Intercourse with a nursing mother",
+        "narrator": "It was narrated from Muhajir bin Abu Muslim, from Asma' bint Yazid bin Sakary who was his freed slave womary that:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2012",
+      "inBookRef": "Book 9, Hadith 168",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47940,
+      "hadithNumber": "2013",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا مُؤَمَّلٌ، حَدَّثَنَا سُفْيَانُ، عَنِ الأَعْمَشِ، عَنْ سَالِمِ بْنِ أَبِي الْجَعْدِ، عَنْ أَبِي أُمَامَةَ، قَالَ أَتَتِ النَّبِيَّ ـ صلى الله عليه وسلم ـ امْرَأَةٌ مَعَهَا صَبِيَّانِ لَهَا قَدْ حَمَلَتْ أَحَدَهُمَا وَهِيَ تَقُودُ الآخَرَ فَقَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ حَامِلاَتٌ وَالِدَاتٌ رَحِيمَاتٌ لَوْلاَ مَا يَأْتِينَ إِلَى أَزْوَاجِهِنَّ دَخَلَ مُصَلِّيَاتُهُنَّ الْجَنَّةَ ‏\"‏ ‏.‏",
+        "heading": "باب فِي الْمَرْأَةِ تُؤْذِي زَوْجَهَا"
+      },
+      "english": {
+        "hadith": "\"A woman came to the Prophet with two of her children, carrying one and leading the other. The Messenger of Allah said: 'They carry children and give birth to them and are compassionate. If they do not annoy their husbands, those among them who perform prayer will enter Paradise.\"'",
+        "heading": "Chapter: A woman who annoys her husband",
+        "narrator": "It was narrated that Abu Umamah said:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2013",
+      "inBookRef": "Book 9, Hadith 169",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47941,
+      "hadithNumber": "2014",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ الْوَهَّابِ بْنُ الضَّحَّاكِ، حَدَّثَنَا إِسْمَاعِيلُ بْنُ عَيَّاشٍ، عَنْ بَحِيرِ بْنِ سَعْدٍ، عَنْ خَالِدِ بْنِ مَعْدَانَ، عَنْ كَثِيرِ بْنِ مُرَّةَ، عَنْ مُعَاذِ بْنِ جَبَلٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ لاَ تُؤْذِي امْرَأَةٌ زَوْجَهَا إِلاَّ قَالَتْ زَوْجَتُهُ مِنَ الْحُورِ الْعِينِ لاَ تُؤْذِيهِ قَاتَلَكِ اللَّهُ فَإِنَّمَا هُوَ عِنْدَكِ دَخِيلٌ أَوْشَكَ أَنْ يُفَارِقَكِ إِلَيْنَا ‏\"‏ ‏.‏",
+        "heading": "باب فِي الْمَرْأَةِ تُؤْذِي زَوْجَهَا"
+      },
+      "english": {
+        "hadith": "the Messenger of Allah said: \"No woman annoys her husband but his wife among houris (of Paradise) safs: 'Do not annoy him, may Allah destroy you, for he is just a temporary guest with you and soon he will leave you and join us.\"'",
+        "heading": "Chapter: A woman who annoys her husband",
+        "narrator": "It was narrated from Mu'adh bin Jabal that:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2014",
+      "inBookRef": "Book 9, Hadith 170",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47942,
+      "hadithNumber": "2015",
+      "chapterId": "9",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا يَحْيَى بْنُ مُعَلَّى بْنِ مَنْصُورٍ، حَدَّثَنَا إِسْحَاقُ بْنُ مُحَمَّدٍ الْفَرْوِيُّ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ عُمَرَ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ لاَ يُحَرِّمُ الْحَرَامُ الْحَلاَلَ ‏\"‏ ‏.‏",
+        "heading": "باب لاَ يُحَرِّمُ الْحَرَامُ الْحَلاَلَ"
+      },
+      "english": {
+        "hadith": "the Prophet, said: \"What is Haram does not make what is Halal into what is Haram.”",
+        "heading": "Chapter: What is Haram does not make what is Halal a Haram",
+        "narrator": "It was narrated from Ibn 'Umar that:"
+      },
+      "chapter": {
+        "number": "9",
+        "arabic": "كتاب النكاح",
+        "english": "The Chapters on Marriage"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2015",
+      "inBookRef": "Book 9, Hadith 171",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47943,
+      "hadithNumber": "2016",
+      "chapterId": "10",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا سُوَيْدُ بْنُ سَعِيدٍ، وَعَبْدُ اللَّهِ بْنُ عَامِرِ بْنِ زُرَارَةَ، وَمَسْرُوقُ بْنُ الْمَرْزُبَانِ، قَالُوا حَدَّثَنَا يَحْيَى بْنُ زَكَرِيَّا بْنِ أَبِي زَائِدَةَ، عَنْ صَالِحِ بْنِ صَالِحِ بْنِ حَىٍّ، عَنْ سَلَمَةَ بْنِ كُهَيْلٍ، عَنْ سَعِيدِ بْنِ جُبَيْرٍ، عَنِ ابْنِ عَبَّاسٍ، عَنْ عُمَرَ بْنِ الْخَطَّابِ، ‏.‏ أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ طَلَّقَ حَفْصَةَ ثُمَّ رَاجَعَهَا ‏.‏",
+        "heading": "باب الطَّلاَقِ"
+      },
+      "english": {
+        "hadith": "the Messenger of Allah divorced Hafsah then took her back.",
+        "heading": "Chapter: Divorce",
+        "narrator": "It was narrated from 'Umar bin Khattab that:"
+      },
+      "chapter": {
+        "number": "10",
+        "arabic": "كتاب الطلاق",
+        "english": "The Chapters on Divorce"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2016",
+      "inBookRef": "Book 10, Hadith 1",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47944,
+      "hadithNumber": "2017",
+      "chapterId": "10",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا مُؤَمَّلٌ، حَدَّثَنَا سُفْيَانُ، عَنْ أَبِي إِسْحَاقَ، عَنْ أَبِي بُرْدَةَ، عَنْ أَبِي مُوسَى، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ مَا بَالُ أَقْوَامٍ يَلْعَبُونَ بِحُدُودِ اللَّهِ يَقُولُ أَحَدُهُمْ قَدْ طَلَّقْتُكِ قَدْ رَاجَعْتُكِ ‏.‏ قَدْ طَلَّقْتُكِ ‏\"‏ ‏.‏",
+        "heading": "باب الطَّلاَقِ"
+      },
+      "english": {
+        "hadith": "the Messenger of Allah said: What is wrong with people who play with the limits imposed by Allah, and one of them says: \"I divorce you, I take you back, I divorce you?\"",
+        "heading": "Chapter: Divorce",
+        "narrator": "It was narrated from Abu Musa that:"
+      },
+      "chapter": {
+        "number": "10",
+        "arabic": "كتاب الطلاق",
+        "english": "The Chapters on Divorce"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2017",
+      "inBookRef": "Book 10, Hadith 2",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47945,
+      "hadithNumber": "2018",
+      "chapterId": "10",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا كَثِيرُ بْنُ عُبَيْدٍ الْحِمْصِيُّ، حَدَّثَنَا مُحَمَّدُ بْنُ خَالِدٍ، عَنْ عُبَيْدِ اللَّهِ بْنِ الْوَلِيدِ الْوَصَّافِيِّ، عَنْ مُحَارِبِ بْنِ دِثَارٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ أَبْغَضُ الْحَلاَلِ إِلَى اللَّهِ الطَّلاَقُ ‏\"‏ ‏.‏",
+        "heading": "باب الطَّلاَقِ"
+      },
+      "english": {
+        "hadith": "the Messenger of Allah said: \"The most hated of permissible things to Allah is divorce. \"",
+        "heading": "Chapter: Divorce",
+        "narrator": "It was narrated from 'Abdullah bin 'Umar that:"
+      },
+      "chapter": {
+        "number": "10",
+        "arabic": "كتاب الطلاق",
+        "english": "The Chapters on Divorce"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2018",
+      "inBookRef": "Book 10, Hadith 3",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47946,
+      "hadithNumber": "2019",
+      "chapterId": "10",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ إِدْرِيسَ، عَنْ عُبَيْدِ اللَّهِ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، قَالَ طَلَّقْتُ امْرَأَتِي وَهِيَ حَائِضٌ فَذَكَرَ ذَلِكَ عُمَرُ لِرَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ فَقَالَ ‏ \"‏ مُرْهُ فَلْيُرَاجِعْهَا حَتَّى تَطْهُرَ ثُمَّ تَحِيضَ ثُمَّ تَطْهُرَ ثُمَّ إِنْ شَاءَ طَلَّقَهَا قَبْلَ أَنْ يُجَامِعَهَا وَإِنْ شَاءَ أَمْسَكَهَا فَإِنَّهَا الْعِدَّةُ الَّتِي أَمَرَ اللَّهُ ‏\"‏ ‏.‏",
+        "heading": "باب طَلاَقِ السُّنَّةِ"
+      },
+      "english": {
+        "hadith": "\"I divorced my wife when she was menstruating. 'Umar mentioned that to the Messenger of Allah and he said: 'Tell him to take her back until she becomes pure (i.e., her period ends), then she has her period (again), then she becomes pure (again), then if he wishes he may divorce her before having sexual relations with her, and if he wishes he may keep her. This is the waiting period that Allah has enjoined.'\"",
+        "heading": "Chapter: Divorce according to the Sunnah",
+        "narrator": "It was narrated that Ibn 'Umar said:"
+      },
+      "chapter": {
+        "number": "10",
+        "arabic": "كتاب الطلاق",
+        "english": "The Chapters on Divorce"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2019",
+      "inBookRef": "Book 10, Hadith 4",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26374,
+      "hadithNumber": "2020",
+      "chapterId": "10",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، عَنْ سُفْيَانَ، عَنْ أَبِي إِسْحَاقَ، عَنْ أَبِي الأَحْوَصِ، عَنْ عَبْدِ اللَّهِ، قَالَ طَلاَقُ السُّنَّةِ أَنْ يُطَلِّقَهَا طَاهِرًا مِنْ غَيْرِ جِمَاعٍ ‏.‏",
+        "heading": "باب طَلاَقِ السُّنَّةِ"
+      },
+      "english": {
+        "hadith": "\"Divorce according to the Sunnah means divorcing her when she is pure, ( i.e., not menstruating) and without having had intercourse with her (during that cycle).\"",
+        "heading": "Chapter: Divorce according to the Sunnah",
+        "narrator": "It was narrated that Abdullah said:"
+      },
+      "chapter": {
+        "number": "10",
+        "arabic": "كتاب الطلاق",
+        "english": "The Chapters on Divorce"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2020",
+      "inBookRef": "Book 10, Hadith 5",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47947,
+      "hadithNumber": "2021",
+      "chapterId": "10",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مَيْمُونٍ الرَّقِّيُّ، حَدَّثَنَا حَفْصُ بْنُ غِيَاثٍ، عَنِ الأَعْمَشِ، عَنْ أَبِي إِسْحَاقَ، عَنْ أَبِي الأَحْوَصِ، عَنْ عَبْدِ اللَّهِ، قَالَ طَلاَقُ السُّنَّةِ يُطَلِّقُهَا عِنْدَ كُلِّ طُهْرٍ تَطْلِيقَةً فَإِذَا طَهُرَتِ الثَّالِثَةَ طَلَّقَهَا وَعَلَيْهَا بَعْدَ ذَلِكَ حَيْضَةٌ ‏.‏",
+        "heading": "باب طَلاَقِ السُّنَّةِ"
+      },
+      "english": {
+        "hadith": "\"Divorce according to the Sunnah means divorcing her with one divorce in each cycle when she is pure, then when she becomes pure the third time, then he pronounces divorce again, and after that she must wait one more menstrual cycle.\"",
+        "heading": "Chapter: Divorce according to the Sunnah",
+        "narrator": "It was narrated that 'Abdullah said:"
+      },
+      "chapter": {
+        "number": "10",
+        "arabic": "كتاب الطلاق",
+        "english": "The Chapters on Divorce"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2021",
+      "inBookRef": "Book 10, Hadith 6",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47948,
+      "hadithNumber": "2022",
+      "chapterId": "10",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا نَصْرُ بْنُ عَلِيٍّ الْجَهْضَمِيُّ، حَدَّثَنَا عَبْدُ الأَعْلَى، حَدَّثَنَا هِشَامٌ، عَنْ مُحَمَّدٍ، عَنْ يُونُسَ بْنِ جُبَيْرٍ أَبِي غَلاَّبٍ، قَالَ سَأَلْتُ ابْنَ عُمَرَ عَنْ رَجُلٍ، طَلَّقَ امْرَأَتَهُ وَهِيَ حَائِضٌ فَقَالَ تَعْرِفُ عَبْدَ اللَّهِ بْنَ عُمَرَ طَلَّقَ امْرَأَتَهُ وَهِيَ حَائِضٌ فَأَتَى عُمَرُ النَّبِيَّ ـ صلى الله عليه وسلم ـ فَأَمَرَهُ أَنْ يُرَاجِعَهَا ‏.‏ قُلْتُ أَيُعْتَدُّ بِتِلْكَ قَالَ أَرَأَيْتَ إِنْ عَجَزَ وَاسْتَحْمَقَ",
+        "heading": "باب طَلاَقِ السُّنَّةِ"
+      },
+      "english": {
+        "hadith": "\"I asked Ibn 'Umar about a man who divorced his wife when she was menstruating. He said: 'Do you know 'Abdullah bin 'Umar? He divorced his wife when she was menstruating then 'Umar came to the Prophet (ﷺ) (and told him what had happened). He ordered him to take her back.' I said: 'Will that be counted (as a divorce)?' He said: 'Do You think he was helpless and behaving foolishly? [i.e., Yes, it counts (as a divorce).].\"'",
+        "heading": "Chapter: Divorce according to the Sunnah",
+        "narrator": "It was narrated that Yunus bin Jubair, Abu Ghallab, said:"
+      },
+      "chapter": {
+        "number": "10",
+        "arabic": "كتاب الطلاق",
+        "english": "The Chapters on Divorce"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2022",
+      "inBookRef": "Book 10, Hadith 7",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47949,
+      "hadithNumber": "2023",
+      "chapterId": "10",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَعَلِيُّ بْنُ مُحَمَّدٍ، قَالاَ حَدَّثَنَا وَكِيعٌ، عَنْ سُفْيَانَ، عَنْ مُحَمَّدِ بْنِ عَبْدِ الرَّحْمَنِ، مَوْلَى آلِ طَلْحَةَ عَنْ سَالِمٍ، عَنِ ابْنِ عُمَرَ، أَنَّهُ طَلَّقَ امْرَأَتَهُ وَهِيَ حَائِضٌ فَذَكَرَ ذَلِكَ عُمَرُ لِلنَّبِيِّ ـ صلى الله عليه وسلم ـ فَقَالَ ‏ \"‏ مُرْهُ فَلْيُرَاجِعْهَا ثُمَّ لِيُطَلِّقْهَا وَهِيَ طَاهِرٌ أَوْ حَامِلٌ ‏\"‏ ‏.‏",
+        "heading": "باب الْحَامِلِ كَيْفَ تُطَلَّقُ"
+      },
+      "english": {
+        "hadith": "he divorced his wife when she was menstruating, and 'Umar mentioned that to the Prophet (ﷺ). He said: \"Tell him to take her back then divorce her when she is pure (not menstruating) or pregnant.\"",
+        "heading": "Chapter: How a pregnant woman is to be divorced",
+        "narrator": "It was narrated from Ibn 'Umar that:"
+      },
+      "chapter": {
+        "number": "10",
+        "arabic": "كتاب الطلاق",
+        "english": "The Chapters on Divorce"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2023",
+      "inBookRef": "Book 10, Hadith 8",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47950,
+      "hadithNumber": "2024",
+      "chapterId": "10",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ رُمْحٍ، أَنْبَأَنَا اللَّيْثُ بْنُ سَعْدٍ، عَنْ إِسْحَاقَ بْنِ أَبِي فَرْوَةَ، عَنْ أَبِي الزِّنَادِ، عَنْ عَامِرٍ الشَّعْبِيِّ، قَالَ قُلْتُ لِفَاطِمَةَ بِنْتِ قَيْسٍ حَدِّثِينِي عَنْ طَلاَقِكِ، ‏.‏ قَالَتْ طَلَّقَنِي زَوْجِي ثَلاَثًا وَهُوَ خَارِجٌ إِلَى الْيَمَنِ فَأَجَازَ ذَلِكَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏.‏",
+        "heading": "باب مَنْ طَلَّقَ ثَلاَثًا فِي مَجْلِسٍ وَاحِدٍ"
+      },
+      "english": {
+        "hadith": "\"I said to Fatimah bint Qais: 'Tell me about your divorce.' She said: 'My husband divorced me three times when he was leaving for Yemen, and the Messenger of Allah (ﷺ) allowed that.\"'",
+        "heading": "Chapter: One who divorces his wife three times in one sitting",
+        "narrator": "It was narrated that 'Amir Sha'bi said:"
+      },
+      "chapter": {
+        "number": "10",
+        "arabic": "كتاب الطلاق",
+        "english": "The Chapters on Divorce"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2024",
+      "inBookRef": "Book 10, Hadith 9",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26379,
+      "hadithNumber": "2025",
+      "chapterId": "10",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا بِشْرُ بْنُ هِلاَلٍ الصَّوَّافُ، حَدَّثَنَا جَعْفَرُ بْنُ سُلَيْمَانَ الضُّبَعِيُّ، عَنْ يَزِيدَ الرِّشْكِ، عَنْ مُطَرِّفِ بْنِ عَبْدِ اللَّهِ بْنِ الشِّخِّيرِ، أَنَّ عِمْرَانَ بْنَ الْحُصَيْنِ، سُئِلَ عَنْ رَجُلٍ، يُطَلِّقُ امْرَأَتَهُ ثُمَّ يَقَعُ بِهَا وَلَمْ يُشْهِدْ عَلَى طَلاَقِهَا وَلاَ عَلَى رَجْعَتِهَا ‏.‏ فَقَالَ عِمْرَانُ طَلَّقْتَ بِغَيْرِ سُنَّةٍ وَرَاجَعْتَ بِغَيْرِ سُنَّةٍ أَشْهِدْ عَلَى طَلاَقِهَا وَعَلَى رَجْعَتِهَا ‏.‏",
+        "heading": "باب الرَّجْعَةِ"
+      },
+      "english": {
+        "hadith": "was asked about a man who divorced his wife then had intercourse with her, and there were no witnesses to his divorcing her or his taking her back. 'Imran said: \"You have divorced (her) in a manner that is not according to the Sunnah, and you have taken her back in a manner that is not according to the Sunnah. Bring people to witness your divorcing her and taking her back.\"",
+        "heading": "Chapter: Taking one’s wife back",
+        "narrator": "'Imran bin Husain:"
+      },
+      "chapter": {
+        "number": "10",
+        "arabic": "كتاب الطلاق",
+        "english": "The Chapters on Divorce"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2025",
+      "inBookRef": "Book 10, Hadith 10",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26380,
+      "hadithNumber": "2026",
+      "chapterId": "10",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عُمَرَ بْنِ هَيَّاجٍ، حَدَّثَنَا قَبِيصَةُ بْنُ عُقْبَةَ، حَدَّثَنَا سُفْيَانُ، عَنْ عَمْرِو بْنِ مَيْمُونٍ، عَنْ أَبِيهِ، عَنِ الزُّبَيْرِ بْنِ الْعَوَّامِ، أَنَّهُ كَانَتْ عِنْدَهُ أُمُّ كُلْثُومٍ بِنْتُ عُقْبَةَ فَقَالَتْ لَهُ وَهِيَ حَامِلٌ طَيِّبْ نَفْسِي بِتَطْلِيقَةٍ ‏.‏ فَطَلَّقَهَا تَطْلِيقَةً ثُمَّ خَرَجَ إِلَى الصَّلاَةِ فَرَجَعَ وَقَدْ وَضَعَتْ ‏.‏ فَقَالَ مَالَهَا خَدَعَتْنِي خَدَعَهَا اللَّهُ ثُمَّ أَتَى النَّبِيَّ ـ صلى الله عليه وسلم ـ فَقَالَ ‏ \"‏ سَبَقَ الْكِتَابُ أَجَلَهُ اخْطُبْهَا إِلَى نَفْسِهَا ‏\"‏ ‏.‏",
+        "heading": "باب الْمُطَلَّقَةِ الْحَامِلِ إِذَا وَضَعَتْ ذَا بَطْنِهَا بَانَتْ"
+      },
+      "english": {
+        "hadith": "he was married to Umm Kulthum bint 'Uqbah, and she said to him when she was pregnant. \"I will accept one divorce.\" So he divorced her once. Then he went out for prayer, and when he came back she had given birth. He said: \"What is wrong with her? She misled me may Allah mislead her!\" Then he came to the Prophet (ﷺ), who said: \"Her waiting period is over (and she is divorced); propose marriage a new to her.\"",
+        "heading": "Chapter: When a divorced pregnant woman gives birth, the divorce becomes irrevocable",
+        "narrator": "It was narrated from Zubair bin 'Awwam that:"
+      },
+      "chapter": {
+        "number": "10",
+        "arabic": "كتاب الطلاق",
+        "english": "The Chapters on Divorce"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2026",
+      "inBookRef": "Book 10, Hadith 11",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26381,
+      "hadithNumber": "2027",
+      "chapterId": "10",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَبُو الأَحْوَصِ، عَنْ مَنْصُورٍ، عَنْ إِبْرَاهِيمَ، عَنِ الأَسْوَدِ، عَنْ أَبِي السَّنَابِلِ، قَالَ وَضَعَتْ سُبَيْعَةُ الأَسْلَمِيَّةُ بِنْتُ الْحَارِثِ حَمْلَهَا بَعْدَ وَفَاةِ زَوْجِهَا بِبِضْعٍ وَعِشْرِينَ لَيْلَةً فَلَمَّا تَعَلَّتْ مِنْ نِفَاسِهَا تَشَوَّفَتْ فَعِيبَ ذَلِكَ عَلَيْهَا وَذُكِرَ أَمْرُهَا لِلنَّبِيِّ ـ صلى الله عليه وسلم ـ فَقَالَ ‏ \"‏ إِنْ تَفْعَلْ فَقَدْ مَضَى أَجَلُهَا ‏\"‏ ‏.‏",
+        "heading": "باب الْحَامِلِ الْمُتَوَفَّى عَنْهَا زَوْجُهَا إِذَا وَضَعَتْ حَلَّتْ لِلأَزْوَاجِ"
+      },
+      "english": {
+        "hadith": "\"Subai'ah Aslamiyyah bint Harith gave birth twenty-odd days after her husband died. When her postnatal bleeding ended, she adorned herself, and was criticized for doing that. Her case was mentioned to the Prophet (ﷺ) and he said: 'If she does that, then her waiting period is over.\"'",
+        "heading": "Chapter: When a pregnant widow gives birth, it is permissible for her to remarry",
+        "narrator": "It was narrated that Abu Sanabil said:"
+      },
+      "chapter": {
+        "number": "10",
+        "arabic": "كتاب الطلاق",
+        "english": "The Chapters on Divorce"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2027",
+      "inBookRef": "Book 10, Hadith 12",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26382,
+      "hadithNumber": "2028",
+      "chapterId": "10",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَلِيُّ بْنُ مُسْهِرٍ، عَنْ دَاوُدَ بْنِ أَبِي هِنْدٍ، عَنِ الشَّعْبِيِّ، عَنْ مَسْرُوقٍ، وَعَمْرِو بْنِ عُتْبَةَ، أَنَّهُمَا كَتَبَا إِلَى سُبَيْعَةَ بِنْتِ الْحَارِثِ يَسْأَلاَنِهَا عَنْ أَمْرِهَا، فَكَتَبَتْ إِلَيْهِمَا إِنَّهَا وَضَعَتْ بَعْدَ وَفَاةِ زَوْجِهَا بِخَمْسَةٍ وَعِشْرِينَ فَتَهَيَّأَتْ تَطْلُبُ الْخَيْرَ فَمَرَّ بِهَا أَبُو السَّنَابِلِ بْنُ بَعْكَكٍ فَقَالَ قَدْ أَسْرَعْتِ اعْتَدِّي آخِرَ الأَجَلَيْنِ أَرْبَعَةَ أَشْهُرٍ وَعَشْرًا ‏.‏ فَأَتَيْتُ النَّبِيَّ ـ صلى الله عليه وسلم ـ فَقُلْتُ يَا رَسُولَ اللَّهِ اسْتَغْفِرْ لِي ‏.‏ قَالَ ‏\"‏ وَمِمَّ ذَاكَ ‏\"‏ ‏.‏ فَأَخْبَرْتُهُ ‏.‏ فَقَالَ ‏ \"‏ إِنْ وَجَدْتِ زَوْجًا صَالِحًا فَتَزَوَّجِي ‏\"‏ ‏.‏",
+        "heading": "باب الْحَامِلِ الْمُتَوَفَّى عَنْهَا زَوْجُهَا إِذَا وَضَعَتْ حَلَّتْ لِلأَزْوَاجِ"
+      },
+      "english": {
+        "hadith": "She wrote to them saying that she gave birth twenty-five days after her husband died. Then she prepared herself, seeking to remarry. Abu Sanabil bin Ba'kak passed by her and said: \"You are in a hurry; observe waiting period for the longer period, four months and ten days.\" \"So I went to the Prophet (ﷺ) and said: 'O Messenger of Allah, (ﷺ) pray for forgiveness for me.' He said: 'Why is that.” I told him (what had happened). He said: 'If you find a righteous husband then marry him.\"'",
+        "heading": "Chapter: When a pregnant widow gives birth, it is permissible for her to remarry",
+        "narrator": "It was narrated that Masruq and 'Amr bin 'Utbah wrote to Subai'ah bint Harith, asking about her case.:"
+      },
+      "chapter": {
+        "number": "10",
+        "arabic": "كتاب الطلاق",
+        "english": "The Chapters on Divorce"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2028",
+      "inBookRef": "Book 10, Hadith 13",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47951,
+      "hadithNumber": "2029",
+      "chapterId": "10",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا نَصْرُ بْنُ عَلِيٍّ، وَمُحَمَّدُ بْنُ بَشَّارٍ، قَالاَ حَدَّثَنَا عَبْدُ اللَّهِ بْنُ دَاوُدَ، حَدَّثَنَا هِشَامُ بْنُ عُرْوَةَ، عَنْ أَبِيهِ، عَنِ الْمِسْوَرِ بْنِ مَخْرَمَةَ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ أَمَرَ سُبَيْعَةَ أَنْ تَنْكِحَ إِذَا تَعَلَّتْ مِنْ نِفَاسِهَا ‏.‏",
+        "heading": "باب الْحَامِلِ الْمُتَوَفَّى عَنْهَا زَوْجُهَا إِذَا وَضَعَتْ حَلَّتْ لِلأَزْوَاجِ"
+      },
+      "english": {
+        "hadith": "the Prophet (ﷺ) told Subai'ah to get married, when her postnatal bleeding ended.",
+        "heading": "Chapter: When a pregnant widow gives birth, it is permissible for her to remarry",
+        "narrator": "It was narrated from Miswar bin Makhramah that:"
+      },
+      "chapter": {
+        "number": "10",
+        "arabic": "كتاب الطلاق",
+        "english": "The Chapters on Divorce"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2029",
+      "inBookRef": "Book 10, Hadith 14",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26384,
+      "hadithNumber": "2030",
+      "chapterId": "10",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا أَبُو مُعَاوِيَةَ، عَنِ الأَعْمَشِ، عَنْ مُسْلِمٍ، عَنْ مَسْرُوقٍ، عَنْ عَبْدِ اللَّهِ بْنِ مَسْعُودٍ، قَالَ وَاللَّهِ لَمَنْ شَاءَ لاَعَنَّاهُ لأُنْزِلَتْ سُورَةُ النِّسَاءِ الْقُصْرَى بَعْدَ أَرْبَعَةِ أَشْهُرٍ وَعَشْرًا ‏.‏",
+        "heading": "باب الْحَامِلِ الْمُتَوَفَّى عَنْهَا زَوْجُهَا إِذَا وَضَعَتْ حَلَّتْ لِلأَزْوَاجِ"
+      },
+      "english": {
+        "hadith": "\"By Allah, for those who would like to go through the process of praying for Allah's curse to be upon the one who is wrong, the shorter Surah concerning women[l] was revealed after (the Verses[2] which speak of the waiting period of) four months and ten (days).\" [1] (65:40), [2] (2:234)",
+        "heading": "Chapter: When a pregnant widow gives birth, it is permissible for her to remarry",
+        "narrator": "It was narrated that' Abdullah bin Mas'ud said:"
+      },
+      "chapter": {
+        "number": "10",
+        "arabic": "كتاب الطلاق",
+        "english": "The Chapters on Divorce"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2030",
+      "inBookRef": "Book 10, Hadith 15",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26385,
+      "hadithNumber": "2031",
+      "chapterId": "10",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَبُو خَالِدٍ الأَحْمَرُ، سُلَيْمَانُ بْنُ حَيَّانَ عَنْ سَعْدِ بْنِ إِسْحَاقَ بْنِ كَعْبِ بْنِ عُجْرَةَ، عَنْ زَيْنَبَ بِنْتِ كَعْبِ بْنِ عُجْرَةَ، وَكَانَتْ، تَحْتَ أَبِي سَعِيدٍ الْخُدْرِيِّ أَنَّ أُخْتَهُ الْفُرَيْعَةَ بِنْتَ مَالِكٍ، قَالَتْ خَرَجَ زَوْجِي فِي طَلَبِ أَعْلاَجٍ لَهُ فَأَدْرَكَهُمْ بِطَرَفِ الْقَدُومِ فَقَتَلُوهُ فَجَاءَ نَعْىُ زَوْجِي وَأَنَا فِي دَارٍ مِنْ دُورِ الأَنْصَارِ شَاسِعَةٍ عَنْ دَارِ أَهْلِي فَأَتَيْتُ النَّبِيَّ ـ صلى الله عليه وسلم ـ فَقُلْتُ يَا رَسُولَ اللَّهِ إِنَّهُ جَاءَ نَعْىُ زَوْجِي وَأَنَا فِي دَارٍ شَاسِعَةٍ عَنْ دَارِ أَهْلِي وَدَارِ إِخْوَتِي وَلَمْ يَدَعْ مَالاً يُنْفِقُ عَلَىَّ وَلاَ مَالاً وَرِثْتُهُ ‏.‏ وَلاَ دَارًا يَمْلِكُهَا فَإِنْ رَأَيْتَ أَنْ تَأْذَنَ لِي فَأَلْحَقَ بِدَارِ أَهْلِي وَدَارِ إِخْوَتِي فَإِنَّهُ أَحَبُّ إِلَىَّ وَأَجْمَعُ لِي فِي بَعْضِ أَمْرِي ‏.‏ قَالَ ‏\"‏ فَافْعَلِي إِنْ شِئْتِ ‏\"‏ ‏.‏ قَالَتْ فَخَرَجْتُ قَرِيرَةً عَيْنِي لِمَا قَضَى اللَّهُ لِي عَلَى لِسَانِ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ حَتَّى إِذَا كُنْتُ فِي الْمَسْجِدِ - أَوْ فِي بَعْضِ الْحُجْرَةِ - دَعَانِي فَقَالَ ‏\"‏ كَيْفَ زَعَمْتِ ‏\"‏ ‏.‏ قَالَتْ فَقَصَصْتُ عَلَيْهِ فَقَالَ ‏ \"‏ امْكُثِي فِي بَيْتِكِ الَّذِي جَاءَ فِيهِ نَعْىُ زَوْجِكِ حَتَّى يَبْلُغَ الْكِتَابُ أَجَلَهُ ‏\" ‏ ‏.‏ قَالَتْ فَاعْتَدَدْتُ فِيهِ أَرْبَعَةَ أَشْهُرٍ وَعَشْرًا ‏.‏",
+        "heading": "باب أَيْنَ تَعْتَدُّ الْمُتَوَفَّى عَنْهَا زَوْجُهَا"
+      },
+      "english": {
+        "hadith": "that his sister Furai'ah bint Malik said: \"My husband went out to pursue some slaves of his. He caught up with them at the edge of Qadumttl and they killed him. News of his death reached me when I was in one of the houses of the Ansar, far away from the house of my family and my brothers. I went to the Prophet (ﷺ) and said: 'O Messenger of Allah (ﷺ), there has come to me news of my husband's death and I am in a house far away from the house of my people and the house of my brothers. He did not leave any money that could be spent on me, or any inheritance, or any house I may take possession of. If you think that you could give me permission to join my family and my brothers, then that is what I prefer and is better for me in some ways.' He said: 'Do that if you wish.' Then I went out, feeling happy with the ruling of Allah given upon the lips of the Messenger of Allah (ﷺ), until, when I was in the mosque, or, in one of the apartments, he called me and said: 'What did you say?' I told him the story, and he said: 'Stay in the house in which the news of your husband's death came to you, until your waiting period is ever.\"' She said: \"So I observed the waiting period there for four months and ten (days).\"",
+        "heading": "Chapter: Where should the woman whose husband died observe her waiting period?",
+        "narrator": "It was narrated from Zainab bint Ka'b bin 'Ujrah, who was married to Abu Sa'eed Al-Khudri,:"
+      },
+      "chapter": {
+        "number": "10",
+        "arabic": "كتاب الطلاق",
+        "english": "The Chapters on Divorce"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2031",
+      "inBookRef": "Book 10, Hadith 16",
+      "gradeArabic": ""
+    },
+    {
+      "id": 26386,
+      "hadithNumber": "2032",
+      "chapterId": "10",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ عَبْدِ اللَّهِ، حَدَّثَنَا ابْنُ أَبِي الزِّنَادِ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، قَالَ دَخَلْتُ عَلَى مَرْوَانَ فَقُلْتُ لَهُ امْرَأَةٌ مِنْ أَهْلِكَ طُلِّقَتْ فَمَرَرْتُ عَلَيْهَا وَهِيَ تَنْتَقِلُ فَقَالَتْ أَمَرَتْنَا فَاطِمَةُ بِنْتُ قَيْسٍ وَأَخْبَرَتْنَا أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ أَمَرَهَا أَنْ تَنْتَقِلَ ‏.‏ فَقَالَ مَرْوَانُ هِيَ أَمَرَتْهُمْ بِذَلِكَ ‏.‏ قَالَ عُرْوَةُ فَقُلْتُ أَمَا وَاللَّهِ لَقَدْ عَابَتْ ذَلِكَ عَائِشَةُ وَقَالَتْ إِنَّ فَاطِمَةَ كَانَتْ فِي مَسْكَنٍ وَحْشٍ فَخِيفَ عَلَيْهَا فَلِذَلِكَ أَرْخَصَ لَهَا رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏.‏",
+        "heading": "باب هَلْ تَخْرُجُ الْمَرْأَةُ فِي عِدَّتِهَا‏"
+      },
+      "english": {
+        "hadith": "\"I entered upon Marwan and said to him: 'A women from your family has been divorced. I passed by her and she was moving. She said: 'Fatimah bint Qais told us to do that, and she told us that the Messenger of Allah (ﷺ) told her to move.' Marwan said: 'She told them to do that.\"' 'Urwah said: \"l said: 'By Allah, 'Aishah did not like that, and said: 'Fatimah was living in a deserted house and it was feared for her (safety and well being), so the Messenger of Allah (ﷺ) granted a concession to her.'\"",
+        "heading": "Chapter: Can a woman go out during her waiting period?",
+        "narrator": "It was narrated from Hisham bin 'Urwah that his father said:"
+      },
+      "chapter": {
+        "number": "10",
+        "arabic": "كتاب الطلاق",
+        "english": "The Chapters on Divorce"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2032",
+      "inBookRef": "Book 10, Hadith 17",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47952,
+      "hadithNumber": "2033",
+      "chapterId": "10",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا حَفْصُ بْنُ غِيَاثٍ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ، قَالَتْ قَالَتْ فَاطِمَةُ بِنْتُ قَيْسٍ يَا رَسُولَ اللَّهِ إِنِّي أَخَافُ أَنْ يُقْتَحَمَ عَلَىَّ ‏.‏ فَأَمَرَهَا أَنْ تَتَحَوَّلَ ‏.‏",
+        "heading": "باب هَلْ تَخْرُجُ الْمَرْأَةُ فِي عِدَّتِهَا‏"
+      },
+      "english": {
+        "hadith": "“Fatimah bint Qais said: 'O Messenger of Allah, (ﷺ) I am afraid that someone may enter upon me by force.' So he told her to move.\"",
+        "heading": "Chapter: Can a woman go out during her waiting period?",
+        "narrator": "It was narrated that 'Aishah said:"
+      },
+      "chapter": {
+        "number": "10",
+        "arabic": "كتاب الطلاق",
+        "english": "The Chapters on Divorce"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2033",
+      "inBookRef": "Book 10, Hadith 18",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47953,
+      "hadithNumber": "2034",
+      "chapterId": "10",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا سُفْيَانُ بْنُ وَكِيعٍ، حَدَّثَنَا رَوْحٌ، ح وَحَدَّثَنَا أَحْمَدُ بْنُ مَنْصُورٍ، حَدَّثَنَا حَجَّاجُ بْنُ مُحَمَّدٍ، جَمِيعًا عَنِ ابْنِ جُرَيْجٍ، أَخْبَرَنِي أَبُو الزُّبَيْرِ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، قَالَ طُلِّقَتْ خَالَتِي فَأَرَادَتْ أَنْ تَجُدَّ نَخْلَهَا فَزَجَرَهَا رَجُلٌ أَنْ تَخْرُجَ إِلَيْهِ فَأَتَتِ النَّبِيَّ ـ صلى الله عليه وسلم ـ فَقَالَ ‏ \"‏ بَلَى فَجُدِّي نَخْلَكِ فَإِنَّكِ عَسَى أَنْ تَصَدَّقِي أَوْ تَفْعَلِي مَعْرُوفًا ‏\"‏ ‏.‏",
+        "heading": "باب هَلْ تَخْرُجُ الْمَرْأَةُ فِي عِدَّتِهَا‏"
+      },
+      "english": {
+        "hadith": "\"My maternal aunt was divorced, and she wanted to collect the harvest from her date-palm trees. A man rebuked her for going out to the trees. She went to the Prophet (ﷺ), who said: 'No, go and collect the harvest from your trees, for perhaps you will give some in charity or do a good deed with it.'\"",
+        "heading": "Chapter: Can a woman go out during her waiting period?",
+        "narrator": "It was narrated that Jabir bin 'Abdullah said:"
+      },
+      "chapter": {
+        "number": "10",
+        "arabic": "كتاب الطلاق",
+        "english": "The Chapters on Divorce"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2034",
+      "inBookRef": "Book 10, Hadith 19",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47954,
+      "hadithNumber": "2035",
+      "chapterId": "10",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَعَلِيُّ بْنُ مُحَمَّدٍ، قَالاَ حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا سُفْيَانُ، عَنْ أَبِي بَكْرِ بْنِ أَبِي الْجَهْمِ بْنِ صُخَيْرٍ الْعَدَوِيِّ، قَالَ سَمِعْتُ فَاطِمَةَ بِنْتَ قَيْسٍ، تَقُولُ إِنَّ زَوْجَهَا طَلَّقَهَا ثَلاَثًا فَلَمْ يَجْعَلْ لَهَا رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ سُكْنَى وَلاَ نَفَقَةً ‏.‏",
+        "heading": "باب الْمُطَلَّقَةِ ثَلاَثًا هَلْ لَهَا سُكْنَى وَنَفَقَةٌ"
+      },
+      "english": {
+        "hadith": "\"I heard Fatimah bint Qais say that her husband divorced her ttree times, and the Messenger of Allah (ﷺ) did not say that she was entitled to accommodation and maintenance.\"",
+        "heading": "Chapter: Does a woman who has been divorced three times have the right to accommodation and maintenance?",
+        "narrator": "It was narrated that Abu Bakr bin Abu Jahm bin Sukhair Al-'Adawi said:"
+      },
+      "chapter": {
+        "number": "10",
+        "arabic": "كتاب الطلاق",
+        "english": "The Chapters on Divorce"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2035",
+      "inBookRef": "Book 10, Hadith 20",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47955,
+      "hadithNumber": "2036",
+      "chapterId": "10",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا جَرِيرٌ، عَنْ مُغِيرَةَ، عَنِ الشَّعْبِيِّ، قَالَ قَالَتْ فَاطِمَةُ بِنْتُ قَيْسٍ طَلَّقَنِي زَوْجِي عَلَى عَهْدِ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ ثَلاَثًا فَقَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ لاَ سُكْنَى لَكِ وَلاَ نَفَقَةَ ‏\"‏ ‏.‏",
+        "heading": "باب الْمُطَلَّقَةِ ثَلاَثًا هَلْ لَهَا سُكْنَى وَنَفَقَةٌ"
+      },
+      "english": {
+        "hadith": "Fatimah bint Qais said: “My husband divorced me at the time of the Messenger of Allah (ﷺ) three times. The Messenger of Allah (ﷺ) said: 'You have no right to accommodation or to maintenance.'”",
+        "heading": "Chapter: Does a woman who has been divorced three times have the right to accommodation and maintenance?",
+        "narrator": "It was narrated that Sha'bi said:"
+      },
+      "chapter": {
+        "number": "10",
+        "arabic": "كتاب الطلاق",
+        "english": "The Chapters on Divorce"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2036",
+      "inBookRef": "Book 10, Hadith 21",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47956,
+      "hadithNumber": "2037",
+      "chapterId": "10",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَحْمَدُ بْنُ الْمِقْدَامِ أَبُو الأَشْعَثِ الْعِجْلِيُّ، حَدَّثَنَا عُبَيْدُ بْنُ الْقَاسِمِ، حَدَّثَنَا هِشَامُ بْنُ عُرْوَةَ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ، أَنَّ عَمْرَةَ بِنْتَ الْجَوْنِ، تَعَوَّذَتْ مِنْ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ حِينَ أُدْخِلَتْ عَلَيْهِ فَقَالَ ‏\"‏ لَقَدْ عُذْتِ بِمُعَاذٍ ‏\"‏ ‏.‏ فَطَلَّقَهَا وَأَمَرَ أُسَامَةَ أَوْ أَنَسًا فَمَتَّعَهَا بِثَلاَثَةِ أَثْوَابٍ رَازِقِيَّةٍ ‏.‏",
+        "heading": "باب مُتْعَةِ الطَّلاَقِ"
+      },
+      "english": {
+        "hadith": "'Amrah bint Jawn sought refuge.with Allah from the Messenger of Allah (ﷺ) when she was brought to him (as a bride) He said: \"You have sought refuge with Him in Whom refuge is sought.\" So he divorced her and told Usamah or Anas to give her, a gift of three garments of white flax.",
+        "heading": "Chapter: Giving a gift in the event of divorce",
+        "narrator": "It was narrated from 'Aishah that:"
+      },
+      "chapter": {
+        "number": "10",
+        "arabic": "كتاب الطلاق",
+        "english": "The Chapters on Divorce"
+      },
+      "grading": "Maudu (fabricated) (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2037",
+      "inBookRef": "Book 10, Hadith 22",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47957,
+      "hadithNumber": "2038",
+      "chapterId": "10",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا عَمْرُو بْنُ أَبِي سَلَمَةَ أَبُو حَفْصٍ التَّنِّيسِيُّ، عَنْ زُهَيْرٍ، عَنِ ابْنِ جُرَيْجٍ، عَنْ عَمْرِو بْنِ شُعَيْبٍ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ إِذَا ادَّعَتِ الْمَرْأَةُ طَلاَقَ زَوْجِهَا فَجَاءَتْ عَلَى ذَلِكَ بِشَاهِدٍ عَدْلٍ اسْتُحْلِفَ زَوْجُهَا فَإِنْ حَلَفَ بَطَلَتْ شَهَادَةُ الشَّاهِدِ وَإِنْ نَكَلَ فَنُكُولُهُ بِمَنْزِلَةِ شَاهِدٍ آخَرَ وَجَازَ طَلاَقُهُ ‏\"‏ ‏.‏",
+        "heading": "باب الرَّجُلِ يَجْحَدُ الطَّلاَقَ"
+      },
+      "english": {
+        "hadith": "the Prophet (ﷺ) said: \"If a woman claims that her husband has divorced her, and she brings a witness of good character (to testify) to that, her husband should be asked to swear an oath. If he swears, that will invalidate the testimony of the witness, but if he refuses then that will be equivalent to a second witness, and the divorce will take effect.\"",
+        "heading": "Chapter: When the man denies the divorce",
+        "narrator": "It was narrated from 'Amr bin Shu'aib, from his father, from his grandfather, that:"
+      },
+      "chapter": {
+        "number": "10",
+        "arabic": "كتاب الطلاق",
+        "english": "The Chapters on Divorce"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2038",
+      "inBookRef": "Book 10, Hadith 23",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47958,
+      "hadithNumber": "2039",
+      "chapterId": "10",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا حَاتِمُ بْنُ إِسْمَاعِيلَ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ حَبِيبِ بْنِ أَرْدَكَ، حَدَّثَنَا عَطَاءُ بْنُ أَبِي رَبَاحٍ، عَنْ يُوسُفَ بْنِ مَاهَكَ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ ثَلاَثٌ جِدُّهُنَّ جِدٌّ وَهَزْلُهُنَّ جِدٌّ النِّكَاحُ وَالطَّلاَقُ وَالرَّجْعَةُ ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ طَلَّقَ أَوْ نَكَحَ أَوْ رَاجَعَ لاَعِبًا"
+      },
+      "english": {
+        "hadith": "the Messenger of Allah (ﷺ) said: \"There are three matters in which seriousness is serious and joking is serious: marriage, divorce and taking back (one's wife). \"",
+        "heading": "Chapter: One who divorces, marries or takes back his wife in jest",
+        "narrator": "It was narrated from Abu Hurairah that:"
+      },
+      "chapter": {
+        "number": "10",
+        "arabic": "كتاب الطلاق",
+        "english": "The Chapters on Divorce"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2039",
+      "inBookRef": "Book 10, Hadith 24",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47959,
+      "hadithNumber": "2040",
+      "chapterId": "10",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَلِيُّ بْنُ مُسْهِرٍ، وَعَبْدَةُ بْنُ سُلَيْمَانَ، ح وَحَدَّثَنَا حُمَيْدُ بْنُ مَسْعَدَةَ، حَدَّثَنَا خَالِدُ بْنُ الْحَارِثِ، جَمِيعًا عَنْ سَعِيدِ بْنِ أَبِي عَرُوبَةَ، عَنْ قَتَادَةَ، عَنْ زُرَارَةَ بْنِ أَوْفَى، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِنَّ اللَّهَ تَجَاوَزَ لأُمَّتِي عَمَّا حَدَّثَتْ بِهِ أَنْفُسَهَا مَا لَمْ تَعْمَلْ بِهِ أَوْ تَكَلَّمْ بِهِ ‏\"‏ ‏.‏",
+        "heading": "باب مَنْ طَلَّقَ فِي نَفْسِهِ وَلَمْ يَتَكَلَّمْ بِهِ"
+      },
+      "english": {
+        "hadith": "the Messenger of Allah (ﷺ) said: \"Allah has forgiven my nation for what they think of to themselves, so long as they do not act upon it or speak of it.\"",
+        "heading": "Chapter: One who divorces his wife to himself, but did not speak the words out loud",
+        "narrator": "It was narrated from Abu Hurairah that:"
+      },
+      "chapter": {
+        "number": "10",
+        "arabic": "كتاب الطلاق",
+        "english": "The Chapters on Divorce"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2040",
+      "inBookRef": "Book 10, Hadith 25",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47960,
+      "hadithNumber": "2041",
+      "chapterId": "10",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا يَزِيدُ بْنُ هَارُونَ، ح وَحَدَّثَنَا مُحَمَّدُ بْنُ خَالِدِ بْنِ خِدَاشٍ، وَمُحَمَّدُ بْنُ يَحْيَى، قَالاَ حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ مَهْدِيٍّ، حَدَّثَنَا حَمَّادُ بْنُ سَلَمَةَ، عَنْ حَمَّادٍ، عَنْ إِبْرَاهِيمَ، عَنِ الأَسْوَدِ، عَنْ عَائِشَةَ، ‏.‏ أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ رُفِعَ الْقَلَمُ عَنْ ثَلاَثَةٍ عَنِ النَّائِمِ حَتَّى يَسْتَيْقِظَ وَعَنِ الصَّغِيرِ حَتَّى يَكْبَرَ وَعَنِ الْمَجْنُونِ حَتَّى يَعْقِلَ أَوْ يُفِيقَ ‏\" ‏ ‏.‏ قَالَ أَبُو بَكْرٍ فِي حَدِيثِهِ ‏\"‏ وَعَنِ الْمُبْتَلَى حَتَّى يَبْرَأَ ‏\"‏ ‏.‏",
+        "heading": "باب طَلاَقِ الْمَعْتُوهِ وَالصَّغِيرِ وَالنَّائِمِ"
+      },
+      "english": {
+        "hadith": "the Messenger of Allah said. \"The Pen has been lifted from three : from the sleeping person until he awakens, from the minor until he grows up, and from the insane person until he comes to his senses.\"In his narration, (one of the narrators Abu Bakr (Ibn Abu Shaibah) said: \"And from the afflicted person, unit he recovers\" (1)",
+        "heading": "Chapter: Divorce of one who is insane, a minor and one who is sleeping",
+        "narrator": "It was narrated from Aishah that:"
+      },
+      "chapter": {
+        "number": "10",
+        "arabic": "كتاب الطلاق",
+        "english": "The Chapters on Divorce"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2041",
+      "inBookRef": "Book 10, Hadith 26",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47961,
+      "hadithNumber": "2042",
+      "chapterId": "10",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا رَوْحُ بْنُ عُبَادَةَ، حَدَّثَنَا ابْنُ جُرَيْجٍ، أَنْبَأَنَا الْقَاسِمُ بْنُ يَزِيدَ، عَنْ عَلِيِّ بْنِ أَبِي طَالِبٍ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ يُرْفَعُ الْقَلَمُ عَنِ الصَّغِيرِ وَعَنِ الْمَجْنُونِ وَعَنِ النَّائِمِ ‏\"‏ ‏.‏",
+        "heading": "باب طَلاَقِ الْمَعْتُوهِ وَالصَّغِيرِ وَالنَّائِمِ"
+      },
+      "english": {
+        "hadith": "the Messenger of Allah (ﷺ) said: \"The Pen is lifted from the minor, the insane person and the sleeper.\"",
+        "heading": "Chapter: Divorce of one who is insane, a minor and one who is sleeping",
+        "narrator": "It was narrated from 'Ali bin Abu Talib that:"
+      },
+      "chapter": {
+        "number": "10",
+        "arabic": "كتاب الطلاق",
+        "english": "The Chapters on Divorce"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2042",
+      "inBookRef": "Book 10, Hadith 27",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47962,
+      "hadithNumber": "2043",
+      "chapterId": "10",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا إِبْرَاهِيمُ بْنُ مُحَمَّدِ بْنِ يُوسُفَ الْفِرْيَابِيُّ، حَدَّثَنَا أَيُّوبُ بْنُ سُوَيْدٍ، حَدَّثَنَا أَبُو بَكْرٍ الْهُذَلِيُّ، عَنْ شَهْرِ بْنِ حَوْشَبٍ، عَنْ أَبِي ذَرٍّ الْغِفَارِيِّ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِنَّ اللَّهَ تَجَاوَزَ عَنْ أُمَّتِي الْخَطَأَ وَالنِّسْيَانَ وَمَا اسْتُكْرِهُوا عَلَيْهِ ‏\"‏ ‏.‏",
+        "heading": "باب طَلاَقِ الْمُكْرَهِ وَالنَّاسِي"
+      },
+      "english": {
+        "hadith": "Allah has forgiven for me my nation their mistakes and forgetfulness, and what they are forced to do.\"",
+        "heading": "Chapter: Divorce of one who is compelled, and of one who is forgetful",
+        "narrator": "It was narrated from Abu Dharr Al-Ghifari that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "10",
+        "arabic": "كتاب الطلاق",
+        "english": "The Chapters on Divorce"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2043",
+      "inBookRef": "Book 10, Hadith 28",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47963,
+      "hadithNumber": "2044",
+      "chapterId": "10",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ مِسْعَرٍ، عَنْ قَتَادَةَ، عَنْ زُرَارَةَ بْنِ أَوْفَى، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِنَّ اللَّهَ تَجَاوَزَ لأُمَّتِي عَمَّا تُوَسْوِسُ بِهِ صُدُورُهَا ‏.‏ مَا لَمْ تَعْمَلْ بِهِ أَوْ تَتَكَلَّمْ بِهِ وَمَا اسْتُكْرِهُوا عَلَيْهِ ‏\"‏ ‏.‏",
+        "heading": "باب طَلاَقِ الْمُكْرَهِ وَالنَّاسِي"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said : \"Allah has forgiven my nation for the evil suggestions of their hearts, so long as they do not act upon it or speak of it, and for what they are forced to do.\"",
+        "heading": "Chapter: Divorce of one who is compelled, and of one who is forgetful",
+        "narrator": "It was narrated from Abu Hurairah that the:"
+      },
+      "chapter": {
+        "number": "10",
+        "arabic": "كتاب الطلاق",
+        "english": "The Chapters on Divorce"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2044",
+      "inBookRef": "Book 10, Hadith 29",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47964,
+      "hadithNumber": "2045",
+      "chapterId": "10",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الْمُصَفَّى الْحِمْصِيُّ، حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ، حَدَّثَنَا الأَوْزَاعِيُّ، عَنْ عَطَاءٍ، عَنِ ابْنِ عَبَّاسٍ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ إِنَّ اللَّهَ وَضَعَ عَنْ أُمَّتِي الْخَطَأَ وَالنِّسْيَانَ وَمَا اسْتُكْرِهُوا عَلَيْهِ ‏\"‏ ‏.‏",
+        "heading": "باب طَلاَقِ الْمُكْرَهِ وَالنَّاسِي"
+      },
+      "english": {
+        "hadith": "\"Allah has forgiven my nation for mistakes and forgetfulness, and what they are forced to do.\"",
+        "heading": "Chapter: Divorce of one who is compelled, and of one who is forgetful",
+        "narrator": "It was narrated from Ibn 'Abbas that the Prophet (ﷺ) said :"
+      },
+      "chapter": {
+        "number": "10",
+        "arabic": "كتاب الطلاق",
+        "english": "The Chapters on Divorce"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2045",
+      "inBookRef": "Book 10, Hadith 30",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47965,
+      "hadithNumber": "2046",
+      "chapterId": "10",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ نُمَيْرٍ، عَنْ مُحَمَّدِ بْنِ إِسْحَاقَ، عَنْ ثَوْرٍ، عَنْ عُبَيْدِ بْنِ أَبِي صَالِحٍ، عَنْ صَفِيَّةَ بِنْتِ شَيْبَةَ، قَالَتْ حَدَّثَتْنِي عَائِشَةُ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ لاَ طَلاَقَ وَلاَ عَتَاقَ فِي إِغْلاَقٍ ‏\"‏ ‏.‏",
+        "heading": "باب طَلاَقِ الْمُكْرَهِ وَالنَّاسِي"
+      },
+      "english": {
+        "hadith": "\"Aishah told me that the Messenger of Allah (ﷺ) said: 'There is no divorce and no manumission at the time of coercion.' \"",
+        "heading": "Chapter: Divorce of one who is compelled, and of one who is forgetful",
+        "narrator": "It was narrated that Safiyyah bint Shaibah said:"
+      },
+      "chapter": {
+        "number": "10",
+        "arabic": "كتاب الطلاق",
+        "english": "The Chapters on Divorce"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2046",
+      "inBookRef": "Book 10, Hadith 31",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47966,
+      "hadithNumber": "2047",
+      "chapterId": "10",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا هُشَيْمٌ، أَنْبَأَنَا عَامِرٌ الأَحْوَلُ، ح وَحَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا حَاتِمُ بْنُ إِسْمَاعِيلَ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ الْحَارِثِ، جَمِيعًا عَنْ عَمْرِو بْنِ شُعَيْبٍ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، ‏.‏ أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ لاَ طَلاَقَ فِيمَا لاَ يَمْلِكُ ‏\"‏ ‏.‏",
+        "heading": "باب لاَ طَلاَقَ قَبْلَ النِّكَاحِ"
+      },
+      "english": {
+        "hadith": "the Messenger of Allah said : \"There is no divorce regarding that which one does not possess.\"",
+        "heading": "Chapter: No divorce before marriage",
+        "narrator": "It was narrated from \"Amr bin Shu'aib, from his father, from his grandfather, that:"
+      },
+      "chapter": {
+        "number": "10",
+        "arabic": "كتاب الطلاق",
+        "english": "The Chapters on Divorce"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2047",
+      "inBookRef": "Book 10, Hadith 32",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47967,
+      "hadithNumber": "2048",
+      "chapterId": "10",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَحْمَدُ بْنُ سَعِيدٍ الدَّارِمِيُّ، حَدَّثَنَا عَلِيُّ بْنُ الْحُسَيْنِ بْنِ وَاقِدٍ، حَدَّثَنَا هِشَامُ بْنُ سَعْدٍ، عَنِ الزُّهْرِيِّ، عَنْ عُرْوَةَ، عَنِ الْمِسْوَرِ بْنِ مَخْرَمَةَ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ لاَ طَلاَقَ قَبْلَ نِكَاحٍ وَلاَ عِتْقَ قَبْلَ مِلْكٍ ‏\"‏ ‏.‏",
+        "heading": "باب لاَ طَلاَقَ قَبْلَ النِّكَاحِ"
+      },
+      "english": {
+        "hadith": "\"There is no divorce before marriage, and no manumission before taking possession.\"",
+        "heading": "Chapter: No divorce before marriage",
+        "narrator": "It was narrated from Miswar bin Makharamah that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "10",
+        "arabic": "كتاب الطلاق",
+        "english": "The Chapters on Divorce"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2048",
+      "inBookRef": "Book 10, Hadith 33",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47968,
+      "hadithNumber": "2049",
+      "chapterId": "10",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا عَبْدُ الرَّزَّاقِ، أَنْبَأَنَا مَعْمَرٌ، عَنْ جُوَيْبِرٍ، عَنِ الضَّحَّاكِ، عَنِ النَّزَّالِ بْنِ سَبْرَةَ، عَنْ عَلِيِّ بْنِ أَبِي طَالِبٍ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ لاَ طَلاَقَ قَبْلَ النِّكَاحِ ‏\"‏ ‏.‏",
+        "heading": "باب لاَ طَلاَقَ قَبْلَ النِّكَاحِ"
+      },
+      "english": {
+        "hadith": "\"There is no divorce before marriage.\"",
+        "heading": "Chapter: No divorce before marriage",
+        "narrator": "It was narrated from ' Ali bin Abu Talib that the Prophet (ﷺ) said :"
+      },
+      "chapter": {
+        "number": "10",
+        "arabic": "كتاب الطلاق",
+        "english": "The Chapters on Divorce"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2049",
+      "inBookRef": "Book 10, Hadith 34",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47969,
+      "hadithNumber": "2050",
+      "chapterId": "10",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ إِبْرَاهِيمَ الدِّمَشْقِيُّ، حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ، حَدَّثَنَا الأَوْزَاعِيُّ، قَالَ سَأَلْتُ الزُّهْرِيَّ أَىُّ أَزْوَاجِ النَّبِيِّ ـ صلى الله عليه وسلم ـ اسْتَعَاذَتْ مِنْهُ فَقَالَ أَخْبَرَنِي عُرْوَةُ عَنْ عَائِشَةَ أَنَّ ابْنَةَ الْجَوْنِ لَمَّا دَخَلَتْ عَلَى رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ فَدَنَا مِنْهَا قَالَتْ أَعُوذُ بِاللَّهِ مِنْكَ ‏.‏ فَقَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ عُذْتِ بِعَظِيمٍ ‏.‏ الْحَقِي بِأَهْلِكِ ‏\"‏ ‏.‏",
+        "heading": "باب مَا يَقَعُ بِهِ الطَّلاَقُ مِنَ الْكَلاَمِ"
+      },
+      "english": {
+        "hadith": "\"I asked Zuhri: 'Which of the wives of the Prophet (ﷺ) sought refuge with Allah from him? He said : \"Urwah told me, (narrating) from 'Aishah, that when the daughter of Jawn entered upon the Messenger of Allah (ﷺ) and he came close to her, she said: \"I seek refuge with Allah from you.\" the Messenger of Allah (ﷺ) said : \"You have sought refuge in the Almighty\" go to your family.\"",
+        "heading": "Chapter: (Words) by which divorce takes place",
+        "narrator": "Awza'i said :"
+      },
+      "chapter": {
+        "number": "10",
+        "arabic": "كتاب الطلاق",
+        "english": "The Chapters on Divorce"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 2050",
+      "inBookRef": "Book 10, Hadith 35",
+      "gradeArabic": ""
+    }
+  ]
+}

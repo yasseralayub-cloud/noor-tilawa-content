@@ -1,0 +1,1265 @@
+{
+  "book": {
+    "slug": "riyadussalihin",
+    "name": "Riyad as-Salihin",
+    "arabicName": "رياض الصالحين",
+    "languagePair": "arabic_english",
+    "hadithCount": 1896
+  },
+  "page": 30,
+  "perPage": 50,
+  "total": 1896,
+  "totalPages": 38,
+  "hadiths": [
+    {
+      "id": 1451,
+      "hadithNumber": "1451",
+      "chapterId": "15",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ ‏ \"‏من قال حين يصبح وحين يمسي‏:‏ سبحان الله وبحمده مائة مرة، لم يأتِ أحد يوم القيامة بأفضل مما جاء به، إلا أحد قال مثل ما قال أو زاد‏\"‏ ‏(‏‏(‏ رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب الذكر عند الصباح والمساء"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"He who recites in the morning and in the evening the statement: 'Subhan-Allahi wa bihamdihi (Allah is free from imperfection and I begin with praising Him)' one hundred times, will not be surpassed on the Day of Resurrection by anyone with better deeds than one who utters the same words or utters more of these words.\"\n[Muslim].",
+        "heading": "Chapter: Remembrance of Allah in the Morning and in the Evening",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "15",
+        "arabic": "كتاب الأذكار",
+        "english": "The Book of the Remembrance of Allah"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1451",
+      "inBookRef": "Book 15, Hadith 44",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1452,
+      "hadithNumber": "1452",
+      "chapterId": "15",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه قال‏:‏ جاء رجل إلى النبي صلى الله عليه وسلم، فقال‏:‏ يا رسول الله ما لقيت من عقرب لدغتني البارحة‏!‏ قال‏:‏ ‏ \"‏أما لو قلت حين أمسيت‏:‏ أعوذ بكلمات الله التامات من شر ما خلق لم تضرك‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب الذكر عند الصباح والمساء"
+      },
+      "english": {
+        "hadith": "A man came to the Prophet (ﷺ) and said, \"What a trouble I suffered from a scorpion which stung me last night!\" He (ﷺ) said, \"Had you said in the evening: 'A'udhu bikalimatillahit-tammati min sharri ma khalaqa (I seek the protection of Allah's Perfect Words from the evil of whatever He has created),' it would not have harmed you.\"\n[Muslim].",
+        "heading": "Chapter: Remembrance of Allah in the Morning and in the Evening",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "15",
+        "arabic": "كتاب الأذكار",
+        "english": "The Book of the Remembrance of Allah"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1452",
+      "inBookRef": "Book 15, Hadith 45",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1453,
+      "hadithNumber": "1453",
+      "chapterId": "15",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه عنه النبي، صلى الله عليه وسلم، أنه كان يقول إذا أصبح‏:‏ ‏\"‏اللهم بك أصبحنا، وبك أمسينا، وبك نحيا، وبك نموت، وإليك النشور‏\"‏‏.‏ وإذا أمسى قال‏:‏ ‏\"‏اللهم بك أمسينا، وبك نحيا، وبك نموت، وإليك المصير‏\"‏‏.‏ رواه أبو داود والترمذي وقال حديث حسن‏.‏",
+        "heading": "- باب الذكر عند الصباح والمساء"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) used to say in the morning: \"Allahumma bika asbahna, wa bika amsaina, wa bika nahya, wa bika namutu, wa ilaikan-nushur (O Allah! With Your Power we have come to the morning, with Your Power we come to the evening, with Your Power we live, and we die, and to You will we return).\" In the evening he would say: \"Allahumma bika amsaina, wa bika nahya, wa bika namutu, wa ilaikan-nushur (O Allah! With Your Power, we have come to the evening, by You do we live, by You do we die, and to You is the return).\"\n[At-Tirmidhi and Abu Dawud].",
+        "heading": "Chapter: Remembrance of Allah in the Morning and in the Evening",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "15",
+        "arabic": "كتاب الأذكار",
+        "english": "The Book of the Remembrance of Allah"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1453",
+      "inBookRef": "Book 15, Hadith 46",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1454,
+      "hadithNumber": "1454",
+      "chapterId": "15",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه أن أبا بكر الصديق رضي الله عنه قال‏:‏ يا رسول الله مرني بكلمات أقولهن إذا أصبحت وإذا أمسيت، قال‏:‏ قل‏:‏ ‏\"‏اللهم فاطر السماوات والأرض عالم الغيب والشهادة، رب كل شيء ومليكه أشهد أن لا إله إلا أنت، أعوذ بك من شر نفسي وشر الشيطان وشركه‏\"‏ قال‏:‏ ‏\"‏قلها إذا أصبحت، وإذا أمسيت، وإذا أخذت مضجعك‏\"‏‏.‏ رواه أبو داود والترمذي وقال حديث حسن صحيح‏.‏",
+        "heading": "- باب الذكر عند الصباح والمساء"
+      },
+      "english": {
+        "hadith": "Abu Bakr asked, \"O Messenger of Allah! Teach me some words so that I may recite them in the morning and in the evening.\" The Messenger of Allah (ﷺ) said, \"Recite these words: 'Allahumma fatiras-samawati wal-ardi, 'alimal-ghaibi wash-shahadati, Rabba kulli shai'in wa malikahu. Ash- hadu an la ilaha illa Anta, a'udhu bika min sharri nafsi, wa sharrish- Shaitani wa shirkihi (O Allah! Creator of the heavens and the earth! Knower of the hidden and the exposed! Rubb of everything and every one. I bear witness that none has the right to be worshipped but You. I seek Your Protection from the evil of my own self from the evil of Satan and from the evil of Shirk to which he calls).\"' The Messenger of Allah (ﷺ) added: \"Recite these words in the morning and the evening and when you go to bed.\"\n[Abu Dawud and At- Tirmidhi].",
+        "heading": "Chapter: Remembrance of Allah in the Morning and in the Evening",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "15",
+        "arabic": "كتاب الأذكار",
+        "english": "The Book of the Remembrance of Allah"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1454",
+      "inBookRef": "Book 15, Hadith 47",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1455,
+      "hadithNumber": "1455",
+      "chapterId": "15",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن مسعود رضي الله عنه قال‏:‏ كان نبي الله صلى الله عليه وسلم، إذا أمسى قال‏:‏ أمسينا وأمسى الملك لله، والحمد لله، لا إله إلا الله وحده لا شريك له‏\"‏ قال الراوي‏:‏ أراه قال فيهن‏:‏ ‏\"‏له الملك وله الحمد وهو على كل شيء قدير، رب أسألك خير ما في هذه الليلة، وخير ما بعدها، وأعوذ بك من شر ما في هذه الليلة وشر ما بعدها، رب أعوذ بك من الكسل، وسوء الكبر، رب أعوذ بك من شر ما في هذه الليلة، وخير ما بعدها، وأعوذ بك من شر ما في هذه الليلة وشر ما بعدها، رب أعوذ بك من الكسل، وسوء الكبر، رب أعوذ بك من عذاب النار، وعذاب في القبر‏\"‏ وإذا أصبح قال ذلك أيضًا‏:‏ ‏\"‏أصبحنا وأصبح الملك لله‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب الذكر عند الصباح والمساء"
+      },
+      "english": {
+        "hadith": "When it was evening, the Prophet (ﷺ) used to supplicate: \"Amsaina wa amsal-mulku lillah, wal-hamdu lillah. La 'ilaha illallahu wahdahu la sharika lahu (We have entered upon evening and the whole kingdom of Allah, too, has entered upon evening. Praise is due to Allah. There is none who has the right to be worshiped but Allah, the One who has no partner with Him).\" He (the narrator) said: I think that he (ﷺ) used to follow the recitation with these words: \"Lahul-mulku, wa lahul-hamdu, wa Huwa 'ala kulli shi'in Qadir. Rabbi as'aluka khaira ma fi hadhihil-lailati, wa khaira ma ba'daha; wa a'udhu bika min sharri ma fi hadhihil-lailati, wa sharri ma ba'daha; Rabbi a'udhu bika minal- kasali, wa su'il-kibari; Rabbi a'udhu bika min 'adhabin fin-nari, wa 'adhabin fil-qabri (His is the sovereignty and to Him is all praise due, and He is Omnipotent. My Rubb, I beg of you good that lies in this night and good that follows it, and I seek refuge in You from the evil that lies in this night and from the evil of that which follows it. My Rubb! I seek refuge in You from lethargy and the misery of old age. O Allah! I seek Your Protection from the torment of Hell-fire and the punishment of the grave).\" When it was morning, he (ﷺ) would recite the same, replacing the words: \"We have entered upon evening and the whole kingdom of Allah, too, has entered upon evening\" with \"We have entered upon morning and the whole kingdom of Allah entered upon morning.\" (Replace the words \"Amsaina, amsa, hadhihil-lailati, ma ba'daha with Asbahna, asbaha, hadhal-yaumi, ma ba'dahu, respectively.)\n[Muslim].",
+        "heading": "Chapter: Remembrance of Allah in the Morning and in the Evening",
+        "narrator": "'Abdullah bin Mas'ud (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "15",
+        "arabic": "كتاب الأذكار",
+        "english": "The Book of the Remembrance of Allah"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1455",
+      "inBookRef": "Book 15, Hadith 48",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1456,
+      "hadithNumber": "1456",
+      "chapterId": "15",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عبد الله بن خُبيب -بضم الخاء المعجمة- رضي الله عنه قال‏:‏ قال لي رسول الله صلى الله عليه وسلم‏:‏ ‏ \"‏اقرأ‏:‏ قل هو الله أحد، والمعوذتين حين تمسي وحين تصبح، ثلاث مرات، تكفيك من كل شيء‏\"‏‏.‏ رواه أبو داود والترمذي وقال حديث حسن صحيح ‏.‏",
+        "heading": "- باب الذكر عند الصباح والمساء"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said to me, \"Recite Surat Al-Ikhlas and Al- Mu'awwidhatain (Surat Al-Falaq and Surat An-Nas) three times at dawn and dusk. It will suffice you in all respects.\"\n[Abu Dawud and At-Tirmidhi].",
+        "heading": "Chapter: Remembrance of Allah in the Morning and in the Evening",
+        "narrator": "'Abdullah bin Khubaib (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "15",
+        "arabic": "كتاب الأذكار",
+        "english": "The Book of the Remembrance of Allah"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1456",
+      "inBookRef": "Book 15, Hadith 49",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1457,
+      "hadithNumber": "1457",
+      "chapterId": "15",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عثمان بن عفان رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ ‏ \"‏ما من عبد يقول في صباح كل يوم ومساء كل ليلة‏:‏ بسم الله الذي لا يضر مع اسمه شيء في الأرض ولا في السماء وهو السميع العليم، ثلاث مرات، إلا لم يضره شيء‏\"‏‏.‏ رواه أبو داود والترمذي وقال حديث حسن صحيح ‏.‏",
+        "heading": "- باب الذكر عند الصباح والمساء"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"He who recites three times every morning and evening: 'Bismillahil-ladhi la yadurru ma'as-mihi shai'un fil-ardi wa la fis-sama'i, wa Huwas-Sami'ul-'Alim (In the Name of Allah with Whose Name there is protection against every kind of harm in the earth or in the heaven, and He is the All-Hearing and All- Knowing),' nothing will harm him.\"\n[Abu Dawud and At- Tirmidhi].",
+        "heading": "Chapter: Remembrance of Allah in the Morning and in the Evening",
+        "narrator": "'Uthman bin 'Affan (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "15",
+        "arabic": "كتاب الأذكار",
+        "english": "The Book of the Remembrance of Allah"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1457",
+      "inBookRef": "Book 15, Hadith 50",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1458,
+      "hadithNumber": "1458",
+      "chapterId": "15",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن حذيفة وأبي ذر رضي الله عنهما أن رسول الله صلى الله عليه وسلم كان إذا أوى إلى فراشه قال‏:‏ ‏ \"‏باسمك اللهم أحيا وأموت‏\"‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب ما يقوله عند النوم"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) used to supplicate when he went to bed at night: \"Bismik-Allahumma ahya wa amut (With Your Name, O Allah, I expire and return to life).\"\n[Al- Bukhari].",
+        "heading": "Chapter: Supplication before going to Bed",
+        "narrator": "Hudhaifah and Abu Dharr (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "15",
+        "arabic": "كتاب الأذكار",
+        "english": "The Book of the Remembrance of Allah"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1458",
+      "inBookRef": "Book 15, Hadith 51",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1459,
+      "hadithNumber": "1459",
+      "chapterId": "15",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن علي رضي الله عنه أن رسول الله صلى الله عليه وسلم قال له ولفاطمة، رضي الله عنهما‏:‏ ‏\"‏إذا أويتما إلى فراشكما، أو‏:‏ إذا أخذتما مضجعكما - فكبرا ثلاثًا وثلاثين، وسبحا ثلاثًا وثلاثين، واحمدا ثلاثًا وثلاثين‏\"‏ وفي رواية‏:‏ التسبيح أربعًا وثلاثين‏\"‏ وفي رواية‏:‏ ‏\"‏التكبير أربعًا وثلاثين‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب ما يقوله عند النوم"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said to me and to Fatimah (May Allah be pleased with her) (Ali's wife and the Prophet's daughter), \"When you go to bed, recite: Takbir (Allahu Akbar) thirty-three times and Tasbih (Subhan-Allah) thirty-three times and Tahmid (Al-hamdu lillah) thirty-three times.\"\nAnother narration is: The Messenger of Allah (ﷺ) said, \"Recite Tasbih thirty-four times.\"\nAnother narration is: The Messenger of Allah(ﷺ) said, \"Recite Takbir thirty-four times.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Supplication before going to Bed",
+        "narrator": "'Ali (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "15",
+        "arabic": "كتاب الأذكار",
+        "english": "The Book of the Remembrance of Allah"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1459",
+      "inBookRef": "Book 15, Hadith 52",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1460,
+      "hadithNumber": "1460",
+      "chapterId": "15",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ ‏ \"‏إذا أوى أحدكم إلى فراشه، فلينفض فراشه بداخلة إزاره فإنه لا يدري ما خلفه عليه، ثم يقول‏:‏ باسمك ربي وضعت جنبي، وبك أرفعه؛ إن أمسكت نفسي فارحمها، وإن أرسلتها، فاحفظها بما تحفظ به عبادك الصالحين‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب ما يقوله عند النوم"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"When any of you goes to bed, he should shake off (or dust off) his bedsheet because he does not know what might have fallen on it after he had left it. Then he should recite: 'Bismika Rabbi wada'tu janbi, wa bika arfa'uhu, in amsakta nafsi farhamha, wa in arsaltaha fahfazha bima tahfazu bihi 'ibadakas-salihin [With Your Name, my Rubb, I place my side (upon the bed) and with Your Grace I will raise it up. If You withhold my soul (cause me to die), have mercy on it but if You let it go (let me live), guard it against which You guarded Your pious slaves].\"'\n[Al- Bukhari and Muslim].",
+        "heading": "Chapter: Supplication before going to Bed",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "15",
+        "arabic": "كتاب الأذكار",
+        "english": "The Book of the Remembrance of Allah"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1460",
+      "inBookRef": "Book 15, Hadith 53",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1461,
+      "hadithNumber": "1461",
+      "chapterId": "15",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عائشة، رضي الله عنه، أن رسول الله صلى الله عليه وسلم، كان إذا أخذ مضجعه نفث في يديه، وقرأ بالمعوذات ومسح بهما جسده‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏\nوفي رواية لهما‏:‏ ‏ \"‏أن النبي صلى الله عليه وسلم، كان إذا أوى إلى فراشه كل ليلة جمع كفيه، ثم نفث فيهما فقرأ فيهما‏:‏ قل هو الله أحد، وقل أعوذ برب الفلق، وقل أعوذ برب الناس، ثم مسح بهما ما استطاع من جسده، يبدأ بهما على رأسه ووجهه، وما أقبل من جسده، يفعل ذلك ثلاث مرات‏\"‏‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏. قال أهل اللغة : (( النفث )) نفخ لطيف بلا ريق‏",
+        "heading": "- باب ما يقوله عند النوم"
+      },
+      "english": {
+        "hadith": "Whenever the Messenger of Allah (ﷺ) went to bed, he would blow upon his hands recite Al-Mu'awwidhat; and pass his hands over his body.\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Supplication before going to Bed",
+        "narrator": "'A ishah (May Allah be pleased with her) reported:"
+      },
+      "chapter": {
+        "number": "15",
+        "arabic": "كتاب الأذكار",
+        "english": "The Book of the Remembrance of Allah"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1461",
+      "inBookRef": "Book 15, Hadith 54",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1462,
+      "hadithNumber": "1462",
+      "chapterId": "15",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن البراء بن عازب رضي الله عنهما، قال‏:‏ قال لي رسول الله صلى الله عليه وسلم‏:‏ ‏ \"‏إذا أتيت مضجعك فتوضأ وضوءك للصلاة، ثم اضطجع على شقك الأيمن، وقل‏:‏ اللهم أسلمت نفسي إليك، ووجهت وجهي إليك وفوضت أمري إليك، وألجأت ظهري إليك رغبة ورهبة إليك لا ملجأ ولا منجا منك إلا إليك آمنت بكتابك الذي أنزلت، وبنبيك الذي أرسلت، فإن مت، مت على الفطرة، واجعلهن آخر ما تقول‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب ما يقوله عند النوم"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Whenever you intend to go to bed, perform Wudu' as is done for Salat (prayer); and then lie down on the right side and recite: 'Allahumma aslamtu nafsi ilaika, wa fawwadtu amri ilaika, wal-ja'tu zahri ilaika, raghbatan wa rahbatan ilaika, la malja'a wa la manja minka illa ilaika, amantu bikitabik-alladhi anzalta, wa binabiyyik-alladhi arsalta [O Allah! I have submitted myself to You. I have turned my face to You, entrusted my affairs to You and relied completely on You out of desire for and fear of You (expecting Your reward and fearing Your punishment). There is no resort and no deliverer from (hardships) except You. I affirm my faith in Your Book which You have revealed, and in Your Prophet whom You have sent].' If you die during the night, you will die in the true religion. Let these words be your last words at night.\"\n[Al- Bukhari and Muslim].",
+        "heading": "Chapter: Supplication before going to Bed",
+        "narrator": "Al-Bara' bin 'Azib (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "15",
+        "arabic": "كتاب الأذكار",
+        "english": "The Book of the Remembrance of Allah"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1462",
+      "inBookRef": "Book 15, Hadith 55",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1463,
+      "hadithNumber": "1463",
+      "chapterId": "15",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أنس رضي الله عنه، أن النبي صلى الله عليه وسلم، كان إذا أوى فراشه قال‏:‏ ‏ \"‏الحمد لله الذي أطعمنا وسقانا، وكفانا وآوانا، فكم ممن لا كافي له ولا مئوي‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب ما يقوله عند النوم"
+      },
+      "english": {
+        "hadith": "Whenever the Prophet (ﷺ) went to his bed, he would say: \"Al-hamdu lillah-illadhi at'amana wa saqana, wa kafana wa awana, fakam mimman la kafiya lahu wa la mu'wiya (Praise is due to Allah Who has fed us, provided us drink, satisfied us and gave us protection. Many are those who have no one to provide for them, or give them shelter).\"\n[Muslim].",
+        "heading": "Chapter: Supplication before going to Bed",
+        "narrator": "Anas (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "15",
+        "arabic": "كتاب الأذكار",
+        "english": "The Book of the Remembrance of Allah"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1463",
+      "inBookRef": "Book 15, Hadith 56",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1464,
+      "hadithNumber": "1464",
+      "chapterId": "15",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن حذيفة رضي الله عنه أن رسول الله صلى الله عليه وسلم، كان إذا أراد أن يرقد وضع يده اليمنى تحت خده، ثم يقول‏:‏ ‏ \"‏اللهم قني عذابك يوم تبعث عبادك‏\"‏‏.‏ ‏(‏‏(‏رواه الترمذي وقال حديث حسن ورواه أبو داود من رواية حفصة رضي الله عنه وفيه أنه كان يقوله ثلاث مرات‏)‏‏)‏‏.‏",
+        "heading": "- باب ما يقوله عند النوم"
+      },
+      "english": {
+        "hadith": "Whenever the Messenger of Allah (ﷺ) intended to go to sleep, he would place his right hand under his (right) cheek and supplicate: \"Allahumma qini 'adhabaka yauma tab'athu 'ibadaka (O Allah! Guard me against Your punishment on the Day when You will resurrect Your slaves).\"\n[At-Tirmidhi].\nIn a narration in Abu Dawud, Hafsah (May Allah be pleased with her) said: Before going to sleep the Messenger of Allah (ﷺ) would recite this Du'a three times.",
+        "heading": "Chapter: Supplication before going to Bed",
+        "narrator": "Hudhaifah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "15",
+        "arabic": "كتاب الأذكار",
+        "english": "The Book of the Remembrance of Allah"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1464",
+      "inBookRef": "Book 15, Hadith 57",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1465,
+      "hadithNumber": "1465",
+      "chapterId": "16",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن النعمان بن بشير رضي الله عنهما عن النبي صلى الله عليه وسلم قال‏:‏ ‏ \"‏الدعاء هو العبادة‏\"‏‏.‏",
+        "heading": "- باب الأمر بالدعاء وفضله وبيان جمل من أدعيته صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"Du'a (supplication) is worship.\"\n[Abu Dawud].",
+        "heading": "Chapter: Issues regarding Supplications, their Virtues and Supplications of the Prophet (pbuh)",
+        "narrator": "An-Nu'man bin Bashir (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الدعوات",
+        "english": "The Book of Du'a (Supplications)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1465",
+      "inBookRef": "Book 16, Hadith 1",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1466,
+      "hadithNumber": "1466",
+      "chapterId": "16",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عائشة، رضي الله عنها، قالت‏:‏ كان رسول الله صلى الله عليه وسلم، يستحب الجوامع من الدعاء، ويدع ما سوى ذلك‏.‏ ‏(‏‏(‏رواه أبو داود بإسناد جيد‏)‏‏)‏‏.‏",
+        "heading": "- باب الأمر بالدعاء وفضله وبيان جمل من أدعيته صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) liked comprehensive supplications or (Al-Jawami' - i.e., supplications with very few words but comprehensive in meanings), and discarded others.\n[Abu Dawud].",
+        "heading": "Chapter: Issues regarding Supplications, their Virtues and Supplications of the Prophet (pbuh)",
+        "narrator": "'Aishah (May Allah be pleased with her) reported:"
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الدعوات",
+        "english": "The Book of Du'a (Supplications)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1466",
+      "inBookRef": "Book 16, Hadith 2",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1467,
+      "hadithNumber": "1467",
+      "chapterId": "16",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أنس رضي الله عنه، قال‏:‏ كان أكثر دعاء النبي صلى الله عليه وسلم‏:‏ ‏ \"‏اللهم آتنا في الدنيا حسنة، وفي الآخرة حسنة، وقنا عذاب النار‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏\nزاد مسلم في روايته قال‏:‏ وكان أنس إذا أراد أن يدعو بدعوة دعا بها، وإذا أراد أن يدعو بدعاء دعا بها فيه‏.‏",
+        "heading": "- باب الأمر بالدعاء وفضله وبيان جمل من أدعيته صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "The supplication most often recited by the Prophet (ﷺ) was: \"Allahumma atina fid-dunya hasanatan, wa fil-akhirati hasanatan, wa qina 'adhab-annar (O our Rubb! give us in this world that which is good and in the Hereafter that which is good, and save us from the punishment of the Fire).\"'\n[Al-Bukhari and Muslim].\nIn the narration of Muslim it is added that whenever Anas supplicated, he used to beseech Allah with this Du'a.",
+        "heading": "Chapter: Issues regarding Supplications, their Virtues and Supplications of the Prophet (pbuh)",
+        "narrator": "Anas (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الدعوات",
+        "english": "The Book of Du'a (Supplications)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1467",
+      "inBookRef": "Book 16, Hadith 3",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1468,
+      "hadithNumber": "1468",
+      "chapterId": "16",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن مسعود، رضي الله عنه، أن النبي، صلى الله عليه وسلم، كان يقول‏:‏ ‏ \"‏اللهم إني أسألك الهدى، والتقى، والعفاف، والغنى‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب الأمر بالدعاء وفضله وبيان جمل من أدعيته صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) used to supplicate: \"Allahumma inni as'alukal-huda, wat-tuqa, wal-'afafa, wal-ghina (O Allah! I beseech You for guidance, piety, chastity and contentment).\"\n[Muslim].",
+        "heading": "Chapter: Issues regarding Supplications, their Virtues and Supplications of the Prophet (pbuh)",
+        "narrator": "'Abdullah bin Mas'ud (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الدعوات",
+        "english": "The Book of Du'a (Supplications)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1468",
+      "inBookRef": "Book 16, Hadith 4",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1469,
+      "hadithNumber": "1469",
+      "chapterId": "16",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن طارق بن أشيم، رضي الله عنه، قال‏:‏ كان الرجل إذا أسلم علمه النبي صلى الله عليه وسلم، الصلاة، ثم أمره أن يدعو بهؤلاء الكلمات‏:‏ ‏\"‏اللهم اغفر لي، وارحمني، واهدني، وعافني، وارزقني‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏\nوفي رواية له عن طارق أنه سمع النبي صلى الله عليه وسلم، وأتاه رجل، فقال‏:‏ يا رسول الله، كيف أقول حين أسأل ربي‏؟‏ قال‏:‏ ‏\"‏قل‏:‏ اللهم اغفر لي، وارحمني، وعافني، وارزقني، فإن هؤلاء تجمع لك دنياك وآخرتك‏\"‏‏.‏",
+        "heading": "- باب الأمر بالدعاء وفضله وبيان جمل من أدعيته صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "Whenever a man entered the fold of Islam, the Prophet (ﷺ) would show him how to perform Salat and then direct him to supplicate: \"Allahumm-aghfir li, warhamni, wa-hdini, wa 'afini, warzuqni (O Allah! Forgive me, have mercy on me, guide me, guard me against harm and provide me with sustenance and salvation).\"'\n[Muslim].\nIn another narration Tariq said: A man came to the Prophet (ﷺ) and said to him: \"O Messenger of Allah! What shall I say if I want to pray to my Rubb?\" He (ﷺ) said, \"Say: 'Allahumma-ghfir li, warhamni, wa 'afini, warzuqni (O Allah! Forgive me, have mercy on me, protect me and provide me with sustenance).' Surely, this supplication is better for you in this life and in the Hereafter.\"",
+        "heading": "Chapter: Issues regarding Supplications, their Virtues and Supplications of the Prophet (pbuh)",
+        "narrator": "Tariq bin Ashyam (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الدعوات",
+        "english": "The Book of Du'a (Supplications)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1469",
+      "inBookRef": "Book 16, Hadith 5",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1470,
+      "hadithNumber": "1470",
+      "chapterId": "16",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عبد الله بن عمرو بن العاص، رضي الله عنهما، قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ ‏ \"‏اللهم مصرف القلوب صرف قلوبنا على طاعتك‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب الأمر بالدعاء وفضله وبيان جمل من أدعيته صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) supplicated: \"Allahumma musarrifal-qulubi, sarrif qulubana 'ala ta'atika (O Allah! Controller of the hearts, direct our hearts to Your obedience).\"\n[Muslim].",
+        "heading": "Chapter: Issues regarding Supplications, their Virtues and Supplications of the Prophet (pbuh)",
+        "narrator": "'Abdullah bin 'Amr bin Al-'As (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الدعوات",
+        "english": "The Book of Du'a (Supplications)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1470",
+      "inBookRef": "Book 16, Hadith 6",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1471,
+      "hadithNumber": "1471",
+      "chapterId": "16",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه عن النبي صلى الله عليه وسلم، قال‏:‏ ‏ \"‏تعوذوا بالله من جهد البلاء، ودرك الشقاء، وسوء القضاء، وشماته الأعداء‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏\nوفي رواية‏:‏ قال سفيان‏:‏ أشك أني زدت واحدة منها‏.‏",
+        "heading": "- باب الأمر بالدعاء وفضله وبيان جمل من أدعيته صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"Seek refuge in Allah against the turmoils, attacks of misfortunes, and evil of judgement and joys of the enemies.\"\n[Al-Bukhari and Muslim] .\nAnd in a narration Sufyan said \"I suspect I added one.\"",
+        "heading": "Chapter: Issues regarding Supplications, their Virtues and Supplications of the Prophet (pbuh)",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الدعوات",
+        "english": "The Book of Du'a (Supplications)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1471",
+      "inBookRef": "Book 16, Hadith 7",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1472,
+      "hadithNumber": "1472",
+      "chapterId": "16",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه قال‏:‏ كان رسول الله صلى الله عليه وسلم، يقول‏:‏ ‏ \"‏اللهم أصلح لي ديني الذي هو عصمة أمري، وأصلح لي دنياي التي فيها معاشي، وأصلح لي آخرتي التي فيها معادي، واجعل الحياة زيادة لي في كل خير، واجعل الموت راحة لي من كل شر‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب الأمر بالدعاء وفضله وبيان جمل من أدعيته صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) used to say: \"Allahumm-aslih li diniyalladhi huwa 'ismatu amri, wa aslih li dunyaya-llati fiha ma'ashi, wa aslih li akhirati-llati fiha ma'adi, waj'alil-hayata ziyadatan li fi kulli khair, waj'alil-mauta rahatan li min kulli sharrin (O Allah, make my religion easy for me by virtue of which my affairs are protected, set right for me my world where my life exists, make good for me my Hereafter which is my resort to which I have to return, and make my life prone to perform all types of good, and make death a comfort for me from every evil).\"\n[Muslim].",
+        "heading": "Chapter: Issues regarding Supplications, their Virtues and Supplications of the Prophet (pbuh)",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الدعوات",
+        "english": "The Book of Du'a (Supplications)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1472",
+      "inBookRef": "Book 16, Hadith 8",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1473,
+      "hadithNumber": "1473",
+      "chapterId": "16",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن علي رضي الله عنه قال‏:‏ قال لي رسول الله صلى الله عليه وسلم‏:‏ ‏\"‏قل‏:‏ اللهم اهدني، وسددني‏\"‏‏.‏ وفي رواية‏:‏ ‏\"‏اللهم إني أسألك الهدى، والسداد‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب الأمر بالدعاء وفضله وبيان جمل من أدعيته صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said to me, \"Recite: 'Allahumma-hdini wa saddidni (O Allah! Direct me to the Right Path and make me adhere to the Straight Path).\" Another narration is: 'Allahumma inni as'aluk-alhuda was-sadad (I beg You for guidance and uprightness).\"\n[Muslim].",
+        "heading": "Chapter: Issues regarding Supplications, their Virtues and Supplications of the Prophet (pbuh)",
+        "narrator": "'Ali (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الدعوات",
+        "english": "The Book of Du'a (Supplications)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1473",
+      "inBookRef": "Book 16, Hadith 9",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1474,
+      "hadithNumber": "1474",
+      "chapterId": "16",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أنس رضي الله عنه قال‏:‏ كان رسول الله صلى الله عليه وسلم‏:‏ يقول‏:‏ ‏\"‏اللهم إني أعوذ بك من العجز والكسل والجبن والهرم، والبخل، وأعوذ بك من عذاب القبر، وأعوذ بك من فتنة المحيا والممات‏\"‏‏.‏ وفي رواية‏:‏ ‏\"‏وضلع الدين وغلبة الرجال‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب الأمر بالدعاء وفضله وبيان جمل من أدعيته صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) used to supplicate: \"Allahumma inni a'udhu bika minal-ajzi wal- kasali, wal-jubni wal-harami, wal-bukhli, wa a'udhu bika min 'adhabil- qabri, wa a'udhu bika min fitnatil-mahya wal-mamat [O Allah! I seek refuge in You from helplessness (to do good), indolence, cowardice, senility, and miserliness; and I seek Your Protection against the torment of the grave and the trials of life and death].\" Another narration adds: \"wa dala'id-daini wa ghalabatir-rijal (And from the burden of indebtedness and the tyranny of men).\"\n[Muslim].",
+        "heading": "Chapter: Issues regarding Supplications, their Virtues and Supplications of the Prophet (pbuh)",
+        "narrator": "Anas (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الدعوات",
+        "english": "The Book of Du'a (Supplications)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1474",
+      "inBookRef": "Book 16, Hadith 10",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1475,
+      "hadithNumber": "1475",
+      "chapterId": "16",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي بكر الصديق رضي الله عنه أنه قال لرسول الله صلى الله عليه وسلم‏:‏ علمني دعاء أدعو به في صلاتي، قال‏:‏ ‏\"‏قل‏:‏ اللهم إني ظلمت نفسي ظلمًا كثيرًا، ولا يغفر الذنوب إلا أنت، فاغفر لي مغفرة من عندك، وارحمني، إنك أنت الغفور الرحيم‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏ وفي رواية‏:‏ ‏\"‏وفي بيتي‏\"‏ وروي‏:‏ ‏\"‏ظلمًا كثيرًا‏\"‏ وروي ‏\"‏كبيرًا‏\"‏ بالثاء المثلثة وبالباء الموحدة، فينبغي أن يجمع بينهما، فقال‏:‏ كثيرًا كبيرًا‏.‏",
+        "heading": "- باب الأمر بالدعاء وفضله وبيان جمل من أدعيته صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "I requested the Messenger of Allah (ﷺ) to teach me a supplication which I could recite in my Salat (prayer). Thereupon he said, \"Recite: 'Allahumma inni zalamtu nafsi zulman kathiran, wa la yaghfirudh- dhunuba illa Anta, faghfir li maghfiratan min 'indika, warhamni, innaka Antal-Ghafur-ur-Rahim (O Allah! I have considerably wronged myself. There is none to forgive the sins but You. So grant me pardon and have mercy on me. You are the Most Forgiving, the Most Compassionate).\"'\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Issues regarding Supplications, their Virtues and Supplications of the Prophet (pbuh)",
+        "narrator": "Abu Bakr As-Siddiq (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الدعوات",
+        "english": "The Book of Du'a (Supplications)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1475",
+      "inBookRef": "Book 16, Hadith 11",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1476,
+      "hadithNumber": "1476",
+      "chapterId": "16",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي موسى، رضي الله عنه، عن النبي صلى الله عليه وسلم، أنه كان يدعو بهذا الدعاء‏:‏ ‏ \"‏اللهم اغفر لي خطيئتي وجهلي، وإسرافي في أمري، وما أنت أعلم به مني، اللهم اغفر لي جدي وهزلي، وخطئي وعمدي، وكل ذلك عندي، اللهم اغفر لي ما قدمت وما أخرت، وما أسررت وما أعلنت، وما أنت أعلم به مني، أنت المقدم، وأنت المؤخر، وأنت على كل شيء قدير‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب الأمر بالدعاء وفضله وبيان جمل من أدعيته صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) used to supplicate: \"Allahumm-aghfir li khati'ati, wajahli, wa israfi fi amri, wa ma Anta a'lamu bihi minni. Allahumm-aghfir li jiddi wa hazli, wa khata'i wa 'amdi, wa kullu dhalika 'indi. Allahumm-aghfir li ma qaddamtu wa ma akhkhartu, wa ma asrartu, wa ma a'lantu, wa ma Anta a'lamu bihi minni. Antal-Muqaddimu, wa Antal-Mu'akhkhiru; wa Anta 'ala kulli shai'in Qadir (O Allah! Forgive my errors, ignorance and immoderation in my affairs. You are better aware of my faults than myself. O Allah! Forgive my faults which I committed in seriousness or in fun deliberately or inadvertently. O Allah! Grant me pardon for those sins which I committed in the past and I may commit in future, which I committed in privacy or in public and all those sins of which You are better aware than me. You Alone can send whomever You will to Jannah, and You Alone can send whomever You will to Hell-fire and You are Omnipotent).\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Issues regarding Supplications, their Virtues and Supplications of the Prophet (pbuh)",
+        "narrator": "Abu Musa (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الدعوات",
+        "english": "The Book of Du'a (Supplications)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1476",
+      "inBookRef": "Book 16, Hadith 12",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1477,
+      "hadithNumber": "1477",
+      "chapterId": "16",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عائشة، رضي الله عنها، أن النبي صلى الله عليه وسلم، كان يقول في دعائه‏:‏ ‏ \"‏اللهم إني أعوذ بك من شر ما عملت ومن شر ما لم أعمل‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب الأمر بالدعاء وفضله وبيان جمل من أدعيته صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) used to supplicate (in these words): \"Allahumma inni audhu bika min sharri ma 'amiltu, wa min sharri ma lam a'mal (O Allah! I seek refuge in You from the evil of that which I have done and the evil of that which I have not done).\"\n[Muslim].",
+        "heading": "Chapter: Issues regarding Supplications, their Virtues and Supplications of the Prophet (pbuh)",
+        "narrator": "'Aishah (May Allah be pleased with her) reported:"
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الدعوات",
+        "english": "The Book of Du'a (Supplications)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1477",
+      "inBookRef": "Book 16, Hadith 13",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1478,
+      "hadithNumber": "1478",
+      "chapterId": "16",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن عمر رضي الله عنه الله عنهما قال‏:‏ كان من دعاء رسول الله صلى الله عليه وسلم‏:‏ ‏ \"‏اللهم إني أعوذ بك من زوال نعمتك، وتحول عافيتك، وفجاءة نقمتك، وجميع سخطك‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب الأمر بالدعاء وفضله وبيان جمل من أدعيته صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) used to supplicate thus: \"Allahumma inni a'udhu bika min zawali ni'matika, wa tahawwuli 'afiyatika, wa fuja'ati niqmatika, wa jami'i sakhatika (O Allah! I seek refuge in You against the declining of Your Favours, passing of safety, the suddenness of Your punishment and all that which displeases You).\"\n[Muslim].",
+        "heading": "Chapter: Issues regarding Supplications, their Virtues and Supplications of the Prophet (pbuh)",
+        "narrator": "'Abdullah bin 'Umar (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الدعوات",
+        "english": "The Book of Du'a (Supplications)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1478",
+      "inBookRef": "Book 16, Hadith 14",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1479,
+      "hadithNumber": "1479",
+      "chapterId": "16",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن زيد بن أرقم رضي الله عنه قال‏:‏ كان رسول الله صلى الله عليه وسلم، يقول‏:‏ ‏ \"‏اللهم إني أعوذ بك من العجز والكسل، والبخل والهرم، وعذاب القبر، اللهم آت نفسي تقواها، وزكها أنت خير من زكاها، أنت وليها ومولاها، اللهم إني أعوذ بك من علم لا ينفع ومن قلب لا يخشع، ومن نفس لا تشبع، ومن دعوة لا يستجاب لها‏\"‏‏.‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب الأمر بالدعاء وفضله وبيان جمل من أدعيته صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) would supplicate: \"Allahumma inni a'udhu bika minal-'ajzi wal-kasali, wal-bukhli wal-harami, wa 'adhabil-qabri. Allahumma ati nafsi taqwaha, wa zakkiha Anta khairu man zakkaha, Anta waliyyuha wa maulaha. Allahumma inni a'udhu bika min 'ilmin la yanfau', wa min qalbin la yakhsha'u, wa min nafsin la tashba'u, wa min da'watin la yustajabu laha' [O Allah! I seek refuge in You from the inability (to do good), indolence, cowardice, miserliness, decrepitude and torment of the grave. O Allah! Grant me the sense of piety and purify my soul as You are the Best to purify it. You are its Guardian and its Protecting Friend. O Allah! I seek refuge in You from the knowledge which is not beneficial, and from a heart which does not fear (You), and from desire which is not satisfied, and from prayer which is not answered].\"\n[Muslim].",
+        "heading": "Chapter: Issues regarding Supplications, their Virtues and Supplications of the Prophet (pbuh)",
+        "narrator": "Zaid bin Arqam (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الدعوات",
+        "english": "The Book of Du'a (Supplications)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1479",
+      "inBookRef": "Book 16, Hadith 15",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1480,
+      "hadithNumber": "1480",
+      "chapterId": "16",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن عباس رضي الله عنهما أن رسول الله صلى الله عليه وسلم، كان يقول‏:‏ ‏\"‏اللهم لك أسلمت، وبك آمنت، وعليك توكلت، وإليك أنبت وبك خاصمت، وإليك حاكمت، فاغفر لي ما قدمت، وما أخرت وما أسررت وما أعلنت، أنت المقدم، وأنت المؤخر، لا إله إلا أنت‏\"‏ زاد بعض الرواة‏:‏ ‏\"‏ولا حول ولا قوة إلا بالله‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب الأمر بالدعاء وفضله وبيان جمل من أدعيته صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) used to supplicate: \"Allahumma laka aslamtu, wa bika amantu, wa 'alaika tawakkaltu, wa ilaika anabtu, wa bika khasamtu, wa ilaika hakamtu. Faghfir li ma qaddamtu, wa ma akh-khartu, wa ma asrartu wa ma a'lantu, Antal-Muqaddimu, wa Antal-Mu'akhkhiru, la ilaha illa Anta (O Allah! to You I submit, in You I affirm my faith, in You I repose my trust, to You I turn in repentance and with Your Help I contend my adversaries and from You I seek judgement. O Allah! Grant me forgiveness for the faults which I made in past and those ones I may commit in the future, those which I committed secretly or openly. You Alone send whomever You will to Jannah, and You Alone send whomever You will to Hell-fire. There is none worthy of worship except You).\" Another narration adds: \"La hawla wa la quwwata illa billah (There is no strength to resist evil and no power to do good except through Allah).\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Issues regarding Supplications, their Virtues and Supplications of the Prophet (pbuh)",
+        "narrator": "Ibn 'Abbas (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الدعوات",
+        "english": "The Book of Du'a (Supplications)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1480",
+      "inBookRef": "Book 16, Hadith 16",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1481,
+      "hadithNumber": "1481",
+      "chapterId": "16",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عائشة رضي الله عنها أن النبي صلى الله عليه وسلم، كان يدعو بهؤلاء الكلمات‏:‏ ‏ \"‏اللهم إني أعوذ بك من فتنة النار، وعذاب النار، ومن شر الغنى والفقر‏\"‏‏.‏ رواه أبو داود والترمذي وقال حديث حسن صحيح وهذا لفظ أبي داود‏.‏",
+        "heading": "- باب الأمر بالدعاء وفضله وبيان جمل من أدعيته صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) used to supplicate: \"Allahumma inni a'udhu bika min fitnatin-nari, wa 'adhabin-nari, wa min sharril-ghina wal-faqri (O Allah! I seek refuge in You from the trials and the torment of the Fire and from the evils of wealth and poverty).\"\n[Abu Dawud and At- Tirmidhi].",
+        "heading": "Chapter: Issues regarding Supplications, their Virtues and Supplications of the Prophet (pbuh)",
+        "narrator": "'Aishah (May Allah be pleased with her) reported:"
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الدعوات",
+        "english": "The Book of Du'a (Supplications)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1481",
+      "inBookRef": "Book 16, Hadith 17",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1482,
+      "hadithNumber": "1482",
+      "chapterId": "16",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن زياد بن علاقة عن عمه، وهو قطبة بن مالك، رضي الله عنه، قال‏:‏ كان النبي صلى الله عليه وسلم، يقول‏:‏ ‏ \"‏اللهم إني أعوذ بك من منكرات الأخلاق، والأعمال، والأهواء‏\"‏‏.‏ رواه الترمذي وقال حديث حسن‏.‏",
+        "heading": "- باب الأمر بالدعاء وفضله وبيان جمل من أدعيته صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "My uncle Qutbah bin Malik (May Allah be pleased with him) said that the Prophet (ﷺ) used to supplicate: \"Allahumma inni a'udhu bika min munkaratil-akhlaqi, wal-a'mali, wal- ahwa'i (O Allah! I seek refuge in You from undesirable manners, deeds, and aspirations).\"\n[At-Tirmidhi].",
+        "heading": "Chapter: Issues regarding Supplications, their Virtues and Supplications of the Prophet (pbuh)",
+        "narrator": "Ziyad bin 'Ilaqah reported:"
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الدعوات",
+        "english": "The Book of Du'a (Supplications)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1482",
+      "inBookRef": "Book 16, Hadith 18",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1483,
+      "hadithNumber": "1483",
+      "chapterId": "16",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن شكل بن حميد، رضي الله عنه قال‏:‏ قلت يا رسول الله‏:‏ علمني دعاء‏.‏ قال‏:‏ ‏ \"‏قل‏:‏ اللهم إني أعوذ بك من شر سمعي، ومن شر بصري، ومن شر لساني، ومن شر قلبي، ومن شر مني‏\"‏‏.‏ رواه أبو داود والترمذي وقال حديث حسن‏.‏",
+        "heading": "- باب الأمر بالدعاء وفضله وبيان جمل من أدعيته صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "I asked: \"O Messenger of Allah, teach me a prayer.\" He (ﷺ) said, \"Say: Allahumma inni a'udhu bika min sharri sam'i, wa min sharri basari, wa min sharri lisani, wa min sharri qalbi, wa min sharri maniyyi (O Allah! I seek refuge in You from the evils of my hearing, the evils of my seeing, the evils of my tongue; the evils of my heart and the evils of passions).\"\n[Abu Dawud and At- Tirmidhi].",
+        "heading": "Chapter: Issues regarding Supplications, their Virtues and Supplications of the Prophet (pbuh)",
+        "narrator": "Shakal bin Humaid (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الدعوات",
+        "english": "The Book of Du'a (Supplications)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1483",
+      "inBookRef": "Book 16, Hadith 19",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1484,
+      "hadithNumber": "1484",
+      "chapterId": "16",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أنس رضي الله عنه أن النبي صلى الله عليه وسلم، كان يقول‏:‏ ‏ \"‏اللهم إني أعوذ بك من البرص والجنون، والجذام، وسيئ الأسقام‏\"‏‏.‏ رواه أبو داود بإسناد صحيح‏.‏",
+        "heading": "- باب الأمر بالدعاء وفضله وبيان جمل من أدعيته صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) used to supplicate: \"Allahumma inni a'udhu bika minal-barasi, wal- jununi, wal-judhami, wa sayyi'il-asqami' (O Allah! I seek refuge in You from leucoderma, insanity, leprosy and evil diseases).\"\n[Abu Dawud].",
+        "heading": "Chapter: Issues regarding Supplications, their Virtues and Supplications of the Prophet (pbuh)",
+        "narrator": "Anas (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الدعوات",
+        "english": "The Book of Du'a (Supplications)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1484",
+      "inBookRef": "Book 16, Hadith 20",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1485,
+      "hadithNumber": "1485",
+      "chapterId": "16",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة، رضي الله عنه، قال‏:‏ كان رسول الله صلى الله عليه وسلم ، يقول‏:‏ ‏ \"‏اللهم إني أعوذ بك من الجوع، فإنه بئس الضجيع، وأعوذ بك من الخيانة، فإنها بئست البطانة‏\"‏ ‏(‏‏(‏رواه أبو داود بإسناد صحيح‏)‏‏)‏‏.‏",
+        "heading": "- باب الأمر بالدعاء وفضله وبيان جمل من أدعيته صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) used to supplicate: \"Allahumma inni a'udhu bika minal- ju'i, fa-innahu bi'sad-daji'u; wa a'udhu bika minal-khiyanati, fa- innaha bi'satil-bitanah' [O Allah! I seek refuge in You from hunger; surely, it is the worst companion. And I seek refuge in You from treachery; surely, it is a bad inner trait].\"\n[Abu Dawud].",
+        "heading": "Chapter: Issues regarding Supplications, their Virtues and Supplications of the Prophet (pbuh)",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الدعوات",
+        "english": "The Book of Du'a (Supplications)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1485",
+      "inBookRef": "Book 16, Hadith 21",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1486,
+      "hadithNumber": "1486",
+      "chapterId": "16",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن علي، رضي الله عنه، أن مكاتبًا جاءه، فقال‏:‏ إني عجزت عن كتابتي‏.‏ فأعني‏.‏ قال‏:‏ ألا أعلمك كلمات علمنيهن رسول الله صلى الله عليه وسلم، لو كان عليك مثل جبل دينا أداه الله عنك‏؟‏ قل‏:‏ ‏ \"‏اللهم اكفني بحلالك عن حرامك، وأغنني بفضلك عمن سواك‏\"‏ ‏(‏‏(‏رواه الترمذي وقال‏:‏ حديث حسن‏)‏‏)‏‏.‏",
+        "heading": "- باب الأمر بالدعاء وفضله وبيان جمل من أدعيته صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "A slave who had made a contract with his master to pay for his freedom, came to me and said: \"I am unable to fulfill my obligation, so help me.\" He said to him: \"Shall I not teach you a supplication which the Messenger of Allah (ﷺ) taught me? It will surely prove so effective that if you have a debt as large as a huge mountain, Allah will surely pay it for you. Say: 'Allahumm-akfini bihalalika 'an haramika, wa aghnini bifadlika 'amman siwaka (O Allah! Grant me enough of what You make lawful so that I may dispense with what You make unlawful, and enable me by Your Grace to dispense with all but You).\"\n[At- Tirmidhi].",
+        "heading": "Chapter: Issues regarding Supplications, their Virtues and Supplications of the Prophet (pbuh)",
+        "narrator": "'Ali (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الدعوات",
+        "english": "The Book of Du'a (Supplications)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1486",
+      "inBookRef": "Book 16, Hadith 22",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1487,
+      "hadithNumber": "1487",
+      "chapterId": "16",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عمران بن الحصين، رضي الله عنهما، أن النبي صلى الله عليه وسلم علم أباه حصينًا كلمتين يدعو بهما‏:‏ ‏ \"‏اللهم ألهمني رشدي، وأعذني من شر نفسي‏\"‏ ‏(‏‏(‏رواه الترمذي وقال‏:‏ حديث حسن‏)‏‏)‏‏.‏",
+        "heading": "- باب الأمر بالدعاء وفضله وبيان جمل من أدعيته صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) taught my father two statements to recite in his Du'a. These are: \"Allahumma al-himni rushdi, wa a'idhni min sharri nafsi (O Allah! Inspire in me guidance and deliver me from the evils within myself).\"\n[At-Tirmidhi].",
+        "heading": "Chapter: Issues regarding Supplications, their Virtues and Supplications of the Prophet (pbuh)",
+        "narrator": "'Imran bin Husain (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الدعوات",
+        "english": "The Book of Du'a (Supplications)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1487",
+      "inBookRef": "Book 16, Hadith 23",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1488,
+      "hadithNumber": "1488",
+      "chapterId": "16",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي الفضل العباس بن عبد المطلب رضي الله عنه قال‏:‏ قلت يا رسول الله‏:‏ علمني شيئًا أسأله الله تعالى، قال‏:‏ ‏\"‏سلوا الله العافية‏\"‏ فمكثت أيامًا، ثم جئت فقلت‏:‏ يا رسول الله‏:‏ علمني شيئًا أسأله الله تعالى، قال لي‏:‏ ‏\"‏يا عباس ‏يا عم رسول الله سلوا الله العافية في الدنيا والآخرة‏\"‏‏.‏ ‏(‏‏(‏رواه الترمذي وقال‏:‏ حديث حسن صحيح‏)‏‏)‏‏.‏",
+        "heading": "- باب الأمر بالدعاء وفضله وبيان جمل من أدعيته صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "I asked the Messenger of Allah (ﷺ) to teach me a supplication. He (ﷺ) said, \"Beg Allah for safety (from all evils in this world and in the Hereafter).\" I waited for some days and then I went to him again and asked him: \"O Messenger of Allah Teach me to supplicate something from Allah.\" He said to me, \"O Al-`Abbas, the uncle of Messenger of Allah! Beseech Allah to give you safety (Al-`afiyah ) in this life and in the Hereafter.\"\n[At- Tirmidhi].",
+        "heading": "Chapter: Issues regarding Supplications, their Virtues and Supplications of the Prophet (pbuh)",
+        "narrator": "Abul-Fadl Al-`Abbas bin `Abdul-Muttalib (ra) reported:"
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الدعوات",
+        "english": "The Book of Du'a (Supplications)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1488",
+      "inBookRef": "Book 16, Hadith 24",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1489,
+      "hadithNumber": "1489",
+      "chapterId": "16",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن شهر بن حوشب قال‏:‏ قلت لأم سلمة، رضي الله عنها، يا أم المؤمنين ما كان أكثر دعاء رسول الله صلى الله عليه وسلم، إذا كان عندك‏؟‏ قالت‏:‏ كان أكثر دعائه‏:‏ ‏ \"‏يا مقلب القلوب ثبت قلبي على دينك‏\"‏ ‏(‏‏(‏رواه الترمذي، وقال‏:‏ حديث حسن‏)‏‏)‏‏.‏",
+        "heading": "- باب الأمر بالدعاء وفضله وبيان جمل من أدعيته صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "I asked Umm Salamah (May Allah be pleased with her), \"O Mother of the Believers! Which supplication did the Messenger of Allah (ﷺ) make frequently when he was in your house?\" She said: \"He (ﷺ) supplicated frequently: 'Ya muqallibal-qulubi, thabbit qalbi 'ala dinika (O Controller of the hearts make my heart steadfast in Your religion).\"\n[At- Tirmidhi].",
+        "heading": "Chapter: Issues regarding Supplications, their Virtues and Supplications of the Prophet (pbuh)",
+        "narrator": "Shahr bin Haushab reported:"
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الدعوات",
+        "english": "The Book of Du'a (Supplications)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1489",
+      "inBookRef": "Book 16, Hadith 25",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1490,
+      "hadithNumber": "1490",
+      "chapterId": "16",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي الدرداء، رضي الله عنه، قال‏:‏ رسول الله صلى الله عليه وسلم‏:‏ ‏\"‏كان من دعاء داود عليه السلام‏:‏ ‏\"‏اللهم إني أسألك حبك، وحب من يحبك، والعمل الذي يبلغني حبك، اللهم اجعل حبك أحب إلى من نفسي، وأهلي، ومن الماء البارد‏\"‏‏.‏ رواه الترمذي وقال حديث حسن‏.‏",
+        "heading": "- باب الأمر بالدعاء وفضله وبيان جمل من أدعيته صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"One of Prophet Dawud's supplications was: 'Allahumma inni as'aluka hubbaka, wa hubba man yuhibbuka, wal-'amalalladhi yuballighuni hubbaka. Allahumm-aj'al hubbaka ahabba ilayya min nafsi, wa ahli, wa minal-ma'il-baridi (O Allah! I ask You for Your Love, the love of those who love You, and deeds which will cause me to attain Your Love. O Allah! Make Your Love dearer to me than myself, my family and the cold water).\"'\n[At- Tirmidhi].",
+        "heading": "Chapter: Issues regarding Supplications, their Virtues and Supplications of the Prophet (pbuh)",
+        "narrator": "Abud-Darda' (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الدعوات",
+        "english": "The Book of Du'a (Supplications)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1490",
+      "inBookRef": "Book 16, Hadith 26",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1491,
+      "hadithNumber": "1491",
+      "chapterId": "16",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أنس رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ ‏ \"‏ألظوا بيا ذا الجلال والإكرام‏\"‏‏.‏ رواه الترمذي ورواه النسائي من رواية ربيعة بن عامر الصحابي قال الحاكم حديث صحيح الإسناد‏.‏",
+        "heading": "- باب الأمر بالدعاء وفضله وبيان جمل من أدعيته صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Recite frequently: 'Ya Dhal-Jalali wal-Ikram! (O You, Possessor of glory and honour).\"'\n[At- Tirmidhi].",
+        "heading": "Chapter: Issues regarding Supplications, their Virtues and Supplications of the Prophet (pbuh)",
+        "narrator": "Anas (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الدعوات",
+        "english": "The Book of Du'a (Supplications)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1491",
+      "inBookRef": "Book 16, Hadith 27",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1492,
+      "hadithNumber": "1492",
+      "chapterId": "16",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي أمامة، رضي الله عنه قال‏:‏ دعا رسول الله صلى الله عليه وسلم، بدعاء كثير لم نحفظ منه شيئًا، قلنا: \"يا رسول الله دعوت بدعاء كثير لم نحفظ منه شيئا،\" فقال‏:‏ ‏\"‏ألا أدلكم على ما يجمع ذلك كله‏؟‏ تقول‏:‏ ‏\"‏اللهم إني أسألك من خير ما سألك منه نبيك محمد صلى الله عليه وسلم، وأعوذ بك من شر ما استعاذ منه نبيك محمد صلى الله عليه وسلم، وأنت المستعان، وعليك البلاغ، ولا حول ولا قوة إلا بالله‏\"‏‏.‏ رواه الترمذي وقال حديث حسن‏.‏",
+        "heading": "- باب الأمر بالدعاء وفضله وبيان جمل من أدعيته صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) made many supplications which we did not memorize. We said to him: \"O Messenger of Allah! You have made many supplications of which we do not remember anything.\" He said, \"Shall I tell you a comprehensive prayer? Say: 'Allahumma inni as'aluka min khairi ma sa'alaka minhu nabiyyuka Muhammadun sallallahu 'alaihi wa sallam. Wa 'a'udhu bika min sharri mas-ta'adha minhu nabiyyuka Muhammadun sallallahu 'alaihi wa sallam. Wa Antal-Musta'anu, wa 'alaikal-balaghu, wa la hawla wa la quwwata illa billah (O Allah, I beg to You the good which Your Prophet Muhammad (ﷺ) begged of You; and I seek refuge in You from the evil where from Your Prophet Muhammad (ﷺ) sought refuge. You are the One from Whom help is sought and Your is the responsibility to communicate (the truth). There is no power or strength except with Allah the Exalted, the Great.\"'\n[At- Tirmidhi]",
+        "heading": "Chapter: Issues regarding Supplications, their Virtues and Supplications of the Prophet (pbuh)",
+        "narrator": "Abu Umamah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الدعوات",
+        "english": "The Book of Du'a (Supplications)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1492",
+      "inBookRef": "Book 16, Hadith 28",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1493,
+      "hadithNumber": "1493",
+      "chapterId": "16",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن مسعود رضي الله عنه قال‏:‏ كان من دعاء رسول الله صلى الله عليه وسلم‏:‏ ‏ \"‏اللهم إني أسألك موجبات رحمتك، وعزائم مغفرتك، والسلامة من كل إثم، والغنيمة من كل بر، والفوز بالجنة، والنجاة من النار‏\"‏‏.‏\n‏(‏‏(‏رواه الحاكم أبو عبد الله، وقال‏:‏ حديث صحيح على شرط مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب الأمر بالدعاء وفضله وبيان جمل من أدعيته صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "One of the supplications of the Messenger of Allah (ﷺ) was: \"Allahumma inni as'aluka mujibati rahmatika, wa 'aza'ima maghfiratika, was-salamata min kulli ithmin, wal-ghanimata min kulli birrin, wal-fawza bil- jannati, wannajata mina-nar (O Allah! I beg You for that which incites Your Mercy and the means of Your forgiveness, safety from every sin, the benefit from every good deed, success in attaining Jannah and deliverance from Fire).\"\n[Al-Hakim].",
+        "heading": "Chapter: Issues regarding Supplications, their Virtues and Supplications of the Prophet (pbuh)",
+        "narrator": "Ibn Mas'ud (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الدعوات",
+        "english": "The Book of Du'a (Supplications)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1493",
+      "inBookRef": "Book 16, Hadith 29",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1494,
+      "hadithNumber": "1494",
+      "chapterId": "16",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي الدرداء رضي الله عنه أنه سمع رسول الله صلى الله عليه وسلم يقول‏:‏ ‏ \"‏ما من عبد مسلم يدعو لأخيه بظهر الغيب إلا قال الملك ولك بمثل‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل الدعاء بظهر الغيب"
+      },
+      "english": {
+        "hadith": "I heard the Messenger of Allah (ﷺ) saying, \"Whenever a Muslim supplicates for his (Muslim) brother in his absence, the angels say: 'May the same be for you too'.\"\n[Muslim].",
+        "heading": "Chapter: The Excellence of Supplicating in one's Absence",
+        "narrator": "Abud-Darda' (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الدعوات",
+        "english": "The Book of Du'a (Supplications)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1494",
+      "inBookRef": "Book 16, Hadith 30",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1495,
+      "hadithNumber": "1495",
+      "chapterId": "16",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه أن رسول الله صلى الله عليه وسلم كان يقول‏:‏ ‏ \"‏دعوة المرء المسلم لأخيه بظهر الغيب مستجابة، عند رأسه ملك موكل كلما دعا لأخيه بخير قال الملك الموكل به‏:‏ آمين، ولك بمثل‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل الدعاء بظهر الغيب"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"The supplication of a Muslim for his (Muslim) brother in his absence will certainly be answered. Everytime he makes a supplication for good for his brother, the angel appointed for this particular task says: 'A meen! May it be for you, too'.\"\n[Muslim].",
+        "heading": "Chapter: The Excellence of Supplicating in one's Absence",
+        "narrator": "Abud-Darda' (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الدعوات",
+        "english": "The Book of Du'a (Supplications)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1495",
+      "inBookRef": "Book 16, Hadith 31",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1496,
+      "hadithNumber": "1496",
+      "chapterId": "16",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أسامة بن زيد رضي الله عنهما قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ ‏ \"‏من صنع إليه معروف، فقال لفاعله‏:‏ جزاك الله خيرًا، فقد أبلغ في الثناء‏\"‏‏.‏ رواه الترمذي وقال حديث حسن صحيح ‏.‏",
+        "heading": "- باب في مسائل من الدعاء"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"He who is favoured by another and says to his benefactor: `Jazak-Allah khairan (may Allah reward you well)' indeed praised (the benefactor) satisfactorily.''\n[At-Tirmidhi].",
+        "heading": "Chapter: Some Verdicts Pertaining to Supplications",
+        "narrator": "Usamah bin Zaid (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الدعوات",
+        "english": "The Book of Du'a (Supplications)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1496",
+      "inBookRef": "Book 16, Hadith 32",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1497,
+      "hadithNumber": "1497",
+      "chapterId": "16",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن جابر رضي الله عنهما قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ ‏ \"‏لا تدعوا على أنفسكم، ولا تدعوا على أولادكم، ولا تدعو على أموالكم، لا توافقوا من الله ساعة يسأل فيها عطاء، فيستجيب لكم‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب في مسائل من الدعاء"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"Do not invoke curses on yourself or on your children or on your possessions lest you should happen to do it at a moment when the supplications are accepted, and your prayer might be granted.\"\n[Muslim].",
+        "heading": "Chapter: Some Verdicts Pertaining to Supplications",
+        "narrator": "Jabir (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الدعوات",
+        "english": "The Book of Du'a (Supplications)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1497",
+      "inBookRef": "Book 16, Hadith 33",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1498,
+      "hadithNumber": "1498",
+      "chapterId": "16",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏أقرب ما يكون العبد من ربه وهو ساجد، فأكثروا الدعاء‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب في مسائل من الدعاء"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"A slave becomes nearest to his Rubb when he is in prostration. So increase supplications in prostrations.\"\n[Muslim].",
+        "heading": "Chapter: Some Verdicts Pertaining to Supplications",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الدعوات",
+        "english": "The Book of Du'a (Supplications)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1498",
+      "inBookRef": "Book 16, Hadith 34",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1499,
+      "hadithNumber": "1499",
+      "chapterId": "16",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏يستجاب لأحدكم ما لم يعجل‏:‏ يقول‏:‏ قد دعوت ربي، فلم يستجب لي‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏ وفي رواية لمسلم لا يزال يستجاب للعبد ما لم يدعُ بإثم أو قطيعة رحم ما لم يستعجل‏.‏ قيل يا رسول الله ما الاستعجال‏؟‏ قال يقول قد دعوت وقد دعوت فلم أرَ من يستجب لي فيستحسر عند ذلك ويدع الدعاء‏.‏",
+        "heading": "- باب في مسائل من الدعاء"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ), \"The supplication of every one of you will be granted if he does not get impatient and say (for example): 'I supplicated my Rubb but my prayer has not been granted'.\"\n[Al-Bukhari and Muslim].\nThe narration of Muslim is: \"The supplication of a slave continues to be granted as long as he does not supplicate for a sinful thing or for something that would cut off the ties of kinship and he does not grow impatient.\" It was said: \"O Messenger of Allah! What does growing impatient mean?\" He (ﷺ) said, \"It is one's saying: 'I supplicated again and again but I do not think that my prayer will be answered.' Then he becomes frustrated (in such circumstances) and gives up supplication altogether.\"",
+        "heading": "Chapter: Some Verdicts Pertaining to Supplications",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الدعوات",
+        "english": "The Book of Du'a (Supplications)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1499",
+      "inBookRef": "Book 16, Hadith 35",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1500,
+      "hadithNumber": "1500",
+      "chapterId": "16",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي أمامة رضي الله عنه قال‏:‏ قيل لرسول الله صلى الله عليه وسلم‏:‏ أي الدعاء أسمع‏؟‏ قال‏:‏ ‏ \"‏جوف الليل الآخر ودبر الصلوات المكتوبات‏\"‏‏.‏ رواه الترمذي وقال حديث حسن‏.‏",
+        "heading": "- باب في مسائل من الدعاء"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) was asked: \"At what time does the supplication find the greatest response?\" He (ﷺ) replied, \"A supplication made during the middle of the last part of the night and after the conclusion of the obligatory prayers.\"\n[At-Tirmidhi].",
+        "heading": "Chapter: Some Verdicts Pertaining to Supplications",
+        "narrator": "Abu Umamah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "16",
+        "arabic": "كتاب الدعوات",
+        "english": "The Book of Du'a (Supplications)"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 1500",
+      "inBookRef": "Book 16, Hadith 36",
+      "gradeArabic": ""
+    }
+  ]
+}

@@ -1,0 +1,1265 @@
+{
+  "book": {
+    "slug": "adab",
+    "name": "Al-Adab Al-Mufrad",
+    "arabicName": "الأدب المفرد",
+    "languagePair": "arabic_english",
+    "hadithCount": 1326
+  },
+  "page": 14,
+  "perPage": 50,
+  "total": 1326,
+  "totalPages": 27,
+  "hadiths": [
+    {
+      "id": 651,
+      "hadithNumber": "649",
+      "chapterId": "31",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا الْحَسَنُ بْنُ الرَّبِيعِ، قَالَ‏:‏ حَدَّثَنَا ابْنُ إِدْرِيسَ، عَنْ لَيْثٍ، عَنْ مُحَارِبِ بْنِ دِثَارٍ، عَنْ جَابِرٍ قَالَ‏:‏ كَانَ رَسُولُ اللهِ صلى الله عليه وسلم يَقُولُ‏:‏ اللَّهُمَّ أَصْلِحْ لِي سَمْعِي وَبَصَرِي، وَاجْعَلْهُمَا الْوَارِثَيْنِ مِنِّي، وَانْصُرْنِي عَلَى مَنْ ظَلَمَنِي، وَأَرِنِي مِنْهُ ثَأْرِي‏.‏",
+        "heading": "بَابُ دُعَاءِ الرَّجُلِ عَلَى مَنْ ظَلَمَهُ"
+      },
+      "english": {
+        "hadith": "Jabir reported that the Messenger of Allah, may Allah bless him and grant him peace, said, \"O Allah, let my hearing and sight be sound and make them remain sound until I die. Turn away from me the one who wrongs me and give me revenge on him.\"",
+        "heading": "Chapter: A man's supplication for someone who has wronged",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الدعاء",
+        "english": "Supplication"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 649",
+      "inBookRef": "Book 31, Hadith 46",
+      "gradeArabic": ""
+    },
+    {
+      "id": 652,
+      "hadithNumber": "650",
+      "chapterId": "31",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُوسَى، قَالَ‏:‏ حَدَّثَنَا حَمَّادٌ، عَنْ مُحَمَّدِ بْنِ عَمْرٍو، عَنْ أَبِي سَلَمَةَ، عَنْ أَبِي هُرَيْرَةَ قَالَ‏:‏ كَانَ النَّبِيُّ صلى الله عليه وسلم يَقُولُ‏:‏ اللَّهُمَّ مَتِّعْنِي بِسَمْعِي وَبَصَرِي، وَاجْعَلْهُمَا الْوَارِثَ مِنِّي، وَانْصُرْنِي عَلَى عَدُوِّي، وَأَرِنِي مِنْهُ ثَأْرِي‏.‏",
+        "heading": "بَابُ دُعَاءِ الرَّجُلِ عَلَى مَنْ ظَلَمَهُ"
+      },
+      "english": {
+        "hadith": "Abu Hurayra reported that the Prophet, may Allah bless him and grant him peace, used to say, \"O Allah, let me enjoy my sight and hearing and make them remain sound until I die. Turn away my enemy and grant me revenge on him.\"",
+        "heading": "Chapter: A man's supplication for someone who has wronged",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الدعاء",
+        "english": "Supplication"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 650",
+      "inBookRef": "Book 31, Hadith 47",
+      "gradeArabic": ""
+    },
+    {
+      "id": 653,
+      "hadithNumber": "651",
+      "chapterId": "31",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ عَبْدِ اللهِ، قَالَ‏:‏ حَدَّثَنَا مَرْوَانُ بْنُ مُعَاوِيَةَ، قَالَ‏:‏ حَدَّثَنَا سَعْدُ بْنُ طَارِقِ بْنِ أَشْيَمَ الأَشْجَعِيُّ قَالَ‏:‏ حَدَّثَنِي أَبِي قَالَ‏:‏ كُنَّا نَغْدُو إِلَى النَّبِيِّ صلى الله عليه وسلم، فَيَجِيءُ الرَّجُلُ وَتَجِيءُ الْمَرْأَةُ فَيَقُولُ‏:‏ يَا رَسُولَ اللهِ، كَيْفَ أَقُولُ إِذَا صَلَّيْتُ‏؟‏ فَيَقُولُ‏:‏ قُلِ‏:‏ اللَّهُمَّ اغْفِرْ لِي، وَارْحَمْنِي، وَاهْدِنِي، وَارْزُقْنِي، فَقَدْ جَمَعَتْ لَكَ دُنْيَاكَ وَآخِرَتَكَ‏.‏",
+        "heading": "بَابُ دُعَاءِ الرَّجُلِ عَلَى مَنْ ظَلَمَهُ"
+      },
+      "english": {
+        "hadith": "Tariq ibn Ashyam al-Ashja'i said, \"We used to go and visit the Prophet, may Allah bless him and grant him peace. On one occasion a man and woman came and the man asked, 'Messenger of Allah, what should I say when I pray?' He replied, 'Say, \"O Allah, forgive me, show mercy to me, guide me and provide for me.; They will combine this world and the Next world for you.'\"",
+        "heading": "Chapter: A man's supplication for someone who has wronged",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الدعاء",
+        "english": "Supplication"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 651",
+      "inBookRef": "Book 31, Hadith 48",
+      "gradeArabic": ""
+    },
+    {
+      "id": 654,
+      "hadithNumber": "652",
+      "chapterId": "31",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا قُتَيْبَةُ، قَالَ‏:‏ حَدَّثَنَا اللَّيْثُ، عَنْ يَزِيدَ بْنِ أَبِي حَبِيبٍ، عَنْ أَبِي الْحَسَنِ مَوْلَى أُمِّ قَيْسِ ابْنَةِ مِحْصَنٍ، عَنْ أُمِّ قَيْسٍ، أَنَّ النَّبِيَّ صلى الله عليه وسلم قَالَ لَهَا‏:‏ مَا قَالَتْ‏:‏ طَالَ عُمْرُهَا‏؟‏، وَلاَ نَعْلَمُ امْرَأَةً عُمِّرَتْ مَا عُمِّرَتْ‏.‏",
+        "heading": "بَابُ مَنْ دَعَا بِطُولِ الْعُمُرِ"
+      },
+      "english": {
+        "hadith": "Umm Qays reported that the Prophet, may Allah bless him and grant him peace, said to her, \"What she said will make her life long. They said, \"We do not know of any woman who was given the long life that she was given.\"",
+        "heading": "Chapter: Someone who makes supplication for a long life",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الدعاء",
+        "english": "Supplication"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 652",
+      "inBookRef": "Book 31, Hadith 49",
+      "gradeArabic": ""
+    },
+    {
+      "id": 655,
+      "hadithNumber": "653",
+      "chapterId": "31",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَارِمٌ، قَالَ‏:‏ حَدَّثَنَا سَعِيدُ بْنُ زَيْدٍ، عَنْ سِنَانٍ، قَالَ‏:‏ حَدَّثَنَا أَنَسٌ قَالَ‏:‏ كَانَ النَّبِيُّ صلى الله عليه وسلم يَدْخُلُ عَلَيْنَا، أَهْلَ الْبَيْتِ، فَدَخَلَ يَوْمًا فَدَعَا لَنَا، فَقَالَتْ أُمُّ سُلَيْمٍ خُوَيْدِمُكَ أَلاَ تَدْعُو لَهُ‏؟‏ قَالَ‏:‏ اللَّهُمَّ، أَكْثِرْ مَالَهُ وَوَلَدَهُ، وَأَطِلْ حَيَاتَهُ، وَاغْفِرْ لَهُ‏.‏",
+        "heading": "بَابُ مَنْ دَعَا بِطُولِ الْعُمُرِ"
+      },
+      "english": {
+        "hadith": "Anas said, \"The Prophet, may Allah bless him and grant him peace, used to come to us, the people of his house. One day he came to us and made supplication for us. Umm Sulaym said, 'Won't you make supplication for your little servant?' He said, 'O Allah, give him a lot of wealth and children. Make him live long and forgive him.'",
+        "heading": "Chapter: Someone who makes supplication for a long life",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الدعاء",
+        "english": "Supplication"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 653",
+      "inBookRef": "Book 31, Hadith 50",
+      "gradeArabic": ""
+    },
+    {
+      "id": 656,
+      "hadithNumber": "654",
+      "chapterId": "31",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو الْيَمَانِ، قَالَ‏:‏ حَدَّثَنَا شُعَيْبٌ، عَنِ الزُّهْرِيِّ قَالَ‏:‏ أَخْبَرَنِي ابْنُ عُبَيْدٍ مَوْلَى عَبْدِ الرَّحْمَنِ، وَكَانَ مِنَ الْقُرَّاءِ وَأَهْلِ الْفِقْهِ، أَنَّهُ سَمِعَ أَبَا هُرَيْرَةَ، أَنَّ رَسُولَ اللهِ صلى الله عليه وسلم قَالَ‏:‏ يُسْتَجَابُ لأَحَدِكُمْ مَا لَمْ يَعْجَلْ، يَقُولُ‏:‏ دَعَوْتُ فَلَمْ يُسْتَجَبْ لِي‏.‏",
+        "heading": "بَابُ مَنْ قَالَ‏:‏ يُسْتَجَابُ لِلْعَبْدِ مَا لَمْ يَعْجَلْ"
+      },
+      "english": {
+        "hadith": "Abu Hurayra reported that the Messenger of Allah, may Allah bless him and grant him peace, said, \"The supplication of any of you is answered as long as he does not get impatient and say, 'I made supplication and was not answered.'\"",
+        "heading": "Chapter: Someone say says, \"A person is given an answer",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الدعاء",
+        "english": "Supplication"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 654",
+      "inBookRef": "Book 31, Hadith 51",
+      "gradeArabic": ""
+    },
+    {
+      "id": 657,
+      "hadithNumber": "655",
+      "chapterId": "31",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ اللهِ، قَالَ‏:‏ حَدَّثَنَا مُعَاوِيَةُ، أَنَّ رَبِيعَةَ بْنَ يَزِيدَ حَدَّثَهُ، عَنْ أَبِي إِدْرِيسَ، عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ‏:‏ يُسْتَجَابُ لأَحَدِكُمْ مَا لَمْ يَدْعُ بِإِثْمٍ أَوْ قَطِيعَةِ رَحِمٍ، أَوْ يَسْتَعْجِلَ فَيَقُولُ‏:‏ دَعَوْتُ فَلاَ أَرَى يَسْتَجِيبُ لِي، فَيَدَعُ الدُّعَاءَ‏.‏",
+        "heading": "بَابُ مَنْ قَالَ‏:‏ يُسْتَجَابُ لِلْعَبْدِ مَا لَمْ يَعْجَلْ"
+      },
+      "english": {
+        "hadith": "Abu Hurayra reported that the Messenger of Allah, may Allah bless him and grant him peace, said, \"The supplication of any of you is answered as long as he does not make supplication for something which is a wrong action or cutting off ties of kinship or become impatient and say, 'I made supplication and was not answered,' and so he stops making supplication.'\"",
+        "heading": "Chapter: Someone say says, \"A person is given an answer",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الدعاء",
+        "english": "Supplication"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 655",
+      "inBookRef": "Book 31, Hadith 52",
+      "gradeArabic": ""
+    },
+    {
+      "id": 658,
+      "hadithNumber": "656",
+      "chapterId": "31",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ اللهِ قَالَ‏:‏ حَدَّثَنِي اللَّيْثُ قَالَ‏:‏ حَدَّثَنِي ابْنُ الْهَادِ، عَنْ عَمْرِو بْنِ شُعَيْبٍ، عَنْ أَبِيهِ، عَنْ جَدِّهِ قَالَ‏:‏ سَمِعْتُ النَّبِيَّ صلى الله عليه وسلم يَقُولُ‏:‏ اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْكَسَلِ وَالْمَغْرَمِ، وَأَعُوذُ بِكَ مِنْ فِتْنَةِ الْمَسِيحِ الدَّجَّالِ، وَأَعُوذُ بِكَ مِنْ عَذَابِ النَّارِ‏.‏",
+        "heading": "بَابُ مَنْ تَعَوَّذَ بِاللَّهِ مِنَ الْكَسَلِ"
+      },
+      "english": {
+        "hadith": "'Amr ibn Shu'ayb reported that his grandfather said, \"I heard the Prophet, may Allah bless him and grant him peace, say, 'O Allah, I seek refuge with You from laziness and debt. I seek refuge with You from the trial of the Dajjal. I seek refuge with You from the punishment of the Fire.'\"",
+        "heading": "Chapter: Someone who seeks refuge in Allah from laziness",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الدعاء",
+        "english": "Supplication"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 656",
+      "inBookRef": "Book 31, Hadith 53",
+      "gradeArabic": ""
+    },
+    {
+      "id": 659,
+      "hadithNumber": "657",
+      "chapterId": "31",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُوسَى، قَالَ‏:‏ حَدَّثَنَا حَمَّادٌ، قَالَ‏:‏ أَخْبَرَنَا مُحَمَّدُ بْنُ زِيَادٍ، عَنْ أَبِي هُرَيْرَةَ قَالَ‏:‏ كَانَ النَّبِيُّ صلى الله عليه وسلم يَتَعَوَّذُ بِاللَّهِ مِنْ شَرِّ الْمَحْيَا وَالْمَمَاتِ، وَعَذَابِ الْقَبْرِ، وَشَرِّ الْمَسِيحِ الدَّجَّالِ‏.‏",
+        "heading": "بَابُ مَنْ تَعَوَّذَ بِاللَّهِ مِنَ الْكَسَلِ"
+      },
+      "english": {
+        "hadith": "Abu Hurayra reported that the Prophet, may Allah bless him and grant him peace, used to seek refuge with Allah from the evils of life and death and the punishment of the grave and the evil of the Dajjal.\"",
+        "heading": "Chapter: Someone who seeks refuge in Allah from laziness",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الدعاء",
+        "english": "Supplication"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 657",
+      "inBookRef": "Book 31, Hadith 54",
+      "gradeArabic": ""
+    },
+    {
+      "id": 660,
+      "hadithNumber": "658",
+      "chapterId": "31",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ اللهِ بْنُ مُحَمَّدٍ، قَالَ‏:‏ حَدَّثَنَا مَرْوَانُ بْنُ مُعَاوِيَةَ، قَالَ‏:‏ حَدَّثَنَا أَبُو الْمَلِيحِ صُبَيْحٌ، قَالَ‏:‏ حَدَّثَنَا أَبُو صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ‏:‏ مَنْ لَمْ يَسْأَلِ اللَّهَ غَضِبَ اللَّهُ عَلَيْهِ‏.‏",
+        "heading": "بَابُ مَنْ لَمْ يَسْأَلِ اللَّهَ يَغْضَبْ عَلَيْهِ"
+      },
+      "english": {
+        "hadith": "Abu Hurayra reported that the Prophet, may Allah bless him and grant him peace, said, \"Allah is angry with someone who does not ask of Him.\"",
+        "heading": "Chapter: Allah is angry with the person who does not ask",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الدعاء",
+        "english": "Supplication"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 658",
+      "inBookRef": "Book 31, Hadith 55",
+      "gradeArabic": ""
+    },
+    {
+      "id": 661,
+      "hadithNumber": "659",
+      "chapterId": "31",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُسَدَّدٌ، قَالَ‏:‏ حَدَّثَنَا عَبْدُ الْوَارِثِ، عَنْ عَبْدِ الْعَزِيزِ، عَنْ أَنَسٍ قَالَ‏:‏ قَالَ رَسُولُ اللهِ صلى الله عليه وسلم‏:‏ إِذَا دَعَوْتُمُ اللَّهَ فَاعْزِمُوا فِي الدُّعَاءِ، وَلاَ يَقُولَنَّ أَحَدُكُمْ‏:‏ إِنْ شِئْتَ فَأَعْطِنِي، فَإِنَّ اللَّهَ لاَ مُسْتَكْرِهَ لَهُ‏.‏",
+        "heading": "بَابُ مَنْ لَمْ يَسْأَلِ اللَّهَ يَغْضَبْ عَلَيْهِ"
+      },
+      "english": {
+        "hadith": "Anas reported that the Messenger of Allah, may Allah bless him and grant him peace, said, \"When you call on Allah, be definite in your supplication. None of you should say, 'If You will, give it to me.' No one can force Allah.\"",
+        "heading": "Chapter: Allah is angry with the person who does not ask",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الدعاء",
+        "english": "Supplication"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 659",
+      "inBookRef": "Book 31, Hadith 56",
+      "gradeArabic": ""
+    },
+    {
+      "id": 662,
+      "hadithNumber": "660",
+      "chapterId": "31",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ اللهِ، قَالَ‏:‏ حَدَّثَنَا أَبُو دَاوُدَ، قَالَ‏:‏ حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ أَبِي الزِّنَادِ، عَنْ أَبِيهِ، عَنْ أَبَانَ بْنِ عُثْمَانَ قَالَ‏:‏ سَمِعْتُ عُثْمَانَ قَالَ‏:‏ سَمِعْتُ النَّبِيَّ صلى الله عليه وسلم يَقُولُ‏:‏ مَنْ قَالَ صَبَاحَ كُلِّ يَوْمٍ، وَمَسَاءَ كُلِّ لَيْلَةٍ، ثَلاَثًا ثَلاَثًا‏:‏ بِسْمِ اللهِ الَّذِي لاَ يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الأَرْضِ وَلاَ فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ، لَمْ يَضُرَّهُ شَيْءٌ‏.‏",
+        "heading": "بَابُ مَنْ لَمْ يَسْأَلِ اللَّهَ يَغْضَبْ عَلَيْهِ"
+      },
+      "english": {
+        "hadith": "'Uthman said that he heard the Prophet, may Allah bless him and grant him peace, say, \"A person will not be harmed by anything if he says every morning and evening 33 times, 'In the Name of Allah by whose Name nothing in the earth or the heaven is harmed. He is the All-Hearing, the All-Knowing.'\"",
+        "heading": "Chapter: Allah is angry with the person who does not ask",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الدعاء",
+        "english": "Supplication"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 660",
+      "inBookRef": "Book 31, Hadith 57",
+      "gradeArabic": ""
+    },
+    {
+      "id": 663,
+      "hadithNumber": "661",
+      "chapterId": "31",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا إِسْمَاعِيلُ قَالَ‏:‏ حَدَّثَنِي مَالِكٌ، عَنْ أَبِي حَازِمٍ، عَنْ سَهْلِ بْنِ سَعْدٍ قَالَ‏:‏ سَاعَتَانِ تُفْتَحُ لَهُمَا أَبْوَابُ السَّمَاءِ، وَقَلَّ دَاعٍ تُرَدُّ عَلَيْهِ دَعْوَتُهُ‏:‏ حِينَ يَحْضُرُ النِّدَاءُ، وَالصَّفُّ فِي سَبِيلِ اللهِ‏.‏",
+        "heading": "بَابُ الدُّعَاءِ عِنْدَ الصَّفِّ فِي سَبِيلِ اللهِ"
+      },
+      "english": {
+        "hadith": "when the call to prayer has been given and when in battle ranks in the Cause of Allah.\"",
+        "heading": "Chapter: Supplication in the battle ranks in the Cause",
+        "narrator": "Sahl ibn Sa'd said, \"There are two hours in which the gates of heaven are opened. At those times very rarely is the supplication of someone who makes supplication rejected:"
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الدعاء",
+        "english": "Supplication"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 661",
+      "inBookRef": "Book 31, Hadith 58",
+      "gradeArabic": ""
+    },
+    {
+      "id": 664,
+      "hadithNumber": "662",
+      "chapterId": "31",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَمْرُو بْنُ خَالِدٍ قَالَ‏:‏ حَدَّثَنِي اللَّيْثُ، عَنْ يَحْيَى بْنِ سَعِيدٍ عَنْ مُحَمَّدِ بْنِ يَحْيَى بْنِ حِبَّانَ، عَنْ لُؤْلُؤَةَ، عَنْ أَبِي صِرْمَةَ قَالَ‏:‏ كَانَ رَسُولُ اللهِ صلى الله عليه وسلم يَقُولُ‏:‏ اللَّهُمَّ إِنِّي أَسْأَلُكَ غِنَايَ وَغِنَى مَوْلايَ‏.‏",
+        "heading": "بَابُ دَعَوَاتِ النَّبِيِّ صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "Abu Sirma reported that the Messenger of Allah, may Allah bless him and grant him peace, used to say, \"O Allah, I ask You to make me wealthy and make my mawla wealthy!\"",
+        "heading": "Chapter: The supplications of the Prophet, may Allah bless",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الدعاء",
+        "english": "Supplication"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 662",
+      "inBookRef": "Book 31, Hadith 59",
+      "gradeArabic": ""
+    },
+    {
+      "id": 665,
+      "hadithNumber": "663",
+      "chapterId": "31",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا يَحْيَى بْنُ مُوسَى، قَالَ‏:‏ حَدَّثَنَا وَكِيعٌ، قَالَ‏:‏ حَدَّثَنَا سَعْدُ بْنُ أَوْسٍ، عَنْ بِلاَلِ بْنِ يَحْيَى، عَنْ شُتَيْرِ بْنِ شَكَلِ بْنِ حُمَيْدٍ، عَنْ أَبِيهِ قَالَ‏:‏ قُلْتُ‏:‏ يَا رَسُولَ اللهِ، عَلِّمْنِي دُعَاءً أَنْتَفِعُ بِهِ، قَالَ‏:‏ قُلِ‏:‏ اللَّهُمَّ عَافِنِي مِنْ شَرِّ سَمْعِي، وَبَصَرِي، وَلِسَانِي، وَقَلْبِي، وَشَرِّ مَنِيِّي‏.‏",
+        "heading": "بَابُ دَعَوَاتِ النَّبِيِّ صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "'O Allah, protect me from the evil of my sight and hearing, my tongue, my heart, and the evil of my desire.'\"",
+        "heading": "Chapter: The supplications of the Prophet, may Allah bless",
+        "narrator": "Shakal ibn Humayd said, \"Messenger of Allah, teach me a supplication that will benefit me.\" He said, \"Say:"
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الدعاء",
+        "english": "Supplication"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 663",
+      "inBookRef": "Book 31, Hadith 60",
+      "gradeArabic": ""
+    },
+    {
+      "id": 666,
+      "hadithNumber": "664",
+      "chapterId": "31",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا قَبِيصَةُ، قَالَ‏:‏ حَدَّثَنَا سُفْيَانُ، عَنْ عَمْرِو بْنِ مُرَّةَ، عَنْ عَبْدِ اللهِ بْنِ الْحَارِثِ، عَنْ طَلِيقِ بْنِ قَيْسٍ، عَنْ عَبْدِ اللهِ بْنِ عَبَّاسٍ قَالَ‏:‏ كَانَ النَّبِيُّ صلى الله عليه وسلم يَقُولُ‏:‏ اللَّهُمَّ أَعِنِّي وَلاَ تُعِنْ عَلَيَّ، وَانْصُرْنِي وَلاَ تَنْصُرْ عَلَيَّ، وَيَسِّرِ الْهُدَى لِي‏.‏",
+        "heading": "بَابُ دَعَوَاتِ النَّبِيِّ صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "'Abdullah ibn 'Abbas reported that the Messenger of Allah may Allah bless him and grant him peace, used to say, \"O Allah, help me and do not help against me. Support me and do not support anyone against me. Make guidance easy for me.\"",
+        "heading": "Chapter: The supplications of the Prophet, may Allah bless",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الدعاء",
+        "english": "Supplication"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 664",
+      "inBookRef": "Book 31, Hadith 61",
+      "gradeArabic": ""
+    },
+    {
+      "id": 667,
+      "hadithNumber": "665",
+      "chapterId": "31",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو حَفْصٍ، قَالَ‏:‏ حَدَّثَنَا يَحْيَى، قَالَ‏:‏ حَدَّثَنَا سُفْيَانُ قَالَ‏:‏ سَمِعْتُ عَمْرَو بْنَ مُرَّةَ قَالَ‏:‏ سَمِعْتُ عَبْدَ اللهِ بْنَ الْحَارِثِ قَالَ‏:‏ سَمِعْتُ طَلِيقَ بْنَ قَيْسٍ، عَنِ ابْنِ عَبَّاسٍ قَالَ‏:‏ سَمِعْتُ النَّبِيَّ صلى الله عليه وسلم يَدْعُو بِهَذَا‏:‏ رَبِّ أَعِنِّي وَلاَ تُعِنْ عَلَيَّ، وَانْصُرْنِي وَلاَ تَنْصُرْ عَلَيَّ، وَامْكُرْ لِي وَلاَ تَمْكُرْ عَلَيَّ، وَيَسِّرْ لِيَ الْهُدَى، وَانْصُرْنِي عَلَى مَنْ بَغَى عَلَيَّ‏.‏ رَبِّ اجْعَلْنِي شَكَّارًا لَكَ، ذَكَّارًا لَكَ، رَاهِبًا لَكَ، مِطْوَاعًا لَكَ، مُخْبِتًا لَكَ، أَوَّاهًا مُنِيبًا، تَقَبَّلْ تَوْبَتِي، وَاغْسِلْ حَوْبَتِي، وَأَجِبْ دَعْوَتِي، وَثَبِّتْ حُجَّتِي، وَاهْدِ قَلْبِي، وَسَدِّدْ لِسَانِي، وَاسْلُلْ سَخِيمَةَ قَلْبِي‏.‏",
+        "heading": "بَابُ دَعَوَاتِ النَّبِيِّ صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "'O Allah, help me and do not help anyone against me. Devise for me and do not devise against me. Make guidance easy for me. Avert from me the one who attacks me. O Lord, make me grateful to You, remember You, fearful of You, obedient to You and humble to You, supplicating, penitent. Accept my repentance. Wash away my wrong actions and answer my supplication. Establish my proof and guide my heart. Make my tongue correct and make resentment flow out of my heart.'\"",
+        "heading": "Chapter: The supplications of the Prophet, may Allah bless",
+        "narrator": "Ibn 'Abbas said, \"I heard the Prophet, may Allah bless him and grant him peace, making supplication with these words:"
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الدعاء",
+        "english": "Supplication"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 665",
+      "inBookRef": "Book 31, Hadith 62",
+      "gradeArabic": ""
+    },
+    {
+      "id": 668,
+      "hadithNumber": "666",
+      "chapterId": "31",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا إِسْمَاعِيلُ قَالَ‏:‏ حَدَّثَنِي مَالِكٌ، عَنْ يَزِيدَ بْنِ زِيَادٍ، عَنْ مُحَمَّدِ بْنِ كَعْبٍ الْقُرَظِيِّ، قَالَ مُعَاوِيَةُ بْنُ أَبِي سُفْيَانَ عَلَى الْمِنْبَرِ‏:‏ إِنَّهُ لاَ مَانِعَ لِمَا أَعْطَيْتَ، وَلاَ مُعْطِيَ لِمَا مَنَعَ اللَّهُ، وَلاَ يَنْفَعُ ذَا الْجَدِّ مِنْهُ الْجَدُّ‏.‏ وَمَنْ يُرِدِ اللَّهُ بِهِ خَيْرًا يُفَقِّهْهُ فِي الدِّينِ، سَمِعْتُ هَؤُلاَءِ الْكَلِمَاتِ مِنَ النَّبِيِّ صلى الله عليه وسلم عَلَى هَذِهِ الأعْوَادِ‏.‏",
+        "heading": "بَابُ دَعَوَاتِ النَّبِيِّ صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "Mu'awiya ibn Abi Sufyan said on the minbar, \"None can withhold what You give nor give what Allah withholds. The effort of a person who makes an effort does not benefit him. When Allah desires good for a person, He gives him understanding in the deen.\" He added, \"I heard these words from the Prophet, may Allah bless him and grant him peace.\"",
+        "heading": "Chapter: The supplications of the Prophet, may Allah bless",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الدعاء",
+        "english": "Supplication"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 666",
+      "inBookRef": "Book 31, Hadith 63",
+      "gradeArabic": ""
+    },
+    {
+      "id": 669,
+      "hadithNumber": "667",
+      "chapterId": "31",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، قَالَ‏:‏ حَدَّثَنَا الْهَيْثَمُ بْنُ جَمِيلٍ، قَالَ‏:‏ حَدَّثَنَا مُحَمَّدُ بْنُ مُسْلِمٍ، عَنِ ابْنِ أَبِي حُسَيْنٍ قَالَ‏:‏ أَخْبَرَنِي عَمْرُو بْنُ أَبِي سُفْيَانَ، عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ‏:‏ إِنَّ أَوْثَقَ الدُّعَاءِ أَنْ تَقُولَ‏:‏ اللَّهُمَّ أَنْتَ رَبِّي، وَأَنَا عَبْدُكَ، ظَلَمْتُ نَفْسِي، وَاعْتَرَفْتُ بِذَنْبِي، لاَ يَغْفِرُ الذُّنُوبَ إِلاَّ أَنْتَ، رَبِّ اغْفِرْ لِي‏.‏",
+        "heading": "بَابُ دَعَوَاتِ النَّبِيِّ صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "Abu Hurayra reported that the Prophet, may Allah bless him and grant him peace, said, \"The firmest supplication is to say, 'O Allah, you are my Lord and I am Your slave. I have wronged myself and I admit my wrong action. Only You forgive wrong actions, Lord, forgive me.'\"",
+        "heading": "Chapter: The supplications of the Prophet, may Allah bless",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الدعاء",
+        "english": "Supplication"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 667",
+      "inBookRef": "Book 31, Hadith 64",
+      "gradeArabic": ""
+    },
+    {
+      "id": 670,
+      "hadithNumber": "668",
+      "chapterId": "31",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا يَحْيَى بْنُ بِشْرٍ، قَالَ‏:‏ حَدَّثَنَا أَبُو قَطَنٍ، عَنِ ابْنِ أَبِي سَلَمَةَ يَعْنِي عَبْدَ الْعَزِيزِ، عَنْ قُدَامَةَ بْنِ مُوسَى، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ قَالَ‏:‏ كَانَ رَسُولُ اللهِ صلى الله عليه وسلم يَدْعُو‏:‏ اللَّهُمَّ أَصْلِحْ لِي دِينِي الَّذِي هُوَ عِصْمَةُ أَمْرِي، وَأَصْلِحْ لِي دُنْيَايَ الَّتِي فِيهَا مَعَاشِي، وَاجْعَلِ الْمَوْتَ رَحْمَةً لِي مِنْ كُلِّ سُوءٍ، أَوْ كَمَا قَالَ‏.‏",
+        "heading": "بَابُ دَعَوَاتِ النَّبِيِّ صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "'O Allah, make my deen correct - it is the support of my affairs. Make my deen correct - it contains my livelihood. Make death a mercy for me from every evil.'\"",
+        "heading": "Chapter: The supplications of the Prophet, may Allah bless",
+        "narrator": "Abu Hurayra reported, \"The Messenger of , may Allah bless him and grant him peace, used to use this supplication:"
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الدعاء",
+        "english": "Supplication"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 668",
+      "inBookRef": "Book 31, Hadith 65",
+      "gradeArabic": ""
+    },
+    {
+      "id": 671,
+      "hadithNumber": "669",
+      "chapterId": "31",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيٌّ، قَالَ‏:‏ حَدَّثَنَا سُفْيَانُ، قَالَ‏:‏ حَدَّثَنَا سُمَيٌّ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ قَالَ‏:‏ كَانَ النَّبِيُّ صلى الله عليه وسلم يَتَعَوَّذُ مِنْ جَهْدِ الْبَلاَءِ، وَدَرَكِ الشَّقَاءِ، وَسُوءِ الْقَضَاءِ، وَشَمَاتَةِ الأعداء‏.‏",
+        "heading": "بَابُ دَعَوَاتِ النَّبِيِّ صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "Abu Hurayra reported that the Prophet, may Allah bless him and grant him peace, used to seek refuge \"from the trouble of affliction, meeting with wretchedness, an evil decree, and the gloating of enemies.\"",
+        "heading": "Chapter: The supplications of the Prophet, may Allah bless",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الدعاء",
+        "english": "Supplication"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 669",
+      "inBookRef": "Book 31, Hadith 66",
+      "gradeArabic": ""
+    },
+    {
+      "id": 672,
+      "hadithNumber": "670",
+      "chapterId": "31",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عُبَيْدُ اللهِ، عَنْ إِسْرَائِيلَ، عَنْ أَبِي إِسْحَاقَ، عَنْ عَمْرِو بْنِ مَيْمُونٍ، عَنْ عُمَرَ قَالَ‏:‏ كَانَ النَّبِيُّ صلى الله عليه وسلم يَتَعَوَّذُ مِنَ الْخَمْسِ‏:‏ مِنَ الْكَسَلِ، وَالْبُخْلِ، وَسُوءِ الْكِبَرِ، وَفِتْنَةِ الصَّدْرِ، وَعَذَابِ الْقَبْرِ‏.‏",
+        "heading": "بَابُ دَعَوَاتِ النَّبِيِّ صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "laziness, miserliness, bad pride, the trial of what is in the breast, and the punishment of the grave.\"",
+        "heading": "Chapter: The supplications of the Prophet, may Allah bless",
+        "narrator": "'Umar said, \"The Prophet, may Allah bless him and grant him peace, used to seek refuge from five things:"
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الدعاء",
+        "english": "Supplication"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 670",
+      "inBookRef": "Book 31, Hadith 67",
+      "gradeArabic": ""
+    },
+    {
+      "id": 673,
+      "hadithNumber": "671",
+      "chapterId": "31",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُسَدَّدٌ، قَالَ‏:‏ حَدَّثَنَا مُعْتَمِرٌ قَالَ‏:‏ سَمِعْتُ أَبِي قَالَ‏:‏ سَمِعْتُ أَنَسَ بْنَ مَالِكٍ يَقُولُ‏:‏ كَانَ النَّبِيُّ صلى الله عليه وسلم يَقُولُ‏:‏ اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْعَجْزِ وَالْكَسَلِ، وَالْجُبْنِ وَالْهَرَمِ، وَأَعُوذُ بِكَ مِنْ فِتْنَةِ الْمَحْيَا وَالْمَمَاتِ، وَأَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ‏.‏",
+        "heading": "بَابُ دَعَوَاتِ النَّبِيِّ صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "Anas ibn Malik said, \"The Prophet, may Allah bless him and grant him peace, used to say, 'O Allah, I seek refuge with You from incapacity, laziness, cowardice and old age. I seek refuge with You from the trials of life and death. I seek refuge with You from the punishment of the grave.'\"",
+        "heading": "Chapter: The supplications of the Prophet, may Allah bless",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الدعاء",
+        "english": "Supplication"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 671",
+      "inBookRef": "Book 31, Hadith 68",
+      "gradeArabic": ""
+    },
+    {
+      "id": 674,
+      "hadithNumber": "672",
+      "chapterId": "31",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا الْمَكِّيُّ، قَالَ‏:‏ حَدَّثَنَا عَبْدُ اللهِ بْنُ سَعِيدِ بْنِ أَبِي هِنْدَ، عَنْ عَمْرِو بْنِ أَبِي عَمْرٍو، عَنْ أَنَسٍ قَالَ‏:‏ سَمِعْتُ النَّبِيَّ صلى الله عليه وسلم يَقُولُ‏:‏ اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ، وَالْعَجْزِ وَالْكَسَلِ، وَالْجُبْنِ وَالْبُخْلِ، وَضَلَعِ الدَّيْنِ، وَغَلَبَةِ الرِّجَالِ‏.‏",
+        "heading": "بَابُ دَعَوَاتِ النَّبِيِّ صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "Anas said, \"I heard the Prophet, may Allah bless him and grant him peace, say, 'O Allah, I seek refuge with You from concern, sorrow, incapacity, laziness, cowardice, miserliness, being deeply in debt and being overpowered by men.'\"",
+        "heading": "Chapter: The supplications of the Prophet, may Allah bless",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الدعاء",
+        "english": "Supplication"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 672",
+      "inBookRef": "Book 31, Hadith 69",
+      "gradeArabic": ""
+    },
+    {
+      "id": 675,
+      "hadithNumber": "673",
+      "chapterId": "31",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ اللهِ بْنُ عَبْدِ الْوَهَّابِ، قَالَ‏:‏ حَدَّثَنَا خَالِدُ بْنُ الْحَارِثِ، قَالَ‏:‏ حَدَّثَنَا عَبْدُ الرَّحْمَنِ الْمَسْعُودِيُّ، عَنْ عَلْقَمَةَ بْنِ مَرْثَدٍ، عَنْ أَبِي الرَّبِيعِ، عَنْ أَبِي هُرَيْرَةَ قَالَ‏:‏ كَانَ مِنْ دُعَاءِ النَّبِيِّ صلى الله عليه وسلم‏:‏ اللَّهُمَّ اغْفِرْ لِي مَا قَدَّمْتُ وَمَا أَخَّرْتُ، وَمَا أَسْرَرْتُ وَمَا أَعْلَنْتُ، وَمَا أَنْتَ أَعْلَمُ بِهِ مِنِّي، إِنَّكَ أَنْتَ الْمُقَدَّمُ وَالْمُؤَخِّرُ، لا إِلَهَ إِلا أَنْتَ‏.‏",
+        "heading": "بَابُ دَعَوَاتِ النَّبِيِّ صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "Abu Hurayra said, \"One of the supplications of the Prophet, may Allah bless him and grant him peace, was 'O Allah, forgive me for my past and future wrong actions, what I conceal and what I divulge, and what You know of me. You are the One who puts ahead and delays. There is no god but You.\"",
+        "heading": "Chapter: The supplications of the Prophet, may Allah bless",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الدعاء",
+        "english": "Supplication"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 673",
+      "inBookRef": "Book 31, Hadith 70",
+      "gradeArabic": ""
+    },
+    {
+      "id": 676,
+      "hadithNumber": "674",
+      "chapterId": "31",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَمْرُو بْنُ مَرْزُوقٍ، قَالَ‏:‏ أَخْبَرَنَا شُعْبَةُ، عَنْ أَبِي إِسْحَاقَ، عَنْ أَبِي الأَحْوَصِ، عَنْ عَبْدِ اللهِ قَالَ‏:‏ كَانَ النَّبِيُّ صلى الله عليه وسلم يَدْعُو‏:‏ اللَّهُمَّ إِنِّي أَسْأَلُكَ الْهُدَى، وَالْعَفَافَ، وَالْغِنَى‏.‏ وَقَالَ أَصْحَابُنَا، عَنْ عَمْرٍو وَالتُّقَى‏.‏",
+        "heading": "بَابُ دَعَوَاتِ النَّبِيِّ صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "'Abdullah said, \"The Prophet, may Allah bless him and grant him peace, used to make this supplication, 'O Allah, I ask You for guidance, abstention and wealth.'\"\nAnd it has been narrated \"and heedfulness.\"",
+        "heading": "Chapter: The supplications of the Prophet, may Allah bless",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الدعاء",
+        "english": "Supplication"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 674",
+      "inBookRef": "Book 31, Hadith 71",
+      "gradeArabic": ""
+    },
+    {
+      "id": 677,
+      "hadithNumber": "675",
+      "chapterId": "31",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا بَيَانٌ، قَالَ‏:‏ حَدَّثَنَا يَزِيدُ، قَالَ‏:‏ حَدَّثَنَا الْجُرَيْرِيُّ، عَنْ ثُمَامَةَ بْنِ حَزْنٍ قَالَ‏:‏ سَمِعْتُ شَيْخًا يُنَادِي بِأَعْلَى صَوْتِهِ‏:‏ اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الشَّرِّ لاَ يَخْلِطُهُ شَيْءٌ، قُلْتُ‏:‏ مَنْ هَذَا الشَّيْخُ‏؟‏ قِيلَ‏:‏ أَبُو الدَّرْدَاءِ‏.‏",
+        "heading": "بَابُ دَعَوَاتِ النَّبِيِّ صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "Thumana ibn Huzn said, \"I heard a shaykh call out in a loud voice, 'O Allah, I seek refuge with You from unadulterated evil.' I asked, 'Who is this shaykh?' I was told, 'Abu'd-Darda'.'\"",
+        "heading": "Chapter: The supplications of the Prophet, may Allah bless",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الدعاء",
+        "english": "Supplication"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 675",
+      "inBookRef": "Book 31, Hadith 72",
+      "gradeArabic": ""
+    },
+    {
+      "id": 678,
+      "hadithNumber": "676",
+      "chapterId": "31",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ اللهِ بْنُ مُحَمَّدٍ، قَالَ‏:‏ حَدَّثَنَا أَبُو عَامِرٍ، قَالَ‏:‏ حَدَّثَنَا إِسْرَائِيلُ، عَنْ مَجْزَأَةَ، عَنْ عَبْدِ اللهِ بْنِ أَبِي أَوْفَى، أَنَّ النَّبِيَّ صلى الله عليه وسلم كَانَ يَقُولُ‏:‏ اللَّهُمَّ طَهِّرْنِي بِالثَّلْجِ وَالْبَرَدِ وَالْمَاءِ الْبَارِدِ، كَمَا يُطَهَّرُ الثَّوْبُ الدَّنِسُ مِنَ الْوَسَخِ، ثُمَّ يَقُولُ‏:‏ اللَّهُمَّ رَبَّنَا لَكَ الْحَمْدُ مِلْءَ السَّمَاءِ وَمِلْءَ الأَرْضِ، وَمِلْءَ مَا شِئْتَ مِنْ شَيْءٍ بَعْدُ‏.‏",
+        "heading": "بَابُ دَعَوَاتِ النَّبِيِّ صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "'Abdullah ibn Abi 'Awfa reported that the Prophet, may Allah bless him and grant him peace, used to say, \"O Allah, purify me with ice, snow and cold water as the dirty garment is cleansed of dirt. O Allah, our Lord, praise is Yours in quantity as great as the sky and as great as the earth and as great as You wish from anything beyond that.\"",
+        "heading": "Chapter: The supplications of the Prophet, may Allah bless",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الدعاء",
+        "english": "Supplication"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 676",
+      "inBookRef": "Book 31, Hadith 73",
+      "gradeArabic": ""
+    },
+    {
+      "id": 679,
+      "hadithNumber": "677",
+      "chapterId": "31",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَمْرُو بْنُ مَرْزُوقٍ، قَالَ‏:‏ أَخْبَرَنَا شُعْبَةُ، قَالَ‏:‏ حَدَّثَنَا ثَابِتٌ، عَنْ أَنَسٍ، أَنَّ النَّبِيَّ صلى الله عليه وسلم كَانَ يُكْثِرُ أَنْ يَدْعُوَ بِهَذَا الدُّعَاءِ‏:‏ اللَّهُمَّ آتِنَا فِي الدُّنْيَا حَسَنَةً، وَفِي الْآخِرَةِ حَسَنَةً، وَقِنَا عَذَابَ النَّارِ‏.‏",
+        "heading": "بَابُ دَعَوَاتِ النَّبِيِّ صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "Anas reported that the Prophet, may Allah bless him and grant him peace, used to make supplication with this supplication, \"O Allah, give us good in this world and good in the Next World and protect us from the punishment of the Fire.\"",
+        "heading": "Chapter: The supplications of the Prophet, may Allah bless",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الدعاء",
+        "english": "Supplication"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 677",
+      "inBookRef": "Book 31, Hadith 74",
+      "gradeArabic": ""
+    },
+    {
+      "id": 680,
+      "hadithNumber": "678",
+      "chapterId": "31",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُوسَى، قَالَ‏:‏ حَدَّثَنَا حَمَّادٌ يَعْنِي ابْنَ سَلَمَةَ، عَنْ إِسْحَاقَ بْنِ عَبْدِ اللهِ بْنِ أَبِي طَلْحَةَ، عَنْ سَعِيدِ بْنِ يَسَارٍ، عَنْ أَبِي هُرَيْرَةَ، كَانَ النَّبِيُّ صلى الله عليه وسلم يَقُولُ‏:‏ اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْفَقْرِ وَالْقِلَّةِ وَالذِّلَّةِ، وَأَعُوذُ بِكَ أَنْ أَظْلِمَ أَوْ أُظْلَمَ‏.‏",
+        "heading": "بَابُ دَعَوَاتِ النَّبِيِّ صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "Abu Hurayra reported that the Prophet, may Allah bless him and grant him peace, used to say, \"O Allah, I seek refuge with You from poverty, need and abasement. I seek refuge with You from being unjust or wronged.\"",
+        "heading": "Chapter: The supplications of the Prophet, may Allah bless",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الدعاء",
+        "english": "Supplication"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 678",
+      "inBookRef": "Book 31, Hadith 75",
+      "gradeArabic": ""
+    },
+    {
+      "id": 681,
+      "hadithNumber": "679",
+      "chapterId": "31",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ أَبِي بَكْرٍ، قَالَ‏:‏ حَدَّثَنَا مُعْتَمِرٌ، عَنْ لَيْثٍ، عَنْ ثَابِتِ بْنِ عَجْلاَنَ، عَنْ أَبِي عَبْدِ الرَّحْمَنِ، عَنْ أَبِي أُمَامَةَ قَالَ‏:‏ كُنَّا عِنْدَ النَّبِيِّ صلى الله عليه وسلم فَدَعَا بِدُعَاءٍ كَثِيرٍ لاَ نَحْفَظُهُ، فَقُلْنَا‏:‏ دَعَوْتَ بِدُعَاءٍ لاَ نَحْفَظُهُ‏؟‏ فَقَالَ‏:‏ سَأُنَبِّئُكُمْ بِشَيْءٍ يَجْمَعُ ذَلِكَ كُلَّهُ لَكُمْ‏:‏ اللَّهُمَّ إِنَّا نَسْأَلُكَ مِمَّا سَأَلَكَ نَبِيُّكَ مُحَمَّدٌ صلى الله عليه وسلم، وَنَسْتَعِيذُكَ مِمَّا اسْتَعَاذَكَ مِنْهُ نَبِيُّكَ مُحَمَّدٌ صلى الله عليه وسلم، اللَّهُمَّ أَنْتَ الْمُسْتَعَانُ وَعَلَيْكَ الْبَلاَغُ، وَلاَ حَوْلَ وَلاَ قُوَّةَ إِلاَّ بِاللَّهِ، أَوْ كَمَا قَالَ‏.‏",
+        "heading": "بَابُ دَعَوَاتِ النَّبِيِّ صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "\"O Allah, We ask You for what Your Prophet Muhammad asked You, and we seek refuge with You from what Your Prophet Muhammad sought refuge. O Allah, You are the One to whom one turns for help and You are the One who brings it about. There is no power nor strength except by Allah,\" or words to that effect.'\"",
+        "heading": "Chapter: The supplications of the Prophet, may Allah bless",
+        "narrator": "Abu Umama said, \"We were with the Prophet, may Allah bless him and grant him peace, and he made many supplications which we did not remember. We said, 'You make supplications which we do not remember.' He said, 'I will inform you of something which will combine all of them for you:"
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الدعاء",
+        "english": "Supplication"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 679",
+      "inBookRef": "Book 31, Hadith 76",
+      "gradeArabic": ""
+    },
+    {
+      "id": 682,
+      "hadithNumber": "680",
+      "chapterId": "31",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا يَحْيَى بْنُ بُكَيْرٍ، قَالَ‏:‏ حَدَّثَنَا اللَّيْثُ، عَنْ يَزِيدَ بْنِ الْهَادِ، عَنْ عَمْرِو بْنِ شُعَيْبٍ، عَنْ أَبِيهِ، عَنْ جَدِّهِ قَالَ‏:‏ سَمِعْتُ النَّبِيَّ صلى الله عليه وسلم يَقُولُ‏:‏ اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ فِتْنَةِ الْمَسِيحِ الدَّجَّالِ، وَأَعُوذُ بِكَ مِنْ فِتْنَةِ النَّارِ‏.‏",
+        "heading": "بَابُ دَعَوَاتِ النَّبِيِّ صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "'Amr ibn Shu'ayb reported from his father that his grandfather said, \"I heard the Prophet, may Allah bless him and grant him peace, say, 'O Allah, I seek refuge with You from the trial of the Dajjal and I seek refuge with You from the trial of the Fire.'\"",
+        "heading": "Chapter: The supplications of the Prophet, may Allah bless",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الدعاء",
+        "english": "Supplication"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 680",
+      "inBookRef": "Book 31, Hadith 77",
+      "gradeArabic": ""
+    },
+    {
+      "id": 683,
+      "hadithNumber": "681",
+      "chapterId": "31",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَحْمَدُ بْنُ يُونُسَ، قَالَ‏:‏ حَدَّثَنَا أَبُو بَكْرٍ، عَنْ نُصَيْرِ بْنِ أَبِي الأَشْعَثِ، عَنْ عَطَاءِ بْنِ السَّائِبِ، عَنْ سَعِيدٍ قَالَ‏:‏ كَانَ ابْنُ عَبَّاسٍ يَقُولُ‏:‏ اللَّهُمَّ قَنَّعْنِي بِمَا رَزَقْتَنِي، وَبَارِكْ لِي فِيهِ، وَاخْلُفْ عَلَيَّ كُلَّ غَائِبَةٍ بِخَيْرٍ‏.‏",
+        "heading": "بَابُ دَعَوَاتِ النَّبِيِّ صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "Ibn 'Abbas used to say, \"O Allah, make me content with the provision You have given me and bless me in it and appoint good for me in every thing which I do not have.\"",
+        "heading": "Chapter: The supplications of the Prophet, may Allah bless",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الدعاء",
+        "english": "Supplication"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 681",
+      "inBookRef": "Book 31, Hadith 78",
+      "gradeArabic": ""
+    },
+    {
+      "id": 684,
+      "hadithNumber": "682",
+      "chapterId": "31",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُسَدَّدٌ، قَالَ‏:‏ حَدَّثَنَا عَبْدُ الْوَارِثِ، عَنْ عَبْدِ الْعَزِيزِ، عَنْ أَنَسٍ قَالَ‏:‏ كَانَ أَكْثَرُ دُعَاءِ النَّبِيِّ صلى الله عليه وسلم‏:‏ اللَّهُمَّ آتِنَا فِي الدُّنْيَا حَسَنَةً، وَفِي الْآخِرَةِ حَسَنَةً، وَقِنَا عَذَابَ النَّارِ‏.‏",
+        "heading": "بَابُ دَعَوَاتِ النَّبِيِّ صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "Anas said, \"The most frequent supplication of the Prophet, may Allah bless him and grant him peace, was, 'O Allah, give us good in this world and good in the Next World and protect us from the punishment of the Fire.'\"",
+        "heading": "Chapter: The supplications of the Prophet, may Allah bless",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الدعاء",
+        "english": "Supplication"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 682",
+      "inBookRef": "Book 31, Hadith 79",
+      "gradeArabic": ""
+    },
+    {
+      "id": 685,
+      "hadithNumber": "683",
+      "chapterId": "31",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا الْحَسَنُ بْنُ الرَّبِيعِ، قَالَ‏:‏ حَدَّثَنَا أَبُو الأَحْوَصِ، عَنِ الأَعْمَشِ، عَنْ أَبِي سُفْيَانَ، وَيَزِيدَ، عَنْ أَنَسٍ قَالَ‏:‏ كَانَ النَّبِيُّ صلى الله عليه وسلم يُكْثِرُ أَنْ يَقُولَ‏:‏ اللَّهُمَّ يَا مُقَلِّبَ الْقُلُوبِ، ثَبِّتْ قَلْبِي عَلَى دِينِكَ‏.‏",
+        "heading": "بَابُ دَعَوَاتِ النَّبِيِّ صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "Anas said, \"The Prophet, may Allah bless him and grant him peace, most frequently said, \"O Allah, O Overturner of hearts, make my heart firm in Your deen.\"",
+        "heading": "Chapter: The supplications of the Prophet, may Allah bless",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الدعاء",
+        "english": "Supplication"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 683",
+      "inBookRef": "Book 31, Hadith 80",
+      "gradeArabic": ""
+    },
+    {
+      "id": 686,
+      "hadithNumber": "684",
+      "chapterId": "31",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا آدَمُ، قَالَ‏:‏ حَدَّثَنَا شُعْبَةُ، قَالَ‏:‏ حَدَّثَنَا رَجُلٌ مِنْ أَسْلَمَ يُقَالُ لَهُ‏:‏ مَجْزَأَةُ قَالَ‏:‏ سَمِعْتُ عَبْدَ اللهِ بْنَ أَبِي أَوْفَى، عَنِ النَّبِيِّ صلى الله عليه وسلم، أَنَّهُ كَانَ يَدْعُو‏:‏ اللَّهُمَّ لَكَ الْحَمْدُ مِلْءَ السَّمَاوَاتِ وَمِلْءَ الأَرْضِ، وَمِلْءَ مَا شِئْتَ مِنْ شَيْءٍ بَعْدُ، اللَّهُمَّ طَهِّرْنِي بِالْبَرْدِ وَالثَّلْجِ وَالْمَاءِ الْبَارِدِ، اللَّهُمَّ طَهِّرْنِي مِنَ الذُّنُوبِ، وَنَقِّنِي كَمَا يُنَقَّى الثَّوْبُ الأَبْيَضُ مِنَ الدَّنَسِ‏.‏",
+        "heading": "بَابُ دَعَوَاتِ النَّبِيِّ صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "'O Allah, praise is Yours in quantity as great as the heavens and in quantity as great as the earth and in quantity as great as You wish from anything else. O Allah, purify me with ice, snow and cold water. O Allah, purify me from wrong actions and clean me as the white garment is cleansed of dirt.'\"",
+        "heading": "Chapter: The supplications of the Prophet, may Allah bless",
+        "narrator": "'Abdullah ibn Abi Awfa reported that the Prophet, may Allah bless him and grant him peace, used to use this supplication:"
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الدعاء",
+        "english": "Supplication"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 684",
+      "inBookRef": "Book 31, Hadith 81",
+      "gradeArabic": ""
+    },
+    {
+      "id": 687,
+      "hadithNumber": "685",
+      "chapterId": "31",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ الْغَفَّارِ بْنُ دَاوُدَ، قَالَ‏:‏ حَدَّثَنَا يَعْقُوبُ بْنُ عَبْدِ الرَّحْمَنِ، عَنْ مُوسَى بْنِ عُقْبَةَ، عَنْ عَبْدِ اللهِ بْنِ دِينَارٍ، عَنْ عَبْدِ اللهِ بْنِ عُمَرَ قَالَ‏:‏ كَانَ مِنْ دُعَاءِ رَسُولِ اللهِ صلى الله عليه وسلم‏:‏ اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ زَوَالِ نِعْمَتِكَ، وَتَحَوُّلِ عَافِيَتِكَ، وَفُجَأَةِ نِقْمَتِكَ، وَجَمِيعِ سَخَطِكَ‏.‏",
+        "heading": "بَابُ دَعَوَاتِ النَّبِيِّ صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "'Abdullah ibn 'Umar said, \"One of the supplications of the Messenger of Allah was, 'O Allah, I seek refuge with You from the disappearance of Your blessing and from the loss of good health and Your sudden vengeance and all of Your anger.'\"",
+        "heading": "Chapter: The supplications of the Prophet, may Allah bless",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الدعاء",
+        "english": "Supplication"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 685",
+      "inBookRef": "Book 31, Hadith 82",
+      "gradeArabic": ""
+    },
+    {
+      "id": 688,
+      "hadithNumber": "686",
+      "chapterId": "31",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا خَلاَّدُ بْنُ يَحْيَى، قَالَ‏:‏ حَدَّثَنَا سُفْيَانُ، عَنِ الْمِقْدَامِ بْنِ شُرَيْحِ بْنِ هَانِئٍ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ رَضِيَ اللَّهُ عَنْهَا قَالَتْ‏:‏ كَانَ رَسُولُ اللهِ صلى الله عليه وسلم إِذَا رَأَى نَاشِئًا فِي أُفُقٍ مِنْ آفَاقِ السَّمَاءِ، تَرَكَ عَمَلَهُ، وَإِنْ كَانَ فِي صَلاَةٍ، ثُمَّ أَقْبَلَ عَلَيْهِ، فَإِنْ كَشَفَهُ اللَّهُ حَمِدَ اللَّهَ، وَإِنْ مَطَرَتْ قَالَ‏:‏ اللَّهُمَّ صَيِّبًا نَافِعًا‏.‏",
+        "heading": "بَابُ الدُّعَاءِ عِنْدَ الْغَيْثِ وَالْمَطَرِ"
+      },
+      "english": {
+        "hadith": "'A'isha said, \"When the Messenger of Allah, may Allah bless him and grant him peace, saw a cloud rising from the horizon, he would leave what he was doing, even if it was the prayer, and face towards it. If Allah dispersed it, he praised Allah, and if it rained, he said, 'O Allah, make it a useful fall!'\"",
+        "heading": "Chapter: Supplication in heavy rain and ordinary rain",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الدعاء",
+        "english": "Supplication"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 686",
+      "inBookRef": "Book 31, Hadith 83",
+      "gradeArabic": ""
+    },
+    {
+      "id": 689,
+      "hadithNumber": "687",
+      "chapterId": "31",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُسَدَّدٌ، قَالَ‏:‏ حَدَّثَنَا يَحْيَى، عَنْ إِسْمَاعِيلَ قَالَ‏:‏ حَدَّثَنِي قَيْسٌ قَالَ‏:‏ أَتَيْتُ خَبَّابًا، وَقَدِ اكْتَوَى سَبْعًا، وَقَالَ‏:‏ لَوْلاَ أَنَّ رَسُولَ اللهِ صلى الله عليه وسلم نَهَانَا أَنْ نَدْعُوَ بِالْمَوْتِ لَدَعَوْتُ‏ بِهِ.‏",
+        "heading": "بَابُ الدُّعَاءِ عِنْدَ الْمَوْتِ"
+      },
+      "english": {
+        "hadith": "Isma'il ibn Qays said, \"I came to Khabbab when he had been cauterised seven times. He said, 'If it had not been that the Messenger of Allah, may Allah bless him and grant him peace, had forbidden us to pray for death, I would have done so.'\"",
+        "heading": "Chapter: Supplication for death",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الدعاء",
+        "english": "Supplication"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 687",
+      "inBookRef": "Book 31, Hadith 84",
+      "gradeArabic": ""
+    },
+    {
+      "id": 690,
+      "hadithNumber": "688",
+      "chapterId": "31",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، قَالَ‏:‏ حَدَّثَنَا عَبْدُ الْمَلِكِ بْنُ الصَّبَّاحِ، قَالَ‏:‏ حَدَّثَنَا شُعْبَةُ، عَنْ أَبِي إِسْحَاقَ، عَنِ ابْنِ أَبِي مُوسَى، عَنْ أَبِيهِ، عَنِ النَّبِيِّ صلى الله عليه وسلم، أَنَّهُ كَانَ يَدْعُو بِهَذَا الدُّعَاءِ‏:‏ رَبِّ اغْفِرْ لِي خَطِيئَتِي وَجَهْلِي، وَإِسْرَافِي فِي أَمْرِي كُلِّهِ، وَمَا أَنْتَ أَعْلَمُ بِهِ مِنِّي، اللَّهُمَّ اغْفِرْ لِي خَطَئِي كُلَّهُ، وَعَمْدِي وَجَهْلِي وَهَزْلِي، وَكُلُّ ذَلِكَ عِنْدِي‏.‏ اللَّهُمَّ اغْفِرْ لِي مَا قَدَّمْتُ وَمَا أَخَّرْتُ، وَمَا أَسْرَرْتُ وَمَا أَعْلَنْتُ، أَنْتَ الْمُقَدِّمُ وَأَنْتَ الْمُؤَخِّرُ، وَأَنْتَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ‏.‏",
+        "heading": "بَابُ دَعَوَاتِ النَّبِيِّ صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "Abu Musa reported that the Prophet, may Allah bless him and grant him peace, used to make this supplication, \"O Allah, forgive my errors, my ignorance and my excess in all my affairs, and what You know better than me of these things. O Allah, forgive all my errors, what I do intentionally or out of my ignorance or in jest and in all that I do. O Allah, forgive me my past and future wrong actions, what I conceal of them and what I divulge. You are the One who puts things ahead and the One who delays them. You have power over all things.\"",
+        "heading": "Chapter: The supplications of the Prophet, may Allah bless",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الدعاء",
+        "english": "Supplication"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 688",
+      "inBookRef": "Book 31, Hadith 85",
+      "gradeArabic": ""
+    },
+    {
+      "id": 691,
+      "hadithNumber": "689",
+      "chapterId": "31",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا ابْنُ الْمُثَنَّى، قَالَ‏:‏ حَدَّثَنَا عُبَيْدُ اللهِ بْنُ عَبْدِ الْمَجِيدِ، قَالَ‏:‏ حَدَّثَنَا إِسْرَائِيلُ، قَالَ‏:‏ حَدَّثَنَا أَبُو إِسْحَاقَ، عَنْ أَبِي بَكْرِ بْنِ أَبِي مُوسَى، وَأَبِي بُرْدَةَ، أَحْسَبُهُ عَنْ أَبِي مُوسَى الأَشْعَرِيِّ، عَنِ النَّبِيِّ صلى الله عليه وسلم، أَنَّهُ كَانَ يَدْعُو‏:‏ اللَّهُمَّ اغْفِرْ لِي خَطِيئَتِي وَجَهْلِي وَإِسْرَافِي فِي أَمْرِي، وَمَا أَنْتَ أَعْلَمُ بِهِ مِنِّي، اللَّهُمَّ اغْفِرْ لِي هَزْلِي وَجَدِّي، وَخَطَئِي وَعَمْدِي، وَكُلُّ ذَلِكَ عِنْدِي‏.‏",
+        "heading": "بَابُ دَعَوَاتِ النَّبِيِّ صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "Abu Musa al-Ash'ari used to use this supplication, \"O Allah, forgive my errors, my ignorance and my extravagance in my affairs and what You know better than I do. O Allah, forgive me what I do both in jest and seriousness, my errors and what I do intentionally and all that I do.\"",
+        "heading": "Chapter: The supplications of the Prophet, may Allah bless",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الدعاء",
+        "english": "Supplication"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 689",
+      "inBookRef": "Book 31, Hadith 86",
+      "gradeArabic": ""
+    },
+    {
+      "id": 692,
+      "hadithNumber": "690",
+      "chapterId": "31",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو عَاصِمٍ، عَنْ حَيْوَةَ، قَالَ‏:‏ حَدَّثَنَا عُقْبَةُ بْنُ مُسْلِمٍ، سَمِعَ أَبَا عَبْدِ الرَّحْمَنِ الْحُبُلِيَّ، عَنِ الصُّنَابِحِيّ، عَنْ مُعَاذِ بْنِ جَبَلٍ قَالَ‏:‏ أَخَذَ بِيَدِي النَّبِيُّ صلى الله عليه وسلم فَقَالَ‏:‏ يَا مُعَاذُ، قُلْتُ‏:‏ لَبَّيْكَ، قَالَ‏:‏ إِنِّي أُحِبُّكَ، قُلْتُ‏:‏ وَأَنَا وَاللَّهِ أُحِبُّكَ، قَالَ‏:‏ أَلاَ أُعَلِّمُكَ كَلِمَاتٍ تَقُولُهَا فِي دُبُرِ كُلِّ صَلاَتِكَ‏؟‏ قُلْتُ‏:‏ نَعَمْ، قَالَ‏:‏ قُلِ‏:‏ اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ، وَشُكْرِكَ، وَحُسْنِ عِبَادَتِكَ‏.‏",
+        "heading": "بَابُ دَعَوَاتِ النَّبِيِّ صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "\"O Allah, help me to remember You and thank You and help me to the best manner of worshipping You.\"'\"",
+        "heading": "Chapter: The supplications of the Prophet, may Allah bless",
+        "narrator": "Mu'adh ibn Jabal said, \"The Prophet, may Allah bless him and grant him peace, took my hand and then said, \"Mu'adh!' 'At your service!' I said. He said, 'I love you.' I replied, 'And, by Allah, I love you.' He asked, 'Shall I teach you some words to say at the end of your prayer?' 'Yes,' I replied. He said, 'Say:"
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الدعاء",
+        "english": "Supplication"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 690",
+      "inBookRef": "Book 31, Hadith 87",
+      "gradeArabic": ""
+    },
+    {
+      "id": 693,
+      "hadithNumber": "691",
+      "chapterId": "31",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُسَدَّدٌ، وَخَلِيفَةُ قَالاَ‏:‏ حَدَّثَنَا بِشْرُ بْنُ الْمُفَضَّلِ، قَالَ‏:‏ حَدَّثَنَا الْجُرَيْرِيُّ، عَنْ أَبِي الْوَرْدِ، عَنْ أَبِي مُحَمَّدٍ الْحَضْرَمِيِّ، عَنْ أَبِي أَيُّوبَ الأَنْصَارِيِّ قَالَ‏:‏ قَالَ رَجُلٌ عِنْدَ النَّبِيِّ صلى الله عليه وسلم‏:‏ الْحَمْدُ لِلَّهِ حَمْدًا كَثِيرًا طَيِّبًا مُبَارَكًا فِيهِ‏.‏ فَقَالَ النَّبِيُّ صلى الله عليه وسلم‏:‏ مَنْ صَاحِبُ الْكَلِمَةِ‏؟‏ فَسَكَتَ، وَرَأَى أَنَّهُ هَجَمَ مِنَ النَّبِيِّ صلى الله عليه وسلم عَلَى شَيْءٍ كَرِهَهُ، فَقَالَ‏:‏ مَنْ هُوَ‏؟‏ فَلَمْ يَقُلْ إِلاَّ صَوَابًا، فَقَالَ رَجُلٌ‏:‏ أَنَا، أَرْجُو بِهَا الْخَيْرَ، فَقَالَ‏:‏ وَالَّذِي نَفْسِي بِيَدِهِ، رَأَيْتُ ثَلاَثَةَ عَشَرَ مَلَكًا يَبْتَدِرُونَ أَيُّهُمْ يَرْفَعُهَا إِلَى اللهِ عَزَّ وَجَلَّ‏.‏",
+        "heading": "بَابُ دَعَوَاتِ النَّبِيِّ صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "Abu Ayyub al-Ansari said, \"A man said in the presence of the Prophet, may Allah bless him and grant him peace, 'Praise belongs to Allah with blessed and abundant praise.; The Prophet, may Allah bless him and grant him peace, said, 'Who said that?' The man was silent, thinking that it was a reprimand from the Prophet, may Allah bless him and grant him peace, for something he disliked. He asked again, 'Who was it? He said nothing incorrect.' The man said, 'I did, and I hope for good by it.' He said, 'By the One in whose hand my soul is, I saw thirteen angels racing one another to see which of them would take it to Allah Almighty.'\"",
+        "heading": "Chapter: The supplications of the Prophet, may Allah bless",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الدعاء",
+        "english": "Supplication"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 691",
+      "inBookRef": "Book 31, Hadith 88",
+      "gradeArabic": ""
+    },
+    {
+      "id": 694,
+      "hadithNumber": "692",
+      "chapterId": "31",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو النُّعْمَانِ، قَالَ‏:‏ حَدَّثَنَا سَعِيدُ بْنُ زَيْدٍ، قَالَ‏:‏ حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ صُهَيْبٍ قَالَ‏:‏ حَدَّثَنِي أَنَسٌ قَالَ‏:‏ كَانَ النَّبِيُّ صلى الله عليه وسلم إِذَا أَرَادَ أَنْ يَدْخُلَ الْخَلاَءَ قَالَ‏:‏ اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْخُبْثِ وَالْخَبَائِثِ‏.‏",
+        "heading": "بَابُ دَعَوَاتِ النَّبِيِّ صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "Anas said, \"When the Prophet, may Allah bless him and grant him peace, wanted to enter the lavatory, he said, 'O Allah, I seek refuge with You from foulness and foul things.'\"",
+        "heading": "Chapter: The supplications of the Prophet, may Allah bless",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الدعاء",
+        "english": "Supplication"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 692",
+      "inBookRef": "Book 31, Hadith 89",
+      "gradeArabic": ""
+    },
+    {
+      "id": 695,
+      "hadithNumber": "693",
+      "chapterId": "31",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مَالِكُ بْنُ إِسْمَاعِيلَ، قَالَ‏:‏ حَدَّثَنَا إِسْرَائِيلُ، عَنْ يُوسُفَ بْنِ أَبِي بُرْدَةَ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ رَضِيَ اللَّهُ عَنْهَا قَالَتْ‏:‏ كَانَ رَسُولُ اللهِ صلى الله عليه وسلم إِذَا خَرَجَ مِنَ الْخَلاَءِ قَالَ‏:‏ غُفْرَانَكَ‏.‏",
+        "heading": "بَابُ دَعَوَاتِ النَّبِيِّ صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "'A'isha said, \"When the Messenger of Allah, may Allah bless him and grant him peace, left the lavatory, he said, 'Your forgiveness!'\"",
+        "heading": "Chapter: The supplications of the Prophet, may Allah bless",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الدعاء",
+        "english": "Supplication"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 693",
+      "inBookRef": "Book 31, Hadith 90",
+      "gradeArabic": ""
+    },
+    {
+      "id": 696,
+      "hadithNumber": "694",
+      "chapterId": "31",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا إِبْرَاهِيمُ بْنُ الْمُنْذِرِ، قَالَ‏:‏ حَدَّثَنَا بَكْرُ بْنُ سُلَيْمٍ الصَّوَّافُ قَالَ‏:‏ حَدَّثَنِي حُمَيْدُ بْنُ زِيَادٍ الْخَرَّاطُ، عَنْ كُرَيْبٍ مَوْلَى ابْنِ عَبَّاسٍ، قَالَ‏:‏ حَدَّثَنَا ابْنُ عَبَّاسٍ قَالَ‏:‏ كَانَ النَّبِيُّ صلى الله عليه وسلم يُعَلِّمُنَا هَذَا الدُّعَاءَ كَمَا يُعَلِّمُنَا السُّورَةَ مِنَ الْقُرْآنِ‏:‏ أَعُوذُ بِكَ مِنْ عَذَابِ جَهَنَّمَ، وَأَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ، وَأَعُوذُ بِكَ مِنْ فِتْنَةِ الْمَسِيحِ الدَّجَّالِ، وَأَعُوذُ بِكَ مِنْ فِتْنَةِ الْمَحْيَا وَالْمَمَاتِ، وَأَعُوذُ بِكَ مِنْ فِتْنَةِ الْقَبْرِ‏.‏",
+        "heading": "بَابُ دَعَوَاتِ النَّبِيِّ صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "'I seek refuge with You from the punishment of Hellfire, and I seek refuge with You from the punishment of the grave. I seek refuge with You from the trial of the Dajjal and the I seek refuge from the trials of life and death. I seek refuge with You from the trial of the grave.'\"",
+        "heading": "Chapter: The supplications of the Prophet, may Allah bless",
+        "narrator": "Ibn 'Abbas said, \"The Prophet, may Allah bless him and grant him peace, used to teach us this supplication as he taught us the suras of the Qur'an:"
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الدعاء",
+        "english": "Supplication"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 694",
+      "inBookRef": "Book 31, Hadith 91",
+      "gradeArabic": ""
+    },
+    {
+      "id": 697,
+      "hadithNumber": "695",
+      "chapterId": "31",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ عَبْدِ اللهِ، قَالَ‏:‏ حَدَّثَنَا ابْنُ مَهْدِيٍّ، عَنْ سُفْيَانَ، عَنْ سَلَمَةَ بْنِ كُهَيْلٍ، عَنْ كُرَيْبٍ، عَنِ ابْنِ عَبَّاسٍ قَالَ‏:‏ بِتُّ عِنْدَ مَيْمُونَةَ، فَقَامَ النَّبِيُّ صلى الله عليه وسلم فَأَتَى حَاجَتَهُ، فَغَسَلَ وَجْهَهُ وَيَدَيْهِ ثُمَّ نَامَ، ثُمَّ قَامَ فَأَتَى الْقِرْبَةَ فَأَطْلَقَ شِنَاقَهَا، ثُمَّ تَوَضَّأَ وُضُوءًا بَيْنَ وُضُوءَيْنِ، لَمْ يُكْثِرْ وَقَدْ أَبْلَغَ، فَصَلَّى، فَقُمْتُ فَتَمَطَّيْتُ كَرَاهِيَةَ أَنْ يَرَى أَنِّي كُنْتُ أَبْقِيهِ، فَتَوَضَّأْتُ، فَقَامَ يُصَلِّي، فَقُمْتُ عِنْدَ يَسَارِهِ، فَأَخَذَ بِأُذُنِي فَأَدَارَنِي عَنْ يَمِينِهِ، فَتَتَامَّتْ صَلاَتُهُ مِنَ اللَّيْلِ ثَلاَثَ عَشْرَةَ رَكْعَةً، ثُمَّ اضْطَجَعَ فَنَامَ حَتَّى نَفَخَ، وَكَانَ إِذَا نَامَ نَفَخَ، فَآذَنَهُ بِلاَلٌ بِالصَّلاَةِ، فَصَلَّى وَلَمْ يَتَوَضَّأْ، وَكَانَ فِي دُعَائِهِ‏:‏ اللَّهُمَّ اجْعَلْ فِي قَلْبِي نُورًا، وَفِي سَمْعِي نُورًا، وَعَنْ يَمِينِي نُورًا، وَعَنْ يَسَارِي نُورًا، وَفَوْقِي نُورًا، وَتَحْتِي نُورًا، وَأَمَامِي نُورًا، وَخَلْفِي نُورًا، وَأَعْظِمْ لِي نُورًا‏.‏",
+        "heading": "بَابُ دَعَوَاتِ النَّبِيِّ صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "Ibn 'Abbas said, \"I spent the night at the house of my aunt. Maymuna. The Prophet, may Allah bless him and grant him peace, got up to answer a call of nature and then washed his hands and face and slept. Then he got up and took the water-skin and loosened its strap and then did a medium sort of wudu' and no more but he did it adequately. Then he prayed. I stood up and went slowly, not wanting him to see that I was observing him. I did wudu'. Then he stood up to pray and I stood at his left. He took my hand and brought me around to his right. His complete night prayer consisted of twelve rak'ats. Then he lay down and went to sleep until he snored. When he slept, he would snore. Bilal gave the adhan for the morning prayer and he prayed without doing wudu'. One of his supplications was, 'O Allah, put light in my heart and light in my hearing and light on my right and light on my left and a light above me and a light behind me and a light in front of me and a light behind him and make my light great.'\"",
+        "heading": "Chapter: The supplications of the Prophet, may Allah bless",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الدعاء",
+        "english": "Supplication"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 695",
+      "inBookRef": "Book 31, Hadith 92",
+      "gradeArabic": ""
+    },
+    {
+      "id": 698,
+      "hadithNumber": "696",
+      "chapterId": "31",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ عَبْدِ اللهِ قَالَ‏:‏ حَدَّثَنِي عَبْدُ الْعَزِيزِ بْنُ مُحَمَّدٍ، عَنْ عَبْدِ الْمَجِيدِ بْنِ سُهَيْلِ بْنِ عَبْدِ الرَّحْمَنِ، عَنْ يَحْيَى بْنِ عَبَّادٍ أَبِي هُبَيْرَةَ، عَنْ سَعِيدِ بْنِ جُبَيْرٍ، عَنْ عَبْدِ اللهِ بْنِ عَبَّاسٍ قَالَ‏:‏ كَانَ النَّبِيُّ صلى الله عليه وسلم إِذَا قَامَ مِنَ اللَّيْلِ، فَصَلَّى فَقَضَى صَلاَتَهُ، يُثْنِي عَلَى اللهِ بِمَا هُوَ أَهْلُهُ، ثُمَّ يَكُونُ مِنْ آخِرِ كَلاَمِهِ‏:‏ اللَّهُمَّ اجْعَلْ لِي نُورًا فِي قَلْبِي، وَاجْعَلْ لِي نُورًا فِي سَمْعِي، وَاجْعَلْ لِي نُورًا فِي بَصَرِي، وَاجْعَلْ لِي نُورًا عَنْ يَمِينِي، وَنُورًا عَنْ شِمَالِي، وَاجْعَلْ لِي نُورًا مِنْ بَيْنَ يَدَيَّ، وَنُورًا مِنْ خَلْفِي، وَزِدْنِي نُورًا، وَزِدْنِي نُورًا، وَزِدْنِي نُورًا‏.‏",
+        "heading": "بَابُ دَعَوَاتِ النَّبِيِّ صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "'Abdullah ibn 'Abbas said, \"When the Prophet, may Allah bless him and grant him peace, prayed the night prayer, and finished his prayer, glorifying Allah as he deserves, he said at the end of it, 'O Allah, give me a light in my heart and give me a light in my hearing and give me a light in my sight. Give me a light on my right and a light on my left and give me a light in front of me and a light behind me and increase me in light. Increase me in light, and increase me in light.'\"",
+        "heading": "Chapter: The supplications of the Prophet, may Allah bless",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الدعاء",
+        "english": "Supplication"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 696",
+      "inBookRef": "Book 31, Hadith 93",
+      "gradeArabic": ""
+    },
+    {
+      "id": 699,
+      "hadithNumber": "697",
+      "chapterId": "31",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا إِسْمَاعِيلُ قَالَ‏:‏ حَدَّثَنِي مَالِكٌ، عَنْ أَبِي الزُّبَيْرِ، عَنْ طَاوُسٍ الْيَمَانِيِّ، عَنْ عَبْدِ اللهِ بْنِ عَبَّاسٍ‏:‏ كَانَ رَسُولُ اللهِ صلى الله عليه وسلم إِذَا قَامَ إِلَى الصَّلاَةِ مِنْ جَوْفِ اللَّيْلِ قَالَ‏:‏ اللَّهُمَّ لَكَ الْحَمْدُ، أَنْتَ نُورُ السَّمَاوَاتِ وَالأَرْضِ وَمَنْ فِيهِنَّ، وَلَكَ الْحَمْدُ، أَنْتَ قَيَّامُ السَّمَاوَاتِ وَالأَرْضِ، وَلَكَ الْحَمْدُ أَنْتَ رَبُّ السَّمَاوَاتِ وَالأَرْضِ وَمَنْ فِيهِنَّ، أَنْتَ الْحَقُّ، وَوَعْدُكَ الْحَقُّ، وَلِقَاؤُكَ الْحَقُّ، وَالْجَنَّةُ حَقٌّ، وَالنَّارُ حَقٌّ، وَالسَّاعَةُ حَقٌّ‏.‏ اللَّهُمَّ لَكَ أَسْلَمْتُ، وَبِكَ آمَنْتُ، وَعَلَيْكَ تَوَكَّلْتُ، وَإِلَيْكَ أَنَبْتُ، وَبِكَ خَاصَمْتُ، وَإِلَيْكَ حَاكَمْتُ، فَاغْفِرْ لِي مَا قَدَّمْتُ وَمَا أَخَّرْتُ، وَمَا أَسْرَرْتُ وَمَا أَعْلَنْتُ، أَنْتَ إِلَهِي، لا إِلَهَ إِلا أَنْتَ‏.‏",
+        "heading": "بَابُ دَعَوَاتِ النَّبِيِّ صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "'Abdullah ibn 'Abbas said \"When the Messenger of Allah, may Allah bless him and grant him peace, rose to pray in the middle of the night, he would say, 'O Allah, Yours is the praise. You are the light of the heavens and the earth and whoever is in them. Yours is the praise. You are the Lord of the heavens and the earth and whoever is in them. You are the Truth and Your promise is true and the meeting with You is true. The Garden is true and the Fire is true and the Hour is true. O Allah, I have surrendered to You and I have believed in You. I have trusted in You and I repent to You. I argue by You and I have come to You for judgement. Forgive me my past and future wrong actions, what I conceal and what I show. You are My God. There is no god but You.\"",
+        "heading": "Chapter: The supplications of the Prophet, may Allah bless",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الدعاء",
+        "english": "Supplication"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 697",
+      "inBookRef": "Book 31, Hadith 94",
+      "gradeArabic": ""
+    },
+    {
+      "id": 700,
+      "hadithNumber": "698",
+      "chapterId": "31",
+      "bookSlug": "adab",
+      "arabic": {
+        "hadith": "حَدَّثَنَا الْوَلِيدُ بْنُ صَالِحٍ، قَالَ‏:‏ حَدَّثَنَا عُبَيْدُ اللهِ بْنُ عَمْرٍو، عَنْ زَيْدِ بْنِ أَبِي أُنَيْسَةَ، عَنْ يُونُسَ بْنِ خَبَّابٍ، عَنْ نَافِعِ بْنِ جُبَيْرِ بْنِ مُطْعِمٍ، عَنِ ابْنِ عَبَّاسٍ قَالَ‏:‏ كَانَ النَّبِيُّ صلى الله عليه وسلم يَدْعُو‏:‏ اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي الدُّنْيَا وَالْآخِرَةِ، اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَافِيَةَ فِي دِينِي وَأَهْلِي، وَاسْتُرْ عَوْرَتِي، وَآمِنْ رَوْعَتِي، وَاحْفَظْنِي مِنْ بَيْنَ يَدَيَّ، وَمِنْ خَلْفِي، وَعَنْ يَمِينِي، وَعَنْ يَسَارِي، وَمِنْ فَوْقِي، وَأَعُوذُ بِكَ أَنْ أُغْتَالَ مِنْ تَحْتِي‏.‏",
+        "heading": "بَابُ دَعَوَاتِ النَّبِيِّ صلى الله عليه وسلم"
+      },
+      "english": {
+        "hadith": "'O Allah, I ask You for pardon and good health in this world and the Next. O Allah, I ask You for good health in my deen and my family. Veil my faults and assuage my terror. Guard me before me, behind me, on my right and my left and above me. I seek refuge with You from unexpected destruction from beneath me.'\"",
+        "heading": "Chapter: The supplications of the Prophet, may Allah bless",
+        "narrator": "Ibn 'Abbas said, \"The Prophet, may Allah bless him and grant him peace, used to make this supplication:"
+      },
+      "chapter": {
+        "number": "31",
+        "arabic": "كتاب الدعاء",
+        "english": "Supplication"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Al-Adab Al-Mufrad 698",
+      "inBookRef": "Book 31, Hadith 95",
+      "gradeArabic": ""
+    }
+  ]
+}

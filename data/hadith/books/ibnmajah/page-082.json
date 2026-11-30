@@ -1,0 +1,1265 @@
+{
+  "book": {
+    "slug": "ibnmajah",
+    "name": "Sunan Ibn Majah",
+    "arabicName": "سنن ابن ماجه",
+    "languagePair": "arabic_english",
+    "hadithCount": 4345
+  },
+  "page": 82,
+  "perPage": 50,
+  "total": 4345,
+  "totalPages": 87,
+  "hadiths": [
+    {
+      "id": 49330,
+      "hadithNumber": "4048",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا الأَعْمَشُ، عَنْ سَالِمِ بْنِ أَبِي الْجَعْدِ، عَنْ زِيَادِ بْنِ لَبِيدٍ، قَالَ ذَكَرَ النَّبِيُّ ـ صلى الله عليه وسلم ـ شَيْئًا فَقَالَ ‏ \"‏ ذَاكَ عِنْدَ أَوَانِ ذَهَابِ الْعِلْمِ ‏\"‏ ‏.‏ قُلْتُ يَا رَسُولَ اللَّهِ وَكَيْفَ يَذْهَبُ الْعِلْمُ وَنَحْنُ نَقْرَأُ الْقُرْآنَ وَنُقْرِئُهُ أَبْنَاءَنَا وَيُقْرِئُهُ أَبْنَاؤُنَا أَبْنَاءَهُمْ إِلَى يَوْمِ الْقِيَامَةِ قَالَ ‏\"‏ ثَكِلَتْكَ أُمُّكَ زِيَادُ إِنْ كُنْتُ لأَرَاكَ مِنْ أَفْقَهِ رَجُلٍ بِالْمَدِينَةِ أَوَلَيْسَ هَذِهِ الْيَهُودُ وَالنَّصَارَى يَقْرَءُونَ التَّوْرَاةَ وَالإِنْجِيلَ لاَ يَعْمَلُونَ بِشَىْءٍ مِمَّا فِيهِمَا ‏\"‏ ‏.‏",
+        "heading": "باب ذَهَابِ الْقُرْآنِ وَالْعِلْمِ ‏.‏"
+      },
+      "english": {
+        "hadith": "“The Prophet (ﷺ) mentioned something and said: ‘That will be at the time when knowledge (of Qur’an) disappears.’ I said: ‘O Messenger of Allah, how will knowledge disappear when we read the Qur’an and teach it to our children, until the Day of Resurrection?’ He said: ‘May your mother be bereft of you, Ziyad! I thought that you were the wisest man in Al- Madinah. Is it not the case that these Jews and Christians read the Tawrah and the Injil, but they do not act upon anything of what is in them?’”",
+        "heading": "Chapter: The disappearance of the Quran and Knowledge",
+        "narrator": "It was narrated that Ziyad bin Labid said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4048",
+      "inBookRef": "Book 36, Hadith 123",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49331,
+      "hadithNumber": "4049",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، عَنْ أَبِي مَالِكٍ الأَشْجَعِيِّ، عَنْ رِبْعِيِّ بْنِ حِرَاشٍ، عَنْ حُذَيْفَةَ بْنِ الْيَمَانِ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ يَدْرُسُ الإِسْلاَمُ كَمَا يَدْرُسُ وَشْىُ الثَّوْبِ حَتَّى لاَ يُدْرَى مَا صِيَامٌ وَلاَ صَلاَةٌ وَلاَ نُسُكٌ وَلاَ صَدَقَةٌ وَلَيُسْرَى عَلَى كِتَابِ اللَّهِ عَزَّ وَجَلَّ فِي لَيْلَةٍ فَلاَ يَبْقَى فِي الأَرْضِ مِنْهُ آيَةٌ وَتَبْقَى طَوَائِفُ مِنَ النَّاسِ الشَّيْخُ الْكَبِيرُ وَالْعَجُوزُ يَقُولُونَ أَدْرَكْنَا آبَاءَنَا عَلَى هَذِهِ الْكَلِمَةِ لاَ إِلَهَ إِلاَّ اللَّهُ فَنَحْنُ نَقُولُهَا ‏\"‏ ‏.‏ فَقَالَ لَهُ صِلَةُ مَا تُغْنِي عَنْهُمْ لاَ إِلَهَ إِلاَّ اللَّهُ وَهُمْ لاَ يَدْرُونَ مَا صَلاَةٌ وَلاَ صِيَامٌ وَلاَ نُسُكٌ وَلاَ صَدَقَةٌ فَأَعْرَضَ عَنْهُ حُذَيْفَةُ ثُمَّ رَدَّهَا عَلَيْهِ ثَلاَثًا كُلَّ ذَلِكَ يُعْرِضُ عَنْهُ حُذَيْفَةُ ثُمَّ أَقْبَلَ عَلَيْهِ فِي الثَّالِثَةِ فَقَالَ يَا صِلَةُ تُنْجِيهِمْ مِنَ النَّارِ ‏.‏ ثَلاَثًا ‏.‏",
+        "heading": "باب ذَهَابِ الْقُرْآنِ وَالْعِلْمِ ‏.‏"
+      },
+      "english": {
+        "hadith": "“Islam will wear out as embroidery on a garment wears out, until no one will know what fasting, prayer, (pilgrimage) rites and charity are. The Book of Allah will be taken away at night, and not one Verse of it will be left on earth. And there will be some people left, old men and old women, who will say: “We saw our fathers saying these words: ‘La ilaha illallah’ so we say them too.” Silah said to him: “What good will (saying): La ilaha illallah do them, when they do not know what fasting, prayer, (pilgrimage) rites and charity are?” Hudhaifah turned away from his. He repeated his question three times, and Hudhaifah turned away from him each time. Then he turned to him on the third time and said: “O Silah! It will save them from Hell,” three times.",
+        "heading": "Chapter: The disappearance of the Quran and Knowledge",
+        "narrator": "It was narrated from Hudhaifah bin Yaman that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4049",
+      "inBookRef": "Book 36, Hadith 124",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49332,
+      "hadithNumber": "4050",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ نُمَيْرٍ، حَدَّثَنَا أَبِي وَوَكِيعٌ، عَنِ الأَعْمَشِ، عَنْ شَقِيقٍ، عَنْ عَبْدِ اللَّهِ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ يَكُونُ بَيْنَ يَدَىِ السَّاعَةِ أَيَّامٌ يُرْفَعُ فِيهَا الْعِلْمُ وَيَنْزِلُ فِيهَا الْجَهْلُ وَيَكْثُرُ فِيهَا الْهَرْجُ ‏\"‏ ‏.‏ وَالْهَرْجُ الْقَتْلُ ‏.‏",
+        "heading": "باب ذَهَابِ الْقُرْآنِ وَالْعِلْمِ ‏.‏"
+      },
+      "english": {
+        "hadith": "“Just before the Hour, there will be days when knowledge will disappear, ignorance will become widespread and there will be much Harj. And Harj means killing.”",
+        "heading": "Chapter: The disappearance of the Quran and Knowledge",
+        "narrator": "It was narrated from ‘Abdullah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4050",
+      "inBookRef": "Book 36, Hadith 125",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49333,
+      "hadithNumber": "4051",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ نُمَيْرٍ، وَعَلِيُّ بْنُ مُحَمَّدٍ، قَالاَ حَدَّثَنَا أَبُو مُعَاوِيَةَ، عَنِ الأَعْمَشِ، عَنْ شَقِيقٍ، عَنْ أَبِي مُوسَى، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِنَّ مِنْ وَرَائِكُمْ أَيَّامًا يَنْزِلُ فِيهَا الْجَهْلُ وَيُرْفَعُ فِيهَا الْعِلْمُ وَيَكْثُرُ فِيهَا الْهَرْجُ ‏\"‏ ‏.‏ قَالُوا يَا رَسُولَ اللَّهِ وَمَا الْهَرْجُ قَالَ ‏\"‏ الْقَتْلُ ‏\"‏ ‏.‏",
+        "heading": "باب ذَهَابِ الْقُرْآنِ وَالْعِلْمِ ‏.‏"
+      },
+      "english": {
+        "hadith": "“After you days will come when ignorance will become widespread, knowledge will disappear and there will be much Harj.” They said: “O Messenger of Allah, what is Harj?” He said: “Killing.”",
+        "heading": "Chapter: The disappearance of the Quran and Knowledge",
+        "narrator": "It was narrated from Abu Musa that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4051",
+      "inBookRef": "Book 36, Hadith 126",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49334,
+      "hadithNumber": "4052",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَبْدُ الأَعْلَى، عَنْ مَعْمَرٍ، عَنِ الزُّهْرِيِّ، عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، عَنْ أَبِي هُرَيْرَةَ، يَرْفَعُهُ قَالَ ‏ \"‏ يَتَقَارَبُ الزَّمَانُ وَيَنْقُصُ الْعِلْمُ وَيُلْقَى الشُّحُّ وَتَظْهَرُ الْفِتَنُ وَيَكْثُرُ الْهَرْجُ ‏\"‏ ‏.‏ قَالُوا يَا رَسُولَ اللَّهِ وَمَا الْهَرْجُ قَالَ ‏\"‏ الْقَتْلُ ‏\"‏ ‏.‏",
+        "heading": "باب ذَهَابِ الْقُرْآنِ وَالْعِلْمِ ‏.‏"
+      },
+      "english": {
+        "hadith": "“Time will pass quickly, knowledge will decrease, miserliness will be cast into people’s hearts, tribulations will appear and there will be much Harj.” They said: “O Messenger of Allah, what is Harj?” He said: “Killing.”",
+        "heading": "Chapter: The disappearance of the Quran and Knowledge",
+        "narrator": "It was narrated from Abu Hurairah in a Marfu’ report (meaning, attributed to the Prophet (ﷺ)):"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4052",
+      "inBookRef": "Book 36, Hadith 127",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49335,
+      "hadithNumber": "4053",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، عَنِ الأَعْمَشِ، عَنْ زَيْدِ بْنِ وَهْبٍ، عَنْ حُذَيْفَةَ، قَالَ حَدَّثَنَا رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ حَدِيثَيْنِ قَدْ رَأَيْتُ أَحَدَهُمَا وَأَنَا أَنْتَظِرُ الآخَرَ حَدَّثَنَا ‏ \"‏ أَنَّ الأَمَانَةَ نَزَلَتْ فِي جَذْرِ قُلُوبِ الرِّجَالِ ‏\"‏ ‏.‏ - قَالَ الطَّنَافِسِيُّ يَعْنِي وَسْطَ قُلُوبِ الرِّجَالِ - وَنَزَلَ الْقُرْآنُ فَعَلِمْنَا مِنَ الْقُرْآنِ وَعَلِمْنَا مِنَ السُّنَّةِ ‏.‏ ثُمَّ حَدَّثَنَا عَنْ رَفْعِهِمَا فَقَالَ ‏\"‏ يَنَامُ الرَّجُلُ النَّوْمَةَ فَتُرْفَعُ الأَمَانَةُ مِنْ قَلْبِهِ فَيَظَلُّ أَثَرُهَا كَأَثَرِ الْوَكْتِ ثُمَّ يَنَامُ النَّوْمَةَ فَتُنْزَعُ الأَمَانَةُ مِنْ قَلْبِهِ فَيَظَلُّ أَثَرُهَا كَأَثَرِ الْمَجْلِ كَجَمْرٍ دَحْرَجْتَهُ عَلَى رِجْلِكَ فَنَفِطَ فَتَرَاهُ مُنْتَبِرًا وَلَيْسَ فِيهِ شَىْءٌ ‏\"‏ ‏.‏ ثُمَّ أَخَذَ حُذَيْفَةُ كَفًّا مِنْ حَصًى فَدَحْرَجَهُ عَلَى سَاقِهِ ‏.‏ قَالَ ‏\"‏ فَيُصْبِحُ النَّاسُ يَتَبَايَعُونَ وَلاَ يَكَادُ أَحَدٌ يُؤَدِّي الأَمَانَةَ حَتَّى يُقَالَ إِنَّ فِي بَنِي فُلاَنٍ رَجُلاً أَمِينًا ‏.‏ وَحَتَّى يُقَالَ لِلرَّجُلِ مَا أَعْقَلَهُ وَأَجْلَدَهُ وَأَظْرَفَهُ ‏.‏ وَمَا فِي قَلْبِهِ حَبَّةُ خَرْدَلٍ مِنْ إِيمَانٍ ‏\"‏ ‏.‏ وَلَقَدْ أَتَى عَلَىَّ زَمَانٌ وَلَسْتُ أُبَالِي أَيَّكُمْ بَايَعْتُ لَئِنْ كَانَ مُسْلِمًا لَيَرُدَّنَّهُ عَلَىَّ إِسْلاَمُهُ وَلَئِنْ كَانَ يَهُودِيًّا أَوْ نَصْرَانِيًّا لَيَرُدَّنَّهُ عَلَىَّ سَاعِيهِ فَأَمَّا الْيَوْمَ فَمَا كُنْتُ لأُبَايِعَ إِلاَّ فُلاَنًا وَفُلاَنًا ‏.‏",
+        "heading": "باب ذَهَابِ الأَمَانَةِ ‏"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) told us two Ahadith, one of which I have seen, and I am still waiting for the other. He told us: ‘Honesty was preserved in the roots of men’s hearts’ – (One of the narrators) Tanafisi said: ‘Meaning in the middle of men’s hearts’ – ‘Then the Qur’an was revealed and we learned (it) from the Qur’an and the Sunnah.’ Then he told us about its disappearance, saying; ‘A man will go to sleep and honesty will be taken away from his heart, and only its trace will remain, like spots without color. Then he will go to sleep again and the remainder of the honesty will also be taken away (from his heart) and leaving a trace like a blister, as when an ember touches your foot and raises a blister which has nothing inside.’” Then Hudhaifah picked up a handful of pebbles and rolled them on his leg. He said: “People will engage in business with one another, but there will hardly be any honest persons among them. Then it will be said that in such and such a tribe there is an honest man, and a man will be admired for his intelligence, good manners and strength, but there will not be even a mustard seed of faith in his heart.” \"There was a time when I did not mind dealing with anyone of you, for if he was a Muslim, his religion would prevent him from cheating; and if he was a Christian, his Muslim ruler would prevent him from cheating. But today I cannot deal except with so-and-so and so-and-so.\"",
+        "heading": "Chapter: The disappearance of honesty",
+        "narrator": "It was narrated that Hudhaifah said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4053",
+      "inBookRef": "Book 36, Hadith 128",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49336,
+      "hadithNumber": "4054",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الْمُصَفَّى، حَدَّثَنَا مُحَمَّدُ بْنُ حَرْبٍ، عَنْ سَعِيدِ بْنِ سِنَانٍ، عَنْ أَبِي الزَّاهِرِيَّةِ، عَنْ أَبِي شَجَرَةَ، كَثِيرِ بْنِ مُرَّةَ عَنِ ابْنِ عُمَرَ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ إِنَّ اللَّهَ عَزَّ وَجَلَّ إِذَا أَرَادَ أَنْ يُهْلِكَ عَبْدًا نَزَعَ مِنْهُ الْحَيَاءَ فَإِذَا نَزَعَ مِنْهُ الْحَيَاءَ لَمْ تَلْقَهُ إِلاَّ مَقِيتًا مُمَقَّتًا فَإِذَا لَمْ تَلْقَهُ إِلاَّ مَقِيتًا مُمَقَّتًا نُزِعَتْ مِنْهُ الأَمَانَةُ فَإِذَا نُزِعَتْ مِنْهُ الأَمَانَةُ لَمْ تَلْقَهُ إِلاَّ خَائِنًا مُخَوَّنًا فَإِذَا لَمْ تَلْقَهُ إِلاَّ خَائِنًا مُخَوَّنًا نُزِعَتْ مِنْهُ الرَّحْمَةُ فَإِذَا نُزِعَتْ مِنْهُ الرَّحْمَةُ لَمْ تَلْقَهُ إِلاَّ رَجِيمًا مُلَعَّنًا فَإِذَا لَمْ تَلْقَهُ إِلاَّ رَجِيمًا مُلَعَّنًا نُزِعَتْ مِنْهُ رِبْقَةُ الإِسْلاَمِ ‏\"‏ ‏.‏",
+        "heading": "باب ذَهَابِ الأَمَانَةِ ‏"
+      },
+      "english": {
+        "hadith": "“When Allah wants to destroy a person, He takes away modesty from him, you will only see him with the wrath of Allah upon him, and he will be hated by people. When you only see him with the wrath of Allah upon him, and hated by people, then honesty will be taken away from him, and when honesty is taken away from him, you will only see him as a traitor who is called such by others. When you only see him as a traitor who is called such by others, then mercy will be taken away from him, and when mercy is taken away from him, you will only see him as rejected and accursed, and when you only see him as rejected and accursed, then the bond of Islam will be taken away from him.”",
+        "heading": "Chapter: The disappearance of honesty",
+        "narrator": "It was narrated from Ibn ‘Umar that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Maudu’ (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4054",
+      "inBookRef": "Book 36, Hadith 129",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49337,
+      "hadithNumber": "4055",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا سُفْيَانُ، عَنْ فُرَاتٍ الْقَزَّازِ، عَنْ عَامِرِ بْنِ وَاثِلَةَ أَبِي الطُّفَيْلِ الْكِنَانِيِّ، عَنْ حُذَيْفَةَ بْنِ أَسِيدٍ أَبِي سَرِيحَةَ، قَالَ اطَّلَعَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ مِنْ غُرْفَةٍ وَنَحْنُ نَتَذَاكَرُ السَّاعَةَ فَقَالَ ‏ \"‏ لاَ تَقُومُ السَّاعَةُ حَتَّى تَكُونَ عَشْرُ آيَاتٍ طُلُوعُ الشَّمْسِ مِنْ مَغْرِبِهَا وَالدَّجَّالُ وَالدُّخَانُ وَالدَّابَّةُ وَيَأْجُوجُ وَمَأْجُوجُ وَخُرُوجُ عِيسَى ابْنِ مَرْيَمَ عَلَيْهِ السَّلاَمُ وَثَلاَثُ خُسُوفٍ خَسْفٌ بِالْمَشْرِقِ وَخَسْفٌ بِالْمَغْرِبِ وَخَسْفٌ بِجَزِيرَةِ الْعَرَبِ وَنَارٌ تَخْرُجُ مِنْ قَعْرِ عَدَنِ أَبْيَنَ تَسُوقُ النَّاسَ إِلَى الْمَحْشَرِ تَبِيتُ مَعَهُمْ إِذَا بَاتُوا وَتَقِيلُ مَعَهُمْ إِذَا قَالُوا ‏\"‏ ‏.‏",
+        "heading": "باب الآيَاتِ ‏"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah (ﷺ) looked out from a room, when we were talking about the Hour. He said: 'The Hour will not begin until ten signs appear: The rising of the sun from the west (place of its setting); Dajjal; the smoke; the beast; Gog and Magog people; the appearance of 'Eisa bin Maryam(as), the earth collapsing three times - once in the east, one in the west and one in the Arabian Peninsula; and fire that will emerge from the plain of Aden Abyan and will drive the people to the place of Gathering, stopping with them when they stop at night and when they stop to rest at midday.\"",
+        "heading": "Chapter: Signs (of the Day of Judgment)",
+        "narrator": "It was narrated that Hudhaifah bin Asid, Abu Sarihah, said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4055",
+      "inBookRef": "Book 36, Hadith 130",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49338,
+      "hadithNumber": "4056",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا حَرْمَلَةُ بْنُ يَحْيَى، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ وَهْبٍ، أَخْبَرَنِي عَمْرُو بْنُ الْحَارِثِ، وَابْنُ، لَهِيعَةَ عَنْ يَزِيدَ بْنِ أَبِي حَبِيبٍ، عَنْ سِنَانِ بْنِ سَعْدٍ، عَنْ أَنَسِ بْنِ مَالِكٍ، عَنْ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ بَادِرُوا بِالأَعْمَالِ سِتًّا طُلُوعَ الشَّمْسِ مِنْ مَغْرِبِهَا وَالدُّخَانَ وَدَابَّةَ الأَرْضِ وَالدَّجَّالَ وَخُوَيْصَّةَ أَحَدِكُمْ وَأَمْرَ الْعَامَّةِ ‏\"‏ ‏.‏",
+        "heading": "باب الآيَاتِ ‏"
+      },
+      "english": {
+        "hadith": "\"Hasten to do good deeds (before) six things (happen): The rising of the sun from the west (place of its setting), the smoke, the beast of the earth, Dajjal (False Christ), that which will happen to each of you (death); and that which will happen to all people (the Day of Resurrection).\"",
+        "heading": "Chapter: Signs (of the Day of Judgment)",
+        "narrator": "It was narrated from Anas bin Malik that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4056",
+      "inBookRef": "Book 36, Hadith 131",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49339,
+      "hadithNumber": "4057",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا الْحَسَنُ بْنُ عَلِيٍّ الْخَلاَّلُ، حَدَّثَنَا عَوْنُ بْنُ عُمَارَةَ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ الْمُثَنَّى بْنِ ثُمَامَةَ بْنِ عَبْدِ اللَّهِ بْنِ أَنَسٍ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، عَنْ أَنَسِ بْنِ مَالِكٍ، عَنْ أَبِي قَتَادَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ الآيَاتُ بَعْدَ الْمِائَتَيْنِ ‏\"‏ ‏.‏",
+        "heading": "باب الآيَاتِ ‏"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) said: “The (lesser) signs (will come) after two hundred (years).’”",
+        "heading": "Chapter: Signs (of the Day of Judgment)",
+        "narrator": "It was narrated from Anas bin Malik that Abu Qatadah said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4057",
+      "inBookRef": "Book 36, Hadith 132",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49340,
+      "hadithNumber": "4058",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا نَصْرُ بْنُ عَلِيٍّ الْجَهْضَمِيُّ، حَدَّثَنَا نُوحُ بْنُ قَيْسٍ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ مَعْقِلٍ، عَنْ يَزِيدَ الرَّقَاشِيِّ، عَنْ أَنَسِ بْنِ مَالِكٍ، عَنْ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ أُمَّتِي عَلَى خَمْسِ طَبَقَاتٍ فَأَرْبَعُونَ سَنَةً أَهْلُ بِرٍّ وَتَقْوَى ثُمَّ الَّذِينَ يَلُونَهُمْ إِلَى عِشْرِينَ وَمِائَةِ سَنَةٍ أَهْلُ تَرَاحُمٍ وَتَوَاصُلٍ ثُمَّ الَّذِينَ يَلُونَهُمْ إِلَى سِتِّينَ وَمِائَةِ سَنَةٍ أَهْلُ تَدَابُرٍ وَتَقَاطُعٍ ثُمَّ الْهَرْجُ الْهَرْجُ النَّجَا النَّجَا ‏\" ‏ ‏.‏\nحَدَّثَنَا نَصْرُ بْنُ عَلِيٍّ، حَدَّثَنَا خَازِمٌ أَبُو مُحَمَّدٍ الْعَنَزِيُّ، حَدَّثَنَا الْمِسْوَرُ بْنُ الْحَسَنِ، عَنْ أَبِي مَعْنٍ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏\"‏ أُمَّتِي عَلَى خَمْسِ طَبَقَاتٍ كُلُّ طَبَقَةٍ أَرْبَعُونَ عَامًا فَأَمَّا طَبَقَتِي وَطَبَقَةُ أَصْحَابِي فَأَهْلُ عِلْمٍ وَإِيمَانٍ وَأَمَّا الطَّبَقَةُ الثَّانِيَةُ مَا بَيْنَ الأَرْبَعِينَ إِلَى الثَّمَانِينَ فَأَهْلُ بِرٍّ وَتَقْوَى ‏\"‏ ‏.‏ ثُمَّ ذَكَرَ نَحْوَهُ ‏.‏",
+        "heading": "باب الآيَاتِ ‏"
+      },
+      "english": {
+        "hadith": "“My nation will pass through five stages. For forty years (they will be) people of righteousness and piety. Then those who follow them, for the next one hundred and twenty years, will be people who show mercy to one another and uphold ties with one another. Then those who follow them for the next one hundred and sixty years will be people who will turn their backs on one another and sever ties with one another. Then there will be Harj after Harj (killing). Seek deliverance, seek deliverance.”",
+        "heading": "Chapter: Signs (of the Day of Judgment)",
+        "narrator": "It was narrated from Anas bin Malik that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4058",
+      "inBookRef": "Book 36, Hadith 133",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49341,
+      "hadithNumber": "4059",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا نَصْرُ بْنُ عَلِيٍّ الْجَهْضَمِيُّ، حَدَّثَنَا أَبُو أَحْمَدَ، حَدَّثَنَا بَشِيرُ بْنُ سَلْمَانَ، عَنْ سَيَّارٍ، عَنْ طَارِقٍ، عَنْ عَبْدِ اللَّهِ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ بَيْنَ يَدَىِ السَّاعَةِ مَسْخٌ وَخَسْفٌ وَقَذْفٌ ‏\"‏ ‏.‏",
+        "heading": "باب الْخُسُوفِ ‏"
+      },
+      "english": {
+        "hadith": "“Just before the Hour comes there will be transformations, the earth collapsing, and Qadhf. (i.e. the throwing of stones perhaps as a means of punishment – maybe it refers to landslides).”",
+        "heading": "Chapter: The Earth collapsing",
+        "narrator": "It was narrated from ‘Abdullah that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4059",
+      "inBookRef": "Book 36, Hadith 134",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49342,
+      "hadithNumber": "4060",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو مُصْعَبٍ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ زَيْدِ بْنِ أَسْلَمَ، عَنْ أَبِي حَازِمِ بْنِ دِينَارٍ، عَنْ سَهْلِ بْنِ سَعْدٍ، أَنَّهُ سَمِعَ النَّبِيَّ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ يَكُونُ فِي آخِرِ أُمَّتِي خَسْفٌ وَمَسْخٌ وَقَذْفٌ ‏\"‏ ‏.‏",
+        "heading": "باب الْخُسُوفِ ‏"
+      },
+      "english": {
+        "hadith": "“At the end of my nation there will be the earth collapsing, transformations, and Qadhf.”",
+        "heading": "Chapter: The Earth collapsing",
+        "narrator": "It was narrated from Sahl bin Sa’d that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4060",
+      "inBookRef": "Book 36, Hadith 135",
+      "gradeArabic": ""
+    },
+    {
+      "id": 28415,
+      "hadithNumber": "4061",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، وَمُحَمَّدُ بْنُ الْمُثَنَّى، قَالاَ حَدَّثَنَا أَبُو عَاصِمٍ، حَدَّثَنَا حَيْوَةُ بْنُ شُرَيْحٍ، حَدَّثَنَا أَبُو صَخْرٍ، عَنْ نَافِعٍ، أَنَّ رَجُلاً، أَتَى ابْنَ عُمَرَ فَقَالَ إِنَّ فُلاَنًا يَقْرَأُ عَلَيْكَ السَّلاَمَ قَالَ إِنَّهُ بَلَغَنِي أَنَّهُ قَدْ أَحْدَثَ فَإِنْ كَانَ قَدْ أَحْدَثَ فَلاَ تُقْرِئْهُ مِنِّي السَّلاَمَ فَإِنِّي سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ يَكُونُ فِي أُمَّتِي - أَوْ فِي هَذِهِ الأُمَّةِ - مَسْخٌ وَخَسْفٌ وَقَذْفٌ ‏\"‏ ‏.‏ وَذَلِكَ فِي أَهْلِ الْقَدَرِ ‏.‏",
+        "heading": "باب الْخُسُوفِ ‏"
+      },
+      "english": {
+        "hadith": "“So-and-so sends his Salam to you.” He said: “I have heard that he has introduced innovations (into Islam). If he has indeed introduced innovations, then do not convey my Salam to him, for I heard the Messenger of Allah (ﷺ) say: ‘There will be among my nation – or among this nation – transformations, the earth collapsing, and Qadhf.’ That was concerning Ahlul-Qadar.”",
+        "heading": "Chapter: The Earth collapsing",
+        "narrator": "It was narrated from Nafi’ that a man came to Ibn ‘Umar and said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4061",
+      "inBookRef": "Book 36, Hadith 136",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49343,
+      "hadithNumber": "4062",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، وَمُحَمَّدُ بْنُ فُضَيْلٍ، عَنِ الْحَسَنِ بْنِ عَمْرٍو، عَنْ أَبِي الزُّبَيْرِ، عَنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ يَكُونُ فِي أُمَّتِي خَسْفٌ وَمَسْخٌ وَقَذْفٌ ‏\"‏ ‏.‏",
+        "heading": "باب الْخُسُوفِ ‏"
+      },
+      "english": {
+        "hadith": "“There will be among my nation collapsing of the earth, transformations, and Qadhf.”",
+        "heading": "Chapter: The Earth collapsing",
+        "narrator": "It was narrated from ‘Abdullah bin ‘Amr that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4062",
+      "inBookRef": "Book 36, Hadith 137",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49344,
+      "hadithNumber": "4063",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عُمَّارٍ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ أُمَيَّةَ بْنِ صَفْوَانَ بْنِ عَبْدِ اللَّهِ بْنِ صَفْوَانَ، سَمِعَ جَدَّهُ عَبْدَ اللَّهِ بْنَ صَفْوَانَ، يَقُولُ أَخْبَرَتْنِي حَفْصَةُ، أَنَّهَا سَمِعَتْ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ لَيَؤُمَّنَّ هَذَا الْبَيْتَ جَيْشٌ يَغْزُونَهُ حَتَّى إِذَا كَانُوا بِبَيْدَاءَ مِنَ الأَرْضِ خُسِفَ بِأَوْسَطِهِمْ وَيَتَنَادَى أَوَّلُهُمْ آخِرَهُمْ فَيُخْسَفُ بِهِمْ فَلاَ يَبْقَى مِنْهُمْ إِلاَّ الشَّرِيدُ الَّذِي يُخْبِرُ عَنْهُمْ ‏\" ‏ ‏.‏ فَلَمَّا جَاءَ جَيْشُ الْحَجَّاجِ ظَنَنَّا أَنَّهُمْ هُمْ فَقَالَ رَجُلٌ أَشْهَدُ عَلَيْكَ أَنَّكَ لَمْ تَكْذِبْ عَلَى حَفْصَةَ وَ أَنَّ حَفْصَةَ لَمْ تَكْذِبْ عَلَى النَّبِيِّ ـ صلى الله عليه وسلم ـ ‏.‏",
+        "heading": "باب جَيْشِ الْبَيْدَاءِ ‏"
+      },
+      "english": {
+        "hadith": "“An invading army will come towards this House until, when they are in Bayda’, the middle of them will be swallowed up by the earth, and the first of them will call out to the last of them, and they will be swallowed up, until there is no one left of them except a fugitive who will tell them of what happened to them.” When the army of Hajjaj came, we thought that they were (the ones mentioned in this Hadith). A man said: “I bear witness that you did not attribute a lie to Hafsah and that Hafsah did not attribute a lie to the Prophet (ﷺ).”",
+        "heading": "Chapter: The Army of Al-Bayda'",
+        "narrator": "Hafsah narrated that she heard the Messenger of Allah (ﷺ) say:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4063",
+      "inBookRef": "Book 36, Hadith 138",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49345,
+      "hadithNumber": "4064",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا الْفَضْلُ بْنُ دُكَيْنٍ، حَدَّثَنَا سُفْيَانُ، عَنْ سَلَمَةَ بْنِ كُهَيْلٍ، عَنْ أَبِي إِدْرِيسَ الْمُرْهِبِيِّ، عَنْ مُسْلِمِ بْنِ صَفْوَانَ، عَنْ صَفِيَّةَ، قَالَتْ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ لاَ يَنْتَهِي النَّاسُ عَنْ غَزْوِ هَذَا الْبَيْتِ حَتَّى يَغْزُوَ جَيْشٌ حَتَّى إِذَا كَانُوا بِالْبَيْدَاءِ - أَوْ بَيْدَاءَ مِنَ الأَرْضِ - خُسِفَ بِأَوَّلِهِمْ وَآخِرِهِمْ وَلَمْ يَنْجُ أَوْسَطُهُمْ ‏\"‏ ‏.‏ قُلْتُ فَإِنْ كَانَ فِيهِمْ مَنْ يُكْرَهُ قَالَ ‏\"‏ يَبْعَثُهُمُ اللَّهُ عَلَى مَا فِي أَنْفُسِهِمْ ‏\"‏ ‏.‏",
+        "heading": "باب جَيْشِ الْبَيْدَاءِ ‏"
+      },
+      "english": {
+        "hadith": "“People will not stop attacking this House until an army attacks, until when they are in Baida’, the first and the last of them will be swallowed by the earth, and the middle of them will not be saved.’” I said: “What if there are those among them who were forced (to join the army)?” He said: “Allah will resurrect them according to what is in the hearts.”",
+        "heading": "Chapter: The Army of Al-Bayda'",
+        "narrator": "It was narrated from Safiyyah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4064",
+      "inBookRef": "Book 36, Hadith 139",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49346,
+      "hadithNumber": "4065",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الصَّبَّاحِ، وَنَصْرُ بْنُ عَلِيٍّ، وَهَارُونُ بْنُ عَبْدِ اللَّهِ الْحَمَّالُ، قَالُوا حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ مُحَمَّدِ بْنِ سُوقَةَ، سَمِعَ نَافِعَ بْنَ جُبَيْرٍ، يُخْبِرُ عَنْ أُمِّ سَلَمَةَ، قَالَتْ ذَكَرَ النَّبِيُّ ـ صلى الله عليه وسلم ـ الْجَيْشَ الَّذِي يُخْسَفُ بِهِمْ فَقَالَتْ أُمُّ سَلَمَةَ يَا رَسُولَ اللَّهِ لَعَلَّ فِيهِمُ الْمُكْرَهُ قَالَ ‏ \"‏ إِنَّهُمْ يُبْعَثُونَ عَلَى نِيَّاتِهِمْ ‏\"‏ ‏.‏",
+        "heading": "باب جَيْشِ الْبَيْدَاءِ ‏"
+      },
+      "english": {
+        "hadith": "“The Prophet (ﷺ) mentioned the army that would be swallowed up by the earth, and Umm Salamah said: ‘O Messenger of Allah, perhaps there will be some among them who were forced (to join them)?’ He said: ‘They will be resurrected according to their intentions.’”",
+        "heading": "Chapter: The Army of Al-Bayda'",
+        "narrator": "It was narrated that Umm Salamah said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4065",
+      "inBookRef": "Book 36, Hadith 140",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49347,
+      "hadithNumber": "4066",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا يُونُسُ بْنُ مُحَمَّدٍ، حَدَّثَنَا حَمَّادُ بْنُ سَلَمَةَ، عَنْ عَلِيِّ بْنِ زَيْدٍ، عَنْ أَوْسِ بْنِ خَالِدٍ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ تَخْرُجُ الدَّابَّةُ وَمَعَهَا خَاتَمُ سُلَيْمَانَ بْنِ دَاوُدَ وَعَصَا مُوسَى بْنِ عِمْرَانَ عَلَيْهِمَا السَّلاَمُ فَتَجْلُو وَجْهَ الْمُؤْمِنِ بِالْعَصَا وَ تَخْطِمُ أَنْفَ الْكَافِرِ بِالْخَاتَمِ حَتَّى أَنَّ أَهْلَ الْحِوَاءِ لَيَجْتَمِعُونَ فَيَقُولُ هَذَا يَا مُؤْمِنُ وَيَقُولُ هَذَا يَا كَافِرُ ‏\" ‏ ‏.‏\nقَالَ أَبُو الْحَسَنِ الْقَطَّانُ حَدَّثَنَاهُ إِبْرَاهِيمُ بْنُ يَحْيَى، حَدَّثَنَا مُوسَى بْنُ إِسْمَاعِيلَ، حَدَّثَنَا حَمَّادُ بْنُ سَلَمَةَ، فَذَكَرَ نَحْوَهُ وَقَالَ فِيهِ مَرَّةً فَيَقُولُ هَذَا يَا مُؤْمِنُ ‏.‏ وَهَذَا يَا كَافِرُ ‏.‏",
+        "heading": "باب دَابَّةِ الأَرْضِ ‏"
+      },
+      "english": {
+        "hadith": "“The Beast will emerge and will have with it the seal of Sulaiman bin Dawud and the staff of Musa bin ‘Imran (as). It will make the faces of the believers shine with the staff, and will mark the noses of the disbelievers with the seal, until the inhabitants of a cluster of houses will gather together; then one will say ‘O believer!’ And to another ‘O disbeliever.’”",
+        "heading": "Chapter: The Beast of the Earth",
+        "narrator": "It was narrated from Abu Hurairah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4066",
+      "inBookRef": "Book 36, Hadith 141",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49348,
+      "hadithNumber": "4067",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو غَسَّانَ، مُحَمَّدُ بْنُ عَمْرٍو زُنَيْجٌ حَدَّثَنَا أَبُو تُمَيْلَةَ، حَدَّثَنَا خَالِدُ بْنُ عُبَيْدٍ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ بُرَيْدَةَ، عَنْ أَبِيهِ، قَالَ ذَهَبَ بِي رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ إِلَى مَوْضِعٍ بِالْبَادِيَةِ قَرِيبٍ مِنْ مَكَّةَ فَإِذَا أَرْضٌ يَابِسَةٌ حَوْلَهَا رَمْلٌ فَقَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ تَخْرُجُ الدَّابَّةُ مِنْ هَذَا الْمَوْضِعِ ‏\"‏ ‏.‏ فَإِذَا فِتْرٌ فِي شِبْرٍ ‏.‏ قَالَ ابْنُ بُرَيْدَةَ فَحَجَجْتُ بَعْدَ ذَلِكَ بِسِنِينَ فَأَرَانَا عَصًا لَهُ فَإِذَا هُوَ بِعَصَاىَ هَذِهِ كَذَا وَكَذَا ‏.‏",
+        "heading": "باب دَابَّةِ الأَرْضِ ‏"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) took me to a place in the desert, near Makkah, where there was arid land surrounded by sand. The Messenger of Allah (ﷺ) said: ‘The Beast will emerge from this spot – span by a span. (i.e, the size of that spot).’”",
+        "heading": "Chapter: The Beast of the Earth",
+        "narrator": "‘Abdullah bin Buraidah narrated that his father said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4067",
+      "inBookRef": "Book 36, Hadith 142",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49349,
+      "hadithNumber": "4068",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا مُحَمَّدُ بْنُ فُضَيْلٍ، عَنْ عُمَارَةَ بْنِ الْقَعْقَاعِ، عَنْ أَبِي زُرْعَةَ، عَنْ أَبِي هُرَيْرَةَ، قَالَ سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ لاَ تَقُومُ السَّاعَةُ حَتَّى تَطْلُعَ الشَّمْسُ مِنْ مَغْرِبِهَا فَإِذَا طَلَعَتْ وَرَآهَا النَّاسُ آمَنَ مَنْ عَلَيْهَا فَذَلِكَ حِينَ لاَ يَنْفَعُ نَفْسًا إِيمَانُهَا لَمْ تَكُنْ آمَنَتْ مِنْ قَبْلُ ‏\"‏ ‏.‏",
+        "heading": "باب طُلُوعِ الشَّمْسِ مِنْ مَغْرِبِهَا ‏"
+      },
+      "english": {
+        "hadith": "“I heard the Messenger of Allah (ﷺ) say: ‘The Hour will not begin until the sun rises from the west (i.e. the place of its setting). When it rises, the people will see it, and everyone on (earth) will believe, but that will be at a time when faith will not benefit anyone who did not believe before.’”",
+        "heading": "Chapter: The rising of the Sun from the west (the place of its setting)",
+        "narrator": "It was narrated that Abu Hurairah said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4068",
+      "inBookRef": "Book 36, Hadith 143",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49350,
+      "hadithNumber": "4069",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا سُفْيَانُ، عَنْ أَبِي حَيَّانَ التَّيْمِيِّ، عَنْ أَبِي زُرْعَةَ بْنِ عَمْرِو بْنِ جَرِيرٍ، عَنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ أَوَّلُ الآيَاتِ خُرُوجًا طُلُوعُ الشَّمْسِ مِنْ مَغْرِبِهَا وَخُرُوجُ الدَّابَّةِ عَلَى النَّاسِ ضُحًى ‏\" ‏ ‏.‏ قَالَ عَبْدُ اللَّهِ فَأَيَّتُهُمَا مَا خَرَجَتْ قَبْلَ الأُخْرَى فَالأُخْرَى مِنْهَا قَرِيبٌ ‏.‏ قَالَ عَبْدُ اللَّهِ وَلاَ أَظُنُّهَا إِلاَّ طُلُوعَ الشَّمْسِ مِنْ مَغْرِبِهَا ‏.‏",
+        "heading": "باب طُلُوعِ الشَّمْسِ مِنْ مَغْرِبِهَا ‏"
+      },
+      "english": {
+        "hadith": "“The first signs to appear will be at the rising of the sun from the west and the emergence of the Beast to the people, at forenoon.’” 'Abdullah said: \"Whichever of them appears first, the other will come soon after.\" 'Abdullah said: \"I do not think it will be anything other than the sun rising from the west.\"",
+        "heading": "Chapter: The rising of the Sun from the west (the place of its setting)",
+        "narrator": "It was narrated from ‘Abdullah bin ‘Amr that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4069",
+      "inBookRef": "Book 36, Hadith 144",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49351,
+      "hadithNumber": "4070",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عُبَيْدُ اللَّهِ بْنُ مُوسَى، عَنْ إِسْرَائِيلَ، عَنْ عَاصِمٍ، عَنْ زِرٍّ، عَنْ صَفْوَانَ بْنِ عَسَّالٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِنَّ مِنْ قِبَلِ مَغْرِبِ الشَّمْسِ بَابًا مَفْتُوحًا عَرْضُهُ سَبْعُونَ سَنَةً فَلاَ يَزَالُ ذَلِكَ الْبَابُ مَفْتُوحًا لِلتَّوْبَةِ حَتَّى تَطْلُعَ الشَّمْسُ مِنْ نَحْوِهِ فَإِذَا طَلَعَتْ مِنْ نَحْوِهِ لَمْ يَنْفَعْ نَفْسًا إِيمَانُهَا لَمْ تَكُنْ آمَنَتْ مِنْ قَبْلُ أَوْ كَسَبَتْ فِي إِيمَانِهَا خَيْرًا ‏\"‏ ‏.‏",
+        "heading": "باب طُلُوعِ الشَّمْسِ مِنْ مَغْرِبِهَا ‏"
+      },
+      "english": {
+        "hadith": "“Towards the west (i.e., the place of the setting of the sun) there is an open door, seventy years wide. That door will remain open for repentance until the sun rises from this direction. When it rises from this direction, faith will not benefit any soul that did not believe before or earn anything good through its faith.”",
+        "heading": "Chapter: The rising of the Sun from the west (the place of its setting)",
+        "narrator": "It was narrated from Safwan bin ‘Assal that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4070",
+      "inBookRef": "Book 36, Hadith 145",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49352,
+      "hadithNumber": "4071",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ نُمَيْرٍ، وَعَلِيُّ بْنُ مُحَمَّدٍ، قَالاَ حَدَّثَنَا أَبُو مُعَاوِيَةَ، حَدَّثَنَا الأَعْمَشُ، عَنْ شَقِيقٍ، عَنْ حُذَيْفَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ الدَّجَّالُ أَعْوَرُ عَيْنِ الْيُسْرَى جُفَالُ الشَّعَرِ مَعَهُ جَنَّةٌ وَنَارٌ فَنَارُهُ جَنَّةٌ وَجَنَّتُهُ نَارٌ ‏\"‏ ‏.‏",
+        "heading": "باب فِتْنَةِ الدَّجَّالِ وَخُرُوجِ عِيسَى ابْنِ مَرْيَمَ وَخُرُوجِ يَأْجُوجَ وَمَأْجُوجَ ‏"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah (ﷺ) said: 'The Dajjal (False Christ) is blind in his left eye and has abundant hair. With him will be a Paradise and a Hell, but his Hell is Paradise and his Paradise is Hell.'\"",
+        "heading": "Chapter: The tribulation of Dajjal, the emergence of 'Esa bin Maryam and the emergence of Gog and Magog",
+        "narrator": "It was narrated that Hudhaifah said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4071",
+      "inBookRef": "Book 36, Hadith 146",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49353,
+      "hadithNumber": "4072",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا نَصْرُ بْنُ عَلِيٍّ الْجَهْضَمِيُّ، وَمُحَمَّدُ بْنُ بَشَّارٍ، وَمُحَمَّدُ بْنُ الْمُثَنَّى، قَالُوا حَدَّثَنَا رَوْحُ بْنُ عُبَادَةَ، حَدَّثَنَا سَعِيدُ بْنُ أَبِي عَرُوبَةَ، عَنْ أَبِي التَّيَّاحِ، عَنِ الْمُغِيرَةِ بْنِ سُبَيْعٍ، عَنْ عَمْرِو بْنِ حُرَيْثٍ، عَنْ أَبِي بَكْرٍ الصِّدِّيقِ، قَالَ حَدَّثَنَا رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ أَنَّ الدَّجَّالَ يَخْرُجُ مِنْ أَرْضٍ بِالْمَشْرِقِ يُقَالُ لَهَا خُرَاسَانُ يَتْبَعُهُ أَقْوَامٌ كَأَنَّ وُجُوهَهُمُ الْمَجَانُّ الْمُطْرَقَةُ ‏\"‏ ‏.‏",
+        "heading": "باب فِتْنَةِ الدَّجَّالِ وَخُرُوجِ عِيسَى ابْنِ مَرْيَمَ وَخُرُوجِ يَأْجُوجَ وَمَأْجُوجَ ‏"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah (ﷺ) told us: 'Dajjal will emerge in a land in the east called Khorasan, and will be followed by people with faces like hammered shields.'\"",
+        "heading": "Chapter: The tribulation of Dajjal, the emergence of 'Esa bin Maryam and the emergence of Gog and Magog",
+        "narrator": "It was narrated that Abu Bakr Siddiq said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4072",
+      "inBookRef": "Book 36, Hadith 147",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49354,
+      "hadithNumber": "4073",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ نُمَيْرٍ، وَعَلِيُّ بْنُ مُحَمَّدٍ، قَالاَ حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا إِسْمَاعِيلُ بْنُ أَبِي خَالِدٍ، عَنْ قَيْسِ بْنِ أَبِي حَازِمٍ، عَنِ الْمُغِيرَةِ بْنِ شُعْبَةَ، قَالَ مَا سَأَلَ أَحَدٌ النَّبِيَّ ـ صلى الله عليه وسلم ـ عَنِ الدَّجَّالِ أَكْثَرَ مِمَّا سَأَلْتُهُ - وَقَالَ ابْنُ نُمَيْرٍ أَشَدَّ سُؤَالاً مِنِّي - فَقَالَ لِي ‏\"‏ مَا تَسْأَلُ عَنْهُ ‏\"‏ ‏.‏ قُلْتُ إِنَّهُمْ يَقُولُونَ إِنَّ مَعَهُ الطَّعَامَ وَالشَّرَابَ قَالَ ‏ \"‏ هُوَ أَهْوَنُ عَلَى اللَّهِ مِنْ ذَلِكَ ‏\"‏ ‏.‏",
+        "heading": "باب فِتْنَةِ الدَّجَّالِ وَخُرُوجِ عِيسَى ابْنِ مَرْيَمَ وَخُرُوجِ يَأْجُوجَ وَمَأْجُوجَ ‏"
+      },
+      "english": {
+        "hadith": "\"No one asked the Prophet (ﷺ) about Dajjal more than I did.\" (One of the narrators) Ibn Numair said (in his version): \"(No one asked) more difficult questions than I did.\" - \"He said to me: 'What are you asking about him?' I said: 'They say he will have food and drink with him.' He said: 'He is too insignificant before Allah for that.'\"",
+        "heading": "Chapter: The tribulation of Dajjal, the emergence of 'Esa bin Maryam and the emergence of Gog and Magog",
+        "narrator": "It was narrated that Mughirah bin Shu'bah said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4073",
+      "inBookRef": "Book 36, Hadith 148",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49355,
+      "hadithNumber": "4074",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ نُمَيْرٍ، حَدَّثَنَا أَبِي، حَدَّثَنَا إِسْمَاعِيلُ بْنُ أَبِي خَالِدٍ، عَنْ مُجَالِدٍ، عَنِ الشَّعْبِيِّ، عَنْ فَاطِمَةَ بِنْتِ قَيْسٍ، قَالَتْ صَلَّى رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ذَاتَ يَوْمٍ وَصَعِدَ الْمِنْبَرَ وَكَانَ لاَ يَصْعَدُ عَلَيْهِ قَبْلَ ذَلِكَ إِلاَّ يَوْمَ الْجُمُعَةِ فَاشْتَدَّ ذَلِكَ عَلَى النَّاسِ فَمِنْ بَيْنِ قَائِمٍ وَجَالِسٍ فَأَشَارَ إِلَيْهِمْ بِيَدِهِ أَنِ اقْعُدُوا ‏ \"‏ فَإِنِّي وَاللَّهِ مَا قُمْتُ مَقَامِي هَذَا لأَمْرٍ يَنْفَعُكُمْ لِرَغْبَةٍ وَلاَ لِرَهْبَةٍ وَلَكِنَّ تَمِيمًا الدَّارِيَّ أَتَانِي فَأَخْبَرَنِي خَبَرًا مَنَعَنِي الْقَيْلُولَةَ مِنَ الْفَرَحِ وَقُرَّةِ الْعَيْنِ فَأَحْبَبْتُ أَنْ أَنْشُرَ عَلَيْكُمْ فَرَحَ نَبِيِّكُمْ أَلاَ إِنَّ ابْنَ عَمٍّ لَتَمِيمٍ الدَّارِيِّ أَخْبَرَنِي أَنَّ الرِّيحَ أَلْجَأَتْهُمْ إِلَى جَزِيرَةٍ لاَ يَعْرِفُونَهَا فَقَعَدُوا فِي قَوَارِبِ السَّفِينَةِ فَخَرَجُوا فِيهَا فَإِذَا هُمْ بِشَىْءٍ أَهْدَبَ أَسْوَدَ قَالُوا لَهُ مَا أَنْتَ قَالَ أَنَا الْجَسَّاسَةُ ‏.‏ قَالُوا أَخْبِرِينَا ‏.‏ قَالَتْ مَا أَنَا بِمُخْبِرَتِكُمْ شَيْئًا وَلاَ سَائِلَتِكُمْ وَلَكِنْ هَذَا الدَّيْرُ قَدْ رَمَقْتُمُوهُ فَأْتُوهُ فَإِنَّ فِيهِ رَجُلاً بِالأَشْوَاقِ إِلَى أَنْ تُخْبِرُوهُ وَيُخْبِرَكُمْ فَأَتَوْهُ فَدَخَلُوا عَلَيْهِ فَإِذَا هُمْ بِشَيْخٍ مُوثَقٍ شَدِيدِ الْوَثَاقِ يُظْهِرُ الْحُزْنَ شَدِيدِ التَّشَكِّي فَقَالَ لَهُمْ مِنْ أَيْنَ قَالُوا مِنَ الشَّامِ ‏.‏ قَالَ مَا فَعَلَتِ الْعَرَبُ قَالُوا نَحْنُ قَوْمٌ مِنَ الْعَرَبِ عَمَّ تَسْأَلُ قَالَ مَا فَعَلَ هَذَا الرَّجُلُ الَّذِي خَرَجَ فِيكُمْ قَالُوا خَيْرًا نَاوَى قَوْمًا فَأَظْهَرَهُ اللَّهُ عَلَيْهِمْ فَأَمْرُهُمُ الْيَوْمَ جَمِيعٌ إِلَهُهُمْ وَاحِدٌ وَدِينُهُمْ وَاحِدٌ قَالَ مَا فَعَلَتْ عَيْنُ زُغَرَ قَالُوا خَيْرًا يَسْقُونَ مِنْهَا زُرُوعَهُمْ وَيَسْتَقُونَ مِنْهَا لِسَقْيِهِمْ قَالَ فَمَا فَعَلَ نَخْلٌ بَيْنَ عَمَّانَ وَبَيْسَانَ قَالُوا يُطْعِمُ ثَمَرَهُ كُلَّ عَامٍ ‏.‏ قَالَ فَمَا فَعَلَتْ بُحَيْرَةُ الطَّبَرِيَّةِ قَالُوا تَدَفَّقُ جَنَبَاتُهَا مِنْ كَثْرَةِ الْمَاءِ ‏.‏ قَالَ فَزَفَرَ ثَلاَثَ زَفَرَاتٍ ثُمَّ قَالَ لَوِ انْفَلَتُّ مِنْ وَثَاقِي هَذَا لَمْ أَدَعْ أَرْضًا إِلاَّ وَطِئْتُهَا بِرِجْلَىَّ هَاتَيْنِ إِلاَّ طَيْبَةَ لَيْسَ لِي عَلَيْهَا سَبِيلٌ ‏\"‏ ‏.‏ قَالَ النَّبِيُّ ـ صلى الله عليه وسلم ـ ‏\"‏ إِلَى هَذَا يَنْتَهِي فَرَحِي هَذِهِ طَيْبَةُ وَالَّذِي نَفْسِي بِيَدِهِ مَا فِيهَا طَرِيقٌ ضَيِّقٌ وَلاَ وَاسِعٌ وَلاَ سَهْلٌ وَلاَ جَبَلٌ إِلاَّ وَعَلَيْهِ مَلَكٌ شَاهِرٌ سَيْفَهُ إِلَى يَوْمِ الْقِيَامَةِ ‏\"‏ ‏.‏",
+        "heading": "باب فِتْنَةِ الدَّجَّالِ وَخُرُوجِ عِيسَى ابْنِ مَرْيَمَ وَخُرُوجِ يَأْجُوجَ وَمَأْجُوجَ ‏"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah (ﷺ) prayed one day, and ascended the pulpit, and he never used to ascend it, before that, except on Fridays. The people were alarmed by that, and some were standing and some were sitting. He gestured to them with his hand, telling them to sit. (Then he said:) 'By Allah, I am not standing here for something that will benefit you, an exhortation or warning. Rather Tamim Dari has come to me and told me something that prevented me from taking a rest because of the joy and delight (I felt), and I wanted to spread that joy among you. A cousin of Tamim Dari told me that the wind drove them to an island that they did not know, so they sat in the rowing boats of the ship and set out. There they saw something black, with long eyelashes. They said to it: \"What are you?\" It said: \"I am Jassasah,\" They said: \"Tell us.\" It said: \"I will not tell you anything or ask you anything. Rather there is this monastery that you have looked at. Go to it, for there is a man there who is longing to hear your news and tell you news.\" So they went there and entered upon him, and they saw an old man firmly shackled, with a sorrowful appearance and complaining a great deal. He said to them: \"Where have you come from?\" They said: \"From Sham.\" He said: \"How are the Arabs faring?\" They said: \"We are from among the Arabs. What do you want to ask about?\" He said: \"What has this man done who has appeared among you?\" They said: \"(He has done) well. He made enemies of some people, but Allah supported him against them and now they have become one, with one God and one religion.\" He said: \"What happened to the spring of Zughar?\" They said: \"It is good; we irrigate out crops from it and drink from it.\" He said: \"What happened to the date-palms between 'Amman and Baisan?\" They said: \"They bear fruit every year.\" He said: \"What happened to the Lake of Tiberias?\" They said: \"It overflows because of the abundance of water.\" He gave three deep sighs, then he said: \"If I were to free myself from these chains, I would not leave any land without entering it on these two feet of mine, except for Taibah, for I have no way to enter it.\" The Prophet (ﷺ) said: 'My joy is so great. This (Al-Madinah) is Taibah, and by the One in Whose Hand is my soul, there is no narrow or broad road in it, or any plain or mountain, but there is an angel (standing) over it with his sword unsheathed, until the Day of Resurrection.'\"",
+        "heading": "Chapter: The tribulation of Dajjal, the emergence of 'Esa bin Maryam and the emergence of Gog and Magog",
+        "narrator": "It was narrated that Fatimah bint Qais said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4074",
+      "inBookRef": "Book 36, Hadith 149",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49356,
+      "hadithNumber": "4075",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا يَحْيَى بْنُ حَمْزَةَ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ يَزِيدَ بْنِ جَابِرٍ، حَدَّثَنِي عَبْدُ الرَّحْمَنِ بْنُ جُبَيْرِ بْنِ نُفَيْرٍ، حَدَّثَنِي أَبِي أَنَّهُ، سَمِعَ النَّوَّاسَ بْنَ سَمْعَانَ الْكِلاَبِيَّ، يَقُولُ ذَكَرَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ الدَّجَّالَ الْغَدَاةَ فَخَفَضَ فِيهِ وَرَفَعَ حَتَّى ظَنَنَّا أَنَّهُ فِي طَائِفَةِ النَّخْلِ فَلَمَّا رُحْنَا إِلَى رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ عَرَفَ ذَلِكَ فِينَا فَقَالَ ‏\"‏ مَا شَأْنُكُمْ ‏\"‏ ‏.‏ فَقُلْنَا يَا رَسُولَ اللَّهِ ذَكَرْتَ الدَّجَّالَ الْغَدَاةَ فَخَفَضْتَ فِيهِ ثُمَّ رَفَعْتَ حَتَّى ظَنَنَّا أَنَّهُ فِي طَائِفَةِ النَّخْلِ ‏.‏ قَالَ ‏ \"‏ غَيْرُ الدَّجَّالِ أَخْوَفُنِي عَلَيْكُمْ إِنْ يَخْرُجْ وَأَنَا فِيكُمْ فَأَنَا حَجِيجُهُ دُونَكُمْ وَإِنْ يَخْرُجْ وَلَسْتُ فِيكُمْ فَامْرُؤٌ حَجِيجُ نَفْسِهِ وَاللَّهُ خَلِيفَتِي عَلَى كُلِّ مُسْلِمٍ إِنَّهُ شَابٌّ قَطَطٌ عَيْنُهُ قَائِمَةٌ كَأَنِّي أُشَبِّهُهُ بِعَبْدِ الْعُزَّى بْنِ قَطَنٍ فَمَنْ رَآهُ مِنْكُمْ فَلْيَقْرَأْ عَلَيْهِ فَوَاتِحَ سُورَةِ الْكَهْفِ إِنَّهُ يَخْرُجُ مِنْ خَلَّةٍ بَيْنَ الشَّامِ وَالْعِرَاقِ فَعَاثَ يَمِينًا وَعَاثَ شِمَالاً يَا عِبَادَ اللَّهِ اثْبُتُوا ‏\"‏ ‏.‏ قُلْنَا يَا رَسُولَ اللَّهِ وَمَا لُبْثُهُ فِي الأَرْضِ قَالَ ‏\"‏ أَرْبَعُونَ يَوْمًا يَوْمٌ كَسَنَةٍ وَيَوْمٌ كَشَهْرٍ وَيَوْمٌ كَجُمُعَةٍ وَسَائِرُ أَيَّامِهِ كَأَيَّامِكُمْ ‏\"‏ ‏.‏ قُلْنَا يَا رَسُولَ اللَّهِ فَذَلِكَ الْيَوْمُ الَّذِي كَسَنَةٍ تَكْفِينَا فِيهِ صَلاَةُ يَوْمٍ قَالَ ‏\"‏ فَاقْدُرُوا لَهُ قَدْرًا ‏\"‏ ‏.‏ قَالَ قُلْنَا فَمَا إِسْرَاعُهُ فِي الأَرْضِ قَالَ ‏\"‏ كَالْغَيْثِ اشْتَدَّ بِهِ الرِّيحُ ‏\"‏ ‏.‏ قَالَ ‏\"‏ فَيَأْتِي الْقَوْمَ فَيَدْعُوهُمْ فَيَسْتَجِيبُونَ لَهُ وَيُؤْمِنُونَ بِهِ فَيَأْمُرُ السَّمَاءَ أَنْ تُمْطِرَ فَتُمْطِرَ وَيَأْمُرُ الأَرْضَ أَنْ تُنْبِتَ فَتُنْبِتَ وَتَرُوحُ عَلَيْهِمْ سَارِحَتُهُمْ أَطْوَلَ مَا كَانَتْ ذُرًى وَأَسْبَغَهُ ضُرُوعًا وَأَمَدَّهُ خَوَاصِرَ ثُمَّ يَأْتِي الْقَوْمَ فَيَدْعُوهُمْ فَيَرُدُّونَ عَلَيْهِ قَوْلَهُ فَيَنْصَرِفُ عَنْهُمْ فَيُصْبِحُونَ مُمْحِلِينَ مَا بِأَيْدِيهِمْ شَىْءٌ ثُمَّ يَمُرُّ بِالْخَرِبَةِ فَيَقُولُ لَهَا أَخْرِجِي كُنُوزَكِ فَيَنْطَلِقُ فَتَتْبَعُهُ كُنُوزُهَا كَيَعَاسِيبِ النَّحْلِ ثُمَّ يَدْعُو رَجُلاً مُمْتَلِئًا شَبَابًا فَيَضْرِبُهُ بِالسَّيْفِ ضَرْبَةً فَيَقْطَعُهُ جِزْلَتَيْنِ رَمْيَةَ الْغَرَضِ ثُمَّ يَدْعُوهُ فَيُقْبِلُ يَتَهَلَّلُ وَجْهُهُ يَضْحَكُ فَبَيْنَمَا هُمْ كَذَلِكَ إِذْ بَعَثَ اللَّهُ عِيسَى ابْنَ مَرْيَمَ فَيَنْزِلُ عِنْدَ الْمَنَارَةِ الْبَيْضَاءِ شَرْقِيَّ دِمَشْقَ بَيْنَ مَهْرُودَتَيْنِ وَاضِعًا كَفَّيْهِ عَلَى أَجْنِحَةِ مَلَكَيْنِ إِذَا طَأْطَأَ رَأْسَهُ قَطَرَ وَإِذَا رَفَعَهُ يَنْحَدِرُ مِنْهُ جُمَانٌ كَاللُّؤْلُؤِ وَلاَ يَحِلُّ لِكَافِرٍ أَنْ يَجِدَ رِيِحَ نَفَسِهِ إِلاَّ مَاتَ وَنَفَسُهُ يَنْتَهِي حَيْثُ يَنْتَهِي طَرْفُهُ فَيَنْطَلِقُ حَتَّى يُدْرِكَهُ عِنْدَ بَابِ لُدٍّ فَيَقْتُلُهُ ثُمَّ يَأْتِي نَبِيُّ اللَّهِ عِيسَى قَوْمًا قَدْ عَصَمَهُمُ اللَّهُ فَيَمْسَحُ وُجُوهَهُمْ وَيُحَدِّثُهُمْ بِدَرَجَاتِهِمْ فِي الْجَنَّةِ فَبَيْنَمَا هُمْ كَذَلِكَ إِذْ أَوْحَى اللَّهُ إِلَيْهِ يَا عِيسَى إِنِّي قَدْ أَخْرَجْتُ عِبَادًا لِي لاَ يَدَانِ لأَحَدٍ بِقِتَالِهِمْ وَأَحْرِزْ عِبَادِي إِلَى الطُّورِ ‏.‏ وَيَبْعَثُ اللَّهُ يَأْجُوجَ وَمَأْجُوجَ وَهُمْ كَمَا قَالَ اللَّهُ مِنْ كُلِّ حَدَبٍ يَنْسِلُونَ فَيَمُرُّ أَوَائِلُهُمْ عَلَى بُحَيْرَةِ الطَّبَرِيَّةِ فَيَشْرَبُونَ مَا فِيهَا ثُمَّ يَمُرُّ آخِرُهُمْ فَيَقُولُونَ لَقَدْ كَانَ فِي هَذَا مَاءٌ مَرَّةً وَيَحْضُرُ نَبِيُّ اللَّهِ عِيسَى وَأَصْحَابُهُ حَتَّى يَكُونَ رَأْسُ الثَّوْرِ لأَحَدِهِمْ خَيْرًا مِنْ مِائَةِ دِينَارٍ لأَحَدِكُمُ الْيَوْمَ فَيَرْغَبُ نَبِيُّ اللَّهِ عِيسَى وَأَصْحَابُهُ إِلَى اللَّهِ فَيُرْسِلُ اللَّهُ عَلَيْهِمُ النَّغَفَ فِي رِقَابِهِمْ فَيُصْبِحُونَ فَرْسَى كَمَوْتِ نَفْسٍ وَاحِدَةٍ ‏.‏ وَيَهْبِطُ نَبِيُّ اللَّهِ عِيسَى وَأَصْحَابُهُ فَلاَ يَجِدُونَ مَوْضِعَ شِبْرٍ إِلاَّ قَدْ مَلأَهُ زَهَمُهُمْ وَنَتْنُهُمْ وَدِمَاؤُهُمْ فَيَرْغَبُونَ إِلَى اللَّهِ سُبْحَانَهُ فَيُرْسِلُ عَلَيْهِمْ طَيْرًا كَأَعْنَاقِ الْبُخْتِ فَتَحْمِلُهُمْ فَتَطْرَحُهُمْ حَيْثُ شَاءَ اللَّهُ ثُمَّ يُرْسِلُ اللَّهُ عَلَيْهِمْ مَطَرًا لاَ يُكِنُّ مِنْهُ بَيْتُ مَدَرٍ وَلاَ وَبَرٍ فَيَغْسِلُهُ حَتَّى يَتْرُكَهُ كَالزَّلَقَةِ ثُمَّ يُقَالُ لِلأَرْضِ أَنْبِتِي ثَمَرَتَكِ وَرُدِّي بَرَكَتَكِ فَيَوْمَئِذٍ تَأْكُلُ الْعِصَابَةُ مِنَ الرُّمَّانَةِ فَتُشْبِعُهُمْ وَيَسْتَظِلُّونَ بِقِحْفِهَا وَيُبَارِكُ اللَّهُ فِي الرِّسْلِ حَتَّى إِنَّ اللِّقْحَةَ مِنَ الإِبِلِ تَكْفِي الْفِئَامَ مِنَ النَّاسِ وَاللِّقْحَةَ مِنَ الْبَقَرِ تَكْفِي الْقَبِيلَةَ وَاللِّقْحَةَ مِنَ الْغَنَمِ تَكْفِي الْفَخِذَ ‏.‏ فَبَيْنَمَا هُمْ كَذَلِكَ إِذْ بَعَثَ اللَّهُ عَلَيْهِمْ رِيحًا طَيِّبَةً فَتَأْخُذُ تَحْتَ آبَاطِهِمْ فَتَقْبِضُ رُوحَ كُلِّ مُسْلِمٍ وَيَبْقَى سَائِرُ النَّاسِ يَتَهَارَجُونَ كَمَا تَتَهَارَجُ الْحُمُرُ فَعَلَيْهِمْ تَقُومُ السَّاعَةُ ‏\"‏ ‏.‏",
+        "heading": "باب فِتْنَةِ الدَّجَّالِ وَخُرُوجِ عِيسَى ابْنِ مَرْيَمَ وَخُرُوجِ يَأْجُوجَ وَمَأْجُوجَ ‏"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah (ﷺ) mentioned Dajjal, one morning, as something despised but also alarming, until we thought that he was in the stand of date-palm trees. When we came to the Messenger of Allah (ﷺ) in the evening, he saw that (fear) in us, and said: 'What is the matter with you?' We said: 'O Messenger of Allah, you mentioned Dajjal this morning, and you spoke of him as something despised but also alarming, until we thought that he was in the stand of date-palm trees.' He said: 'There are things that I fear more for you than the Dajjal. If he appears while I am among you, I will contend with him on your behalf, and if he appears when I am not among you, then each man must fend for himself, and Allah will take care of every Muslim on my behalf. He (Dajjal) will be a young man with curly hair and a protuberant eye; I liken him to 'Abdul-'Uzza bin Qatan. Whoever among you sees him, let him recite the first Verses of Surat Al-Kahf over him. He will emerge from Khallah, between Sham and Iraq, and will wreak havoc right and left. O slaves of Allah, remain steadfast.' We said: 'O Messenger of Allah, how long will he stay on earth?' He said: 'Forty days, one day like a year, one day like a month, one day like a week, and the rest of his days like your days.' We said: 'O Messenger of Allah, on that day which is like a year, will the prayers of one day suffice us?' He said: 'Make an estimate of time (and then observe prayer).' We said: 'How fast will he move through the earth?' He said: 'Like a rain cloud driving by the wind.' He said: 'He will come to some people and call them, and they will respond and believe in him. Then he will command the sky to rain and it will rain, and he will command the earth to produce vegetation and it will do so, and their flocks will come back in the evening with their humps taller, their udders fuller and their flanks fatter than they have ever been. Then he will come to some (other) people and call them, and they will reject him, so he will turn away from them and they will suffer drought and be left with nothing. Then he will pass through the wasteland and will say: \"Bring forth your treasures,\" then go away, and its treasures will follow him like a swarm of bees. Then he will call a man brimming with youth and will strike him with a sword and cut him in two. He will put the two pieces as far apart as the distance between an archer and his target. Then he will call him and he will come with his face shining, laughing. While they are like that, Allah will send 'Eisa bin Maryam, who will come down at the white minaret in the east of Damascus, wearing two Mahrud[garment dyed with Wars and then Saffron], resting his hands on the wings of two angels. When he lowers his head, beads of perspiration will fall from it. Every disbeliever who smells the fragrance of his breath will die, and his breath will reach as far as his eye can see. Then he will set out and catch up with him (the Dajjal) at the gate of Ludd, and will kill him. Then the Prophet of Allah 'Eisa will come to some people whom Allah has protected, and he will wipe their faces and tell them of their status in Paradise. While they are like that, Allah will reveal to him: \"O 'Eisa, I have brought forth some of My slaves whom no one will be able to kill, so take My slaves to Tur in safety.\" Then Gog and Magog will emerge and they will, as Allah describes, \"swoop down from every mound.\"[21:96] The first of them will pass by lake Tiberias and drink from it, then the last of them will pass by it and will say: \"There was water here once.\" The Prophet of Allah, 'Eisa and his companions will be besieged there until the head of an ox would be dearer to any one of them than one hundred Dinar are to any one of you today. Then, the Prophet of Allah, 'Eisa and his companions will supplicate Allah. Then Allah will send a worm in their necks and the next morning they will all die as one. The Prophet of Allah 'Eisa and his companions will come down and they will not find even the space of a hand span that is free of their stink, stench and blood. They will pray to Allah, and He will send birds with necks like the necks of Bactrian camels, which will pick them up and throw them wherever Allah wills. Then Allah will send rain which will not leave any house of clay or hair, and it will wash the earth until it leaves it like a mirror (or a smooth rock). Then it will be said to the earth: \"Bring forth your fruits and bring back your blessing.\" On that day a group of people will eat from a (single) pomegranate and it will suffice them, and they will seek shelter beneath its skin. Allah will bless a milch- camel so that it will be sufficient for a large number of people, and a milch-cow will be sufficient for a whole tribe and a milch-ewe will be sufficient for a whole clan. While they are like that, Allah will send a pleasant wind which will seize them beneath their armpits and will take the soul of every Muslim, leaving the rest of the people fornicating like donkeys, and upon them will come the Hour.'\"",
+        "heading": "Chapter: The tribulation of Dajjal, the emergence of 'Esa bin Maryam and the emergence of Gog and Magog",
+        "narrator": "Nawwas bin Sam'an Al-Kilabi said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4075",
+      "inBookRef": "Book 36, Hadith 150",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49357,
+      "hadithNumber": "4076",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا يَحْيَى بْنُ حَمْزَةَ، حَدَّثَنَا ابْنُ جَابِرٍ، عَنْ يَحْيَى بْنِ جَابِرٍ الطَّائِيِّ، حَدَّثَنِي عَبْدُ الرَّحْمَنِ بْنُ جُبَيْرِ بْنِ نُفَيْرٍ، عَنْ أَبِيهِ، أَنَّهُ سَمِعَ النَّوَّاسَ بْنَ سَمْعَانَ، يَقُولُ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ سَيُوقِدُ الْمُسْلِمُونَ مِنْ قِسِيِّ يَأْجُوجَ وَمَأْجُوجَ وَنُشَّابِهِمْ وَأَتْرِسَتِهِمْ سَبْعَ سِنِينَ ‏\"‏ ‏.‏",
+        "heading": "باب فِتْنَةِ الدَّجَّالِ وَخُرُوجِ عِيسَى ابْنِ مَرْيَمَ وَخُرُوجِ يَأْجُوجَ وَمَأْجُوجَ ‏"
+      },
+      "english": {
+        "hadith": "\"The Muslims will use the bows, arrows and shields of Gog and Magog as firewood, for seven years.'\"",
+        "heading": "Chapter: The tribulation of Dajjal, the emergence of 'Esa bin Maryam and the emergence of Gog and Magog",
+        "narrator": "It was narrated from Nawwas bin Sam'an that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4076",
+      "inBookRef": "Book 36, Hadith 151",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49358,
+      "hadithNumber": "4077",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ الْمُحَارِبِيُّ، عَنْ إِسْمَاعِيلَ بْنِ رَافِعٍ أَبِي رَافِعٍ، عَنْ أَبِي زُرْعَةَ السَّيْبَانِيِّ، يَحْيَى بْنِ أَبِي عَمْرٍو عَنْ أَبِي أُمَامَةَ الْبَاهِلِيِّ، قَالَ خَطَبَنَا رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ فَكَانَ أَكْثَرُ خُطْبَتِهِ حَدِيثًا حَدَّثَنَاهُ عَنِ الدَّجَّالِ وَحَذَّرَنَاهُ فَكَانَ مِنْ قَوْلِهِ أَنْ قَالَ ‏\"‏ إِنَّهُ لَمْ تَكُنْ فِتْنَةٌ فِي الأَرْضِ مُنْذُ ذَرَأَ اللَّهُ ذُرِّيَّةَ آدَمَ أَعْظَمَ مِنْ فِتْنَةِ الدَّجَّالِ وَإِنَّ اللَّهَ لَمْ يَبْعَثْ نَبِيًّا إِلاَّ حَذَّرَ أُمَّتَهُ الدَّجَّالَ وَأَنَا آخِرُ الأَنْبِيَاءِ وَأَنْتُمْ آخِرُ الأُمَمِ وَهُوَ خَارِجٌ فِيكُمْ لاَ مَحَالَةَ وَإِنْ يَخْرُجْ وَأَنَا بَيْنَ ظَهْرَانَيْكُمْ فَأَنَا حَجِيجٌ لِكُلِّ مُسْلِمٍ وَإِنْ يَخْرُجْ مِنْ بَعْدِي فَكُلُّ امْرِئٍ حَجِيجُ نَفْسِهِ وَاللَّهُ خَلِيفَتِي عَلَى كُلِّ مُسْلِمٍ وَإِنَّهُ يَخْرُجُ مِنْ خَلَّةٍ بَيْنَ الشَّامِ وَالْعِرَاقِ فَيَعِيثُ يَمِينًا وَيَعِيثُ شِمَالاً ‏.‏ يَا عِبَادَ اللَّهِ أَيُّهَا النَّاسُ فَاثْبُتُوا فَإِنِّي سَأَصِفُهُ لَكُمْ صِفَةً لَمْ يَصِفْهَا إِيَّاهُ نَبِيٌّ قَبْلِي إِنَّهُ يَبْدَأُ فَيَقُولُ أَنَا نَبِيٌّ وَلاَ نَبِيَّ بَعْدِي ثُمَّ يُثَنِّي فَيَقُولُ أَنَا رَبُّكُمْ ‏.‏ وَلاَ تَرَوْنَ رَبَّكُمْ حَتَّى تَمُوتُوا وَإِنَّهُ أَعْوَرُ وَإِنَّ رَبَّكُمْ لَيْسَ بِأَعْوَرَ وَإِنَّهُ مَكْتُوبٌ بَيْنَ عَيْنَيْهِ كَافِرٌ يَقْرَؤُهُ كُلُّ مُؤْمِنٍ كَاتِبٍ أَوْ غَيْرِ كَاتِبٍ وَإِنَّ مِنْ فِتْنَتِهِ أَنَّ مَعَهُ جَنَّةً وَنَارًا فَنَارُهُ جَنَّةٌ وَجَنَّتُهُ نَارٌ فَمَنِ ابْتُلِيَ بِنَارِهِ فَلْيَسْتَغِثْ بِاللَّهِ وَلْيَقْرَأْ فَوَاتِحَ الْكَهْفِ فَتَكُونَ عَلَيْهِ بَرْدًا وَسَلاَمًا كَمَا كَانَتِ النَّارُ عَلَى إِبْرَاهِيمَ وَإِنَّ مِنْ فِتْنَتِهِ أَنْ يَقُولَ لأَعْرَابِيٍّ أَرَأَيْتَ إِنْ بَعَثْتُ لَكَ أَبَاكَ وَأُمَّكَ أَتَشْهَدُ أَنِّي رَبُّكَ فَيَقُولُ نَعَمْ ‏.‏ فَيَتَمَثَّلُ لَهُ شَيْطَانَانِ فِي صُورَةِ أَبِيهِ وَأُمِّهِ فَيَقُولاَنِ يَا بُنَىَّ اتَّبِعْهُ فَإِنَّهُ رَبُّكَ ‏.‏ وَإِنَّ مِنْ فِتْنَتِهِ أَنْ يُسَلَّطَ عَلَى نَفْسٍ وَاحِدَةٍ فَيَقْتُلَهَا وَيَنْشُرَهَا بِالْمِنْشَارِ حَتَّى يُلْقَى شِقَّتَيْنِ ثُمَّ يَقُولُ انْظُرُوا إِلَى عَبْدِي هَذَا فَإِنِّي أَبْعَثُهُ الآنَ ثُمَّ يَزْعُمُ أَنَّ لَهُ رَبًّا غَيْرِي ‏.‏ فَيَبْعَثُهُ اللَّهُ وَيَقُولُ لَهُ الْخَبِيثُ مَنْ رَبُّكَ فَيَقُولُ رَبِّيَ اللَّهُ وَأَنْتَ عَدُوُّ اللَّهِ أَنْتَ الدَّجَّالُ وَاللَّهِ مَا كُنْتُ بَعْدُ أَشَدَّ بَصِيرَةً بِكَ مِنِّي الْيَوْمَ ‏\"‏ ‏.‏ قَالَ أَبُو الْحَسَنِ الطَّنَافِسِيُّ فَحَدَّثَنَا الْمُحَارِبِيُّ حَدَّثَنَا عُبَيْدُ اللَّهِ بْنُ الْوَلِيدِ الْوَصَّافِيُّ عَنْ عَطِيَّةَ عَنْ أَبِي سَعِيدٍ قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ ذَلِكَ الرَّجُلُ أَرْفَعُ أُمَّتِي دَرَجَةً فِي الْجَنَّةِ ‏\"‏ ‏.‏ قَالَ قَالَ أَبُو سَعِيدٍ وَاللَّهِ مَا كُنَّا نُرَى ذَلِكَ الرَّجُلَ إِلاَّ عُمَرَ بْنَ الْخَطَّابِ حَتَّى مَضَى لِسَبِيلِهِ ‏.‏ قَالَ الْمُحَارِبِيُّ ثُمَّ رَجَعْنَا إِلَى حَدِيثِ أَبِي رَافِعٍ قَالَ ‏\"‏ وَإِنَّ مِنْ فِتْنَتِهِ أَنْ يَأْمُرَ السَّمَاءَ أَنْ تُمْطِرَ فَتُمْطِرَ وَيَأْمُرَ الأَرْضَ أَنْ تُنْبِتَ فَتُنْبِتَ وَإِنَّ مِنْ فِتْنَتِهِ أَنْ يَمُرَّ بِالْحَىِّ فَيُكَذِّبُونَهُ فَلاَ تَبْقَى لَهُمْ سَائِمَةٌ إِلاَّ هَلَكَتْ وَإِنَّ مِنْ فِتْنَتِهِ أَنْ يَمُرَّ بِالْحَىِّ فَيُصَدِّقُونَهُ فَيَأْمُرَ السَّمَاءَ أَنْ تُمْطِرَ فَتُمْطِرَ وَيَأْمُرَ الأَرْضَ أَنْ تُنْبِتَ فَتُنْبِتَ حَتَّى تَرُوحَ مَوَاشِيهِمْ مِنْ يَوْمِهِمْ ذَلِكَ أَسْمَنَ مَا كَانَتْ وَأَعْظَمَهُ وَأَمَدَّهُ خَوَاصِرَ وَأَدَرَّهُ ضُرُوعًا وَإِنَّهُ لاَ يَبْقَى شَىْءٌ مِنَ الأَرْضِ إِلاَّ وَطِئَهُ وَظَهَرَ عَلَيْهِ إِلاَّ مَكَّةَ وَالْمَدِينَةَ لاَ يَأْتِيهِمَا مِنْ نَقْبٍ مِنْ نِقَابِهِمَا إِلاَّ لَقِيَتْهُ الْمَلاَئِكَةُ بِالسُّيُوفِ صَلْتَةً حَتَّى يَنْزِلَ عِنْدَ الظُّرَيْبِ الأَحْمَرِ عِنْدَ مُنْقَطَعِ السَّبَخَةِ فَتَرْجُفُ الْمَدِينَةُ بِأَهْلِهَا ثَلاَثَ رَجَفَاتٍ فَلاَ يَبْقَى مُنَافِقٌ وَلاَ مُنَافِقَةٌ إِلاَّ خَرَجَ إِلَيْهِ فَتَنْفِي الْخَبَثَ مِنْهَا كَمَا يَنْفِي الْكِيرُ خَبَثَ الْحَدِيدِ وَيُدْعَى ذَلِكَ الْيَوْمُ يَوْمَ الْخَلاَصِ ‏\"‏ ‏.‏ فَقَالَتْ أُمُّ شَرِيكٍ بِنْتُ أَبِي الْعُكَرِ يَا رَسُولَ اللَّهِ فَأَيْنَ الْعَرَبُ يَوْمَئِذٍ قَالَ ‏\"‏ هُمْ يَوْمَئِذٍ قَلِيلٌ وَجُلُّهُمْ بِبَيْتِ الْمَقْدِسِ وَإِمَامُهُمْ رَجُلٌ صَالِحٌ فَبَيْنَمَا إِمَامُهُمْ قَدْ تَقَدَّمَ يُصَلِّي بِهِمُ الصُّبْحَ إِذْ نَزَلَ عَلَيْهِمْ عِيسَى ابْنُ مَرْيَمَ الصُّبْحَ فَرَجَعَ ذَلِكَ الإِمَامُ يَنْكُصُ يَمْشِي الْقَهْقَرَى لِيَتَقَدَّمَ عِيسَى يُصَلِّي بِالنَّاسِ فَيَضَعُ عِيسَى يَدَهُ بَيْنَ كَتِفَيْهِ ثُمَّ يَقُولُ لَهُ تَقَدَّمْ فَصَلِّ فَإِنَّهَا لَكَ أُقِيمَتْ ‏.‏ فَيُصَلِّي بِهِمْ إِمَامُهُمْ فَإِذَا انْصَرَفَ قَالَ عِيسَى عَلَيْهِ السَّلاَمُ افْتَحُوا الْبَابَ ‏.‏ فَيُفْتَحُ وَوَرَاءَهُ الدَّجَّالُ مَعَهُ سَبْعُونَ أَلْفِ يَهُودِيٍّ كُلُّهُمْ ذُو سَيْفٍ مُحَلًّى وَسَاجٍ فَإِذَا نَظَرَ إِلَيْهِ الدَّجَّالُ ذَابَ كَمَا يَذُوبُ الْمِلْحُ فِي الْمَاءِ وَيَنْطَلِقُ هَارِبًا وَيَقُولُ عِيسَى عَلَيْهِ السَّلاَمُ إِنَّ لِي فِيكَ ضَرْبَةً لَنْ تَسْبِقَنِي بِهَا ‏.‏ فَيُدْرِكُهُ عِنْدَ بَابِ اللُّدِّ الشَّرْقِيِّ فَيَقْتُلُهُ فَيَهْزِمُ اللَّهُ الْيَهُودَ فَلاَ يَبْقَى شَىْءٌ مِمَّا خَلَقَ اللَّهُ يَتَوَارَى بِهِ يَهُودِيٌّ إِلاَّ أَنْطَقَ اللَّهُ ذَلِكَ الشَّىْءَ لاَ حَجَرَ وَلاَ شَجَرَ وَلاَ حَائِطَ وَلاَ دَابَّةَ - إِلاَّ الْغَرْقَدَةَ فَإِنَّهَا مِنْ شَجَرِهِمْ لاَ تَنْطِقُ - إِلاَّ قَالَ يَا عَبْدَ اللَّهِ الْمُسْلِمَ هَذَا يَهُودِيٌّ فَتَعَالَ اقْتُلْهُ ‏\"‏ ‏.‏ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏\"‏ وَإِنَّ أَيَّامَهُ أَرْبَعُونَ سَنَةً السَّنَةُ كَنِصْفِ السَّنَةِ وَالسَّنَةُ كَالشَّهْرِ وَالشَّهْرُ كَالْجُمُعَةِ وَآخِرُ أَيَّامِهِ كَالشَّرَرَةِ يُصْبِحُ أَحَدُكُمْ عَلَى بَابِ الْمَدِينَةِ فَلاَ يَبْلُغُ بَابَهَا الآخَرَ حَتَّى يُمْسِيَ ‏\"‏ ‏.‏ فَقِيلَ لَهُ يَا رَسُولَ اللَّهِ كَيْفَ نُصَلِّي فِي تِلْكَ الأَيَّامِ الْقِصَارِ قَالَ ‏\"‏ تَقْدُرُونَ فِيهَا الصَّلاَةَ كَمَا تَقْدُرُونَهَا فِي هَذِهِ الأَيَّامِ الطِّوَالِ ثُمَّ صَلُّوا ‏\"‏ ‏.‏ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏\"‏ فَيَكُونُ عِيسَى ابْنُ مَرْيَمَ عَلَيْهِ السَّلاَمُ فِي أُمَّتِي حَكَمًا عَدْلاً وَإِمَامًا مُقْسِطًا يَدُقُّ الصَّلِيبَ وَيَذْبَحُ الْخِنْزِيرَ وَيَضَعُ الْجِزْيَةَ وَيَتْرُكُ الصَّدَقَةَ فَلاَ يُسْعَى عَلَى شَاةٍ وَلاَ بَعِيرٍ وَتُرْفَعُ الشَّحْنَاءُ وَالتَّبَاغُضُ وَتُنْزَعُ حُمَةُ كُلِّ ذَاتِ حُمَةٍ حَتَّى يُدْخِلَ الْوَلِيدُ يَدَهُ فِي فِي الْحَيَّةِ فَلاَ تَضُرَّهُ وَتُفِرُّ الْوَلِيدَةُ الأَسَدَ فَلاَ يَضُرُّهَا وَيَكُونُ الذِّئْبُ فِي الْغَنَمِ كَأَنَّهُ كَلْبُهَا وَتُمْلأُ الأَرْضُ مِنَ السِّلْمِ كَمَا يُمْلأُ الإِنَاءُ مِنَ الْمَاءِ وَتَكُونُ الْكَلِمَةُ وَاحِدَةً فَلاَ يُعْبَدُ إِلاَّ اللَّهُ وَتَضَعُ الْحَرْبُ أَوْزَارَهَا وَتُسْلَبُ قُرَيْشٌ مُلْكَهَا وَتَكُونُ الأَرْضُ كَفَاثُورِ الْفِضَّةِ تُنْبِتُ نَبَاتَهَا بِعَهْدِ آدَمَ حَتَّى يَجْتَمِعَ النَّفَرُ عَلَى الْقِطْفِ مِنَ الْعِنَبِ فَيُشْبِعَهُمْ وَيَجْتَمِعَ النَّفَرُ عَلَى الرُّمَّانَةِ فَتُشْبِعَهُمْ وَيَكُونَ الثَّوْرُ بِكَذَا وَكَذَا مِنَ الْمَالِ وَتَكُونَ الْفَرَسُ بِالدُّرَيْهِمَاتِ ‏\"‏ ‏.‏ قَالُوا يَا رَسُولَ اللَّهِ وَمَا يُرْخِصُ الْفَرَسَ قَالَ ‏\"‏ لاَ تُرْكَبُ لِحَرْبٍ أَبَدًا ‏\"‏ ‏.‏ قِيلَ لَهُ فَمَا يُغْلِي الثَّوْرَ قَالَ ‏\"‏ تُحْرَثُ الأَرْضُ كُلُّهَا وَإِنَّ قَبْلَ خُرُوجِ الدَّجَّالِ ثَلاَثَ سَنَوَاتٍ شِدَادٍ يُصِيبُ النَّاسَ فِيهَا جُوعٌ شَدِيدٌ يَأْمُرُ اللَّهُ السَّمَاءَ فِي السَّنَةِ الأُولَى أَنْ تَحْبِسَ ثُلُثَ مَطَرِهَا وَيَأْمُرُ الأَرْضَ فَتَحْبِسُ ثُلُثَ نَبَاتِهَا ثُمَّ يَأْمُرُ السَّمَاءَ فِي السَّنَةِ الثَّانِيَةِ فَتَحْبِسُ ثُلُثَىْ مَطَرِهَا وَيَأْمُرُ الأَرْضَ فَتَحْبِسُ ثُلُثَىْ نَبَاتِهَا ثُمَّ يَأْمُرُ اللَّهُ السَّمَاءَ فِي السَّنَةِ الثَّالِثَةِ فَتَحْبِسُ مَطَرَهَا كُلَّهُ فَلاَ تَقْطُرُ قَطْرَةٌ وَيَأْمُرُ الأَرْضَ فَتَحْبِسُ نَبَاتَهَا كُلَّهُ فَلاَ تُنْبِتُ خَضْرَاءَ فَلاَ تَبْقَى ذَاتُ ظِلْفٍ إِلاَّ هَلَكَتْ إِلاَّ مَا شَاءَ اللَّهُ ‏\"‏ ‏.‏ قِيلَ فَمَا يُعِيشُ النَّاسَ فِي ذَلِكَ الزَّمَانِ قَالَ ‏\"‏ التَّهْلِيلُ وَالتَّكْبِيرُ وَالتَّسْبِيحُ وَالتَّحْمِيدُ وَيُجْرَى ذَلِكَ عَلَيْهِمْ مَجْرَى الطَّعَامِ ‏\" ‏ ‏.‏ قَالَ أَبُو عَبْدِ اللَّهِ سَمِعْتُ أَبَا الْحَسَنِ الطَّنَافِسِيَّ يَقُولُ سَمِعْتُ عَبْدَ الرَّحْمَنِ الْمُحَارِبِيَّ يَقُولُ يَنْبَغِي أَنْ يُدْفَعَ هَذَا الْحَدِيثُ إِلَى الْمُؤَدِّبِ حَتَّى يُعَلِّمَهُ الصِّبْيَانَ فِي الْكُتَّابِ ‏.‏",
+        "heading": "باب فِتْنَةِ الدَّجَّالِ وَخُرُوجِ عِيسَى ابْنِ مَرْيَمَ وَخُرُوجِ يَأْجُوجَ وَمَأْجُوجَ ‏"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah (ﷺ) addressed us, and most of his speech had to do with telling us about Dajjal. He warned about him, and among the things he said was: 'There will not be any tribulation on earth, since the time Allah created the offspring of Adam, that will be greater than the tribulation of Dajjal. Allah has not sent any Prophet but he warned his nation about Dajjal. I am the last of the Prophets, and you are the last of the nations. He will undoubtedly appear among you. If he appears while I am among you, I will contend with him on behalf of every Muslim, and if he appears while I am not among you, then each man must fend for himself and Allah will take care of every Muslim on my behalf. He will emerge from Al-Khallah, between Sham and Iraq, and will wreak havoc right and left. O slaves of Allah, remain steadfast. I will describe him to you in a manner in which none of the Prophets has described him before me. He will start by saying \"I am a Prophet,\" and there is no Prophet after me. Then a second time he will say: \"I am your Lord.\" But you will not see your Lord until you die. He is one-eyed, and your Lord is not one-eyed, and written between his eyes is Kafir. Every believer will read it, whether he is literate or illiterate. Part of his Fitnah will be that he will have with him Paradise and Hell, but his Hell will be a Paradise and his Paradise a Hell. Whoever is tested with his fire (hell), let him seek the help of Allah and recite the first Verses of Al-Kahf, then it will be cool and safe for him, as the fire was for Ibrahim. Part of his Fitnah will be that he will say to a Bedouin: \"What do you think, if I resurrect your father and mother for you, will you bear witness that I am your Lord?\" He will say: \"Yes.\" Then two devils will appear to him in the form of his father and mother and will say: \"O my son, follow him, for he is your Lord.\" And part of his Fitnah will be that he will overpower a single soul and kill him, then he will cut him with a saw until he falls in two pieces. Then he will say: \"Look at this slave of mine; I will resurrect him now, then he will claim that he has a Lord other than me.\" Then Allah will resurrect him and the evil one will say to him: \"Who is your Lord?\" and he will say: \"Allah is my Lord, and you are the enemy of Allah, you are Dajjal. By Allah, I have never had more insight about you than I have today.\" (An addition) Abul-Hasan Tanafisi said: \"Muharibi told us: 'Ubaidullah bin al-Walid Al-Wassafi told us, from 'Atiyyah, that Abu Sa'eed said: \"The Messenger of Allah (ﷺ) said: 'That man will be the highest in status in my nation in Paradise'\" - He said: \"Abu Sa'eed said: 'By Allah, we did not think that man would be anyone other than 'Umar bin Khattab, until he passed away. - Muharibi said: \"Then we went back to the narration of Abu Rafi'.\" He said: - 'Part of his Fitnah will be that he will command the sky to rain, and it will rain, and he will command the earth to bring forth vegetation and it will do so. And part of his Fitnah will be that he will pass by a clan and they will disbelieve in him, so all their flocks will perish and none will be left. And part of his Fitnah will be that he will pass by a clan who will believe in him, so he will command the sky to rain, and it will rain, and he will command the earth to bring forth vegetation and it will do so, until their flocks will come back in the evening of that day, bigger and fatter than they have ever been, with their flanks stretched and their udders full of milk. There will be no part of the earth left that he does not enter and prevail over, except for Makkah and Al-Madinah, for he will not approach them on any of their mountain paths but he will be met by angels with unsheathed swords, until he will stop at the red hill at the end of the marsh. Then Al-Madinah will be shaken with its people three times, and no hypocrite, male or female, will be left, all will come out to him. Thus it will be cleansed of impurity just as the bellows cleanses the iron of dross. And that day will be called the Day of Deliverance.' \"Umm Sharik bint Abi 'akar said: 'O Messenger of Allah, where will the Arabs be that day?' He said: 'On that day they will be few, and most of them will be in Baitul-Maqdis (Jerusalem), and their leader will be a righteous man. When their leader has stepped forward to lead them in subh prayer, 'Eisa bin Maryam will come down to them. Their leader will step backwards so that 'Eisa can come forward and lead the people in prayer, but 'Eisa will place his hand between his shoulders and say to him: \"Go forward and pray, for the Iqamah was given for you.\" Then their leader will lead them in prayer. When he has finished, 'Eisa (as), will say: \"Open the gate.\" So they will open it and behind it will be Dajjal with seventy thousand Jews, each of them carrying an adorned sword and wearing a greenish cloak. When Dajjal looks at him, he will start to melt as salt melts in water. He will run away, and 'Eisa (as), will say: \"I have only one blow for you, which you will not be able to escape!\" He will catch up with him at the eastern gate of Ludd, and will kill him. Then Allah will defeat the Jews, and there will be nothing left that Allah has created which the Jews will be able to hide behind, except that Allah will cause it to speak - no stone, no tree, no wall, no animal - except for Al-Gharqad (the box-thorn), for it is one of their trees, and will not speak - except that it will say: \"O Muslim slave of Allah, here is a Jews, come and kill him!\" \"The Messenger of Allah (ﷺ) said: 'His (Dajjal's) days will number forty years: a year like half a year, a year like a month, a month like a week, and the rest of his days will be like sparks from a fire (i.e., they will pass quickly). One of you will enter the gate of Al-Madinah in the morning and not reach its other gate until evening comes.' It was said: 'O Messenger of Allah, how should we pray on those short days?' He said: 'Estimate (the times of) the prayer, as you do on these long days, then pray.' The Messenger of Allah (ﷺ) said: \"Eisa bin Maryam (as), will be a just judge and a just ruler among my nation. He will break the cross, slaughter the pigs, abolish the Jizyah and charity will be left. No one will be appointed to (collect the Zakah of) sheep and camels. Grudges and mutual hatred will disappear and the venom of every venomous creature will be removed, so that a baby boy will but his hand in a snake and it will not harm him, and a baby girl will make a lion run away, and it will not harm her; and the wolf will be among the sheep like their sheepdog. The earth will be filled with peace just as a vessel is filled with water. The people will be united and none will be worshipped except Allah. War will cease and Quraish will no longer be in power. The earth will be like a silver platter, with its vegetation growing as it did at the time of Adam, until a group of people will gather around one bunch of grapes and it will suffice them, and a group will gather around a single pomegranate and it will suffice them. An ox will be sold for such and such amount of money, and a horse will be sold for a few Dirham.' They said: 'O Messenger of Allah, why will horses be so cheap?' He said: 'They will never be ridden in war again.' It was said to him: 'Why will oxen be so expensive?' He said: 'Because all the land will be tilled. Before Dajjal appears there will be three difficult years in which the people will suffer severe famine. In the first year, Allah will command the sky to withhold one third of its rain and the earth to withhold one third of its produce. In the second year, He will command the sky to withhold two thirds of its rain and the earth to withhold two-thirds of its produce. In the third year, he will command the sky to withhold all of its rain, and not a single drop will fall, and the earth to withhold all of its produce, and nothing will grow. All cloven-hoofed animals will die, except those that Allah wills.' It was said: 'What will the people live on at that time?' He said: 'Tahlil, Takbir, Tasbih and Tahmid. That will take the place of food for them.'\" Abu 'Abdullah (Ibn Majah) said: \"I heard Abul-Hasan Tanafisi say: 'I heard 'Abdur-Rahman Al-Muharibi say: \"This Hadith should be sent to every teacher so that they can teach it to the children in the schools.\"",
+        "heading": "Chapter: The tribulation of Dajjal, the emergence of 'Esa bin Maryam and the emergence of Gog and Magog",
+        "narrator": "It was narrated that Abu Umamah Al-Bahili said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4077",
+      "inBookRef": "Book 36, Hadith 152",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49359,
+      "hadithNumber": "4078",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنِ الزُّهْرِيِّ، عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ لاَ تَقُومُ السَّاعَةُ حَتَّى يَنْزِلَ عِيسَى ابْنُ مَرْيَمَ حَكَمًا مُقْسِطًا وَإِمَامًا عَدْلاً فَيَكْسِرُ الصَّلِيبَ وَيَقْتُلُ الْخِنْزِيرَ وَيَضَعُ الْجِزْيَةَ وَيَفِيضُ الْمَالُ حَتَّى لاَ يَقْبَلَهُ أَحَدٌ ‏\"‏ ‏.‏",
+        "heading": "باب فِتْنَةِ الدَّجَّالِ وَخُرُوجِ عِيسَى ابْنِ مَرْيَمَ وَخُرُوجِ يَأْجُوجَ وَمَأْجُوجَ ‏"
+      },
+      "english": {
+        "hadith": "\"The Hour will not begin until 'Eisa bin Maryam comes down as a just judge and a just ruler. He will break the cross, kill the pigs and abolish the Jizyah, and wealth will become so abundant that no one will accept it.\"",
+        "heading": "Chapter: The tribulation of Dajjal, the emergence of 'Esa bin Maryam and the emergence of Gog and Magog",
+        "narrator": "It was narrated from Abu Hurairah that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4078",
+      "inBookRef": "Book 36, Hadith 153",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49360,
+      "hadithNumber": "4079",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا يُونُسُ بْنُ بُكَيْرٍ، عَنْ مُحَمَّدِ بْنِ إِسْحَاقَ، حَدَّثَنِي عَاصِمُ بْنُ عُمَرَ بْنِ قَتَادَةَ، عَنْ مَحْمُودِ بْنِ لَبِيدٍ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ تُفْتَحُ يَأْجُوجُ وَمَأْجُوجُ فَيَخْرُجُونَ كَمَا قَالَ اللَّهُ تَعَالَى ‏‏{وَهُمْ مِنْ كُلِّ حَدَبٍ يَنْسِلُونَ}‏ فَيَعُمُّونَ الأَرْضَ وَيَنْحَازُ مِنْهُمُ الْمُسْلِمُونَ حَتَّى تَصِيرَ بَقِيَّةُ الْمُسْلِمِينَ فِي مَدَائِنِهِمْ وَحُصُونِهِمْ وَيَضُمُّونَ إِلَيْهِمْ مَوَاشِيَهُمْ حَتَّى أَنَّهُمْ لَيَمُرُّونَ بِالنَّهَرِ فَيَشْرَبُونَهُ حَتَّى مَا يَذَرُونَ فِيهِ شَيْئًا فَيَمُرُّ آخِرُهُمْ عَلَى أَثَرِهِمْ فَيَقُولُ قَائِلُهُمْ لَقَدْ كَانَ بِهَذَا الْمَكَانِ مَرَّةً مَاءٌ وَيَظْهَرُونَ عَلَى الأَرْضِ فَيَقُولُ قَائِلُهُمْ هَؤُلاَءِ أَهْلُ الأَرْضِ قَدْ فَرَغْنَا مِنْهُمْ وَلَنُنَازِلَنَّ أَهْلَ السَّمَاءِ حَتَّى إِنَّ أَحَدَهُمْ لَيَهُزُّ حَرْبَتَهُ إِلَى السَّمَاءِ فَتَرْجِعُ مُخَضَّبَةً بِالدَّمِ فَيَقُولُونَ قَدْ قَتَلْنَا أَهْلَ السَّمَاءِ ‏.‏ فَبَيْنَمَا هُمْ كَذَلِكَ إِذْ بَعَثَ اللَّهُ دَوَابَّ كَنَغَفِ الْجَرَادِ فَتَأْخُذُ بِأَعْنَاقِهِمْ فَيَمُوتُونَ مَوْتَ الْجَرَادِ يَرْكَبُ بَعْضُهُمْ بَعْضًا فَيُصْبِحُ الْمُسْلِمُونَ لاَ يَسْمَعُونَ لَهُمْ حِسًّا فَيَقُولُونَ مَنْ رَجُلٌ يَشْرِي نَفْسَهُ وَيَنْظُرُ مَا فَعَلُوا فَيَنْزِلُ مِنْهُمْ رَجُلٌ قَدْ وَطَّنَ نَفْسَهُ عَلَى أَنْ يَقْتُلُوهُ فَيَجِدُهُمْ مَوْتَى فَيُنَادِيهِمْ أَلاَ أَبْشِرُوا فَقَدْ هَلَكَ عَدُوُّكُمْ ‏.‏ فَيَخْرُجُ النَّاسُ وَيُخْلُونَ سَبِيلَ مَوَاشِيهِمْ فَمَا يَكُونُ لَهُمْ رَعْىٌ إِلاَّ لُحُومُهُمْ فَتَشْكَرُ عَلَيْهَا كَأَحْسَنِ مَا شَكِرَتْ مِنْ نَبَاتٍ أَصَابَتْهُ قَطُّ ‏\"‏ ‏.‏",
+        "heading": "باب فِتْنَةِ الدَّجَّالِ وَخُرُوجِ عِيسَى ابْنِ مَرْيَمَ وَخُرُوجِ يَأْجُوجَ وَمَأْجُوجَ ‏"
+      },
+      "english": {
+        "hadith": "\"Gog and Magog people will be set free and they will emerge as Allah says: \"swoop(ing) down from every mound.\"[21:96] They will spread throughout the earth, and the Muslims will flee from them until the remainder of the Muslims are in their cities and fortresses, taking their flocks with them. They will pass by a river and drink from it, until they leave nothing behind, and the last of them will follow in their footsteps and one of them will say: 'There was once water in this place.' They will prevail over the earth, then their leader will say: 'These are the people of the earth, and we have finished them off. Now let us fight the people of heaven!' Then one of them will throw his spear towards the sky, and it will come back down smeared with blood. And they will say: 'We have killed the people of heaven.' While they are like that, Allah will send a worm like the worm that is found in the noses of sheep, which will penetrate their necks and they will die like locusts, one on top of another. In the morning the Muslims will not hear any sound from them, and they will say: 'Who will sell his soul for the sake of Allah and see what they are doing?' A man will go down, having prepared himself to be killed by them, and he will find them dead, so he will call out to them: 'Be of good cheer, for your enemy is dead!' Then the people will come out and let their flocks loose, but they will not have anything to graze on except their flesh, and they will become very fat as if they were grazing on the best vegetation they ever found.'\"",
+        "heading": "Chapter: The tribulation of Dajjal, the emergence of 'Esa bin Maryam and the emergence of Gog and Magog",
+        "narrator": "It was narrated from Abu Sa'eed Al-Khudri that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4079",
+      "inBookRef": "Book 36, Hadith 154",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49361,
+      "hadithNumber": "4080",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَزْهَرُ بْنُ مَرْوَانَ، حَدَّثَنَا عَبْدُ الأَعْلَى، حَدَّثَنَا سَعِيدٌ، عَنْ قَتَادَةَ، قَالَ حَدَّثَنَا أَبُو رَافِعٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِنَّ يَأْجُوجَ وَمَأْجُوجَ يَحْفِرُونَ كُلَّ يَوْمٍ حَتَّى إِذَا كَادُوا يَرَوْنَ شُعَاعَ الشَّمْسِ قَالَ الَّذِي عَلَيْهِمُ ارْجِعُوا فَسَنَحْفِرُهُ غَدًا ‏.‏ فَيُعِيدُهُ اللَّهُ أَشَدَّ مَا كَانَ حَتَّى إِذَا بَلَغَتْ مُدَّتُهُمْ وَأَرَادَ اللَّهُ أَنْ يَبْعَثَهُمْ عَلَى النَّاسِ حَفَرُوا حَتَّى إِذَا كَادُوا يَرَوْنَ شُعَاعَ الشَّمْسِ قَالَ الَّذِي عَلَيْهِمُ ارْجِعُوا فَسَتَحْفِرُونَهُ غَدًا إِنْ شَاءَ اللَّهُ تَعَالَى وَاسْتَثْنَوْا فَيَعُودُونَ إِلَيْهِ وَهُوَ كَهَيْئَتِهِ حِينَ تَرَكُوهُ فَيَحْفِرُونَهُ وَيَخْرُجُونَ عَلَى النَّاسِ فَيَنْشِفُونَ الْمَاءَ وَيَتَحَصَّنُ النَّاسُ مِنْهُمْ فِي حُصُونِهِمْ فَيَرْمُونَ بِسِهَامِهِمْ إِلَى السَّمَاءِ فَتَرْجِعُ عَلَيْهَا الدَّمُ الَّذِي اجْفَظَّ فَيَقُولُونَ قَهَرْنَا أَهْلَ الأَرْضِ وَعَلَوْنَا أَهْلَ السَّمَاءِ فَيَبْعَثُ اللَّهُ نَغَفًا فِي أَقْفَائِهِمْ فَيَقْتُلُهُمْ بِهَا ‏\"‏ ‏.‏ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏\"‏ وَالَّذِي نَفْسِي بِيَدِهِ إِنَّ دَوَابَّ الأَرْضِ لَتَسْمَنُ وَتَشْكَرُ شَكَرًا مِنْ لُحُومِهِمْ ‏\"‏ ‏.‏",
+        "heading": "باب فِتْنَةِ الدَّجَّالِ وَخُرُوجِ عِيسَى ابْنِ مَرْيَمَ وَخُرُوجِ يَأْجُوجَ وَمَأْجُوجَ ‏"
+      },
+      "english": {
+        "hadith": "\"Gog and Magog people dig every day until, when they can almost see the rays of the sun, the one in charge of them says: \"Go back and we will dig it tomorrow.\" Then Allah puts it back, stronger than it was before. (This will continue) until, when their time has come, and Allah wants to send them against the people, they will dig until they can almost see the rays of the sun, then the one who is in charge of them will say: \"Go back, and we will dig it tomorrow if Allah wills.' So they will say: \"If Allah wills.\" Then they will come back to it and it will be as they left it. So they will dig and will come out to the people, and they will drink all the water. The people will fortify themselves against them in their fortresses. They will shoot their arrows towards the sky and they will come back with blood on them, and they will say: \"We have defeated the people of earth and dominated the people of heaven.\" Then Allah will send a worm in the napes of their necks and will kill them thereby.'\" The Messenger of Allah (ﷺ) said: \"By the One in Whose Hand is my soul, the beasts of the earth will grow fat on their flesh.\"",
+        "heading": "Chapter: The tribulation of Dajjal, the emergence of 'Esa bin Maryam and the emergence of Gog and Magog",
+        "narrator": "It was narrated from Abu Hurairah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4080",
+      "inBookRef": "Book 36, Hadith 155",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49362,
+      "hadithNumber": "4081",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا يَزِيدُ بْنُ هَارُونَ، حَدَّثَنَا الْعَوَّامُ بْنُ حَوْشَبٍ، حَدَّثَنِي جَبَلَةُ بْنُ سُحَيْمٍ، عَنْ مُؤْثِرِ بْنِ عَفَازَةَ، عَنْ عَبْدِ اللَّهِ بْنِ مَسْعُودٍ، قَالَ لَمَّا كَانَ لَيْلَةَ أُسْرِيَ بِرَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ لَقِيَ إِبْرَاهِيمَ وَمُوسَى وَعِيسَى فَتَذَاكَرُوا السَّاعَةَ فَبَدَءُوا بِإِبْرَاهِيمَ فَسَأَلُوهُ عَنْهَا فَلَمْ يَكُنْ عِنْدَهُ مِنْهَا عِلْمٌ ثُمَّ سَأَلُوا مُوسَى فَلَمْ يَكُنْ عِنْدَهُ مِنْهَا عِلْمٌ فَرُدَّ الْحَدِيثُ إِلَى عِيسَى ابْنِ مَرْيَمَ فَقَالَ قَدْ عُهِدَ إِلَىَّ فِيمَا دُونَ وَجْبَتِهَا فَأَمَّا وَجْبَتُهَا فَلاَ يَعْلَمُهَا إِلاَّ اللَّهُ ‏.‏ فَذَكَرَ خُرُوجَ الدَّجَّالِ قَالَ فَأَنْزِلُ فَأَقْتُلُهُ فَيَرْجِعُ النَّاسُ إِلَى بِلاَدِهِمْ فَيَسْتَقْبِلُهُمْ يَأْجُوجُ وَمَأْجُوجُ وَهُمْ مِنْ كُلِّ حَدَبٍ يَنْسِلُونَ فَلاَ يَمُرُّونَ بِمَاءٍ إِلاَّ شَرِبُوهُ وَلاَ بِشَىْءٍ إِلاَّ أَفْسَدُوهُ فَيَجْأَرُونَ إِلَى اللَّهِ فَأَدْعُو اللَّهَ أَنْ يُمِيتَهُمْ فَتَنْتُنُ الأَرْضُ مِنْ رِيحِهِمْ فَيَجْأَرُونَ إِلَى اللَّهِ فَأَدْعُو اللَّهَ فَيُرْسِلُ السَّمَاءَ بِالْمَاءِ فَيَحْمِلُهُمْ فَيُلْقِيهِمْ فِي الْبَحْرِ ثُمَّ تُنْسَفُ الْجِبَالُ وَتُمَدُّ الأَرْضُ مَدَّ الأَدِيمِ فَعُهِدَ إِلَىَّ مَتَى كَانَ ذَلِكَ كَانَتِ السَّاعَةُ مِنَ النَّاسِ كَالْحَامِلِ الَّتِي لاَ يَدْرِي أَهْلُهَا مَتَى تَفْجَؤُهُمْ بِوِلاَدَتِهَا ‏.‏ قَالَ الْعَوَّامُ وَوُجِدَ تَصْدِيقُ ذَلِكَ فِي كِتَابِ اللَّهِ تَعَالَى ‏‏{حَتَّى إِذَا فُتِحَتْ يَأْجُوجُ وَمَأْجُوجُ وَهُمْ مِنْ كُلِّ حَدَبٍ يَنْسِلُونَ}‏ ‏.‏",
+        "heading": "باب فِتْنَةِ الدَّجَّالِ وَخُرُوجِ عِيسَى ابْنِ مَرْيَمَ وَخُرُوجِ يَأْجُوجَ وَمَأْجُوجَ ‏"
+      },
+      "english": {
+        "hadith": "\"On the night on which the Messenger of Allah (ﷺ) was taken on the Night Journey (Isra'), he met Ibrahim, Musa and 'Eisa, and they discussed the Hour. They started with Ibrahim, and asked him about it, but he did not have any knowledge of it. Then they asked Musa, and he did not have any knowledge of it. Then they asked 'Eisa bin Maryam, and he said: 'I have been assigned to some tasks before it happens.' As for as when it will take place, no one knows that except Allah. Then he mentioned Dajjal and said: 'I will descend and kill him, then the people will return to their own lands and will be confronted with Gog and Magog people, who will: \"swoop down from every mound.\"[21:96] They will not pass by any water but they will drink it, (and they will not pass) by anything but they will spoil it. They (the people) will beseech Allah, and I will pray to Allah to kill them. The earth will be filled with their stench and (the people) will beseech Allah and I will pray to Allah, then the sky will send down rain that will carry them and throw them in the sea. Then the mountains will turn to dust and the earth will be stretched out like a hide. I have been promised that when that happens, the Hour will come upon the people, like a pregnant woman whose family does not know when she will suddenly give birth.'\" (One of the narrators) 'Awwam said: \"Confirmation of that is found in the Book of Allah, where Allah says: \"Until, when Gog and Magog people are let loose (from their barrier), and they swoop down from every mound (21:96).\"",
+        "heading": "Chapter: The tribulation of Dajjal, the emergence of 'Esa bin Maryam and the emergence of Gog and Magog",
+        "narrator": "It was narrated that 'Abdullah bin Mas'ud said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4081",
+      "inBookRef": "Book 36, Hadith 156",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49363,
+      "hadithNumber": "4082",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عُثْمَانُ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا مُعَاوِيَةُ بْنُ هِشَامٍ، حَدَّثَنَا عَلِيُّ بْنُ صَالِحٍ، عَنْ يَزِيدَ بْنِ أَبِي زِيَادٍ، عَنْ إِبْرَاهِيمَ، عَنْ عَلْقَمَةَ، عَنْ عَبْدِ اللَّهِ، قَالَ بَيْنَمَا نَحْنُ عِنْدَ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ إِذْ أَقْبَلَ فِتْيَةٌ مِنْ بَنِي هَاشِمٍ فَلَمَّا رَآهُمُ النَّبِيُّ ـ صلى الله عليه وسلم ـ اغْرَوْرَقَتْ عَيْنَاهُ وَتَغَيَّرَ لَوْنُهُ قَالَ فَقُلْتُ مَا نَزَالُ نَرَى فِي وَجْهِكَ شَيْئًا نَكْرَهُهُ ‏.‏ فَقَالَ ‏ \"‏ إِنَّا أَهْلُ بَيْتٍ اخْتَارَ اللَّهُ لَنَا الآخِرَةَ عَلَى الدُّنْيَا وَإِنَّ أَهْلَ بَيْتِي سَيَلْقَوْنَ بَعْدِي بَلاَءً وَتَشْرِيدًا وَتَطْرِيدًا حَتَّى يَأْتِيَ قَوْمٌ مِنْ قِبَلِ الْمَشْرِقِ مَعَهُمْ رَايَاتٌ سُودٌ فَيَسْأَلُونَ الْخَيْرَ فَلاَ يُعْطَوْنَهُ فَيُقَاتِلُونَ فَيُنْصَرُونَ فَيُعْطَوْنَ مَا سَأَلُوا فَلاَ يَقْبَلُونَهُ حَتَّى يَدْفَعُوهَا إِلَى رَجُلٍ مِنْ أَهْلِ بَيْتِي فَيَمْلَؤُهَا قِسْطًا كَمَا مَلَؤُوهَا جَوْرًا فَمَنْ أَدْرَكَ ذَلِكَ مِنْكُمْ فَلْيَأْتِهِمْ وَلَوْ حَبْوًا عَلَى الثَّلْجِ ‏\"‏ ‏.‏",
+        "heading": "باب خُرُوجِ الْمَهْدِيِّ ‏"
+      },
+      "english": {
+        "hadith": "\"While we were with the Messenger of Allah (ﷺ), some youngsters from Banu Hashim came along. When the Prophet (ﷺ) saw them, his eyes filled with tears and his color changed. I said: 'We still see something in your face that we do not like (to see).' He said: 'We are members of a Household for whom Allah has chosen the Hereafter over this world. The people of my Household will face calamity, expulsion and exile after I am gone, until some people will come from the east carrying black banners. They will ask for something good but will not be given it. Then they will fight and will be victorious, then they will be given what they wanted, but they will not accept it and will give leadership to a man from my family. Then they will fill it with justice just as it was filled with injustice. Whoever among you lives to see that, let him go to them even if he has to crawl over snow.'\"",
+        "heading": "Chapter: The appearance of the Mahdi",
+        "narrator": "It was narrated that 'Abdullah said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4082",
+      "inBookRef": "Book 36, Hadith 157",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49364,
+      "hadithNumber": "4083",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا نَصْرُ بْنُ عَلِيٍّ الْجَهْضَمِيُّ، حَدَّثَنَا مُحَمَّدُ بْنُ مَرْوَانَ الْعُقَيْلِيُّ، حَدَّثَنَا عُمَارَةُ بْنُ أَبِي حَفْصَةَ، عَنْ زَيْدٍ الْعَمِّيِّ، عَنْ أَبِي صِدِّيقٍ النَّاجِيِّ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ يَكُونُ فِي أُمَّتِي الْمَهْدِيُّ إِنْ قُصِرَ فَسَبْعٌ وَإِلاَّ فَتِسْعٌ فَتَنْعَمُ فِيهِ أُمَّتِي نَعْمَةً لَمْ يَنْعَمُوا مِثْلَهَا قَطُّ تُؤْتَى أُكُلَهَا وَلاَ تَدَّخِرُ مِنْهُمْ شَيْئًا وَالْمَالُ يَوْمَئِذٍ كُدُوسٌ فَيَقُومُ الرَّجُلُ فَيَقُولُ يَا مَهْدِيُّ أَعْطِنِي فَيَقُولُ خُذْ ‏\"‏ ‏.‏",
+        "heading": "باب خُرُوجِ الْمَهْدِيِّ ‏"
+      },
+      "english": {
+        "hadith": "\"The Mahdi will be among my nation. If he lives for a short period, it will be seven, and if he lives for a long period, it will be nine, during which my nation will enjoy a time of ease such as it has never enjoyed. The land will bring forth its yield and will not hold back anything, and wealth at that time will be piled up. A man will stand up and say: 'O Mahdi, give me!' He will say: 'Take.'\"",
+        "heading": "Chapter: The appearance of the Mahdi",
+        "narrator": "It was narrated from Abu Sa'eed Al-Khudri that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4083",
+      "inBookRef": "Book 36, Hadith 158",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49365,
+      "hadithNumber": "4084",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، وَأَحْمَدُ بْنُ يُوسُفَ، قَالاَ حَدَّثَنَا عَبْدُ الرَّزَّاقِ، عَنْ سُفْيَانَ الثَّوْرِيِّ، عَنْ خَالِدٍ الْحَذَّاءِ، عَنْ أَبِي قِلاَبَةَ، عَنْ أَبِي أَسْمَاءَ الرَّحَبِيِّ، عَنْ ثَوْبَانَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ يَقْتَتِلُ عِنْدَ كَنْزِكُمْ ثَلاَثَةٌ كُلُّهُمُ ابْنُ خَلِيفَةٍ ثُمَّ لاَ يَصِيرُ إِلَى وَاحِدٍ مِنْهُمْ ثُمَّ تَطْلُعُ الرَّايَاتُ السُّودُ مِنْ قِبَلِ الْمَشْرِقِ فَيَقْتُلُونَكُمْ قَتْلاً لَمْ يُقْتَلْهُ قَوْمٌ ‏\"‏ ‏.‏ ثُمَّ ذَكَرَ شَيْئًا لاَ أَحْفَظُهُ فَقَالَ ‏\"‏ فَإِذَا رَأَيْتُمُوهُ فَبَايِعُوهُ وَلَوْ حَبْوًا عَلَى الثَّلْجِ فَإِنَّهُ خَلِيفَةُ اللَّهِ الْمَهْدِيُّ ‏\"‏ ‏.‏",
+        "heading": "باب خُرُوجِ الْمَهْدِيِّ ‏"
+      },
+      "english": {
+        "hadith": "\"Three will fight one another for your treasure, each one of them the son of a caliph, but none of them will gain it. Then the black banners will come from the east, and they will kill you in an unprecedented manner.\" Then he mentioned something that I do not remember, then he said: \"When you see them, then pledge your allegiance to them even if you have to crawl over the snow, for that is the caliph of Allah, Mahdi.\"",
+        "heading": "Chapter: The appearance of the Mahdi",
+        "narrator": "It was narrated from Thawban that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4084",
+      "inBookRef": "Book 36, Hadith 159",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49366,
+      "hadithNumber": "4085",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عُثْمَانُ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَبُو دَاوُدَ الْحَفَرِيُّ، حَدَّثَنَا يَاسِينُ، عَنْ إِبْرَاهِيمَ بْنِ مُحَمَّدِ ابْنِ الْحَنَفِيَّةِ، عَنْ أَبِيهِ، عَنْ عَلِيٍّ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ الْمَهْدِيُّ مِنَّا أَهْلَ الْبَيْتِ يُصْلِحُهُ اللَّهُ فِي لَيْلَةٍ ‏\"‏ ‏.‏",
+        "heading": "باب خُرُوجِ الْمَهْدِيِّ ‏"
+      },
+      "english": {
+        "hadith": "\"Mahdi is one of us, the people of the Household. Allah will rectify him in a single night.\"",
+        "heading": "Chapter: The appearance of the Mahdi",
+        "narrator": "It was narrated from 'Ali that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4085",
+      "inBookRef": "Book 36, Hadith 160",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49367,
+      "hadithNumber": "4086",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَحْمَدُ بْنُ عَبْدِ الْمَلِكِ، حَدَّثَنَا أَبُو الْمَلِيحِ الرَّقِّيُّ، عَنْ زِيَادِ بْنِ بَيَانٍ، عَنْ عَلِيِّ بْنِ نُفَيْلٍ، عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، قَالَ كُنَّا عِنْدَ أُمِّ سَلَمَةَ فَتَذَاكَرْنَا الْمَهْدِيَّ فَقَالَتْ سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ الْمَهْدِيُّ مِنْ وَلَدِ فَاطِمَةَ ‏\"‏ ‏.‏",
+        "heading": "باب خُرُوجِ الْمَهْدِيِّ ‏"
+      },
+      "english": {
+        "hadith": "\"We were with Umm Salamah and we were discussing Mahdi. She said: 'I heard the Messenger of Allah (ﷺ) say: \"Mahdi will be one of the descendents of Fatimah.\"",
+        "heading": "Chapter: The appearance of the Mahdi",
+        "narrator": "It was narrated that Sa'eed bin Musayyab said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4086",
+      "inBookRef": "Book 36, Hadith 161",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49368,
+      "hadithNumber": "4087",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هَدِيَّةُ بْنُ عَبْدِ الْوَهَّابِ، حَدَّثَنَا سَعْدُ بْنُ عَبْدِ الْحَمِيدِ بْنِ جَعْفَرٍ، عَنْ عَلِيِّ بْنِ زِيَادٍ الْيَمَامِيِّ، عَنْ عِكْرِمَةَ بْنِ عَمَّارٍ، عَنْ إِسْحَاقَ بْنِ عَبْدِ اللَّهِ بْنِ أَبِي طَلْحَةَ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ نَحْنُ وَلَدَ عَبْدِ الْمُطَّلِبِ سَادَةُ أَهْلِ الْجَنَّةِ أَنَا وَحَمْزَةُ وَعَلِيٌّ وَجَعْفَرٌ وَالْحَسَنُ وَالْحُسَيْنُ وَالْمَهْدِيُّ ‏\"‏ ‏.‏",
+        "heading": "باب خُرُوجِ الْمَهْدِيِّ ‏"
+      },
+      "english": {
+        "hadith": "\"I heard the Messenger of Allah (ﷺ) say: 'We, the sons of 'Abdul-Muttalib, will be leaders of the people of Paradise: Myself, Hamzah. 'Ali, Ja'far, Hasan, Husain and Mahdi.\"",
+        "heading": "Chapter: The appearance of the Mahdi",
+        "narrator": "It was narrated that Anas bin Malik said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4087",
+      "inBookRef": "Book 36, Hadith 162",
+      "gradeArabic": ""
+    },
+    {
+      "id": 28442,
+      "hadithNumber": "4088",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا حَرْمَلَةُ بْنُ يَحْيَى الْمِصْرِيُّ، وَإِبْرَاهِيمُ بْنُ سَعِيدٍ الْجَوْهَرِيُّ، قَالاَ حَدَّثَنَا أَبُو صَالِحٍ عَبْدُ الْغَفَّارِ بْنُ دَاوُدَ الْحَرَّانِيُّ، حَدَّثَنَا ابْنُ لَهِيعَةَ، عَنْ أَبِي زُرْعَةَ، عَمْرِو بْنِ جَابِرٍ الْحَضْرَمِيِّ عَنْ عَبْدِ اللَّهِ بْنِ الْحَارِثِ بْنِ جَزْءٍ الزُّبَيْدِيِّ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ يَخْرُجُ نَاسٌ مِنَ الْمَشْرِقِ فَيُوَطِّئُونَ لِلْمَهْدِيِّ ‏\"‏ ‏.‏ يَعْنِي سُلْطَانَهُ ‏.‏",
+        "heading": "باب خُرُوجِ الْمَهْدِيِّ ‏"
+      },
+      "english": {
+        "hadith": "\"People will come from the east, paving the way for Mahdi,\" meaning, for his rule.",
+        "heading": "Chapter: The appearance of the Mahdi",
+        "narrator": "It was narrated from 'Abdullah bin Harith bin Jaz' Az-Zabidi that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4088",
+      "inBookRef": "Book 36, Hadith 163",
+      "gradeArabic": ""
+    },
+    {
+      "id": 28443,
+      "hadithNumber": "4089",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عِيسَى بْنُ يُونُسَ، عَنِ الأَوْزَاعِيِّ، عَنْ حَسَّانَ بْنِ عَطِيَّةَ، قَالَ مَالَ مَكْحُولٌ وَابْنُ أَبِي زَكَرِيَّا إِلَى خَالِدِ بْنِ مَعْدَانَ وَمِلْتُ مَعَهُمَا فَحَدَّثَنَا عَنْ جُبَيْرِ بْنِ نُفَيْرٍ، قَالَ قَالَ لِي جُبَيْرٌ انْطَلِقْ بِنَا إِلَى ذِي مِخْمَرٍ - وَكَانَ رَجُلاً مِنْ أَصْحَابِ النَّبِيِّ ـ صلى الله عليه وسلم ـ - فَانْطَلَقْتُ مَعَهُمَا فَسَأَلَهُ عَنِ الْهُدْنَةِ فَقَالَ سَمِعْتُ النَّبِيَّ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ سَتُصَالِحُكُمُ الرُّومُ صُلْحًا آمِنًا ثُمَّ تَغْزُونَ أَنْتُمْ وَهُمْ عَدُوًّا فَتُنْصَرُونَ وَتَغْنَمُونَ وَتَسْلَمُونَ ثُمَّ تَنْصَرِفُونَ حَتَّى تَنْزِلُوا بِمَرْجٍ ذِي تُلُولٍ فَيَرْفَعُ رَجُلٌ مِنْ أَهْلِ الصَّلِيبِ الصَّلِيبَ فَيَقُولُ غَلَبَ الصَّلِيبُ ‏.‏ فَيَغْضَبُ رَجُلٌ مِنَ الْمُسْلِمِينَ فَيَقُومُ إِلَيْهِ فَيَدُقُّهُ فَعِنْدَ ذَلِكَ تَغْدِرُ الرُّومُ وَيَجْتَمِعُونَ لِلْمَلْحَمَةِ ‏\" ‏ ‏.‏",
+        "heading": "باب الْمَلاَحِمِ ‏‏"
+      },
+      "english": {
+        "hadith": "“Jubair said to me: ‘Let’s go to Dhu Mikhmar, who was a man from among the Companions of the Prophet (ﷺ).’ So I went with them and he asked him about the peace treaty (with the Romans). He said: ‘I heard the Prophet (ﷺ) say: “The Romans will enter into a peace treaty with you, then you and they will fight one another as enemies, and you will be victorious; you will collect the spoils of war and be safe. Then you will come back until you stop in a meadow with many hillocks. A man from among the people of the Cross will raise the Cross and will say: ‘The Cross has prevailed.’ Then a man among the Muslims will become angry and will go and break the Cross. Then the Romans will prove treacherous (breaking the treaty) (and will gather) for the fierce battle.”",
+        "heading": "Chapter: The fierce battles",
+        "narrator": "It was narrated that Jubair bin Nufair said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4089",
+      "inBookRef": "Book 36, Hadith 164",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49369,
+      "hadithNumber": "4089b",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ إِبْرَاهِيمَ الدِّمَشْقِيُّ، حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ، حَدَّثَنَا الأَوْزَاعِيُّ، عَنْ حَسَّانَ بْنِ عَطِيَّةَ، بِإِسْنَادِهِ نَحْوَهُ وَزَادَ فِيهِ فَيَجْتَمِعُونَ لِلْمَلْحَمَةِ فَيَأْتُونَ حِينَئِذٍ تَحْتَ ثَمَانِينَ غَايَةٍ تَحْتَ كُلِّ غَايَةٍ اثْنَا عَشَرَ أَلْفًا ‏.‏",
+        "heading": "باب الْمَلاَحِمِ ‏‏"
+      },
+      "english": {
+        "hadith": "\"They will gather for the fierce battle, and at that time they will come with eighty banners, under each of which will be twelve thousand troops.\"",
+        "heading": "Chapter: The fierce battles",
+        "narrator": "Another chain with a similar report to which he added:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4089b",
+      "inBookRef": "Book 36, Hadith 165",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49370,
+      "hadithNumber": "4090",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ، حَدَّثَنَا عُثْمَانُ بْنُ أَبِي الْعَاتِكَةِ، عَنْ سُلَيْمَانَ بْنِ حَبِيبٍ الْمُحَارِبِيِّ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِذَا وَقَعَتِ الْمَلاَحِمُ بَعَثَ اللَّهُ بَعْثًا مِنَ الْمَوَالِي هُمْ أَكْرَمُ الْعَرَبِ فَرَسًا وَأَجْوَدُهُ سِلاَحًا يُؤَيِّدُ اللَّهُ بِهِمُ الدِّينَ ‏\"‏ ‏.‏",
+        "heading": "باب الْمَلاَحِمِ ‏‏"
+      },
+      "english": {
+        "hadith": "“When the fierce battles take place, Allah will send a troop of freed slaves who will be the best Arab horsemen and the best armed, with whom Allah will support His religion.”",
+        "heading": "Chapter: The fierce battles",
+        "narrator": "It was narrated from Abu Hurairah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4090",
+      "inBookRef": "Book 36, Hadith 166",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49371,
+      "hadithNumber": "4091",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا الْحُسَيْنُ بْنُ عَلِيٍّ، عَنْ زَائِدَةَ، عَنْ عَبْدِ الْمَلِكِ بْنِ عُمَيْرٍ، عَنْ جَابِرِ بْنِ سَمُرَةَ، عَنْ نَافِعِ بْنِ عُتْبَةَ بْنِ أَبِي وَقَّاصٍ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ سَتُقَاتِلُونَ جَزِيرَةَ الْعَرَبِ فَيَفْتَحُهَا اللَّهُ ثُمَّ تُقَاتِلُونَ الرُّومَ فَيَفْتَحُهَا اللَّهُ ثُمَّ تُقَاتِلُونَ الدَّجَّالَ فَيَفْتَحُهَا اللَّهُ ‏\" ‏ ‏.‏ قَالَ جَابِرٌ فَمَا يَخْرُجُ الدَّجَّالُ حَتَّى تُفْتَحَ الرُّومُ ‏.‏",
+        "heading": "باب الْمَلاَحِمِ ‏‏"
+      },
+      "english": {
+        "hadith": "\"You will fight the Arabian Peninsula and victory will be granted by Allah. Then you will fight the Romans and victory will be granted (by Allah). Then you will fight Dajjal and victory will be granted (by Allah).\" Jabir said: \"Dajjal will not appear until you have fought the Romans.\"",
+        "heading": "Chapter: The fierce battles",
+        "narrator": "It was narrated from Jabir bin Samurah, that Nafi' bin 'Utbah bin Abu Waqqas narrated that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4091",
+      "inBookRef": "Book 36, Hadith 167",
+      "gradeArabic": ""
+    },
+    {
+      "id": 28446,
+      "hadithNumber": "4092",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ، وَإِسْمَاعِيلُ بْنُ عَيَّاشٍ، قَالاَ حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي مَرْيَمَ، عَنِ الْوَلِيدِ بْنِ سُفْيَانَ بْنِ أَبِي مَرْيَمَ، عَنْ يَزِيدَ بْنِ قُطَيْبٍ السَّكُونِيِّ، - وَقَالَ الْوَلِيدُ يَزِيدُ بْنُ قُطْبَةَ - عَنْ أَبِي بَحْرِيَّةَ، عَنْ مُعَاذِ بْنِ جَبَلٍ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ ‏\"‏ الْمَلْحَمَةُ الْكُبْرَى وَفَتْحُ الْقُسْطُنْطِينِيَّةِ وَخُرُوجُ الدَّجَّالِ فِي سَبْعَةِ أَشْهُرٍ ‏\"‏ ‏.‏",
+        "heading": "باب الْمَلاَحِمِ ‏‏"
+      },
+      "english": {
+        "hadith": "\"The great fierce battle, the conquest of Constantinople and the emergence of Dajjal, will all happen within seven months.\"",
+        "heading": "Chapter: The fierce battles",
+        "narrator": "It was narrated from Mu'adh bin Jabal that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4092",
+      "inBookRef": "Book 36, Hadith 168",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49372,
+      "hadithNumber": "4093",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا سُوَيْدُ بْنُ سَعِيدٍ، حَدَّثَنَا بَقِيَّةُ، عَنْ بَحِيرِ بْنِ سَعْدٍ، عَنْ خَالِدِ بْنِ أَبِي بِلاَلٍ، عَنْ عَبْدِ اللَّهِ بْنِ بُسْرٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ بَيْنَ الْمَلْحَمَةِ وَفَتْحِ الْمَدِينَةِ سِتُّ سِنِينَ وَيَخْرُجُ الدَّجَّالُ فِي السَّابِعَةِ ‏\"‏ ‏.‏",
+        "heading": "باب الْمَلاَحِمِ ‏‏"
+      },
+      "english": {
+        "hadith": "\"Between the fierce battle and the conquest of Al-Madinah will be six years, and the appearance of Dajjal will come in the seventh.'\"",
+        "heading": "Chapter: The fierce battles",
+        "narrator": "It was narrated from 'Abdullah bin Busr that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4093",
+      "inBookRef": "Book 36, Hadith 169",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49373,
+      "hadithNumber": "4094",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مَيْمُونٍ الرَّقِّيُّ، حَدَّثَنَا أَبُو يَعْقُوبَ الْحُنَيْنِيُّ، عَنْ كَثِيرِ بْنِ عَبْدِ اللَّهِ بْنِ عَمْرِو بْنِ عَوْفٍ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ لاَ تَقُومُ السَّاعَةُ حَتَّى تَكُونَ أَدْنَى مَسَالِحِ الْمُسْلِمِينَ بِبَوْلاَءَ ‏\"‏ ‏.‏ ثُمَّ قَالَ ـ صلى الله عليه وسلم ـ ‏\"‏ يَا عَلِيُّ يَا عَلِيُّ يَا عَلِيُّ ‏\"‏ ‏.‏ قَالَ بِأَبِي وَأُمِّي ‏.‏ قَالَ ‏\"‏ إِنَّكُمْ سَتُقَاتِلُونَ بَنِي الأَصْفَرِ وَيُقَاتِلُهُمُ الَّذِينَ مِنْ بَعْدِكُمْ حَتَّى تَخْرُجَ إِلَيْهِمْ رُوقَةُ الإِسْلاَمِ أَهْلُ الْحِجَازِ الَّذِينَ لاَ يَخَافُونَ فِي اللَّهِ لَوْمَةَ لاَئِمٍ فَيَفْتَتِحُونَ الْقُسْطُنْطِينِيَّةَ بِالتَّسْبِيحِ وَالتَّكْبِيرِ فَيُصِيبُونَ غَنَائِمَ لَمْ يُصِيبُوا مِثْلَهَا حَتَّى يَقْتَسِمُوا بِالأَتْرِسَةِ وَيَأْتِي آتٍ فَيَقُولُ إِنَّ الْمَسِيحَ قَدْ خَرَجَ فِي بِلاَدِكُمْ أَلاَ وَهِيَ كِذْبَةٌ فَالآخِذُ نَادِمٌ وَالتَّارِكُ نَادِمٌ ‏\"‏ ‏.‏",
+        "heading": "باب الْمَلاَحِمِ ‏‏"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) said: ‘The Hour will not begin until the closest Muslim outpost will be at Baula’.’ Then he said: ‘O ‘Ali, O ‘Ali, O ‘Ali.’ He (‘Ali) said: ‘May my father and mother be ransomed for you.’ He said: ‘You will fight Banu Asfar (the Romans) and those who come after you will fight them, until the best of the Muslims go out to fight them, the people of Hijaz who do not fear the blame of anyone for the sake of Allah. They will conquer Constantinople with Tasbih and Takbir and will acquire such spoils of war as has never been seen before, which they will distribute by the shieldful. Someone will come and say: “Masih has appeared in your land!” But he will be lying, so the one who takes (some of the spoils) will regret it, and the one who leaves it behind will regret it too.’”",
+        "heading": "Chapter: The fierce battles",
+        "narrator": "It was narrated from Kathir bin ‘Abdullah bin ‘Amr bin ‘Awf, from his father, that his grandfather said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4094",
+      "inBookRef": "Book 36, Hadith 170",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49374,
+      "hadithNumber": "4095",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ إِبْرَاهِيمَ، حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ الْعَلاَءِ، حَدَّثَنِي بُسْرُ بْنُ عُبَيْدِ اللَّهِ، حَدَّثَنِي أَبُو إِدْرِيسَ الْخَوْلاَنِيُّ، حَدَّثَنِي عَوْفُ بْنُ مَالِكٍ الأَشْجَعِيُّ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ تَكُونُ بَيْنَكُمْ وَبَيْنَ بَنِي الأَصْفَرِ هُدْنَةٌ فَيَغْدِرُونَ بِكُمْ فَيَسِيرُونَ إِلَيْكُمْ فِي ثَمَانِينَ غَايَةً تَحْتَ كُلِّ غَايَةٍ اثْنَا عَشَرَ أَلْفًا ‏\"‏ ‏.‏",
+        "heading": "باب الْمَلاَحِمِ ‏‏"
+      },
+      "english": {
+        "hadith": "“There will be a treaty between you and Banu Asfar (The Romans), but they will betray you and will march against you with eighty banners, under each of which there will be twelve thousand troops.”",
+        "heading": "Chapter: The fierce battles",
+        "narrator": "It was narrated from ‘Awf bin Malik Al-Ashja’i that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4095",
+      "inBookRef": "Book 36, Hadith 171",
+      "gradeArabic": ""
+    },
+    {
+      "id": 49375,
+      "hadithNumber": "4096",
+      "chapterId": "36",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنِ الزُّهْرِيِّ، عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، عَنْ أَبِي هُرَيْرَةَ، يَبْلُغُ بِهِ النَّبِيَّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ لاَ تَقُومُ السَّاعَةُ حَتَّى تُقَاتِلُوا قَوْمًا نِعَالُهُمُ الشَّعَرُ وَلاَ تَقُومُ السَّاعَةُ حَتَّى تُقَاتِلُوا قَوْمًا صِغَارَ الأَعْيُنِ ‏\"‏ ‏.‏",
+        "heading": "باب التُّرْكِ ‏"
+      },
+      "english": {
+        "hadith": "“The Hour will not begin until you fight people with shoes of hair, and the Hour will not begin until you fight people with small eyes.”",
+        "heading": "Chapter: The Turks",
+        "narrator": "It was narrated from Abu Hurairah conveying it from the Prophet (ﷺ):"
+      },
+      "chapter": {
+        "number": "36",
+        "arabic": "كتاب الفتن",
+        "english": "Tribulations"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 4096",
+      "inBookRef": "Book 36, Hadith 172",
+      "gradeArabic": ""
+    }
+  ]
+}

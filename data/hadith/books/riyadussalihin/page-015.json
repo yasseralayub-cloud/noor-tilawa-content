@@ -1,0 +1,1265 @@
+{
+  "book": {
+    "slug": "riyadussalihin",
+    "name": "Riyad as-Salihin",
+    "arabicName": "رياض الصالحين",
+    "languagePair": "arabic_english",
+    "hadithCount": 1896
+  },
+  "page": 15,
+  "perPage": 50,
+  "total": 1896,
+  "totalPages": 38,
+  "hadiths": [
+    {
+      "id": 701,
+      "hadithNumber": "701",
+      "chapterId": "1",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن العرباض بن سارية رضي الله عنه قال‏:‏ وعظنا رسول الله موعظة وجلت منها القلوب، وذرفت منها العيون وذكر الحديث وقد سبق بكماله في باب الأمر بالمحافظة على السنة، وذكرنا أن الترمذي قال‏:‏ ‏(‏‏(‏إنه حديث حسن صحيح‏)‏‏)‏‏.‏",
+        "heading": "- باب الوعظ والأقتصاد فيه"
+      },
+      "english": {
+        "hadith": "One day, Messenger of Allah (ﷺ) delivered a very effective speech, as a result, eyes shed tears and hearts became softened. A man said: \"O Prophet of Allah! It sounds as if this is a farewell speech, so advise us.\" He (ﷺ) said, \"I admonish you to fear Allah, and to listen and obey even if a black slave has been appointed as your leader. For whoever among you lives after me will see much discord. So hold fast to my Sunnah and the Sunnah of the Rightly-Guided Caliphs who will come after me. Adhere to them and hold fast to them. Beware of Bid'ah (in religion) because every Bid'ah is a misguidance.\"\n[At-Tirmidhi].",
+        "heading": "Chapter: Brevity in Preaching",
+        "narrator": "'Irbad bin Sariyah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الأدب",
+        "english": "The Book of Good Manners"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 701",
+      "inBookRef": "Book 1, Hadith 22",
+      "gradeArabic": ""
+    },
+    {
+      "id": 702,
+      "hadithNumber": "702",
+      "chapterId": "1",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن عائشة رضي الله عنها قالت‏:‏ ما رأيت رسول الله صلى الله عليه وسلم مستجمعا قط ضاحكاً حتى ترى منه لهواته، إنما كان يتبسم ‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب الوقار والسكينة"
+      },
+      "english": {
+        "hadith": "I have never seen Messenger of Allah (ﷺ) laughing so heartily that his uvula could be seen. He used to smile only.\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Dignity and Tranquility",
+        "narrator": "'Aishah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الأدب",
+        "english": "The Book of Good Manners"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 702",
+      "inBookRef": "Book 1, Hadith 23",
+      "gradeArabic": ""
+    },
+    {
+      "id": 703,
+      "hadithNumber": "703",
+      "chapterId": "1",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه قال‏:‏ سمعت رسول الله صلى الله عليه وسلم يقول‏:‏ “إذا أقيمت الصلاة، فلا تأتوها وأنتم تسعون، وأتوها وأنتم تمشون، وعليكم السكينة، فما أدركتم فصلوا، وما فاتكم فأتموا” ‏(‏‏(‏متفق عليه‏)‏‏)‏ زاد مسلم في رواية له‏:‏ ‏ \"‏فإن أحدكم إذا كان يعمد إلى الصلاة فهو في صلاة‏\"‏‏.‏",
+        "heading": "- باب الندب إلى إتيان الصلاة والعلم ونحوهما من العبادات بالسكينة والوقار"
+      },
+      "english": {
+        "hadith": "I heard the Messenger of Allah (ﷺ) saying, \"When the Iqamah are pronounced, do not come to it running, you should walk calmly with tranquillity to join the congregation. Then join in what you catch for and complete what you miss.\"\n[Al-Bukhari and Muslim].\nIn Muslim it is added: Messenger of Allah (ﷺ) said, \"For when one of you is walking for Salat, he is, in fact, engaged in Salat.\"",
+        "heading": "Chapter: Excellence of Walking Solemnly (Towards the Mosque) to Perform As-Salat (The Prayer) and Other Religious Duties",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الأدب",
+        "english": "The Book of Good Manners"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 703",
+      "inBookRef": "Book 1, Hadith 24",
+      "gradeArabic": ""
+    },
+    {
+      "id": 704,
+      "hadithNumber": "704",
+      "chapterId": "1",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن عباس رضي الله عنهما أنه دفع مع النبي صلى الله عليه وسلم يوم عرفة فسمع النبي صلى الله عليه وسلم وراءه زجراً شديداً وضرباً وصوتاً للإبل، فأشار بسوطه إليهم وقال‏:‏ “أيها الناس عليكم بالسكينة فإن البر ليس بالإيضاع‏\"‏ ‏(‏‏(‏رواه البخاري، وروى مسلم بعضه‏)‏‏)‏‏.‏",
+        "heading": "- باب الندب إلى إتيان الصلاة والعلم ونحوهما من العبادات بالسكينة والوقار"
+      },
+      "english": {
+        "hadith": "I accompanied the Prophet (ﷺ) while we were returning from 'Arafat. Messenger of Allah (ﷺ) heard behind him a loud noise of beating and of driving the camels forcibly. He pointed towards it with his whip and said, \"O people! Proceed calmly. No virtue lies in rushing.\"\n[Al- Bukhari and Muslim].",
+        "heading": "Chapter: Excellence of Walking Solemnly (Towards the Mosque) to Perform As-Salat (The Prayer) and Other Religious Duties",
+        "narrator": "Ibn 'Abbas (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الأدب",
+        "english": "The Book of Good Manners"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 704",
+      "inBookRef": "Book 1, Hadith 25",
+      "gradeArabic": ""
+    },
+    {
+      "id": 705,
+      "hadithNumber": "705",
+      "chapterId": "1",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن أبي هريرة رضي الله عنه أن النبي صلى الله عليه وسلم قال‏:‏ ‏\"‏ من كان يؤمن بالله واليوم الآخر فليكرم ضيفه، ومن كان يؤمن بالله واليوم الآخر فليصل رحمه، ومن كان يؤمن بالله واليوم الآخر فليقل خيراً أو ليصمت” ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب إكرام الضيف"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"He who believes in Allah and the Last Day, let him show hospitality to his guest; and he who believes in Allah and the Last Day, let him maintain good relation with kins; and he who believes in Allah and the Last Day, let him speak good or remain silent.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Honoring the Guest",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الأدب",
+        "english": "The Book of Good Manners"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 705",
+      "inBookRef": "Book 1, Hadith 26",
+      "gradeArabic": ""
+    },
+    {
+      "id": 706,
+      "hadithNumber": "706",
+      "chapterId": "1",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي شريح خويلد بن عمرو الخزاعي رضي الله عنه قال‏:‏ سمعت رسول الله صلى الله عليه وسلم يقول‏:‏ ‏\"‏من كان يؤمن بالله واليوم الآخر فليكرم ضيفه جائزته‏\"‏ قالوا‏:‏ وما جائزته يا رسول الله صلى الله عليه وسلم قال‏:‏ ‏\"‏يومه وليلته‏.‏ والضيافة ثلاثة أيام، فما كان وراء ذلك فهو صدقة عليه” ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏\nوفي ‏(‏‏(‏رواية لمسلم‏)‏‏)‏‏:‏ ‏\"‏لا يحل لمسلم أن يقيم عند أخيه حتى يؤثمة‏\"‏ قالوا‏:‏ يا رسول الله ، وكيف يؤثمه‏؟‏ قال‏:‏ ‏\"‏يقيم عنده ولا شيء له يقريه به‏\"‏‏.‏",
+        "heading": "- باب إكرام الضيف"
+      },
+      "english": {
+        "hadith": "I heard Messenger of Allah (ﷺ) saying, \"He who believes in Allah and the Last Day, should accommodate his guest according to his right.\" He was asked: \"What is his right, O Messenger of Allah?\" He (ﷺ) replied: \"It is (to accommodate him) for a day and a night, and hospitality extends for three days, and what is beyond that is charity.\"\n[Al-Bukhari and Muslim].\nIn Muslim it is added: Messenger of Allah (ﷺ) said, \"It is not permissible for a Muslim to stay so long with his brother till he makes him sinful.\" He was asked: \"O Messenger of Allah, how can he make him sinful?\" He replied, \"He prolongs his stay with him till nothing is left with the host to entertain him (guest).\"",
+        "heading": "Chapter: Honoring the Guest",
+        "narrator": "Abu Shuraih Khuwailid bin 'Amr Al-Khuza'i (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الأدب",
+        "english": "The Book of Good Manners"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 706",
+      "inBookRef": "Book 1, Hadith 27",
+      "gradeArabic": ""
+    },
+    {
+      "id": 707,
+      "hadithNumber": "707",
+      "chapterId": "1",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن أبي إبراهيم- ويقال أبو محمد، ويقال أبو معاوية- عبد الله بن أبي أوفى رضي الله عنه أن رسول الله صلى الله عليه وسلم بشر خديجة، رضي الله عنها، ببيت في الجنة من قصب ، لا صخب فيه ولا نصب‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب استحباب التبشير والتهنئة بالخير"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) gave glad tidings to Khadijah (May Allah be pleased with her) about a palace of hollowed pearls in Jannah, free from noise and toil.\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Excellence of Conveying Glad Tidings and Congratulations",
+        "narrator": "'Abdullah bin Abu Aufa (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الأدب",
+        "english": "The Book of Good Manners"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 707",
+      "inBookRef": "Book 1, Hadith 28",
+      "gradeArabic": ""
+    },
+    {
+      "id": 708,
+      "hadithNumber": "708",
+      "chapterId": "1",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي موسى الأشعري رضي الله عنه ، أنه توضأ في بيته، ثم خرج فقال‏:‏ لألزمن رسول الله صلى الله عليه وسلم ، ولأكونن معه يومي هذا، فجاء المسجد، فسأل عن النبي صلى الله عليه وسلم الله عليه وسلم ، فقالوا‏:‏ وجه ههنا، قال‏:‏ فخرجت على أثره أسأل عنه ، حتى دخل بئر أريس، فجلست عند الباب حتى قضى رسول الله صلى الله عليه وسلم حاجته وتوضأ، فقمت إليه، فإذا هو قد جلس على بئر أريس وتوسط قفها، وكشف عن ساقيه ودلاهما في البئر، فسلمت عليه ثم انصرفت، فجلست عند الباب فقلت‏:‏ لأكونن بواب رسول الله صلى الله عليه وسلم اليوم، فجاء أبو بكر رضي الله عنه فدفع الباب فقلت‏:‏ من هذا‏؟‏ فقال‏:‏ أبو بكر، فقلت على رسلك، ثم ذهبت فقلت‏:‏ يا رسول الله هذا أبو بكر يستأذن، فقال‏:‏ ‏\"‏ائذن له وبشره بالجنة‏\"‏ فأقلبت حتى قلت لأبي بكر‏:‏ ادخل ورسول الله يبشرك بالجنة، فدخل أبو بكر حتى جلس عن يمين النبي صلى الله عليه وسلمى الله عليه وسلم معه في القف، ودلى رجليه في البئر كما صنع رسول الله صلى الله عليه وسلم ، وكشف عن ساقيه، ثم رجعت وجلست، وقد تركت أخي يتوضأ ويلحقني ، فقلت‏:‏ إن يرد الله بفلان -يرد أخاه- خيراً يأت به، فإذا إنسان يحرك الباب، فقلت‏:‏ من هذا‏؟‏ فقال‏:‏ عمر بن الخطاب‏:‏ فقلت‏:‏ على رسلك ، ثم جئت إلى رسول الله صلى الله عليه وسلم ، فسلمت عليه وقلت‏:‏ هذا عمر يستأذن‏؟‏ فقال‏:‏”ائذن له وبشره بالجنة‏\"‏ فجئت عمر، فقلت‏:‏ أذن ويبشرك رسول الله صلى الله عليه وسلم بالجنة، فدخل فجلس مع رسول الله صلى الله عليه وسلم في القف عن يساره، ودلى رجليه في البئر، ثم رجعت فجلست فقلت‏:‏ إن يرد الله بفلان خيراً -يعني أخاه- يأت به، فجاء إنسان فحرك الباب‏.‏ فقلت‏:‏ من هذا ‏؟‏ فقال‏:‏ عثمان بن عفان فقلت‏:‏ على رسلك، وجئت النبي صلى الله عليه وسلم الله عليه وسلم ، فأخبرته فقال‏:‏ ‏\"‏ائذن له وبشره بالجنة مع بلوى تصيبه‏\"‏ فجئت فقلت له‏:‏ ادخل ويبشرك رسول الله صلى الله عليه وسلم بالجنة مع بلوى تصيبك، فدخل فوجد القف قد ملئ، فجلس وجاههم من الشق الآخر‏.‏ قال سعيد بن المسيب‏:‏ فأولتها قبورهم ‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏\nوزاد في رواية‏:‏ “وأمرني رسول الله صلى الله عليه وسلم بحفظ الباب‏.‏ وفيها أن عثمان حين بشره حمد الله تعالى، ثم قال‏:‏ الله المستعان‏.‏",
+        "heading": "- باب استحباب التبشير والتهنئة بالخير"
+      },
+      "english": {
+        "hadith": "One day, I performed my Wudu' in my house and then set forth with the determination that I would stick to Messenger of Allah (ﷺ) and spend the whole day with him. I came to the mosque and asked about him. The Companions told that he (ﷺ) had gone in a certain direction. Abu Musa added: I followed him inquiring until I came to Bi'r Aris (a well in the suburb of Al-Madinah). (There) I sat down at the door till he (ﷺ) had relieved himself and performed Wudu'. Then I went to him and saw him sitting on the platform of the well with his shanks uncovered and his legs dangling in the well. I greeted him and returned to the door of the garden, saying to myself, \"I will be the doorkeeper of the Messenger of Allah today.\" Abu Bakr (May Allah be pleased with him) came and knocked at the door. I said; \"Who is that?\" He said: \"Abu Bakr.\" I said, \"Wait a moment.\" Then I went to the Messenger of Allah (ﷺ) and said, \"O Messenger of Allah! Abu Bakr is at the door seeking permission to enter.\" He said, \"Admit him and give him the glad tidings of Jannah.\" I returned and said to Abu Bakr (May Allah be pleased with him): \"You may enter and Messenger of Allah (ﷺ) has given you the glad tidings of (entering) Jannah.\" Abu Bakr (May Allah be pleased with him) came in and sat down on the right side of Messenger of Allah (ﷺ) and suspended his legs into the well and uncovered his shanks, as the Messenger of Allah had done. I returned to the door and sat down. I had left my brother at home while he was performing Wudu' and intending to join me. I said to myself: \"If Allah intends good for him (i.e., to be blessed to come at this time and receive the glad tidings of entering Jannah), He will bring him here.\" Someone knocked at the door and I said, \"Who is it?\" He said, \"Umar bin Al-Khattab.\" I said, \"Wait a moment.\" Then I proceeded towards Messenger of Allah (ﷺ). I greeted him and said, \"Umar is at the door, seeking permission to enter. He said, \"Let him in and give him the glad tidings of entering Jannah.\" I went back to 'Umar (May Allah be pleased with him) and said to him, \"Messenger of Allah has given you permission as well as glad tidings of entering Jannah.\" He entered and sat down with Messenger of Allah (ﷺ) on his left side and dangled his feet into the well. I returned to the door and sat down and said to myself: \"If Allah intends good for my brother, He will bring him here.\" Someone knocked at the door and I said, \"Who is it?\" He said, \"Uthman bin 'Affan.\" I said, \"Wait a moment.\" I went to Messenger of Allah (ﷺ) and informed him about his arrival. He said, \"Let him in and give him glad tidings of entering Jannah together with a tribulation which he will have to face.\" I came back to him and said, \"You may enter; and Messenger of Allah (ﷺ) gives you the glad tidings of entering Jannah together with a tribulation that will afflict you.\" He got in and saw that the elevated platform round the well was fully occupied. So he sat on opposite side. Sa'id bin Al- Musaiyab (May Allah be pleased with him) a subnarrator has reported: The order in which they sat down indicated the places of their burial.\n[Al-Bukhari and Muslim].\nAnother narration adds: Abu Musa Al-Ash'ari (May Allah be pleased with him) said: The Prophet (ﷺ) ordered me to guard the door. When 'Uthman was told (about the misfortune) he praised Allah then said: \"Allahu Musta'an (His help is to be sought).\"\n(The interpretation of Sa'id bin Al-Musaiyab is that the graves of Abu Bakr and 'Umar (May Allah be pleased with them) are by the side of the Prophet (ﷺ), in the same position they took when they sat next to the Prophet (ﷺ) while the grave of 'Uthman is away from their graves, in the public graveyard of Al-Madinah known as Baqi' Al-Gharqad).",
+        "heading": "Chapter: Excellence of Conveying Glad Tidings and Congratulations",
+        "narrator": "Abu Musa Al-Ash'ari (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الأدب",
+        "english": "The Book of Good Manners"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 708",
+      "inBookRef": "Book 1, Hadith 29",
+      "gradeArabic": ""
+    },
+    {
+      "id": 709,
+      "hadithNumber": "709",
+      "chapterId": "1",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه قال‏:‏ كنا قعوداً حول رسول الله صلى الله عليه وسلم ، ومعنا أبو بكر وعمر رضي الله عنهما في نفر، فقام رسول الله صلى الله عليه وسلم من بين أظهرنا فأبطأ علينا، وخشينا أن يقتطع دوننا وفزعنا فقمنا، فكنت أول من فزع، فخرجت أبتغي رسول الله صلى الله عليه وسلم ، حتى أتيت حائطاً للأنصار لبني النجار، فدرت به هل أجد له باب، فلم أجد، فإذا ربيع يدخل في جوف حائط من بئر خارجه -والربيع‏:‏ الجدول الصغير -فاحتفزت، فدخلت على رسول الله صلى الله عليه وسلم فقال‏:‏ “أبو هريرة‏؟‏” فقلت‏:‏ نعم يا رسول الله ، قال‏:‏ “ما شأنك” قلت‏:‏ كنت بين أظهرنا فقمت فأبطأت علينا، فخشينا أن تقتطع دوننا، ففزعنا، فكنت أول من فزع، فأتيت هذا الحائط فاحتفرت كما يحتفر الثعلب، وهؤلاء الناس ورائي‏.‏ فقال‏:‏ ‏\"‏يا أبا هريرة‏\"‏ وأعطاني نعليه فقال‏:‏ ‏\"‏اذهب بنعلي هاتين، فمن لقيت من وراء هذا الحائط يشهد أن لا إله إلا الله مستيقنا بها قلبه، فبشره بالجنة‏\"‏ وذكر الحديث بطوله، ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب استحباب التبشير والتهنئة بالخير"
+      },
+      "english": {
+        "hadith": "We were sitting in the company of the Messenger of Allah (ﷺ), and Abu Bakr and 'Umar (May Allah be pleased with them) were also present. All of a sudden the Messenger of Allah (ﷺ) got up and left us. When he was late to return to us we began to worry lest he should meet with trouble in our absence. I was the first to be alarmed and set out in search of him until I came to a garden belonging to Banu-Najjar (a section of the Ansar). I went round it looking for an entrance, but failed to find one. However, I saw a stream of water flowing into the garden from a well outside. I drew myself together like a fox and slinked into the place and reached the Messenger of Allah (ﷺ). He said, \"Is it Abu Hurairah?\" I replied in the affirmative. He asked, \"What is the matter with you?\" I replied, \"You were sitting with us and then you left us and delayed for a time. Fearing you had met with some adversities we got alarmed. I was the first to be alarmed. So when I came to this garden, I squeezed myself like a fox and these people are coming behind me.\" He (the Prophet (ﷺ)) gave me his sandals and said, \"O Abu Hurairah! Take these sandals of mine, and whoever you meet outside this garden testifying that La ilaha illallah (There is no true god except Allah), being assured of it in his heart, give him the glad tidings that he will enter Jannah.\" (Abu Hurairah then narrated the Hadith in full).\n[Muslim].",
+        "heading": "Chapter: Excellence of Conveying Glad Tidings and Congratulations",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الأدب",
+        "english": "The Book of Good Manners"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 709",
+      "inBookRef": "Book 1, Hadith 30",
+      "gradeArabic": ""
+    },
+    {
+      "id": 710,
+      "hadithNumber": "710",
+      "chapterId": "1",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن شماسة قال‏:‏ حضرنا عمرو بن العاص رضي الله عنه ، وهو في سياقة الموت فبكى طويلاً، وحول وجهه إلى الجدار، فجعل ابنه يقول‏:‏ يا أبتاه، أما بشرك رسول الله صلى الله عليه وسلم بكذا‏؟‏ أما بشرك رسول الله صلى الله عليه وسلم بكذا‏؟‏ فأقبل بوجهه فقال‏:‏ إن أفضل ما نعد شهادة أن لا إله إلا الله، وأن محمداً رسول الله ، إني قد كنت على أطباق ثلاث‏:‏ لقد رأيتني وما أحد أشداً بغضاً لرسول الله صلى الله عليه وسلم مني ، ولا أحب إلي من أن أكون قد استمكنت منه فقتلته، فلو مت على تلك الحال لكنت من أهل النار، فلما جعل الله الإسلام في قلبي أتيت النبي صلى الله عليه وسلمى الله عليه وسلم فقلت‏:‏ أبسط يمينك فلأبايعك، فبسط يمينه فقبضت يدي، فقال‏:‏”مالك يا عمرو‏؟‏‏\"‏ قلت‏:‏ أردت أن أشترط قال‏:‏ ‏\"‏تشترط ماذا‏؟‏‏\"‏ قلت ‏:‏ أن يغفر لي، قال‏:‏ ‏\"‏أماعلمت أن الإسلام يهدم ما كان قبله، وأن الهجرة تهدم ما كان قبلها، وأن الحج يهدم ما كان قبله” وما كان أحد أحب إلي من رسول الله صلى الله عليه وسلم ، ولا أجل في عيني منه، وما كنت أطيق أن املأ عيني منه إجلالاً له؛ ولو سئلت أن أصفه ما أطقت؛ لأني لم أكن أملاً عيني منه، ولو مت على تلك الحال لرجوت أن أكون من أهل الجنة، ثم ولينا أشياء ما أدري مال حالي فيها‏؟‏ فإذا أنا مت فلا تصحبني نائحة ولا نار، فإذا دفنتموني، فشنوا على التراب شناً، ثم أقيموا حول قبري قدر ما تنحر جزور، ويقسم لحمها، حتى أستأنس بكم، وأنظر ما أراجع به رسل ربي ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب استحباب التبشير والتهنئة بالخير"
+      },
+      "english": {
+        "hadith": "We visited 'Amr bin Al-'as (May Allah be pleased with him) when he was in his deathbed. He wept for a long time and turned his face towards the wall. His son said: \"O father, did not the Messenger of Allah (ﷺ) give you the good news of such and such? Did he not give you glad tidings of such and such?\" Then he ('Amr) turned his face towards us and said: \"The best thing which you can count upon is the affirmation that: La ilaha illallah (there is no true god except Allah), and that Muhammad is the Messenger of Allah. I have passed through three phases. I remember when I hated none more than I hated the Messenger of Allah (ﷺ), and there was no other desire stronger in me than that of killing him. Had I died in that state, I would have definitely been one of the dwellers of Fire (Hell). When Allah instilled the love for Islam in my heart, I went to Messenger of Allah (ﷺ) and said, 'Extend your right hand, so that I pledge allegiance to you.' He (ﷺ) stretched out his right hand, but I withdrew my hand. He said, 'What is the matter, 'Amr?' I said, 'I wish to lay down same conditions.' He asked, 'What conditions do you wish to put forward?' I replied, 'To be granted forgiveness.' He said, 'Do you not know that (embracing) Islam wipes out all that has gone before it (previous misdeeds). Verily, emigration wipes out all the previous sins, and the Hajj (pilgrimage) wipes out all the previous sins.' Thereafter, no one was dearer to me than Messenger of Allah (ﷺ), and none was more respectable than him in my eyes. So bright was his splendour that I could not gather enough courage to look at his face for any length of time. If I were asked to describe his feature, I would not be able to do so because I have never caught a full glimpse of his face. Had I died in that state I could have hoped to be one of the dwellers of Jannah. Thereafter, we were made responsible for many things and in the light of which I am unable to know what is in store for me. When I die, no mourner, nor fire should accompany my bier. When you bury me, throw the earth gently over me and stand over my grave for the space of time within which a camel is slaughtered and its meat is distributed so that I may enjoy your intimacy, and in your presence ascertain what answer can I give to the Messengers of my Rubb (the angels in grave).\"\n[Muslim].",
+        "heading": "Chapter: Excellence of Conveying Glad Tidings and Congratulations",
+        "narrator": "Ibn Shumasah reported:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الأدب",
+        "english": "The Book of Good Manners"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 710",
+      "inBookRef": "Book 1, Hadith 31",
+      "gradeArabic": ""
+    },
+    {
+      "id": 711,
+      "hadithNumber": "711",
+      "chapterId": "1",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "فمنها حديث زيد بن أرقم رضي الله عنه -الذي سبق في باب إكرام أهل بيت رسول الله صلى الله عليه وسلم -قال‏:‏ قام رسول الله صلى الله عليه وسلم فينا خطيباً، فحمد الله، وأثنى عليه، ووعظ وذكر، ثم قال‏:‏ “أما بعد”ألا أيها الناس إنما أنا بشر يوشك أن يأتي رسول الله ربي فأجيب، وأنا تارك فيكم ثقلين ‏:‏‏ \"‏ أولهما‏:‏ كتاب الله، فيه الهدى والنور، فخذو بكتاب الله، واستمسكوا به” فحث على كتاب الله، ورغب فيه، ثم قال‏:‏ “وأهل بيتي، أذكركم الله في أهل بيتي‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏ وقد سبق بطوله‏.‏",
+        "heading": "- باب وداع الصاحب ووصيته عند فراقه لسفر وغيره والدعاء له وطلب الدعاء منه"
+      },
+      "english": {
+        "hadith": "\"One day Messenger of Allah (ﷺ) stood amongst us to deliver a Khutbah. So he praised Allah, extolled Him, exhorted and reminded (us) and said: 'Amma Ba'du (now then)! O people, certainly I am a human being. I am about to receive a messenger of Allah my Lord (the angel of death) and I respond. And I am leaving among you two weighty things: There first of which is the Book of Allah. In is guidance and light, so hold fast to the Book of Allah and adhere to it.' So he exhorted (us) (to hold fast to it) and encouraged it then said, 'And the members of my household, I remind you of Allah with regards (of your duties) to the members of my family.\"'\n[Muslim].\nAnd it has preceded in its entirety.",
+        "heading": "Chapter: Bidding Farewell and Advising on the Eve of Departure for a Journey or Other Things",
+        "narrator": "Then from it is the narration of Zaid bin Arqam (May Allah be pleased with them) that preceded in the Chapter of \"Showing reverence to the Family of Allah's Messenger (ﷺ)\". He said:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الأدب",
+        "english": "The Book of Good Manners"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 711",
+      "inBookRef": "Book 1, Hadith 32",
+      "gradeArabic": ""
+    },
+    {
+      "id": 712,
+      "hadithNumber": "712",
+      "chapterId": "1",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي سليمان مالك بن الحويرث رضي الله عنه قال‏:‏ أتينا رسول الله صلى الله عليه وسلم ونحن شببه متقاربون، فأقمنا عنده عشرين ليلة، وكان رسول الله صلى الله عليه وسلم رحيماً رفيقاً، فظن أنّا قد اشتقنا أهلنا، فسألنا عمن تركنا من أهلنا، فأخبرناه، فقال‏:‏ “ارجعوا إلى أهليكم، فأقيموا فيهم، وعلموهم ومروهم ، وصلو صلاة كذا في حين كذا، وصلوا كذا في حين كذا، فإذا حضرت الصلاة فليؤذن لكم أحدكم، وليؤمكم أكبركم” ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏\n‏(‏‏(‏زاد البخاري في رواية له‏:‏ ‏ \"‏ وصلوا كما رأيتموني أصلي‏\"‏‏)‏‏)‏",
+        "heading": "- باب وداع الصاحب ووصيته عند فراقه لسفر وغيره والدعاء له وطلب الدعاء منه"
+      },
+      "english": {
+        "hadith": "We came to the Messenger of Allah (ﷺ) when we were all young men of nearly equal age. We stayed with him for twenty days. He was extremely kind and considerate. He perceived that we missed our families so he asked us about those we left behind, and we informed him. Then he (ﷺ) said, \"Go back to your families, stay with them, teach them (about Islam) and exhort them to do good. Perform such Salat (prayer) at such a time and such Salat at such a time. When the time for Salat is due, one of you should announce Adhan (call for prayer) and the oldest among you should lead Salat.\"\n[Al-Bukhari and Muslim].\nAl-Bukhari added in a version of his \"And pray as you have seen me pray.\"",
+        "heading": "Chapter: Bidding Farewell and Advising on the Eve of Departure for a Journey or Other Things",
+        "narrator": "Malik bin Al-Huwairith (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الأدب",
+        "english": "The Book of Good Manners"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 712",
+      "inBookRef": "Book 1, Hadith 33",
+      "gradeArabic": ""
+    },
+    {
+      "id": 713,
+      "hadithNumber": "713",
+      "chapterId": "1",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عمر بن الخطاب رضي الله عنه قال‏:‏ استأذنت النبي صلى الله عليه وسلم الله عليه وسلم في العمرة، فأذن ، وقال‏:‏‏ \"‏لا تنسانا يا أخي من دعائك‏\"‏ فقال كلمة ما يسرني أن لي بها الدنيا‏.‏\nوفي رواية قال‏:‏ “أشركنا يا أخي في دعائك” ‏(‏‏(‏رواه أبوداود، والترمذي وقال‏:‏ حديث حسن صحيح‏)‏‏)‏‏.‏",
+        "heading": "- باب وداع الصاحب ووصيته عند فراقه لسفر وغيره والدعاء له وطلب الدعاء منه"
+      },
+      "english": {
+        "hadith": "I sought permission of the Prophet (ﷺ) to perform 'Umrah, and he granted me leave and said, \"Brother, do not forget us in your supplications.\" I would not exchange these words of his for the whole world.\nAnother narration is: He (ﷺ) said, \"Include us, my brother, in your supplications.\"\n[Abu Dawud and At- Tirmidhi].",
+        "heading": "Chapter: Bidding Farewell and Advising on the Eve of Departure for a Journey or Other Things",
+        "narrator": "'Umar bin Al-Khattab (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الأدب",
+        "english": "The Book of Good Manners"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 713",
+      "inBookRef": "Book 1, Hadith 34",
+      "gradeArabic": ""
+    },
+    {
+      "id": 714,
+      "hadithNumber": "714",
+      "chapterId": "1",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن سالم بن عبد الله بن عمر أن عبد الله بن عمر رضي الله عنهما كان يقول للرجل إذا أراد سفراً‏:‏ ادن مني حتى أودعك كما كان رسول الله صلى الله عليه وسلم يودعنا، فيقول‏:‏ أستودع الله دينك، وأمانتك، وخواتيم عملك‏.‏ ‏(‏‏(‏رواه الترمذي، وقال‏:‏ حديث حسن صحيح‏)‏‏)‏‏.‏",
+        "heading": "- باب وداع الصاحب ووصيته عند فراقه لسفر وغيره والدعاء له وطلب الدعاء منه"
+      },
+      "english": {
+        "hadith": "When a man was to set out on a journey, 'Abdullah bin 'Umar (May Allah be pleased with them) would say to him: \"Draw near so that I may bid farewell to you as Messenger of Allah (ﷺ) used to bid farewell to us. (The Messenger of Allah (ﷺ) used to say: \"'Astaudi'ullaha dinaka, wa amanataka, wa khawatima 'amalika' (I entrust Allah with your Deen, your trust and your last deeds).\"\n[At-Tirmidhi].",
+        "heading": "Chapter: Bidding Farewell and Advising on the Eve of Departure for a Journey or Other Things",
+        "narrator": "Salim bin 'Abdullah bin 'Umar (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الأدب",
+        "english": "The Book of Good Manners"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 714",
+      "inBookRef": "Book 1, Hadith 35",
+      "gradeArabic": ""
+    },
+    {
+      "id": 715,
+      "hadithNumber": "715",
+      "chapterId": "1",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عبد الله بن يزيد الخطمي الصحبي رضي الله عنه قال‏:‏ كان رسول الله صلى الله عليه وسلم إذا أراد أن يودع الجيش قال‏:‏ ‏ \"‏أستودع الله دينكم، وأماناتكم،وخواتيم أعمالكم‏\"‏‏.‏\nحديث صحيح، ‏(‏‏(‏رواه أبو داود وغيره بإسناد صحيح‏)‏‏)‏‏.‏",
+        "heading": "- باب وداع الصاحب ووصيته عند فراقه لسفر وغيره والدعاء له وطلب الدعاء منه"
+      },
+      "english": {
+        "hadith": "When Messenger of Allah (ﷺ) intended to bid farewell to his army he would say: \"Astau-di'ullaha dinakaum, wa amanatakum, wa khawatima 'amalikum (I entrust Allah with your Deen, your trust and your last deeds).\"\n[Abu Dawud].",
+        "heading": "Chapter: Bidding Farewell and Advising on the Eve of Departure for a Journey or Other Things",
+        "narrator": "'Abdullah bin Yazid Al-Khatmi (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الأدب",
+        "english": "The Book of Good Manners"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 715",
+      "inBookRef": "Book 1, Hadith 36",
+      "gradeArabic": ""
+    },
+    {
+      "id": 716,
+      "hadithNumber": "716",
+      "chapterId": "1",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أنس رضي الله عنه قال‏:‏ جاء رجل إلى النبي صلى الله عليه وسلمى الله عليه وسلم فقال يا رسول الله ، إني أريدُ سفراً، فزودني، فقال‏:‏ زودك الله التقوى‏\"‏ قال‏:‏ زدني، فقال‏:‏ ‏\"‏وغفر ذنبك‏\"‏ ، قال‏:‏ زدني، قال‏:‏ “ويسر لك الخير حيثما كنت” ‏(‏‏(‏رواه الترمذي وقال ‏:‏ حديث حسن‏)‏‏)‏",
+        "heading": "- باب وداع الصاحب ووصيته عند فراقه لسفر وغيره والدعاء له وطلب الدعاء منه"
+      },
+      "english": {
+        "hadith": "A man came to the Prophet (ﷺ) and said: \"O Messenger of Allah! I intend to go on a journey, so supplicate for me.\" He (ﷺ) said, \"May Allah grant you the provision of piety.\" The man said: \"Please supplicate more for me.\" He (ﷺ) said, \"May He forgive your sins!\" The man repeated: \"Please supplicate more for me.\" Messenger of Allah (ﷺ) said, \"May He facilitate for you the doing of good wherever you are.\"\n[At-Tirmidhi].",
+        "heading": "Chapter: Bidding Farewell and Advising on the Eve of Departure for a Journey or Other Things",
+        "narrator": "Anas (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الأدب",
+        "english": "The Book of Good Manners"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 716",
+      "inBookRef": "Book 1, Hadith 37",
+      "gradeArabic": ""
+    },
+    {
+      "id": 717,
+      "hadithNumber": "717",
+      "chapterId": "1",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "-وعن جابر رضي الله عنه قال‏:‏ كان رسول الله صلى الله عليه وسلم يعلمنا الإستخارة في الأمور كلها كالسورة من القرآن ، يقول ‏:‏ إذا همّ أحدكم بالأمر، فليركع ركعتين من غير الفريضة، ثم ليقل، اللهم إني أستخيرك بعلمك، وأستقدرك بقدرتك، وأسألك من فضلك العظيم؛ فإنك تقدر ولا أقدر وتعلم ولا أعلم، وأنت علام الغيوب‏.‏ اللهم إن كنت تعلم أن هذا الأمر خير لي في ديني ومعاشي وعاقبة أمري‏\"‏ أو قال‏:‏ ‏\"‏عاجل أمري وآجله ، فاقدره لي ويسره لي، ثم بارك لي فيه، وإن كنت تعلم أن هذا الأمر شر لي في ديني ومعاشي وعاقبة أمري‏\"‏ أو قال‏:‏ ‏\"‏عاجل أمري وآجله، فاصرفه عني ، واصرفني عنه، واقدر لي الخير حيث كان، ثم ارضني به‏\"‏ قال‏:‏ ويسمي حاجته‏.‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب الإستخارة والمشاورة"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) used to teach us the Istikharah (seeking guidance from Allah) in all matters as he would teach us a Surah of the Qur'an. He used to say: \"When one of you contemplates entering upon an enterprise, let him perform two Rak'ah of optional prayer other than Fard prayers and then supplicate: \"Allahumma inni astakhiruka bi 'ilmika, wa astaqdiruka bi qudratika, wa as-'aluka min fadlikal-'azim. Fainnaka taqdiru wa la aqdiru, wa ta'lamu wa la a'lamu, wa Anta 'allamul- ghuyub. Allahumma in kunta ta'lamu anna hadhal-'amra (and name what you want to do) khairun li fi dini wa ma'ashi wa 'aqibati amri, (or he said) 'ajili amri ajilihi, faqdurhu li wa yassirhu li, thumma barik li fihi. Wa in kunta ta'lamu anna hadhal 'amra (and name what you want to do) sharrun li fi dini wa ma'ashi wa 'aqibati amri, (or he said) wa 'ajili amri wa ajilihi, fasrifhu 'anni, wasrifni 'anhu, waqdur liyal- khaira haithu kana, thumma ardini bihi.\" (O Allah, I consult You through Your Knowledge, and I seek strength through Your Power, and ask of Your Great Bounty; for You are Capable whereas I am not and, You know and I do not, and You are the Knower of hidden things. O Allah, if You know that this matter (and name it) is good for me in respect of my Deen, my livelihood and the consequences of my affairs, (or he said), the sooner or the later of my affairs then ordain it for me, make it easy for me, and bless it for me. But if You know this matter (and name it) to be bad for my Deen, my livelihood or the consequences of my affairs, (or he said) the sooner or the later of my affairs then turn it away from me, and turn me away from it, and grant me power to do good whatever it may be, and cause me to be contented with it). And let the supplicant specify the object.\"\n[Al-Bukhari]",
+        "heading": "Chapter: Istikhara (Seeking Guidance from Allah), and Consultation",
+        "narrator": "Jabir (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الأدب",
+        "english": "The Book of Good Manners"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 717",
+      "inBookRef": "Book 1, Hadith 38",
+      "gradeArabic": ""
+    },
+    {
+      "id": 718,
+      "hadithNumber": "718",
+      "chapterId": "1",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن جابر رضي الله عنه ‏:‏ كان النبي صلى الله عليه وسلم الله عليه وسلم إذا كان يوم عيد خالف الطريق‏.‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب استحباب الذهاب إلى العيد وعيادة المريض والحج والغزو الجنازة ونحوها من طريق والرجوع من طريق آخر لتكثير مواضع العبادة"
+      },
+      "english": {
+        "hadith": "On the occasion of the 'Eid, the Prophet (ﷺ) would proceed to the prayer place taking one route and returning from another.\n[Al-Bukhari].",
+        "heading": "Chapter: Excellence of Adopting Different Routes for Going and Returning on 'Eid Prayer and Various Other Occasions",
+        "narrator": "Jabir (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الأدب",
+        "english": "The Book of Good Manners"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 718",
+      "inBookRef": "Book 1, Hadith 39",
+      "gradeArabic": ""
+    },
+    {
+      "id": 719,
+      "hadithNumber": "719",
+      "chapterId": "1",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن عمر رضي الله عنهما أن رسول الله صلى الله عليه وسلم كان يخرج من طريق الشجرة، ويدخل من طريق المعرس، وإذا دخل مكة دخل من الثنية العليا ويخرج من الثنية السفلى‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب استحباب الذهاب إلى العيد وعيادة المريض والحج والغزو الجنازة ونحوها من طريق والرجوع من طريق آخر لتكثير مواضع العبادة"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) used to go by way of Ash-Shajarah and return by way of Al-Mu'arras. He would also enter Makkah through the Higher Pass and would leave it through the Lower Pass.\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Excellence of Adopting Different Routes for Going and Returning on 'Eid Prayer and Various Other Occasions",
+        "narrator": "Ibn 'Umar (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الأدب",
+        "english": "The Book of Good Manners"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 719",
+      "inBookRef": "Book 1, Hadith 40",
+      "gradeArabic": ""
+    },
+    {
+      "id": 720,
+      "hadithNumber": "720",
+      "chapterId": "1",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عائشة رضي الله عنها قالت‏:‏ كان رسول الله صلى الله عليه وسلم يعجبه التيمن في شأنه كله‏:‏ في طهوره، وترجله، وتنعله‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب استحباب تقديم اليمين في كل ماهو من باب التكريم كالوضوء والغسل والتيمم، ولبس الثوب والنعل والخف والسراويل ودخول المسجد، والسواك، والاكتحال، وتقليم الأظفار، وقص الشارب ونتف الإبط، وحلق الرأس، والسلام من الصلاة، والأكل والشرب، والمصافحة، واستلام الحجر الأسود، والخرود من الخلاء، والأخذ والعطاء، وغير ذك مما هو في معناه‏.‏ ويستحب تقديم اليسار في ضد ذلك، كالامتخاط والبصاق عن اليسار، ودخول الخلاء، والخروج من المسجد، وخلع الخف والنعل والسراويل والثوب، والإستنجاء وفعل المستقذرات وأشباه ذلك"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) liked to use his right hand in all matters: in combing his hair and wearing his shoes.\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Excellence of Using the Right Hand for Performing Various Good Acts",
+        "narrator": "'Aishah (May Allah be pleased with her) reported:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الأدب",
+        "english": "The Book of Good Manners"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 720",
+      "inBookRef": "Book 1, Hadith 41",
+      "gradeArabic": ""
+    },
+    {
+      "id": 721,
+      "hadithNumber": "721",
+      "chapterId": "1",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنها قالت‏:‏ كانت يد رسول الله صلى الله عليه وسلم ، اليمنى لطهوره وطعامه، وكان اليسرى لخلائه وما كان من أذى‏.‏ حديث صحيح، ‏(‏‏(‏رواه أبو داود وغيره بإسناد صحيح‏)‏‏)‏‏.‏",
+        "heading": "- باب استحباب تقديم اليمين في كل ماهو من باب التكريم كالوضوء والغسل والتيمم، ولبس الثوب والنعل والخف والسراويل ودخول المسجد، والسواك، والاكتحال، وتقليم الأظفار، وقص الشارب ونتف الإبط، وحلق الرأس، والسلام من الصلاة، والأكل والشرب، والمصافحة، واستلام الحجر الأسود، والخرود من الخلاء، والأخذ والعطاء، وغير ذك مما هو في معناه‏.‏ ويستحب تقديم اليسار في ضد ذلك، كالامتخاط والبصاق عن اليسار، ودخول الخلاء، والخروج من المسجد، وخلع الخف والنعل والسراويل والثوب، والإستنجاء وفعل المستقذرات وأشباه ذلك"
+      },
+      "english": {
+        "hadith": "Messenger of Allah was used to using his right hand for performing Wudu' and for eating his food whereas he was used to using his left hand in his toilet and for other similar purposes.\n[Abu Dawud]",
+        "heading": "Chapter: Excellence of Using the Right Hand for Performing Various Good Acts",
+        "narrator": "'Aishah (May Allah be pleased with her) reported:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الأدب",
+        "english": "The Book of Good Manners"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 721",
+      "inBookRef": "Book 1, Hadith 42",
+      "gradeArabic": ""
+    },
+    {
+      "id": 722,
+      "hadithNumber": "722",
+      "chapterId": "1",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أم عطية رضي الله عنها أن النبي صلى الله عليه وسلمى الله عليه وسلم ، قال لهن في غسل ابنته زينب رضي الله عنها ‏:‏ ‏ \"‏ابدأن بميامنها ومواضع الوضوء منها‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب استحباب تقديم اليمين في كل ماهو من باب التكريم كالوضوء والغسل والتيمم، ولبس الثوب والنعل والخف والسراويل ودخول المسجد، والسواك، والاكتحال، وتقليم الأظفار، وقص الشارب ونتف الإبط، وحلق الرأس، والسلام من الصلاة، والأكل والشرب، والمصافحة، واستلام الحجر الأسود، والخرود من الخلاء، والأخذ والعطاء، وغير ذك مما هو في معناه‏.‏ ويستحب تقديم اليسار في ضد ذلك، كالامتخاط والبصاق عن اليسار، ودخول الخلاء، والخروج من المسجد، وخلع الخف والنعل والسراويل والثوب، والإستنجاء وفعل المستقذرات وأشباه ذلك"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) instructed us at the time of washing the dead body of his daughter Zainab (May Allah be pleased with her) to begin with her right side, and from the parts that are washed in Wudu'.\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Excellence of Using the Right Hand for Performing Various Good Acts",
+        "narrator": "Umm 'Atiyyah (May Allah be pleased with her) reported:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الأدب",
+        "english": "The Book of Good Manners"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 722",
+      "inBookRef": "Book 1, Hadith 43",
+      "gradeArabic": ""
+    },
+    {
+      "id": 723,
+      "hadithNumber": "723",
+      "chapterId": "1",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ “ إذا انتعل أحدكم فليبدأ باليمنى، وإذا نزع فليبدأ بالشمال‏.‏لتكن اليمنى أولهما تنعل، وآخرهما تنزع‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب استحباب تقديم اليمين في كل ماهو من باب التكريم كالوضوء والغسل والتيمم، ولبس الثوب والنعل والخف والسراويل ودخول المسجد، والسواك، والاكتحال، وتقليم الأظفار، وقص الشارب ونتف الإبط، وحلق الرأس، والسلام من الصلاة، والأكل والشرب، والمصافحة، واستلام الحجر الأسود، والخرود من الخلاء، والأخذ والعطاء، وغير ذك مما هو في معناه‏.‏ ويستحب تقديم اليسار في ضد ذلك، كالامتخاط والبصاق عن اليسار، ودخول الخلاء، والخروج من المسجد، وخلع الخف والنعل والسراويل والثوب، والإستنجاء وفعل المستقذرات وأشباه ذلك"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"When any of you puts on his shoes, he should put on the right one first; and when he takes them off, he should begin with the left. Let the right shoe be the first to be put on and the last to be taken off.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Excellence of Using the Right Hand for Performing Various Good Acts",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الأدب",
+        "english": "The Book of Good Manners"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 723",
+      "inBookRef": "Book 1, Hadith 44",
+      "gradeArabic": ""
+    },
+    {
+      "id": 724,
+      "hadithNumber": "724",
+      "chapterId": "1",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن حفصة رضي الله عنها أن رسول الله صلى الله عليه وسلم ، كان يجعل يمينه لطعامه وشرابه وثيابه، ويجعل يساره لما سوى ذلك‏.‏ ‏(‏‏(‏رواه أبو داود والترمذي وغيره‏)‏‏)‏‏.‏",
+        "heading": "- باب استحباب تقديم اليمين في كل ماهو من باب التكريم كالوضوء والغسل والتيمم، ولبس الثوب والنعل والخف والسراويل ودخول المسجد، والسواك، والاكتحال، وتقليم الأظفار، وقص الشارب ونتف الإبط، وحلق الرأس، والسلام من الصلاة، والأكل والشرب، والمصافحة، واستلام الحجر الأسود، والخرود من الخلاء، والأخذ والعطاء، وغير ذك مما هو في معناه‏.‏ ويستحب تقديم اليسار في ضد ذلك، كالامتخاط والبصاق عن اليسار، ودخول الخلاء، والخروج من المسجد، وخلع الخف والنعل والسراويل والثوب، والإستنجاء وفعل المستقذرات وأشباه ذلك"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) used to use his right hand for eating, drinking and wearing his clothes and used to use his left hand for other purposes.\n[Abu Dawud and At-Tirmidhi].",
+        "heading": "Chapter: Excellence of Using the Right Hand for Performing Various Good Acts",
+        "narrator": "Hafsah (May Allah be pleased with her) reported:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الأدب",
+        "english": "The Book of Good Manners"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 724",
+      "inBookRef": "Book 1, Hadith 45",
+      "gradeArabic": ""
+    },
+    {
+      "id": 725,
+      "hadithNumber": "725",
+      "chapterId": "1",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه أن رسول الله صلى الله عليه وسلم قال‏:‏ “ إذا لبستم،وإذا توضأتم، فابدؤا بأيمانكم” حديث صحيح، ‏(‏‏(‏رواه أبو داود والترمذي بإسناد صحيح‏)‏‏)‏‏.‏",
+        "heading": "- باب استحباب تقديم اليمين في كل ماهو من باب التكريم كالوضوء والغسل والتيمم، ولبس الثوب والنعل والخف والسراويل ودخول المسجد، والسواك، والاكتحال، وتقليم الأظفار، وقص الشارب ونتف الإبط، وحلق الرأس، والسلام من الصلاة، والأكل والشرب، والمصافحة، واستلام الحجر الأسود، والخرود من الخلاء، والأخذ والعطاء، وغير ذك مما هو في معناه‏.‏ ويستحب تقديم اليسار في ضد ذلك، كالامتخاط والبصاق عن اليسار، ودخول الخلاء، والخروج من المسجد، وخلع الخف والنعل والسراويل والثوب، والإستنجاء وفعل المستقذرات وأشباه ذلك"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"When you wear your clothes or perform your Wudu', begin with your right side.\"\n[Abu Dawud and At- Tirmidhi].",
+        "heading": "Chapter: Excellence of Using the Right Hand for Performing Various Good Acts",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الأدب",
+        "english": "The Book of Good Manners"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 725",
+      "inBookRef": "Book 1, Hadith 46",
+      "gradeArabic": ""
+    },
+    {
+      "id": 726,
+      "hadithNumber": "726",
+      "chapterId": "1",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أنس رضي الله عنه أن رسول الله صلى الله عليه وسلم أتى منى‏:‏ فأتى الجمرة فرماها، ثم أتى منزله بمنى، ونحر، ثم قال للحلاق “خذ” وأشار إلى جانبه الأيمن، ثم الأيسر، ثم جعل يعطيه الناس‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏وفي رواية‏:‏ لما رمى الجمرة، ونحر نسكه وحلق‏:‏ ناول الحلاق شقه الأيمن فحلقه، ثم دعا أبا طلحة الأنصارى رضي الله عنه ، فأعطاه إياه،ثم ناوله الشق الأيسر فقال “احلق” فحلقه فأعطاه أبا طلحة فقال‏:‏ ‏ \"‏اقسمه بين الناس‏\"‏‏.‏",
+        "heading": "- باب استحباب تقديم اليمين في كل ماهو من باب التكريم كالوضوء والغسل والتيمم، ولبس الثوب والنعل والخف والسراويل ودخول المسجد، والسواك، والاكتحال، وتقليم الأظفار، وقص الشارب ونتف الإبط، وحلق الرأس، والسلام من الصلاة، والأكل والشرب، والمصافحة، واستلام الحجر الأسود، والخرود من الخلاء، والأخذ والعطاء، وغير ذك مما هو في معناه‏.‏ ويستحب تقديم اليسار في ضد ذلك، كالامتخاط والبصاق عن اليسار، ودخول الخلاء، والخروج من المسجد، وخلع الخف والنعل والسراويل والثوب، والإستنجاء وفعل المستقذرات وأشباه ذلك"
+      },
+      "english": {
+        "hadith": "When Messenger of Allah (ﷺ) went to Mina, he came to Jamrat-ul-'Aqabah and threw pebbles at it. After that, he went to his lodge in Mina and sacrificed. Then he called for a barber and pointed his right side to him, said, \"Shave from here.\" Then he pointed his left side and said, \"Take (hair) from here.\" Then he distributed his hair among the people.\n[Al-Bukhari and Muslim].\nAnother narration is: After the Messenger of Allah (ﷺ) had thrown pebbles at Jamrah and sacrificed an animal, he turned the right side of his head towards the barber who shaved it for him. Then he called Abu Talhah Ansari (May Allah be pleased with him) and gave his hair to him. Then he turned his head to the left side and asked the barber to shave it. He gave the hair to Abu Talhah and told him, \"Distribute it among the people.\"",
+        "heading": "Chapter: Excellence of Using the Right Hand for Performing Various Good Acts",
+        "narrator": "Anas (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "1",
+        "arabic": "كتاب الأدب",
+        "english": "The Book of Good Manners"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 726",
+      "inBookRef": "Book 1, Hadith 47",
+      "gradeArabic": ""
+    },
+    {
+      "id": 727,
+      "hadithNumber": "727",
+      "chapterId": "2",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن عمر بن أبى سلمة رضى الله عنهما قال‏:‏ قال لي رسول الله صلى الله عليه وسلم‏:‏‏ \"‏سم الله وكل بيمينك، وكل مما يليك‏\"‏.‏ ((متفق عليه))",
+        "heading": "- باب التسمية في أوله والحمد في آخره"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ), said to me, \"Mention Allah's Name (i.e., say Bismillah before starting eating), eat with your right hand, and eat from what is near you.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Saying Bismillah Before and Al-Hamdulillah After Eating",
+        "narrator": "'Umar bin Abu Salamah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتـــــاب أدب الطعام",
+        "english": "The Book About the Etiquette of Eating"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 727",
+      "inBookRef": "Book 2, Hadith 1",
+      "gradeArabic": ""
+    },
+    {
+      "id": 728,
+      "hadithNumber": "728",
+      "chapterId": "2",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عائشة رضى الله عنها قالت ‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ ‏ \"‏إذا أكل أحدكم فليذكر اسم الله تعالى، فإذا نسى أن يذكر اسم الله تعالى في أوله، فليقل، بسم الله أوله وآخره‏\"‏‏.‏ ((رواه أبو داود والترمذي))",
+        "heading": "- باب التسمية في أوله والحمد في آخره"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"When any of you wants to eat, he should mention the Name of Allah in the begining, (i.e., say Bismillah). If he forgets to do it in the beginning, he should say Bismillah awwalahu wa akhirahu (I begin with the Name of Allah at the beginning and at the end).\"\n[At-Tirmidhi and Abu Dawud].",
+        "heading": "Chapter: Saying Bismillah Before and Al-Hamdulillah After Eating",
+        "narrator": "'Aishah (May Allah be pleased with her) reported:"
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتـــــاب أدب الطعام",
+        "english": "The Book About the Etiquette of Eating"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 728",
+      "inBookRef": "Book 2, Hadith 2",
+      "gradeArabic": ""
+    },
+    {
+      "id": 729,
+      "hadithNumber": "729",
+      "chapterId": "2",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن جابر، رضى الله عنه قال‏:‏ سمعت رسول الله صلى الله عليه وسلم يقول‏:‏ ‏ \"‏إذا دخل الرجل بيته، فذكر الله تعالى عند دخوله وعند طعامه، قال الشيطان لأصحابه‏:‏ لا مبيت لكم ولا عشاء، وإذا دخل ، فلم يذكر الله تعالى عند دخوله، قال الشيطان‏:‏ أدركتم المبيت؛ وإذا لم يذكر الله تعالى عند طعامه قال‏:‏ أدركتم المبيت والعشاء‏\"‏ ‏. ((رواه مسلم))",
+        "heading": "- باب التسمية في أوله والحمد في آخره"
+      },
+      "english": {
+        "hadith": "I heard Messenger of Allah (ﷺ) saying, \"If a person mentions the Name of Allah upon entering his house or eating, Satan says, addressing his followers: 'You will find no where to spend the night and no dinner.' But if he enters without mentioning the Name of Allah, Satan says (to his followers); 'You have found (a place) to spend the night in, and if he does not mention the Name of Allah at the time of eating, Satan says: 'You have found (a place) to spend the night in as well as food.\"'\n[Muslim].",
+        "heading": "Chapter: Saying Bismillah Before and Al-Hamdulillah After Eating",
+        "narrator": "Jabir (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتـــــاب أدب الطعام",
+        "english": "The Book About the Etiquette of Eating"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 729",
+      "inBookRef": "Book 2, Hadith 3",
+      "gradeArabic": ""
+    },
+    {
+      "id": 730,
+      "hadithNumber": "730",
+      "chapterId": "2",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن حذيفة رضى الله عنه قال‏:‏ كنا إذا حضرنا مع رسول الله صلى الله عليه وسلم طعاماً، لم نضع أيدينا حتى يبدأ رسول الله صلى الله عليه وسلم فيضع يده‏.‏ وإنا حضرنا معه مرةً طعاماً، فجاءت جارية كأنها تدفع، فذهبت لتضع يدها في الطعام، فأخذ رسول الله صلى الله عليه وسلم بيدها، ثم جاء أعرابي كأنما يدفع فأخذ بيده، فقال رسول الله صلى الله عليه وسلم‏:‏ ‏ \"‏إن الشيطان يستحل الطعام أن لا يذكر اسم الله تعالى عليه، وإنه جاء بهذه الجارية ليستحل بها، فأخذت بيدها، فجاء بهذا الأعرابي ليستحل به، فأخذت بيده، والذي نفسي بيده إن يده في يدي مع يديهما‏\"‏ ثم ذكر اسم الله تعالى وأكل‏.‏ ‏‏((رواه مسلم))‏",
+        "heading": "- باب التسمية في أوله والحمد في آخره"
+      },
+      "english": {
+        "hadith": "When we attended a meal with the Messenger of Allah (ﷺ), we would not stretch forth our hands towards the food until he (ﷺ) would start eating first. Once, we were with him when a little girl rushed in as if someone was impelling her. She was about to lay her hand on the food when the Messenger of Allah (ﷺ) caught her hand. Then a bedouin came in rushing as if someone were pushing him. He (ﷺ) caught his hand also and said, \"Satan considers that food lawful for himself on which the Name of Allah is not mentioned. He (Satan) brought this girl to make the food lawful through her but I caught her hand. Then he brought the bedouin to make it lawful through him but I caught his hand too. By Him in Whose Hand my soul is, now Satan's hand is in my grasp along with their hands.\" Then he mentioned the Name of Allah and began to eat.\n[Muslim].",
+        "heading": "Chapter: Saying Bismillah Before and Al-Hamdulillah After Eating",
+        "narrator": "Hudhaifah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتـــــاب أدب الطعام",
+        "english": "The Book About the Etiquette of Eating"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 730",
+      "inBookRef": "Book 2, Hadith 4",
+      "gradeArabic": ""
+    },
+    {
+      "id": 731,
+      "hadithNumber": "731",
+      "chapterId": "2",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أمية بن مخشى الصحابي رضى الله عنه قال‏:‏ كان رسول الله صلى الله عليه وسلم جالساً ، ورجل يأكل، فلم يسم الله حتى لم يبق من طعامه إلا لقمة، فلما رفعها إلى فيه، قال‏:‏ بسم الله أوله وآخره، فضحك النبي صلى الله عليه وسلم، ثم قال‏:‏‏ \"‏ما زال الشيطان يأكل معه، فلما ذكر اسم الله استقاء ما فيه بطنه‏\"‏ ‏.‏ ‏‏((رواه أبو داود والنسائي))",
+        "heading": "- باب التسمية في أوله والحمد في آخره"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) was sitting while a man was eating food. That man did not mention the Name of Allah (before commencing to eat) till only a morsel of food was left. When he raised it to his mouth, he said: \"Bismillah awwalahu wa akhirahu (With the Name of Allah, in the beginning and in the end).\" Messenger of Allah (ﷺ) smiled at this and said, \"Satan had been eating with him but when he mentioned the Name of Allah, Satan vomited all that was in his stomach.\"\n[Abu Dawud and An-Nasa'i].",
+        "heading": "Chapter: Saying Bismillah Before and Al-Hamdulillah After Eating",
+        "narrator": "Umaiyyah bin Makhshi (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتـــــاب أدب الطعام",
+        "english": "The Book About the Etiquette of Eating"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 731",
+      "inBookRef": "Book 2, Hadith 5",
+      "gradeArabic": ""
+    },
+    {
+      "id": 732,
+      "hadithNumber": "732",
+      "chapterId": "2",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عائشة رضى الله عنها قالت‏:‏ كان رسول الله صلى الله عليه وسلم يأكل طعاماً في ستة من أصحابه، فجاء أعرابى، فأكله بلقمتين‏.‏ فقال رسول الله صلى الله عليه وسلم ‏ \"‏أما إنه لو سمى لكفاكم‏\"‏‏.‏((رواه الترمذي))",
+        "heading": "- باب التسمية في أوله والحمد في آخره"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) was eating with his six Companions when a desert Arab came and ate up the food in two mouthfuls. Messenger of Allah (ﷺ) said, \"Had he mentioned the Name of Allah, it would have sufficed for all of you.\"\n[At-Tirmidhi].",
+        "heading": "Chapter: Saying Bismillah Before and Al-Hamdulillah After Eating",
+        "narrator": "'Aishah (May Allah be pleased with her) reported:"
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتـــــاب أدب الطعام",
+        "english": "The Book About the Etiquette of Eating"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 732",
+      "inBookRef": "Book 2, Hadith 6",
+      "gradeArabic": ""
+    },
+    {
+      "id": 733,
+      "hadithNumber": "733",
+      "chapterId": "2",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبى أمامة رضى الله عنه أن النبي صلى الله عليه وسلم كان إذا رفع مائدته قال‏:‏ ‏ \"‏الحمد لله حمداً كثيراً طَيِّباً مباركاً فيه، غير مكفى ولامودع، ولا مستغنى عنه ربنا‏\"‏ ‏‏.‏(‏‏(‏رواه البخارى‏)‏‏)‏‏",
+        "heading": "- باب التسمية في أوله والحمد في آخره"
+      },
+      "english": {
+        "hadith": "Whenever the Prophet (ﷺ) finished a meal, he would say: \"Al-hamdu lillahi hamdan kathiran taiyyiban mubarakan fihi, ghaira makfiyyin wa la muwadda`in, wa la mustaghnan `anhu, Rabbuna. (All praise is due to Allah, praise which is abundant, pure, and full of blessings, which is indispensable and to which one cannot be indifferent).''\n[Al-Bukhari].",
+        "heading": "Chapter: Saying Bismillah Before and Al-Hamdulillah After Eating",
+        "narrator": "Abu Umamah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتـــــاب أدب الطعام",
+        "english": "The Book About the Etiquette of Eating"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 733",
+      "inBookRef": "Book 2, Hadith 7",
+      "gradeArabic": ""
+    },
+    {
+      "id": 734,
+      "hadithNumber": "734",
+      "chapterId": "2",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن معاذ بن أنس رضى الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ ‏ \"‏من أكل طعاماً فقال‏:‏ الحمد الله الذي أطعمني هذا، ورزقنيه من غير حول منى ولا قوةٍ، غفر له ما تقدم من ذنبه‏\"‏ ‏‏.‏((رواه أبو داود والترمذي))",
+        "heading": "- باب التسمية في أوله والحمد في آخره"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"He who has taken food and says at the end: 'Al- hamdu lillahi-lladhi at'amani hadha, wa razaqanihi min ghairi haulin minni wa la quwwatin (All praise is due to Allah Who has given me food to eat and provided it without any endeavour on my part or any power),' all his past sins will be forgiven.\"\n[Abu Dawud and At- Tirmidhi].",
+        "heading": "Chapter: Saying Bismillah Before and Al-Hamdulillah After Eating",
+        "narrator": "Mu'adh bin Anas (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتـــــاب أدب الطعام",
+        "english": "The Book About the Etiquette of Eating"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 734",
+      "inBookRef": "Book 2, Hadith 8",
+      "gradeArabic": ""
+    },
+    {
+      "id": 735,
+      "hadithNumber": "735",
+      "chapterId": "2",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبى هريرة رضى الله عنه قال‏:‏ ‏ \"‏ما عاب رسول الله صلى الله عليه وسلم طعاماً قط، إن اشتهاه أكله، وإن كرهه تركه‏\"‏ ‏.‏ ((متفق عليه))",
+        "heading": "- باب : لا يعيب الطعام واستحباب مدحه"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) never found fault with food. If he had inclination to eating it, he would eat; and if he disliked it, he would leave it.\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Prohibition of Criticizing Food",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتـــــاب أدب الطعام",
+        "english": "The Book About the Etiquette of Eating"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 735",
+      "inBookRef": "Book 2, Hadith 9",
+      "gradeArabic": ""
+    },
+    {
+      "id": 736,
+      "hadithNumber": "736",
+      "chapterId": "2",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن جابر رضى الله عنه أن النبي صلى الله عليه وسلم سأل أهله الأدم فقالوا‏:‏ ما عندنا إلا خل، فدعا به، فجعل يأكل ويقول‏:‏ ‏ \"‏نعم الأدم الخل، نعم الأدم الخل‏\"‏ ‏.‏‏‏((رواه مسلم))‏",
+        "heading": "- باب : لا يعيب الطعام واستحباب مدحه"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) asked for sauce and was told that there was nothing except vinegar. He asked for it and began to eat from it saying, \"How excellent is vinegar when eaten as sauce! How excellent is vinegar when eaten as Udm!\"\n[Muslim].",
+        "heading": "Chapter: Prohibition of Criticizing Food",
+        "narrator": "Jabir (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتـــــاب أدب الطعام",
+        "english": "The Book About the Etiquette of Eating"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 736",
+      "inBookRef": "Book 2, Hadith 10",
+      "gradeArabic": ""
+    },
+    {
+      "id": 737,
+      "hadithNumber": "737",
+      "chapterId": "2",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن أبى هريرة رضى الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏ \"‏إذا دعي أحدكم ، فليجب، فإن كان صائما فليصل، وإن كان مفطراً فليطعم‏\"‏ .‏‏‏((رواه مسلم))‏",
+        "heading": "- باب ما يقوله من حضر الطعام وهو صائم إذا لم يفطر"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"When any of you is invited to a meal, he should accept the invitation. If he is observing Saum (fasting), he should supplicate for the betterment of the host and if he is not fasting, he should eat.\"\n[Muslim].",
+        "heading": "Chapter: Response to an Invitation Extended to a Man Observing Saum (Fasting)",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتـــــاب أدب الطعام",
+        "english": "The Book About the Etiquette of Eating"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 737",
+      "inBookRef": "Book 2, Hadith 11",
+      "gradeArabic": ""
+    },
+    {
+      "id": 738,
+      "hadithNumber": "738",
+      "chapterId": "2",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن أبى مسعود البدرى رضى الله عنه قال‏:‏ دعا رجل النبي صلى الله عليه وسلم لطعام صنعه له خامس خمسة، فتبعهم رجل، فلما بلغ الباب، قال النبي صلى الله عليه وسلم‏:‏ ‏ \"‏إن هذا تبعنا؛ فإن شئت أن تأذن له، وإن شئت رجع‏\"‏ قال‏:‏ بل آذن له يا رسول الله ‏.‏((متفق عليه))",
+        "heading": "- باب ما يقوله من دعي إلى طعام فتبعه غيره"
+      },
+      "english": {
+        "hadith": "A man prepared some food especially for the Prophet (ﷺ) and invited him along with four others. But a man accompanied him. Having arrived at the door, Messenger of Allah (ﷺ) said to the host, \"This person has followed us. You may allow him, if you like, and if you like he will return.\" He said: \"O Messenger of Allah, I allow him, too.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: What should One say to the Host if an Invited Person is Accompanied by an Uninvited Person",
+        "narrator": "Abu Mas'ud Al-Badri (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتـــــاب أدب الطعام",
+        "english": "The Book About the Etiquette of Eating"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 738",
+      "inBookRef": "Book 2, Hadith 12",
+      "gradeArabic": ""
+    },
+    {
+      "id": 739,
+      "hadithNumber": "739",
+      "chapterId": "2",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن عمر بن أبى سلمة رضى الله عنهما قال‏:‏ كنت غلاماً في حجر رسول الله صلى الله عليه وسلم، وكانت يدي تطيش في الصحفة، فقال لي رسول الله صلى الله عليه وسلم‏:‏ ‏ \"‏ يا غلام سم الله تعالى، وكل بيمينك،وكل مما يليك‏\"‏ .((متفق عليه))",
+        "heading": "- باب الأكل مما يليه ووعظه وتأديبه من يسئ أكله"
+      },
+      "english": {
+        "hadith": "I was a boy under the care of Messenger of Allah (ﷺ), and as my hand used to wander around in the dish, he (ﷺ) said to me once, \"Mention Allah's Name (i.e., say Bismillah), eat with your right hand, and eat from what is in front of you.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Eating from What is in Front of One",
+        "narrator": "'Umar bin Abu Salamah (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتـــــاب أدب الطعام",
+        "english": "The Book About the Etiquette of Eating"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 739",
+      "inBookRef": "Book 2, Hadith 13",
+      "gradeArabic": ""
+    },
+    {
+      "id": 740,
+      "hadithNumber": "740",
+      "chapterId": "2",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن سلمةَ بن الأَكْوَع أنَّ رَجُلاً أَكَلَ عِنْدَ رَسُولِ الله بِشِمَالِهِ ، فَقَالَ : « كُلْ بِيَمِينِكَ » قَالَ : لا أسْتَطِيعُ . قَالَ : « لا اسْتَطَعْتَ » ! مَا مَنَعَهُ إِلا الكِبْرُ ! فَمَا رَفَعَهَا إِلَى فِيهِ . ((رواه مسلم))",
+        "heading": "- باب الأكل مما يليه ووعظه وتأديبه من يسئ أكله"
+      },
+      "english": {
+        "hadith": "A man ate with his left hand in the presence of Messenger of Allah (ﷺ), whereupon he said, \"Eat with your right hand.\" The man said: \"I cannot do that.\" Thereupon he (the Prophet (ﷺ)) said, \"May you not be able to do that.\" It was vanity that prevented him from doing it and he could not raise it (the right hand) up to his mouth afterwards.\n[Muslim].",
+        "heading": "Chapter: Eating from What is in Front of One",
+        "narrator": "Salamah bin Al-Akwa' (May Allah be pleased with him) reported on the authority of his father:"
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتـــــاب أدب الطعام",
+        "english": "The Book About the Etiquette of Eating"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 740",
+      "inBookRef": "Book 2, Hadith 14",
+      "gradeArabic": ""
+    },
+    {
+      "id": 741,
+      "hadithNumber": "741",
+      "chapterId": "2",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن جبلة بن سحيم قال: أصابنا عام سنةٍ مع ابن الزبير، فرزقنا تمراً، وكان عبد الله بن عمر رضى الله عنهما يمر بنا ونحن نأكل، فيقول: لا تقارونوا، فإن النبى نهى عن الإقران، ثم يقول: \"إلا أن يستأذن الرجل أخاه\" ((متفق عليه))",
+        "heading": "- باب النهى عن القران بين تمرتين ونحوهماإذا أكل جماعة بإذن رفقته"
+      },
+      "english": {
+        "hadith": "We were with 'Abdullah bin Az-Zubair (May Allah be pleased with them) in a time of famine, then we were provided with dates. (Once) when we were eating, 'Abdullah bin 'Umar (May Allah be pleased with them) passed by us and said: \"Do not eat two dates together, for Messenger of Allah (ﷺ) prohibited it, unless one seeks permission from his brother (partner).\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Prohibition of Eating Two Dates Simultaneously",
+        "narrator": "Jabalah bin Suhaim reported:"
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتـــــاب أدب الطعام",
+        "english": "The Book About the Etiquette of Eating"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 741",
+      "inBookRef": "Book 2, Hadith 15",
+      "gradeArabic": ""
+    },
+    {
+      "id": 742,
+      "hadithNumber": "742",
+      "chapterId": "2",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن وحشى بن حرب رضى الله عنه أن أصحاب رسول الله صلى الله عليه وسلم قالوا‏:‏ يا رسول الله ، إنا نأكل ولا نشبع قال‏:‏ ‏\"‏فلعلكم تفترقون‏\"‏ قالوا‏:‏ نعم‏.‏ قال‏:‏ فاجتمعوا على طعامكم، واذكروا اسم الله ، يبارك لكم فيه‏\"‏ ((رواه أبو داود)) ‏‏‏",
+        "heading": "- باب ما يقوله ويفعله من يأكل ولا يشبع"
+      },
+      "english": {
+        "hadith": "Some of the Companions of Messenger of Allah (ﷺ) said: \"We eat but are not satisfied.\" He (ﷺ) said, \"Perhaps you eat separately.\" The Companions replied in affirmative. He then said: \"Eat together and mention the Name of Allah over your food. It will be blessed for you.\"\n[Abu Dawud].",
+        "heading": "Chapter: What Should a Person Say or Do When He Eats and is Unsatisfied",
+        "narrator": "Wahshi bin Harb (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتـــــاب أدب الطعام",
+        "english": "The Book About the Etiquette of Eating"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 742",
+      "inBookRef": "Book 2, Hadith 16",
+      "gradeArabic": ""
+    },
+    {
+      "id": 743,
+      "hadithNumber": "743",
+      "chapterId": "2",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن عباس رضى الله عنهما عن النبي صلى الله عليه وسلم قال‏:‏ ‏ \"‏البركة تنزل وسط الطعام، فكلوا من حافتيه ولا تأكلوا من وسطه‏\"‏‏‏.((رواه أبو داود والترمذي))",
+        "heading": "- باب الأمر بالأكل من جانب القصعة والنهى عن الأكل من وسطها"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"Blessing descends upon food in its middle, so eat from the sides of the vessel and do not eat from its middle.\"\n[Abu Dawud and At-Tirmidhi].",
+        "heading": "Chapter: Eating from the Side of the Vessel",
+        "narrator": "Ibn 'Abbas (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتـــــاب أدب الطعام",
+        "english": "The Book About the Etiquette of Eating"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 743",
+      "inBookRef": "Book 2, Hadith 17",
+      "gradeArabic": ""
+    },
+    {
+      "id": 744,
+      "hadithNumber": "744",
+      "chapterId": "2",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عبد الله بن بشر رضى الله عنه قال‏:‏ كان للنبي صلى الله عليه وسلم قصعة يقال لها‏:‏ الغراء، يحملها أربعة رجال، فلما أضحوا وسجدوا الضحى أتى بتلك القصعة، يعنى وقد ثرد فيها، فالتقوا عليه ، فلما كثروا جثا رسول الله صلى الله عليه وسلم‏.‏فقال أعرابي ‏:‏ ما هذه الجلسة‏؟‏ قال رسول الله صلى الله عليه وسلم ‏:‏ إن الله جعلني عبداً كريماً، ولم يجعلني جباراً عنيداً، ثم قال رسول الله صلى الله عليه وسلم ‏:‏‏ \"‏كلوا من حواليها، ودعوا ذروتها يبارك فيها‏\"‏ .‏((رواه أبو داود))",
+        "heading": "- باب الأمر بالأكل من جانب القصعة والنهى عن الأكل من وسطها"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) had a large bowl called Al-Gharra', which would be carried by four men. One day, when the Companions finished their Duha (forenoon optional) prayer, Al-Gharra' was brought full of sopped bread, meat and broth, and they sat down around it. When their number increased, Messenger of Allah (ﷺ) sat down on his knees and rested on the soles of his feet. A bedouin said to him: \"What sort of sitting is that?\" Thereupon Messenger of Allah (ﷺ) said, \"Verily, Allah has made me a courteous slave not a fierce tyrant.\" Then he said, \"Eat from the sides of the bowl and leave the central part of it so that your food will be blessed.\"\n[Abu Dawud].",
+        "heading": "Chapter: Eating from the Side of the Vessel",
+        "narrator": "'Abdullah bin Busr (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتـــــاب أدب الطعام",
+        "english": "The Book About the Etiquette of Eating"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 744",
+      "inBookRef": "Book 2, Hadith 18",
+      "gradeArabic": ""
+    },
+    {
+      "id": 745,
+      "hadithNumber": "745",
+      "chapterId": "2",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن أبى جحيفة وهب بن عبد الله رضى الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ ‏ \"‏ لا آكل متكئاً‏\"‏.‏‏‏((‏رواه البخارى‏)‏‏)‏‏",
+        "heading": "- باب كراهية الأكل متكئاً"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"I do not eat reclining (against a pillow).\"\n[Al-Bukhari].",
+        "heading": "Chapter: Undesirability of Eating in a Reclining Posture",
+        "narrator": "Abu Juhaifah Wahb bin 'Abdullah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتـــــاب أدب الطعام",
+        "english": "The Book About the Etiquette of Eating"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 745",
+      "inBookRef": "Book 2, Hadith 19",
+      "gradeArabic": ""
+    },
+    {
+      "id": 746,
+      "hadithNumber": "746",
+      "chapterId": "2",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أنس رضى الله عنه قال‏:‏ رأيت رسول الله صلى الله عليه وسلم جالساً مقعياً يأكل تمراً.‏ ‏‏((رواه مسلم))‏",
+        "heading": "- باب كراهية الأكل متكئاً"
+      },
+      "english": {
+        "hadith": "I saw Messenger of Allah (ﷺ) eating some dates while sitting on his buttocks, with his legs raised.\n[Muslim].",
+        "heading": "Chapter: Undesirability of Eating in a Reclining Posture",
+        "narrator": "Anas (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتـــــاب أدب الطعام",
+        "english": "The Book About the Etiquette of Eating"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 746",
+      "inBookRef": "Book 2, Hadith 20",
+      "gradeArabic": ""
+    },
+    {
+      "id": 747,
+      "hadithNumber": "747",
+      "chapterId": "2",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن ابن عباس رضى الله عنهما قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ ‏ \"‏إذا أكل أحدكم طعاماً، فلا يمسح أصابعه حتى يلعقها أو يلعقها‏\"‏‏.‏ ‏((متفق عليه))",
+        "heading": "- باب استحباب الأكل بثلاث أصابع واستحباب لعق الأصابع، وكراهة مسحها قبل لعقها واستحباب لعق القصعة وأخذ اللقمة التي تسقط منه وأكلها ومسحها بعد اللعق بالساعد والقدم وغيرها"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"When one of you finishes eating, he should not wipe his fingers until he has licked them himself or has given them to someone else to lick for him.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Excellence of Eating with Three Fingers and Licking Them",
+        "narrator": "Ibn 'Abbas (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتـــــاب أدب الطعام",
+        "english": "The Book About the Etiquette of Eating"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 747",
+      "inBookRef": "Book 2, Hadith 21",
+      "gradeArabic": ""
+    },
+    {
+      "id": 748,
+      "hadithNumber": "748",
+      "chapterId": "2",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن كعب بن مالك رضى الله عنه قال‏:‏ رأيت رسول الله صلى الله عليه وسلم يأكل بثلاث أصابع ، فإذا فرغ لعقها‏.‏‏‏((رواه مسلم))‏ ‏",
+        "heading": "- باب استحباب الأكل بثلاث أصابع واستحباب لعق الأصابع، وكراهة مسحها قبل لعقها واستحباب لعق القصعة وأخذ اللقمة التي تسقط منه وأكلها ومسحها بعد اللعق بالساعد والقدم وغيرها"
+      },
+      "english": {
+        "hadith": "I saw Messenger of Allah (ﷺ) eating with three fingers (i.e., the thumb, the index finger and the middle finger) and licking them after having finished the food.\n[Muslim].",
+        "heading": "Chapter: Excellence of Eating with Three Fingers and Licking Them",
+        "narrator": "Ka'b bin Malik (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتـــــاب أدب الطعام",
+        "english": "The Book About the Etiquette of Eating"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 748",
+      "inBookRef": "Book 2, Hadith 22",
+      "gradeArabic": ""
+    },
+    {
+      "id": 749,
+      "hadithNumber": "749",
+      "chapterId": "2",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن جابر رضى الله عنه أن رسول الله صلى الله عليه وسلم أمر بلعق الأصابع والصحفة، وقال‏:‏ ‏ \"‏إنكم لا تدرون في أي طعامكم البركة‏\"‏.‏‏‏((رواه مسلم))‏",
+        "heading": "- باب استحباب الأكل بثلاث أصابع واستحباب لعق الأصابع، وكراهة مسحها قبل لعقها واستحباب لعق القصعة وأخذ اللقمة التي تسقط منه وأكلها ومسحها بعد اللعق بالساعد والقدم وغيرها"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) commanded the licking of fingers and the gleaning of the dish, saying, \"You do not know in which portion the blessing lies.\"\n[Muslim].",
+        "heading": "Chapter: Excellence of Eating with Three Fingers and Licking Them",
+        "narrator": "Jabir (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتـــــاب أدب الطعام",
+        "english": "The Book About the Etiquette of Eating"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 749",
+      "inBookRef": "Book 2, Hadith 23",
+      "gradeArabic": ""
+    },
+    {
+      "id": 750,
+      "hadithNumber": "750",
+      "chapterId": "2",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه أن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏إذا وقعت لقمة أحدكم، فليأخذها فليمط ما كان بها من أذى وليأكلها، ولا يدعها للشيطان، ولا يمسح يده بالمنديل حتى يلعق أصابعه؛ فإنه لا يدرى في أي طعامه البركة‏\"‏ .‏‏((رواه مسلم))‏ ‏",
+        "heading": "- باب استحباب الأكل بثلاث أصابع واستحباب لعق الأصابع، وكراهة مسحها قبل لعقها واستحباب لعق القصعة وأخذ اللقمة التي تسقط منه وأكلها ومسحها بعد اللعق بالساعد والقدم وغيرها"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah (ﷺ) said, \"When a morsel of any of you falls, he should pick it up and remove any of the dirt on it and then eat it, and should not leave it for Satan nor should wipe his hand with towel until he has licked his fingers, for he does not know in what portion of the food the blessing lies.\"\n[Muslim].",
+        "heading": "Chapter: Excellence of Eating with Three Fingers and Licking Them",
+        "narrator": "Jabir (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتـــــاب أدب الطعام",
+        "english": "The Book About the Etiquette of Eating"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 750",
+      "inBookRef": "Book 2, Hadith 24",
+      "gradeArabic": ""
+    }
+  ]
+}

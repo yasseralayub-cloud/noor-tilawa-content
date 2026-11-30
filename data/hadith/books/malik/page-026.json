@@ -1,0 +1,1265 @@
+{
+  "book": {
+    "slug": "malik",
+    "name": "Muwatta Malik",
+    "arabicName": "موطأ مالك",
+    "languagePair": "arabic_english",
+    "hadithCount": 1985
+  },
+  "page": 26,
+  "perPage": 50,
+  "total": 1985,
+  "totalPages": 40,
+  "hadiths": [
+    {
+      "id": 1251,
+      "hadithNumber": "1197",
+      "chapterId": "29",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ بُكَيْرِ بْنِ عَبْدِ اللَّهِ بْنِ الأَشَجِّ، أَنَّهُ أَخْبَرَهُ عَنْ مُعَاوِيَةَ بْنِ أَبِي عَيَّاشٍ الأَنْصَارِيِّ، أَنَّهُ كَانَ جَالِسًا مَعَ عَبْدِ اللَّهِ بْنِ الزُّبَيْرِ وَعَاصِمِ بْنِ عُمَرَ بْنِ الْخَطَّابِ قَالَ فَجَاءَهُمَا مُحَمَّدُ بْنُ إِيَاسِ بْنِ الْبُكَيْرِ فَقَالَ إِنَّ رَجُلاً مِنْ أَهْلِ الْبَادِيَةِ طَلَّقَ امْرَأَتَهُ ثَلاَثًا قَبْلَ أَنْ يَدْخُلَ بِهَا فَمَاذَا تَرَيَانِ فَقَالَ عَبْدُ اللَّهِ بْنُ الزُّبَيْرِ إِنَّ هَذَا الأَمْرَ مَا لَنَا فِيهِ قَوْلٌ فَاذْهَبْ إِلَى عَبْدِ اللَّهِ بْنِ عَبَّاسٍ وَأَبِي هُرَيْرَةَ فَإِنِّي تَرَكْتُهُمَا عِنْدَ عَائِشَةَ فَسَلْهُمَا ثُمَّ ائْتِنَا فَأَخْبِرْنَا ‏.‏ فَذَهَبَ فَسَأَلَهُمَا فَقَالَ ابْنُ عَبَّاسٍ لأَبِي هُرَيْرَةَ أَفْتِهِ يَا أَبَا هُرَيْرَةَ فَقَدْ جَاءَتْكَ مُعْضِلَةٌ ‏.‏ فَقَالَ أَبُو هُرَيْرَةَ الْوَاحِدَةُ تُبِينُهَا وَالثَّلاَثَةُ تُحَرِّمُهَا حَتَّى تَنْكِحَ زَوْجًا غَيْرَهُ ‏.‏ وَقَالَ ابْنُ عَبَّاسٍ مِثْلَ ذَلِكَ ‏.‏ قَالَ مَالِكٌ وَعَلَى ذَلِكَ الأَمْرُ عِنْدَنَا وَالثَّيِّبُ إِذَا مَلَكَهَا الرَّجُلُ فَلَمْ يَدْخُلْ بِهَا إِنَّهَا تَجْرِي مَجْرَى الْبِكْرِ الْوَاحِدَةُ تُبِينُهَا وَالثَّلاَثُ تُحَرِّمُهَا حَتَّى تَنْكِحَ زَوْجًا غَيْرَهُ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Yahya ibn Said that Bukayr ibn Abdullah al-Ashajj informed him that Muawiya ibn Abi Ayyash al- Ansari told him that he was sitting with Abdullah ibn az-Zubayr and Asim ibn Umar ibn al-Khattab when Muhammad ibn Iyas ibn al-Bukayr came up to them and said, \"A man from the desert has divorced his wife three times before consummating the marriage, what do you think?\" Abdullah ibn az-Zubayr said \"This is something about which we have no statement. Go to Abdullah ibn Abbas and Abu Hurayra. I left them with A'isha. Ask them and then come and tell us.\" He went and asked them. Ibn Abbas said to Abu Hurayra, \"Give an opinion, Abu Hurayra! A difficult one has come to you.\" Abu Hurayra said, \"One pronouncement separates her and three makes her haram until she has married another husband.\" Ibn Abbas said the like of that.\nMalik said, \"That is what is done among us, and when a man marries a woman who has been married before, and he has not had intercourse with her, she is treated as a virgin - one pronouncement separates her and three make her haram until she has married another husband.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الطلاق",
+        "english": "Divorce"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 29, Hadith 1197",
+      "inBookRef": "Book 29, Hadith 38",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1252,
+      "hadithNumber": "1198",
+      "chapterId": "29",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، عَنْ طَلْحَةَ بْنِ عَبْدِ اللَّهِ بْنِ عَوْفٍ، - قَالَ وَكَانَ أَعْلَمَهُمْ بِذَلِكَ - وَعَنْ أَبِي سَلَمَةَ بْنِ عَبْدِ الرَّحْمَنِ بْنِ عَوْفٍ، أَنَّ عَبْدَ الرَّحْمَنِ بْنَ عَوْفٍ، طَلَّقَ امْرَأَتَهُ الْبَتَّةَ وَهُوَ مَرِيضٌ فَوَرَّثَهَا عُثْمَانُ بْنُ عَفَّانَ مِنْهُ بَعْدَ انْقِضَاءِ عِدَّتِهَا ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Ibn Shihab that Talha ibn Abdullah ibn Awf said, and he knew that better than them, from Abu Salama ibn Abd ar-Rahman ibn Awf that Abd ar-Rahman ibn Awf divorced his wife irrevocably while he was terminally ill, and Uthman ibn Affan made her an heir after the end of her idda.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الطلاق",
+        "english": "Divorce"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 29, Hadith 1198",
+      "inBookRef": "Book 29, Hadith 40",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1253,
+      "hadithNumber": "1199",
+      "chapterId": "29",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ عَبْدِ اللَّهِ بْنِ الْفَضْلِ، عَنِ الأَعْرَجِ، أَنَّ عُثْمَانَ بْنَ عَفَّانَ، وَرَّثَ نِسَاءَ ابْنِ مُكْمِلٍ مِنْهُ وَكَانَ طَلَّقَهُنَّ وَهُوَ مَرِيضٌ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Abdullah ibn al-Fadl from al- Araj that Uthman ibn Affan made the wives of ibn Mukmil inherit from him, and he had divorced them while he was terminally ill.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الطلاق",
+        "english": "Divorce"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 29, Hadith 1199",
+      "inBookRef": "Book 29, Hadith 41",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1254,
+      "hadithNumber": "1200",
+      "chapterId": "29",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، أَنَّهُ سَمِعَ رَبِيعَةَ بْنَ أَبِي عَبْدِ الرَّحْمَنِ، يَقُولُ بَلَغَنِي أَنَّ امْرَأَةَ، عَبْدِ الرَّحْمَنِ بْنِ عَوْفٍ سَأَلَتْهُ أَنْ يُطَلِّقَهَا فَقَالَ إِذَا حِضْتِ ثُمَّ طَهُرْتِ فَآذِنِينِي فَلَمْ تَحِضْ حَتَّى مَرِضَ عَبْدُ الرَّحْمَنِ بْنُ عَوْفٍ فَلَمَّا طَهُرَتْ آذَنَتْهُ فَطَلَّقَهَا الْبَتَّةَ أَوْ تَطْلِيقَةً لَمْ يَكُنْ بَقِيَ لَهُ عَلَيْهَا مِنَ الطَّلاَقِ غَيْرُهَا وَعَبْدُ الرَّحْمَنِ بْنُ عَوْفٍ يَوْمَئِذٍ مَرِيضٌ فَوَرَّثَهَا عُثْمَانُ بْنُ عَفَّانَ مِنْهُ بَعْدَ انْقِضَاءِ عِدَّتِهَا ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that he heard Rabia ibn Abi Abd ar-Rahman say, ''I heard that the wife of Abd ar-Rahman ibn Awf asked him to divorce her. He said, 'When you have menstruated and are pure, then come to me.' She did not menstruate until Abd ar-Rahman ibn Awf was ill. When she was purified, she told him and he divorced her irrevocably or made a pronouncement of divorce which was all that he had left over her Abd arRahman ibn Awf was terminally ill at the time, so Uthman ibn Affan made her one of the heirs after the end of her idda.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الطلاق",
+        "english": "Divorce"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 29, Hadith 1200",
+      "inBookRef": "Book 29, Hadith 42",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1255,
+      "hadithNumber": "1201",
+      "chapterId": "29",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ يَحْيَى بْنِ حَبَّانَ، قَالَ كَانَتْ عِنْدَ جَدِّي حَبَّانَ امْرَأَتَانِ هَاشِمِيَّةٌ وَأَنْصَارِيَّةٌ فَطَلَّقَ الأَنْصَارِيَّةَ وَهِيَ تُرْضِعُ فَمَرَّتْ بِهَا سَنَةٌ ثُمَّ هَلَكَ عَنْهَا وَلَمْ تَحِضْ فَقَالَتْ أَنَا أَرِثُهُ لَمْ أَحِضْ فَاخْتَصَمَتَا إِلَى عُثْمَانَ بْنِ عَفَّانَ فَقَضَى لَهَا بِالْمِيرَاثِ فَلاَمَتِ الْهَاشِمِيَّةُ عُثْمَانَ فَقَالَ هَذَا عَمَلُ ابْنِ عَمِّكِ هُوَ أَشَارَ عَلَيْنَا بِهَذَا يَعْنِي عَلِيَّ بْنَ أَبِي طَالِبٍ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Yahya ibn Said that Muhammad ibn Yahya ibn Habban said, \"My grandfather Habban had two wives, one from the Hashimites and one from the Ansars. He divorced the Ansariyya while she was nursing, and a year passed and he died and she had still not yet menstruated. She said, 'I inherit from him. I have not menstruated yet.' The wives quarrelled and went to Uthman ibn Affan. He decided that she did inherit, and the Hashimiyya rebuked Uthman. He said, 'This is the practice of the son of your paternal uncle. He pointed this out to us.' He meant Ali ibn Abi Talib.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الطلاق",
+        "english": "Divorce"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 29, Hadith 1201",
+      "inBookRef": "Book 29, Hadith 43",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1256,
+      "hadithNumber": "1202",
+      "chapterId": "29",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، أَنَّهُ سَمِعَ ابْنَ شِهَابٍ، يَقُولُ إِذَا طَلَّقَ الرَّجُلُ امْرَأَتَهُ ثَلاَثًا وَهُوَ مَرِيضٌ فَإِنَّهَا تَرِثُهُ ‏.‏ قَالَ مَالِكٌ وَإِنْ طَلَّقَهَا وَهُوَ مَرِيضٌ قَبْلَ أَنْ يَدْخُلَ بِهَا فَلَهَا نِصْفُ الصَّدَاقِ وَلَهَا الْمِيرَاثُ وَلاَ عِدَّةَ عَلَيْهَا وَإِنْ دَخَلَ بِهَا ثُمَّ طَلَّقَهَا فَلَهَا الْمَهْرُ كُلُّهُ وَالْمِيرَاثُ الْبِكْرُ وَالثَّيِّبُ فِي هَذَا عِنْدَنَا سَوَاءٌ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that he had heard Ibn Shihab say, \"When a man who is terminally ill divorces his wife three times, she inherits from him.\"\nMalik said, \"If he divorces her while he is terminally ill before he has consummated the marriage, she has half of the bride-price and inherits, and she does not have to do an idda. If he consummated the marriage, she has all the dowry and inherits. The virgin and the previously married woman are the same in this situation according to us.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الطلاق",
+        "english": "Divorce"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 29, Hadith 1202",
+      "inBookRef": "Book 29, Hadith 44",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1257,
+      "hadithNumber": "1203",
+      "chapterId": "29",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، أَنَّهُ بَلَغَهُ أَنَّ عَبْدَ الرَّحْمَنِ بْنَ عَوْفٍ، طَلَّقَ امْرَأَةً لَهُ فَمَتَّعَ بِوَلِيدَةٍ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that he had heard that Abd ar- Rahman ibn Awf divorced his wife, and gave her compensation in the form of a slave-girl.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الطلاق",
+        "english": "Divorce"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 29, Hadith 1203",
+      "inBookRef": "Book 29, Hadith 45",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1258,
+      "hadithNumber": "1204",
+      "chapterId": "29",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ نَافِعٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ، أَنَّهُ كَانَ يَقُولُ لِكُلِّ مُطَلَّقَةٍ مُتْعَةٌ إِلاَّ الَّتِي تُطَلَّقُ وَقَدْ فُرِضَ لَهَا صَدَاقٌ وَلَمْ تُمَسَّ فَحَسْبُهَا نِصْفُ مَا فُرِضَ لَهَا ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Nafi that Abdullah ibn Umar said, \"Every divorced woman has compensation except for the one who is divorced and is allocated a bride-price and has not been touched. She has half of what was allocated to her.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الطلاق",
+        "english": "Divorce"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 29, Hadith 1204",
+      "inBookRef": "Book 29, Hadith 45",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1259,
+      "hadithNumber": "1205",
+      "chapterId": "29",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، أَنَّهُ قَالَ لِكُلِّ مُطَلَّقَةٍ مُتْعَةٌ ‏.‏ قَالَ مَالِكٌ وَبَلَغَنِي عَنِ الْقَاسِمِ بْنِ مُحَمَّدٍ، مِثْلُ ذَلِكَ ‏.‏ قَالَ مَالِكٌ لَيْسَ لِلْمُتْعَةِ عِنْدَنَا حَدٌّ مَعْرُوفٌ فِي قَلِيلِهَا وَلاَ كَثِيرِهَا ‏.",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that Ibn Shihab said, \"Every divorced woman has compensation.\"\nMalik said, \"I have also heard the same as that from al-Qasim ibn Muhammad.\"\nMalik said, \"There is no fixed limit among us as to how small or large the compensation is.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الطلاق",
+        "english": "Divorce"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 29, Hadith 1205",
+      "inBookRef": "Book 29, Hadith 46",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1260,
+      "hadithNumber": "1207",
+      "chapterId": "29",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ أَبِي الزِّنَادِ، عَنْ سُلَيْمَانَ بْنِ يَسَارٍ، أَنَّ نُفَيْعًا، مُكَاتَبًا كَانَ لأُمِّ سَلَمَةَ زَوْجِ النَّبِيِّ صلى الله عليه وسلم أَوْ عَبْدًا لَهَا كَانَتْ تَحْتَهُ امْرَأَةٌ حُرَّةٌ فَطَلَّقَهَا اثْنَتَيْنِ ثُمَّ أَرَادَ أَنْ يُرَاجِعَهَا فَأَمَرَهُ أَزْوَاجُ النَّبِيِّ صلى الله عليه وسلم أَنْ يَأْتِيَ عُثْمَانَ بْنَ عَفَّانَ فَيَسْأَلَهُ عَنْ ذَلِكَ فَلَقِيَهُ عِنْدَ الدَّرَجِ آخِذًا بِيَدِ زَيْدِ بْنِ ثَابِتٍ فَسَأَلَهُمَا فَابْتَدَرَاهُ جَمِيعًا فَقَالاَ حَرُمَتْ عَلَيْكَ حَرُمَتْ عَلَيْكَ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Abu'z-Zinad from Sulayman ibn Yasar that Nufay, a mukatab of Umm Salama the wife of the Prophet, may Allah bless him and grant him peace, or her slave, had a free woman as a wife. He divorced her twice, and then he wanted to return to her. The wives of the Prophet, may Allah bless him and grant him peace, ordered him to go to Uthman ibn Affan to ask him about it. He found him at ad-Daraj with Zayd ibn Thabit. He asked them, and they both anticipated him and said, \"She is haram for you. She is haram for you.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الطلاق",
+        "english": "Divorce"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 29, Hadith 1207",
+      "inBookRef": "Book 29, Hadith 47",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1261,
+      "hadithNumber": "1208",
+      "chapterId": "29",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، أَنَّ نُفَيْعًا، مُكَاتَبًا كَانَ لأُمِّ سَلَمَةَ زَوْجِ النَّبِيِّ صلى الله عليه وسلم طَلَّقَ امْرَأَةً حُرَّةً تَطْلِيقَتَيْنِ فَاسْتَفْتَى عُثْمَانَ بْنَ عَفَّانَ فَقَالَ حَرُمَتْ عَلَيْكَ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Ibn Shihab from Said ibn al- Musayyab that Nufay, a mukatab of Umm Salama, the wife of the Prophet, may Allah bless him and grant him peace, divorced his free wife twice, so he asked Uthman ibn Affan for an opinion, and he said, \"She is haram for you.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الطلاق",
+        "english": "Divorce"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 29, Hadith 1208",
+      "inBookRef": "Book 29, Hadith 48",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1262,
+      "hadithNumber": "1209",
+      "chapterId": "29",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ عَبْدِ رَبِّهِ بْنِ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ بْنِ الْحَارِثِ التَّيْمِيِّ، أَنَّ نُفَيْعًا، مُكَاتَبًا كَانَ لأُمِّ سَلَمَةَ زَوْجِ النَّبِيِّ صلى الله عليه وسلم اسْتَفْتَى زَيْدَ بْنَ ثَابِتٍ فَقَالَ إِنِّي طَلَّقْتُ امْرَأَةً حُرَّةً تَطْلِيقَتَيْنِ ‏.‏ فَقَالَ زَيْدُ بْنُ ثَابِتٍ حَرُمَتْ عَلَيْكَ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Abdu Rabbih ibn Said from Muhammad ibn Ibrahim ibn al-Harith at-Taymi that Nufay, a mukatab of Umm Salama, the wife of the Prophet, may Allah bless him and grant him peace, asked Zayd ibn Thabit for an opinion. He said, \"I have divorced my free wife twice.\" Zayd ibn Thabit said, \"She is haram for you.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الطلاق",
+        "english": "Divorce"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 29, Hadith 1209",
+      "inBookRef": "Book 29, Hadith 49",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1263,
+      "hadithNumber": "1210",
+      "chapterId": "29",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ نَافِعٍ، أَنَّ عَبْدَ اللَّهِ بْنَ عُمَرَ، كَانَ يَقُولُ إِذَا طَلَّقَ الْعَبْدُ امْرَأَتَهُ تَطْلِيقَتَيْنِ فَقَدْ حَرُمَتْ عَلَيْهِ حَتَّى تَنْكِحَ زَوْجًا غَيْرَهُ حُرَّةً كَانَتْ أَوْ أَمَةً وَعِدَّةُ الْحُرَّةِ ثَلاَثُ حِيَضٍ وَعِدَّةُ الأَمَةِ حَيْضَتَانِ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Nafi that Abdullah ibn Umar said, \"When the slave divorces his wife twice, she is haram for him until she has married another husband, whether she is free or a slave. The idda of a free woman is three menstrual periods, and the idda of a slave-girl is two periods.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الطلاق",
+        "english": "Divorce"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 29, Hadith 1210",
+      "inBookRef": "Book 29, Hadith 50",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1264,
+      "hadithNumber": "1211",
+      "chapterId": "29",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ نَافِعٍ، أَنَّ عَبْدَ اللَّهِ بْنَ عُمَرَ، كَانَ يَقُولُ مَنْ أَذِنَ لِعَبْدِهِ أَنْ يَنْكِحَ فَالطَّلاَقُ بِيَدِ الْعَبْدِ لَيْسَ بِيَدِ غَيْرِهِ مِنْ طَلاَقِهِ شَىْءٌ فَأَمَّا أَنْ يَأْخُذَ الرَّجُلُ أَمَةَ غُلاَمِهِ أَوْ أَمَةَ وَلِيدَتِهِ فَلاَ جُنَاحَ عَلَيْهِ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Nafi that Abdullah ibn Umar said, \"If a man gives his slave permission to marry, the divorce is in the hand of the slave, and nobody else has any power over his divorce. Nothing is held against a man who takes the slave-girl of his male slave or the slave-girl of his female-slave.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الطلاق",
+        "english": "Divorce"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 29, Hadith 1211",
+      "inBookRef": "Book 29, Hadith 51",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1265,
+      "hadithNumber": "1212",
+      "chapterId": "29",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، أَنَّ عُمَرَ بْنَ الْخَطَّابِ، قَالَ أَيُّمَا امْرَأَةٍ فَقَدَتْ زَوْجَهَا فَلَمْ تَدْرِ أَيْنَ هُوَ فَإِنَّهَا تَنْتَظِرُ أَرْبَعَ سِنِينَ ثُمَّ تَعْتَدُّ أَرْبَعَةَ أَشْهُرٍ وَعَشْرًا ثُمَّ تَحِلُّ ‏.‏ قَالَ مَالِكٌ وَإِنْ تَزَوَّجَتْ بَعْدَ انْقِضَاءِ عِدَّتِهَا فَدَخَلَ بِهَا زَوْجُهَا أَوْ لَمْ يَدْخُلْ بِهَا فَلاَ سَبِيلَ لِزَوْجِهَا الأَوَّلِ إِلَيْهَا ‏.‏ قَالَ مَالِكٌ وَذَلِكَ الأَمْرُ عِنْدَنَا وَإِنْ أَدْرَكَهَا زَوْجُهَا قَبْلَ أَنْ تَتَزَوَّجَ فَهُوَ أَحَقُّ بِهَا ‏.‏ قَالَ مَالِكٌ وَأَدْرَكْتُ النَّاسَ يُنْكِرُونَ الَّذِي قَالَ بَعْضُ النَّاسِ عَلَى عُمَرَ بْنِ الْخَطَّابِ أَنَّهُ قَالَ يُخَيَّرُ زَوْجُهَا الأَوَّلُ إِذَا جَاءَ فِي صَدَاقِهَا أَوْ فِي امْرَأَتِهِ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Malik said, \"Neither a free man nor a slave who divorces a slave- girl nor a slave who divorces a free woman, in an irrevocable divorce, is obliged to pay maintenance even if she is pregnant, and he cannot return to her.\"\nMalik said, \"A free man is not obliged to pay for the suckling of his son when he is a slave of other people, nor is a slave obliged to spend his money for what his master owns except with the permission of his master.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الطلاق",
+        "english": "Divorce"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 29, Hadith 1212",
+      "inBookRef": "Book 29, Hadith 51",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1266,
+      "hadithNumber": "1213",
+      "chapterId": "29",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "قَالَ مَالِكٌ وَبَلَغَنِي أَنَّ عُمَرَ بْنَ الْخَطَّابِ قَالَ فِي الْمَرْأَةِ يُطَلِّقُهَا زَوْجُهَا وَهُوَ غَائِبٌ عَنْهَا ثُمَّ يُرَاجِعُهَا فَلاَ يَبْلُغُهَا رَجْعَتُهُ وَقَدْ بَلَغَهَا طَلاَقُهُ إِيَّاهَا فَتَزَوَّجَتْ أَنَّهُ إِنْ دَخَلَ بِهَا زَوْجُهَا الآخَرُ أَوْ لَمْ يَدْخُلْ بِهَا فَلاَ سَبِيلَ لِزَوْجِهَا الأَوَّلِ الَّذِي كَانَ طَلَّقَهَا إِلَيْهَا ‏.‏ قَالَ مَالِكٌ وَهَذَا أَحَبُّ مَا سَمِعْتُ إِلَىَّ فِي هَذَا وَفِي الْمَفْقُودِ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Yahya ibn Said from Said ibn al-Musayyab that Umar ibn al-Khattab said, \"The woman who loses her husband and does not know where he is, waits for four years, then she does idda for four months, and then she is free to marry.\"\nMalik said, \"If she marries after her idda is over, regardless of whether the new husband has consummated the marriage or not, her first husband has no means of access to her.\"\nMalik said, \"That is what is done among us and if her husband reaches her before she has remarried, he is more entitled to her.\"\nMalik said that he had seen people disapproving of someone who said that one of the people (of knowledge) attributed to Umar ibn al-Khattab that he said, \"Her first husband chooses when he comes either her bride-price or his wife.\"\nMalik said, \"I have heard that Umar ibn al-Khattab, speaking about a woman whose husband divorced her while he was absent from her, and then he took her back and the news of his taking her back had not reached her, while the news of his divorcing her had, and so she had married again, said, 'Her first husband who divorced her has no means of access to her whether or not the new husband has consummated the marriage.' \"\nMalik said, \"This is what I like the best of what I heard about the missing man.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الطلاق",
+        "english": "Divorce"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 29, Hadith 1213",
+      "inBookRef": "Book 29, Hadith 52",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1267,
+      "hadithNumber": "1214",
+      "chapterId": "29",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ نَافِعٍ، أَنَّ عَبْدَ اللَّهِ بْنَ عُمَرَ، طَلَّقَ امْرَأَتَهُ وَهِيَ حَائِضٌ عَلَى عَهْدِ رَسُولِ اللَّهِ صلى الله عليه وسلم فَسَأَلَ عُمَرُ بْنُ الْخَطَّابِ رَسُولَ اللَّهِ صلى الله عليه وسلم عَنْ ذَلِكَ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ \"‏ مُرْهُ فَلْيُرَاجِعْهَا ثُمَّ يُمْسِكْهَا حَتَّى تَطْهُرَ ثُمَّ تَحِيضَ ثُمَّ تَطْهُرَ ثُمَّ إِنْ شَاءَ أَمْسَكَ بَعْدُ وَإِنْ شَاءَ طَلَّقَ قَبْلَ أَنْ يَمَسَّ فَتِلْكَ الْعِدَّةُ الَّتِي أَمَرَ اللَّهُ أَنْ يُطَلَّقَ لَهَا النِّسَاءُ ‏\"‏ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Nafi that Abdullah ibn Umar divorced his wife while she was menstruating in the time of the Messenger of Allah, may Allah bless him and grant him peace, Umar ibn al-Khattab asked the Messenger of Allah, may Allah bless him and grant him peace, about it. The Messenger of Allah, may Allah bless him and grant him peace, said, \"Go and tell him to take her back and keep her until she is purified and then has a period and then is purified. Then if he wishes, he an keep her, and if he wishes he should divorce her before he has intercourse with her. That is the idda which Allah has commanded for women who are divorced.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الطلاق",
+        "english": "Divorce"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 29, Hadith 1214",
+      "inBookRef": "Book 29, Hadith 53",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1268,
+      "hadithNumber": "1215",
+      "chapterId": "29",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، عَنْ عُرْوَةَ بْنِ الزُّبَيْرِ، عَنْ عَائِشَةَ أُمِّ الْمُؤْمِنِينَ، أَنَّهَا انْتَقَلَتْ حَفْصَةَ بِنْتَ عَبْدِ الرَّحْمَنِ بْنِ أَبِي بَكْرٍ الصِّدِّيقِ حِينَ دَخَلَتْ فِي الدَّمِ مِنَ الْحَيْضَةِ الثَّالِثَةِ ‏.‏ قَالَ ابْنُ شِهَابٍ فَذُكِرَ ذَلِكَ لِعَمْرَةَ بِنْتِ عَبْدِ الرَّحْمَنِ فَقَالَتْ صَدَقَ عُرْوَةُ وَقَدْ جَادَلَهَا فِي ذَلِكَ نَاسٌ فَقَالُوا إِنَّ اللَّهَ تَبَارَكَ وَتَعَالَى يَقُولُ فِي كِتَابِهِ ‏{‏ثَلاَثَةَ قُرُوءٍ‏}‏ فَقَالَتْ عَائِشَةُ صَدَقْتُمْ تَدْرُونَ مَا الأَقْرَاءُ إِنَّمَا الأَقْرَاءُ الأَطْهَارُ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Ibn Shihab from Urwa ibn az- Zubayr from A'isha, umm al-muminin, that she took Hafsa ibn Abd ar- Rahman ibn Abi Bakr as-Siddiq into her house when she had entered the third period of her idda. Ibn Shihab said, \"That was mentioned to Amra bint Abd ar-Rahman, and she said that Urwa had spoken the truth and people had argued with A'isha about it. They said that Allah, the Blessed, the Exalted, said in His Book, 'Three quru.' A'isha said, 'You spoke the truth. Do you know what quru are? Quru are times of becoming pure after menstruation .' \"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الطلاق",
+        "english": "Divorce"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 29, Hadith 1215",
+      "inBookRef": "Book 29, Hadith 54",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1269,
+      "hadithNumber": "1216",
+      "chapterId": "29",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، أَنَّهُ قَالَ سَمِعْتُ أَبَا بَكْرِ بْنَ عَبْدِ الرَّحْمَنِ، يَقُولُ مَا أَدْرَكْتُ أَحَدًا مِنْ فُقَهَائِنَا إِلاَّ وَهُوَ يَقُولُ هَذَا ‏.‏ يُرِيدُ قَوْلَ عَائِشَةَ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that Ibn Shihab said that he heard Abu Bakr ibn Abd ar-Rahman say, \"I have never seen any of our fuqaha who did not say that this was what the statement of A'isha meant.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الطلاق",
+        "english": "Divorce"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 29, Hadith 1216",
+      "inBookRef": "Book 29, Hadith 55",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1270,
+      "hadithNumber": "1217",
+      "chapterId": "29",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ نَافِعٍ، وَزَيْدِ بْنِ أَسْلَمَ، عَنْ سُلَيْمَانَ بْنِ يَسَارٍ، أَنَّ الأَحْوَصَ، هَلَكَ بِالشَّامِ حِينَ دَخَلَتِ امْرَأَتُهُ فِي الدَّمِ مِنَ الْحَيْضَةِ الثَّالِثَةِ وَقَدْ كَانَ طَلَّقَهَا فَكَتَبَ مُعَاوِيَةُ بْنُ أَبِي سُفْيَانَ إِلَى زَيْدِ بْنِ ثَابِتٍ يَسْأَلُهُ عَنْ ذَلِكَ فَكَتَبَ إِلَيْهِ زَيْدٌ إِنَّهَا إِذَا دَخَلَتْ فِي الدَّمِ مِنَ الْحَيْضَةِ الثَّالِثَةِ فَقَدْ بَرِئَتْ مِنْهُ وَبَرِئَ مِنْهَا وَلاَ تَرِثُهُ وَلاَ يَرِثُهَا ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Nafi and Zayd ibn Aslam from Sulayman ibn Yasar that al-Ahwas died in Syria when his wife had begun her third menstrual period after he had divorced her. Muawiya ibn Abi Sufyan wrote and asked Zayd ibn Thabit about that. Zayd wrote to him, \"When she began her third period, she was free from him and he was free from her, and he does not inherit from her nor she from him.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الطلاق",
+        "english": "Divorce"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 29, Hadith 1217",
+      "inBookRef": "Book 29, Hadith 56",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1271,
+      "hadithNumber": "1218",
+      "chapterId": "29",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، أَنَّهُ بَلَغَهُ عَنِ الْقَاسِمِ بْنِ مُحَمَّدٍ، وَسَالِمِ بْنِ عَبْدِ اللَّهِ، وَأَبِي، بَكْرِ بْنِ عَبْدِ الرَّحْمَنِ وَسُلَيْمَانَ بْنِ يَسَارٍ وَابْنِ شِهَابٍ أَنَّهُمْ كَانُوا يَقُولُونَ إِذَا دَخَلَتِ الْمُطَلَّقَةُ فِي الدَّمِ مِنَ الْحَيْضَةِ الثَّالِثَةِ فَقَدْ بَانَتْ مِنْ زَوْجِهَا وَلاَ مِيرَاثَ بَيْنَهُمَا وَلاَ رَجْعَةَ لَهُ عَلَيْهَا ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that he had heard that Abu Bakr ibn Abd ar-Rahman and Sulayman ibn Yasar and Ibn Shihab used to say, \"When the divorced woman enters the beginning of her third period, she is clearly separated from her husband and there is no inheritance between them and he has no access to her.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الطلاق",
+        "english": "Divorce"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 29, Hadith 1218",
+      "inBookRef": "Book 29, Hadith 57",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1272,
+      "hadithNumber": "1219",
+      "chapterId": "29",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ نَافِعٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ، أَنَّهُ كَانَ يَقُولُ إِذَا طَلَّقَ الرَّجُلُ امْرَأَتَهُ فَدَخَلَتْ فِي الدَّمِ مِنَ الْحَيْضَةِ الثَّالِثَةِ فَقَدْ بَرِئَتْ مِنْهُ وَبَرِئَ مِنْهَا ‏.‏ قَالَ مَالِكٌ وَهُوَ الأَمْرُ عِنْدَنَا ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Nafi that Abdullah ibn Umar said, \"When a man divorces his wife and she begins her third period, she is free from him and he is free from her.\"\nMalik said, \"This is how things are done among us.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الطلاق",
+        "english": "Divorce"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 29, Hadith 1219",
+      "inBookRef": "Book 29, Hadith 58",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1273,
+      "hadithNumber": "1220",
+      "chapterId": "29",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنِ الْفُضَيْلِ بْنِ أَبِي عَبْدِ اللَّهِ، مَوْلَى الْمَهْرِيِّ أَنَّ الْقَاسِمَ بْنَ مُحَمَّدٍ، وَسَالِمَ بْنَ عَبْدِ اللَّهِ، كَانَا يَقُولاَنِ إِذَا طُلِّقَتِ الْمَرْأَةُ فَدَخَلَتْ فِي الدَّمِ مِنَ الْحَيْضَةِ الثَّالِثَةِ فَقَدْ بَانَتْ مِنْهُ وَحَلَّتْ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from al-Fudayl ibn Abi Abdullah, the mawla of al-Mahri that al-Qasim ibn Muhammad and Salim ibn Abdullah said, \"When a woman is divorced and begins her third period, she is clearly separated from him and is free to marry again.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الطلاق",
+        "english": "Divorce"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 29, Hadith 1220",
+      "inBookRef": "Book 29, Hadith 59",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1274,
+      "hadithNumber": "1221",
+      "chapterId": "29",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، أَنَّهُ بَلَغَهُ عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، وَابْنِ، شِهَابٍ وَسُلَيْمَانَ بْنِ يَسَارٍ أَنَّهُمْ كَانُوا يَقُولُونَ عِدَّةُ الْمُخْتَلِعَةِ ثَلاَثَةُ قُرُوءٍ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that he had heard that Said ibn al-Musayyab and Ibn Shihab and Sulayman ibn Yasar all said, \"The idda of the woman with a khul divorce is three periods.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الطلاق",
+        "english": "Divorce"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 29, Hadith 1221",
+      "inBookRef": "Book 29, Hadith 60",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1275,
+      "hadithNumber": "1222",
+      "chapterId": "29",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، أَنَّهُ سَمِعَ ابْنَ شِهَابٍ، يَقُولُ عِدَّةُ الْمُطَلَّقَةِ الأَقْرَاءُ وَإِنْ تَبَاعَدَتْ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that he heard Ibn Shihab say, \"The idda of the divorced woman is reckoned by the menstrual cycles even if she is estranged .\" (The reason the idda is normally reckoned by the menstrual cycle is to see whether the woman is pregnant or not.)",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الطلاق",
+        "english": "Divorce"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 29, Hadith 1222",
+      "inBookRef": "Book 29, Hadith 61",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1276,
+      "hadithNumber": "1223",
+      "chapterId": "29",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ رَجُلٍ، مِنَ الأَنْصَارِ أَنَّ امْرَأَتَهُ، سَأَلَتْهُ الطَّلاَقَ فَقَالَ لَهَا إِذَا حِضْتِ فَآذِنِينِي ‏.‏ فَلَمَّا حَاضَتْ آذَنَتْهُ فَقَالَ إِذَا طَهُرْتِ فَآذِنِينِي فَلَمَّا",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Yahya ibn Said from a man of the Ansar that his wife asked him for a divorce, and he said to her, \"When you have had your period, then tell me.\" When she had her period, she told him. He said, \"When you are purified then tell me.\" When she was purified, she told him and he divorced her.\nMalik said, \"This is the best of what I have heard about it.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الطلاق",
+        "english": "Divorce"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 29, Hadith 1223",
+      "inBookRef": "Book 29, Hadith 62",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1277,
+      "hadithNumber": "1224",
+      "chapterId": "29",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنَا يَحْيَى، عَنْ مَالِكٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنِ الْقَاسِمِ بْنِ مُحَمَّدٍ، وَسُلَيْمَانَ بْنِ يَسَارٍ، أَنَّهُ سَمِعَهُمَا يَذْكُرَانِ، أَنَّ يَحْيَى بْنَ سَعِيدِ بْنِ الْعَاصِ، طَلَّقَ ابْنَةَ عَبْدِ الرَّحْمَنِ بْنِ الْحَكَمِ الْبَتَّةَ فَانْتَقَلَهَا عَبْدُ الرَّحْمَنِ بْنُ الْحَكَمِ فَأَرْسَلَتْ عَائِشَةُ أُمُّ الْمُؤْمِنِينَ إِلَى مَرْوَانَ بْنِ الْحَكَمِ وَهُوَ يَوْمَئِذٍ أَمِيرُ الْمَدِينَةِ فَقَالَتِ اتَّقِ اللَّهَ وَارْدُدِ الْمَرْأَةَ إِلَى بَيْتِهَا ‏.‏ فَقَالَ مَرْوَانُ فِي حَدِيثِ سُلَيْمَانَ إِنَّ عَبْدَ الرَّحْمَنِ غَلَبَنِي وَقَالَ مَرْوَانُ فِي حَدِيثِ الْقَاسِمِ أَوَمَا بَلَغَكَ شَأْنُ فَاطِمَةَ بِنْتِ قَيْسٍ فَقَالَتْ عَائِشَةُ لاَ يَضُرُّكَ أَنْ لاَ تَذْكُرَ حَدِيثَ فَاطِمَةَ ‏.‏ فَقَالَ مَرْوَانُ إِنْ كَانَ بِكِ الشَّرُّ فَحَسْبُكِ مَا بَيْنَ هَذَيْنِ مِنَ الشَّرِّ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik thal Yahya ibn Said heard al-Qasim ibn Muhammad and Sulayman ibn Yasar both mention that Yahya ibn Said ibn al-As divorced the daughter of Abd ar-Rahman ibn al-Hakam irrevocably, so Abd ar-Rahman ibn al-Hakam took her away A'isha umm al-muminin sent to Marwan ibn al-Hakam who was the Amir of al-Madina at that time. She said, \"Fear Allah and make him return the woman to her house.\" Marwan said in what Sulayman related, ''Abd ar-Rahman has the upper hand over me.\" Marwan said in what al-Qasim related, \"Hasn't the affair of Fatima bint Qays reached you?\" A'isha said, \"You are forced to mention the story of Fatima \" Marwan said, \"If you know that evil, whatever evil there was between those two is enough for you.\" (See hadith 67.)",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الطلاق",
+        "english": "Divorce"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 29, Hadith 1224",
+      "inBookRef": "Book 29, Hadith 63",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1278,
+      "hadithNumber": "1225",
+      "chapterId": "29",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ نَافِعٍ، أَنَّ بِنْتَ سَعِيدِ بْنِ زَيْدِ بْنِ عَمْرِو بْنِ نُفَيْلٍ، كَانَتْ تَحْتَ عَبْدِ اللَّهِ بْنِ عَمْرِو بْنِ عُثْمَانَ بْنِ عَفَّانَ فَطَلَّقَهَا الْبَتَّةَ فَانْتَقَلَتْ فَأَنْكَرَ ذَلِكَ عَلَيْهَا عَبْدُ اللَّهِ بْنُ عُمَرَ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Nafi that the daughter of Said ibn Zayd ibn Amr ibn Nufayl was the wife of Abdullah ibn Umar ibn Uthman ibn Affan, and he divorced her irrevocably and she moved out. Abdullah ibn Umar rebuked her for that.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الطلاق",
+        "english": "Divorce"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 29, Hadith 1225",
+      "inBookRef": "Book 29, Hadith 64",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1279,
+      "hadithNumber": "1226",
+      "chapterId": "29",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ نَافِعٍ، أَنَّ عَبْدَ اللَّهِ بْنَ عُمَرَ، طَلَّقَ امْرَأَةً لَهُ فِي مَسْكَنِ حَفْصَةَ زَوْجِ النَّبِيِّ صلى الله عليه وسلم وَكَانَ طَرِيقَهُ إِلَى الْمَسْجِدِ فَكَانَ يَسْلُكُ الطَّرِيقَ الأُخْرَى مِنْ أَدْبَارِ الْبُيُوتِ كَرَاهِيَةَ أَنْ يَسْتَأْذِنَ عَلَيْهَا حَتَّى رَاجَعَهَا ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Nafi that Abdullah ibn Umar divorced one of his wives in the house of Hafsa, the wife of the Prophet, may Allah bless him and grant him peace, while he was on the way to the mosque. He went another route from behind the houses being averse to ask permission to enter until he returned to her.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الطلاق",
+        "english": "Divorce"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 29, Hadith 1226",
+      "inBookRef": "Book 29, Hadith 65",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1280,
+      "hadithNumber": "1227",
+      "chapterId": "29",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، أَنَّ سَعِيدَ بْنَ الْمُسَيَّبِ، سُئِلَ عَنِ الْمَرْأَةِ، يُطَلِّقُهَا زَوْجُهَا وَهِيَ فِي بَيْتٍ بِكِرَاءٍ عَلَى مَنِ الْكِرَاءُ فَقَالَ سَعِيدُ بْنُ الْمُسَيَّبِ عَلَى زَوْجِهَا ‏.‏ قَالَ فَإِنْ لَمْ يَكُنْ عِنْدَ زَوْجِهَا قَالَ فَعَلَيْهَا ‏.‏ قَالَ فَإِنْ لَمْ يَكُنْ عِنْدَهَا قَالَ فَعَلَى الأَمِيرِ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Yahya ibn Said that Said ibn al-Musayyab was asked who was obliged to pay the rent for a woman whose husband divorced her while she was in a leased house. Said ibn al-Musayyab said, \"Her husband is obliged to pay it.\" Someone asked, \"what if her husband does not have it?\" He said, \"Then she must pay it.\" Someone asked, \"And if she does not have it?\" He said, \"Then the Amir must pay it.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الطلاق",
+        "english": "Divorce"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 29, Hadith 1227",
+      "inBookRef": "Book 29, Hadith 66",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1281,
+      "hadithNumber": "1228",
+      "chapterId": "29",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ عَبْدِ اللَّهِ بْنِ يَزِيدَ، مَوْلَى الأَسْوَدِ بْنِ سُفْيَانَ عَنْ أَبِي سَلَمَةَ بْنِ عَبْدِ الرَّحْمَنِ بْنِ عَوْفٍ، عَنْ فَاطِمَةَ بِنْتِ قَيْسٍ، أَنَّ أَبَا عَمْرِو بْنَ حَفْصٍ، طَلَّقَهَا الْبَتَّةَ وَهُوَ غَائِبٌ بِالشَّامِ فَأَرْسَلَ إِلَيْهَا وَكِيلُهُ بِشَعِيرٍ فَسَخِطَتْهُ فَقَالَ وَاللَّهِ مَا لَكِ عَلَيْنَا مِنْ شَىْءٍ ‏.‏ فَجَاءَتْ إِلَى رَسُولِ اللَّهِ صلى الله عليه وسلم فَذَكَرَتْ ذَلِكَ لَهُ فَقَالَ ‏\"‏ لَيْسَ لَكِ عَلَيْهِ نَفَقَةٌ ‏\"‏ ‏.‏ وَأَمَرَهَا أَنْ تَعْتَدَّ فِي بَيْتِ أُمِّ شَرِيكٍ ثُمَّ قَالَ ‏\"‏ تِلْكَ امْرَأَةٌ يَغْشَاهَا أَصْحَابِي اعْتَدِّي عِنْدَ عَبْدِ اللَّهِ ابْنِ أُمِّ مَكْتُومٍ فَإِنَّهُ رَجُلٌ أَعْمَى تَضَعِينَ ثِيَابَكِ عِنْدَهُ فَإِذَا حَلَلْتِ فَآذِنِينِي ‏\"‏ ‏.‏ قَالَتْ فَلَمَّا حَلَلْتُ ذَكَرْتُ لَهُ أَنَّ مُعَاوِيَةَ بْنَ أَبِي سُفْيَانَ وَأَبَا جَهْمِ بْنَ هِشَامٍ خَطَبَانِي ‏.‏ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏\"‏ أَمَّا أَبُو جَهْمٍ فَلاَ يَضَعُ عَصَاهُ عَنْ عَاتِقِهِ وَأَمَّا مُعَاوِيَةُ فَصُعْلُوكٌ لاَ مَالَ لَهُ انْكِحِي أُسَامَةَ بْنَ زَيْدٍ ‏\"‏ ‏.‏ قَالَتْ فَكَرِهْتُهُ ثُمَّ قَالَ ‏\"‏ انْكِحِي أُسَامَةَ بْنَ زَيْدٍ ‏\"‏ ‏.‏ فَنَكَحْتُهُ فَجَعَلَ اللَّهُ فِي ذَلِكَ خَيْرًا وَاغْتَبَطْتُ بِهِ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Abdullah ibn Yazid, the mawla of al-Aswad ibn Sufyan from Abu Salama ibn Abd ar-Rahman ibn Awf from Fatima bint Qays that Abu Amr ibn Hafs divorced her absolutely while he was away in Syria. His agent sent her some barley and she was displeased with it, saying, \"By Allah, I don't expect anything from you.\" She went to the Messenger of Allah, may Allah bless him and grant him peace, and mentioned it to him. He said, \"You have no maintenance.\" He then ordered her to spend her idda in the house of Umm Sharik. Then he said, \"This is a woman whom my companions visit. Spend the idda in the house of Ibn Umm Maktum. He is a blind man and you can undress at his home. When you are free to remarry, tell me.\"\nShe continued, \"When I was free to remarry, I mentioned to him that Muawiya ibn Abi Sufyan and Abu Jahm ibn Hisham had asked for me in marriage. The Messenger of Allah, may Allah bless him and grant him peace, said, 'As for Abu Jahm, he never puts down his stick from his shoulder (i.e. he is always travelling), and as for Muawiya he is a poor man with no property. Marry Usama ibn Zayd.' I objected to him and he said, 'Marry Usama ibn Zayd,' so I married him, and Allah put good in it and I was content with him.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الطلاق",
+        "english": "Divorce"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 29, Hadith 1228",
+      "inBookRef": "Book 29, Hadith 67",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1282,
+      "hadithNumber": "1229",
+      "chapterId": "29",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، أَنَّهُ سَمِعَ ابْنَ شِهَابٍ، يَقُولُ الْمَبْتُوتَةُ لاَ تَخْرُجُ مِنْ بَيْتِهَا حَتَّى تَحِلَّ وَلَيْسَتْ لَهَا نَفَقَةٌ إِلاَّ أَنْ تَكُونَ حَامِلاً فَيُنْفَقُ عَلَيْهَا حَتَّى تَضَعَ حَمْلَهَا ‏.‏ قَالَ مَالِكٌ وَهَذَا الأَمْرُ عِنْدَنَا ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that he heard Ibn Shihab say, \"The woman who is absolutely divorced does not leave her house until she is free to remarry. She has no maintenance unless she is pregnant. In that circumstance the husband spends on her until she gives birth.\"\nMalik said, \"This is what is done among us.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الطلاق",
+        "english": "Divorce"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 29, Hadith 1229",
+      "inBookRef": "Book 29, Hadith 68",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1283,
+      "hadithNumber": "",
+      "chapterId": "29",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Malik said, \"What is done among us when a slave divorces a slave- girl when she is a slave and then she is set free, is that her idda is the idda of a slave-girl, and her being set free does not change her idda whether or not he can still return to her. Her idda is not altered.\"\nMalik added, \"The hadd-punishment which a slave incurs is the same as this. When he is freed after he has incurred but before the punishment has been executed, his hadd is the hadd of the slave.\"\nMalik said, \"When a free man divorces a slave-girl three times, her idda is two periods. When a slave divorces a free woman twice, her idda is three periods.\"\nMalik said about a man who had a slave-girl as a wife, and he bought her and set her free, ''Her idda is the idda of a slave-girl, i.e. two periods, as long as he has not had intercourse with her. If he has had intercourse with her after buying her and before he set her free, she only has to wait until one period has passed . \"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الطلاق",
+        "english": "Divorce"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 29, Hadith 69",
+      "inBookRef": "Book 29, Hadith 69",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1284,
+      "hadithNumber": "1230",
+      "chapterId": "29",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، وَعَنْ يَزِيدَ بْنِ عَبْدِ اللَّهِ بْنِ قُسَيْطٍ اللَّيْثِيِّ، عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، أَنَّهُ قَالَ قَالَ عُمَرُ بْنُ الْخَطَّابِ أَيُّمَا امْرَأَةٍ طُلِّقَتْ فَحَاضَتْ حَيْضَةً أَوْ حَيْضَتَيْنِ ثُمَّ رَفَعَتْهَا حَيْضَتُهَا فَإِنَّهَا تَنْتَظِرُ تِسْعَةَ أَشْهُرٍ فَإِنْ بَانَ بِهَا حَمْلٌ فَذَلِكَ وَإِلاَّ اعْتَدَّتْ بَعْدَ التِّسْعَةِ الأَشْهُرِ ثَلاَثَةَ أَشْهُرٍ ثُمَّ حَلَّتْ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Yahya ibn Said and from Yazid ibn Abdullah ibn Qusayt al-Laythi that Said ibn al-Musayyab said, ''Umar ibn al-Khattab said, 'If a woman is divorced and has one or two periods and then stops menstruating, she must wait nine months. If it is clear that she is pregnant, that is that. If not, she must do an idda of three months after the nine, and then she is free to marry.' \"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الطلاق",
+        "english": "Divorce"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 29, Hadith 1230",
+      "inBookRef": "Book 29, Hadith 70",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1285,
+      "hadithNumber": "1231",
+      "chapterId": "29",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، أَنَّهُ كَانَ يَقُولُ الطَّلاَقُ لِلرِّجَالِ وَالْعِدَّةُ لِلنِّسَاءِ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Yahya ibn Said that Said ibn al-Musayyab said, \"Divorce belongs to men, and women have the idda.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الطلاق",
+        "english": "Divorce"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 29, Hadith 1231",
+      "inBookRef": "Book 29, Hadith 70",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1286,
+      "hadithNumber": "1232",
+      "chapterId": "29",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، أَنَّهُ قَالَ عِدَّةُ الْمُسْتَحَاضَةِ سَنَةٌ ‏.‏ قَالَ مَالِكٌ الأَمْرُ عِنْدَنَا فِي الْمُطَلَّقَةِ الَّتِي تَرْفَعُهَا حَيْضَتُهَا حِينَ يُطَلِّقُهَا زَوْجُهَا أَنَّهَا تَنْتَظِرُ تِسْعَةَ أَشْهُرٍ فَإِنْ لَمْ تَحِضْ فِيهِنَّ اعْتَدَّتْ ثَلاَثَةَ أَشْهُرٍ فَإِنْ حَاضَتْ قَبْلَ أَنْ تَسْتَكْمِلَ الأَشْهُرَ الثَّلاَثَةَ اسْتَقْبَلَتِ الْحَيْضَ فَإِنْ مَرَّتْ بِهَا تِسْعَةُ أَشْهُرٍ قَبْلَ أَنْ تَحِيضَ اعْتَدَّتْ ثَلاَثَةَ أَشْهُرٍ فَإِنْ حَاضَتِ الثَّانِيَةَ قَبْلَ أَنْ تَسْتَكْمِلَ الأَشْهُرَ الثَّلاَثَةَ اسْتَقْبَلَتِ الْحَيْضَ فَإِنْ مَرَّتْ بِهَا تِسْعَةُ أَشْهُرٍ قَبْلَ أَنْ تَحِيضَ اعْتَدَّتْ ثَلاَثَةَ أَشْهُرٍ فَإِنْ حَاضَتِ الثَّالِثَةَ كَانَتْ قَدِ اسْتَكْمَلَتْ عِدَّةَ الْحَيْضِ فَإِنْ لَمْ تَحِضِ اسْتَقْبَلَتْ ثَلاَثَةَ أَشْهُرٍ ثُمَّ حَلَّتْ وَلِزَوْجِهَا عَلَيْهَا فِي ذَلِكَ الرَّجْعَةُ قَبْلَ أَنْ تَحِلَّ إِلاَّ أَنْ يَكُونَ قَدْ بَتَّ طَلاَقَهَا ‏.‏ قَالَ مَالِكٌ السُّنَّةُ عِنْدَنَا أَنَّ الرَّجُلَ إِذَا طَلَّقَ امْرَأَتَهُ وَلَهُ عَلَيْهَا رَجْعَةٌ فَاعْتَدَّتْ بَعْضَ عِدَّتِهَا ثُمَّ ارْتَجَعَهَا ثُمَّ فَارَقَهَا قَبْلَ أَنْ يَمَسَّهَا أَنَّهَا لاَ تَبْنِي عَلَى مَا مَضَى مِنْ عِدَّتِهَا وَأَنَّهَا تَسْتَأْنِفُ مِنْ يَوْمَ طَلَّقَهَا عِدَّةً مُسْتَقْبَلَةً وَقَدْ ظَلَمَ زَوْجُهَا نَفْسَهُ وَأَخْطَأَ إِنْ كَانَ ارْتَجَعَهَا وَلاَ حَاجَةَ لَهُ بِهَا ‏.‏ قَالَ مَالِكٌ وَالأَمْرُ عِنْدَنَا أَنَّ الْمَرْأَةَ إِذَا أَسْلَمَتْ وَزَوْجُهَا كَافِرٌ ثُمَّ أَسْلَمَ فَهُوَ أَحَقُّ بِهَا مَا دَامَتْ فِي عِدَّتِهَا فَإِنِ انْقَضَتْ عِدَّتُهَا فَلاَ سَبِيلَ لَهُ عَلَيْهَا وَإِنْ تَزَوَّجَهَا بَعْدَ انْقِضَاءِ عِدَّتِهَا لَمْ يُعَدَّ ذَلِكَ طَلاَقًا وَإِنَّمَا فَسَخَهَا مِنْهُ الإِسْلاَمُ بِغَيْرِ طَلاَقٍ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Ibn Shihab that Said ibn al- Musayyab said, \"The idda of the woman who bleeds constantly is a year.\"\nMalik said, \"What is done among us about a divorced woman whose periods stop when her husband divorces her is that she waits nine months. If she has not had a period in them, she has an idda of three months. If she has a period before the end of the three months, she accepts the period. If another nine months pass without her having a period, she does an idda of three months. If she has a second period before the end of those three months, she accepts the period. If nine months then pass without a period, she does an idda of three months. If she has a third period, the idda of the period is complete. If she does not have a period, she waits three months, and then she is free to marry. Her husband can return to her before she becomes free to marry unless he made her divorce irrevocable.\"\nMalik said, \"The sunna with us is that when a man divorces his wife and has the option to return to her, and she does part of her idda and then he returns to her and then parts from her before he has had intercourse with her, she does not add to what has passed of her idda. Her husband has wronged himself and erred if he returned to her and had no need of her.\"\nMalik said, \"What is done among us is that if a woman becomes a muslim while her husband is a kafir and then he becomes muslim, he is entitled to her as long as she is in her idda. If her idda is finished, he has no access to her. If he remarries her after the end of her idda, however, that is not counted as divorce. Islam removed her from him without divorce.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الطلاق",
+        "english": "Divorce"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 29, Hadith 1232",
+      "inBookRef": "Book 29, Hadith 71",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1287,
+      "hadithNumber": "1233",
+      "chapterId": "29",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، أَنَّهُ بَلَغَهُ أَنَّ عَلِيَّ بْنَ أَبِي طَالِبٍ، قَالَ فِي الْحَكَمَيْنِ اللَّذَيْنِ قَالَ اللَّهُ تَعَالَى ‏{‏وَإِنْ خِفْتُمْ شِقَاقَ بَيْنِهِمَا فَابْعَثُوا حَكَمًا مِنْ أَهْلِهِ وَحَكَمًا مِنْ أَهْلِهَا إِنْ يُرِيدَا إِصْلاَحًا يُوَفِّقِ اللَّهُ بَيْنَهُمَا إِنَّ اللَّهَ كَانَ عَلِيمًا خَبِيرًا‏}‏ إِنَّ إِلَيْهِمَا الْفُرْقَةَ بَيْنَهُمَا وَالاِجْتِمَاعَ ‏.‏ قَالَ مَالِكٌ وَذَلِكَ أَحْسَنُ مَا سَمِعْتُ مِنْ أَهْلِ الْعِلْمِ أَنَّ الْحَكَمَيْنِ يَجُوزُ قَوْلُهُمَا بَيْنَ الرَّجُلِ وَامْرَأَتِهِ فِي الْفُرْقَةِ وَالاِجْتِمَاعِ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that he had heard that Ali ibn Abi Talib said about the two arbiters about whom Allah, the Exalted, said,\"If you fear a breach between the two, appoint an arbiter from his people, and an arbiter from her people. If they desire to set things aright, Allah will make peace between them, surely Allah is Knowing, Aware,\" (Sura 4 ayat 35), that the separation and the joining were overseen by the two of them.\nMalik said, \"That is the best of what I have heard from the people of knowledge. Whatever the two arbiters say concerning separation or joining is taken into consideration \"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الطلاق",
+        "english": "Divorce"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 29, Hadith 1233",
+      "inBookRef": "Book 29, Hadith 72",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1288,
+      "hadithNumber": "1234",
+      "chapterId": "29",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، أَنَّهُ بَلَغَهُ أَنَّ عُمَرَ بْنَ الْخَطَّابِ، وَعَبْدَ اللَّهِ بْنَ عُمَرَ، وَعَبْدَ اللَّهِ بْنَ مَسْعُودٍ، وَسَالِمَ بْنَ عَبْدِ اللَّهِ، وَالْقَاسِمَ بْنَ مُحَمَّدٍ، وَابْنَ، شِهَابٍ وَسُلَيْمَانَ بْنَ يَسَارٍ كَانُوا يَقُولُونَ إِذَا حَلَفَ الرَّجُلُ بِطَلاَقِ الْمَرْأَةِ قَبْلَ أَنْ يَنْكِحَهَا ثُمَّ أَثِمَ إِنَّ ذَلِكَ لاَزِمٌ لَهُ إِذَا نَكَحَهَا ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that he had heard that Umar ibn al-Khattab, Abdullah ibn Umar, Abdullah ibn Masud, Salim ibn Abdullah, al-Qasim ibn Muhammad, Ibn Shihab,and Sulayman ibn Yasar all said, \"If a man has vowed to divorce his wife before marrying her and then he breaks his vow, divorce is obligatory for him when he marries her.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الطلاق",
+        "english": "Divorce"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 29, Hadith 1234",
+      "inBookRef": "Book 29, Hadith 73",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1289,
+      "hadithNumber": "1235",
+      "chapterId": "29",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، أَنَّهُ بَلَغَهُ أَنَّ عَبْدَ اللَّهِ بْنَ مَسْعُودٍ، كَانَ يَقُولُ فِيمَنْ قَالَ كُلُّ امْرَأَةٍ أَنْكِحُهَا فَهِيَ طَالِقٌ إِنَّهُ إِذَا لَمْ يُسَمِّ قَبِيلَةً أَوِ امْرَأَةً بِعَيْنِهَا فَلاَ شَىْءَ عَلَيْهِ ‏.‏ قَالَ مَالِكٌ وَهَذَا أَحْسَنُ مَا سَمِعْتُ ‏.‏ قَالَ مَالِكٌ فِي الرَّجُلِ يَقُولُ لاِمْرَأَتِهِ أَنْتِ الطَّلاَقُ وَكُلُّ امْرَأَةٍ أَنْكِحُهَا فَهِيَ طَالِقٌ وَمَالُهُ صَدَقَةٌ إِنْ لَمْ يَفْعَلْ كَذَا وَكَذَا فَحَنِثَ قَالَ أَمَّا نِسَاؤُهُ فَطَلاَقٌ كَمَا قَالَ وَأَمَّا قَوْلُهُ كُلُّ امْرَأَةٍ أَنْكِحُهَا فَهِيَ طَالِقٌ فَإِنَّهُ إِذَا لَمْ يُسَمِّ امْرَأَةً بِعَيْنِهَا أَوْ قَبِيلَةً أَوْ أَرْضًا أَوْ نَحْوَ هَذَا فَلَيْسَ يَلْزَمُهُ ذَلِكَ وَلْيَتَزَوَّجْ مَا شَاءَ وَأَمَّا مَالُهُ فَلْيَتَصَدَّقْ بِثُلُثِهِ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "\"As for his wives, it is divorce as he said, and as for his statement, 'Every woman I marry is divorced', if he did not name a specific woman, tribe, or land, or such, it is not binding on him and he can marry as he wishes. As for his property, he gives a third of it away as sadaqa.\"",
+        "heading": "",
+        "narrator": "Yahya related to me from Malik that he had heard that Abdullah ibn Masud said that there was nothing binding on someone who said, \"Every woman I marry is divorced,\" if he did not name a specific tribe or woman. Malik said, \"That is the best of what I have heard.\" Malik said about a man saying to his wife, \"You are divorced, and every woman I marry is divorced,\" or that all his property would be sadaqa if he did not do such-and-such, and he broke his oath:"
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الطلاق",
+        "english": "Divorce"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 29, Hadith 1235",
+      "inBookRef": "Book 29, Hadith 73",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1290,
+      "hadithNumber": "1236",
+      "chapterId": "29",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، أَنَّهُ كَانَ يَقُولُ مَنْ تَزَوَّجَ امْرَأَةً فَلَمْ يَسْتَطِعْ أَنْ يَمَسَّهَا فَإِنَّهُ يُضْرَبُ لَهُ أَجَلٌ سَنَةً فَإِنْ مَسَّهَا وَإِلاَّ فُرِّقَ بَيْنَهُمَا ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Ibn Shihab that Said ibn al- Musayyab said, \"If someone marries a woman and cannot have intercourse with her, there is a deadline of a year set for him to have intercourse with her. If he does not, they are separated.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الطلاق",
+        "english": "Divorce"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 29, Hadith 1236",
+      "inBookRef": "Book 29, Hadith 74",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1291,
+      "hadithNumber": "1237",
+      "chapterId": "29",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، أَنَّهُ سَأَلَ ابْنَ شِهَابٍ مَتَى يُضْرَبُ لَهُ الأَجَلُ أَمِنْ يَوْمِ يَبْنِي بِهَا أَمْ مِنْ يَوْمِ تُرَافِعُهُ إِلَى السُّلْطَانِ فَقَالَ بَلْ مِنْ يَوْمِ تُرَافِعُهُ إِلَى السُّلْطَانِ ‏.‏ قَالَ مَالِكٌ فَأَمَّا الَّذِي قَدْ مَسَّ امْرَأَتَهُ ثُمَّ اعْتَرَضَ عَنْهَا فَإِنِّي لَمْ أَسْمَعْ أَنَّهُ يُضْرَبُ لَهُ أَجَلٌ وَلاَ يُفَرَّقُ بَيْنَهُمَا ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that he had asked Ibn Shihab about whether the deadline was set from the day he had married her, or from the day she raised the question before the Sultan. He said. 'It is from the day she presents it before the Sultan.'\nMalik said, \"As for someone who has intercourse with his wife and then is prevented from intercourse with her, I have not heard that there is a deadline set for him or that they are separated.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الطلاق",
+        "english": "Divorce"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 29, Hadith 1237",
+      "inBookRef": "Book 29, Hadith 754",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1292,
+      "hadithNumber": "1238",
+      "chapterId": "29",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، أَنَّهُ قَالَ بَلَغَنِي أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ لِرَجُلٍ مِنْ ثَقِيفٍ أَسْلَمَ وَعِنْدَهُ عَشْرُ نِسْوَةٍ حِينَ أَسْلَمَ الثَّقَفِيُّ ‏ \"‏ أَمْسِكْ مِنْهُنَّ أَرْبَعًا وَفَارِقْ سَائِرَهُنَّ ‏\"‏ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that Ibn Shihab said, \"I have heard that the Messenger of Allah, may Allah bless him and grant him peace, said to a man from Thaqif who had ten wives when he became muslim, 'Take four and separate from the rest.' \"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الطلاق",
+        "english": "Divorce"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 29, Hadith 1238",
+      "inBookRef": "Book 29, Hadith 76",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1293,
+      "hadithNumber": "1239",
+      "chapterId": "29",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، أَنَّهُ قَالَ سَمِعْتُ سَعِيدَ بْنَ الْمُسَيَّبِ، وَحُمَيْدَ بْنَ عَبْدِ الرَّحْمَنِ بْنِ عَوْفٍ، وَعُبَيْدَ اللَّهِ بْنَ عَبْدِ اللَّهِ بْنِ عُتْبَةَ بْنِ مَسْعُودٍ، وَسُلَيْمَانَ بْنَ يَسَارٍ، كُلُّهُمْ يَقُولُ سَمِعْتُ أَبَا هُرَيْرَةَ، يَقُولُ سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ، يَقُولُ أَيُّمَا امْرَأَةٍ طَلَّقَهَا زَوْجُهَا تَطْلِيقَةً أَوْ تَطْلِيقَتَيْنِ ثُمَّ تَرَكَهَا حَتَّى تَحِلَّ وَتَنْكِحَ زَوْجًا غَيْرَهُ فَيَمُوتَ عَنْهَا أَوْ يُطَلِّقَهَا ثُمَّ يَنْكِحُهَا زَوْجُهَا الأَوَّلُ فَإِنَّهَا تَكُونُ عِنْدَهُ عَلَى مَا بَقِيَ مِنْ طَلاَقِهَا ‏.‏ قَالَ مَالِكٌ وَعَلَى ذَلِكَ السُّنَّةُ عِنْدَنَا الَّتِي لاَ اخْتِلاَفَ فِيهَا ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that Ibn Shihab said that he had heard Said ibn al-Musayyab, Humayd ibn Abd ar-Rahman ibn Awf, Ubaydullah ibn Abdullah ibn Utba ibn Masud, and Sulayman ibn Yasarall say, that they had heard Abu Hurayra say that he had heard Umar ibn al-Khattab say, \"If a woman is divorced by her husband once or twice, and he leaves her until she is free to marry and she marries another husband and he dies or divorces her, and then she marries her first husband, she is with him according to what remains of her divorce.\"\nMalik said, \"That is what is done among us and there is no dispute about it.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الطلاق",
+        "english": "Divorce"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 29, Hadith 1239",
+      "inBookRef": "Book 29, Hadith 77",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1294,
+      "hadithNumber": "1240",
+      "chapterId": "29",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ ثَابِتِ بْنِ الأَحْنَفِ، أَنَّهُ تَزَوَّجَ أُمَّ وَلَدٍ لِعَبْدِ الرَّحْمَنِ بْنِ زَيْدِ بْنِ الْخَطَّابِ - قَالَ - فَدَعَانِي عَبْدُ اللَّهِ بْنُ عَبْدِ الرَّحْمَنِ بْنِ زَيْدِ بْنِ الْخَطَّابِ فَجِئْتُهُ فَدَخَلْتُ عَلَيْهِ فَإِذَا سِيَاطٌ مَوْضُوعَةٌ وَإِذَا قَيْدَانِ مِنْ حَدِيدٍ وَعَبْدَانِ لَهُ قَدْ أَجْلَسَهُمَا فَقَالَ طَلِّقْهَا وَإِلاَّ وَالَّذِي يُحْلَفُ بِهِ فَعَلْتُ بِكَ كَذَا وَكَذَا ‏.‏ قَالَ فَقُلْتُ هِيَ الطَّلاَقُ أَلْفًا ‏.‏ قَالَ فَخَرَجْتُ مِنْ عِنْدِهِ فَأَدْرَكْتُ عَبْدَ اللَّهِ بْنَ عُمَرَ بِطَرِيقِ مَكَّةَ فَأَخْبَرْتُهُ بِالَّذِي كَانَ مِنْ شَأْنِي فَتَغَيَّظَ عَبْدُ اللَّهِ وَقَالَ لَيْسَ ذَلِكَ بِطَلاَقٍ وَإِنَّهَا لَمْ تَحْرُمْ عَلَيْكَ فَارْجِعْ إِلَى أَهْلِكَ ‏.‏ قَالَ فَلَمْ تُقْرِرْنِي نَفْسِي حَتَّى أَتَيْتُ عَبْدَ اللَّهِ بْنَ الزُّبَيْرِ - وَهُوَ يَوْمَئِذٍ بِمَكَّةَ أَمِيرٌ عَلَيْهَا - فَأَخْبَرْتُهُ بِالَّذِي كَانَ مِنْ شَأْنِي وَبِالَّذِي قَالَ لِي عَبْدُ اللَّهِ بْنُ عُمَرَ قَالَ فَقَالَ لِي عَبْدُ اللَّهِ بْنُ الزُّبَيْرِ لَمْ تَحْرُمْ عَلَيْكَ فَارْجِعْ إِلَى أَهْلِكَ ‏.‏ وَكَتَبَ إِلَى جَابِرِ بْنِ الأَسْوَدِ الزُّهْرِيِّ - وَهُوَ أَمِيرُ الْمَدِينَةِ - يَأْمُرُهُ أَنْ يُعَاقِبَ عَبْدَ اللَّهِ بْنَ عَبْدِ الرَّحْمَنِ وَأَنْ يُخَلِّيَ بَيْنِي وَبَيْنَ أَهْلِي - قَالَ - فَقَدِمْتُ الْمَدِينَةَ فَجَهَّزَتْ صَفِيَّةُ امْرَأَةُ عَبْدِ اللَّهِ بْنِ عُمَرَ امْرَأَتِي حَتَّى أَدْخَلَتْهَا عَلَىَّ بِعِلْمِ عَبْدِ اللَّهِ بْنِ عُمَرَ ثُمَّ دَعَوْتُ عَبْدَ اللَّهِ بْنَ عُمَرَ يَوْمَ عُرْسِي لِوَلِيمَتِي فَجَاءَنِي ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Thabit ibn al-Ahnaf that he married an umm walad of Abd ar-Rahman ibn Zayd ibn al-Khattab. He said, \"Abdullah ibn Abd ar-Rahman ibn Zayd ibn al-Khattab summoned me and I went to him. I came in upon him and there were whips and two iron fetters placed there, and two of his slaves whom he had made to sit there. He said, 'Divorce her, or by He by whom one swears, I will do such-and-such to you!' I said, 'It is divorce a thousand times.' Then I left him and I saw Abdullah ibn Umar on the road to Makka and I told him about my situation. Abdullah ibn Umar was furious, and said, 'That is not divorce, and she is not haram for you, so return to your home.' I was still not at ease so I went to Abdullah ibn az-Zubayr who was the Amir of Makka at that time. I told him about my situation and what Abdullah ibn Umar had said to me. Abdullah ibn az-Zubayr said to me, 'She is not haram for you, so return to your home,' and he wrote to Jabir ibn al-Aswad az-Zuhra who was the Amir of Madina and ordered him to punish Abdullah ibn Abdar-Rahman and to have him leave me and my family alone. I went to Madina, and Safiyya, the wife of Abdullah ibn Umar fitted out my wife so that she could bring her to my house with the knowledge of Abdullah ibn Umar. Then I invited Abdullah ibn Umar on the day of my wedding to the wedding feast and he came.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الطلاق",
+        "english": "Divorce"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 29, Hadith 1240",
+      "inBookRef": "Book 29, Hadith 78",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1295,
+      "hadithNumber": "1241",
+      "chapterId": "29",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ عَبْدِ اللَّهِ بْنِ دِينَارٍ، أَنَّهُ قَالَ سَمِعْتُ عَبْدَ اللَّهِ بْنَ عُمَرَ، قَرَأَ ‏{‏يَا أَيُّهَا النَّبِيُّ إِذَا طَلَّقْتُمُ النِّسَاءَ فَطَلِّقُوهُنَّ‏}‏ لِقُبُلِ عِدَّتِهِنَّ ‏.‏ قَالَ مَالِكٌ يَعْنِي بِذَلِكَ أَنْ يُطَلِّقَ فِي كُلِّ طُهْرٍ مَرَّةً ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that Abdullah ibn Dinar said, \"I heard Abdullah ibn Umar recite from the Qur'an, 'Prophet! When you divorce women, divorce them at the beginning of their idda.'\"\nMalik said, \"He meant by that, to make one pronouncement of divorce at the beginning of each period of purity.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الطلاق",
+        "english": "Divorce"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 29, Hadith 1241",
+      "inBookRef": "Book 29, Hadith 79",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1296,
+      "hadithNumber": "1242",
+      "chapterId": "29",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، أَنَّهُ قَالَ كَانَ الرَّجُلُ إِذَا طَلَّقَ امْرَأَتَهُ ثُمَّ ارْتَجَعَهَا قَبْلَ أَنْ تَنْقَضِيَ عِدَّتُهَا كَانَ ذَلِكَ لَهُ وَإِنْ طَلَّقَهَا أَلْفَ مَرَّةٍ فَعَمَدَ رَجُلٌ إِلَى امْرَأَتِهِ فَطَلَّقَهَا حَتَّى إِذَا شَارَفَتِ انْقِضَاءَ عِدَّتِهَا رَاجَعَهَا ثُمَّ طَلَّقَهَا ثُمَّ قَالَ لاَ وَاللَّهِ لاَ آوِيكِ إِلَىَّ وَلاَ تَحِلِّينَ أَبَدًا ‏.‏ فَأَنْزَلَ اللَّهُ تَبَارَكَ وَتَعَالَى ‏{‏الطَّلاَقُ مَرَّتَانِ فَإِمْسَاكٌ بِمَعْرُوفٍ أَوْ تَسْرِيحٌ بِإِحْسَانٍ‏}‏ فَاسْتَقْبَلَ النَّاسُ الطَّلاَقَ جَدِيدًا مِنْ يَوْمِئِذٍ مَنْ كَانَ طَلَّقَ مِنْهُمْ أَوْ لَمْ يُطَلِّقْ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Hisham ibn Urwa that his father said, \"It used to be that a man would divorce his wife and then return to her before her idda was over, and that was alright, even if he divorced her a thousand times. The man went to his wife and then divorced her and when the end of her idda was in sight, he took her back and then divorced her and said, 'No! By Allah, I will not go to you and you will never be able to marry again.' Allah, the Blessed, the Exalted, sent down, 'Divorce is twice, then honourable retention or setting free kindly.' People then turned towards divorce in a new light from that day whether or not they were divorced or not divorced.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الطلاق",
+        "english": "Divorce"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 29, Hadith 1242",
+      "inBookRef": "Book 29, Hadith 80",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1297,
+      "hadithNumber": "1243",
+      "chapterId": "29",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ ثَوْرِ بْنِ زَيْدٍ الدِّيلِيِّ، أَنَّ الرَّجُلَ، كَانَ يُطَلِّقُ امْرَأَتَهُ ثُمَّ يُرَاجِعُهَا وَلاَ حَاجَةَ لَهُ بِهَا وَلاَ يُرِيدُ إِمْسَاكَهَا كَيْمَا يُطَوِّلَ بِذَلِكَ عَلَيْهَا الْعِدَّةَ لِيُضَارَّهَا فَأَنْزَلَ اللَّهُ تَبَارَكَ وَتَعَالَى ‏{‏وَلاَ تُمْسِكُوهُنَّ ضِرَارًا لِتَعْتَدُوا وَمَنْ يَفْعَلْ ذَلِكَ فَقَدْ ظَلَمَ نَفْسَهُ‏}‏ يَعِظُهُمُ اللَّهُ بِذَلِكَ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Thawr ibn Zayd ad-Dili that Allah, the Blessed, the Exalted, sent down about a man who divorced his wife and then returned to her while he had no need of her and did not mean to keep her so as to make the idda period long for her by that in order to do her harm, \"Do not retain them by force, to transgress. Whoever does that has wronged himself.\" (Sura 2 ayat 231). Allah warns them by that ayat.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الطلاق",
+        "english": "Divorce"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 29, Hadith 1243",
+      "inBookRef": "Book 29, Hadith 81",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1298,
+      "hadithNumber": "1244",
+      "chapterId": "29",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، أَنَّهُ بَلَغَهُ أَنَّ سَعِيدَ بْنَ الْمُسَيَّبِ، وَسُلَيْمَانَ بْنَ يَسَارٍ، سُئِلاَ عَنْ طَلاَقِ السَّكْرَانِ، فَقَالاَ إِذَا طَلَّقَ السَّكْرَانُ جَازَ طَلاَقُهُ وَإِنْ قَتَلَ قُتِلَ بِهِ ‏.‏ قَالَ مَالِكٌ وَعَلَى ذَلِكَ الأَمْرُ عِنْدَنَا ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that he had heard that Said ibn al-Musayyab and Sulayman ibn Yasar were asked about a man who divorced when he was drunk. They said, \"When a drunk man divorces, his divorce is allowed. If he kills, he is killed for it.\"\nMalik said, \"That is what is done among us.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الطلاق",
+        "english": "Divorce"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 29, Hadith 1244",
+      "inBookRef": "Book 29, Hadith 82",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1299,
+      "hadithNumber": "1245",
+      "chapterId": "29",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، أَنَّهُ بَلَغَهُ أَنَّ سَعِيدَ بْنَ الْمُسَيَّبِ، كَانَ يَقُولُ إِذَا لَمْ يَجِدِ الرَّجُلُ مَا يُنْفِقُ عَلَى امْرَأَتِهِ فُرِّقَ بَيْنَهُمَا ‏.‏ قَالَ مَالِكٌ وَعَلَى ذَلِكَ أَدْرَكْتُ أَهْلَ الْعِلْمِ بِبَلَدِنَا ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that he had heard that Said ibn al-Musayyab said, \"If a man does not find the means to spend on his wife, they are to be separated . \"\nMalik said, \"That is what I saw the people of knowledge in our city doing.\"\n29.30 Idda of Widows when Pregnant",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الطلاق",
+        "english": "Divorce"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 29, Hadith 1245",
+      "inBookRef": "Book 29, Hadith 82",
+      "gradeArabic": ""
+    },
+    {
+      "id": 1300,
+      "hadithNumber": "1246",
+      "chapterId": "29",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ عَبْدِ رَبِّهِ بْنِ سَعِيدِ بْنِ قَيْسٍ، عَنْ أَبِي سَلَمَةَ بْنِ عَبْدِ الرَّحْمَنِ، أَنَّهُ قَالَ سُئِلَ عَبْدُ اللَّهِ بْنُ عَبَّاسٍ وَأَبُو هُرَيْرَةَ عَنِ الْمَرْأَةِ الْحَامِلِ يُتَوَفَّى عَنْهَا زَوْجُهَا فَقَالَ ابْنُ عَبَّاسٍ آخِرَ الأَجَلَيْنِ ‏.‏ وَقَالَ أَبُو هُرَيْرَةَ إِذَا وَلَدَتْ فَقَدْ حَلَّتْ ‏.‏ فَدَخَلَ أَبُو سَلَمَةَ بْنُ عَبْدِ الرَّحْمَنِ عَلَى أُمِّ سَلَمَةَ زَوْجِ النَّبِيِّ صلى الله عليه وسلم فَسَأَلَهَا عَنْ ذَلِكَ فَقَالَتْ أُمُّ سَلَمَةَ وَلَدَتْ سُبَيْعَةُ الأَسْلَمِيَّةُ بَعْدَ وَفَاةِ زَوْجِهَا بِنِصْفِ شَهْرٍ فَخَطَبَهَا رَجُلاَنِ أَحَدُهُمَا شَابٌّ وَالآخَرُ كَهْلٌ فَحَطَّتْ إِلَى الشَّابِّ فَقَالَ الشَّيْخُ لَمْ تَحِلِّي بَعْدُ ‏.‏ وَكَانَ أَهْلُهَا غَيَبًا وَرَجَا إِذَا جَاءَ أَهْلُهَا أَنْ يُؤْثِرُوهُ بِهَا فَجَاءَتْ رَسُولَ اللَّهِ صلى الله عليه وسلم فَقَالَ ‏ \"‏ قَدْ حَلَلْتِ فَانْكِحِي مَنْ شِئْتِ ‏\"‏ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Abdu Rabbih ibn Said ibn Qays that Abu Salama ibn Abd ar-Rahman said that Abdullah ibn Abbas and Abu Hurayra were asked when a pregnant woman whose husband had died could remarry. Ibn Abbas said, \"At the end of two periods.\" Abu Hurayra said, \"When she gives birth, she is free to marry.\" Abu Salama ibn Abd ar-Rahman visited Umm Salama, the wife of the Prophet, may Allah bless him and grant him peace, and asked her about it Umm Salama said, ''Subaya al-Aslamiya gave birth half a month after the death of her husband, and two men asked to marry her. One was young and the other was old. She preferred the young man and so the older man said, 'You are not free to marry yet.' Her family were away and he hoped that when her family came, they would give her to him. She went to the Messenger of Allah, may Allah bless him and grant him peace, and he said, 'You are free to marry, so marry whomever you wish.' \"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "29",
+        "arabic": "كتاب الطلاق",
+        "english": "Divorce"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 29, Hadith 1246",
+      "inBookRef": "Book 29, Hadith 83",
+      "gradeArabic": ""
+    }
+  ]
+}

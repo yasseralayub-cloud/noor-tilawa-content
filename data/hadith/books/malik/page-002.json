@@ -1,0 +1,1265 @@
+{
+  "book": {
+    "slug": "malik",
+    "name": "Muwatta Malik",
+    "arabicName": "موطأ مالك",
+    "languagePair": "arabic_english",
+    "hadithCount": 1985
+  },
+  "page": 2,
+  "perPage": 50,
+  "total": 1985,
+  "totalPages": 40,
+  "hadiths": [
+    {
+      "id": 51,
+      "hadithNumber": "51",
+      "chapterId": "2",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ مُحَمَّدِ بْنِ الْمُنْكَدِرِ، وَعَنْ صَفْوَانَ بْنِ سُلَيْمٍ، أَنَّهُمَا أَخْبَرَاهُ عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ بْنِ الْحَارِثِ التَّيْمِيِّ، عَنْ رَبِيعَةَ بْنِ عَبْدِ اللَّهِ بْنِ الْهُدَيْرِ، أَنَّهُ تَعَشَّى مَعَ عُمَرَ بْنِ الْخَطَّابِ ثُمَّ صَلَّى وَلَمْ يَتَوَضَّأْ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that both Muhammad ibn al-Munkadir and Safwan ibn Sulaym transmitted to him from Muhammad ibn Ibrahim ibn al-Harith at-Taymi from Rabia ibn Abdullah ibn al-Hudayr that he had eaten an evening meal with Umar ibn al-Khattab who then prayed without doing wudu.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتاب الطهارة",
+        "english": "Purity"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 2, Hadith 51",
+      "inBookRef": "Book 2, Hadith 21",
+      "gradeArabic": ""
+    },
+    {
+      "id": 52,
+      "hadithNumber": "52",
+      "chapterId": "2",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ ضَمْرَةَ بْنِ سَعِيدٍ الْمَازِنِيِّ، عَنْ أَبَانَ بْنِ عُثْمَانَ، أَنَّ عُثْمَانَ بْنَ عَفَّانَ، أَكَلَ خُبْزًا وَلَحْمًا ثُمَّ مَضْمَضَ وَغَسَلَ يَدَيْهِ وَمَسَحَ بِهِمَا وَجْهَهُ ثُمَّ صَلَّى وَلَمْ يَتَوَضَّأْ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Damra ibn Said al-Mazini from Aban ibn Uthman that Uthman ibn Affan ate bread and meat, rinsed his mouth out, washed his hands and wiped his face with them, and then prayed without doing wudu.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتاب الطهارة",
+        "english": "Purity"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 2, Hadith 52",
+      "inBookRef": "Book 2, Hadith 22",
+      "gradeArabic": ""
+    },
+    {
+      "id": 53,
+      "hadithNumber": "53",
+      "chapterId": "2",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، أَنَّهُ بَلَغَهُ أَنَّ عَلِيَّ بْنَ أَبِي طَالِبٍ، وَعَبْدَ اللَّهِ بْنَ عَبَّاسٍ، كَانَا لاَ يَتَوَضَّآنِ مِمَّا مَسَّتِ النَّارُ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that he had heard that Ali ibn Abi Talib and Abdullah ibn Abbas did not do wudu after eating cooked food.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتاب الطهارة",
+        "english": "Purity"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 2, Hadith 53",
+      "inBookRef": "Book 2, Hadith 23",
+      "gradeArabic": ""
+    },
+    {
+      "id": 54,
+      "hadithNumber": "54",
+      "chapterId": "2",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، أَنَّهُ سَأَلَ عَبْدَ اللَّهِ بْنَ عَامِرِ بْنِ رَبِيعَةَ عَنِ الرَّجُلِ، يَتَوَضَّأُ لِلصَّلاَةِ ثُمَّ يُصِيبُ طَعَامًا قَدْ مَسَّتْهُ النَّارُ أَيَتَوَضَأُ قَالَ رَأَيْتُ أَبِي يَفْعَلُ ذَلِكَ وَلاَ يَتَوَضَّأُ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Yahya ibn Said that he asked Abdullah ibn Amir ibn Rabia whether a man who did wudu for prayer and then ate cooked food had to do wudu again. He said, \"I saw my father do that without doing wudu .\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتاب الطهارة",
+        "english": "Purity"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 2, Hadith 54",
+      "inBookRef": "Book 2, Hadith 24",
+      "gradeArabic": ""
+    },
+    {
+      "id": 55,
+      "hadithNumber": "55",
+      "chapterId": "2",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ أَبِي نُعَيْمٍ، وَهْبِ بْنِ كَيْسَانَ أَنَّهُ سَمِعَ جَابِرَ بْنَ عَبْدِ اللَّهِ الأَنْصَارِيَّ، يَقُولُ رَأَيْتُ أَبَا بَكْرٍ الصِّدِّيقَ أَكَلَ لَحْمًا ثُمَّ صَلَّى وَلَمْ يَتَوَضَّأْ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Abu Nuaym Wahb ibn Kaysan that he heard Jabir ibn Abdullah al-Ansari saying, \"I saw Abu Bakr as- Siddiq eat meat and then pray without doing wudu.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتاب الطهارة",
+        "english": "Purity"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 2, Hadith 55",
+      "inBookRef": "Book 2, Hadith 25",
+      "gradeArabic": ""
+    },
+    {
+      "id": 56,
+      "hadithNumber": "56",
+      "chapterId": "2",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ مُحَمَّدِ بْنِ الْمُنْكَدِرِ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم دُعِيَ لِطَعَامٍ فَقُرِّبَ إِلَيْهِ خُبْزٌ وَلَحْمٌ فَأَكَلَ مِنْهُ ثُمَّ تَوَضَّأَ وَصَلَّى ثُمَّ أُتِيَ بِفَضْلِ ذَلِكَ الطَّعَامِ فَأَكَلَ مِنْهُ ثُمَّ صَلَّى وَلَمْ يَتَوَضَّأْ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Muhammad ibn al-Munkadir that the Messenger of Allah, may Allah bless him and grant him peace, was invited to eat, and some bread and meat was brought to him. He ate some of it, and then did wudu and prayed. Then more of the same food was brought and he ate some more and then prayed without doing wudu.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتاب الطهارة",
+        "english": "Purity"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 2, Hadith 56",
+      "inBookRef": "Book 2, Hadith 26",
+      "gradeArabic": ""
+    },
+    {
+      "id": 57,
+      "hadithNumber": "57",
+      "chapterId": "2",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ مُوسَى بْنِ عُقْبَةَ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ زَيْدٍ الأَنْصَارِيِّ، أَنَّ أَنَسَ بْنَ مَالِكٍ، قَدِمَ مِنَ الْعِرَاقِ فَدَخَلَ عَلَيْهِ أَبُو طَلْحَةَ وَأُبَىُّ بْنُ كَعْبٍ فَقَرَّبَ لَهُمَا طَعَامًا قَدْ مَسَّتْهُ النَّارُ فَأَكَلُوا مِنْهُ فَقَامَ أَنَسٌ فَتَوَضَّأَ فَقَالَ أَبُو طَلْحَةَ وَأُبَىُّ بْنُ كَعْبٍ مَا هَذَا يَا أَنَسُ أَعِرَاقِيَّةٌ فَقَالَ أَنَسٌ لَيْتَنِي لَمْ أَفْعَلْ ‏.‏ وَقَامَ أَبُو طَلْحَةَ وَأُبَىُّ بْنُ كَعْبٍ فَصَلَّيَا وَلَمْ يَتَوَضَّآ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "It was related to me from Malik from Musa ibn Uqba from Abd ar- Rahman ibn Yazid al-Ansari that when Anas ibn Malik came back from Iraq, Abu Talha and Ubayy ibn Kab visited him. He brought them some cooked food and they ate, and then Anas got up and did wudu. Abu Talha and Ubayy ibn Kab asked, \"What's this, Anas? Is it an Iraqi custom?\" and Anas said, \"I wish I had not done it.\" (i.e. wudu). Abu Talha and Ubayy ibn Kab both got up and prayed without doing wudu.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتاب الطهارة",
+        "english": "Purity"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 2, Hadith 57",
+      "inBookRef": "Book 2, Hadith 27",
+      "gradeArabic": ""
+    },
+    {
+      "id": 58,
+      "hadithNumber": "58",
+      "chapterId": "2",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم سُئِلَ عَنْ الاِسْتِطَابَةِ فَقَالَ ‏ \"‏ أَوَلاَ يَجِدُ أَحَدُكُمْ ثَلاَثَةَ أَحْجَارٍ ‏\"‏ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Hisham ibn Urwa from his father that the Messenger of Allah, may Allah bless him and grant him peace, was asked about cleaning after excretion. He replied, \"Are any of you unable to find three stones?\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتاب الطهارة",
+        "english": "Purity"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 2, Hadith 58",
+      "inBookRef": "Book 2, Hadith 28",
+      "gradeArabic": ""
+    },
+    {
+      "id": 59,
+      "hadithNumber": "59",
+      "chapterId": "2",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنِ الْعَلاَءِ بْنِ عَبْدِ الرَّحْمَنِ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم خَرَجَ إِلَى الْمَقْبُرَةِ فَقَالَ ‏\"‏ السَّلاَمُ عَلَيْكُمْ دَارَ قَوْمٍ مُؤْمِنِينَ وَإِنَّا إِنْ شَاءَ اللَّهُ بِكُمْ لاَحِقُونَ وَدِدْتُ أَنِّي قَدْ رَأَيْتُ إِخْوَانَنَا ‏\"‏ ‏.‏ فَقَالُوا يَا رَسُولَ اللَّهِ أَلَسْنَا بِإِخْوَانِكَ قَالَ ‏\"‏ بَلْ أَنْتُمْ أَصْحَابِي وَإِخْوَانُنَا الَّذِينَ لَمْ يَأْتُوا بَعْدُ وَأَنَا فَرَطُهُمْ عَلَى الْحَوْضِ ‏\"‏ ‏.‏ فَقَالُوا يَا رَسُولَ اللَّهِ كَيْفَ تَعْرِفُ مَنْ يَأْتِي بَعْدَكَ مِنْ أُمَّتِكَ قَالَ ‏\"‏ أَرَأَيْتَ لَوْ كَانَ لِرَجُلٍ خَيْلٌ غُرٌّ مُحَجَّلَةٌ فِي خَيْلٍ دُهْمٍ بُهْمٍ أَلاَ يَعْرِفُ خَيْلَهُ ‏\"‏ ‏.‏ قَالُوا بَلَى يَا رَسُولَ اللَّهِ ‏.‏ قَالَ ‏\"‏ فَإِنَّهُمْ يَأْتُونَ يَوْمَ الْقِيَامَةِ غُرًّا مُحَجَّلِينَ مِنَ الْوُضُوءِ وَأَنَا فَرَطُهُمْ عَلَى الْحَوْضِ فَلاَ يُذَادَنَّ رِجَالٌ عَنْ حَوْضِي كَمَا يُذَادُ الْبَعِيرُ الضَّالُّ أُنَادِيهِمْ أَلاَ هَلُمَّ أَلاَ هَلُمَّ أَلاَ هَلُمَّ فَيُقَالُ إِنَّهُمْ قَدْ بَدَّلُوا بَعْدَكَ فَأَقُولُ فَسُحْقًا فَسُحْقًا فَسُحْقًا ‏\"‏ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "the watering place of the Prophet, may Allah bless him and grant him peace, from which he will give to the people of his community on the day of rising.)\" They asked him, \"Messenger of Allah! How will you recognise those of your community who come after you?\"\nHe said, \"Doesn't a man who has horses with white legs and white blazes on their foreheads among totally black horses recognise which ones are his own?\" They said, \"Of course, Messenger of Allah.\" He went on, \"Even so will they come on the day of rising with white marks on their foreheads, hands and feet from wudu, and I will precede them to the Hawd. Some men will be driven away from the Hawd as if they were straying camels and I shall call out to them, 'Will you not come? Will you not come? Will you not come?' and someone will say, 'They changed things after you,' so I shall say, 'Then away with them, away with them, away with them!' \"",
+        "heading": "",
+        "narrator": "Yahya related to me from Malik from al-Ala ibn Abd ar-Rahman from his father from Abu Hurayra that the Messenger of Allah, may Allah bless him and grant him peace, went to the burial grounds and said, \"Peace be upon you, home of a people who believe! We shall be among you, Allah willing. I wish that I had seen our brothers!\" The people with him said, \"Messenger of Allah! Are we not your brothers?\" \"No,\" he said, \"You are my companions. Our brothers are those who have not yet come. And I will precede them to the Hawd. (The Hawd:"
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتاب الطهارة",
+        "english": "Purity"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 2, Hadith 59",
+      "inBookRef": "Book 2, Hadith 29",
+      "gradeArabic": ""
+    },
+    {
+      "id": 60,
+      "hadithNumber": "60",
+      "chapterId": "2",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، عَنْ حُمْرَانَ، مَوْلَى عُثْمَانَ بْنِ عَفَّانَ أَنَّ عُثْمَانَ بْنَ عَفَّانَ، جَلَسَ عَلَى الْمَقَاعِدِ فَجَاءَ الْمُؤَذِّنُ فَآذَنَهُ بِصَلاَةِ الْعَصْرِ فَدَعَا بِمَاءٍ فَتَوَضَّأَ ثُمَّ قَالَ وَاللَّهِ لأُحَدِّثَنَّكُمْ حَدِيثًا لَوْلاَ أَنَّهُ فِي كِتَابِ اللَّهِ مَا حَدَّثْتُكُمُوهُ ثُمَّ قَالَ سَمِعْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ ‏ \"‏ مَا مِنِ امْرِئٍ يَتَوَضَّأُ فَيُحْسِنُ وُضُوءَهُ ثُمَّ يُصَلِّي الصَّلاَةَ إِلاَّ غُفِرَ لَهُ مَا بَيْنَهُ وَبَيْنَ الصَّلاَةِ الأُخْرَى حَتَّى يُصَلِّيَهَا ‏\"‏ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Hisham ibn Urwa from his father from Humran, the mawla of Uthman ibn Affan, that Uthman ibn Affan was once sitting on the Maqaid (the benches surrounding the Madina Mosque, or else a stone near Uthman ibn Affan's house where he sat to discuss with people), when the muadhdhin came and told him that it was time for the asr prayer. He called for water and did wudu. Then he said, \"By Allah, I shall tell you something which I would not tell you if it were not in the Book of Allah. I heard the Messenger of Allah, may Allah bless him and grant him peace, say, 'If a man does wudu, and makes sure he does it correctly, and then does the prayer, he will be forgiven everything that he does between then and the time when he prays the next prayer.' \"\nYahya said that Malik said, \"I believe he meant this ayat - 'Establish prayer at the two ends of the day and in some watches of the night. Good actions take away wrong actions. That is a reminder for those who remember.' \" (Sura 11 ayat 114).",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتاب الطهارة",
+        "english": "Purity"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 2, Hadith 60",
+      "inBookRef": "Book 2, Hadith 30",
+      "gradeArabic": ""
+    },
+    {
+      "id": 61,
+      "hadithNumber": "61",
+      "chapterId": "2",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ زَيْدِ بْنِ أَسْلَمَ، عَنْ عَطَاءِ بْنِ يَسَارٍ، عَنْ عَبْدِ اللَّهِ الصُّنَابِحِيِّ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ إِذَا تَوَضَّأَ الْعَبْدُ الْمُؤْمِنُ فَتَمَضْمَضَ خَرَجَتِ الْخَطَايَا مِنْ فِيهِ وَإِذَا اسْتَنْثَرَ خَرَجَتِ الْخَطَايَا مِنْ أَنْفِهِ فَإِذَا غَسَلَ وَجْهَهُ خَرَجَتِ الْخَطَايَا مِنْ وَجْهِهِ حَتَّى تَخْرُجَ مِنْ تَحْتِ أَشْفَارِ عَيْنَيْهِ فَإِذَا غَسَلَ يَدَيْهِ خَرَجَتِ الْخَطَايَا مِنْ يَدَيْهِ حَتَّى تَخْرُجَ مِنْ تَحْتِ أَظْفَارِ يَدَيْهِ فَإِذَا مَسَحَ بِرَأْسِهِ خَرَجَتِ الْخَطَايَا مِنْ رَأْسِهِ حَتَّى تَخْرُجَ مِنْ أُذُنَيْهِ فَإِذَا غَسَلَ رِجْلَيْهِ خَرَجَتِ الْخَطَايَا مِنْ رِجْلَيْهِ حَتَّى تَخْرُجَ مِنْ تَحْتِ أَظْفَارِ رِجْلَيْهِ - قَالَ - ثُمَّ كَانَ مَشْيُهُ إِلَى الْمَسْجِدِ وَصَلاَتُهُ نَافِلَةً لَهُ ‏\"‏ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Zayd ibn Aslam from Ata ibn Yasar from Abdullah as-Sanabihi that the Messenger of Allah, may Allah bless him and grant him peace, said, \"A trusting slave does wudu and as he rinses his mouth the wrong actions leave it. As he cleans his nose the wrong actions leave it. As he washes his face, the wrong actions leave it, even from underneath his eyelashes. As he washes his hands the wrong actions leave them, even from underneath his fingernails. As he wipes his head the wrong actions leave it, even from his ears. And as he washes his feet the wrong actions leave them, even from underneath the toenails of both his feet.\" He added, \"Then his walking to the mosque and his prayer are an extra reward for him.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتاب الطهارة",
+        "english": "Purity"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 2, Hadith 61",
+      "inBookRef": "Book 2, Hadith 31",
+      "gradeArabic": ""
+    },
+    {
+      "id": 62,
+      "hadithNumber": "62",
+      "chapterId": "2",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ سُهَيْلِ بْنِ أَبِي صَالِحٍ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ إِذَا تَوَضَّأَ الْعَبْدُ الْمُسْلِمُ - أَوِ الْمُؤْمِنُ - فَغَسَلَ وَجْهَهُ خَرَجَتْ مِنْ وَجْهِهِ كُلُّ خَطِيئَةٍ نَظَرَ إِلَيْهَا بِعَيْنَيْهِ مَعَ الْمَاءِ - أَوْ مَعَ آخِرِ قَطْرِ الْمَاءِ - فَإِذَا غَسَلَ يَدَيْهِ خَرَجَتْ مِنْ يَدَيْهِ كُلُّ خَطِيئَةٍ بَطَشَتْهَا يَدَاهُ مَعَ الْمَاءِ - أَوْ مَعَ آخِرِ قَطْرِ الْمَاءِ فَإِذَا غَسَلَ رِجْلَيْهِ خَرَجَتْ كُلُّ خَطِيئَةٍ مَشَتْهَا رِجْلاَهُ مَعَ الْمَاءِ - أَوْ مَعَ آخِرِ قَطْرِ الْمَاءِ - حَتَّى يَخْرُجَ نَقِيًّا مِنَ الذُّنُوبِ ‏\"‏ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Suhayl ibn Abi Salih from his father from Abu Hurayra that the Messenger of Allah, may Allah bless him and grant him peace, said, \"A muslim slave (or a trusting slave) does wudu and as he washes his face every wrong action he has seen with his eyes leaves with the water (or the last drop of water). As he washes his hands every wrong action he has done with his hands leaves with the water (orthe last drop of water). And as he washes his feet every wrong action his feet have walked to leaves with the water (or the last drop of water) so that he comes away purified of wrong actions.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتاب الطهارة",
+        "english": "Purity"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 2, Hadith 62",
+      "inBookRef": "Book 2, Hadith 32",
+      "gradeArabic": ""
+    },
+    {
+      "id": 63,
+      "hadithNumber": "63",
+      "chapterId": "2",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ إِسْحَاقَ بْنِ عَبْدِ اللَّهِ بْنِ أَبِي طَلْحَةَ، عَنْ أَنَسِ بْنِ مَالِكٍ، أَنَّهُ قَالَ رَأَيْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم وَحَانَتْ صَلاَةُ الْعَصْرِ فَالْتَمَسَ النَّاسُ وَضُوءًا فَلَمْ يَجِدُوهُ فَأُتِيَ رَسُولُ اللَّهِ صلى الله عليه وسلم بِوَضُوءٍ فِي إِنَاءٍ فَوَضَعَ رَسُولُ اللَّهِ صلى الله عليه وسلم فِي ذَلِكَ الإِنَاءِ يَدَهُ ثُمَّ أَمَرَ النَّاسَ يَتَوَضَّئُونَ مِنْهُ - قَالَ أَنَسٌ - فَرَأَيْتُ الْمَاءَ يَنْبُعُ مِنْ تَحْتِ أَصَابِعِهِ فَتَوَضَّأَ النَّاسُ حَتَّى تَوَضَّئُوا مِنْ عِنْدِ آخِرِهِمْ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Ishaq ibn Abdullah ibn Abi Talha that Anas ibn Malik said, \"I saw the Messenger of Allah, may Allah bless him and grant him peace, on one occasion when the asr prayer was at hand . Everyone was looking for water for wudu but no- one could find any. Then the Messenger of Allah, may Allah bless him and grant him peace, brought some water in a vessel . He put his hand into the vessel and then he told them all to do wudu from it.\" Anas added, \"I saw water coming out from his fingers. Then all of them to the last man did wudu.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتاب الطهارة",
+        "english": "Purity"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 2, Hadith 63",
+      "inBookRef": "Book 2, Hadith 33",
+      "gradeArabic": ""
+    },
+    {
+      "id": 64,
+      "hadithNumber": "64",
+      "chapterId": "2",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ نُعَيْمِ بْنِ عَبْدِ اللَّهِ الْمَدَنِيِّ الْمُجْمِرِ، أَنَّهُ سَمِعَ أَبَا هُرَيْرَةَ، يَقُولُ مَنْ تَوَضَّأَ فَأَحْسَنَ وُضُوءَهُ ثُمَّ خَرَجَ عَامِدًا إِلَى الصَّلاَةِ فَإِنَّهُ فِي صَلاَةٍ مَادَامَ يَعْمِدُ إِلَى الصَّلاَةِ وَإِنَّهُ يُكْتَبُ لَهُ بِإِحْدَى خُطْوَتَيْهِ حَسَنَةٌ وَيُمْحَى عَنْهُ بِالأُخْرَى سَيِّئَةٌ فَإِذَا سَمِعَ أَحَدُكُمُ الإِقَامَةَ فَلاَ يَسْعَ فَإِنَّ أَعْظَمَكُمْ أَجْرًا أَبْعَدُكُمْ دَارًا ‏.‏ قَالُوا لِمَ يَا أَبَا هُرَيْرَةَ قَالَ مِنْ أَجْلِ كَثْرَةِ الْخُطَا ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Nuaym ibn Abdullah al-Madani al-Mujmir that he heard Abu Hurayra say, \"If someone does wudu and does it correctly and then goes off intending to do the prayer, then he is in prayer as long as he intends to do the prayer. A good action is written for every alternate step he makes and a wrong action is erased for the second. When you hear the iqama do not lengthen your stride, and the one who has the greatest reward is the one whose house is farthest away.\" They said, \"Why, Abu Hurayra?\" He replied, \"Because of the greater number of steps.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتاب الطهارة",
+        "english": "Purity"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 2, Hadith 64",
+      "inBookRef": "Book 2, Hadith 34",
+      "gradeArabic": ""
+    },
+    {
+      "id": 65,
+      "hadithNumber": "65",
+      "chapterId": "2",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، أَنَّهُ سَمِعَ سَعِيدَ بْنَ الْمُسَيَّبِ، يُسْأَلُ عَنِ الْوُضُوءِ، مِنَ الْغَائِطِ بِالْمَاءِ فَقَالَ سَعِيدٌ إِنَّمَا ذَلِكَ وُضُوءُ النِّسَاءِ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Yahya ibn Said that he heard someone ask Said ibn al-Musayyab about washing off excreta with water. Said said, \"That is the way women wash.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتاب الطهارة",
+        "english": "Purity"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 2, Hadith 65",
+      "inBookRef": "Book 2, Hadith 35",
+      "gradeArabic": ""
+    },
+    {
+      "id": 66,
+      "hadithNumber": "66",
+      "chapterId": "2",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ أَبِي الزِّنَادِ، عَنِ الأَعْرَجِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ إِذَا شَرِبَ الْكَلْبُ فِي إِنَاءِ أَحَدِكُمْ فَلْيَغْسِلْهُ سَبْعَ مَرَّاتٍ ‏\"‏ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Abu'z-Zinad from al-Araj from Abu Hurayra that the Messenger of Allah, may Allah bless him and grant him peace, said, \"If a dog drinks from your vessel, wash it seven times.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتاب الطهارة",
+        "english": "Purity"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 2, Hadith 66",
+      "inBookRef": "Book 2, Hadith 36",
+      "gradeArabic": ""
+    },
+    {
+      "id": 67,
+      "hadithNumber": "67",
+      "chapterId": "2",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، أَنَّهُ بَلَغَهُ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ اسْتَقِيمُوا وَلَنْ تُحْصُوا وَاعْمَلُوا وَخَيْرُ أَعْمَالِكُمُ الصَّلاَةُ وَلاَ يُحَافِظُ عَلَى الْوُضُوءِ إِلاَّ مُؤْمِنٌ ‏\"‏ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that he had heard that the Messenger of Allah, may Allah bless him and grant him peace, said, \"Try to go straight, although you will not be able to do so. Act, and the best of your actions is the prayer. And only a mumin is constant in his wudu.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتاب الطهارة",
+        "english": "Purity"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 2, Hadith 67",
+      "inBookRef": "Book 2, Hadith 37",
+      "gradeArabic": ""
+    },
+    {
+      "id": 68,
+      "hadithNumber": "68",
+      "chapterId": "2",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ نَافِعٍ، أَنَّ عَبْدَ اللَّهِ بْنَ عُمَرَ، كَانَ يَأْخُذُ الْمَاءَ بِأَصْبُعَيْهِ لأُذُنَيْهِ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Nafi that Abdullah ibn Umar used two fingers to take water to his ears.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتاب الطهارة",
+        "english": "Purity"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 2, Hadith 68",
+      "inBookRef": "Book 2, Hadith 38",
+      "gradeArabic": ""
+    },
+    {
+      "id": 69,
+      "hadithNumber": "69",
+      "chapterId": "2",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، أَنَّهُ بَلَغَهُ أَنَّ جَابِرَ بْنَ عَبْدِ اللَّهِ الأَنْصَارِيَّ، سُئِلَ عَنِ الْمَسْحِ، عَلَى الْعِمَامَةِ فَقَالَ لاَ حَتَّى يُمْسَحَ الشَّعْرُ بِالْمَاءِ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that he had heard that Jabir ibn Abdullah al-Ansari was asked about wiping over a turban. He said, \"Not unless you have wiped over your hair with water.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتاب الطهارة",
+        "english": "Purity"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 2, Hadith 69",
+      "inBookRef": "Book 2, Hadith 39",
+      "gradeArabic": ""
+    },
+    {
+      "id": 70,
+      "hadithNumber": "70",
+      "chapterId": "2",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ هِشَامِ بْنِ عُرْوَةَ، أَنَّ أَبَاهُ، عُرْوَةَ بْنَ الزُّبَيْرِ كَانَ يَنْزِعُ الْعِمَامَةَ وَيَمْسَحُ رَأْسَهُ بِالْمَاءِ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Hisham ibn Urwa that Abu Urwa ibn az-Zubayr used to take off his turban and wipe his head with water.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتاب الطهارة",
+        "english": "Purity"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 2, Hadith 70",
+      "inBookRef": "Book 2, Hadith 40",
+      "gradeArabic": ""
+    },
+    {
+      "id": 71,
+      "hadithNumber": "71",
+      "chapterId": "2",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ نَافِعٍ، أَنَّهُ رَأَى صَفِيَّةَ بِنْتَ أَبِي عُبَيْدٍ امْرَأَةَ عَبْدِ اللَّهِ بْنِ عُمَرَ تَنْزِعُ خِمَارَهَا وَتَمْسَحُ عَلَى رَأْسِهَا بِالْمَاءِ وَنَافِعٌ يَوْمَئِذٍ صَغِيرٌ ‏.‏ وَسُئِلَ مَالِكٌ عَنِ الْمَسْحِ عَلَى الْعِمَامَةِ وَالْخِمَارِ فَقَالَ لاَ يَنْبَغِي أَنْ يَمْسَحَ الرَّجُلُ وَلاَ الْمَرْأَةُ عَلَى عِمَامَةٍ وَلاَ خِمَارٍ وَلْيَمْسَحَا عَلَى رُءُوسِهِمَا ‏.‏ وَسُئِلَ مَالِكٌ عَنْ رَجُلٍ تَوَضَّأَ فَنَسِيَ أَنْ يَمْسَحَ عَلَى رَأْسِهِ حَتَّى جَفَّ وَضُوءُهُ قَالَ أَرَى أَنْ يَمْسَحَ بِرَأْسِهِ وَإِنْ كَانَ قَدْ صَلَّى أَنْ يُعِيدَ الصَّلاَةَ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Nafi that she saw Safiyya bint Abi Ubayd, the wife of Abdullah ibn 'Umar, take off her head- covering and wipe her head with water. Nafi was a child at the time.\nMalik was asked about a man who did wudu but forgot to wipe his head until the water had dried. He said, \"I consider that he should wipe his head and then repeat the prayer if he has already performed it.\"\nMalik was asked about a man who did wudu but forgot to wipe his head until the water had dried. He said, \"I consider that he should wipe his head and then repeat the prayer if he has already performed it.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتاب الطهارة",
+        "english": "Purity"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 2, Hadith 71",
+      "inBookRef": "Book 2, Hadith 41",
+      "gradeArabic": ""
+    },
+    {
+      "id": 72,
+      "hadithNumber": "72",
+      "chapterId": "2",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، عَنْ عَبَّادِ بْنِ زِيَادٍ، مِنْ وَلَدِ الْمُغِيرَةِ بْنِ شُعْبَةَ عَنْ أَبِيهِ، عَنِ الْمُغِيرَةِ بْنِ شُعْبَةَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم ذَهَبَ لِحَاجَتِهِ فِي غَزْوَةِ تَبُوكَ - قَالَ الْمُغِيرَةُ - فَذَهَبْتُ مَعَهُ بِمَاءٍ فَجَاءَ رَسُولُ اللَّهِ صلى الله عليه وسلم فَسَكَبْتُ عَلَيْهِ الْمَاءَ فَغَسَلَ وَجْهَهُ ثُمَّ ذَهَبَ يُخْرِجُ يَدَيْهِ مِنْ كُمَّىْ جُبَّتِهِ فَلَمْ يَسْتَطِعْ مِنْ ضِيقِ كُمَّىِ الْجُبَّةِ فَأَخْرَجَهُمَا مِنْ تَحْتِ الْجُبَّةِ فَغَسَلَ يَدَيْهِ وَمَسَحَ بِرَأْسِهِ وَمَسَحَ عَلَى الْخُفَّيْنِ فَجَاءَ رَسُولُ اللَّهِ صلى الله عليه وسلم وَعَبْدُ الرَّحْمَنِ بْنُ عَوْفٍ يَؤُمُّهُمْ وَقَدْ صَلَّى بِهِمْ رَكْعَةً فَصَلَّى رَسُولُ اللَّهِ صلى الله عليه وسلم الرَّكْعَةَ الَّتِي بَقِيَتْ عَلَيْهِمْ فَفَزِعَ النَّاسُ فَلَمَّا قَضَى رَسُولُ اللَّهِ صلى الله عليه وسلم قَالَ ‏ \"‏ أَحْسَنْتُمْ ‏\"‏ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Ibn Shihab from Abbad ibn Ziyad, a descendant of al-Mughira ibn Shuba from his father from al Mughira ibn Shuba that the Messenger of Allah, may Allah bless him and grant him peace, went to relieve himself during the expedition of Tabuk. Mughira said, \"I went with him, taking water. Then the Messenger of Allah, may Allah bless him and grant him peace, came back and I poured out the water for him. He washed his hands and then went to push his hands out of the sleeves of his garment, but could not do so because of their narrowness. So he brought them out from underneath his garment. Then he washed his arms, wiped his head and wiped over his leather socks. The Messenger of Allah, may Allah bless him and grant him peace, returned and Abdar Rahman ibn Awf was leading the people in prayer, and he had already finished one raka with them. The Messenger of Allah, may Allah bless him and grant him peace, prayed the remaining raka with them to everyone's concern. When the Messenger of Allah, may Allah bless him and grant him peace, finished he said, 'You have acted correctly.' \"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتاب الطهارة",
+        "english": "Purity"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 2, Hadith 72",
+      "inBookRef": "Book 2, Hadith 42",
+      "gradeArabic": ""
+    },
+    {
+      "id": 73,
+      "hadithNumber": "73",
+      "chapterId": "2",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ نَافِعٍ، وَعَبْدِ اللَّهِ بْنِ دِينَارٍ، أَنَّهُمَا أَخْبَرَاهُ أَنَّ عَبْدَ اللَّهِ بْنَ عُمَرَ قَدِمَ الْكُوفَةَ عَلَى سَعْدِ بْنِ أَبِي وَقَّاصٍ وَهُوَ أَمِيرُهَا فَرَآهُ عَبْدُ اللَّهِ بْنُ عُمَرَ يَمْسَحُ عَلَى الْخُفَّيْنِ فَأَنْكَرَ ذَلِكَ عَلَيْهِ فَقَالَ لَهُ سَعْدٌ سَلْ أَبَاكَ إِذَا قَدِمْتَ عَلَيْهِ فَقَدِمَ عَبْدُ اللَّهِ فَنَسِيَ أَنْ يَسْأَلَ عُمَرَ عَنْ ذَلِكَ حَتَّى قَدِمَ سَعْدٌ فَقَالَ أَسَأَلْتَ أَبَاكَ فَقَالَ لاَ ‏.‏ فَسَأَلَهُ عَبْدُ اللَّهِ فَقَالَ عُمَرُ إِذَا أَدْخَلْتَ رِجْلَيْكَ فِي الْخُفَّيْنِ وَهُمَا طَاهِرَتَانِ فَامْسَحْ عَلَيْهِمَا ‏.‏ قَالَ عَبْدُ اللَّهِ وَإِنْ جَاءَ أَحَدُنَا مِنَ الْغَائِطِ فَقَالَ عُمَرُ نَعَمْ وَإِنْ جَاءَ أَحَدُكُمْ مِنَ الْغَائِطِ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that Nafi and Abdullah ibn Dinar told him that Abdullah ibn Umar arrived at Kufa and went to Sad ibn Abi Waqqas, who was the Amir of Kufa at that time. Abdullah ibn Umar saw him wiping over his leather socks and disapproved of it. So Sad said to him, \"Ask your father when you get back.\" Abdullah returned but forgot to ask Umar about the matter until Sad arrived and said, \"Have you asked your father?\" and he said, \"No.\"\nAbdullah then asked Umar and Umar replied, \"If your feet are ritually pure when you put them in the leather socks then you can wipe over the socks.\" Abdullah said ,\"What about if we have just come from relieving ourselves?\" Umar said, \"Yes, even if you have just come from relieving yourself.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتاب الطهارة",
+        "english": "Purity"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 2, Hadith 73",
+      "inBookRef": "Book 2, Hadith 43",
+      "gradeArabic": ""
+    },
+    {
+      "id": 74,
+      "hadithNumber": "74",
+      "chapterId": "2",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ نَافِعٍ، أَنَّ عَبْدَ اللَّهِ بْنَ عُمَرَ، بَالَ فِي السُّوقِ ثُمَّ تَوَضَّأَ فَغَسَلَ وَجْهَهُ وَيَدَيْهِ وَمَسَحَ رَأْسَهُ ثُمَّ دُعِيَ لِجَنَازَةٍ لِيُصَلِّيَ عَلَيْهَا حِينَ دَخَلَ الْمَسْجِدَ فَمَسَحَ عَلَى خُفَّيْهِ ثُمَّ صَلَّى عَلَيْهَا ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Nafi that Abdullah ibn Umar urinated in the market place and then did wudu, washing his face and hands and wiping his head. Then as soon as he had come into the mosque, he was called to pray over a dead person, so he wiped over his leather socks and prayed.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتاب الطهارة",
+        "english": "Purity"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 2, Hadith 74",
+      "inBookRef": "Book 2, Hadith 44",
+      "gradeArabic": ""
+    },
+    {
+      "id": 75,
+      "hadithNumber": "75",
+      "chapterId": "2",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ سَعِيدِ بْنِ عَبْدِ الرَّحْمَنِ بْنِ رُقَيْشٍ، أَنَّهُ قَالَ رَأَيْتُ أَنَسَ بْنَ مَالِكٍ أَتَى قُبَا فَبَالَ ثُمَّ أُتِيَ بِوَضُوءٍ فَتَوَضَّأَ فَغَسَلَ وَجْهَهُ وَيَدَيْهِ إِلَى الْمِرْفَقَيْنِ وَمَسَحَ بِرَأْسِهِ وَمَسَحَ عَلَى الْخُفَّيْنِ ثُمَّ جَاءَ الْمَسْجِدَ فَصَلَّى ‏.‏ قَالَ يَحْيَى وَسُئِلَ مَالِكٌ عَنْ رَجُلٍ تَوَضَّأَ وُضُوءَ الصَّلاَةِ ثُمَّ لَبِسَ خُفَّيْهِ ثُمَّ بَالَ ثُمَّ نَزَعَهُمَا ثُمَّ رَدَّهُمَا فِي رِجْلَيْهِ أَيَسْتَأْنِفُ الْوُضُوءَ فَقَالَ لِيَنْزِعْ خُفَّيْهِ وَلْيَغْسِلْ رِجْلَيْهِ وَإِنَّمَا يَمْسَحُ عَلَى الْخُفَّيْنِ مَنْ أَدْخَلَ رِجْلَيْهِ فِي الْخُفَّيْنِ وَهُمَا طَاهِرَتَانِ بِطُهْرِ الْوُضُوءِ وَأَمَّا مَنْ أَدْخَلَ رِجْلَيْهِ فِي الْخُفَّيْنِ وَهُمَا غَيْرُ طَاهِرَتَيْنِ بِطُهْرِ الْوُضُوءِ فَلاَ يَمْسَحْ عَلَى الْخُفَّيْنِ ‏.‏ قَالَ وَسُئِلَ مَالِكٌ عَنْ رَجُلٍ تَوَضَّأَ وَعَلَيْهِ خُفَّاهُ فَسَهَا عَنِ الْمَسْحِ عَلَى الْخُفَّيْنِ حَتَّى جَفَّ وَضُوءُهُ وَصَلَّى قَالَ لِيَمْسَحْ عَلَى خُفَّيْهِ وَلْيُعِدِ الصَّلاَةَ وَلاَ يُعِيدُ الْوُضُوءَ ‏.‏ وَسُئِلَ مَالِكٌ عَنْ رَجُلٍ غَسَلَ قَدَمَيْهِ ثُمَّ لَبِسَ خُفَّيْهِ ثُمَّ اسْتَأْنَفَ الْوُضُوءَ فَقَالَ لِيَنْزِعْ خُفَّيْهِ ثُمَّ لْيَتَوَضَّأْ وَلْيَغْسِلْ رِجْلَيْهِ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that Said ibn Abd ar-Rahman ibn Ruqash said, \"I saw Anas ibn Malik come and squat and urinate.Then water was brought and he did wudu. He washed his face, then his arms to the elbows, and then he wiped his head and wiped over his leather socks. Then he came to the mosque and prayed.\"\nYahya said that Malik was asked whether a man who did wudu for prayerand then put on his leather socks, and then urinated and took them off and put them back on again, should begin wudu afresh.\nMalik replied, \"He should take off his socks and wash his feet. Only someone who puts on leather socks when his feet are (already) ritually purified by wudu can wipe over them. Someone who puts on leather socks when his feet are not ritually purified by wudu, should not wipe over them.\"\nYahya said that Malik was asked about a man who did wudu with his leather socks on and forgot to wipe over them until the water was dry and he had prayed, and he said, \"He should wipe over his socks and repeat the prayer but not repeat wudu.\"\nMalik was asked about a man who washed his feet and put on his leather socks and then started doing wudu, and he said, \"He should take off his socks and do wudu and wash his feet.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتاب الطهارة",
+        "english": "Purity"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 2, Hadith 75",
+      "inBookRef": "Book 2, Hadith 45",
+      "gradeArabic": ""
+    },
+    {
+      "id": 76,
+      "hadithNumber": "76",
+      "chapterId": "2",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ هِشَامِ بْنِ عُرْوَةَ، أَنَّهُ رَأَى أَبَاهُ يَمْسَحُ عَلَى الْخُفَّيْنِ قَالَ وَكَانَ لاَ يَزِيدُ إِذَا مَسَحَ عَلَى الْخُفَّيْنِ عَلَى أَنْ يَمْسَحَ ظُهُورَهُمَا وَلاَ يَمْسَحُ بُطُونَهُمَا ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Hisham ibn Urwa that he saw his father wiping over his leather socks. He said, \"When he wiped over his socks he would never do more than wipe the tops and he would not wipe the bottoms.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتاب الطهارة",
+        "english": "Purity"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 2, Hadith 76",
+      "inBookRef": "Book 2, Hadith 46",
+      "gradeArabic": ""
+    },
+    {
+      "id": 77,
+      "hadithNumber": "77",
+      "chapterId": "2",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، أَنَّهُ سَأَلَ ابْنَ شِهَابٍ عَنِ الْمَسْحِ، عَلَى الْخُفَّيْنِ كَيْفَ هُوَ فَأَدْخَلَ ابْنُ شِهَابٍ إِحْدَى يَدَيْهِ تَحْتَ الْخُفِّ وَالأُخْرَى فَوْقَهُ ثُمَّ أَمَرَّهُمَا ‏.‏ قَالَ يَحْيَى قَالَ مَالِكٌ وَقَوْلُ ابْنِ شِهَابٍ أَحَبُّ مَا سَمِعْتُ إِلَىَّ فِي ذَلِكَ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me that Malik had asked Ibn Shihab how to wipe over leather socks. Ibn Shihab had put one hand under the sock and his other hand above the sock and then passed them over it.\nYahya said that Malik said, \"Out of all that I have heard about the matter I like what Ibn Shihab said the most.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتاب الطهارة",
+        "english": "Purity"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 2, Hadith 77",
+      "inBookRef": "Book 2, Hadith 47",
+      "gradeArabic": ""
+    },
+    {
+      "id": 78,
+      "hadithNumber": "78",
+      "chapterId": "2",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ نَافِعٍ، أَنَّ عَبْدَ اللَّهِ بْنَ عُمَرَ، كَانَ إِذَا رَعَفَ انْصَرَفَ فَتَوَضَّأَ ثُمَّ رَجَعَ فَبَنَى وَلَمْ يَتَكَلَّمْ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Nafi that Abdullah ibn Umar would leave and do wudu if he had a nose-bleed and then return and complete his prayer without saying anything.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتاب الطهارة",
+        "english": "Purity"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 2, Hadith 78",
+      "inBookRef": "Book 2, Hadith 48",
+      "gradeArabic": ""
+    },
+    {
+      "id": 79,
+      "hadithNumber": "79",
+      "chapterId": "2",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، أَنَّهُ بَلَغَهُ أَنَّ عَبْدَ اللَّهِ بْنَ عَبَّاسٍ، كَانَ يَرْعُفُ فَيَخْرُجُ فَيَغْسِلُ الدَّمَ عَنْهُ ثُمَّ يَرْجِعُ فَيَبْنِي عَلَى مَا قَدْ صَلَّى ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Nafi that Abdullah ibn Abbas used to have nose-bleeds and would leave to wash off the blood. He would then return and complete his prayer.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتاب الطهارة",
+        "english": "Purity"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 2, Hadith 79",
+      "inBookRef": "Book 2, Hadith 49",
+      "gradeArabic": ""
+    },
+    {
+      "id": 80,
+      "hadithNumber": "80",
+      "chapterId": "2",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ يَزِيدَ بْنِ عَبْدِ اللَّهِ بْنِ قُسَيْطٍ اللَّيْثِيِّ، أَنَّهُ رَأَى سَعِيدَ بْنَ الْمُسَيَّبِ رَعَفَ وَهُوَ يُصَلِّي فَأَتَى حُجْرَةَ أُمِّ سَلَمَةَ زَوْجِ النَّبِيِّ صلى الله عليه وسلم فَأُتِيَ بِوَضُوءٍ فَتَوَضَّأَ ثُمَّ رَجَعَ فَبَنَى عَلَى مَا قَدْ صَلَّى ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Yazid ibn Abdullah Qusayt al- Laythi that he saw Said ibn al-Musayyab having a nose-bleed while praying. He went off to the room of Umm Salama, the wife of the Prophet, may Allah bless him and grant him peace, and water was brought to him and he did wudu. He then returned and completed his prayer.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتاب الطهارة",
+        "english": "Purity"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 2, Hadith 80",
+      "inBookRef": "Book 2, Hadith 50",
+      "gradeArabic": ""
+    },
+    {
+      "id": 81,
+      "hadithNumber": "81",
+      "chapterId": "2",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ حَرْمَلَةَ الأَسْلَمِيِّ، أَنَّهُ قَالَ رَأَيْتُ سَعِيدَ",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me that Abd ar-Rahman ibn Harmala al-Aslami said, \"I saw Said ibn al-Musayyab with his nose bleeding and blood poured out of it so that his fingers were all red from the blood coming out of his nose, and he prayed without doing wudu.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتاب الطهارة",
+        "english": "Purity"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 2, Hadith 81",
+      "inBookRef": "Book 2, Hadith 51",
+      "gradeArabic": ""
+    },
+    {
+      "id": 82,
+      "hadithNumber": "82",
+      "chapterId": "2",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ الْمُجَبَّرِ، أَنَّهُ رَأَى سَالِمَ بْنَ عَبْدِ اللَّهِ يَخْرُجُ مِنْ أَنْفِهِ الدَّمُ حَتَّى تَخْتَضِبَ أَصَابِعُهُ ثُمَّ يَفْتِلُهُ ثُمَّ يُصَلِّي وَلاَ يَتَوَضَّأُ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Abd ar Rahman ibn al-Mujabbar that he saw Salim ibn Abdullah with blood running from his nose so that his fingers were all coloured red. Then he rubbed it and prayed without doing wudu.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتاب الطهارة",
+        "english": "Purity"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 2, Hadith 82",
+      "inBookRef": "Book 2, Hadith 52",
+      "gradeArabic": ""
+    },
+    {
+      "id": 83,
+      "hadithNumber": "83",
+      "chapterId": "2",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، أَنَّ الْمِسْوَرَ بْنَ مَخْرَمَةَ، أَخْبَرَهُ أَنَّهُ، دَخَلَ عَلَى عُمَرَ بْنِ الْخَطَّابِ مِنَ اللَّيْلَةِ الَّتِي طُعِنَ فِيهَا فَأَيْقَظَ عُمَرَ لِصَلاَةِ الصُّبْحِ فَقَالَ عُمَرُ نَعَمْ وَلاَ حَظَّ فِي الإِسْلاَمِ لِمَنْ تَرَكَ الصَّلاَةَ ‏.‏ فَصَلَّى عُمَرُ وَجُرْحُهُ يَثْعَبُ دَمًا ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Hisham ibn Urwa from his father that al- Miswar ibn Makhrama told him that he had visited Umar ibn al Khattab on the night he was stabbed and had woken him up for the subh prayer and Umar had said, ''Yes. Whoever stops doing the prayer will get nothing from Islam,\" and he did the prayer with blood pouring from his wound.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتاب الطهارة",
+        "english": "Purity"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 2, Hadith 83",
+      "inBookRef": "Book 2, Hadith 53",
+      "gradeArabic": ""
+    },
+    {
+      "id": 84,
+      "hadithNumber": "84",
+      "chapterId": "2",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، أَنَّ سَعِيدَ بْنَ الْمُسَيَّبِ، قَالَ مَا تَرَوْنَ فِيمَنْ غَلَبَهُ الدَّمُ مِنْ رُعَافٍ فَلَمْ يَنْقَطِعْ عَنْهُ قَالَ مَالِكٌ قَالَ يَحْيَى بْنُ سَعِيدٍ ثُمَّ قَالَ سَعِيدُ بْنُ الْمُسَيَّبِ أَرَى أَنْ يُومِئَ بِرَأْسِهِ إِيمَاءً ‏.‏ قَالَ يَحْيَى قَالَ مَالِكٌ وَذَلِكَ أَحَبُّ مَا سَمِعْتُ إِلَىَّ فِي ذَلِكَ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Yahya ibn Said that Said ibn al-Musayyab was asked, \"What do you say about someone who is afflicted by a nose-bleed which does not stop? \"Malik said that Yahya ibn Said said that Said ibn al Musayyab said, \"I say that he should signal with his head.\" (i.e. instead of doing sajda or ruku.)\nYahya said that Malik said, \"That is what I like most out of what I have heard about the matter.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتاب الطهارة",
+        "english": "Purity"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 2, Hadith 84",
+      "inBookRef": "Book 2, Hadith 54",
+      "gradeArabic": ""
+    },
+    {
+      "id": 85,
+      "hadithNumber": "85",
+      "chapterId": "2",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ أَبِي النَّضْرِ، مَوْلَى عُمَرَ بْنِ عُبَيْدِ اللَّهِ عَنْ سُلَيْمَانَ بْنِ يَسَارٍ، عَنِ الْمِقْدَادِ بْنِ الأَسْوَدِ، أَنَّ عَلِيَّ بْنَ أَبِي طَالِبٍ، أَمَرَهُ أَنْ يَسْأَلَ، لَهُ رَسُولَ اللَّهِ صلى الله عليه وسلم عَنِ الرَّجُلِ إِذَا دَنَا مِنْ أَهْلِهِ فَخَرَجَ مِنْهُ الْمَذْىُ مَاذَا عَلَيْهِ قَالَ عَلِيٌّ فَإِنَّ عِنْدِي ابْنَةَ رَسُولِ اللَّهِ صلى الله عليه وسلم وَأَنَا أَسْتَحِي أَنْ أَسْأَلَهُ ‏.‏ قَالَ الْمِقْدَادُ فَسَأَلْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم عَنْ ذَلِكَ فَقَالَ ‏ \"‏ إِذَا وَجَدَ ذَلِكَ أَحَدُكُمْ فَلْيَنْضَحْ فَرْجَهُ بِالْمَاءِ وَلْيَتَوَضَّأْ وُضُوءَهُ لِلصَّلاَةِ ‏\"‏ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Abu'n Nadr, the mawla of Abdullah ibn Ubaydullah, from Sulayman ibn Yasar from alMiqdad ibn al- Aswad that Ali ibn Abi Talib told him to ask the Messenger of Allah, may Allah bless him and grant him peace, what a man should do, who, when close to his wife, had a flow of prostatic fluid. Ali explained that the daughter of the Messenger of Allah, may Allah bless him and grant him peace, was living with him then and he was too shy to ask for himself. Al-Miqdad said, \"I asked the Messenger of Allah, may Allah bless him and grant him peace, about it, and he said, 'When you find that, wash your genitals with water and do wudu as for prayer.' \"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتاب الطهارة",
+        "english": "Purity"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 2, Hadith 85",
+      "inBookRef": "Book 2, Hadith 55",
+      "gradeArabic": ""
+    },
+    {
+      "id": 86,
+      "hadithNumber": "86",
+      "chapterId": "2",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ زَيْدِ بْنِ أَسْلَمَ، عَنْ أَبِيهِ، أَنَّ عُمَرَ بْنَ الْخَطَّابِ، قَالَ إِنِّي لأَجِدُهُ يَنْحَدِرُ مِنِّي مِثْلَ الْخُرَيْزَةِ فَإِذَا وَجَدَ ذَلِكَ أَحَدُكُمْ فَلْيَغْسِلْ ذَكَرَهُ وَلْيَتَوَضَّأْ وُضُوءَهُ لِلصَّلاَةِ يَعْنِي الْمَذْىَ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Zayd ibn Aslam from his father that Umar ibn al-Khattab said, \"I find it dropping from me like small beads. When you find that, wash your penis and do wudu as for prayer.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتاب الطهارة",
+        "english": "Purity"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 2, Hadith 86",
+      "inBookRef": "Book 2, Hadith 56",
+      "gradeArabic": ""
+    },
+    {
+      "id": 87,
+      "hadithNumber": "87",
+      "chapterId": "2",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ زَيْدِ بْنِ أَسْلَمَ، عَنْ جُنْدَبٍ، مَوْلَى عَبْدِ اللَّهِ بْنِ عَيَّاشٍ أَنَّهُ قَالَ سَأَلْتُ عَبْدَ اللَّهِ بْنَ عُمَرَ عَنِ الْمَذْىِ، فَقَالَ إِذَا وَجَدْتَهُ فَاغْسِلْ فَرْجَكَ وَتَوَضَّأْ وُضُوءَكَ لِلصَّلاَةِ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Zayd ibn Aslam from his father that Jundub, the mawla of Abdullah ibn Ayyash, said, \"I asked Abdullah ibn Umar about prostatic fluid and he said, 'When you find it, wash your genitals and do wudu as for prayer.' \"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتاب الطهارة",
+        "english": "Purity"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 2, Hadith 87",
+      "inBookRef": "Book 2, Hadith 57",
+      "gradeArabic": ""
+    },
+    {
+      "id": 88,
+      "hadithNumber": "88",
+      "chapterId": "2",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، أَنَّهُ سَمِعَهُ وَرَجُلٌ، يَسْأَلُهُ فَقَالَ إِنِّي لأَجِدُ الْبَلَلَ وَأَنَا أُصَلِّي، أَفَأَنْصَرِفُ فَقَالَ لَهُ سَعِيدٌ لَوْ سَالَ عَلَى فَخِذِي مَا انْصَرَفْتُ حَتَّى أَقْضِيَ صَلاَتِي ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Yahya ibn Said that he was listening to Said ibn al-Musayyab and a man questioned him saying, \"I discover a liquid when I am praying. Should I leave?\"\nSaid ibn al-Musayyab said to him, \"Even if it were to flow on my leg I would not leave until I had finished the prayer.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتاب الطهارة",
+        "english": "Purity"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 2, Hadith 88",
+      "inBookRef": "Book 2, Hadith 58",
+      "gradeArabic": ""
+    },
+    {
+      "id": 89,
+      "hadithNumber": "89",
+      "chapterId": "2",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنِ الصَّلْتِ بْنِ زُيَيْدٍ، أَنَّهُ قَالَ سَأَلْتُ سُلَيْمَانَ بْنَ يَسَارٍ عَنِ الْبَلَلِ، أَجِدُهُ فَقَالَ انْضَحْ مَا تَحْتَ ثَوْبِكَ بِالْمَاءِ وَالْهَ عَنْهُ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that as-Salt ibn Zuyayd said, \"I asked Sulayman ibn Yasar about a liquid I discovered. He said, 'Wash what is under your garments with water and forget about it.' \"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتاب الطهارة",
+        "english": "Purity"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 2, Hadith 89",
+      "inBookRef": "Book 2, Hadith 59",
+      "gradeArabic": ""
+    },
+    {
+      "id": 90,
+      "hadithNumber": "90",
+      "chapterId": "2",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ عَبْدِ اللَّهِ بْنِ أَبِي بَكْرِ بْنِ مُحَمَّدِ بْنِ عَمْرِو بْنِ حَزْمٍ، أَنَّهُ سَمِعَ عُرْوَةَ بْنَ الزُّبَيْرِ، يَقُولُ دَخَلْتُ عَلَى مَرْوَانَ بْنِ الْحَكَمِ فَتَذَاكَرْنَا مَا يَكُونُ مِنْهُ الْوُضُوءُ فَقَالَ مَرْوَانُ وَمِنْ مَسِّ الذَّكَرِ الْوُضُوءُ ‏.‏ فَقَالَ عُرْوَةُ مَا عَلِمْتُ هَذَا ‏.‏ فَقَالَ مَرْوَانُ بْنُ الْحَكَمِ أَخْبَرَتْنِي بُسْرَةُ بِنْتُ صَفْوَانَ أَنَّهَا سَمِعَتْ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ ‏ \"‏ إِذَا مَسَّ أَحَدُكُمْ ذَكَرَهُ فَلْيَتَوَضَّأْ ‏\"‏ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that Abdullah ibn Abi Bakr ibn Muhammad ibn Amr ibn Hazim heard Urwa ibn az-Zubayr saying, \"I went to see Marwan ibn al-Hakam and we talked about what you had to do wudu for, and Marwan said, 'You have to do wudu if you touch your penis.' Urwa said, 'I didn't know that.' Marwan ibn al-Hakam said that Busra bint Safwan had told him that she heard the Messenger of Allah, may Allah bless him and grant him peace, say, 'If any of you touches his penis he should do wudu.' \"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتاب الطهارة",
+        "english": "Purity"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 2, Hadith 90",
+      "inBookRef": "Book 2, Hadith 60",
+      "gradeArabic": ""
+    },
+    {
+      "id": 91,
+      "hadithNumber": "91",
+      "chapterId": "2",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ إِسْمَاعِيلَ بْنِ مُحَمَّدِ بْنِ سَعْدِ بْنِ أَبِي وَقَّاصٍ، عَنْ مُصْعَبِ بْنِ سَعْدِ بْنِ أَبِي وَقَّاصٍ، أَنَّهُ قَالَ كُنْتُ أُمْسِكُ الْمُصْحَفَ عَلَى سَعْدِ بْنِ أَبِي وَقَّاصٍ فَاحْتَكَكْتُ فَقَالَ سَعْدٌ لَعَلَّكَ مَسِسْتَ ذَكَرَكَ قَالَ فَقُلْتُ نَعَمْ ‏.‏ فَقَالَ قُمْ فَتَوَضَّأْ فَقُمْتُ فَتَوَضَّأْتُ ثُمَّ رَجَعْتُ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Ismail ibn Muhammad ibn Sad ibn Abi Waqqas that Musab ibn Sad ibn Abi Waqqas said, \"I was holding the Book for Sad ibn Abi Waqqas and I rubbed myself. Sad said, 'Did you touch your penis?' I replied, 'Yes,' and he said, 'Get up and do wudu.' So I got up and did wudu and then returned.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتاب الطهارة",
+        "english": "Purity"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 2, Hadith 91",
+      "inBookRef": "Book 2, Hadith 61",
+      "gradeArabic": ""
+    },
+    {
+      "id": 92,
+      "hadithNumber": "92",
+      "chapterId": "2",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ نَافِعٍ، أَنَّ عَبْدَ اللَّهِ بْنَ عُمَرَ، كَانَ يَقُولُ إِذَا مَسَّ أَحَدُكُمْ ذَكَرَهُ فَقَدْ وَجَبَ عَلَيْهِ الْوُضُوءُ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Nafi that Abdullah ibn Umar used to say, \"If you touch your penis you have to do wudu.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتاب الطهارة",
+        "english": "Purity"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 2, Hadith 92",
+      "inBookRef": "Book 2, Hadith 62",
+      "gradeArabic": ""
+    },
+    {
+      "id": 93,
+      "hadithNumber": "93",
+      "chapterId": "2",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، أَنَّهُ كَانَ يَقُولُ مَنْ مَسَّ ذَكَرَهُ فَقَدْ وَجَبَ عَلَيْهِ الْوُضُوءُ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Hisham ibn Urwa that his father used to say, \"If any of you touches his penis he has to do wudu.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتاب الطهارة",
+        "english": "Purity"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 2, Hadith 93",
+      "inBookRef": "Book 2, Hadith 63",
+      "gradeArabic": ""
+    },
+    {
+      "id": 94,
+      "hadithNumber": "94",
+      "chapterId": "2",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، عَنْ سَالِمِ بْنِ عَبْدِ اللَّهِ، أَنَّهُ قَالَ رَأَيْتُ أَبِي عَبْدَ اللَّهِ بْنَ عُمَرَ يَغْتَسِلُ ثُمَّ يَتَوَضَّأُ فَقُلْتُ لَهُ يَا أَبَتِ أَمَا يَجْزِيكَ الْغُسْلُ مِنَ الْوُضُوءِ قَالَ بَلَى وَلَكِنِّي أَحْيَانًا أَمَسُّ ذَكَرِي فَأَتَوَضَّأُ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related from Malik from Ibn Shihab that Salim ibn Abdullah said, \"I saw my father Abdullah ibn Umar, do ghusl and then do wudu. I said to him, 'Father, isn't ghusl enough for you?' He said, 'Of course, but sometimes I touch my penis, so I do wudu.' \"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتاب الطهارة",
+        "english": "Purity"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 2, Hadith 94",
+      "inBookRef": "Book 2, Hadith 64",
+      "gradeArabic": ""
+    },
+    {
+      "id": 95,
+      "hadithNumber": "95",
+      "chapterId": "2",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ نَافِعٍ، عَنْ سَالِمِ بْنِ عَبْدِ اللَّهِ، أَنَّهُ قَالَ كُنْتُ مَعَ عَبْدِ اللَّهِ بْنِ عُمَرَ فِي سَفَرٍ فَرَأَيْتُهُ بَعْدَ أَنْ طَلَعَتِ الشَّمْسُ تَوَضَّأَ ثُمَّ صَلَّى قَالَ فَقُلْتُ لَهُ إِنَّ هَذِهِ لَصَلاَةٌ مَا كُنْتَ تُصَلِّيهَا ‏.‏ قَالَ إِنِّي بَعْدَ أَنْ تَوَضَّأْتُ لِصَلاَةِ الصُّبْحِ مَسِسْتُ فَرْجِي ثُمَّ نَسِيتُ أَنْ أَتَوَضَّأَ فَتَوَضَّأْتُ وَعُدْتُ لِصَلاَتِي ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Nafi that Salim ibn 'Abdullah said, \"I was with Abdullah ibn Umar on a journey and after the sun had risen I saw him do wudu and then pray. So I said to him, 'This isn't a prayer that you normally do. 'He said, 'After I had done wudu for the subh prayer, I touched my genitals. Then I forgot to do wudu. So I did wudu again and repeated my prayer.' \"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتاب الطهارة",
+        "english": "Purity"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 2, Hadith 95",
+      "inBookRef": "Book 2, Hadith 65",
+      "gradeArabic": ""
+    },
+    {
+      "id": 96,
+      "hadithNumber": "96",
+      "chapterId": "2",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، عَنْ سَالِمِ بْنِ عَبْدِ اللَّهِ، عَنْ أَبِيهِ عَبْدِ اللَّهِ بْنِ عُمَرَ، أَنَّهُ كَانَ يَقُولُ قُبْلَةُ الرَّجُلِ امْرَأَتَهُ وَجَسُّهَا بِيَدِهِ مِنَ الْمُلاَمَسَةِ فَمَنْ قَبَّلَ امْرَأَتَهُ أَوْ جَسَّهَا بِيَدِهِ فَعَلَيْهِ الْوُضُوءُ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Ibn Shihab from Salim ibn Abdullah that his father Abdullah ibn Umar used to say, \"A man's kissing his wife and fondling her with his hands are part of intercourse. Someone who kisses his wife or fondles her with his hand must do wudu.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتاب الطهارة",
+        "english": "Purity"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 2, Hadith 96",
+      "inBookRef": "Book 2, Hadith 66",
+      "gradeArabic": ""
+    },
+    {
+      "id": 97,
+      "hadithNumber": "97",
+      "chapterId": "2",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، أَنَّهُ بَلَغَهُ أَنَّ عَبْدَ اللَّهِ بْنَ مَسْعُودٍ، كَانَ يَقُولُ مِنْ قُبْلَةِ الرَّجُلِ امْرَأَتَهُ الْوُضُوءُ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that he had heard that Abdullah ibn Masud used to say, \"Wudu is necessary if a man kisses his wife.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتاب الطهارة",
+        "english": "Purity"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 2, Hadith 97",
+      "inBookRef": "Book 2, Hadith 67",
+      "gradeArabic": ""
+    },
+    {
+      "id": 98,
+      "hadithNumber": "98",
+      "chapterId": "2",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، أَنَّهُ كَانَ يَقُولُ مِنْ قُبْلَةِ الرَّجُلِ امْرَأَتَهُ الْوُضُوءُ ‏.‏ قَالَ ‏{‏ ابْنُ ‏}‏ نَافِعٍ قَالَ مَالِكٌ وَذَلِكَ أَحَبُّ مَا سَمِعْتُ إِلَىَّ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik that Ibn Shihab used to say, \"Wudu is necessary if a man kisses his wife.\" Nafi said that Malik said, \"That is what I like most out of what I have heard.\"",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتاب الطهارة",
+        "english": "Purity"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 2, Hadith 98",
+      "inBookRef": "Book 2, Hadith 68",
+      "gradeArabic": ""
+    },
+    {
+      "id": 99,
+      "hadithNumber": "99",
+      "chapterId": "2",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ أُمِّ الْمُؤْمِنِينَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم كَانَ إِذَا اغْتَسَلَ مِنَ الْجَنَابَةِ بَدَأَ بِغَسْلِ يَدَيْهِ ثُمَّ تَوَضَّأَ كَمَا يَتَوَضَّأُ لِلصَّلاَةِ ثُمَّ يُدْخِلُ أَصَابِعَهُ فِي الْمَاءِ فَيُخَلِّلُ بِهَا أُصُولَ شَعْرِهِ ثُمَّ يَصُبُّ عَلَى رَأْسِهِ ثَلاَثَ غَرَفَاتٍ بِيَدَيْهِ ثُمَّ يُفِيضُ الْمَاءَ عَلَى جِلْدِهِ كُلِّهِ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Hisham ibn Urwa from his father from A'isha, umm al-muminin, that whenever the Messenger of Allah, may Allah bless him and grant him peace, did ghusl for major ritual impurity, he would begin by washing his hands, and then do wudu as for prayer. He would then put his fingers in the water and rub the roots of his hair with them. Then he would pour as much water as two hands can hold on to his head three times, and over the entire surface of his skin.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتاب الطهارة",
+        "english": "Purity"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 2, Hadith 99",
+      "inBookRef": "Book 2, Hadith 69",
+      "gradeArabic": ""
+    },
+    {
+      "id": 100,
+      "hadithNumber": "100",
+      "chapterId": "2",
+      "bookSlug": "malik",
+      "arabic": {
+        "hadith": "وَحَدَّثَنِي عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، عَنْ عُرْوَةَ بْنِ الزُّبَيْرِ، عَنْ عَائِشَةَ أُمِّ الْمُؤْمِنِينَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم كَانَ يَغْتَسِلُ مِنْ إِنَاءٍ - هُوَ الْفَرَقُ - مِنَ الْجَنَابَةِ ‏.‏",
+        "heading": ""
+      },
+      "english": {
+        "hadith": "Yahya related to me from Malik from Ibn Shihab from Urwa ibn az- Zubayr from A'isha, umm al-muminin, that the Messenger of Allah, may Allah bless him and grant him peace, used to do ghusl for major ritual impurity from a vessel which contained a faraq.",
+        "heading": "",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "2",
+        "arabic": "كتاب الطهارة",
+        "english": "Purity"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Book 2, Hadith 100",
+      "inBookRef": "Book 2, Hadith 70",
+      "gradeArabic": ""
+    }
+  ]
+}

@@ -1,0 +1,1265 @@
+{
+  "book": {
+    "slug": "ibnmajah",
+    "name": "Sunan Ibn Majah",
+    "arabicName": "سنن ابن ماجه",
+    "languagePair": "arabic_english",
+    "hadithCount": 4345
+  },
+  "page": 33,
+  "perPage": 50,
+  "total": 4345,
+  "totalPages": 87,
+  "hadiths": [
+    {
+      "id": 47553,
+      "hadithNumber": "1601",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا خَالِدُ بْنُ مَخْلَدٍ، حَدَّثَنِي قَيْسٌ أَبُو عُمَارَةَ، مَوْلَى الأَنْصَارِ قَالَ سَمِعْتُ عَبْدَ اللَّهِ بْنَ أَبِي بَكْرِ بْنِ مُحَمَّدِ بْنِ عَمْرِو بْنِ حَزْمٍ، يُحَدِّثُ عَنْ أَبِيهِ، عَنْ جَدِّهِ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ أَنَّهُ قَالَ ‏ \"‏ مَا مِنْ مُؤْمِنٍ يُعَزِّي أَخَاهُ بِمُصِيبَةٍ إِلاَّ كَسَاهُ اللَّهُ سُبْحَانَهُ مِنْ حُلَلِ الْكَرَامَةِ يَوْمَ الْقِيَامَةِ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي ثَوَابِ مَنْ عَزَّى مُصَابًا"
+      },
+      "english": {
+        "hadith": "“I heard ‘Abdullah bin Abu Bakr bin Muhammad bin ‘Amr bin Hazm narrating from his father, from his grandfather, that the Prophet (ﷺ) said: ‘There is no believer who consoles for his brother for a calamity, but Allah will clothe him with garments of honor on the Day of Resurrection.’”",
+        "heading": "Chapter: What was narrated concerning the reward for one who consoles a person afflicted by calamity",
+        "narrator": "Qais, Abu ‘Umarah, the freed slave of the Ansar, said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1601",
+      "inBookRef": "Book 6, Hadith 169",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47554,
+      "hadithNumber": "1602",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَمْرُو بْنُ رَافِعٍ، قَالَ حَدَّثَنَا عَلِيُّ بْنُ عَاصِمٍ، عَنْ مُحَمَّدِ بْنِ سُوقَةَ، عَنْ إِبْرَاهِيمَ، عَنِ الأَسْوَدِ، عَنْ عَبْدِ اللَّهِ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ مَنْ عَزَّى مُصَابًا فَلَهُ مِثْلُ أَجْرِهِ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي ثَوَابِ مَنْ عَزَّى مُصَابًا"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) said: ‘Whoever consoles a person stricken by calamity will have a reward equal to his.’”",
+        "heading": "Chapter: What was narrated concerning the reward for one who consoles a person afflicted by calamity",
+        "narrator": "It was narrated that ‘Abdullah said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1602",
+      "inBookRef": "Book 6, Hadith 170",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47555,
+      "hadithNumber": "1603",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنِ الزُّهْرِيِّ، عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ لاَ يَمُوتُ لِرَجُلٍ ثَلاَثَةٌ مِنَ الْوَلَدِ فَيَلِجَ النَّارَ إِلاَّ تَحِلَّةَ الْقَسَمِ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي ثَوَابِ مَنْ أُصِيبَ بِوَلَدِهِ"
+      },
+      "english": {
+        "hadith": "“No man who loses three of his children will ever enter the Fire, except in fulfillment of the oath (of Allah).”*",
+        "heading": "Chapter: What was narrated concerning the reward of one who (loses) his child",
+        "narrator": "It was narrated from Abu Hurairah that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1603",
+      "inBookRef": "Book 6, Hadith 171",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47556,
+      "hadithNumber": "1604",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ نُمَيْرٍ، قَالَ حَدَّثَنَا إِسْحَاقُ بْنُ سُلَيْمَانَ، حَدَّثَنَا حَرِيزُ بْنُ عُثْمَانَ، عَنْ شُرَحْبِيلَ بْنِ شُفْعَةَ، قَالَ لَقِيَنِي عُتْبَةُ بْنُ عَبْدٍ السُّلَمِيُّ فَقَالَ: سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ: ‏ \"‏ مَا مِنْ مُسْلِمٍ يَمُوتُ لَهُ ثَلاَثَةٌ مِنَ الْوَلَدِ لَمْ يَبْلُغُوا الْحِنْثَ إِلاَّ تَلَقَّوْهُ مِنْ أَبْوَابِ الْجَنَّةِ الثَّمَانِيَةِ مِنْ أَيِّهَا شَاءَ دَخَلَ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي ثَوَابِ مَنْ أُصِيبَ بِوَلَدِهِ"
+      },
+      "english": {
+        "hadith": "“I heard the Messenger of Allah (ﷺ) say: ‘There is no Muslim, three of whose children die before reaching the age of puberty, but they will meet him at the eight gates of Paradise and whichever one he wants he will enter through it.’”",
+        "heading": "Chapter: What was narrated concerning the reward of one who (loses) his child",
+        "narrator": "‘Utbah bin ‘Abd Sulami said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1604",
+      "inBookRef": "Book 6, Hadith 172",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47557,
+      "hadithNumber": "1605",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا يُوسُفُ بْنُ حَمَّادٍ الْمَعْنِيُّ، حَدَّثَنَا عَبْدُ الْوَارِثِ بْنُ سَعِيدٍ، عَنْ عَبْدِ الْعَزِيزِ بْنِ صُهَيْبٍ، عَنْ أَنَسِ بْنِ مَالِكٍ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ مَا مِنْ مُسْلِمَيْنِ يُتَوَفَّى لَهُمَا ثَلاَثَةٌ مِنَ الْوَلَدِ لَمْ يَبْلُغُوا الْحِنْثَ إِلاَّ أَدْخَلَهُمُ اللَّهُ الْجَنَّةَ بِفَضْلِ رَحْمَةِ اللَّهِ إِيَّاهُمْ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي ثَوَابِ مَنْ أُصِيبَ بِوَلَدِهِ"
+      },
+      "english": {
+        "hadith": "“There are no two Muslims (mother and father), three of whose children die before reaching the age of puberty, but Allah will admit them to Paradise by virtue of His mercy towards them.”",
+        "heading": "Chapter: What was narrated concerning the reward of one who (loses) his child",
+        "narrator": "It was narrated from Anas bin Malik that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1605",
+      "inBookRef": "Book 6, Hadith 173",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47558,
+      "hadithNumber": "1606",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا نَصْرُ بْنُ عَلِيٍّ الْجَهْضَمِيُّ، حَدَّثَنَا إِسْحَاقُ بْنُ يُوسُفَ، عَنِ الْعَوَّامِ بْنِ حَوْشَبٍ، عَنْ أَبِي مُحَمَّدٍ، مَوْلَى عُمَرَ بْنِ الْخَطَّابِ عَنْ أَبِي عُبَيْدَةَ، عَنْ عَبْدِ اللَّهِ، قَالَ: قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ مَنْ قَدَّمَ ثَلاَثَةً مِنَ الْوَلَدِ لَمْ يَبْلُغُوا الْحِنْثَ كَانُوا لَهُ حِصْنًا حَصِينًا مِنَ النَّارِ ‏\" ‏ ‏.‏ فَقَالَ أَبُو ذَرٍّ: قَدَّمْتُ اثْنَيْنِ ‏.‏ قَالَ: ‏\"‏ وَاثْنَيْنِ ‏\"‏ ‏.‏ فَقَالَ أُبَىُّ بْنُ كَعْبٍ أَبُو الْمُنْذِرِ سَيِّدُ الْقُرَّاءِ: قَدَّمْتُ وَاحِدًا ‏.‏ قَالَ\" ‏\"‏ وَوَاحِدًا ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي ثَوَابِ مَنْ أُصِيبَ بِوَلَدِهِ"
+      },
+      "english": {
+        "hadith": "“Whoever sends fourth three of his children who had not reached the age of puberty, they will be a strong fortification for him against the Fire.” Abu Dharr said: “I sent forth two.” He said: “And two” Ubayy bin Ka’b, the chief of the reciters, said: “I sent forth one.” He said: “Even one.”",
+        "heading": "Chapter: What was narrated concerning the reward of one who (loses) his child",
+        "narrator": "It was narrated from ‘Abdullah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1606",
+      "inBookRef": "Book 6, Hadith 174",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47559,
+      "hadithNumber": "1607",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، قَالَ حَدَّثَنَا خَالِدُ بْنُ مَخْلَدٍ، حَدَّثَنَا يَزِيدُ بْنُ عَبْدِ الْمَلِكِ النَّوْفَلِيُّ، عَنْ يَزِيدَ بْنِ رُومَانَ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ لَسِقْطٌ أُقَدِّمُهُ بَيْنَ يَدَىَّ أَحَبُّ إِلَىَّ مِنْ فَارِسٍ أُخَلِّفُهُ خَلْفِي ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِيمَنْ أُصِيبَ بِسِقْطٍ"
+      },
+      "english": {
+        "hadith": "‘A miscarried fetus sent before me is dearer to me than a horseman whom I leave behind.”",
+        "heading": "Chapter: What was narrated concerning one who suffers from a miscarriage",
+        "narrator": "It was narrated from Abu Hurairah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1607",
+      "inBookRef": "Book 6, Hadith 175",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47560,
+      "hadithNumber": "1608",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، وَمُحَمَّدُ بْنُ إِسْحَاقَ أَبُو بَكْرٍ الْبَكَّائِيُّ، قَالاَ حَدَّثَنَا أَبُو غَسَّانَ، قَالَ حَدَّثَنَا مِنْدَلٌ، عَنِ الْحَسَنِ بْنِ الْحَكَمِ النَّخَعِيِّ، عَنْ أَسْمَاءَ بِنْتِ عَابِسِ بْنِ رَبِيعَةَ، عَنْ أَبِيهَا، عَنْ عَلِيٍّ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِنَّ السِّقْطَ لَيُرَاغِمُ رَبَّهُ إِذَا أَدْخَلَ أَبَوَيْهِ النَّارَ ‏.‏ فَيُقَالُ أَيُّهَا السِّقْطُ الْمُرَاغِمُ رَبَّهُ أَدْخِلْ أَبَوَيْكَ الْجَنَّةَ ‏.‏ فَيَجُرُّهُمَا بِسَرَرِهِ حَتَّى يُدْخِلَهُمَا الْجَنَّةَ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِيمَنْ أُصِيبَ بِسِقْطٍ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) said: ‘The miscarried fetus will plead with his Lord if his parents are admitted to Hell. It will be said: “O fetus who pleads with your Lord! Admit your parents to Paradise.” So he will drag them out with his umbilical cord until he admits them to Paradise.’”",
+        "heading": "Chapter: What was narrated concerning one who suffers from a miscarriage",
+        "narrator": "It was narrated that ‘Ali said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1608",
+      "inBookRef": "Book 6, Hadith 176",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47561,
+      "hadithNumber": "1609",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ هَاشِمِ بْنِ مَرْزُوقٍ، حَدَّثَنَا عَبِيدَةُ بْنُ حُمَيْدٍ، حَدَّثَنَا يَحْيَى بْنُ عُبَيْدِ اللَّهِ، عَنْ عُبَيْدِ اللَّهِ بْنِ مُسْلِمٍ الْحَضْرَمِيِّ، عَنْ مُعَاذِ بْنِ جَبَلٍ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ وَالَّذِي نَفْسِي بِيَدِهِ إِنَّ السِّقْطَ لَيَجُرُّ أُمَّهُ بِسَرَرِهِ إِلَى الْجَنَّةِ إِذَا احْتَسَبَتْهُ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِيمَنْ أُصِيبَ بِسِقْطٍ"
+      },
+      "english": {
+        "hadith": "“By the One in Whose Hand is my soul! The miscarried fetus will drag his mother by his umbilical cord to Paradise, if she (was patient and) sought reward (for her loss).”",
+        "heading": "Chapter: What was narrated concerning one who suffers from a miscarriage",
+        "narrator": "It was narrated from Mu’adh bin Jabal that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1609",
+      "inBookRef": "Book 6, Hadith 177",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47562,
+      "hadithNumber": "1610",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، وَمُحَمَّدُ بْنُ الصَّبَّاحِ، قَالاَ حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ جَعْفَرِ بْنِ خَالِدٍ، عَنْ أَبِيهِ، عَنْ عَبْدِ اللَّهِ بْنِ جَعْفَرٍ، قَالَ لَمَّا جَاءَ نَعْىُ جَعْفَرٍ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ اصْنَعُوا لآلِ جَعْفَرٍ طَعَامًا. فَقَدْ أَتَاهُمْ مَا يَشْغَلُهُمْ أَوْ أَمْرٌ يَشْغَلُهُمْ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الطَّعَامِ يُبْعَثُ إِلَى أَهْلِ الْمَيِّتِ"
+      },
+      "english": {
+        "hadith": "“When news of the death of Ja’far was brought, the Messenger of Allah (ﷺ) said: ‘Prepare food for the family of Ja’far, for there has come to them that which is keeping them busy or something which is keeping them busy.”",
+        "heading": "Chapter: What was narrated concerning the food that is sent to the family of the deceased",
+        "narrator": "It was narrated that ‘Abdullah bin Ja’far said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1610",
+      "inBookRef": "Book 6, Hadith 178",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47563,
+      "hadithNumber": "1611",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا يَحْيَى بْنُ خَلَفٍ أَبُو سَلَمَةَ، قَالَ حَدَّثَنَا عَبْدُ الأَعْلَى، عَنْ مُحَمَّدِ بْنِ إِسْحَاقَ، حَدَّثَنِي عَبْدُ اللَّهِ بْنُ أَبِي بَكْرٍ، عَنْ أُمِّ عِيسَى الْجَزَّارِ، قَالَتْ حَدَّثَتْنِي أُمُّ عَوْنٍ ابْنَةُ مُحَمَّدِ بْنِ جَعْفَرٍ، عَنْ جَدَّتِهَا، أَسْمَاءَ بِنْتِ عُمَيْسٍ قَالَتْ لَمَّا أُصِيبَ جَعْفَرٌ رَجَعَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ إِلَى أَهْلِهِ فَقَالَ ‏ \"‏ إِنَّ آلَ جَعْفَرٍ قَدْ شُغِلُوا بِشَأْنِ مَيِّتِهِمْ فَاصْنَعُوا لَهُمْ طَعَامًا ‏\"‏ ‏.‏ قَالَ عَبْدُ اللَّهِ فَمَا زَالَتْ سُنَّةً حَتَّى كَانَ حَدِيثًا فَتُرِكَ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي الطَّعَامِ يُبْعَثُ إِلَى أَهْلِ الْمَيِّتِ"
+      },
+      "english": {
+        "hadith": "“When Ja’far was killed, the Messenger of Allah (ﷺ) went to his family and said: ‘The family of Ja’far are busy with the matter of their deceased, so prepare food for them.’”\n(One of the narrators) Abdullah said: \"That continued to be the Sunnah, until innovations were introduced, then it was abandoned.\"",
+        "heading": "Chapter: What was narrated concerning the food that is sent to the family of the deceased",
+        "narrator": "Asma’ bint ‘Umais said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1611",
+      "inBookRef": "Book 6, Hadith 179",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25966,
+      "hadithNumber": "1612",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، قَالَ حَدَّثَنَا سَعِيدُ بْنُ مَنْصُورٍ، حَدَّثَنَا هُشَيْمٌ، ح وَحَدَّثَنَا شُجَاعُ بْنُ مَخْلَدٍ أَبُو الْفَضْلِ، قَالَ حَدَّثَنَا هُشَيْمٌ، عَنْ إِسْمَاعِيلَ بْنِ أَبِي خَالِدٍ، عَنْ قَيْسِ بْنِ أَبِي حَازِمٍ، عَنْ جَرِيرِ بْنِ عَبْدِ اللَّهِ الْبَجَلِيِّ، قَالَ كُنَّا نَرَى الاِجْتِمَاعَ إِلَى أَهْلِ الْمَيِّتِ وَصَنْعَةَ الطَّعَامِ مِنَ النِّيَاحَةِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي النَّهْىِ عَنْ الاِجْتِمَاعِ، إِلَى أَهْلِ الْمَيِّتِ وَصُنْعَةِ الطَّعَامِ"
+      },
+      "english": {
+        "hadith": "“We used to think that gathering with the family of the deceased and preparing food was a form of wailing.”",
+        "heading": "Chapter: What was narrated concerning the prohibition of gathering with the family of the deceased and preparing food",
+        "narrator": "It was narrated that Jarir bin ‘Abdullah Al-Bajali said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1612",
+      "inBookRef": "Book 6, Hadith 180",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47564,
+      "hadithNumber": "1613",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا جَمِيلُ بْنُ الْحَسَنِ، قَالَ حَدَّثَنَا أَبُو الْمُنْذِرِ الْهُذَيْلُ بْنُ الْحَكَمِ، حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ أَبِي رَوَّادٍ، عَنْ عِكْرِمَةَ، عَنِ ابْنِ عَبَّاسٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ مَوْتُ غُرْبَةٍ شَهَادَةٌ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِيمَنْ مَاتَ غَرِيبًا"
+      },
+      "english": {
+        "hadith": "Dying in a strange land is martyrdom.”",
+        "heading": "Chapter: What was narrated concerning one who dies in a strange land",
+        "narrator": "It was narrated from Ibn ‘Abbas that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1613",
+      "inBookRef": "Book 6, Hadith 181",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47565,
+      "hadithNumber": "1614",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا حَرْمَلَةُ بْنُ يَحْيَى، قَالَ حَدَّثَنَا عَبْدُ اللَّهِ بْنُ وَهْبٍ، حَدَّثَنِي حُيَىُّ بْنُ عَبْدِ اللَّهِ الْمَعَافِرِيُّ، عَنْ أَبِي عَبْدِ الرَّحْمَنِ الْحُبُلِيِّ، عَنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو، قَالَ تُوُفِّيَ رَجُلٌ بِالْمَدِينَةِ مِمَّنْ وُلِدَ بِالْمَدِينَةِ فَصَلَّى عَلَيْهِ النَّبِيُّ ـ صلى الله عليه وسلم ـ فَقَالَ: ‏ \"‏ يَا لَيْتَهُ مَاتَ فِي غَيْرِ مَوْلِدِهِ ‏\"‏ ‏.‏ فَقَالَ رَجُلٌ مِنَ النَّاسِ وَلِمَ يَا رَسُولَ اللَّهِ؟ قَالَ: ‏\"‏ إِنَّ الرَّجُلَ إِذَا مَاتَ فِي غَيْرِ مَوْلِدِهِ قِيسَ لَهُ مِنْ مَوْلِدِهِ إِلَى مُنْقَطَعِ أَثَرِهِ فِي الْجَنَّةِ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِيمَنْ مَاتَ غَرِيبًا"
+      },
+      "english": {
+        "hadith": "“A man died in Al- Madinah, and he was one of those who were born in Al-Madinah. The Prophet (ﷺ) offered the funeral prayer for him and said: “Would that he had died somewhere other than his birthplace.” A man among the people said: “Why, O Messenger of Allah?” He said: “If a man dies somewhere other than his birthplace, a space will be measured for him in Paradise (as big as the distance) from the place where he was born to the place where he died.”",
+        "heading": "Chapter: What was narrated concerning one who dies in a strange land",
+        "narrator": "It was narrated that ‘Abdullah bin ‘Amr said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1614",
+      "inBookRef": "Book 6, Hadith 182",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25969,
+      "hadithNumber": "1615",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَحْمَدُ بْنُ يُوسُفَ، قَالَ حَدَّثَنَا عَبْدُ الرَّزَّاقِ، قَالَ أَنْبَأَنَا ابْنُ جُرَيْجٍ، ح وَحَدَّثَنَا أَبُو عُبَيْدَةَ بْنُ أَبِي السَّفَرِ، قَالَ حَدَّثَنَا حَجَّاجُ بْنُ مُحَمَّدٍ، قَالَ قَالَ ابْنُ جُرَيْجٍ أَخْبَرَنِي إِبْرَاهِيمُ بْنُ مُحَمَّدِ بْنِ أَبِي عَطَاءٍ، عَنْ مُوسَى بْنِ وَرْدَانَ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ مَنْ مَاتَ مَرِيضًا مَاتَ شَهِيدًا وَوُقِيَ فِتْنَةَ الْقَبْرِ وَغُدِيَ وَرِيحَ عَلَيْهِ بِرِزْقِهِ مِنَ الْجَنَّةِ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِيمَنْ مَاتَ مَرِيضًا"
+      },
+      "english": {
+        "hadith": "“Whoever dies from a sickness dies as a martyr. He is protected from the torment of the grave and he is granted provision from Paradise morning and evening.”",
+        "heading": "Chapter: What was narrated concerning one who dies from a sickness",
+        "narrator": "It was narrated from Abu Hurairah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1615",
+      "inBookRef": "Book 6, Hadith 183",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47566,
+      "hadithNumber": "1616",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، قَالَ حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ مُحَمَّدٍ الدَّرَاوَرْدِيُّ، قَالَ حَدَّثَنَا سَعْدُ بْنُ سَعِيدٍ، عَنْ عَمْرَةَ، عَنْ عَائِشَةَ، قَالَتْ: قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ كَسْرُ عَظْمِ الْمَيِّتِ كَكَسْرِهِ حَيًّا ‏\"‏ ‏.‏",
+        "heading": "باب فِي النَّهْىِ عَنْ كَسْرِ، عِظَامِ الْمَيِّتِ"
+      },
+      "english": {
+        "hadith": "“Breaking the bones of the deceased is like breaking his bones when he is alive.”",
+        "heading": "Chapter: The prohibition of breaking the bones of the deceased",
+        "narrator": "It was narrated from ‘Aishah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1616",
+      "inBookRef": "Book 6, Hadith 184",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47567,
+      "hadithNumber": "1617",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ مَعْمَرٍ، حَدَّثَنَا مُحَمَّدُ بْنُ بَكْرٍ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ زِيَادٍ، أَخْبَرَنِي أَبُو عُبَيْدَةَ بْنُ عَبْدِ اللَّهِ بْنِ زَمْعَةَ، عَنْ أُمِّهِ، عَنْ أُمِّ سَلَمَةَ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ كَسْرُ عَظْمِ الْمَيِّتِ كَكَسْرِ عَظْمِ الْحَىِّ فِي الإِثْمِ ‏\"‏ ‏.‏",
+        "heading": "باب فِي النَّهْىِ عَنْ كَسْرِ، عِظَامِ الْمَيِّتِ"
+      },
+      "english": {
+        "hadith": "“Breaking the bones of the deceased is, in sin, like breaking his bones when he is alive.”",
+        "heading": "Chapter: The prohibition of breaking the bones of the deceased",
+        "narrator": "It was narrated from Umm Salamah that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1617",
+      "inBookRef": "Book 6, Hadith 185",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47568,
+      "hadithNumber": "1618",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا سَهْلُ بْنُ أَبِي سَهْلٍ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنِ الزُّهْرِيِّ، عَنْ عُبَيْدِ اللَّهِ بْنِ عَبْدِ اللَّهِ، قَالَ: سَأَلْتُ عَائِشَةَ فَقُلْتُ: أَىْ أُمَّهْ أَخْبِرِينِي عَنْ مَرَضِ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ ‏.‏ قَالَتِ: اشْتَكَى فَعَلَقَ يَنْفُثُ فَجَعَلْنَا نُشَبِّهُ نَفْثَهُ بِنَفْثَةِ آكِلِ الزَّبِيبِ وَكَانَ يَدُورُ عَلَى نِسَائِهِ فَلَمَّا ثَقُلَ اسْتَأْذَنَهُنَّ أَنْ يَكُونَ فِي بَيْتِ عَائِشَةَ وَأَنْ يَدُرْنَ عَلَيْهِ ‏.‏ قَالَتْ: فَدَخَلَ عَلَىَّ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ وَهُوَ بَيْنَ رَجُلَيْنِ وَرِجْلاَهُ تَخُطَّانِ بِالأَرْضِ أَحَدُهُمَا الْعَبَّاسُ فَحَدَّثْتُ بِهِ ابْنَ عَبَّاسٍ فَقَالَ: أَتَدْرِي مَنِ الرَّجُلُ الَّذِي لَمْ تُسَمِّهِ عَائِشَةُ؟ هُوَ عَلِيُّ بْنُ أَبِي طَالِبٍ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي ذِكْرِ مَرَضِ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ"
+      },
+      "english": {
+        "hadith": "“I asked ‘Aishah: ‘O mother! Tell me about the sickness of the Messenger of Allah (ﷺ).’ She said: ‘He felt pain and started to spit (over his body), and we began to compare his spittle to the spittle of a person eating raisins. Like a person eating raisins and spitting out the seeds. He used to go around among his wives, but when he became ill, he asked them permission to stay in the house of ‘Aishah and that they should come to him in turns.’ She said: ‘The Messenger of Allah (ﷺ) entered upon me, (supported) between two men, with his feet making lines along the ground. One of them was ‘Abbas.’ I told Ibn ‘Abbas this Hadith and he said: ‘Do you know who the other man was whom ‘Aishah did not name? He was ‘Ali bin Abu Talib.’”",
+        "heading": "Chapter: What was narrated concerning the sickness of the Messenger of Allah (SAW)",
+        "narrator": "It was narrated that ‘Ubaidullah bin ‘Abdullah said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1618",
+      "inBookRef": "Book 6, Hadith 186",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47569,
+      "hadithNumber": "1619",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، عَنِ الأَعْمَشِ، عَنْ مُسْلِمٍ، عَنْ مَسْرُوقٍ، عَنْ عَائِشَةَ، قَالَتْ: كَانَ النَّبِيُّ ـ صلى الله عليه وسلم ـ يَتَعَوَّذُ بِهَؤُلاَءِ الْكَلِمَاتِ ‏\"‏ أَذْهِبِ الْبَاسَ رَبَّ النَّاسِ ‏.‏ وَاشْفِ أَنْتَ الشَّافِي لاَ شِفَاءَ إِلاَّ شِفَاؤُكَ شِفَاءً لاَ يُغَادِرُ سَقَمًا ‏\"‏ ‏.‏ فَلَمَّا ثَقُلَ النَّبِيُّ ـ صلى الله عليه وسلم ـ فِي مَرَضِهِ الَّذِي مَاتَ فِيهِ أَخَذْتُ بِيَدِهِ فَجَعَلْتُ أَمْسَحُهُ وَأَقُولُهَا ‏.‏ فَنَزَعَ يَدَهُ مِنْ يَدِي ثُمَّ قَالَ: ‏\"‏ اللَّهُمَّ اغْفِرْ لِي وَأَلْحِقْنِي بِالرَّفِيقِ الأَعْلَى ‏\" ‏ ‏.‏ قَالَتْ: فَكَانَ هَذَا آخِرَ مَا سَمِعْتُ مِنْ كَلاَمِهِ ـ صلى الله عليه وسلم ـ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي ذِكْرِ مَرَضِ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ"
+      },
+      "english": {
+        "hadith": "“The Prophet (ﷺ) used to seek refuge using the following words: ‘Adhhibil-ba’s, Rabbin-nas, washfi Antash-shafi, la shifa’a illa shifa’uka, shifa’an la yughadiru saqaman (Take away the affliction, O Lord of mankind, and grant healing, for You are the Healer and there is no healing that leaves no sickness).’ When the Prophet (ﷺ) fell sick with the sickness that would be his last, I took his hand and wiped it over his body and recited these words. He withdrew his hand from mine and said: ‘O Allah, forgive me and let me meet the exalted companions (i.e., those who occupy high positions in Paradise).’ Those were the last words of his that I heard.”",
+        "heading": "Chapter: What was narrated concerning the sickness of the Messenger of Allah (SAW)",
+        "narrator": "It was narrated that ‘Aishah said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1619",
+      "inBookRef": "Book 6, Hadith 187",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47570,
+      "hadithNumber": "1620",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو مَرْوَانَ الْعُثْمَانِيُّ، حَدَّثَنَا إِبْرَاهِيمُ بْنُ سَعْدٍ، عَنْ أَبِيهِ، عَنْ عُرْوَةَ، عَنْ عَائِشَةَ، قَالَتْ سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ مَا مِنْ نَبِيٍّ يَمْرَضُ إِلاَّ خُيِّرَ بَيْنَ الدُّنْيَا وَالآخِرَةِ ‏\" ‏ ‏.‏ قَالَتْ فَلَمَّا كَانَ مَرَضُهُ الَّذِي قُبِضَ فِيهِ أَخَذَتْهُ بُحَّةٌ فَسَمِعْتُهُ يَقُولُ ‏\"‏ ‏‏مَعَ الَّذِينَ أَنْعَمَ اللَّهُ عَلَيْهِمْ مِنَ النَّبِيِّينَ وَالصِّدِّيقِينَ وَالشُّهَدَاءِ وَالصَّالِحِينَ ‏\"‏ ‏.‏ فَعَلِمْتُ أَنَّهُ خُيِّرَ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي ذِكْرِ مَرَضِ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ"
+      },
+      "english": {
+        "hadith": "“I heard the Messenger of Allah (ﷺ) say: ‘There is no Prophet who fell sick but he was given the choice between this world and the Hereafter.’ She said: ‘When he became sick with the illness that would be his last, (his voice) became hoarse and I heard him say, “In the company of those on whom Allah has bestowed His grace, of the Prophets, the true believers, the martyrs, and the righteous.’” [4:69] Then I knew that he had been given the choice.”",
+        "heading": "Chapter: What was narrated concerning the sickness of the Messenger of Allah (SAW)",
+        "narrator": "It was narrated that ‘Aishah said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1620",
+      "inBookRef": "Book 6, Hadith 188",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47571,
+      "hadithNumber": "1621",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ نُمَيْرٍ، عَنْ زَكَرِيَّا، عَنْ فِرَاسٍ، عَنْ عَامِرٍ، عَنْ مَسْرُوقٍ، عَنْ عَائِشَةَ، قَالَتِ اجْتَمَعْنَ نِسَاءُ النَّبِيِّ ـ صلى الله عليه وسلم ـ فَلَمْ تُغَادِرْ مِنْهُنَّ امْرَأَةٌ فَجَاءَتْ فَاطِمَةُ كَأَنَّ مِشْيَتَهَا مِشْيَةُ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ فَقَالَ: ‏ \"‏ مَرْحَبًا بِابْنَتِي ‏\"‏ ‏.‏ ثُمَّ أَجْلَسَهَا عَنْ شِمَالِهِ ثُمَّ إِنَّهُ أَسَرَّ إِلَيْهَا حَدِيثًا فَبَكَتْ فَاطِمَةُ. ثُمَّ إِنَّهُ سَارَّهَا. فَضَحِكَتْ أَيْضًا فَقُلْتُ لَهَا: مَا يُبْكِيكِ؟ قَالَتْ: مَا كُنْتُ لأُفْشِيَ سِرَّ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ ‏.‏ فَقُلْتُ: مَا رَأَيْتُ كَالْيَوْمِ فَرَحًا أَقْرَبَ مِنْ حُزْنٍ ‏.‏ فَقُلْتُ لَهَا حِينَ بَكَتْ: أَخَصَّكِ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ بِحَدِيثٍ دُونَنَا ثُمَّ تَبْكِينَ؟ وَسَأَلْتُهَا عَمَّا قَالَ ‏.‏ فَقَالَتْ: مَا كُنْتُ لأُفْشِيَ سِرَّ رَسُولِ اللَّهِ -صلى الله عليه وسلم - ‏.‏ حَتَّى إِذَا قُبِضَ سَأَلْتُهَا عَمَّا قَالَ. فَقَالَتْ: إِنَّهُ كَانَ يُحَدِّثُنِي أَنَّ جِبْرَائِيلَ كَانَ يُعَارِضُهُ بِالْقُرْآنِ فِي كُلِّ عَامٍ مَرَّةً وَأَنَّهُ عَارَضَهُ بِهِ الْعَامَ مَرَّتَيْنِ ‏\"‏ وَلاَ أُرَانِي إِلاَّ قَدْ حَضَرَ أَجَلِي وَأَنَّكِ أَوَّلُ أَهْلِي لُحُوقًا بِي وَنِعْمَ السَّلَفُ أَنَا لَكِ ‏\"‏ ‏.‏ فَبَكَيْتُ ثُمَّ إِنَّهُ سَارَّنِي فَقَالَ: ‏\"‏ أَلاَ تَرْضَيْنَ أَنْ تَكُونِي سَيِّدَةَ نِسَاءِ الْمُؤْمِنِينَ - أَوْ نِسَاءِ هَذِهِ الأُمَّةِ - ‏\"‏ ‏.‏ فَضَحِكْتُ لِذَلِكَ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي ذِكْرِ مَرَضِ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ"
+      },
+      "english": {
+        "hadith": "“The wives of the Prophet (ﷺ) gathered together and not one of them lagged behind. Fatimah came, and her gait was like that of the Messenger of Allah (ﷺ). He said, ‘Welcome to my daughter.’ Then he made her sit to his left, and he whispered something to her, and she smiled. I said to her: ‘What made you weep?’ She said: ‘I will not disclose the secret of the Messenger of Allah (ﷺ).’ I said: ‘I never saw joy so close to grief as I saw today.’ When she wept I said: ‘Did the Messenger of Allah (ﷺ) tell you some special words that were not for us, then you wept?’ And I asked her about what he had said. She said: ‘I will not disclose the secret of the Messenger of Allah (ﷺ).’ After he died I asked her what he had said, and she said: ‘He told me that Jibra’il used to review the Qur’an with him once each year, but he had reviewed it with him twice that year, (and he said:) “I do not think but that my time is near. You will be the first of my family to join me, and what a good predecessor I am for you.” So I wept. Then he whispered to me and said: “Will you not be pleased to be the leader of the women of this Ummah?” So I smiled.’”",
+        "heading": "Chapter: What was narrated concerning the sickness of the Messenger of Allah (SAW)",
+        "narrator": "It was narrated that ‘Aishah said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1621",
+      "inBookRef": "Book 6, Hadith 189",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47572,
+      "hadithNumber": "1622",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ نُمَيْرٍ، حَدَّثَنَا مُصْعَبُ بْنُ الْمِقْدَامِ، حَدَّثَنَا سُفْيَانُ، عَنِ الأَعْمَشِ، عَنْ شَقِيقٍ، عَنْ مَسْرُوقٍ، قَالَ: قَالَتْ عَائِشَةُ: مَا رَأَيْتُ أَحَدًا أَشَدَّ عَلَيْهِ الْوَجَعُ مِنْ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي ذِكْرِ مَرَضِ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ"
+      },
+      "english": {
+        "hadith": "“I never saw anyone suffer more pain than the Messenger of Allah (ﷺ).”",
+        "heading": "Chapter: What was narrated concerning the sickness of the Messenger of Allah (SAW)",
+        "narrator": "‘Aishah said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1622",
+      "inBookRef": "Book 6, Hadith 190",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47573,
+      "hadithNumber": "1623",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا يُونُسُ بْنُ مُحَمَّدٍ، حَدَّثَنَا لَيْثُ بْنُ سَعْدٍ، عَنْ يَزِيدَ بْنِ أَبِي حَبِيبٍ، عَنْ مُوسَى بْنِ سَرْجِسَ، عَنِ الْقَاسِمِ بْنِ مُحَمَّدٍ، عَنْ عَائِشَةَ، قَالَتْ رَأَيْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ وَهُوَ يَمُوتُ وَعِنْدَهُ قَدَحٌ فِيهِ مَاءٌ فَيُدْخِلُ يَدَهُ فِي الْقَدَحِ ثُمَّ يَمْسَحُ وَجْهَهُ بِالْمَاءِ ثُمَّ يَقُولُ: ‏ \"‏ اللَّهُمَّ أَعِنِّي عَلَى سَكَرَاتِ الْمَوْتِ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي ذِكْرِ مَرَضِ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ"
+      },
+      "english": {
+        "hadith": "“I saw the Messenger of Allah (ﷺ) when he was dying, and there was a bowl of water next to him. He put his hand in the vessel and wiped his face with the water, and said: ‘O Allah, help me to bear the agonies of death.’”",
+        "heading": "Chapter: What was narrated concerning the sickness of the Messenger of Allah (SAW)",
+        "narrator": "It was narrated that ‘Aishah said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1623",
+      "inBookRef": "Book 6, Hadith 191",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47574,
+      "hadithNumber": "1624",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنِ الزُّهْرِيِّ، سَمِعَ أَنَسَ بْنَ مَالِكٍ، يَقُولُ آخِرُ نَظْرَةٍ نَظَرْتُهَا إِلَى رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ كَشْفُ السِّتَارَةِ يَوْمَ الاِثْنَيْنِ فَنَظَرْتُ إِلَى وَجْهِهِ كَأَنَّهُ وَرَقَةُ مُصْحَفٍ وَالنَّاسُ خَلْفَ أَبِي بَكْرٍ فِي الصَّلاَةِ فَأَرَادَ أَنْ يَتَحَرَّكَ فَأَشَارَ إِلَيْهِ أَنِ اثْبُتْ وَأَلْقَى السِّجْفَ وَمَاتَ مِنْ آخِرِ ذَلِكَ الْيَوْمِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي ذِكْرِ مَرَضِ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ"
+      },
+      "english": {
+        "hadith": "“The last glance that I had of the Messenger of Allah (ﷺ) was when he drew back the curtain on Monday, and I saw his face as if it was a page of the Mushaf (Qur’an), and the people were praying behind Abu Bakr. He (Abu Bakr) wanted to move, but he (the Prophet (ﷺ)) gestured to him to stand firm. Then he let the curtain fall, and he died at the end of that day.”",
+        "heading": "Chapter: What was narrated concerning the sickness of the Messenger of Allah (SAW)",
+        "narrator": "It was narrated that Zuhri heard Anas bin Malik say:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1624",
+      "inBookRef": "Book 6, Hadith 192",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47575,
+      "hadithNumber": "1625",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا يَزِيدُ بْنُ هَارُونَ، حَدَّثَنَا هَمَّامٌ، عَنْ قَتَادَةَ، عَنْ صَالِحٍ أَبِي الْخَلِيلِ، عَنْ سَفِينَةَ، عَنْ أُمِّ سَلَمَةَ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ كَانَ يَقُولُ فِي مَرَضِهِ الَّذِي تُوُفِّيَ فِيهِ ‏ \"‏ الصَّلاَةَ وَمَا مَلَكَتْ أَيْمَانُكُمْ ‏\" ‏ ‏.‏ فَمَا زَالَ يَقُولُهَا حَتَّى مَا يَفِيضَ بِهَا لِسَانُهُ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي ذِكْرِ مَرَضِ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ"
+      },
+      "english": {
+        "hadith": "“The prayer, and those whom your hands possess.”* And he kept on saying it until his tongue could no longer utter any words.",
+        "heading": "Chapter: What was narrated concerning the sickness of the Messenger of Allah (SAW)",
+        "narrator": "It was narrated from Umm Salamah that the Messenger of Allah (ﷺ) used to say, during the illness that would be his last:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1625",
+      "inBookRef": "Book 6, Hadith 193",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25980,
+      "hadithNumber": "1626",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا إِسْمَاعِيلُ ابْنُ عُلَيَّةَ، عَنِ ابْنِ عَوْنٍ، عَنْ إِبْرَاهِيمَ، عَنِ الأَسْوَدِ، قَالَ: ذَكَرُوا عِنْدَ عَائِشَةَ أَنَّ عَلِيًّا كَانَ وَصِيًّا ‏.‏ فَقَالَتْ: مَتَى أَوْصَى إِلَيْهِ؟ فَلَقَدْ كُنْتُ مُسْنِدَتَهُ إِلَى صَدْرِي - أَوْ إِلَى حِجْرِي فَدَعَا بِطَسْتٍ فَلَقَدِ انْخَنَثَ فِي حِجْرِي فَمَاتَ وَمَا شَعَرْتُ بِهِ. فَمَتَى أَوْصَى ـ صلى الله عليه وسلم ـ؟ ‏",
+        "heading": "باب مَا جَاءَ فِي ذِكْرِ مَرَضِ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ"
+      },
+      "english": {
+        "hadith": "“They said in ‘Aishah’s presence that ‘Ali was appointed (by the Prophet (ﷺ) before he died), and she said: ‘When was he appointed? He (the Prophet (ﷺ)) was resting against my bosom, or in my lap, and he called for a basin, then he became limp in my lap and died, and I did not realize it. So when did he (ﷺ) appoint him?’”",
+        "heading": "Chapter: What was narrated concerning the sickness of the Messenger of Allah (SAW)",
+        "narrator": "It was narrated that Aswad said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1626",
+      "inBookRef": "Book 6, Hadith 194",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47576,
+      "hadithNumber": "1627",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ أَبِي بَكْرٍ، عَنِ ابْنِ أَبِي مُلَيْكَةَ، عَنْ عَائِشَةَ، قَالَتْ لَمَّا قُبِضَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ وَأَبُو بَكْرٍ عِنْدَ امْرَأَتِهِ ابْنَةِ خَارِجَةَ بِالْعَوَالِي فَجَعَلُوا يَقُولُونَ لَمْ يَمُتِ النَّبِيُّ ـ صلى الله عليه وسلم ـ إِنَّمَا هُوَ بَعْضُ مَا كَانَ يَأْخُذُهُ عِنْدَ الْوَحْىِ ‏.‏ فَجَاءَ أَبُو بَكْرٍ فَكَشَفَ عَنْ وَجْهِهِ وَقَبَّلَ بَيْنَ عَيْنَيْهِ وَقَالَ أَنْتَ أَكْرَمُ عَلَى اللَّهِ مِنْ أَنْ يُمِيتَكَ مَرَّتَيْنِ قَدْ وَاللَّهِ مَاتَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏.‏ وَعُمَرُ فِي نَاحِيَةِ الْمَسْجِدِ يَقُولُ وَاللَّهِ مَا مَاتَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ وَلاَ يَمُوتُ حَتَّى يَقْطَعَ أَيْدِيَ أُنَاسٍ مِنَ الْمُنَافِقِينَ كَثِيرٍ وَأَرْجُلَهُمْ ‏.‏ فَقَامَ أَبُو بَكْرٍ فَصَعِدَ الْمِنْبَرَ فَقَالَ مَنْ كَانَ يَعْبُدُ اللَّهَ فَإِنَّ اللَّهَ حَىٌّ لَمْ يَمُتْ وَمَنْ كَانَ يَعْبُدُ مُحَمَّدًا فَإِنَّ مُحَمَّدًا قَدْ مَاتَ ‏‏{وَمَا مُحَمَّدٌ إِلاَّ رَسُولٌ قَدْ خَلَتْ مِنْ قَبْلِهِ الرُّسُلُ أَفَإِنْ مَاتَ أَوْ قُتِلَ انْقَلَبْتُمْ عَلَى أَعْقَابِكُمْ وَمَنْ يَنْقَلِبْ عَلَى عَقِبَيْهِ فَلَنْ يَضُرَّ اللَّهَ شَيْئًا وَسَيَجْزِي اللَّهُ الشَّاكِرِينَ}‏ ‏.‏ قَالَ عُمَرُ فَلَكَأَنِّي لَمْ أَقْرَأْهَا إِلاَّ يَوْمَئِذٍ ‏.‏",
+        "heading": "باب ذِكْرِ وَفَاتِهِ وَدَفْنِهِ ـ صلى الله عليه وسلم ـ"
+      },
+      "english": {
+        "hadith": "“When the Messenger of Allah (ﷺ) passed away, Abu Bakr was with his wife, the daughter of Kharijah, in villages surrounding Al-Madinah. They started to say: ‘The Prophet (ﷺ) has not died, rather he has been overcome with what used to overcome him at the time of Revelation.’ Then Abu Bakr came and uncovered his (the Prophet’s (ﷺ)) face, kissed him between the eyes and said: ‘You are too noble before Allah for Him to cause you to die twice. By Allah, the Messenger of Allah (ﷺ) has indeed died.’ ‘Umar was in a corner of the mosque saying: ‘By Allah, the Messenger of Allah (ﷺ) has not died and he will never die until the hands and feet of most of the hypocrites are cut off.’ Then Abu Bakr stood up, ascended the pulpit and said: ‘Whoever used to worship Allah, Allah is alive and will never die. Whoever used to worship Muhammad, Muhammad is dead. “Muhammad is no more than a Messenger, and indeed (many) Messengers have passed away before him. If he dies or is killed, will you then turn back on your heels (as disbelievers)? And he who turns back on his heels, not the least harm will he do to Allah; and Allah will give reward to those who are grateful.’” [3:144] ‘Umar said: ‘It was as if I had never read (that Verse) before that day.’”",
+        "heading": "Chapter: What was narrated concerning the death and burial of the Prophet (SAW)",
+        "narrator": "It was narrated that ‘Aishah said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1627",
+      "inBookRef": "Book 6, Hadith 195",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47577,
+      "hadithNumber": "1628",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا نَصْرُ بْنُ عَلِيٍّ الْجَهْضَمِيُّ، أَنْبَأَنَا وَهْبُ بْنُ جَرِيرٍ، حَدَّثَنَا أَبِي، عَنْ مُحَمَّدِ بْنِ إِسْحَاقَ، حَدَّثَنِي حُسَيْنُ بْنُ عَبْدِ اللَّهِ، عَنْ عِكْرِمَةَ، عَنِ ابْنِ عَبَّاسٍ، قَالَ لَمَّا أَرَادُوا أَنْ يَحْفِرُوا، لِرَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ بَعَثُوا إِلَى أَبِي عُبَيْدَةَ بْنِ الْجَرَّاحِ وَكَانَ يَضْرَحُ كَضَرِيحِ أَهْلِ مَكَّةَ وَبَعَثُوا إِلَى أَبِي طَلْحَةَ وَكَانَ هُوَ الَّذِي يَحْفِرُ لأَهْلِ الْمَدِينَةِ وَكَانَ يَلْحَدُ فَبَعَثُوا إِلَيْهِمَا رَسُولَيْنِ وَقَالُوا اللَّهُمَّ خِرْ لِرَسُولِكَ ‏.‏ فَوَجَدُوا أَبَا طَلْحَةَ فَجِيءَ بِهِ وَلَمْ يُوجَدْ أَبُو عُبَيْدَةَ فَلَحَدَ لِرَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ ‏.‏ قَالَ فَلَمَّا فَرَغُوا مِنْ جِهَازِهِ يَوْمَ الثُّلاَثَاءِ وُضِعَ عَلَى سَرِيرِهِ فِي بَيْتِهِ ‏.‏ ثُمَّ دَخَلَ النَّاسُ عَلَى رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ أَرْسَالاً ‏.‏ يُصَلُّونَ عَلَيْهِ حَتَّى إِذَا فَرَغُوا أَدْخَلُوا النِّسَاءَ حَتَّى إِذَا فَرَغُوا أَدْخَلُوا الصِّبْيَانَ وَلَمْ يَؤُمَّ النَّاسَ عَلَى رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ أَحَدٌ ‏.‏ لَقَدِ اخْتَلَفَ الْمُسْلِمُونَ فِي الْمَكَانِ الَّذِي يُحْفَرُ لَهُ فَقَالَ قَائِلُونَ يُدْفَنُ فِي مَسْجِدِهِ ‏.‏ وَقَالَ قَائِلُونَ يُدْفَنُ مَعَ أَصْحَابِهِ ‏.‏ فَقَالَ أَبُو بَكْرٍ إِنِّي سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ مَا قُبِضَ نَبِيٌّ إِلاَّ دُفِنَ حَيْثُ يُقْبَضُ ‏\" ‏ ‏.‏ قَالَ فَرَفَعُوا فِرَاشَ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ الَّذِي تُوُفِّيَ عَلَيْهِ فَحَفَرُوا لَهُ ثُمَّ دُفِنَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ وَسْطَ اللَّيْلِ مِنْ لَيْلَةِ الأَرْبِعَاءِ ‏.‏ وَنَزَلَ فِي حُفْرَتِهِ عَلِيُّ بْنُ أَبِي طَالِبٍ وَالْفَضْلُ وَقُثَمُ ابْنَا الْعَبَّاسِ وَشُقْرَانُ مَوْلَى رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ ‏.‏ وَقَالَ أَوْسُ بْنُ خَوْلِيٍّ وَهُوَ أَبُو لَيْلَى لِعَلِيِّ بْنِ أَبِي طَالِبٍ أَنْشُدُكَ اللَّهَ وَحَظَّنَا مِنْ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ ‏.‏ قَالَ لَهُ عَلِيٌّ انْزِلْ ‏.‏ وَكَانَ شُقْرَانُ مَوْلاَهُ أَخَذَ قَطِيفَةً كَانَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ يَلْبَسُهَا فَدَفَنَهَا فِي الْقَبْرِ وَقَالَ وَاللَّهِ لاَ يَلْبَسُهَا أَحَدٌ بَعْدَكَ أَبَدًا ‏.‏ فَدُفِنَتْ مَعَ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ ‏.‏",
+        "heading": "باب ذِكْرِ وَفَاتِهِ وَدَفْنِهِ ـ صلى الله عليه وسلم ـ"
+      },
+      "english": {
+        "hadith": "“When they wanted to dig a grave for the Messenger of Allah (ﷺ), they sent for Abu ‘Ubaidah bin Jarrah, who used to dig graves in the manner of the people of Makkah, and they sent for Abu Talhah, who used to dig graves for the people of Al-Madinah, and he used to make a niche in the grave. They sent two messengers to both of them, and they said: ‘O Allah, choose what is best for Your Messenger.’ They found Abu Talhah and brought him, but they did not find Abu ‘Ubaidah. So he dug a grave with a niche for the Messenger of Allah (ﷺ). When they had finished preparing him, on Tuesday, he was placed on his bed in his house. Then the people entered upon the Messenger of Allah (ﷺ) in groups and offered the funeral prayer for him, and when they finished the women entered, and when they finished the children entered, and no one led the people in offering the funeral prayer for the Messenger of Allah (ﷺ). The Muslims differed concerning the place where he should be buried. Some said that he should be buried in his mosque. Others said that he should be buried with his Companions. Then Abu Bakr said: ‘I heard the Messenger of Allah (ﷺ) say: “No Prophet ever passed away but he was buried where he died.” So they lifted up the bed of the Messenger of Allah (ﷺ) on which he had died, and dug the grave for him, then he (ﷺ) was buried in the middle of Tuesday night. ‘Ali bin Abu Talib, Fadl bin ‘Abbas and his brother Qutham, and Shuqran the freed slave of the Messenger of Allah (ﷺ) went down in his grave. Aws bin Khawli, who was Abu Laila, said to ‘Ali bin Abi Talib: ‘I adjure you by Allah! Give us our share of the Messenger of Allah (ﷺ).’ So ‘Ali said to him: ‘Come down.’ Shuqran, his freed slave, had taken a Qatifah which the Messenger of Allah (ﷺ) used to wear. He buried it in his grave and said, ‘By Allah, no one will ever wear it after you.’ So it was buried with the Messenger of Allah (ﷺ).”",
+        "heading": "Chapter: What was narrated concerning the death and burial of the Prophet (SAW)",
+        "narrator": "It was narrated that Ibn ‘Abbas said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1628",
+      "inBookRef": "Book 6, Hadith 196",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47578,
+      "hadithNumber": "1629",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا نَصْرُ بْنُ عَلِيٍّ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ الزُّبَيْرِ أَبُو الزُّبَيْرِ، حَدَّثَنَا ثَابِتٌ الْبُنَانِيُّ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ لَمَّا وَجَدَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ مِنْ كَرْبِ الْمَوْتِ مَا وَجَدَ قَالَتْ فَاطِمَةُ وَاكَرْبَ أَبَتَاهْ ‏.‏ فَقَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ لاَ كَرْبَ عَلَى أَبِيكِ بَعْدَ الْيَوْمِ إِنَّهُ قَدْ حَضَرَ مِنْ أَبِيكِ مَا لَيْسَ بِتَارِكٍ مِنْهُ أَحَدًا الْمُوَافَاةُ يَوْمَ الْقِيَامَةِ ‏\"‏ ‏.‏",
+        "heading": "باب ذِكْرِ وَفَاتِهِ وَدَفْنِهِ ـ صلى الله عليه وسلم ـ"
+      },
+      "english": {
+        "hadith": "“When the Messenger of Allah (ﷺ) suffered the agonies of death that he suffered, Fatimah said: ‘O my father, what a severe agony!’ The Messenger of Allah (ﷺ) said: ‘Your father will suffer no more agony after this day. There has come to your father that which no one can avoid, the death that everyone will encounter until the Day of Resurrection.’”",
+        "heading": "Chapter: What was narrated concerning the death and burial of the Prophet (SAW)",
+        "narrator": "It was narrated that Anas bin Malik said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1629",
+      "inBookRef": "Book 6, Hadith 197",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47579,
+      "hadithNumber": "1630",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا أَبُو أُسَامَةَ، حَدَّثَنِي حَمَّادُ بْنُ زَيْدٍ، حَدَّثَنِي ثَابِتٌ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ قَالَتْ لِي فَاطِمَةُ يَا أَنَسُ كَيْفَ سَخَتْ أَنْفُسُكُمْ أَنْ تَحْثُوا التُّرَابَ عَلَى رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ ‏.‏ وَحَدَّثَنَا ثَابِتٌ، عَنْ أَنَسٍ، أَنَّ فَاطِمَةَ، قَالَتْ حِينَ قُبِضَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ وَا أَبَتَاهْ إِلَى جِبْرَائِيلَ أَنْعَاهْ وَا أَبَتَاهْ مِنْ رَبِّهِ مَا أَدْنَاهْ وَا أَبَتَاهْ جَنَّةُ الْفِرْدَوْسِ مَأْوَاهْ وَا أَبَتَاهْ أَجَابَ رَبًّا دَعَاهْ ‏.‏ قَالَ حَمَّادٌ فَرَأَيْتُ ثَابِتًا حِينَ حَدَّثَ بِهَذَا الْحَدِيثِ بَكَى حَتَّى رَأَيْتُ أَضْلاَعَهُ تَخْتَلِفُ ‏.‏",
+        "heading": "باب ذِكْرِ وَفَاتِهِ وَدَفْنِهِ ـ صلى الله عليه وسلم ـ"
+      },
+      "english": {
+        "hadith": "“Fatimah said to me: ‘O Anas, how did you manage to scatter dust on the Messenger of Allah (ﷺ)?’” And Thabit narrated to us from Anas that Fatimah said: “When the Messenger of Allah (ﷺ) passed away: ‘O my father! To Jibra’il we announce his death; O my father, how much closer he is now to his Lord; O my father, the Paradise of Firdaws is his abode; O my father, he has answered the call of his Lord.”\n(One of the narrators) Hammad said: \"I saw Thabit, when he narrated this Hadith, weeping until I could see his ribs moving up and down.\"",
+        "heading": "Chapter: What was narrated concerning the death and burial of the Prophet (SAW)",
+        "narrator": "It was narrated that Anas bin Malik said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1630",
+      "inBookRef": "Book 6, Hadith 198",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47580,
+      "hadithNumber": "1631",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا بِشْرُ بْنُ هِلاَلٍ الصَّوَّافُ، حَدَّثَنَا جَعْفَرُ بْنُ سُلَيْمَانَ الضُّبَعِيُّ، حَدَّثَنَا ثَابِتٌ، عَنْ أَنَسٍ، قَالَ لَمَّا كَانَ الْيَوْمُ الَّذِي دَخَلَ فِيهِ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ الْمَدِينَةَ أَضَاءَ مِنْهَا كُلُّ شَىْءٍ فَلَمَّا كَانَ الْيَوْمُ الَّذِي مَاتَ فِيهِ أَظْلَمَ مِنْهَا كُلُّ شَىْءٍ ‏.‏ وَمَا نَفَضْنَا عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ الأَيْدِيَ حَتَّى أَنْكَرْنَا قُلُوبَنَا ‏.‏",
+        "heading": "باب ذِكْرِ وَفَاتِهِ وَدَفْنِهِ ـ صلى الله عليه وسلم ـ"
+      },
+      "english": {
+        "hadith": "“On the day when the Messenger of Allah (ﷺ) entered Al-Madinah, everything was lit up, and on the day when he died, everything went dark, and no sooner had we dusted off our hands (after burying him) but we felt that our hearts had changed.”*",
+        "heading": "Chapter: What was narrated concerning the death and burial of the Prophet (SAW)",
+        "narrator": "It was narrated that Anas said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1631",
+      "inBookRef": "Book 6, Hadith 199",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47581,
+      "hadithNumber": "1632",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، أَخْبَرَنَا عَبْدُ الرَّحْمَنِ بْنُ مَهْدِيٍّ، حَدَّثَنَا سُفْيَانُ، عَنْ عَبْدِ اللَّهِ بْنِ دِينَارٍ، عَنِ ابْنِ عُمَرَ، قَالَ كُنَّا نَتَّقِي الْكَلاَمَ وَالاِنْبِسَاطَ إِلَى نِسَائِنَا عَلَى عَهْدِ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ مَخَافَةَ أَنْ يُنْزَلَ فِينَا الْقُرْآنُ فَلَمَّا مَاتَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ تَكَلَّمْنَا ‏.‏",
+        "heading": "باب ذِكْرِ وَفَاتِهِ وَدَفْنِهِ ـ صلى الله عليه وسلم ـ"
+      },
+      "english": {
+        "hadith": "“We used to be guarded in our speech even with our wives at the time of the Messenger of Allah (ﷺ), fearing that Qur’an may be revealed amongst us, but when the Messenger of Allah (ﷺ) died, we began to speak freely.”",
+        "heading": "Chapter: What was narrated concerning the death and burial of the Prophet (SAW)",
+        "narrator": "It was narrated that Ibn ‘Umar said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1632",
+      "inBookRef": "Book 6, Hadith 200",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47582,
+      "hadithNumber": "1633",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا إِسْحَاقُ بْنُ مَنْصُورٍ، أَنْبَأَنَا عَبْدُ الْوَهَّابِ بْنُ عَطَاءٍ الْعِجْلِيُّ، عَنِ ابْنِ عَوْنٍ، عَنِ الْحَسَنِ، عَنْ أُبَىِّ بْنِ كَعْبٍ، قَالَ كُنَّا مَعَ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ وَإِنَّمَا وَجْهُنَا وَاحِدٌ فَلَمَّا قُبِضَ نَظَرْنَا هَكَذَا وَهَكَذَا ‏.‏",
+        "heading": "باب ذِكْرِ وَفَاتِهِ وَدَفْنِهِ ـ صلى الله عليه وسلم ـ"
+      },
+      "english": {
+        "hadith": "“We were with the Messenger of Allah (ﷺ) and we all had a single focus, but when he passed away we started to look here and there (i.e., have different interests).”",
+        "heading": "Chapter: What was narrated concerning the death and burial of the Prophet (SAW)",
+        "narrator": "It was narrated that Ubayy bin Ka’b said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1633",
+      "inBookRef": "Book 6, Hadith 201",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47583,
+      "hadithNumber": "1634",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا إِبْرَاهِيمُ بْنُ الْمُنْذِرِ الْحِزَامِيُّ، حَدَّثَنَا خَالِي، مُحَمَّدُ بْنُ إِبْرَاهِيمَ بْنِ الْمُطَّلِبِ بْنِ السَّائِبِ بْنِ أَبِي وَدَاعَةَ السَّهْمِيُّ حَدَّثَنِي مُوسَى بْنُ عَبْدِ اللَّهِ بْنِ أَبِي أُمَيَّةَ الْمَخْزُومِيُّ، حَدَّثَنِي مُصْعَبُ بْنُ عَبْدِ اللَّهِ، عَنْ أُمِّ سَلَمَةَ بِنْتِ أَبِي أُمَيَّةَ، زَوْجِ النَّبِيِّ ـ صلى الله عليه وسلم ـ أَنَّهَا قَالَتْ كَانَ النَّاسُ فِي عَهْدِ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ إِذَا قَامَ الْمُصَلِّي يُصَلِّي لَمْ يَعْدُ بَصَرُ أَحَدِهِمْ مَوْضِعَ قَدَمَيْهِ فَتُوُفِّيَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ فَكَانَ النَّاسُ إِذَا قَامَ أَحَدُهُمْ يُصَلِّي لَمْ يَعْدُ بَصَرُ أَحَدِهِمْ مَوْضِعَ جَبِينِهِ فَتُوُفِّيَ أَبُو بَكْرٍ وَكَانَ عُمَرُ فَكَانَ النَّاسُ إِذَا قَامَ أَحَدُهُمْ يُصَلِّي لَمْ يَعْدُ بَصَرُ أَحَدِهِمْ مَوْضِعَ الْقِبْلَةِ وَكَانَ عُثْمَانُ بْنُ عَفَّانَ فَكَانَتِ الْفِتْنَةُ فَتَلَفَّتَ النَّاسُ يَمِينًا وَشِمَالاً ‏.‏",
+        "heading": "باب ذِكْرِ وَفَاتِهِ وَدَفْنِهِ ـ صلى الله عليه وسلم ـ"
+      },
+      "english": {
+        "hadith": "“At the time of the Messenger of Allah (ﷺ), if a person stood to pray, his gaze would not go beyond his feet. When the Messenger of Allah (ﷺ) died, if a person stood to pray, his gaze would not go beyond the place where he put his forehead when prostrating. Then Abu Bakr died and it was ‘Umar (the caliph). So, when any person stood to pray his gaze would not go beyond the Qiblah. Then came the time of ‘Uthman bin ‘Affan, and there was Fitnah (tribulation, turmoil), and the people started to look right and left.”",
+        "heading": "Chapter: What was narrated concerning the death and burial of the Prophet (SAW)",
+        "narrator": "It was narrated that Umm Salamah bint Abi Umayyah, the wife of the Prophet (ﷺ), said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1634",
+      "inBookRef": "Book 6, Hadith 202",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47584,
+      "hadithNumber": "1635",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا الْحَسَنُ بْنُ عَلِيٍّ الْخَلاَّلُ، حَدَّثَنَا عَمْرُو بْنُ عَاصِمٍ، حَدَّثَنَا سُلَيْمَانُ بْنُ الْمُغِيرَةِ، عَنْ ثَابِتٍ، عَنْ أَنَسٍ، قَالَ قَالَ أَبُو بَكْرٍ بَعْدَ وَفَاةِ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ لِعُمَرَ انْطَلِقْ بِنَا إِلَى أُمِّ أَيْمَنَ نَزُورُهَا كَمَا كَانَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ يَزُورُهَا ‏.‏ قَالَ: فَلَمَّا انْتَهَيْنَا إِلَيْهَا بَكَتْ فَقَالاَ لَهَا: مَا يُبْكِيكِ؟ فَمَا عِنْدَ اللَّهِ خَيْرٌ لِرَسُولِهِ ‏.‏ قَالَتْ: إِنِّي لأَعْلَمُ أَنَّ مَا عِنْدَ اللَّهِ خَيْرٌ لِرَسُولِهِ وَلَكِنْ أَبْكِي أَنَّ الْوَحْىَ قَدِ انْقَطَعَ مِنَ السَّمَاءِ ‏.‏ قَالَ: فَهَيَّجَتْهُمَا عَلَى الْبُكَاءِ فَجَعَلاَ يَبْكِيَانِ مَعَهَا ‏.‏",
+        "heading": "باب ذِكْرِ وَفَاتِهِ وَدَفْنِهِ ـ صلى الله عليه وسلم ـ"
+      },
+      "english": {
+        "hadith": "“After the Messenger of Allah (ﷺ) had died, Abu Bakr said to ‘Umar: ‘Let us go and visit Umm Ayman as the Messenger of Allah (ﷺ) used to visit her.’ He said: ‘When we reached her she wept.’ They said: ‘Why are you weeping? What is with Allah is better for His Messenger.’ She said: ‘I know that what is with Allah is better for His Messenger, but I am weeping because the Revelation from heaven has ceased.’ She moved them to tears and they started to weep with her.”",
+        "heading": "Chapter: What was narrated concerning the death and burial of the Prophet (SAW)",
+        "narrator": "It was narrated that Anas said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1635",
+      "inBookRef": "Book 6, Hadith 203",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47585,
+      "hadithNumber": "1636",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا الْحُسَيْنُ بْنُ عَلِيٍّ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ يَزِيدَ بْنِ جَابِرٍ، عَنْ أَبِي الأَشْعَثِ الصَّنْعَانِيِّ، عَنْ أَوْسِ بْنِ أَوْسٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِنَّ مِنْ أَفْضَلِ أَيَّامِكُمْ يَوْمَ الْجُمُعَةِ فِيهِ خُلِقَ آدَمُ وَفِيهِ النَّفْخَةُ وَفِيهِ الصَّعْقَةُ فَأَكْثِرُوا عَلَىَّ مِنَ الصَّلاَةِ فِيهِ فَإِنَّ صَلاَتَكُمْ مَعْرُوضَةٌ عَلَىَّ ‏.‏ فَقَالَ رَجُلٌ يَا رَسُولَ اللَّهِ كَيْفَ تُعْرَضُ صَلاَتُنَا عَلَيْكَ وَقَدْ أَرَمْتَ - يَعْنِي بَلِيتَ - قَالَ ‏\"‏ إِنَّ اللَّهَ حَرَّمَ عَلَى الأَرْضِ أَنْ تَأْكُلَ أَجْسَادَ الأَنْبِيَاءِ ‏\"‏ ‏.‏",
+        "heading": "باب ذِكْرِ وَفَاتِهِ وَدَفْنِهِ ـ صلى الله عليه وسلم ـ"
+      },
+      "english": {
+        "hadith": "‘The best of your days is Friday. On it Adam was created; on it shall be the Nafakhah,* on it all creation will swoon. So send a great deal of blessing upon me on this day, for your blessing will be presented to me.’ A man said: “O Messenger of Allah! How will our blessing be presented to you when you have disintegrated?” He said: “Allah has forbidden the earth to consume the bodies of the Prophets.”",
+        "heading": "Chapter: What was narrated concerning the death and burial of the Prophet (SAW)",
+        "narrator": "It was narrated from Aws bin Aws that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1636",
+      "inBookRef": "Book 6, Hadith 204",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47586,
+      "hadithNumber": "1637",
+      "chapterId": "6",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَمْرُو بْنُ سَوَّادٍ الْمِصْرِيُّ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ وَهْبٍ، عَنْ عَمْرِو بْنِ الْحَارِثِ، عَنْ سَعِيدِ بْنِ أَبِي هِلاَلٍ، عَنْ زَيْدِ بْنِ أَيْمَنَ، عَنْ عُبَادَةَ بْنِ نُسَىٍّ، عَنْ أَبِي الدَّرْدَاءِ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ أَكْثِرُوا الصَّلاَةَ عَلَىَّ يَوْمَ الْجُمُعَةِ فَإِنَّهُ مَشْهُودٌ تَشْهَدُهُ الْمَلاَئِكَةُ وَإِنَّ أَحَدًا لَنْ يُصَلِّيَ عَلَىَّ إِلاَّ عُرِضَتْ عَلَىَّ صَلاَتُهُ حَتَّى يَفْرُغَ مِنْهَا ‏\"‏ ‏.‏ قَالَ قُلْتُ وَبَعْدَ الْمَوْتِ قَالَ ‏\"‏ وَبَعْدَ الْمَوْتِ إِنَّ اللَّهَ حَرَّمَ عَلَى الأَرْضِ أَنْ تَأْكُلَ أَجْسَادَ الأَنْبِيَاءِ ‏\"‏ ‏.‏ فَنَبِيُّ اللَّهِ حَىٌّ يُرْزَقُ ‏.‏",
+        "heading": "باب ذِكْرِ وَفَاتِهِ وَدَفْنِهِ ـ صلى الله عليه وسلم ـ"
+      },
+      "english": {
+        "hadith": "“Send a great deal of blessing upon me on Fridays, for it is witnessed by the angels. No one sends blessing upon me but his blessing will be presented to me, until he finishes them.” A man said: “Even after death?” He said: “Even after death, for Allah has forbidden the earth to consume the bodies of the Prophets, so the Prophet of Allah is alive and receives provision.’”",
+        "heading": "Chapter: What was narrated concerning the death and burial of the Prophet (SAW)",
+        "narrator": "It was narrated from Abu Darda’ that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "6",
+        "arabic": "كتاب الجنائز",
+        "english": "Chapters Regarding Funerals"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1637",
+      "inBookRef": "Book 6, Hadith 205",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47587,
+      "hadithNumber": "1638",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، وَوَكِيعٌ، عَنِ الأَعْمَشِ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ كُلُّ عَمَلِ ابْنِ آدَمَ يُضَاعَفُ الْحَسَنَةُ بِعَشْرِ أَمْثَالِهَا إِلَى سَبْعِمِائَةِ ضِعْفٍ إِلَى مَا شَاءَ اللَّهُ. يَقُولُ اللَّهُ: إِلاَّ الصَّوْمَ فَإِنَّهُ لِي وَأَنَا أَجْزِي بِهِ. يَدَعُ شَهْوَتَهُ وَطَعَامَهُ مِنْ أَجْلِي. لِلصَّائِمِ فَرْحَتَانِ: فَرْحَةٌ عِنْدَ فِطْرِهِ وَفَرْحَةٌ عِنْدَ لِقَاءِ رَبِّهِ. وَلَخُلُوفُ فَمِ الصَّائِمِ أَطْيَبُ عِنْدَ اللَّهِ مِنْ رِيحِ الْمِسْكِ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي فَضْلِ الصِّيَامِ"
+      },
+      "english": {
+        "hadith": "“Every good deed of the son of Adam will be multiplied manifold. A good deed will be multiplied ten times up to as many as seven hundred times, or as much as Allah wills. Allah says: ‘Except for fasting, which is for Me and I shall reward for it. He gives up his desire and his food for My sake.’ The fasting person has two joys, one when he breaks his fast and another when he meets his Lord. The smell that comes from the mouth of a fasting person is better before Allah than the fragrance of musk.”",
+        "heading": "Chapter: What was narrated concerning the virtues of fasting",
+        "narrator": "It was narrated from Abu Hurairah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1638",
+      "inBookRef": "Book 7, Hadith 1",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25993,
+      "hadithNumber": "1639",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ رُمْحٍ الْمِصْرِيُّ، أَنْبَأَنَا اللَّيْثُ بْنُ سَعْدٍ، عَنْ يَزِيدَ بْنِ أَبِي حَبِيبٍ، عَنْ سَعِيدِ بْنِ أَبِي هِنْدٍ، أَنَّ مُطَرِّفًا، مِنْ بَنِي عَامِرِ بْنِ صَعْصَعَةَ حَدَّثَهُ أَنَّ عُثْمَانَ بْنَ أَبِي الْعَاصِ الثَّقَفِيَّ دَعَا لَهُ بِلَبَنٍ يَسْقِيهِ فَقَالَ مُطَرِّفٌ: إِنِّي صَائِمٌ ‏.‏ فَقَالَ عُثْمَانُ: سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ: ‏ \"‏ الصِّيَامُ جُنَّةٌ مِنَ النَّارِ كَجُنَّةِ أَحَدِكُمْ مِنَ الْقِتَالِ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي فَضْلِ الصِّيَامِ"
+      },
+      "english": {
+        "hadith": "“I am fasting.” ‘Uthman said: “I heard the Messenger of Allah (ﷺ) say: ‘Fasting is a shield against the Fire just like the shield of anyone of you against fighting.’”",
+        "heading": "Chapter: What was narrated concerning the virtues of fasting",
+        "narrator": "Mutarrif, from the tribe of Banu ‘Amir bin Sa’sa’ah narrated that ‘Uthman bin Abul-‘As Ath-Thaqafi invited him to drink some milk that he poured for him. Mutarrif said:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1639",
+      "inBookRef": "Book 7, Hadith 2",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47588,
+      "hadithNumber": "1640",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ إِبْرَاهِيمَ الدِّمَشْقِيُّ، حَدَّثَنَا ابْنُ أَبِي فُدَيْكٍ، حَدَّثَنِي هِشَامُ بْنُ سَعْدٍ، عَنْ أَبِي حَازِمٍ، عَنْ سَهْلِ بْنِ سَعْدٍ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ قَالَ: ‏ \"‏ إِنَّ فِي الْجَنَّةِ بَابًا يُقَالُ لَهُ الرَّيَّانُ يُدْعَى يَوْمَ الْقِيَامَةِ يُقَالُ: أَيْنَ الصَّائِمُونَ؟ فَمَنْ كَانَ مِنَ الصَّائِمِينَ دَخَلَهُ وَمَنْ دَخَلَهُ لَمْ يَظْمَأْ أَبَدًا ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي فَضْلِ الصِّيَامِ"
+      },
+      "english": {
+        "hadith": "“In Paradise there is a gate called Rayyan. On the Day of Resurrection the call will go out saying: ‘Where are those who used to fast?’ Whoever is among those who used to fast will enter it, and whoever enters it will never experience thirst again.”",
+        "heading": "Chapter: What was narrated concerning the virtues of fasting",
+        "narrator": "It was narrated from Sahl bin Sa’d that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1640",
+      "inBookRef": "Book 7, Hadith 3",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47589,
+      "hadithNumber": "1641",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا مُحَمَّدُ بْنُ فُضَيْلٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ أَبِي سَلَمَةَ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ مَنْ صَامَ رَمَضَانَ إِيمَانًا وَاحْتِسَابًا غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي فَضْلِ شَهْرِ رَمَضَانَ"
+      },
+      "english": {
+        "hadith": "‘Whoever fasts Ramadan out of faith and the hope of reward will be forgiven his previous sins.”",
+        "heading": "Chapter: What was narrated concerning the virtues of Ramadan",
+        "narrator": "It was narrated from Abu Hurairah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1641",
+      "inBookRef": "Book 7, Hadith 4",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47590,
+      "hadithNumber": "1642",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو كُرَيْبٍ، مُحَمَّدُ بْنُ الْعَلاَءِ حَدَّثَنَا أَبُو بَكْرِ بْنُ عَيَّاشٍ، عَنِ الأَعْمَشِ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ، عَنْ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ: ‏ \"‏ إِذَا كَانَتْ أَوَّلُ لَيْلَةٍ مِنْ رَمَضَانَ صُفِّدَتِ الشَّيَاطِينُ وَمَرَدَةُ الْجِنِّ وَغُلِّقَتْ أَبْوَابُ النَّارِ فَلَمْ يُفْتَحْ مِنْهَا بَابٌ. وَفُتِحَتْ أَبْوَابُ الْجَنَّةِ فَلَمْ يُغْلَقْ مِنْهَا بَابٌ. وَنَادَى مُنَادٍ: يَا بَاغِيَ الْخَيْرِ أَقْبِلْ. وَيَا بَاغِيَ الشَّرِّ أَقْصِرْ. وَلِلَّهِ عُتَقَاءُ مِنَ النَّارِ. وَذَلِكَ فِي كُلِّ لَيْلَةٍ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي فَضْلِ شَهْرِ رَمَضَانَ"
+      },
+      "english": {
+        "hadith": "“When the first night of Ramadan comes, the satans and mischievous jinns are chained up, and the gates of the Fire are closed, and none of its gates are opened. The gates of Paradise are opened and none of its gates are closed. And a caller cries out: ‘O seeker of good, proceed, O seeker of evil, stop.’ And Allah has necks (people) whom He frees (from the Fire), and that happens every day.”",
+        "heading": "Chapter: What was narrated concerning the virtues of Ramadan",
+        "narrator": "It was narrated from Abu Hurairah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1642",
+      "inBookRef": "Book 7, Hadith 5",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47591,
+      "hadithNumber": "1643",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا أَبُو بَكْرِ بْنُ عَيَّاشٍ، عَنِ الأَعْمَشِ، عَنْ أَبِي سُفْيَانَ، عَنْ جَابِرٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِنَّ لِلَّهِ عِنْدَ كُلِّ فِطْرٍ عُتَقَاءَ وَذَلِكَ فِي كُلِّ لَيْلَةٍ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي فَضْلِ شَهْرِ رَمَضَانَ"
+      },
+      "english": {
+        "hadith": "“At every breaking of the fast Allah has people whom He frees (from the Fire), and that happens every night.”",
+        "heading": "Chapter: What was narrated concerning the virtues of Ramadan",
+        "narrator": "It was narrated from Jabir that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1643",
+      "inBookRef": "Book 7, Hadith 6",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47592,
+      "hadithNumber": "1644",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَدْرٍ، عَبَّادُ بْنُ الْوَلِيدِ حَدَّثَنَا مُحَمَّدُ بْنُ بِلاَلٍ، حَدَّثَنَا عِمْرَانُ الْقَطَّانُ، عَنْ قَتَادَةَ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ: دَخَلَ رَمَضَانُ. فَقَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِنَّ هَذَا الشَّهْرَ قَدْ حَضَرَكُمْ وَفِيهِ لَيْلَةٌ خَيْرٌ مِنْ أَلْفِ شَهْرٍ مَنْ حُرِمَهَا فَقَدْ حُرِمَ الْخَيْرَ كُلَّهُ وَلاَ يُحْرَمُ خَيْرَهَا إِلاَّ مَحْرُومٌ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي فَضْلِ شَهْرِ رَمَضَانَ"
+      },
+      "english": {
+        "hadith": "“Ramadan began, and the Messenger of Allah (ﷺ) said: ‘This month has come to you, and in it there is a night that is better than a thousand months. Whoever is deprived of it is deprived of all goodness, and no one is deprived of its goodness except one who is truly deprived.’”",
+        "heading": "Chapter: What was narrated concerning the virtues of Ramadan",
+        "narrator": "It was narrated that Anas bin Malik said:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1644",
+      "inBookRef": "Book 7, Hadith 7",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25999,
+      "hadithNumber": "1645",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ نُمَيْرٍ، حَدَّثَنَا أَبُو خَالِدٍ الأَحْمَرُ، عَنْ عَمْرِو بْنِ قَيْسٍ، عَنْ أَبِي إِسْحَاقَ، عَنْ صِلَةَ بْنِ زُفَرَ، قَالَ كُنَّا عِنْدَ عَمَّارٍ فِي الْيَوْمِ الَّذِي يُشَكُّ فِيهِ فَأُتِيَ بِشَاةٍ فَتَنَحَّى بَعْضُ الْقَوْمِ فَقَالَ عَمَّارٌ مَنْ صَامَ هَذَا الْيَوْمَ فَقَدْ عَصَى أَبَا الْقَاسِمِ ـ صلى الله عليه وسلم ـ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي صِيَامِ يَوْمِ الشَّكِّ"
+      },
+      "english": {
+        "hadith": "“We were with ‘Ammar on the day concerning which there was some doubt. A (roasted) sheep was brought and some of the people moved away. ‘Ammar said: ‘Whoever is fasting on this day has disobeyed Abu Qasim (ﷺ).’”",
+        "heading": "Chapter: What was narrated concerning fasting on the day of doubt",
+        "narrator": "It was narrated that Silah bin Zufar said:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1645",
+      "inBookRef": "Book 7, Hadith 8",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47593,
+      "hadithNumber": "1646",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا حَفْصُ بْنُ غِيَاثٍ، عَنْ عَبْدِ اللَّهِ بْنِ سَعِيدٍ، عَنْ جَدِّهِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ نَهَى رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ عَنْ تَعْجِيلِ صَوْمِ يَوْمٍ قَبْلَ الرُّؤْيَةِ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي صِيَامِ يَوْمِ الشَّكِّ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) forbade anticipating the fast by fasting one day before sighting (of the crescent).”",
+        "heading": "Chapter: What was narrated concerning fasting on the day of doubt",
+        "narrator": "It was narrated that Abu Hurairah said:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1646",
+      "inBookRef": "Book 7, Hadith 9",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47594,
+      "hadithNumber": "1647",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا الْعَبَّاسُ بْنُ الْوَلِيدِ الدِّمَشْقِيُّ، حَدَّثَنَا مَرْوَانُ بْنُ مُحَمَّدٍ، حَدَّثَنَا الْهَيْثَمُ بْنُ حُمَيْدٍ، حَدَّثَنَا الْعَلاَءُ بْنُ الْحَارِثِ، عَنِ الْقَاسِمِ أَبِي عَبْدِ الرَّحْمَنِ، أَنَّهُ سَمِعَ مُعَاوِيَةَ بْنَ أَبِي سُفْيَانَ، عَلَى الْمِنْبَرِ يَقُولُ كَانَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ عَلَى الْمِنْبَرِ قَبْلَ شَهْرِ رَمَضَانَ ‏ \"‏ الصِّيَامُ يَوْمَ كَذَا وَكَذَا وَنَحْنُ مُتَقَدِّمُونَ فَمَنْ شَاءَ فَلْيَتَقَدَّمْ وَمَنْ شَاءَ فَلْيَتَأَخَّرْ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي صِيَامِ يَوْمِ الشَّكِّ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) used to say from the pulpit, before the month of Ramadan: ‘Fasting will begin on such and such a day, but we are going to start fasting earlier, so whoever wants to start fasting earlier (i.e., in Sha’ban), let him do so, and whoever wants to wait until Ramadan begins, let him do so.’”",
+        "heading": "Chapter: What was narrated concerning fasting on the day of doubt",
+        "narrator": "It was narrated from Qasim Abu ‘Abdur-Rahman that he heard Mu’awiyah bin Abu Sufyan on the pulpit saying:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1647",
+      "inBookRef": "Book 7, Hadith 10",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47595,
+      "hadithNumber": "1648",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا زَيْدُ بْنُ الْحُبَابِ، عَنْ شُعْبَةَ، عَنْ مَنْصُورٍ، عَنْ سَالِمِ بْنِ أَبِي الْجَعْدِ، عَنْ أَبِي سَلَمَةَ، عَنْ أُمِّ سَلَمَةَ، قَالَتْ كَانَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ يَصِلُ شَعْبَانَ بِرَمَضَانَ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي وِصَالِ شَعْبَانَ بِرَمَضَانَ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) used to join Sha’ban to Ramadan.”",
+        "heading": "Chapter: What was narrated concerning joining Sha`ban to Ramadan",
+        "narrator": "It was narrated that Umm Salamah said:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1648",
+      "inBookRef": "Book 7, Hadith 11",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47596,
+      "hadithNumber": "1649",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا يَحْيَى بْنُ حَمْزَةَ، حَدَّثَنِي ثَوْرُ بْنُ يَزِيدَ، عَنْ خَالِدِ بْنِ مَعْدَانَ، عَنْ رَبِيعَةَ بْنِ الْغَازِ، أَنَّهُ سَأَلَ عَائِشَةَ عَنْ صِيَامِ، رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ فَقَالَتْ: كَانَ يَصُومُ شَعْبَانَ كُلَّهُ حَتَّى يَصِلَهُ بِرَمَضَانَ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي وِصَالِ شَعْبَانَ بِرَمَضَانَ"
+      },
+      "english": {
+        "hadith": "“He used to fast all of Sha’ban, until he joined it to Ramadan.”",
+        "heading": "Chapter: What was narrated concerning joining Sha`ban to Ramadan",
+        "narrator": "It was narrated that Rabi’ah bin Ghaz asked ‘Aishah about the fasting of the Messenger of Allah (ﷺ). She said:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1649",
+      "inBookRef": "Book 7, Hadith 12",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47597,
+      "hadithNumber": "1650",
+      "chapterId": "7",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا عَبْدُ الْحَمِيدِ بْنُ حَبِيبٍ، وَالْوَلِيدُ بْنُ مُسْلِمٍ، عَنِ الأَوْزَاعِيِّ، عَنْ يَحْيَى بْنِ أَبِي كَثِيرٍ، عَنْ أَبِي سَلَمَةَ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ لاَ تَقَدَّمُوا صِيَامَ رَمَضَانَ بِيَوْمٍ وَلاَ بِيَوْمَيْنِ إِلاَّ رَجُلٌ كَانَ يَصُومُ صَوْمًا فَيَصُومُهُ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي النَّهْىِ عَنْ أَنْ يَتَقَدَّمَ رَمَضَانَ بِصَوْمٍ إِلاَّ مَنْ صَامَ صَوْمًا فَوَافَقَهُ"
+      },
+      "english": {
+        "hadith": "‘Do not anticipate Ramadan by fasting one or two days before, except for a man who has a habitual pattern of fasting, in which case let him fast.”",
+        "heading": "Chapter: What was narrated concerning the prohibition of anticipating Ramadan by fasting before it, except for one who has a habitual pattern of fasting and it coincides with that",
+        "narrator": "It was narrated from Abu Hurairah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "7",
+        "arabic": "كتاب الصيام",
+        "english": "Fasting"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 1650",
+      "inBookRef": "Book 7, Hadith 13",
+      "gradeArabic": ""
+    }
+  ]
+}

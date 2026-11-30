@@ -1,0 +1,1265 @@
+{
+  "book": {
+    "slug": "ibnmajah",
+    "name": "Sunan Ibn Majah",
+    "arabicName": "سنن ابن ماجه",
+    "languagePair": "arabic_english",
+    "hadithCount": 4345
+  },
+  "page": 74,
+  "perPage": 50,
+  "total": 4345,
+  "totalPages": 87,
+  "hadiths": [
+    {
+      "id": 48953,
+      "hadithNumber": "3649",
+      "chapterId": "32",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنِ الزُّهْرِيِّ، عَنْ عُبَيْدِ اللَّهِ بْنِ عَبْدِ اللَّهِ، عَنِ ابْنِ عَبَّاسٍ، عَنْ أَبِي طَلْحَةَ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ لاَ تَدْخُلُ الْمَلاَئِكَةُ بَيْتًا فِيهِ كَلْبٌ وَلاَ صُورَةٌ ‏\"‏ ‏.‏",
+        "heading": "باب الصُّوَرِ فِي الْبَيْتِ"
+      },
+      "english": {
+        "hadith": "“The angels do not enter a house in which there is a dog or an image.”",
+        "heading": "Chapter: Images in the house",
+        "narrator": "It was narrated from Abu Talhah that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "32",
+        "arabic": "كتاب اللباس",
+        "english": "Chapters on Dress"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3649",
+      "inBookRef": "Book 32, Hadith 100",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48954,
+      "hadithNumber": "3650",
+      "chapterId": "32",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرٍ، حَدَّثَنَا غُنْدَرٌ، عَنْ شُعْبَةَ، عَنْ عَلِيِّ بْنِ مُدْرِكٍ، عَنْ أَبِي زُرْعَةَ، عَنْ عَبْدِ اللَّهِ بْنِ نُجَىٍّ، عَنْ أَبِيهِ، عَنْ عَلِيِّ بْنِ أَبِي طَالِبٍ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ إِنَّ الْمَلاَئِكَةَ لاَ تَدْخُلُ بَيْتًا فِيهِ كَلْبٌ وَلاَ صُورَةٌ ‏\"‏ ‏.‏",
+        "heading": "باب الصُّوَرِ فِي الْبَيْتِ"
+      },
+      "english": {
+        "hadith": "“The angels do not enter a house in which there is a dog or an image.”",
+        "heading": "Chapter: Images in the house",
+        "narrator": "It was narrated from ‘Ali bin Abu Talib that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "32",
+        "arabic": "كتاب اللباس",
+        "english": "Chapters on Dress"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3650",
+      "inBookRef": "Book 32, Hadith 101",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48955,
+      "hadithNumber": "3651",
+      "chapterId": "32",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَلِيُّ بْنُ مُسْهِرٍ، عَنْ مُحَمَّدِ بْنِ عَمْرٍو، عَنْ أَبِي سَلَمَةَ، عَنْ عَائِشَةَ، قَالَتْ وَاعَدَ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ جِبْرِيلُ عَلَيْهِ السَّلاَمُ فِي سَاعَةٍ يَأْتِيهِ فِيهَا فَرَاثَ عَلَيْهِ فَخَرَجَ النَّبِيُّ ـ صلى الله عليه وسلم ـ فَإِذَا هُوَ بِجِبْرِيلَ قَائِمٌ عَلَى الْبَابِ فَقَالَ ‏ \"‏ مَا مَنَعَكَ أَنْ تَدْخُلَ ‏\"‏ ‏.‏ قَالَ إِنَّ فِي الْبَيْتِ كَلْبًا وَإِنَّا لاَ نَدْخُلُ بَيْتًا فِيهِ كَلْبٌ وَلاَ صُورَةٌ ‏.‏",
+        "heading": "باب الصُّوَرِ فِي الْبَيْتِ"
+      },
+      "english": {
+        "hadith": "“Jibril (as) promised the Messenger of Allah (ﷺ) that he would come to him at a certain hour, but he was late. The Prophet (ﷺ) went out and there was Jibril standing at the door. He said: ‘What kept you from entering?’ He said: ‘There is a dog in the house, and we do not enter a house in which there is a dog or an image.’”",
+        "heading": "Chapter: Images in the house",
+        "narrator": "It was narrated that ‘Aishah said:"
+      },
+      "chapter": {
+        "number": "32",
+        "arabic": "كتاب اللباس",
+        "english": "Chapters on Dress"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3651",
+      "inBookRef": "Book 32, Hadith 102",
+      "gradeArabic": ""
+    },
+    {
+      "id": 28006,
+      "hadithNumber": "3652",
+      "chapterId": "32",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا الْعَبَّاسُ بْنُ عُثْمَانَ الدِّمَشْقِيُّ، حَدَّثَنَا الْوَلِيدُ، حَدَّثَنَا عُفَيْرُ بْنُ مَعْدَانَ، حَدَّثَنَا سُلَيْمُ بْنُ عَامِرٍ، عَنْ أَبِي أُمَامَةَ، أَنَّ امْرَأَةً، أَتَتِ النَّبِيَّ ـ صلى الله عليه وسلم ـ فَأَخْبَرَتْهُ أَنَّ زَوْجَهَا فِي بَعْضِ الْمَغَازِي فَاسْتَأْذَنَتْهُ أَنْ تُصَوِّرَ فِي بَيْتِهَا نَخْلَةً فَمَنَعَهَا أَوْ نَهَاهَا ‏.‏",
+        "heading": "باب الصُّوَرِ فِي الْبَيْتِ"
+      },
+      "english": {
+        "hadith": "It was narrated from Abu Umamah that a woman came to the Prophet (ﷺ) and told him that her husband was away on some military campaign. She asked him for permission to make an image of a palm tree in her house, and he did not let her, or he forbade her.",
+        "heading": "Chapter: Images in the house",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "32",
+        "arabic": "كتاب اللباس",
+        "english": "Chapters on Dress"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3652",
+      "inBookRef": "Book 32, Hadith 103",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48956,
+      "hadithNumber": "3653",
+      "chapterId": "32",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا وَكِيعٌ، عَنْ أُسَامَةَ بْنِ زَيْدٍ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ الْقَاسِمِ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ، قَالَتْ سَتَرْتُ سَهْوَةً لِي - تَعْنِي الدَّاخِلَ - بِسِتْرٍ فِيهِ تَصَاوِيرُ فَلَمَّا قَدِمَ النَّبِيُّ ـ صلى الله عليه وسلم ـ هَتَكَهُ فَجَعَلْتُ مِنْهُ مَنْبُوذَتَيْنِ فَرَأَيْتُ النَّبِيَّ ـ صلى الله عليه وسلم ـ مُتَّكِئًا عَلَى إِحْدَاهُمَا ‏.‏",
+        "heading": "باب الصُّوَرِ فِيمَا يُوطَأُ"
+      },
+      "english": {
+        "hadith": "“I covered a small room closet of mine, meaning, from the inside, with a curtain on which there were images. When the Prophet (ﷺ) came, he tore it down, so I made two pillows from it, and I saw the Prophet (ﷺ) reclining on one of them.”",
+        "heading": "Chapter: Images on items that are stepped on",
+        "narrator": "It was narrated that ‘Aishah said:"
+      },
+      "chapter": {
+        "number": "32",
+        "arabic": "كتاب اللباس",
+        "english": "Chapters on Dress"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3653",
+      "inBookRef": "Book 32, Hadith 104",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48957,
+      "hadithNumber": "3654",
+      "chapterId": "32",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرٍ، حَدَّثَنَا أَبُو الأَحْوَصِ، عَنْ أَبِي إِسْحَاقَ، عَنْ هُبَيْرَةَ، عَنْ عَلِيٍّ، قَالَ نَهَى رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ عَنْ خَاتَمِ الذَّهَبِ وَعَنِ الْمِيثَرَةِ يَعْنِي الْحَمْرَاءَ ‏.‏",
+        "heading": "باب الْمَيَاثِرِ الْحُمْرِ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) forbade rings of gold and Al-Mitharah,”* meaning the red ones.",
+        "heading": "Chapter: The saddle cushions that are red",
+        "narrator": "It was narrated that ‘Ali said:"
+      },
+      "chapter": {
+        "number": "32",
+        "arabic": "كتاب اللباس",
+        "english": "Chapters on Dress"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3654",
+      "inBookRef": "Book 32, Hadith 105",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48958,
+      "hadithNumber": "3655",
+      "chapterId": "32",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا زَيْدُ بْنُ الْحُبَابِ، حَدَّثَنَا يَحْيَى بْنُ أَيُّوبَ، حَدَّثَنِي عَيَّاشُ بْنُ عَبَّاسٍ الْحِمْيَرِيُّ، عَنْ أَبِي حُصَيْنٍ الْحَجْرِيِّ الْهَيْثَمِ، عَنْ عَامِرٍ الْحَجْرِيِّ، قَالَ سَمِعْتُ أَبَا رَيْحَانَةَ، صَاحِبَ النَّبِيِّ ـ صلى الله عليه وسلم ـ يَقُولُ كَانَ النَّبِيُّ ـ صلى الله عليه وسلم ـ يَنْهَى عَنْ رُكُوبِ النُّمُورِ ‏.‏",
+        "heading": "باب رُكُوبِ النُّمُورِ"
+      },
+      "english": {
+        "hadith": "“I heard Abu Raihanah, the Companion of the Prophet (ﷺ) say: ‘The Prophet (ﷺ) used to forbid riding on leopard skins.’”",
+        "heading": "Chapter: Riding on leopard skins",
+        "narrator": "It was narrated that ‘Amir Al-Hajri said:"
+      },
+      "chapter": {
+        "number": "32",
+        "arabic": "كتاب اللباس",
+        "english": "Chapters on Dress"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3655",
+      "inBookRef": "Book 32, Hadith 106",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48959,
+      "hadithNumber": "3656",
+      "chapterId": "32",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا وَكِيعٌ، عَنْ أَبِي الْمُعْتَمِرِ، عَنِ ابْنِ سِيرِينَ، عَنْ مُعَاوِيَةَ، قَالَ كَانَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ يَنْهَى عَنْ رُكُوبِ النُّمُورِ ‏.‏",
+        "heading": "باب رُكُوبِ النُّمُورِ"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) used to forbid riding on leopard skins.”",
+        "heading": "Chapter: Riding on leopard skins",
+        "narrator": "It was narrated that Mu’awiyah said:"
+      },
+      "chapter": {
+        "number": "32",
+        "arabic": "كتاب اللباس",
+        "english": "Chapters on Dress"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3656",
+      "inBookRef": "Book 32, Hadith 107",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48960,
+      "hadithNumber": "3657",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا شَرِيكُ بْنُ عَبْدِ اللَّهِ، عَنْ مَنْصُورٍ، عَنْ عُبَيْدِ اللَّهِ بْنِ عَلِيٍّ، عَنِ ابْنِ سَلاَمَةَ السُّلَمِيِّ، قَالَ قَالَ النَّبِيُّ ـ صلى الله عليه وسلم ـ ‏ \"‏ أُوصِي امْرَأً بِأُمِّهِ أُوصِي امْرَأً بِأُمِّهِ أُوصِي امْرَأً بِأُمِّهِ - ثَلاَثًا - أُوصِي امْرَأً بِأَبِيهِ أُوصِي امْرَءًا بِمَوْلاَهُ الَّذِي يَلِيهِ وَإِنْ كَانَ عَلَيْهِ مِنْهُ أَذًى يُؤْذِيهِ ‏\"‏ ‏.‏",
+        "heading": "باب بِرِّ الْوَالِدَيْنِ"
+      },
+      "english": {
+        "hadith": "\"I enjoin each one to honor his mother,I enjoin each one to honor his mother,I enjoin each one to honor his mother(three times), I enjoin each one to honor his guardian who is taking care of him, even if he is causing him some annoyance.\"",
+        "heading": "Chapter: Honoring One's Parents",
+        "narrator": "Ibn Salamah As-Sulami narrated that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3657",
+      "inBookRef": "Book 33, Hadith 1",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48961,
+      "hadithNumber": "3658",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرٍ، مُحَمَّدُ بْنُ مَيْمُونٍ الْمَكِّيُّ حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ عُمَارَةَ بْنِ الْقَعْقَاعِ، عَنْ أَبِي زُرْعَةَ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالُوا يَا رَسُولَ اللَّهِ مَنْ أَبَرُّ قَالَ ‏ \"‏ أُمَّكَ ‏\"‏ ‏.‏ قَالَ ثُمَّ مَنْ قَالَ ‏\"‏ أُمَّكَ ‏\"‏ ‏.‏ قَالَ ثُمَّ مَنْ قَالَ ‏\"‏ أَبَاكَ ‏\"‏ ‏.‏ قَالَ ثُمَّ مَنْ قَالَ ‏\"‏ الأَدْنَى فَالأَدْنَى ‏\"‏ ‏.‏",
+        "heading": "باب بِرِّ الْوَالِدَيْنِ"
+      },
+      "english": {
+        "hadith": "Allah's Messenger said: \"They said: 'O Messenger of Allah, whom should I treat kindly?' He said: 'Your mother.' He said: 'Then who?' He said :'Your mother.\" He said: 'Then who?' He said: 'Your father'. He said : 'Then who?' He said: 'The next closest and the next closest.'\"",
+        "heading": "Chapter: Honoring One's Parents",
+        "narrator": "Abu Hurairah, may Allah be pleased with them, said that:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3658",
+      "inBookRef": "Book 33, Hadith 2",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48962,
+      "hadithNumber": "3659",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا جَرِيرٌ، عَنْ سُهَيْلٍ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ لاَ يَجْزِي وَلَدٌ وَالِدَهُ إِلاَّ أَنْ يَجِدَهُ مَمْلُوكًا فَيَشْتَرِيَهُ فَيُعْتِقَهُ ‏\"‏ ‏.‏",
+        "heading": "باب بِرِّ الْوَالِدَيْنِ"
+      },
+      "english": {
+        "hadith": "Allah's Messenger said: \"No child can compensate his father unless he finds a slave, and buys him and sets him free.\"",
+        "heading": "Chapter: Honoring One's Parents",
+        "narrator": "Abu Hurairah, may Allah be pleased with them, narrated that:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3659",
+      "inBookRef": "Book 33, Hadith 3",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48963,
+      "hadithNumber": "3660",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَبْدُ الصَّمَدِ بْنُ عَبْدِ الْوَارِثِ، عَنْ حَمَّادِ بْنِ سَلَمَةَ، عَنْ عَاصِمٍ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ الْقِنْطَارُ اثْنَا عَشَرَ أَلْفَ أُوقِيَّةٍ كُلُّ أُوقِيَّةٍ خَيْرٌ مِمَّا بَيْنَ السَّمَاءِ وَالأَرْضِ ‏\"‏ ‏.‏ وَقَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏\"‏ إِنَّ الرَّجُلَ لَتُرْفَعُ دَرَجَتُهُ فِي الْجَنَّةِ فَيَقُولُ أَنَّى هَذَا فَيُقَالُ بِاسْتِغْفَارِ وَلَدِكَ لَكَ ‏\"‏ ‏.‏",
+        "heading": "باب بِرِّ الْوَالِدَيْنِ"
+      },
+      "english": {
+        "hadith": "Allah's Messenger said: \"Qintar is twelve thousand 'Uqiyah, each 'Uqiyah of which is better than what is between heaven and earth.\" And the Messenger of Allah(ﷺ) said: \"A man will be raised in status in Paradise and will say: 'Where did this come from?' And it will be said:'From your son's praying for forgiveness for you.'\"",
+        "heading": "Chapter: Honoring One's Parents",
+        "narrator": "Abu Hurairah, may Allah be pleased with them, narrated that:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3660",
+      "inBookRef": "Book 33, Hadith 4",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48964,
+      "hadithNumber": "3661",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا إِسْمَاعِيلُ بْنُ عَيَّاشٍ، عَنْ بَحِيرِ بْنِ سَعْدٍ، عَنْ خَالِدِ بْنِ مَعْدَانَ، عَنِ الْمِقْدَامِ بْنِ مَعْدِيكَرِبَ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ إِنَّ اللَّهَ يُوصِيكُمْ بِأُمَّهَاتِكُمْ - ثَلاَثًا - إِنَّ اللَّهَ يُوصِيكُمْ بِآبَائِكُمْ إِنَّ اللَّهَ يُوصِيكُمْ بِالأَقْرَبِ فَالأَقْرَبِ ‏\"‏ ‏.‏",
+        "heading": "باب بِرِّ الْوَالِدَيْنِ"
+      },
+      "english": {
+        "hadith": "Allah's Messenger said: \"Allah enjoins you to treat your mother's kindly\"-three times- \"Allah enjoins you to treat your fathers kindly, Allah enjoins you to treat the closest and the next closest kindly.\"",
+        "heading": "Chapter: Honoring One's Parents",
+        "narrator": "Miqdam bin Ma'dikarib, may Allah be pleased with them, narrated that:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3661",
+      "inBookRef": "Book 33, Hadith 5",
+      "gradeArabic": ""
+    },
+    {
+      "id": 28016,
+      "hadithNumber": "3662",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا صَدَقَةُ بْنُ خَالِدٍ، حَدَّثَنَا عُثْمَانُ بْنُ أَبِي الْعَاتِكَةِ، عَنْ عَلِيِّ بْنِ يَزِيدَ، عَنِ الْقَاسِمِ، عَنْ أَبِي أُمَامَةَ، أَنَّ رَجُلاً، قَالَ يَا رَسُولَ اللَّهِ مَا حَقُّ الْوَالِدَيْنِ عَلَى وَلَدِهِمَا قَالَ ‏ \"‏ هُمَا جَنَّتُكَ وَنَارُكَ ‏\"‏ ‏.‏",
+        "heading": "باب بِرِّ الْوَالِدَيْنِ"
+      },
+      "english": {
+        "hadith": "\"O Allah's Messenger(ﷺ), what are the rights of parents over their child?\" He said:\"They are your Paradise and your Hell.\" (Daif)",
+        "heading": "Chapter: Honoring One's Parents",
+        "narrator": "Abu Umamah narrated that a man said that:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3662",
+      "inBookRef": "Book 33, Hadith 6",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48965,
+      "hadithNumber": "3663",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الصَّبَّاحِ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ عَطَاءٍ، عَنْ أَبِي عَبْدِ الرَّحْمَنِ، عَنْ أَبِي الدَّرْدَاءِ، سَمِعَ النَّبِيَّ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ الْوَالِدُ أَوْسَطُ أَبْوَابِ الْجَنَّةِ فَأَضِعْ ذَلِكَ الْبَابَ أَوِ احْفَظْهُ ‏\"‏ ‏.‏",
+        "heading": "باب بِرِّ الْوَالِدَيْنِ"
+      },
+      "english": {
+        "hadith": "\"The father is the middle door of Paradise (i.e. the best way to Paradise), so it is up to you whether you take advantage of it or not.\"",
+        "heading": "Chapter: Honoring One's Parents",
+        "narrator": "Abu Darda' heard the Prophet (ﷺ) say that:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3663",
+      "inBookRef": "Book 33, Hadith 7",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48966,
+      "hadithNumber": "3664",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ إِدْرِيسَ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ سُلَيْمَانَ، عَنْ أَسِيدِ بْنِ عَلِيِّ بْنِ عُبَيْدٍ، مَوْلَى بَنِي سَاعِدَةَ عَنْ أَبِيهِ، عَنْ أَبِي أُسَيْدٍ، مَالِكِ بْنِ رَبِيعَةَ قَالَ بَيْنَمَا نَحْنُ عِنْدَ النَّبِيِّ ـ صلى الله عليه وسلم ـ إِذْ جَاءَهُ رَجُلٌ مِنْ بَنِي سُلَيْمٍ فَقَالَ يَا رَسُولَ اللَّهِ أَبَقِيَ مِنْ بِرِّ أَبَوَىَّ شَىْءٌ أَبَرُّهُمَا بِهِ مِنْ بَعْدِ مَوْتِهِمَا قَالَ ‏ \"‏ نَعَمْ الصَّلاَةُ عَلَيْهِمَا وَالاِسْتِغْفَارُ لَهُمَا وَإِيفَاءٌ بِعُهُودِهِمَا مِنْ بَعْدِ مَوْتِهِمَا وَإِكْرَامُ صَدِيقِهِمَا وَصِلَةُ الرَّحِمِ الَّتِي لاَ تُوصَلُ إِلاَّ بِهِمَا ‏\"‏ ‏.‏",
+        "heading": "باب صِلْ مَنْ كَانَ أَبُوكَ يَصِلُ"
+      },
+      "english": {
+        "hadith": "\"While we were with the Prophet(ﷺ), a man from the Banu Salamah came to him and said: \" O messenger of Allah, is there anyway of honoring my parents that I can still do for them after they die?' He said: \"Yes offering the funeral prayer for them, praying for forgiveness for them, fulfilling their promises after their death, honoring their freinds and upholding the ties of kinship which you would not have were it nor for them.'\"",
+        "heading": "Chapter: Uphold ties with those whom your father used to uphold ties",
+        "narrator": "It was narrated that Abu Usaid, Malik bin Rabi'ah, said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3664",
+      "inBookRef": "Book 33, Hadith 8",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48967,
+      "hadithNumber": "3665",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَبُو أُسَامَةَ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ، قَالَتْ قَدِمَ نَاسٌ مِنَ الأَعْرَابِ عَلَى النَّبِيِّ ـ صلى الله عليه وسلم ـ فَقَالُوا أَتُقَبِّلُونَ صِبْيَانَكُمْ قَالُوا نَعَمْ ‏.‏ فَقَالُوا لَكِنَّا وَاللَّهِ مَا نُقَبِّلُ ‏.‏ فَقَالَ النَّبِيُّ ـ صلى الله عليه وسلم ـ ‏ \"‏ وَأَمْلِكُ أَنْ كَانَ اللَّهُ قَدْ نَزَعَ مِنْكُمُ الرَّحْمَةَ ‏\"‏ ‏.‏",
+        "heading": "باب بِرِّ الْوَالِدِ وَالإِحْسَانِ إِلَى الْبَنَاتِ"
+      },
+      "english": {
+        "hadith": "\"Some Bedouin people came to the Prophet(ﷺ) and said: 'Do you kiss your children?' He said: 'Yes'. He said: 'But we, by Allah, never kiss (our children)'. The Prophet(ﷺ) said: 'What can I do if Allah has taken away mercy from you?'\"",
+        "heading": "Chapter: Honoring one's father and being kind to daughters",
+        "narrator": "It was narrated that Aisha, said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3665",
+      "inBookRef": "Book 33, Hadith 9",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48968,
+      "hadithNumber": "3666",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَفَّانُ، حَدَّثَنَا وُهَيْبٌ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ عُثْمَانَ بْنِ خُثَيْمٍ، عَنْ سَعِيدِ بْنِ أَبِي رَاشِدٍ، عَنْ يَعْلَى الْعَامِرِيِّ، أَنَّهُ قَالَ جَاءَ الْحَسَنُ وَالْحُسَيْنُ يَسْعَيَانِ إِلَى النَّبِيِّ ـ صلى الله عليه وسلم ـ فَضَمَّهُمَا إِلَيْهِ وَقَالَ ‏ \"‏ إِنَّ الْوَلَدَ مَبْخَلَةٌ مَجْبَنَةٌ ‏\"‏ ‏.‏",
+        "heading": "باب بِرِّ الْوَالِدِ وَالإِحْسَانِ إِلَى الْبَنَاتِ"
+      },
+      "english": {
+        "hadith": "\"Hasan and Hussain came running to the Prophet (ﷺ) and he embraced them and said: 'Children make a man a miser and a coward.'\"",
+        "heading": "Chapter: Honoring one's father and being kind to daughters",
+        "narrator": "It was narrated from Ya'la Al -Amir that he said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3666",
+      "inBookRef": "Book 33, Hadith 10",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48969,
+      "hadithNumber": "3667",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا زَيْدُ بْنُ الْحُبَابِ، عَنْ مُوسَى بْنِ عُلَىٍّ، سَمِعْتُ أَبِي يَذْكُرُ، عَنْ سُرَاقَةَ بْنِ مَالِكٍ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ أَلاَ أَدُلُّكُمْ عَلَى أَفْضَلِ الصَّدَقَةِ ابْنَتُكَ مَرْدُودَةً إِلَيْكَ لَيْسَ لَهَا كَاسِبٌ غَيْرُكَ ‏\"‏ ‏.‏",
+        "heading": "باب بِرِّ الْوَالِدِ وَالإِحْسَانِ إِلَى الْبَنَاتِ"
+      },
+      "english": {
+        "hadith": "\"Shall I not tell you of the best charity? A daughter who comes back to you and has no other breadwinner apart from you.\" (Daif)",
+        "heading": "Chapter: Honoring one's father and being kind to daughters",
+        "narrator": "It was narrated from Suraqah bin Malik that the Prophet(ﷺ) said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3667",
+      "inBookRef": "Book 33, Hadith 11",
+      "gradeArabic": ""
+    },
+    {
+      "id": 28022,
+      "hadithNumber": "3668",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا مُحَمَّدُ بْنُ بِشْرٍ، عَنْ مِسْعَرٍ، أَخْبَرَنِي سَعْدُ بْنُ إِبْرَاهِيمَ، عَنِ الْحَسَنِ، عَنْ صَعْصَعَةَ، عَمِّ الأَحْنَفِ قَالَ دَخَلَتْ عَلَى عَائِشَةَ امْرَأَةٌ مَعَهَا ابْنَتَانِ لَهَا فَأَعْطَتْهَا ثَلاَثَ تَمَرَاتٍ فَأَعْطَتْ كُلَّ وَاحِدَةٍ مِنْهُمَا تَمْرَةً ثُمَّ صَدَعَتِ الْبَاقِيَةَ بَيْنَهُمَا ‏.‏ قَالَتْ فَأَتَى النَّبِيُّ ـ صلى الله عليه وسلم ـ فَحَدَّثْتُهُ فَقَالَ ‏ \"‏ مَا عَجَبُكِ لَقَدْ دَخَلَتْ بِهِ الْجَنَّةَ ‏\"‏ ‏.‏",
+        "heading": "باب بِرِّ الْوَالِدِ وَالإِحْسَانِ إِلَى الْبَنَاتِ"
+      },
+      "english": {
+        "hadith": "\"A woman entered upon Aisha with her two daughters, and she gave her three dates. (The woman) gave each of her daughters a date, then she split the last one between them. She (Aisha) said: 'Then the Prophet(ﷺ) came and I told him about that.' He said:' Why are you surprised? She will enter Paradise because of that.'\"",
+        "heading": "Chapter: Honoring one's father and being kind to daughters",
+        "narrator": "It was narrated that Sa'sa'ah the paternal uncle of Ahnaf, said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3668",
+      "inBookRef": "Book 33, Hadith 12",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48970,
+      "hadithNumber": "3669",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا الْحُسَيْنُ بْنُ الْحَسَنِ الْمَرْوَزِيُّ، حَدَّثَنَا ابْنُ الْمُبَارَكِ، عَنْ حَرْمَلَةَ بْنِ عِمْرَانَ، قَالَ سَمِعْتُ أَبَا عُشَّانَةَ الْمَعَافِرِيَّ، قَالَ سَمِعْتُ عُقْبَةَ بْنَ عَامِرٍ، يَقُولُ سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ مَنْ كَانَ لَهُ ثَلاَثُ بَنَاتٍ فَصَبَرَ عَلَيْهِنَّ وَأَطْعَمَهُنَّ وَسَقَاهُنَّ وَكَسَاهُنَّ مِنْ جِدَتِهِ - كُنَّ لَهُ حِجَابًا مِنَ النَّارِ يَوْمَ الْقِيَامَةِ ‏\"‏ ‏.‏",
+        "heading": "باب بِرِّ الْوَالِدِ وَالإِحْسَانِ إِلَى الْبَنَاتِ"
+      },
+      "english": {
+        "hadith": "\"Whoever has three daughters and is patient towards them, and feeds them, gives them to drink, and clothes them from his wealth; they will be a shield for him from the Fire on the Day of Resurrection.'\"",
+        "heading": "Chapter: Honoring one's father and being kind to daughters",
+        "narrator": "Uqbah bin Amir said, I heard the Messenger of Allah(ﷺ) say:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3669",
+      "inBookRef": "Book 33, Hadith 13",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48971,
+      "hadithNumber": "3670",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا الْحُسَيْنُ بْنُ الْحَسَنِ، حَدَّثَنَا ابْنُ الْمُبَارَكِ، عَنْ فِطْرٍ، عَنْ أَبِي سَعْدٍ، عَنِ ابْنِ عَبَّاسٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ مَا مِنْ رَجُلٍ تُدْرِكُ لَهُ ابْنَتَانِ فَيُحْسِنُ إِلَيْهِمَا مَا صَحِبَتَاهُ أَوْ صَحِبَهُمَا إِلاَّ أَدْخَلَتَاهُ الْجَنَّةَ ‏\"‏ ‏.‏",
+        "heading": "باب بِرِّ الْوَالِدِ وَالإِحْسَانِ إِلَى الْبَنَاتِ"
+      },
+      "english": {
+        "hadith": "\"There is no man whose two daughters reach the age of puberty and he treats them kindly for the time they are together, but they will gain him admittance to Paradise.\"",
+        "heading": "Chapter: Honoring one's father and being kind to daughters",
+        "narrator": "It was narrated from Ibn Abbas that the Messenger of Allah(ﷺ) said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3670",
+      "inBookRef": "Book 33, Hadith 14",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48972,
+      "hadithNumber": "3671",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا الْعَبَّاسُ بْنُ الْوَلِيدِ الدِّمَشْقِيُّ، حَدَّثَنَا عَلِيُّ بْنُ عَيَّاشٍ، حَدَّثَنَا سَعِيدُ بْنُ عُمَارَةَ، أَخْبَرَنِي الْحَارِثُ بْنُ النُّعْمَانِ، سَمِعْتُ أَنَسَ بْنَ مَالِكٍ، يُحَدِّثُ عَنْ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ أَنَّهُ قَالَ ‏ \"‏ أَكْرِمُوا أَوْلاَدَكُمْ وَأَحْسِنُوا أَدَبَهُمْ ‏\"‏ ‏.‏",
+        "heading": "باب بِرِّ الْوَالِدِ وَالإِحْسَانِ إِلَى الْبَنَاتِ"
+      },
+      "english": {
+        "hadith": "\"Be kind to your children, and perfect their manners.\"",
+        "heading": "Chapter: Honoring one's father and being kind to daughters",
+        "narrator": "Anas bin Malik narrated that the Messenger of Allah(ﷺ) said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3671",
+      "inBookRef": "Book 33, Hadith 15",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48973,
+      "hadithNumber": "3672",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ عَمْرِو بْنِ دِينَارٍ، سَمِعَ نَافِعَ بْنَ جُبَيْرٍ، يُخْبِرُ عَنْ أَبِي شُرَيْحٍ الْخُزَاعِيِّ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الآخِرِ فَلْيُحْسِنْ إِلَى جَارِهِ وَمَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الآخِرِ فَلْيُكْرِمْ ضَيْفَهُ وَمَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَسْكُتْ ‏\"‏ ‏.‏",
+        "heading": "باب حَقِّ الْجِوَارِ"
+      },
+      "english": {
+        "hadith": "\"Whoever believes in the Last Day, let him treat his neighbour well. Whoever believes in Allah and Last Day, let him honor his guest. Whoever believes in Allah and the Last Day, let him say something good or else remain silent\"",
+        "heading": "Chapter: The neighbour's rights",
+        "narrator": "It was narrated from Abu Shuraih Al-Khuzai that the Prophet(ﷺ) said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3672",
+      "inBookRef": "Book 33, Hadith 16",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48974,
+      "hadithNumber": "3673",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا يَزِيدُ بْنُ هَارُونَ، وَعَبْدَةُ بْنُ سُلَيْمَانَ، ح وَحَدَّثَنَا مُحَمَّدُ بْنُ رُمْحٍ، أَنْبَأَنَا اللَّيْثُ بْنُ سَعْدٍ، جَمِيعًا عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ أَبِي بَكْرِ بْنِ مُحَمَّدِ بْنِ عَمْرِو بْنِ حَزْمٍ، عَنْ عَمْرَةَ، عَنْ عَائِشَةَ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ مَا زَالَ جِبْرِيلُ يُوصِينِي بِالْجَارِ حَتَّى ظَنَنْتُ أَنَّهُ سَيُوَرِّثُهُ ‏\"‏ ‏.‏",
+        "heading": "باب حَقِّ الْجِوَارِ"
+      },
+      "english": {
+        "hadith": "\"Jibra'il kept enjoining good treatment of neighbours untol I thought that he would make neigbours heirs.\"",
+        "heading": "Chapter: The neighbour's rights",
+        "narrator": "Aisha narrated that the Messenger of Allah(ﷺ) said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3673",
+      "inBookRef": "Book 33, Hadith 17",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48975,
+      "hadithNumber": "3674",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا يُونُسُ بْنُ أَبِي إِسْحَاقَ، عَنْ مُجَاهِدٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ مَا زَالَ جِبْرَائِيلُ يُوصِينِي بِالْجَارِ حَتَّى ظَنَنْتُ أَنَّهُ سَيُوَرِّثُهُ ‏\"‏ ‏.‏",
+        "heading": "باب حَقِّ الْجِوَارِ"
+      },
+      "english": {
+        "hadith": "\"Jibra'il kept enjoining good treatment of neighbours until I thought he would make neighbours heirs.\"",
+        "heading": "Chapter: The neighbour's rights",
+        "narrator": "It was narrated from Abu Hurayrah that the Messenger of Allah(ﷺ) said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3674",
+      "inBookRef": "Book 33, Hadith 18",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48976,
+      "hadithNumber": "3675",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنِ ابْنِ عَجْلاَنَ، عَنْ سَعِيدِ بْنِ أَبِي سَعِيدٍ، عَنْ أَبِي شُرَيْحٍ الْخُزَاعِيِّ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الآخِرِ فَلْيُكْرِمْ ضَيْفَهُ وَجَائِزَتُهُ يَوْمٌ وَلَيْلَةٌ وَلاَ يَحِلُّ لَهُ أَنْ يَثْوِيَ عِنْدَ صَاحِبِهِ حَتَّى يُحْرِجَهُ الضِّيَافَةُ ثَلاَثَةُ أَيَّامٍ وَمَا أَنْفَقَ عَلَيْهِ بَعْدَ ثَلاَثَةِ أَيَّامٍ فَهُوَ صَدَقَةٌ ‏\"‏ ‏.‏",
+        "heading": "باب حَقِّ الضَّيْفِ"
+      },
+      "english": {
+        "hadith": "\"Whoever believes in the Last Day, let him honor his guest, and grant him reward for a day and a night. And it is not permissible for him to stay so long that he causes annoyance to his host. Hospitality is for three days, and whatever he spends on him after three days is charity.\"",
+        "heading": "Chapter: The guest's rights",
+        "narrator": "It was narrated from Abu Shuraih Al-Khuza'i that the Messenger of Allah(ﷺ) said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3675",
+      "inBookRef": "Book 33, Hadith 19",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48977,
+      "hadithNumber": "3676",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ رُمْحٍ، أَنْبَأَنَا اللَّيْثُ بْنُ سَعْدٍ، عَنْ يَزِيدَ بْنِ أَبِي حَبِيبٍ، عَنْ أَبِي الْخَيْرِ، عَنْ عُقْبَةَ بْنِ عَامِرٍ، أَنَّهُ قَالَ قُلْنَا لِرَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ إِنَّكَ تَبْعَثُنَا فَنَنْزِلُ بِقَوْمٍ فَلاَ يَقْرُونَا فَمَا تَرَى فِي ذَلِكَ ‏.‏ قَالَ لَنَا رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِنْ نَزَلْتُمْ بِقَوْمٍ فَأَمَرُوا لَكُمْ بِمَا يَنْبَغِي لِلضَّيْفِ فَاقْبَلُوا وَإِنْ لَمْ يَفْعَلُوا فَخُذُوا مِنْهُمْ حَقَّ الضَّيْفِ الَّذِي يَنْبَغِي لَهُمْ ‏\"‏ ‏.‏",
+        "heading": "باب حَقِّ الضَّيْفِ"
+      },
+      "english": {
+        "hadith": "\"We said to the Messenger of Allah(ﷺ): ' You send us and we stay with people who do not show us any hospitality. WHat do you think of that?' The MEssenger of Allah (ﷺ) said: 'If you stay with people and they give you what a guest deserves, then accept it. If they do not do that , then take from them what they should have offered, which a guest is entitled to.'\"",
+        "heading": "Chapter: The guest's rights",
+        "narrator": "It was narrated that Uqbah bin Amir said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3676",
+      "inBookRef": "Book 33, Hadith 20",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48978,
+      "hadithNumber": "3677",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا سُفْيَانُ، عَنْ مَنْصُورٍ، عَنِ الشَّعْبِيِّ، عَنِ الْمِقْدَامِ أَبِي كَرِيمَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ لَيْلَةُ الضَّيْفِ وَاجِبَةٌ فَإِنْ أَصْبَحَ بِفِنَائِهِ فَهُوَ دَيْنٌ عَلَيْهِ فَإِنْ شَاءَ اقْتَضَى وَإِنْ شَاءَ تَرَكَ ‏\"‏ ‏.‏",
+        "heading": "باب حَقِّ الضَّيْفِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah(ﷺ) said: ' Putting up a guest for one night is obligatory. If you find a guest at your door in the morning, then this (hospitality) is (like) a debt that you (the host) owe him. If he (the guest) wants, he may request it, and if he wants, he may leave it'\"",
+        "heading": "Chapter: The guest's rights",
+        "narrator": "It was narrated that Miqdam Abu Karimah said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3677",
+      "inBookRef": "Book 33, Hadith 21",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48979,
+      "hadithNumber": "3678",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ الْقَطَّانُ، عَنِ ابْنِ عَجْلاَنَ، عَنْ سَعِيدِ بْنِ سَعِيدٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ اللَّهُمَّ إِنِّي أُحَرِّجُ حَقَّ الضَّعِيفَيْنِ الْيَتِيمِ وَالْمَرْأَةِ ‏\"‏ ‏.‏",
+        "heading": "باب حَقِّ الْيَتِيمِ"
+      },
+      "english": {
+        "hadith": "\"O Allah, bear witness that I have issued a warning concerning (failure to fulfill) the rights of the two weak ones: Orphans and women.'\"",
+        "heading": "Chapter: The orphan's rights",
+        "narrator": "It was narrated from Abu Hurairah that the Messenger of Allah(ﷺ) said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3678",
+      "inBookRef": "Book 33, Hadith 22",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48980,
+      "hadithNumber": "3679",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا يَحْيَى بْنُ آدَمَ، حَدَّثَنَا ابْنُ الْمُبَارَكِ، عَنْ سَعِيدِ بْنِ أَبِي أَيُّوبَ، عَنْ يَحْيَى بْنِ أَبِي سُلَيْمَانَ، عَنْ زَيْدِ بْنِ أَبِي عَتَّابٍ، عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ خَيْرُ بَيْتٍ فِي الْمُسْلِمِينَ بَيْتٌ فِيهِ يَتِيمٌ يُحْسَنُ إِلَيْهِ وَشَرُّ بَيْتٍ فِي الْمُسْلِمِينَ بَيْتٌ فِيهِ يَتِيمٌ يُسَاءُ إِلَيْهِ ‏\"‏ ‏.‏",
+        "heading": "باب حَقِّ الْيَتِيمِ"
+      },
+      "english": {
+        "hadith": "\"The best house among the Muslims is a house in which there is an orphan who is treated well. And the worst house among the Muslims is a house in which there is an orphan who is treated badly.\"",
+        "heading": "Chapter: The orphan's rights",
+        "narrator": "It was narrated from Abu Hurairah that the Messenger of Allah(ﷺ) said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3679",
+      "inBookRef": "Book 33, Hadith 23",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48981,
+      "hadithNumber": "3680",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا حَمَّادُ بْنُ عَبْدِ الرَّحْمَنِ الْكَلْبِيُّ، حَدَّثَنَا إِسْمَاعِيلُ بْنُ إِبْرَاهِيمَ الأَنْصَارِيُّ، عَنْ عَطَاءِ بْنِ أَبِي رَبَاحٍ، عَنْ عَبْدِ اللَّهِ بْنِ عَبَّاسٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ مَنْ عَالَ ثَلاَثَةً مِنَ الأَيْتَامِ كَانَ كَمَنْ قَامَ لَيْلَهُ وَصَامَ نَهَارَهُ وَغَدَا وَرَاحَ شَاهِرًا سَيْفَهُ فِي سَبِيلِ اللَّهِ وَكُنْتُ أَنَا وَهُوَ فِي الْجَنَّةِ أَخَوَيْنِ كَهَاتَيْنِ أُخْتَانِ ‏\"‏ ‏.‏ وَأَلْصَقَ إِصْبَعَيْهِ السَّبَّابَةَ وَالْوُسْطَى ‏.‏",
+        "heading": "باب حَقِّ الْيَتِيمِ"
+      },
+      "english": {
+        "hadith": "\"Whoever raises three orphans, is like the one who spends his nights in prayer and fasts during the day, and goes out morning and evening drawing his sword in the cause of Allah. In Paradise, he and I will be brothers like these two sisters,'and he held up his forefinger and middle finger together.\"",
+        "heading": "Chapter: The orphan's rights",
+        "narrator": "It was narrated from `Abdullah bin `Abbas that the Messenger of Allah(ﷺ) said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3680",
+      "inBookRef": "Book 33, Hadith 24",
+      "gradeArabic": ""
+    },
+    {
+      "id": 28035,
+      "hadithNumber": "3681",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَعَلِيُّ بْنُ مُحَمَّدٍ، قَالاَ حَدَّثَنَا وَكِيعٌ، عَنْ أَبَانَ بْنِ صَمْعَةَ، عَنْ أَبِي الْوَازِعِ الرَّاسِبِيِّ، عَنْ أَبِي بَرْزَةَ الأَسْلَمِيِّ، قَالَ قُلْتُ يَا رَسُولَ اللَّهِ دُلَّنِي عَلَى عَمَلٍ أَنْتَفِعُ بِهِ ‏.‏ قَالَ ‏ \"‏ اعْزِلِ الأَذَى عَنْ طَرِيقِ الْمُسْلِمِينَ ‏\"‏ ‏.‏",
+        "heading": "باب إِمَاطَةِ الأَذَى عَنِ الطَّرِيقِ"
+      },
+      "english": {
+        "hadith": "\"O Messenger of Allah! Tell me of an action by which I may benefit.' He said: 'Remove harmful things from the path of the Muslims.'\"",
+        "heading": "Chapter: Removing a harmful thing from the road",
+        "narrator": "It was narrated that Abu Barzah Al-Aslami said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3681",
+      "inBookRef": "Book 33, Hadith 25",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48982,
+      "hadithNumber": "3682",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ نُمَيْرٍ، عَنِ الأَعْمَشِ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ كَانَ عَلَى الطَّرِيقِ غُصْنُ شَجَرَةٍ يُؤْذِي النَّاسَ فَأَمَاطَهَا رَجُلٌ فَأُدْخِلَ الْجَنَّةَ ‏\"‏ ‏.‏",
+        "heading": "باب إِمَاطَةِ الأَذَى عَنِ الطَّرِيقِ"
+      },
+      "english": {
+        "hadith": "\"There was a branch of a tree that annoyed the people. A man removed it, so he was admitted to Paradise.\"",
+        "heading": "Chapter: Removing a harmful thing from the road",
+        "narrator": "It was narrated from Abu Hurayrah that the Prophet(ﷺ) said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3682",
+      "inBookRef": "Book 33, Hadith 26",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48983,
+      "hadithNumber": "3683",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا يَزِيدُ بْنُ هَارُونَ، أَنْبَأَنَا هِشَامُ بْنُ حَسَّانَ، عَنْ وَاصِلٍ، مَوْلَى أَبِي عُيَيْنَةَ عَنْ يَحْيَى بْنِ عُقَيْلٍ، عَنْ يَحْيَى بْنِ يَعْمَرَ، عَنْ أَبِي ذَرٍّ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ عُرِضَتْ عَلَىَّ أُمَّتِي بِأَعْمَالِهَا حَسَنِهَا وَسَيِّئِهَا فَرَأَيْتُ فِي مَحَاسِنِ أَعْمَالِهَا الأَذَى يُنَحَّى عَنِ الطَّرِيقِ وَرَأَيْتُ فِي سَيِّئِ أَعْمَالِهَا النُّخَاعَةَ فِي الْمَسْجِدِ لاَ تُدْفَنُ ‏\"‏ ‏.‏",
+        "heading": "باب إِمَاطَةِ الأَذَى عَنِ الطَّرِيقِ"
+      },
+      "english": {
+        "hadith": "\"My nation was shown to me with their good deeds and bad deeds. Among their good deeds I saw a harmful thing being removed from the road. And among their bad deeds I saw sputum in the mosque that had not been removed.\"",
+        "heading": "Chapter: Removing a harmful thing from the road",
+        "narrator": "It was narrated from Abu Dharr that the Prophet(ﷺ) said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3683",
+      "inBookRef": "Book 33, Hadith 27",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48984,
+      "hadithNumber": "3684",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، عَنْ هِشَامٍ، صَاحِبِ الدَّسْتَوَائِيِّ عَنْ قَتَادَةَ، عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، عَنْ سَعْدِ بْنِ عُبَادَةَ، قَالَ قُلْتُ يَا رَسُولَ اللَّهِ أَىُّ الصَّدَقَةِ أَفْضَلُ قَالَ ‏ \"‏ سَقْىُ الْمَاءِ ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ صَدَقَةِ الْمَاءِ"
+      },
+      "english": {
+        "hadith": "\"I said: 'O Messenger of Allah, what charity is best?' He said: 'Giving water to drink.'\"",
+        "heading": "Chapter: The Virtue of giving water in charity",
+        "narrator": "It was narrated that Sad bin Ubadah said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3684",
+      "inBookRef": "Book 33, Hadith 28",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48985,
+      "hadithNumber": "3685",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ نُمَيْرٍ، وَعَلِيُّ بْنُ مُحَمَّدٍ، قَالاَ حَدَّثَنَا وَكِيعٌ، عَنِ الأَعْمَشِ، عَنْ يَزِيدَ الرَّقَاشِيِّ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ يَصُفُّ النَّاسُ يَوْمَ الْقِيَامَةِ صُفُوفًا - وَقَالَ ابْنُ نُمَيْرٍ أَهْلُ الْجَنَّةِ - فَيَمُرُّ الرَّجُلُ مِنْ أَهْلِ النَّارِ عَلَى الرَّجُلِ فَيَقُولُ يَا فُلاَنُ أَمَا تَذْكُرُ يَوْمَ اسْتَسْقَيْتَ فَسَقَيْتُكَ شَرْبَةً قَالَ فَيَشْفَعُ لَهُ وَيَمُرُّ الرَّجُلُ فَيَقُولُ أَمَا تَذْكُرُ يَوْمَ نَاوَلْتُكَ طَهُورًا فَيَشْفَعُ لَهُ ‏\"‏ ‏.‏ قَالَ ابْنُ نُمَيْرٍ ‏\"‏ وَيَقُولُ يَا فُلاَنُ أَمَا تَذْكُرُ يَوْمَ بَعَثْتَنِي فِي حَاجَةِ كَذَا وَكَذَا فَذَهَبْتُ لَكَ فَيَشْفَعُ لَهُ ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ صَدَقَةِ الْمَاءِ"
+      },
+      "english": {
+        "hadith": "\"On the Day of Resurrection, people will be lined up in rows, (one of the narrators) Ibn NUmair said: i.e., the people of Paradise, and a man from among the people of Hell will pass by a man (from the people of Paradise) and say: 'O so and so! Do you not remember the day when you asked for water and I gave you water to drink?\" So he will intercede for him. And another man will come and say: \" Do you not remember the day when I gave you water with which to purify yourself?\" and he will intercede for him.\" (In his narration, one of the narrators) Ibn NUmair said: \"And he will remember the day when you sent me to do such and such for you, and I went and did it for you?' and he will intercede for him.\" \"",
+        "heading": "Chapter: The Virtue of giving water in charity",
+        "narrator": "It was narrated from Anas bin Malik that the Messenger of Allah(ﷺ) said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3685",
+      "inBookRef": "Book 33, Hadith 29",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48986,
+      "hadithNumber": "3686",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ نُمَيْرٍ، حَدَّثَنَا مُحَمَّدُ بْنُ إِسْحَاقَ، عَنِ الزُّهْرِيِّ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ جُعْشُمٍ، عَنْ أَبِيهِ، عَنْ عَمِّهِ، سُرَاقَةَ بْنِ جُعْشُمٍ قَالَ سَأَلْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ عَنْ ضَالَّةِ الإِبِلِ تَغْشَى حِيَاضِي قَدْ لُطْتُهَا لإِبِلِي فَهَلْ لِي مِنْ أَجْرٍ إِنْ سَقَيْتُهَا فَقَالَ ‏ \"‏ نَعَمْ فِي كُلِّ ذَاتِ كَبِدٍ حَرَّى أَجْرٌ ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ صَدَقَةِ الْمَاءِ"
+      },
+      "english": {
+        "hadith": "\"I asked the Messenger of Allah(ﷺ) about a lost camel that comes to my cisterns that I have prepared for my own camels - will I be rewarded if I give it some water to drink? He said: Yes, in every living being there is reward.'\"",
+        "heading": "Chapter: The Virtue of giving water in charity",
+        "narrator": "It was narrated that Suraqah bin Ju'shum said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3686",
+      "inBookRef": "Book 33, Hadith 30",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48987,
+      "hadithNumber": "3687",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، عَنِ الأَعْمَشِ، عَنْ تَمِيمِ بْنِ سَلَمَةَ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ هِلاَلٍ الْعَبْسِيِّ، عَنْ جَرِيرِ بْنِ عَبْدِ اللَّهِ الْبَجَلِيِّ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ مَنْ يُحْرَمِ الرِّفْقَ يُحْرَمِ الْخَيْرَ ‏\"‏ ‏.‏",
+        "heading": "باب الرِّفْقِ"
+      },
+      "english": {
+        "hadith": "\"Whoever is deprived of gentleness, he is deprived of goodness.\"",
+        "heading": "Chapter: Gentleness",
+        "narrator": "It was narrated from Jarir bin Abdullah Al-Bajali that the Messenger of Allah(ﷺ) said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3687",
+      "inBookRef": "Book 33, Hadith 31",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48988,
+      "hadithNumber": "3688",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا إِسْمَاعِيلُ بْنُ حَفْصٍ الأُبُلِّيُّ، حَدَّثَنَا أَبُو بَكْرِ بْنُ عَيَّاشٍ، عَنِ الأَعْمَشِ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ إِنَّ اللَّهَ رَفِيقٌ يُحِبُّ الرِّفْقَ وَيُعْطِي عَلَيْهِ مَا لاَ يُعْطِي عَلَى الْعُنْفِ ‏\"‏ ‏.‏",
+        "heading": "باب الرِّفْقِ"
+      },
+      "english": {
+        "hadith": "\"Allah is Gentle and loves gentleness, and He grants reward for it that He does not grant for harshness.\"",
+        "heading": "Chapter: Gentleness",
+        "narrator": "It was narrated from Abu Hurairah that the Messenger of Allah(ﷺ) said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3688",
+      "inBookRef": "Book 33, Hadith 32",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48989,
+      "hadithNumber": "3689",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا مُحَمَّدُ بْنُ مُصْعَبٍ، عَنِ الأَوْزَاعِيِّ، ح وَحَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، وَعَبْدُ الرَّحْمَنِ بْنُ إِبْرَاهِيمَ، قَالاَ حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ، حَدَّثَنَا الأَوْزَاعِيُّ، عَنِ الزُّهْرِيِّ، عَنْ عُرْوَةَ، عَنْ عَائِشَةَ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ إِنَّ اللَّهَ رَفِيقٌ يُحِبُّ الرِّفْقَ فِي الأَمْرِ كُلِّهِ ‏\"‏ ‏.‏",
+        "heading": "باب الرِّفْقِ"
+      },
+      "english": {
+        "hadith": "\"Allah is Gentle and loves gentleness in all things.\"",
+        "heading": "Chapter: Gentleness",
+        "narrator": "It was narrated from Aishah that the Prophet(ﷺ) said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3689",
+      "inBookRef": "Book 33, Hadith 33",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48990,
+      "hadithNumber": "3690",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا الأَعْمَشُ، عَنِ الْمَعْرُورِ بْنِ سُوَيْدٍ، عَنْ أَبِي ذَرٍّ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِخْوَانُكُمْ جَعَلَهُمُ اللَّهُ تَحْتَ أَيْدِيكُمْ فَأَطْعِمُوهُمْ مِمَّا تَأْكُلُونَ وَأَلْبِسُوهُمْ مِمَّا تَلْبَسُونَ وَلاَ تُكَلِّفُوهُمْ مَا يَغْلِبُهُمْ فَإِنْ كَلَّفْتُمُوهُمْ فَأَعِينُوهُمْ ‏\"‏ ‏.‏",
+        "heading": "باب الإِحْسَانِ إِلَى الْمَمَالِيكِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah said: '(Slaves are) your brothers whom Allah has put under your control, so feed them with the same food that you eat, clothe them with the same clothes you wear, and do not burden them with so much that htey are overwhelmed; if you do burden them, then help them.\"",
+        "heading": "Chapter: Beneficence Towards Slaves",
+        "narrator": "It was narrated that Abu Dhar said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3690",
+      "inBookRef": "Book 33, Hadith 34",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48991,
+      "hadithNumber": "3691",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَعَلِيُّ بْنُ مُحَمَّدٍ، قَالاَ حَدَّثَنَا إِسْحَاقُ بْنُ سُلَيْمَانَ، عَنْ مُغِيرَةَ بْنِ مُسْلِمٍ، عَنْ فَرْقَدٍ السَّبَخِيِّ، عَنْ مُرَّةَ الطَّيِّبِ، عَنْ أَبِي بَكْرٍ الصِّدِّيقِ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ لاَ يَدْخُلُ الْجَنَّةَ سَيِّئُ الْمَلَكَةِ ‏\"‏ ‏.‏ قَالُوا يَا رَسُولَ اللَّهِ أَلَيْسَ أَخْبَرْتَنَا أَنَّ هَذِهِ الأُمَّةَ أَكْثَرُ الأُمَمِ مَمْلُوكِينَ وَيَتَامَى قَالَ ‏\"‏ نَعَمْ فَأَكْرِمُوهُمْ كَكَرَامَةِ أَوْلاَدِكُمْ وَأَطْعِمُوهُمْ مِمَّا تَأْكُلُونَ ‏\"‏ ‏.‏ قَالُوا فَمَا يَنْفَعُنَا فِي الدُّنْيَا قَالَ ‏\"‏ فَرَسٌ تَرْتَبِطُهُ تُقَاتِلُ عَلَيْهِ فِي سَبِيلِ اللَّهِ مَمْلُوكُكَ يَكْفِيكَ فَإِذَا صَلَّى فَهُوَ أَخُوكَ ‏\"‏ ‏.‏",
+        "heading": "باب الإِحْسَانِ إِلَى الْمَمَالِيكِ"
+      },
+      "english": {
+        "hadith": "\"No person who mistreats his slave will enter Paradise.\" They said: \" O Messenger of Allah, did you not tell us that this nation will have more slaves and orphans than any other nation?\" He said: \" Yes, so be as kind to them as you are to your own children, and feed them with the same food that you eat.\" They said: \"What will benefit us in this world?\" He said: \"A horse that is kept ready for fighting in the cause of Allah, and your slave to take care of you, and if he performs prayer, then he is your brother(in Islam).\"",
+        "heading": "Chapter: Beneficence Towards Slaves",
+        "narrator": "It was narrated from Abu Bakr Siddiq(RA) that the Messenger of Allah(ﷺ) said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3691",
+      "inBookRef": "Book 33, Hadith 35",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48992,
+      "hadithNumber": "3692",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، وَابْنُ، نُمَيْرٍ عَنِ الأَعْمَشِ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهُ ـ صلى الله عليه وسلم ـ ‏\"‏ وَالَّذِي نَفْسِي بِيَدِهِ لاَ تَدْخُلُوا الْجَنَّةَ حَتَّى تُؤْمِنُوا وَلاَ تُؤْمِنُوا حَتَّى تَحَابُّوا ‏.‏ أَوَلاَ أَدُلُّكُمْ عَلَى شَىْءٍ إِذَا فَعَلْتُمُوهُ تَحَابَبْتُمْ أَفْشُوا السَّلاَمَ بَيْنَكُمْ ‏\"‏ ‏.‏",
+        "heading": "باب إِفْشَاءِ السَّلاَمِ"
+      },
+      "english": {
+        "hadith": "\"By the One in Whose Hand is my soul, you will not enter Paradise until you believe, and you will not believe until you love one another. Shall I not tell you of something which, if you do it, you will love one another? Spread (the greeting of) peace among yourselves.'\"",
+        "heading": "Chapter: Spreading (the Greeting of) Peace",
+        "narrator": "It was narrated from Abu Hurairah(RA) that the Messenger of Allah(ﷺ) said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3692",
+      "inBookRef": "Book 33, Hadith 36",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48993,
+      "hadithNumber": "3693",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا إِسْمَاعِيلُ بْنُ عَيَّاشٍ، عَنْ مُحَمَّدِ بْنِ زِيَادٍ، عَنْ أَبِي أُمَامَةَ، قَالَ أَمَرَنَا نَبِيُّنَا ـ صلى الله عليه وسلم ـ أَنْ نُفْشِيَ السَّلاَمَ ‏.‏",
+        "heading": "باب إِفْشَاءِ السَّلاَمِ"
+      },
+      "english": {
+        "hadith": "\"Our Prophet(ﷺ) commanded us to spread (the greeting of) peace.\"",
+        "heading": "Chapter: Spreading (the Greeting of) Peace",
+        "narrator": "It was narrated that Abu Umamah said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3693",
+      "inBookRef": "Book 33, Hadith 37",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48994,
+      "hadithNumber": "3694",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا مُحَمَّدُ بْنُ فُضَيْلٍ، عَنْ عَطَاءِ بْنِ السَّائِبِ، عَنْ أَبِيهِ، عَنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ اعْبُدُوا الرَّحْمَنَ وَأَفْشُوا السَّلاَمَ ‏\"‏ ‏.‏",
+        "heading": "باب إِفْشَاءِ السَّلاَمِ"
+      },
+      "english": {
+        "hadith": "\"Worship the Most Merciful and spread (the greeting of) peace.'\"",
+        "heading": "Chapter: Spreading (the Greeting of) Peace",
+        "narrator": "It was narrated from Abdullah bin 'Amr that the Messenger of Allah(ﷺ) said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3694",
+      "inBookRef": "Book 33, Hadith 38",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48995,
+      "hadithNumber": "3695",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ نُمَيْرٍ، حَدَّثَنَا عُبَيْدُ اللَّهِ بْنُ عُمَرَ، حَدَّثَنَا سَعِيدُ بْنُ أَبِي سَعِيدٍ الْمَقْبُرِيُّ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَجُلاً، دَخَلَ الْمَسْجِدَ وَرَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ جَالِسٌ فِي نَاحِيَةِ الْمَسْجِدِ فَصَلَّى ثُمَّ جَاءَ فَسَلَّمَ فَقَالَ ‏ \"‏ وَعَلَيْكَ السَّلاَمُ ‏\"‏ ‏.‏",
+        "heading": "باب رَدِّ السَّلاَمِ"
+      },
+      "english": {
+        "hadith": "\"a man entered the masjid, and the Messenger of Allah(ﷺ) was sitting in a corner of the mosque. He prayed, then he came and greeted him with Salam(peace), and he said: 'Wa 'alaikassalm.\"",
+        "heading": "Chapter: Returning (the greeting of) peace",
+        "narrator": "It was narrated from Abu Hurairah that:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3695",
+      "inBookRef": "Book 33, Hadith 39",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48996,
+      "hadithNumber": "3696",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَبْدُ الرَّحِيمِ بْنُ سُلَيْمَانَ، عَنْ زَكَرِيَّا، عَنِ الشَّعْبِيِّ، عَنْ أَبِي سَلَمَةَ، أَنَّ عَائِشَةَ، حَدَّثَتْهُ أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ لَهَا ‏ \"‏ إِنَّ جِبْرَائِيلَ يَقْرَأُ عَلَيْكِ السَّلاَمَ ‏\"‏ ‏.‏ قَالَتْ وَعَلَيْهِ السَّلاَمُ وَرَحْمَةُ اللَّهِ ‏.‏",
+        "heading": "باب رَدِّ السَّلاَمِ"
+      },
+      "english": {
+        "hadith": "\"Jibrail send (greetings of) Salam to you.\" She said: \"Wa 'alahisalam wa rahmatullah (and upon him be peace and mercy of Allah).\"",
+        "heading": "Chapter: Returning (the greeting of) peace",
+        "narrator": "It was narrated from Abu Salamah that 'Aishah told him that the Messenger of Allah(ﷺ) said to her:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3696",
+      "inBookRef": "Book 33, Hadith 40",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48997,
+      "hadithNumber": "3697",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرٍ، حَدَّثَنَا عَبْدَةُ بْنُ سُلَيْمَانَ، وَمُحَمَّدُ بْنُ بِشْرٍ، عَنْ سَعِيدٍ، عَنْ قَتَادَةَ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِذَا سَلَّمَ عَلَيْكُمْ أَحَدٌ مِنْ أَهْلِ الْكِتَابِ فَقُولُوا وَعَلَيْكُمْ ‏\"‏ ‏.‏",
+        "heading": "باب رَدِّ السَّلاَمِ عَلَى أَهْلِ الذِّمَّةِ"
+      },
+      "english": {
+        "hadith": "\"When any of the People of the Book greets you with Salam (peace), then say, Wa 'alaikum(and also upon you).\"",
+        "heading": "Chapter: Returning (the greeting of) peace to Ahludh-Dhimmah(Non Muslim living under the protectio",
+        "narrator": "It was narrated that Anas bin Malik said \"the Messenger of Allah(ﷺ) said\":"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3697",
+      "inBookRef": "Book 33, Hadith 41",
+      "gradeArabic": ""
+    },
+    {
+      "id": 48998,
+      "hadithNumber": "3698",
+      "chapterId": "33",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرٍ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، عَنِ الأَعْمَشِ، عَنْ مُسْلِمٍ، عَنْ مَسْرُوقٍ، عَنْ عَائِشَةَ، أَنَّهُ أَتَى النَّبِيَّ ـ صلى الله عليه وسلم ـ نَاسٌ مِنَ الْيَهُودِ فَقَالُوا السَّامُ عَلَيْكَ يَا أَبَا الْقَاسِمِ ‏.‏ فَقَالَ ‏\"‏ وَعَلَيْكُمْ ‏\"‏ ‏.‏",
+        "heading": "باب رَدِّ السَّلاَمِ عَلَى أَهْلِ الذِّمَّةِ"
+      },
+      "english": {
+        "hadith": "\"Assam o alaika (death be upon you), O Abul-Qasim!\" He said: \"Wa 'alayikum (and also upon you).\"",
+        "heading": "Chapter: Returning (the greeting of) peace to Ahludh-Dhimmah(Non Muslim living under the protectio",
+        "narrator": "It was narrated from Aishah that some of the Jews came to the Prophet(ﷺ) and said:"
+      },
+      "chapter": {
+        "number": "33",
+        "arabic": "كتاب الأدب",
+        "english": "Etiquette"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 3698",
+      "inBookRef": "Book 33, Hadith 42",
+      "gradeArabic": ""
+    }
+  ]
+}

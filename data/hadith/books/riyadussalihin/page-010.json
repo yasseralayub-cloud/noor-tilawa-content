@@ -1,0 +1,1265 @@
+{
+  "book": {
+    "slug": "riyadussalihin",
+    "name": "Riyad as-Salihin",
+    "arabicName": "رياض الصالحين",
+    "languagePair": "arabic_english",
+    "hadithCount": 1896
+  },
+  "page": 10,
+  "perPage": 50,
+  "total": 1896,
+  "totalPages": 38,
+  "hadiths": [
+    {
+      "id": 451,
+      "hadithNumber": "451",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أنس، رضي الله عنه ، قال‏:‏ قال رسول الله، صلى الله عليه وسلم، لأبي بن كعب، رضي الله عنه ‏:‏‏ \"‏إن الله عز وجل أمرني أن أقرأ عليك‏:‏ لم يكن الذين كفرو‏\"‏ قال‏:‏ وسماني‏؟‏ قال‏:‏ “نعم” فبكى أبي‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏\n‏(‏‏(‏وفي رواية‏:‏ فجعل أبي يبكى‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل البكاء من خشية الله تعالى و شوقا اليه"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said to Ubayy bin Ka'b (May Allah be pleased with him), \"Allah (SWT) has ordered me to recite to you Surat-Al-Baiyyinah (98): 'Those who disbelieve ...\"\nUbayy (May Allah be pleased with him) asked, \"Did He name me?\" Messenger of Allah (ﷺ) replied in the affirmative. Whereupon Ubayy (May Allah be pleased with him) began to weep.\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Excellence of Weeping out of Fear from Allah (swt)",
+        "narrator": "Anas (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 451",
+      "inBookRef": "Introduction, Hadith 451",
+      "gradeArabic": ""
+    },
+    {
+      "id": 452,
+      "hadithNumber": "452",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه قال‏:‏ قال أبو بكر لعمر، رضي الله عنهما، بعد وفاة رسول الله، صلى الله عليه وسلم‏:‏ انطلق بنا إلى أم أيمن ، رضي الله عنها، نزورها كما كان يزورها ، فلما انتهينا إليها بكت، فقالا‏:‏ ما يبكيك‏؟‏ أما تعلمين أن ما عند الله تعالى خير لرسول الله، صلى الله عليه وسلم قالت‏:‏ إنى لا أبكي ، أني لا أعلم أن ما عند الله خير لرسول الله صلى الله عليه وسلم ، ولكنى أبكي أن الوحي قد انقطع من السماء، فهيجتهما على البكاء، فجعلا يبكيان معها‏.‏ ‏(‏‏(‏رواه مسلم وقد سبق في باب زيارة أهل الخير‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل البكاء من خشية الله تعالى و شوقا اليه"
+      },
+      "english": {
+        "hadith": "After the death of Messenger of Allah (ﷺ), Abu Bakr said to 'Umar (May Allah be pleased with them): \"Let us visit Umm Aiman (May Allah be pleased with him) as Messenger of Allah (ﷺ) used to visit her.\" As we came to her, she wept. They (Abu Bakr and 'Umar (May Allah be pleased with them) said to her, \"What makes you weep? Do you not know that what Allah has in store for His Messenger (ﷺ) is better than (this worldly life)?\" She said, \"I weep not because I am ignorant of the fact that what is in store for Messenger of Allah (ﷺ) (in the Hereafter) is better than this world, but I weep because the Revelation has ceased to come.\" This reply moved both of them to tears and they began to weep along with her.\n[Muslim].",
+        "heading": "Chapter: Excellence of Weeping out of Fear from Allah (swt)",
+        "narrator": "Anas bin Malik (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 452",
+      "inBookRef": "Introduction, Hadith 452",
+      "gradeArabic": ""
+    },
+    {
+      "id": 453,
+      "hadithNumber": "453",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن عمر، رضي الله عنهما، قال‏:‏ لما اشتد برسول الله صلى الله عليه وسلم، وجعه، قيل له في الصلاة، فقال‏:‏ مروا أبا بكر فليصل بالناس‏\"‏ فقالت عائشة، رضي الله عنها ‏:‏ إن أبا بكر رجل رقيق، إذا قرأ القرآن غلبه البكاء، فقال ‏:‏ ‏\"‏مروه فليصل‏\"‏‏.‏\nوفي رواية عن عائشة، رضي الله عنها، قالت‏:‏ قلت‏:‏ إن أبا بكر إذا قام مقامك لم يسمع الناس من البكاء‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب فضل البكاء من خشية الله تعالى و شوقا اليه"
+      },
+      "english": {
+        "hadith": "When the illness of Messenger of Allah (ﷺ) became serious, he was asked about the leading of Salat and he said, \"Ask Abu Bakr to lead Salat.\" Whereupon, 'Aishah (May Allah be pleased with her) said; \"Abu Bakr is very tender hearted. He is bound to be overcome by weeping when he recites the Qur'an.\" Messenger of Allah (ﷺ) repeated, \"Ask him (Abu Bakr) to lead Salat\".\nIn another narration: 'Aishah (May Allah be pleased with her) said: \"When Abu Bakr stands in your place, he will not be able to recite the Noble Qur'an to the people on account of weeping.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Excellence of Weeping out of Fear from Allah (swt)",
+        "narrator": "Ibn 'Umar (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 453",
+      "inBookRef": "Introduction, Hadith 453",
+      "gradeArabic": ""
+    },
+    {
+      "id": 454,
+      "hadithNumber": "454",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن إبراهيم بن عبد الرحمن بن عوف أن عبد الرحمن بن عوف، رضي الله عنه ، أتي بطعام وكان صائما، فقال‏:‏ قتل مصعب بن عمير رضي الله عنه، وهو خير مني، فلم يوجد له ما يكفن به إلا بردة إن غطى بها رأسه بدت رجلاه، وإن غطى بها رجلاه بدا رأسه، ثم بسط لنا من الدنيا ما بسط -أو قال‏:‏ أعطينا من الدنيا ما أعطينا -قد خشينا أن تكون حسناتنا عجلت لنا‏.‏ ثم جعل يبكي حتى ترك الطعام‏.‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل البكاء من خشية الله تعالى و شوقا اليه"
+      },
+      "english": {
+        "hadith": "Food was brought to 'Abdur-Rahman bin 'Auf (May Allah be pleased with him) when he was observing Saum (fast) and he said: \"Mus'ab bin 'Umair (May Allah be pleased with him) was martyred and he was better than me, but only one sheet was available to shroud him. It was so small that when his head was covered; his feet remained uncovered and if his feet were covered, his head remained uncovered. Then the bounties of this world have been bestowed upon us generously. I am afraid that the reward of our good deeds have been awarded to us in this world.\" On this he began to sob and left the food untouched.\n[Al- Bukhari].",
+        "heading": "Chapter: Excellence of Weeping out of Fear from Allah (swt)",
+        "narrator": "Ibrahim bin 'Abdur-Rahman bin 'Auf reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 454",
+      "inBookRef": "Introduction, Hadith 454",
+      "gradeArabic": ""
+    },
+    {
+      "id": 455,
+      "hadithNumber": "455",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي أمامة صدي بن عجلان الباهلي، رضي الله عنه ، عن النبي صلى الله عليه وسلم قال‏:‏ ‏ \"‏ليس شئ أحب إلى الله تعالى من قطرتين وأثرين‏:‏ قطرة دموع من خشية الله، وقطرة دم تهراق في سبيل الله، وأما الأثران‏:‏ فأثر في سبيل الله تعالى، وأثر في فريضة من فرائض الله تعالى‏\"‏ ‏(‏‏(‏رواه الترمذي‏.‏وقال حديث حسن‏)‏‏)‏‏.‏ حديث العرباض بن سارية، رضي الله عنه ، قال‏:‏ وعظنا رسول الله صلى الله عليه وسلم، موعظة وجلت منها القلوب، وذرفت منها العيون‏",
+        "heading": "- باب فضل البكاء من خشية الله تعالى و شوقا اليه"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said: \"Nothing is dearer to Allah than two drops and two marks: A drop of tears shed out of fear of Allah and a drop of blood shed in Allah's way. Regarding the two marks, they are: Marks left in the Cause of Allah and a mark left in observing one of the obligatory act of worship of Allah, the Exalted\".\n[At-Tirmidhi, who classified it as Hadith Hasan].\nAl-'Irbad bin Sariyah (May Allah be pleased with him) reported: One day Messenger of Allah (ﷺ) delivered us a very eloquent Khutbah on account of which eyes shed tears and hearts became softened.\n[Abu Dawud and At- Tirmidhi].",
+        "heading": "Chapter: Excellence of Weeping out of Fear from Allah (swt)",
+        "narrator": "Abu Umamah Sudaiy bin 'Ajlan Al-Bahili (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 455",
+      "inBookRef": "Introduction, Hadith 455",
+      "gradeArabic": ""
+    },
+    {
+      "id": 456,
+      "hadithNumber": "456",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "عن عمرو بن عوف الأنصاري، رضي الله عنه، أن رسول الله صلى الله عليه وسلم، بعث أبا عبيدة بن الجراح، رضي الله عنه ، إلى البحرين يأتي بجزيتها، فقدم بمال من البحرين ، فسمعت الأنصار بقدوم أبو عبيدة، فوافوا صلاة الفجر مع رسول الله ، صلى الله عليه وسلم فلما صلى رسول الله صلى الله عليه وسلم، انصرف فتعرضوا له ، فتبسم رسول الله، صلى الله عليه وسلم حين رآهم، ثم قال‏:‏ “أظنكم سمعتم أن أبا عبيدة قدم بشئ من البحرين‏؟‏” فقالوا‏:‏ أجل يا رسول الله فقال‏:‏ “أبشروا وأملوا ما يسركم ، فوالله ما الفقر أخشى عليكم، ولكني أخشى أن تبسط الدنيا عليكم كما بسطت على من كان قبلكم، فتنافسوها كما تنافسوها ، فتهلككم كما أهلكتهم” ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب فضل الزهد في الدنيا و الحث على التقلل منها و فضل الفقر"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) sent Abu 'Ubaidah bin Al-Jarrah (May Allah be pleased with him) to Bahrain to collect (Jizyah). So he returned from Bahrain with wealth. The Ansar got news of it and joined with the Prophet (ﷺ) in the Fajr prayer. When the Prophet (ﷺ) concluded the prayer, they stood in his way. When he saw them, he smiled and said, \"I think you have heard about the arrival of Abu 'Ubaidah with something from Bahrain\". They said, \"Yes! O Messenger of Allah!\". He (ﷺ) said, \"Rejoice and hope for that which will please you. By Allah, it is not poverty that I fear for you, but I fear that this world will be opened up with its wealth for you as it was opened to those before you; and you vie with one another over it as they did and eventually it will ruin you as it ruined them\".\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Excellence of Leading an Ascetic Life, and Virtues of Simple Life",
+        "narrator": "'Amr bin 'Auf Al-Ansari (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 456",
+      "inBookRef": "Introduction, Hadith 456",
+      "gradeArabic": ""
+    },
+    {
+      "id": 457,
+      "hadithNumber": "457",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي سعيد الخدري، رضي الله عنه ، قال ‏:‏ جلس رسول الله صلى الله عليه وسلم، على المنبر، وجلسنا حوله، فقال‏:‏ ‏\"‏إن مما أخاف عليكم من بعدي ما يفتح عليكم من زهرة الدنيا وزينتها” ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب فضل الزهد في الدنيا و الحث على التقلل منها و فضل الفقر"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) sat on the pulpit and we sat around him. He said: \"What I am concerned most is the flourishment and the beauty of this world will be available to you\".\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Excellence of Leading an Ascetic Life, and Virtues of Simple Life",
+        "narrator": "Abu Sa'id Al-Khudri (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 457",
+      "inBookRef": "Introduction, Hadith 457",
+      "gradeArabic": ""
+    },
+    {
+      "id": 458,
+      "hadithNumber": "458",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه أن رسول الله، صلى الله عليه وسلم، قال‏:‏ ‏ \"‏إن الدنيا حلوة خضرة وإن الله تعالى مستخلفكم فيها، فينظر كيف تعملون، فاتقوا الدنيا واتقوا النساء‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل الزهد في الدنيا و الحث على التقلل منها و فضل الفقر"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said: \"The world is sweet and green (alluring); and verily, Allah is making you to succeed each other, generations after generations in it in order to see how you act. So beware of this world and beware of women\".\n[Muslim].",
+        "heading": "Chapter: Excellence of Leading an Ascetic Life, and Virtues of Simple Life",
+        "narrator": "Abu Sa'id Al-Khudri (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 458",
+      "inBookRef": "Introduction, Hadith 458",
+      "gradeArabic": ""
+    },
+    {
+      "id": 459,
+      "hadithNumber": "459",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أنس ، رضي الله عنه، أن النبي، صلى الله عليه وسلم، قال‏:‏”اللهم لا عيش إلا عيش الآخرة‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏.‏",
+        "heading": "- باب فضل الزهد في الدنيا و الحث على التقلل منها و فضل الفقر"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said: \"O Allah, there is no true life but the life of the Hereafter\".\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Excellence of Leading an Ascetic Life, and Virtues of Simple Life",
+        "narrator": "Anas (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 459",
+      "inBookRef": "Introduction, Hadith 459",
+      "gradeArabic": ""
+    },
+    {
+      "id": 460,
+      "hadithNumber": "460",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه عن رسول الله ، صلى الله عليه وسلم قال‏:‏ “يتبع الميت ثلاثة‏:‏ أهله وماله وعمله‏:‏ فيرجع اثنان ويبقى واحد‏:‏ يرجع أهله وماله ويبقى عمله‏\"‏‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏ ‏‏‏.‏",
+        "heading": "- باب فضل الزهد في الدنيا و الحث على التقلل منها و فضل الفقر"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said: \"Three (things) follow a dead person: Members of his family, his property and his deeds. Two of them return; and one remains with him. The people and his wealth return; his deeds remain with him\".\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Excellence of Leading an Ascetic Life, and Virtues of Simple Life",
+        "narrator": "Anas (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 460",
+      "inBookRef": "Introduction, Hadith 460",
+      "gradeArabic": ""
+    },
+    {
+      "id": 461,
+      "hadithNumber": "461",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه قال‏:‏ قال رسول الله، صلى الله عليه وسلم ‏:‏ “يؤتى بأنعم أهل الدنيا من أهل النار يوم القيامة، فيصبغ في النار صبغة، ثم يقال‏:‏ يا ابن آدم هل رأيت خيراً قط‏؟‏ هل مر بك نعيم قط‏؟‏ فيقول‏:‏ لا والله يا رب‏.‏ ويؤتى بأشد الناس بؤساً في الدنياً من أهل الجنة، فيصبغ صبغة في الجنة، فيقال له‏:‏ يا ابن آدم هل رأيت بؤساً قط‏؟‏ هل مربك شدة قط‏؟‏ فيقول‏:‏ لا، والله، ما مر بى بؤس قط، ولا رأيت شدة قط‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل الزهد في الدنيا و الحث على التقلل منها و فضل الفقر"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"Among the inmates of Hell, a person who had led the most luxurious life in this world will be brought up on the Day of Resurrection and dipped in the Fire and will be asked: 'O son of Adam! Did you ever experience any comfort? Did you happen to get any luxury?' He will reply: 'By Allah, no, my Rubb.' And then one of the people of Jannah who had experienced extreme misery in the life of this world will be dipped in Jannah. Then he will be asked: 'O son of Adam! Did you ever experience any misery? Did you ever encounter difficulty?' He will say: \"By Allah, no my Rubb, I neither experienced misery nor passed through hardship\".\n[Muslim].",
+        "heading": "Chapter: Excellence of Leading an Ascetic Life, and Virtues of Simple Life",
+        "narrator": "Anas bin Malik (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 461",
+      "inBookRef": "Introduction, Hadith 461",
+      "gradeArabic": ""
+    },
+    {
+      "id": 462,
+      "hadithNumber": "462",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن المستورد بن شداد رضي الله عنه ، قال‏:‏ قال رسول الله، صلى الله عليه وسلم‏:‏”ما الدنيا في الآخرة، إلا مثل ما يجعل أحدكم أصبعه في اليم، فلينظر بم يرجع‏؟‏‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل الزهد في الدنيا و الحث على التقلل منها و فضل الفقر"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"This world (i.e., its pleasures and duration) in comparison with the Hereafter is (similar to the amount of water) one gets when he puts his finger in the sea. Let him then see what it returns with\".\n[Muslim].",
+        "heading": "Chapter: Excellence of Leading an Ascetic Life, and Virtues of Simple Life",
+        "narrator": "Al-Mustaurad bin Shaddad (May allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 462",
+      "inBookRef": "Introduction, Hadith 462",
+      "gradeArabic": ""
+    },
+    {
+      "id": 463,
+      "hadithNumber": "463",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن جابر، رضي الله عنه أن رسول الله، صلى الله عليه وسلم، مر بالسوق والناس كنفتيه، فمر بجدى أسك ميت، فتناوله، فأخذ بأذنيه، ثم قال‏:‏ ‏\"‏أيكم يحب أن يكون هذا له بدرهم‏؟‏ ‏\"‏ فقالوا‏:‏ ما نحب أنه لنا بشئ ومانصنع به‏؟‏ ثم قال‏:‏ “أتحبون أنه لكم‏؟‏ قالوا‏:‏ والله لو كان حياً كان عيباً؛ أنه أسك‏.‏ فكيف وهو ميت _‏!‏ فقال‏:‏ ‏\"‏فوالله للدنيا أهون على الله من هذا عليكم‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏\n('‏قوله‏:‏ ‏ ‏كنفتيه‏ ‏ أي‏:‏ على جانبيه‏.‏ و‏ ‏ الأسك‏ ‏ الصغير الأذن‏.‏')",
+        "heading": "- باب فضل الزهد في الدنيا و الحث على التقلل منها و فضل الفقر"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) was passing through the bazaar with his Companions on his both sides, when he saw a dead skinny lamb. He held its ear and said, \"Who of you would like to have it for a dirham\". They replied, \"We do not like to get it for nothing, and what shall we do with it?\". Then he (ﷺ) asked, \"Would you like to have it for nothing?\". They replied, \"Had it been alive, it would have been defective because it is skinny; but when dead it is of no use\". Messenger of Allah (ﷺ) said, \"Truly, the world is more contemptible to Allah than this (the dead lamb) is to you\".\n[Muslim].",
+        "heading": "Chapter: Excellence of Leading an Ascetic Life, and Virtues of Simple Life",
+        "narrator": "Jabir bin 'Abdullah (May allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 463",
+      "inBookRef": "Introduction, Hadith 463",
+      "gradeArabic": ""
+    },
+    {
+      "id": 464,
+      "hadithNumber": "464",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي ذر رضي الله عنه ، قال كنت أمشى مع النبي صلى الله عليه وسلم في حرة بالمدينة ، فاستقبلنا أحد فقال‏:‏ ‏\"‏يا أبا ذر‏\"‏ قلت‏:‏ لبيك يا رسول الله‏.‏ فقال‏:‏ ‏\"‏ما يسرني أن عندي مثل أحد هذا ذهبا تمضى علي ثلاثة أيام وعندي منه دينار، إلا شئ أرصده لدين، إلا أن أقول له به في عباد الله هكذا، وهكذا وهكذا‏\"‏ عن يمينه وعن شماله ومن خلفه، ثم سار فقال‏:‏ ‏\"‏إن الأكثرين هم الأقلون يوم القيامة إلا من قال بالمال هكذا وهكذا وهكذا‏\"‏ عن يمينه وعن شماله ومن خلفه‏\"‏ وقليل ما هم‏\"‏ ثم قال لى ‏\"‏مكانك لا تبرح حتى آتيك‏\"‏ ثم انطلق في سواد الليل حتى توارى، فسمعت صوتا قد ارتفع ، فتخوفت أن يكون أحد عرض للنبى، صلى الله عليه وسلم، فأردت أن آتيه فذكرت قوله‏:‏ ‏\"‏لا تبرح حتى آتيك‏\"‏ فلم أبرح حتى أتانى، فقلت ‏:‏ لقد سمعت صوتاً تخوفت منه، فذكرت له، فقال‏:‏ ‏\"‏وهل سمعته‏؟‏‏\"‏ قلت‏:‏ نعم، قال‏:‏ ‏\"‏ذاك جبريل أتانى فقال‏:‏ من مات من أمتك لا يشرك بالله شيئاً دخل الجنة، قلت‏:‏ وإن زنى وإن سرق‏؟‏ قال‏:‏ وإن زنى وإن سرق‏\"‏ ‏(‏‏(‏متفق عليه وهذا لفظ البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل الزهد في الدنيا و الحث على التقلل منها و فضل الفقر"
+      },
+      "english": {
+        "hadith": "I was walking with the Prophet on the stony ground in Al-Madinah in the afternoon when Uhud Mount came into sight. Messenger of Allah (ﷺ) said, \"O Abu Dharr!\" I said, \"O Messenger of Allah, here I am responding to you\". He said, \"If I had as much gold as the weight of Uhud, it would not please me to have a single dinar out of it with me after the passage of three days, but I would hold back something for the repayment of a debt. I would distribute it among the slaves of Allah like this and like this and like this.\" And he (ﷺ) pointed in front of him, and on his right side and on his left side. We then walked a little further and he (ﷺ) said: \"The rich would be poor on the Day of Resurrection, except he who spent like this and like this and like this,\". and he pointed as he did the first time. \"But such persons are few\". Then he said, \"Stay where you are till I come back to you\". He (the Prophet (ﷺ)) walked ahead a little further in the darkness of the night and disappeared from my sight. I heard a loud voice. I said (to myself): \"The Messenger of Allah might have met (mishap or an enemy)\". I wished I could go after him but I remembered his commanding me to stay till he came back. So I waited for him; and when he came, I made mention of what I had heard. He asked, \"Did you hear it?\". I said, \"Yes\". Then he said, \"It was Jibril (Gabriel), who came to me and said: 'He who dies among your Ummah without having associated anything with Allah (in worship) will enter Jannah.' I said: 'Even if he committed illicit sexual intercourse or steals?' He (Jibril) said: 'Even if he has committed illicit sexual intercourse or steals\".\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Excellence of Leading an Ascetic Life, and Virtues of Simple Life",
+        "narrator": "Abu Dharr (May allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 464",
+      "inBookRef": "Introduction, Hadith 464",
+      "gradeArabic": ""
+    },
+    {
+      "id": 465,
+      "hadithNumber": "465",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه، عن رسول الله صلى الله عليه وسلم قال‏:‏ ‏ \"‏لو كان لي مثل أحد ذهباً، لسرنى أن لا تمر على ثلاث ليال وعندي منه شئ إلا شئ أرصده لدين‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏",
+        "heading": "- باب فضل الزهد في الدنيا و الحث على التقلل منها و فضل الفقر"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said: \"If I had gold equal to Mount Uhud (in weight), it would not please me to pass three nights and I have a thing of it left with me, except what I retain for repayment of a debt\".\n[Al- Bukhari and Muslim].",
+        "heading": "Chapter: Excellence of Leading an Ascetic Life, and Virtues of Simple Life",
+        "narrator": "Abu Hurairah (May allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 465",
+      "inBookRef": "Introduction, Hadith 465",
+      "gradeArabic": ""
+    },
+    {
+      "id": 466,
+      "hadithNumber": "466",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه قال‏:‏ قال رسول الله صلى الله عليه وسلم انظروا إلى من هو أسفل منكم ولا تنظروا إلى من هو فوقكم فهو أجدر أن لا تزدروا نعمة الله عليكم‏\"‏ ‏(‏‏(‏متفق عليه وهذا لفظ مسلم‏)‏‏)‏‏.‏ وفي رواية البخاري‏:‏ ‏\"‏إذا نظر أحدكم إلى من فضل عليه في المال والخلق، فلينظر إلى من هو أسفل منه‏\"‏‏.‏\nوفي رواية البخاري‏:‏ ‏\"‏إذا نظر أحدكم إلى من فضل عليه في المال والخلق، فلينظر إلى من هو أسفل منه‏\"‏‏.‏",
+        "heading": "- باب فضل الزهد في الدنيا و الحث على التقلل منها و فضل الفقر"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"Look at those who are inferior to you and do not look at those who are superior to you, for this will keep you from belittling Allah's favour to you.\"\nThis is the wording in Sahih Muslim.\n[Al-Bukhari and Muslim].\nThe narration in Al-Bukhari is: Messenger of Allah (ﷺ) said: \"When one of you looks at someone who is superior to him in property and appearance, he should look at someone who is inferior to him\".",
+        "heading": "Chapter: Excellence of Leading an Ascetic Life, and Virtues of Simple Life",
+        "narrator": "Abu Hurairah (May allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 466",
+      "inBookRef": "Introduction, Hadith 466",
+      "gradeArabic": ""
+    },
+    {
+      "id": 467,
+      "hadithNumber": "467",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه عن النبي صلى الله عليه وسلم، قال‏:‏ “تعس عبد الدينار والدرهم والقطيفة والخميصة؛ إن أعطى رضي؛ وإن لم يعط لم يرض‏\"‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل الزهد في الدنيا و الحث على التقلل منها و فضل الفقر"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"May he be miserable, the worshipper of the dinar and dirham, and the worshipper of the striped silk cloak. If he is given anything, he is satisfied; but if not, he is unsatisfied\".\n[Al-Bukhari]",
+        "heading": "Chapter: Excellence of Leading an Ascetic Life, and Virtues of Simple Life",
+        "narrator": "Abu Hurairah (May allah be pleased with ihm) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 467",
+      "inBookRef": "Introduction, Hadith 467",
+      "gradeArabic": ""
+    },
+    {
+      "id": 468,
+      "hadithNumber": "468",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه، رضي الله عنه، قال‏:‏ لقد رأيت سبعين من أهل الصفة، ما منهم رجل عليه رداء، إما إزار وأما كساء، قد ربطوا في أعناقهم، فمنها ما يبلغ نصف الساقين، ومنها ما يبلغ الكعبين، فيجمعه بيده كراهية أن ترى عورته” ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل الزهد في الدنيا و الحث على التقلل منها و فضل الفقر"
+      },
+      "english": {
+        "hadith": "I saw seventy of the people of the Suffah and none of them had a cloak. They had either a lower garment or a blanket which they suspended from their necks. Some (cloaks) reached halfway down to the legs and some to the ankles; and the man would manage to keep it in his hand to avoid exposing his private parts.\n[Al- Bukhari].",
+        "heading": "Chapter: Excellence of Leading an Ascetic Life, and Virtues of Simple Life",
+        "narrator": "Abu Hurairah (May allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 468",
+      "inBookRef": "Introduction, Hadith 468",
+      "gradeArabic": ""
+    },
+    {
+      "id": 469,
+      "hadithNumber": "469",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏ \"‏الدنيا سجن المؤمن وجنة الكافر‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل الزهد في الدنيا و الحث على التقلل منها و فضل الفقر"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said: \"The world is the believer's prison and the infidel's Jannah\".\n[Muslim].",
+        "heading": "Chapter: Excellence of Leading an Ascetic Life, and Virtues of Simple Life",
+        "narrator": "Abu Hurairah (May allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 469",
+      "inBookRef": "Introduction, Hadith 469",
+      "gradeArabic": ""
+    },
+    {
+      "id": 470,
+      "hadithNumber": "470",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن عمر، رضي الله عنهما، قال‏:‏ أخذ رسول الله صلى الله عليه وسلم بمنكبي، فقال‏:‏ ‏ \"‏كن في الدنيا كأنك غريب، أو عابر سبيل‏\"‏‏.‏ وكان ابن عمر، رضي الله عنهما، يقول‏:‏ إذا أمسيت، فلا تنتظر الصباح، وإذا أصبحت لا تنتظر المساء، وخذ من صحتك لمرضك ومن حياتك لموتك‏.‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل الزهد في الدنيا و الحث على التقلل منها و فضل الفقر"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) took hold of my shoulders and said, \"Be in the world like a stranger or a wayfarer\".\nIbn 'Umar (May Allah be pleased with them) used to say: \"When you survive till the evening, do not expect to live until the morning; and when you survive until the morning, do not expect to live until the evening; (do good deeds) when you are in good health before you fall sick, and (do good deeds) as long as you are alive before death strikes\".\n[Al- Bukhari].",
+        "heading": "Chapter: Excellence of Leading an Ascetic Life, and Virtues of Simple Life",
+        "narrator": "'Abdullah bin 'Umar (May allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 470",
+      "inBookRef": "Introduction, Hadith 470",
+      "gradeArabic": ""
+    },
+    {
+      "id": 471,
+      "hadithNumber": "471",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي العباس سهل بن سعد الساعدى، رضي الله عنه، قال‏:‏ جاء رجل إلى النبي صلى الله عليه وسلم فقال‏:‏ يا رسول الله دلني على عمل إذا عملته أحبني الله، واحبني الناس، فقال‏:‏ “ازهد في الدنيا يحبك الله، وازهد فيما عند الناس يحبك الناس” ‏(‏‏(‏حديث حسن رواه ابن ماجه وغيره بأسانيد حسنة‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل الزهد في الدنيا و الحث على التقلل منها و فضل الفقر"
+      },
+      "english": {
+        "hadith": "A man came to the Prophet (ﷺ) and said, \"O Messenger of Allah, guide me to such an action which, if I do Allah will love me and the people will also love me.\" He (ﷺ) said, \"Have no desire for this world, Allah will love you; and have no desire for what people possess, and the people will love you.\"\n[Ibn Majah, Hadith Hasan].",
+        "heading": "Chapter: Excellence of Leading an Ascetic Life, and Virtues of Simple Life",
+        "narrator": "Sahl bin Sa'd As-Sa'idi (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 471",
+      "inBookRef": "Introduction, Hadith 471",
+      "gradeArabic": ""
+    },
+    {
+      "id": 472,
+      "hadithNumber": "472",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن النعمان بن بشير، رضي الله عنهما، قال‏:‏ ذكر عمر ابن الخطاب، رضي الله عنه، ما أصاب الناس من الدنيا، فقال‏:‏ لقد رأيت رسول الله، صلى الله عليه وسلم، يظل اليوم يتلوى ما يجد من الدقل ما يملأ به بطنه‏.‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏\n‏الدقل‏ ‏ بفتح الدال المهملة والقاف‏:‏ ردئ التمر‏.‏",
+        "heading": "- باب فضل الزهد في الدنيا و الحث على التقلل منها و فضل الفقر"
+      },
+      "english": {
+        "hadith": "'Umar bin Al-Khattab (May Allah be pleased with him) spoke at length regarding the worldly prosperity that people had achieved and said: \"I saw that the Messenger of Allah (ﷺ) would pass his days in hunger and could not get even degraded dates to fill his stomach\".\n[Muslim].",
+        "heading": "Chapter: Excellence of Leading an Ascetic Life, and Virtues of Simple Life",
+        "narrator": "An-Nu'man bin Bashir (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 472",
+      "inBookRef": "Introduction, Hadith 472",
+      "gradeArabic": ""
+    },
+    {
+      "id": 473,
+      "hadithNumber": "473",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عائشة، رضي الله عنها، قالت‏:‏ توفي رسول الله صلى الله عليه وسلم وما في بيتي من شئ يأكله ذو كبد إلا شطر شعير في رف لي، فاكلت منه حتى طال علي، فكلته ففنى، ‏(‏‏(‏متفق عليه‏)‏‏)‏‏\n‏شطر شعير\" شئ من شعير، كذا فسره الترمذي‏.‏",
+        "heading": "- باب فضل الزهد في الدنيا و الحث على التقلل منها و فضل الفقر"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) died when my house was void of any edible thing except for a small quantity of barley I had on a shelf and from which I kept eating it for a long time. Then when I measured what was left of it, it soon finished.\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Excellence of Leading an Ascetic Life, and Virtues of Simple Life",
+        "narrator": "'Aishah (May Allah be pleased with her) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 473",
+      "inBookRef": "Introduction, Hadith 473",
+      "gradeArabic": ""
+    },
+    {
+      "id": 474,
+      "hadithNumber": "474",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عمرو بن الحارث أخي الجويرية بنت الحارث أم المؤمنين، رضي الله عنهما، قال‏:‏ ما ترك رسول الله، صلى الله عليه وسلم، عند موته ديناراً ولا درهماً، ولا عبداً، ولا امة، ولا شيئا إلا بغلته البيضاء التى كان يركبها، وسلاحه، وأرضا جعلها لابن السبيل صدقة‏\"‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل الزهد في الدنيا و الحث على التقلل منها و فضل الفقر"
+      },
+      "english": {
+        "hadith": "(When he died) Messenger of Allah (ﷺ) left neither a dinar nor a dirham nor a male slave nor a female slave, nor anything else except his white riding mule, his weapons and his land which he had given in charity to wayfarers.\n[Al- Bukhari].",
+        "heading": "Chapter: Excellence of Leading an Ascetic Life, and Virtues of Simple Life",
+        "narrator": "'Amr bin Al-Harith (May Allah be pleased with him) the brother of Juwairiyah (May Allah be pleased with her), the Mother of believers) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 474",
+      "inBookRef": "Introduction, Hadith 474",
+      "gradeArabic": ""
+    },
+    {
+      "id": 475,
+      "hadithNumber": "475",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن خباب بن الأرت، رضي الله عنه، قال‏:‏ هاجرنا مع رسول الله صلى الله عليه وسلم نلتمس وجه الله تعالى؛ فوقع أجرنا على الله، فمنا من مات ولم يأكل من أجره شيئا، منهم مصعب بن عمير، رضي الله عنه، قتل يوم أحد، وترك نمرة، فكنا إذا غطينا بها رأسه، بدت رجلاه، وإذا غطينا به رجليه، بدا رأسه، فأمرنا رسول الله صلى الله عليه وسلم أن نغطى رأسه، ونجعل على رجليه شيئاً من الإذخر، ومنا من أينعت له ثمرته، فهو يهديها‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏\nالنمرة‏ ‏ ‏:‏ كساء ملون من صوف‏.‏ وقوله‏:‏ ‏ ‏أينعت‏ ‏ أي‏:‏ نضجت وأدركت‏.‏ وقوله ‏ ‏يهديها‏ ‏ وهو بفتح الياء وضم الدال وكسرها، لغتان؛ أي‏:‏ يقطفها ويجتنيها، وهذه استعارة لما فتح الله تعالى عليهم من الدنيا وتمكنوا فيها‏.‏",
+        "heading": "- باب فضل الزهد في الدنيا و الحث على التقلل منها و فضل الفقر"
+      },
+      "english": {
+        "hadith": "We emigrated with Messenger of Allah (ﷺ) seeking the pleasure of Allah and expecting our reward from Him. Some of us died without enjoying anything of it. Among them was Mus'ab bin 'Umair (May Allah be pleased with him), who was killed in the battle of Uhud, leaving only a small coloured sheet of wool (which we used as his shroud). When we covered his head with it, his feet were exposed, and when we covered his feet with it, his head was uncovered. So the Prophet (ﷺ) told us to cover his head and to put some Idhkhir (i.e., fragrant grass) over his feet. Others among us enjoy prosperity.\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Excellence of Leading an Ascetic Life, and Virtues of Simple Life",
+        "narrator": "Al-Khabbab bin Al-Aratt (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 475",
+      "inBookRef": "Introduction, Hadith 475",
+      "gradeArabic": ""
+    },
+    {
+      "id": 476,
+      "hadithNumber": "476",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن سهل بن سعد الساعدى، رضي الله عنه، قال‏:‏ قال رسول الله، صلى الله عليه وسلم ‏:‏ ‏ \"‏ لو كانت الدنيا تعدل عند الله جناح بعوضة ما سقى كافرا منها شربة ماء‏\"‏‏(‏‏(‏رواه الترمذي ‏.‏ وقال حديث حسن صحيح‏)‏‏)‏",
+        "heading": "- باب فضل الزهد في الدنيا و الحث على التقلل منها و فضل الفقر"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"Were this world worth a wing of mosquito, He would not have given a drink of water to an infidel.\"\n[At- Tirmidhi, who classified it as Hadith Hasan Sahih].",
+        "heading": "Chapter: Excellence of Leading an Ascetic Life, and Virtues of Simple Life",
+        "narrator": "Sahl bin Sa'd (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 476",
+      "inBookRef": "Introduction, Hadith 476",
+      "gradeArabic": ""
+    },
+    {
+      "id": 477,
+      "hadithNumber": "477",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هُرَيْرَة رضي اللَّه عنه ، قال ‏:‏ سمعتُ رسولَ اللَّه صَلّى اللهُ عَلَيْهِ وسَلَّم يقول ألا إن الدنيا ملعونة، ملعون ما فيها، إلا ذكر الله تعالى، وما والاه، وعالماً ومتعلماً‏\"‏‏.‏ ‏(‏‏(‏رواه الترمذي وقال‏:‏ حديث حسن‏)‏‏)‏‏.‏\n‏(‏‏(‏رواه الترمذي وقال‏:‏ حديث حسن‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل الزهد في الدنيا و الحث على التقلل منها و فضل الفقر"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"Verily! The world is accursed and what it contains is accursed, except remembrance of Allah and those who associate themselves with Allah; and a learned man, and a learning person.\"\n[At-Tirmidhi, who classified it as Hadith Hasan].",
+        "heading": "Chapter: Excellence of Leading an Ascetic Life, and Virtues of Simple Life",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 477",
+      "inBookRef": "Introduction, Hadith 477",
+      "gradeArabic": ""
+    },
+    {
+      "id": 478,
+      "hadithNumber": "478",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عَبْدِ اللَّه بنِ مسعودٍ ، رضي اللَّه عنه ، قال ‏:‏ قال رسول الله صلى الله عليه وسلم‏ \"‏ لا تتخذوا الضيعة فترغبوا في الدنيا‏\"‏‏.‏\n‏(‏‏(‏رواه الترمذي وقال ‏:‏ حديثٌ حسنٌ ‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل الزهد في الدنيا و الحث على التقلل منها و فضل الفقر"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said: \"Do not crave for property lest you should be absorbed in the desire of worldly life.\"\n[At- Tirmidhi, who classified it as Hadith Hasan].",
+        "heading": "Chapter: Excellence of Leading an Ascetic Life, and Virtues of Simple Life",
+        "narrator": "'Abdullah bin Mas'ud (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 478",
+      "inBookRef": "Introduction, Hadith 478",
+      "gradeArabic": ""
+    },
+    {
+      "id": 479,
+      "hadithNumber": "479",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عبد الله بن عمرو بن العاص، رضي الله عنهما، قال‏:‏ مر علينا رسول الله، صلى الله عليه وسلم ، ونحن نعالج خصاً لنا فقال‏:‏ ‏\"‏ ما هذا‏؟‏‏\"‏ فقلنا‏:‏ قد وهي، فنحن نصلحه، فقال‏:‏ ‏\"‏ ما أرى الأمر إلا أعجل من ذلك‏\"‏‏.‏\nرواه أبو داود، والترمذي بإسناد البخاري ومسلم، وقال الترمذي‏:‏ ‏(‏‏(‏حديث حسن صحيح‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل الزهد في الدنيا و الحث على التقلل منها و فضل الفقر"
+      },
+      "english": {
+        "hadith": "We were repairing our thatchy hut when Messenger of Allah (ﷺ) passed by and asked us, \"What are you doing?\" We said, \"The thatch had gone weak and we are repairing it.\" He (ﷺ) said, \"I see the sure thing (death) approaching sooner than this.\"\n[Abu Dawud and At-Tirmdhi, who classified it as Hadith Hasan Sahih].",
+        "heading": "Chapter: Excellence of Leading an Ascetic Life, and Virtues of Simple Life",
+        "narrator": "'Abdullah bin 'Amr bin Al-'as (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 479",
+      "inBookRef": "Introduction, Hadith 479",
+      "gradeArabic": ""
+    },
+    {
+      "id": 480,
+      "hadithNumber": "480",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن كعب بن عياض، رضي الله عنه، وقال سمعت رسول الله، صلى الله عليه وسلم ، يقول‏:‏ ‏ \"‏ إن لكل أمة فتنة، وفتنة أمتى المال‏\"‏ ‏(‏‏(‏رواه الترمذي وقال‏:‏ حديث حسن صحيح‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل الزهد في الدنيا و الحث على التقلل منها و فضل الفقر"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"Verily, there is a Fitnah (trial) for every nation and the trial for my nation (or Ummah) is wealth.\"\n[At- Tirmidhi, who classified it as Hadith Hasan Sahih].",
+        "heading": "Chapter: Excellence of Leading an Ascetic Life, and Virtues of Simple Life",
+        "narrator": "Ka'b bin 'Iyad (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 480",
+      "inBookRef": "Introduction, Hadith 480",
+      "gradeArabic": ""
+    },
+    {
+      "id": 481,
+      "hadithNumber": "481",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي عمرو، ويقال‏:‏ أبو عبد الله‏:‏ ويقال‏:‏ أبو ليلى، عثمان ابن عفان، رضي الله عنه أن النبي صلى الله عليه وسلم، قال‏:‏ ‏ \"‏ ليس لابن آدم حق في سوى هذه الخصال‏:‏ بيت يسكنه، وثوب يواري عورته، وجلف الخبز، والماء‏\"‏ ‏(‏‏(‏رواه الترمذي وقال‏:‏ حديث صحيح‏)‏‏)‏ ‏.‏\n‏(‏‏(‏قال الترمذي‏:‏ سمعت أبا داود سليمان بن سالم البلخى يقول‏:‏ سمعت النضر بن شميل يقول‏:‏ الجلف‏:‏ الخبز ليس معه إدام‏.‏ قال غيره‏:‏ هو غليظ الخبز‏.‏ وقال الهروي‏:‏ المراد به هنا وعاء الخبز؛ كالجوالق والخرج، والله أعلم‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل الزهد في الدنيا و الحث على التقلل منها و فضل الفقر"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"There is no right for the son of adam except in these (four) things: A house to live in, a cloth to cover therewith his private parts, bread and water.\"\n[At-Tirmidhi, who classified it as Hadith Sahih].",
+        "heading": "Chapter: Excellence of Leading an Ascetic Life, and Virtues of Simple Life",
+        "narrator": "'Uthman bin 'Affan (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 481",
+      "inBookRef": "Introduction, Hadith 481",
+      "gradeArabic": ""
+    },
+    {
+      "id": 482,
+      "hadithNumber": "482",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عبد الله بن الشخير ‏\"‏ بسكر الشين والخاء المشددة المعجمتين‏\"‏ رضي الله عنه، أنه قال‏:‏ أتيت النبي ، صلى الله عليه وسلم، وهو يقرأ‏:‏ ‏{‏ ألهاكم التكاثر‏}‏ قال‏:‏ ‏\"‏ يقول ابن آدم‏:‏ مالي، وهل لك يا ابن آدم من مالك إلا ما أكلت فأفنيت، أو لبست فأبليت، أو تصدقت فأمضيت‏؟‏ ‏!‏‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل الزهد في الدنيا و الحث على التقلل منها و فضل الفقر"
+      },
+      "english": {
+        "hadith": "I came to the Prophet (ﷺ) while he was reciting (Surat At-Takathur 102):\n\"The mutual rivalry (for hoarding worldly things) preoccupy you. Until you visit the graves (i.e., till you die). Nay! You shall come to know! Again nay! You shall come to know! Nay! If you knew with a sure knowledge (the end result of hoarding, you would not have been occupied in worldly things). Verily, you shall see the blazing Fire (Hell)! And again, you shall see it with certainty of sight! Then (on that Day) you shall be asked about the delights (you indulged in, in this world)!\" (102:1-8)\n(After reciting) he (ﷺ) said, \"Son of adam says: 'My wealth, my wealth.' Do you own of your wealth other than what you eat and consume, and what you wear and wear out, or what you give in Sadaqah (charity) (to those who deserve it), and that what you will have in stock for yourself.\"\n[Muslim].",
+        "heading": "Chapter: Excellence of Leading an Ascetic Life, and Virtues of Simple Life",
+        "narrator": "'Abdullah bin Ash-Shikhkhir (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 482",
+      "inBookRef": "Introduction, Hadith 482",
+      "gradeArabic": ""
+    },
+    {
+      "id": 483,
+      "hadithNumber": "483",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عبد الله بن مغفل، رضي الله عنه، قال‏:‏ قال رجل للنبي صلى الله عليه وسلم يارسول الله، والله إنى لأحبك، فقال‏:‏ ‏\"‏ انظر ماذ تقول‏؟‏‏\"‏ قال‏:‏ والله إنى لأحبك، ثلاث مرات، فقال‏:‏ ‏\"‏ إن كنت تحبنى فأعد للفقر تجفافاً، فإن الفقر أسرع إلى من يحبنى من السيل إلى منتهاه‏\"‏ ‏(‏‏(‏رواه الترمذي وقال حديث حسن‏)‏‏)‏‏.‏\n'‏‏التجفاف‏ ‏ بكسر التاء المثناه فوق وإسكان الجيم وبالفاء المكررة، وهو شىء يلبسة الفرس، ليتقي به الأذى، وقد يلبسة الإنسان‏.‏‏'",
+        "heading": "- باب فضل الزهد في الدنيا و الحث على التقلل منها و فضل الفقر"
+      },
+      "english": {
+        "hadith": "A man came to the Prophet (ﷺ) and said, \"O Messenger of Allah! By Allah, I love you.\" He (ﷺ) said, \"Think about what you are saying.\" The man repeated thrice, \"I swear by Allah that I love you.\" He (Prophet (ﷺ)) said, \"If you love me, you should be ready for acute poverty; because poverty comes to those who love me, faster than a flood flowing towards its destination.\"\n[At-Tirmidhi, who classified it as Hadith Hasan].",
+        "heading": "Chapter: Excellence of Leading an Ascetic Life, and Virtues of Simple Life",
+        "narrator": "'Abdullah bin Mughaffal (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 483",
+      "inBookRef": "Introduction, Hadith 483",
+      "gradeArabic": ""
+    },
+    {
+      "id": 484,
+      "hadithNumber": "484",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن كعب بن مالك، رضي الله عنه قال‏:‏ قال رسول الله صلى الله عليه وسلم ‏:‏ ‏ \"‏ ما ذئبان جائعان أرسلا في غنم بأفسد لها من حرص المرء على المال والشرف، لدينه‏\"‏ ‏(‏‏(‏رواه الترمذي وقال‏:‏ حديث حسن صحيح‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل الزهد في الدنيا و الحث على التقلل منها و فضل الفقر"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"Two hungry wolves sent in the midst of a flock of sheep are no more destructive to them than a man's greed for wealth and fame is to his Deen.\"\n[At- Tirmidhi, who classified it as Hadith Hasan Sahih].",
+        "heading": "Chapter: Excellence of Leading an Ascetic Life, and Virtues of Simple Life",
+        "narrator": "K'ab bin Malik (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 484",
+      "inBookRef": "Introduction, Hadith 484",
+      "gradeArabic": ""
+    },
+    {
+      "id": 485,
+      "hadithNumber": "485",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عبد الله بن مسعود، رضي الله عنه، قال‏:‏ نام رسول الله صلى الله عليه وسلم، على حصير، فقال وقد أثر في جنبه‏.‏ قلنا‏:‏ يا رسول الله لو اتخذنا لك وطاء‏!‏ فقال‏:‏ ‏\"‏ مالي وللدنيا‏؟‏ ما أنا في الدنيا إلا كراكب استظل تحت شجرة ثم راح وتركها”‏.‏\n‏(‏‏(‏رواه الترمذي وقال‏:‏ حديث حسن صحيح‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل الزهد في الدنيا و الحث على التقلل منها و فضل الفقر"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) slept on a straw mat and got up with the marks left by it on his body. Ibn Mas'ud (May Allah be pleased with him) said, \"O Messenger of Allah! Would that you make us spread out a soft bedding for you.\" He (ﷺ) replied, \"What have I to do with the world? I am like a rider who had sat under a tree for its shade, then went away and left it.\"\n[At- Tirmidhi, who classified it as Hadith Hasan Sahih].",
+        "heading": "Chapter: Excellence of Leading an Ascetic Life, and Virtues of Simple Life",
+        "narrator": "'Abdullah bin Mas'ud (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 485",
+      "inBookRef": "Introduction, Hadith 485",
+      "gradeArabic": ""
+    },
+    {
+      "id": 486,
+      "hadithNumber": "486",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة، رضي الله عنه، قال‏:‏ قال رسول الله صلى الله عليه وسلم‏:‏ ‏ \"‏ يدخل الفقراء الجنة قبل الأغنياء بخمسمائة عام‏\"‏ ‏(‏‏(‏رواه الترمذي وقال‏:‏ جديث صحيح‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل الزهد في الدنيا و الحث على التقلل منها و فضل الفقر"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) said, \"The poor will enter Jannah five hundred years before the rich.\"\n[At-Tirmidhi, who classified it as Hadith Sahih].",
+        "heading": "Chapter: Excellence of Leading an Ascetic Life, and Virtues of Simple Life",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 486",
+      "inBookRef": "Introduction, Hadith 486",
+      "gradeArabic": ""
+    },
+    {
+      "id": 487,
+      "hadithNumber": "487",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن ابن عباس، وعمران بن الحصين، رضي الله عنهم، عن النبي ، صلى الله عليه وسلم ‏\"‏ قال ‏\"‏ اطلعت في الجنة فرأيت أكثر أهلها الفقراء، واطلعت في النار فرأيت أكثر أهلها النساء‏\"‏ ‏(‏‏(‏متفق عليه من رواية ابن عباس‏)‏‏)‏‏.‏ ‏(‏‏(‏ورواه البخاري أيضاً من رواية عمران بن الحصين‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل الزهد في الدنيا و الحث على التقلل منها و فضل الفقر"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"I looked into Jannah and saw that most of its dwellers are the poor; and I looked into Hell and saw that most of its inmates were women.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Excellence of Leading an Ascetic Life, and Virtues of Simple Life",
+        "narrator": "Ibn 'Abbas and 'Imran bin Al-Husain (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 487",
+      "inBookRef": "Introduction, Hadith 487",
+      "gradeArabic": ""
+    },
+    {
+      "id": 488,
+      "hadithNumber": "488",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أسامة بن زيد، رضي الله عنهما، عن النبي صلى الله عليه وسلم قال‏:‏ ‏ \"‏قمت على باب الجنة، فكان عامة من دخلها المساكين‏.‏ وأصحاب الجد محبوسون، غير أن أصحاب النار قد أمر بهم إلى النار‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏\n‏و‏(‏‏(‏‏ ‏الجد‏:الحظ والغنى‏.‏ وقد سبق بيان هذا الحديث في باب فضل الضعفة‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل الزهد في الدنيا و الحث على التقلل منها و فضل الفقر"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"I stood at the gate of Jannah and saw that most of those who enter it were poor, whereas the rich were held back; but those who were destined to go to Hell were ordered to be sent there (immediately).\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Excellence of Leading an Ascetic Life, and Virtues of Simple Life",
+        "narrator": "Usamah bin Zaid (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 488",
+      "inBookRef": "Introduction, Hadith 488",
+      "gradeArabic": ""
+    },
+    {
+      "id": 489,
+      "hadithNumber": "489",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة، رضي الله عنه، عن النبي صلى الله عليه وسلم، قال‏:‏ ‏ \"‏أصدق كلمة قالها شاعر كلمة لبيد‏:‏ ألا كل شئ ما خلا الله باطل‏\"‏‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "- باب فضل الزهد في الدنيا و الحث على التقلل منها و فضل الفقر"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) said, \"The most truthful statement a poet has ever made is the saying of Labid: Everything besides Allah is vain.\"\n[Al- Bukhari and Muslim].",
+        "heading": "Chapter: Excellence of Leading an Ascetic Life, and Virtues of Simple Life",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 489",
+      "inBookRef": "Introduction, Hadith 489",
+      "gradeArabic": ""
+    },
+    {
+      "id": 490,
+      "hadithNumber": "490",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عائشة، رضي الله عنها ، قالت‏:‏ ما شبع آل محمد، صلى الله عليه وسلم ، من خبز شعير يومين متتابعين حتى قبض‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏\nوفي رواية‏:‏ ما شبع آل محمد، صلى الله عليه وسلم ، منذ قدم المدينة من طعام البر ثلاث ليال تباعاً حتى قبض‏.‏",
+        "heading": "-باب فضل الجوع وخشونة العيش والإقتصار على القليل من المأكول والمشروب والملبوس وغيرها من حظوظ النفس وترك الشهوات"
+      },
+      "english": {
+        "hadith": "The family of Muhammad (ﷺ) never ate to the fill the bread of barley for two successive days until he died.\n[Al-Bukhari and Muslim].\nAnother narration is: 'Aishah (May Allah be pleased with her) said: Never did the family of Muhammad (ﷺ) eat to the fill, since their arrival to Al-Madinah, the bread of wheat for three successive nights until his death.",
+        "heading": "Chapter: Excellence of Simple Living and being Content with Little",
+        "narrator": "'Aishah (May Allah be pleased with her) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 490",
+      "inBookRef": "Introduction, Hadith 490",
+      "gradeArabic": ""
+    },
+    {
+      "id": 491,
+      "hadithNumber": "491",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن عروة عن عائشة، رضي الله عنها، أنها كانت تقول‏:‏ والله يا ابن اختي إن كنا لننظر إلى الهلال، ثم الهلال‏:‏ ثلاثة أهلة في شهرين، وما أوقد في أبيات رسول صلى الله عليه وسلم ، نار‏.‏ قلت‏:‏ يا خالة فما كان يعيشكم‏؟‏ قالت‏:‏ الأسودان‏:‏ التمر والماء، إلا أنه قد كان لرسول الله صلى الله عليه وسلم جيران من الأنصار، وكانت لهم منائح وكانوا يرسلون إلى رسول الله من ألبانها فيسقينا‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "-باب فضل الجوع وخشونة العيش والإقتصار على القليل من المأكول والمشروب والملبوس وغيرها من حظوظ النفس وترك الشهوات"
+      },
+      "english": {
+        "hadith": "\"O son of my sister, by Allah, I used to see the new moon, then the new moon, then the new moon, i.e., three moons in two months, and a fire was not kindled in the house of Messenger of Allah (ﷺ). \"I ('Urwah) said, \"O my aunt, what were your means of sustenance?\" She said; \"Dates and water. But it (so happened) that Messenger of Allah (ﷺ) had some Ansar neighbours who had milch animals. They used to send Messenger of Allah (ﷺ) some milk of their (animals) and he gave that to us to drink.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Excellence of Simple Living and being Content with Little",
+        "narrator": "'Urwah from 'Aishah (May Allah be pleased with her) reported that she used to say to Urwah (May Allah be pleased with him):"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 491",
+      "inBookRef": "Introduction, Hadith 491",
+      "gradeArabic": ""
+    },
+    {
+      "id": 492,
+      "hadithNumber": "492",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي سعيد المقبري عن أبي هريرة رضي الله عنه، أنه مر بقوم بين أيديهم شاة مصلية، فدعوه فأبي أن يأكل، وقال‏:‏ خرج رسول الله صلى الله عليه وسلم من الدنيا ولم يشبع من خبز الشعير‏.‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏\n'‏مصلية‏'‏ بفتح الميم‏:‏ أي‏:‏ مشوية‏.‏",
+        "heading": "-باب فضل الجوع وخشونة العيش والإقتصار على القليل من المأكول والمشروب والملبوس وغيرها من حظوظ النفس وترك الشهوات"
+      },
+      "english": {
+        "hadith": "Abu Hurairah (May Allah be pleased with him) said that he happened to pass by some people who had a roast lamb before them. They invited him, but he declined, saying: \"The Messenger of Allah (ﷺ) left the world without having eaten his fill with barley bread.\"\n[Al- Bukhari].",
+        "heading": "Chapter: Excellence of Simple Living and being Content with Little",
+        "narrator": "Abu Sa'id Maqburi reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 492",
+      "inBookRef": "Introduction, Hadith 492",
+      "gradeArabic": ""
+    },
+    {
+      "id": 493,
+      "hadithNumber": "493",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أنس رضي الله عنه، قال‏:‏ لم يأكل النبي صلى الله عليه وسلم على خوان حتى مات، وما أكل خبزاً مرققاً حتى مات‏.‏ ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏\n‏(‏‏(‏ وفي روايه له‏:‏ ولا رأى شاة سميطاً بعينه قط‏)‏‏)‏‏.‏",
+        "heading": "-باب فضل الجوع وخشونة العيش والإقتصار على القليل من المأكول والمشروب والملبوس وغيرها من حظوظ النفس وترك الشهوات"
+      },
+      "english": {
+        "hadith": "The Prophet (ﷺ) neither ate on a dining cloth, nor ate soft bread throughout his life.\n[Al-Bukhari].\nOne narration adds: He (ﷺ) never even saw a Samit lamb.\nSamit is an animal prepared for food by removing its hair by boiling water, and then roasted without being skinned. This type of food is preferred by wealthy people. (Editor's Note)",
+        "heading": "Chapter: Excellence of Simple Living and being Content with Little",
+        "narrator": "Anas (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 493",
+      "inBookRef": "Introduction, Hadith 493",
+      "gradeArabic": ""
+    },
+    {
+      "id": 494,
+      "hadithNumber": "494",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن النعمان بن بشير رضي الله عنهما قال‏:‏ لقد رأيت نبيكم صلى الله عليه وسلم ، وما يجد من الدقل ما يملأ به بطنه، ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏\n‏(‏‏(‏الدقل‏:‏ تمر رديء‏)‏‏)‏‏.‏",
+        "heading": "-باب فضل الجوع وخشونة العيش والإقتصار على القليل من المأكول والمشروب والملبوس وغيرها من حظوظ النفس وترك الشهوات"
+      },
+      "english": {
+        "hadith": "I have seen your Prophet (ﷺ) when he did not find enough of even the inferior quality of dates to eat and fill his belly.\n[Muslim].",
+        "heading": "Chapter: Excellence of Simple Living and being Content with Little",
+        "narrator": "An-Nu'man bin Bashir (May Allah be pleased with them) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 494",
+      "inBookRef": "Introduction, Hadith 494",
+      "gradeArabic": ""
+    },
+    {
+      "id": 495,
+      "hadithNumber": "495",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن سهل بن سعد رضي الله عنه، قال‏:‏ ما رأى رسول الله صلى الله عليه وسلم النقي من حين ابتعثة الله تعالى حتى قبضه الله تعالى، فقيل له‏:‏ هل كان لكم في عهد رسول الله صلى الله عليه وسلم مناخل‏؟‏ قال‏:‏ ما رأى رسول الله صلى الله عليه وسلم منخلا من حين ابتعثه الله تعالى حتى قبضه الله تعالى، فقيل له‏:‏ كيف كنتم تأكلون الشعير غير منخول‏؟‏ قال‏:‏ كنا نطحنه وننفخه، فيطير ما طار، وما بقى ثريناه ‏(‏‏(‏رواه البخاري‏)‏‏)‏‏.‏\n(('‏قوله‏:‏ ‏ ‏ النقي‏ ‏ ‏:‏ هو بفتح النون وكسر القاف وتشديد الياء، وهو الخبز الحواري، وهو‏:‏ الدرمك‏.‏ قوله‏:‏ ‏ ‏ ثريناه‏ ‏ هو بثاء مثلثة، ثم راء مشدده، ثم ياء مثناة من تحت ثم نون، أي‏:‏ بللناه وعجناه‏.‏'))",
+        "heading": "-باب فضل الجوع وخشونة العيش والإقتصار على القليل من المأكول والمشروب والملبوس وغيرها من حظوظ النفس وترك الشهوات"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) had never seen bread made out of fine flour throughout his life, since Allah commissioned him until his death. He was asked, \"Did you not have sieves at the time of the Messenger of Allah?\" He replied, \"Messenger of Allah (ﷺ) never saw a sieve.\" He was asked, \"How did you manage to eat barley bread made of unsieved flour?\" He said, \"We used to ground it and then blew away the husk, and what remained we kneaded into dough.\"\n[Al-Bukhari].",
+        "heading": "Chapter: Excellence of Simple Living and being Content with Little",
+        "narrator": "Sahl bin Sa'd (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 495",
+      "inBookRef": "Introduction, Hadith 495",
+      "gradeArabic": ""
+    },
+    {
+      "id": 496,
+      "hadithNumber": "496",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة رضي الله عنه قال‏:‏ خرج رسول الله صلى الله عليه وسلم ذات يوم أو ليلة، فإذا هو بأبي بكر وعمر رضي الله عنهما، فقال‏:‏ ‏\"‏ ما أخرجكما من بيوتكما هذه الساعة‏؟‏” قالا‏:‏ الجوع يا رسول الله‏.‏ قال‏:‏ ‏\"‏ وأنا، والذي نفسي بيده، لأخرجني الذي أخرجكما‏.‏ قوما‏\"‏ فقاما معه، فأتى رجلا من الأنصار، فإذا هو ليس في بيته، فلما رأته المرأة قالت‏:‏ مرحباً وأهلا، فقال لها رسول الله صلى الله عليه وسلم ‏\"‏أين فلان‏؟‏‏\"‏ قالت ذهب يستعذب لنا الماء، إذ جاء الأنصاري، فنظر إلى رسول الله صلى الله عليه وسلم وصاحبيه، ثم قال‏:‏ الحمد الله، ما أحد اليوم أكرم أضيافاً مني‏.‏ فانطلق فجاءهم بعذق فيه بسر وتمر ورطب، فقال‏:‏ كلوا وأخذ المدية فقال رسول الله صلى الله عليه وسلم ‏\"‏ إياك والحلوب‏\"‏ فذبح لهم فأكلوا من الشاة ومن ذلك العذق وشربوا فلما أن شبعوا ورووا قال رسول الله صلى الله عليه وسلم لأبي بكر وعمر رضي الله عنهما‏:‏ ‏\"‏ والذي نفسي بيده، لتسألن عن هذا النعيم يوم القيامة، أخرجكم من بيوتكم الجوع، ثم لم ترجعوا حتى أصابكم هذا النعيم‏\"‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏\n‏‏(‏‏(‏قولها‏:‏ ‏ ‏ يستعذب‏ ‏ أي‏:‏ يطلب الماء العذب، وهو الطيب‏.‏ و ‏ ‏العذق‏ ‏ بكسر العين وإسكان الذال المعجمة‏:‏ وهو الكباسة، وهي الغضن‏.‏ و‏ ‏ المدية‏ ‏ بضم الميم وكسرها‏:‏ هي السكين‏.‏ و ‏ ‏ الحلوب‏ ‏ ذات اللبن‏.‏ والسؤال عن الأنصاري الذي أتوه هو أبو الهيثم بن التيهان رضي الله عنه، كذا جاء مبيناً في رواية الترمذي وغيره‏)‏‏)‏‏.‏",
+        "heading": "-باب فضل الجوع وخشونة العيش والإقتصار على القليل من المأكول والمشروب والملبوس وغيرها من حظوظ النفس وترك الشهوات"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) went out (of his house) one day, or one night, and there he met Abu Bakr and 'Umar (May Allah be pleased with them) also. He (ﷺ) said, \"What made you leave your houses at this hour?\" They said, \"It is hunger, O Messenger of Allah.\" He said, \"By Him in Whose Hands my soul is, what made you leave, made me also leave, so come along!\" And he went along with them to a man from the Ansar, but they did not find him in his house. When the wife of that man saw the Prophet, she said, \"You are most welcome.\" Messenger of Allah (ﷺ) said to her, \"Where is so-and-so?\" She said, \"He went to fetch some fresh water for us.\" In the meantime, the Ansari came back, saw Messenger of Allah (ﷺ) and his two companions and said: \"Praise be to Allah, today no one has more honourable guests than I.\" He then went out and brought them a bunch of date fruit, having dates, some still green, some ripe, and some fully ripe, and requested them to eat from it. He then took his knife (to slaughter a sheep). Messenger of Allah (ﷺ) said to him, \"Do not kill a milch sheep.\" So he slaughtered a sheep for them. After they had eaten and drunk to their fill, Messenger of Allah (ﷺ) said to Abu Bakr and 'Umar (May Allah be pleased with them), \"By Him in Whose Hand my soul is, you will certainly be questioned about this treat on the Day of Resurrection. Hunger brought you out of your homes, and you do not return to your homes till you have been blessed with this treat.\"\n[Muslim].",
+        "heading": "Chapter: Excellence of Simple Living and being Content with Little",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 496",
+      "inBookRef": "Introduction, Hadith 496",
+      "gradeArabic": ""
+    },
+    {
+      "id": 497,
+      "hadithNumber": "497",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن خالد بن عمر العدوي قال‏:‏ خطبنا عتبة بن غزوان، وكان أمير على البصرة، فحمد الله وأثنى عليه، ثم قال‏:‏ أما بعد؛ فإن الدنيا قد آذنت بصرم، وولت حذاء، ولم يبق منها إلا صبابة كصبابة الإناء يتصابها صاحبها، وإنكم منتقلون منها إلى دار لا زوال لها، فانتقلوا بخير ما بحضرتكم، فإنه قد ذكر لنا أن الحجر يلقى من شفير جنهم فيهوي فيها سبعين عاماً، لا يدرك لها قعراً، والله لتملأن ‏.‏‏.‏‏.‏أفعجبتم‏!‏‏؟‏ ولقد ذكر لنا أن ما بين مصراعين من مصاريع الجنة مسيرة أربعين عاماً، وليأتين عليه يوم وهو كظيظ من الزحام، ولقد رأيتني سابع سبعة مع رسول الله، صلى الله عليه وسلم ما لنا طعام إلا ورق الشجر، حتى قرحت أشداقنا، فالتقطت بردة فشققتها بيني وبين سعد بن مالك، فاتزرت بنصفها، واتزر سعد بنصفها، فما أصبح اليوم منا أحد إلا أصبح أميراً على مصر من الأمصار، وإني أعوذ بالله أن أكون في نفسي عظيماً، وعند الله صغيراً‏.‏ ‏(‏‏(‏رواه مسلم‏)‏‏)‏‏.‏\n‏قوله‏:‏ ‏ ‏ آذنت‏ ‏ هو بمد الألف، أي: أعلمت‏.‏ وقوله‏:‏ ‏ ‏ بصرم‏ ‏‏:‏ هو بضم الصاد، أي بانقطاعها وفنائها‏.‏ وقوله ‏ ‏وولت حذاء‏ ‏ هو بحاء مهملة مفتوحة، ثم ذال معجمة مشددة، ثم ألف ممدودة، أي‏:‏ سريعة‏.‏ و‏ ‏الصبابة‏ ‏ بضم الصاد المهملة‏:‏ وهي البقية اليسيرة‏.‏ وقوله‏:‏ ‏ ‏ يتصابها‏ ‏ هو بتشديد الباء قبل الهاء، أي‏:‏ يجمعها‏.‏ و‏ ‏ الكظيظ‏ ‏‏:‏ الكثير الممتليء‏.‏ وقوله‏:‏ ‏ ‏ قرحت‏ ‏ هو بفتح القاف وكسر الراء، أي‏:‏ صارت فيها قروح‏.",
+        "heading": "-باب فضل الجوع وخشونة العيش والإقتصار على القليل من المأكول والمشروب والملبوس وغيرها من حظوظ النفس وترك الشهوات"
+      },
+      "english": {
+        "hadith": "'Utbah bin Ghazwan, the governor of Basrah, delivered a Khutbah. He praised Allah, glorified Him, then said: \"Amma b'adu, verily, the world has been given the news of its end and is running to meet its end swiftly. Nothing is left out of it but a very little amount. Similar to the remainder in a dish whose owner is collecting it to drink; and you are going to move to an abode which knows no end, and you should proceed there with the good before you, for we have been informed (by the Prophet (ﷺ)) that a stone would be thrown at one side of the Hell and it would travel down for seventy years but would not reach its bottom. By Allah, it will be filled (with men and jinn). Do you find it strange? We have been informed (i.e., by the Prophet (ﷺ)) that the distance between two shutters of the gate of Jannah is forty years (distance). And a day would come when it would be fully packed; I was the seventh amongst the seven who had been with Messenger of Allah (ﷺ), and we had nothing to eat but the leaves of the tree until the sides of our mouth were injured. We found a sheet which we tore into two and divided between myself and Sa'd bin Malik. I made the lower garment with half of it and so did Sa'd. Today, there is none amongst us who has not become the governor of a city, and I seek refuge with Allah that I should consider myself great while I am insignificant to Allah.\"\n[Muslim].",
+        "heading": "Chapter: Excellence of Simple Living and being Content with Little",
+        "narrator": "Khalid bin 'Umar Al-'Adawi reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 497",
+      "inBookRef": "Introduction, Hadith 497",
+      "gradeArabic": ""
+    },
+    {
+      "id": 498,
+      "hadithNumber": "498",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي موسى الأشعري رضي الله عنه قال‏:‏ أخرجت لنا عائشة رضي الله عنها كساء وإزاراً غليظاً قالت‏:‏ قبض رسول الله صلى الله عليه وسلم في هذين ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏",
+        "heading": "-باب فضل الجوع وخشونة العيش والإقتصار على القليل من المأكول والمشروب والملبوس وغيرها من حظوظ النفس وترك الشهوات"
+      },
+      "english": {
+        "hadith": "'Aishah (May Allah be pleased with her) showed us a sheet and a thick lower garment and said to us Messenger of Allah (ﷺ) was wearing them when he died.\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Excellence of Simple Living and being Content with Little",
+        "narrator": "Abu Musa Al-Ash'ari (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 498",
+      "inBookRef": "Introduction, Hadith 498",
+      "gradeArabic": ""
+    },
+    {
+      "id": 499,
+      "hadithNumber": "499",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن سعيد بن أبي وقاص، رضي الله عنه، قال‏:‏ إني لأول العرب رمي بسهم في سبيل الله، ولقد كنا نغزو مع رسول الله صلى الله عليه وسلم ما لنا طعام إلا ورق الحلبة، هذا السمر، حتى إن كان أحدنا ليضع كما تضع الشاة ما له خلط‏.‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏\n‏ \"‏ الحلبة‏\"‏ بضم الحاء المهملة وإسكان الباء الموحدة‏:‏ وهي والسمر، نوعان معروفان من شجر البادية‏.‏",
+        "heading": "-باب فضل الجوع وخشونة العيش والإقتصار على القليل من المأكول والمشروب والملبوس وغيرها من حظوظ النفس وترك الشهوات"
+      },
+      "english": {
+        "hadith": "By Allah, I am the first Arab who shot an arrow in the Cause of Allah. We fought along with Messenger of Allah (ﷺ) when our food was only the leaves of Hublah and Samur trees (wild trees) until one of us would defecate like the droppings of sheep.\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Excellence of Simple Living and being Content with Little",
+        "narrator": "Sa'd bin Abu Waqqas (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 499",
+      "inBookRef": "Introduction, Hadith 499",
+      "gradeArabic": ""
+    },
+    {
+      "id": 500,
+      "hadithNumber": "500",
+      "chapterId": "introduction",
+      "bookSlug": "riyadussalihin",
+      "arabic": {
+        "hadith": "وعن أبي هريرة، رضي الله عنه، قال‏:‏ قال رسول الله، صلى الله عليه وسلم ‏:‏ ‏\"‏ اللهم اجعل رزق آل محمد قوتاً‏\"‏ ‏(‏‏(‏متفق عليه‏)‏‏)‏‏.‏\nقال أهل اللغة والغريب‏:‏ معنى ‏\"‏ قوتاً‏\"‏ أي‏:‏ ما يسد الرمق‏.‏",
+        "heading": "-باب فضل الجوع وخشونة العيش والإقتصار على القليل من المأكول والمشروب والملبوس وغيرها من حظوظ النفس وترك الشهوات"
+      },
+      "english": {
+        "hadith": "Messenger of Allah (ﷺ) used to supplicate: \"O Allah, make the provisions of family of Muhammad (ﷺ) bare subsistence.\"\n[Al-Bukhari and Muslim].",
+        "heading": "Chapter: Excellence of Simple Living and being Content with Little",
+        "narrator": "Abu Hurairah (May Allah be pleased with him) reported:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمات",
+        "english": "The Book of Miscellany"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Riyad as-Salihin 500",
+      "inBookRef": "Introduction, Hadith 500",
+      "gradeArabic": ""
+    }
+  ]
+}

@@ -1,0 +1,1265 @@
+{
+  "book": {
+    "slug": "ibnmajah",
+    "name": "Sunan Ibn Majah",
+    "arabicName": "سنن ابن ماجه",
+    "languagePair": "arabic_english",
+    "hadithCount": 4345
+  },
+  "page": 19,
+  "perPage": 50,
+  "total": 4345,
+  "totalPages": 87,
+  "hadiths": [
+    {
+      "id": 25255,
+      "hadithNumber": "901",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا جَمِيلُ بْنُ الْحَسَنِ، حَدَّثَنَا عَبْدُ الأَعْلَى، حَدَّثَنَا سَعِيدٌ، عَنْ قَتَادَةَ، ح وَحَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ عُمَرَ، حَدَّثَنَا ابْنُ أَبِي عَدِيٍّ، حَدَّثَنَا سَعِيدُ بْنُ أَبِي عَرُوبَةَ، وَهِشَامُ بْنُ أَبِي عَبْدِ اللَّهِ، عَنْ قَتَادَةَ، ‏.‏ وَهَذَا حَدِيثُ عَبْدِ الرَّحْمَنِ عَنْ يُونُسَ بْنِ جُبَيْرٍ، عَنْ حِطَّانَ بْنِ عَبْدِ اللَّهِ، عَنْ أَبِي مُوسَى الأَشْعَرِيِّ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ خَطَبَنَا وَبَيَّنَ لَنَا سُنَّتَنَا وَعَلَّمَنَا صَلاَتَنَا، فَقَالَ ‏ \"‏ إِذَا صَلَّيْتُمْ، فَكَانَ عِنْدَ الْقَعْدَةِ، فَلْيَكُنْ مِنْ أَوَّلِ قَوْلِ أَحَدِكُمُ التَّحِيَّاتُ الطَّيِّبَاتُ الصَّلَوَاتُ لِلَّهِ، السَّلاَمُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ، السَّلاَمُ عَلَيْنَا وَعَلَى عِبَادِ اللَّهِ الصَّالِحِينَ أَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ، وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ، سَبْعُ كَلِمَاتٍ هُنَّ تَحِيَّةُ الصَّلاَةِ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي التَّشَهُّدِ ‏‏"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) addressed us and explained the Sunnah for us, and he taught us our prayer. He said: ‘When you perform prayer, and you are sitting, let the first thing you say be: At-Tahiyyatut-tayyibatus-salawatu lillah; as-salamu ‘alayka ayyuhan-Nabiyyu wa rahmatullahi wa barakatuhu; as-salamu ‘alayna wa ‘ala ‘ibadillahis-salihin. Ashhadu an la ilaha illallah wa ashhadu anna Muhammadan ‘abduhu wa Rasuluhu (All compliments, good words and prayers are due to Allah; peace be upon you, O Prophet, and the mercy of Allah and His blessings; peace be upon us and upon the righteous slaves of Allah. I bear witness that none has the right to be worshipped but Allah and I bear witness that Muhammad is His slave and Messenger). Seven phrases which are the greeting of the prayer.’”",
+        "heading": "Chapter: What was narrated concerning the Tashah-hud (sitting posture)",
+        "narrator": "It was narrated from Abu Musa Al-Ash’ari:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 901",
+      "inBookRef": "Book 5, Hadith 99",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46982,
+      "hadithNumber": "902",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ زِيَادٍ، حَدَّثَنَا الْمُعْتَمِرُ بْنُ سُلَيْمَانَ، ح وَحَدَّثَنَا يَحْيَى بْنُ حَكِيمٍ، حَدَّثَنَا مُحَمَّدُ بْنُ بَكْرٍ، قَالاَ حَدَّثَنَا أَيْمَنُ بْنُ نَابِلٍ، حَدَّثَنَا أَبُو الزُّبَيْرِ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، قَالَ كَانَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ يُعَلِّمُنَا التَّشَهُّدَ كَمَا يُعَلِّمُنَا السُّورَةَ مِنَ الْقُرْآنِ ‏ \"‏ بِاسْمِ اللَّهِ وَبِاللَّهِ، التَّحِيَّاتُ لِلَّهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ لِلَّهِ، السَّلاَمُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ، السَّلاَمُ عَلَيْنَا وَعَلَى عِبَادِ اللَّهِ الصَّالِحِينَ، أَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ، وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ أَسْأَلُ اللَّهَ الْجَنَّةَ، وَأَعُوذُ بِاللَّهِ مِنَ النَّارِ ‏\"‏ ‏.‏",
+        "heading": "باب مَا جَاءَ فِي التَّشَهُّدِ ‏‏"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) used to teach us the Tashah-hud as he used to teach us a Surah from the Qur’an: ‘Bismillahi wa Billahi; at-tahiyyatu lillahi was-salawatu wat-tayyibatu lillahi; as-salamu ‘alayka ayyuhan- Nabiyyu wa rahmatullahi wa barakatuhu; as-salamu ‘alayna wa ‘ala ‘ibadillahis-salihin. Ashhadu an la ilaha illallah wa ashhadu anna Muhammadan ‘abduhu wa rasuluhu. As’alu Allahal-jannah, wa a’udhu billahi minannar (In the name of Allah and by the grace of Allah. All compliments are due to Allah and all prayers and good words are due to Allah. Peace be upon you, O Prophet, and the mercy of Allah and His blessings; peace be upon us and upon the righteous slaves of Allah. I bear witness that none has the right to be worshipped but Allah and I bear witness that Muhammad is His slave and Messenger. I ask Allah for Paradise and I seek refuge with Allah from the Fire).’”",
+        "heading": "Chapter: What was narrated concerning the Tashah-hud (sitting posture)",
+        "narrator": "It was narrated that Jabir bin ‘Abdullah said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 902",
+      "inBookRef": "Book 5, Hadith 100",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25257,
+      "hadithNumber": "903",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا خَالِدُ بْنُ مَخْلَدٍ، ح وَحَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا أَبُو عَامِرٍ، قَالَ أَنْبَأَنَا عَبْدُ اللَّهِ بْنُ جَعْفَرٍ، عَنْ يَزِيدَ بْنِ الْهَادِ، عَنْ عَبْدِ اللَّهِ بْنِ خَبَّابٍ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، قَالَ قُلْنَا يَا رَسُولَ اللَّهِ هَذَا السَّلاَمُ عَلَيْكَ قَدْ عَرَفْنَاهُ فَكَيْفَ الصَّلاَةُ قَالَ ‏ \"‏ قُولُوا اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ عَبْدِكَ وَرَسُولِكَ كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ، وَبَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ ‏\"‏ ‏.‏",
+        "heading": "باب الصَّلاَةِ عَلَى النَّبِيِّ ـ صلى الله عليه وسلم ـ ‏‏"
+      },
+      "english": {
+        "hadith": "“We said: ‘O Messenger of Allah! We know what it means to send greetings upon you, but what does it mean to send peace and blessings upon you?’ He said: ‘Say: “Allahumma salli ‘ala Muhammadin ‘abdika wa Rasulika kama salayta ‘ala Ibrahima, wa barik ‘ala Muhammad (wa ‘ala ali Muhammadin) kama barakta ‘ala Ibrahima [O Allah, send Your grace, honor and mercy upon Muhammad, Your slave and Messenger, as You sent Your (grace, honour and mercy) upon Ibrahim, and send Your blessings upon Muhammad (and the family of Muhammad) as You sent Your blessings upon Ibrahim].”",
+        "heading": "Chapter: Sending peace and blessings upon the Prophet (saws)",
+        "narrator": "It was narrated that Abu Sa’eed Al-Khudri said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 903",
+      "inBookRef": "Book 5, Hadith 101",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25258,
+      "hadithNumber": "904",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا شُعْبَةُ، ح وَحَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ مَهْدِيٍّ، وَمُحَمَّدُ بْنُ جَعْفَرٍ، قَالاَ حَدَّثَنَا شُعْبَةُ، عَنِ الْحَكَمِ، قَالَ سَمِعْتُ ابْنَ أَبِي لَيْلَى، قَالَ لَقِيَنِي كَعْبُ بْنُ عُجْرَةَ فَقَالَ أَلاَ أُهْدِي لَكَ هَدِيَّةً خَرَجَ عَلَيْنَا رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ فَقُلْنَا قَدْ عَرَفْنَا السَّلاَمَ عَلَيْكَ فَكَيْفَ الصَّلاَةُ عَلَيْكَ قَالَ ‏ \"‏ قُولُوا اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا صَلَّيْتَ عَلَى، إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ. اللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ ‏\"‏ ‏.‏",
+        "heading": "باب الصَّلاَةِ عَلَى النَّبِيِّ ـ صلى الله عليه وسلم ـ ‏‏"
+      },
+      "english": {
+        "hadith": "“I heard Ibn Abi Laila say: ‘Ka’b bin ‘Ujrah met me and said: “Shall I not give you a gift? The Messenger of Allah (ﷺ) came out to us and we said: ‘We know what it means to send greetings on you, but what does it mean to send peace and blessings upon you?’ He said: ‘Say: Allahumma salli ‘ala Muhammadin wa ‘ala ali Muhammadin, kama sallayta ‘ala Ibrahima, innaka Hamidun Majid; Allahumma barik ‘ala Muhammadin wa ‘ala ali Muhammadin, kama barakta ‘ala Ibrahima, innaka Hamidun Majid (O Allah, send your grace, honour and mercy upon Muhammad and upon the family of Muhammad, as You sent Your grace, honour and mercy upon Ibrahim, You are indeed Praiseworthy, Most Glorious. O Allah, send Your blessings upon Muhammad and the family of Muhammad, as You sent Your blessings upon Ibrahim, You are indeed Praiseworthy, Most Glorious).’”",
+        "heading": "Chapter: Sending peace and blessings upon the Prophet (saws)",
+        "narrator": "It was narrated that Hakam said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 904",
+      "inBookRef": "Book 5, Hadith 102",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25259,
+      "hadithNumber": "905",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَمَّارُ بْنُ طَالُوتَ، حَدَّثَنَا عَبْدُ الْمَلِكِ بْنُ عَبْدِ الْعَزِيزِ الْمَاجِشُونُ، حَدَّثَنَا مَالِكُ بْنُ أَنَسٍ، عَنْ عَبْدِ اللَّهِ بْنِ أَبِي بَكْرِ بْنِ مُحَمَّدِ بْنِ عَمْرِو بْنِ حَزْمٍ، عَنْ أَبِيهِ، عَنْ عَمْرِو بْنِ سُلَيْمٍ الزُّرَقِيِّ، عَنْ أَبِي حُمَيْدٍ السَّاعِدِيِّ، أَنَّهُمْ قَالُوا يَا رَسُولَ اللَّهِ أُمِرْنَا بِالصَّلاَةِ عَلَيْكَ فَكَيْفَ نُصَلِّي عَلَيْكَ فَقَالَ ‏ \"‏ قُولُوا اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَأَزْوَاجِهِ وَذُرِّيَّتِهِ، كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ، وَبَارِكْ عَلَى مُحَمَّدٍ وَأَزْوَاجِهِ وَذُرِّيَّتِهِ، كَمَا بَارَكْتَ عَلَى آلِ إِبْرَاهِيمَ فِي الْعَالَمِينَ، إِنَّكَ حَمِيدٌ مَجِيدٌ ‏\"‏ ‏.‏",
+        "heading": "باب الصَّلاَةِ عَلَى النَّبِيِّ ـ صلى الله عليه وسلم ـ ‏‏"
+      },
+      "english": {
+        "hadith": "“O Messenger of Allah! We have been commanded to send peace and blessings upon you. How should we send peace and blessings upon you?” He said: “Say: Allahumma salli ‘ala Muhammadin wa azwajihi wa dhurriyatihi, kama sallayta ‘ala Ibrahim; wa barik ‘ala Muhammadin wa azwajihi wa dhurriyatihi kama barakta ‘ala ali Ibrahim fil-‘alamin, innaka Hamidum Majid (O Allah, send Your grace, honour and mercy upon Muhammad and his wives and offspring, as You sent Your grace, honour and mercy upon Ibrahim. O Allah, send Your blessings upon Muhammad and his wives and offspring, as You sent Your blessings upon the family of Ibrahim among the nations, You are indeed Praiseworthy, Most Glorious).”",
+        "heading": "Chapter: Sending peace and blessings upon the Prophet (saws)",
+        "narrator": "It was narrated from Abu Humaid As-Sa’di that they said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 905",
+      "inBookRef": "Book 5, Hadith 103",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46983,
+      "hadithNumber": "906",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا الْحُسَيْنُ بْنُ بَيَانٍ، حَدَّثَنَا زِيَادُ بْنُ عَبْدِ اللَّهِ، حَدَّثَنَا الْمَسْعُودِيُّ، عَنْ عَوْنِ بْنِ عَبْدِ اللَّهِ، عَنْ أَبِي فَاخِتَةَ، عَنِ الأَسْوَدِ بْنِ يَزِيدَ، عَنْ عَبْدِ اللَّهِ بْنِ مَسْعُودٍ، قَالَ إِذَا صَلَّيْتُمْ عَلَى رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ فَأَحْسِنُوا الصَّلاَةَ عَلَيْهِ فَإِنَّكُمْ لاَ تَدْرُونَ لَعَلَّ ذَلِكَ يُعْرَضُ عَلَيْهِ ‏.‏ قَالَ فَقَالُوا لَهُ فَعَلِّمْنَا ‏.‏ قَالَ قُولُوا اللَّهُمَّ اجْعَلْ صَلاَتَكَ وَرَحْمَتَكَ وَبَرَكَاتِكَ عَلَى سَيِّدِ الْمُرْسَلِينَ وَإِمَامِ الْمُتَّقِينَ وَخَاتَمِ النَّبِيِّينَ مُحَمَّدٍ عَبْدِكَ وَرَسُولِكَ إِمَامِ الْخَيْرِ وَقَائِدِ الْخَيْرِ وَرَسُولِ الرَّحْمَةِ اللَّهُمَّ ابْعَثْهُ مَقَامًا مَحْمُودًا يَغْبِطُهُ بِهِ الأَوَّلُونَ وَالآخِرُونَ اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ اللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ ‏.‏",
+        "heading": "باب الصَّلاَةِ عَلَى النَّبِيِّ ـ صلى الله عليه وسلم ـ ‏‏"
+      },
+      "english": {
+        "hadith": "“When you send peace and blessings upon the Messenger of Allah (ﷺ), then do it well, for you do not know, that may be shown to him.” They said to him: “Teach us.” He said: “Say: ‘Allahumma aj’al salataka wa rahmataka wa barakatika ‘ala sayyidil-mursalin wa imamil-muttaqin wa khatamin- nabiyyin, Muhammad ‘abdika wa Rasulika imamil-khayri (wa qa’idil- khair), wa Rasulir-Rahmah. Allahummab’athhu maqaman mahmudan yaghbituhu bihil-awwaluna wal-akhirun. Allahumma salli ‘ala Muhammadin wa ‘ala ali Muhammadin kama sallayta ‘ala Ibrahim wa ‘ala ali Ibrahim; Allahumma barik ‘ala Muhammadin wa ‘ala ali Muhammadin kama barakta ‘ala Ibrahim wa ‘ala ali Ibrahim, innaka Hamidum Majid (O Allah, send Your grace, honour, mercy and blessings upon the leader of the Messengers, the imam of the pious and the seal of the Prophets, Muhammad, Your slave and Messenger, the Imam of the good (and the leader) of the good, and the Messenger of mercy. O Allah, raise him to a station of praise and glory that will be the envy of the first and the last. O Allah, send Your grace, honour and mercy upon Muhammad and upon the family of Muhammad, as You sent Your grace, honour and mercy upon Ibrahim, You are indeed Praiseworthy, Most Glorious. O Allah, send blessings upon Muhammad and upon the family of Muhammad as You sent blessings upon Ibrahim and the family of Ibrahim, You are Praiseworthy, Most Glorious).’”",
+        "heading": "Chapter: Sending peace and blessings upon the Prophet (saws)",
+        "narrator": "Aswad bin Yazid narrated that ‘Abdullah bin Mas’ud said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 906",
+      "inBookRef": "Book 5, Hadith 104",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46984,
+      "hadithNumber": "907",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا بَكْرُ بْنُ خَلَفٍ أَبُو بِشْرٍ، حَدَّثَنَا خَالِدُ بْنُ الْحَارِثِ، عَنْ شُعْبَةَ، عَنْ عَاصِمِ بْنِ عُبَيْدِ اللَّهِ، قَالَ سَمِعْتُ عَبْدَ اللَّهِ بْنَ عَامِرِ بْنِ رَبِيعَةَ، عَنْ أَبِيهِ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ مَا مِنْ مُسْلِمٍ يُصَلِّي عَلَىَّ إِلاَّ صَلَّتْ عَلَيْهِ الْمَلاَئِكَةُ مَا صَلَّى عَلَىَّ فَلْيُقِلَّ الْعَبْدُ مِنْ ذَلِكَ أَوْ لِيُكْثِرْ ‏\"‏ ‏.‏",
+        "heading": "باب الصَّلاَةِ عَلَى النَّبِيِّ ـ صلى الله عليه وسلم ـ ‏‏"
+      },
+      "english": {
+        "hadith": "“I heard ‘Abdullah bin ‘Amir bin Rabi’ah narrating from his father that the Prophet (ﷺ) said: “There is no Muslim who sends peace and blessings upon me, but the angels will send peace and blessings upon him as long as he sends peace and blessings upon me. So let a person do a little of that or a lot.”",
+        "heading": "Chapter: Sending peace and blessings upon the Prophet (saws)",
+        "narrator": "It was narrated that ‘Asim bin ‘Ubaidullah said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 907",
+      "inBookRef": "Book 5, Hadith 105",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46985,
+      "hadithNumber": "908",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا جُبَارَةُ بْنُ الْمُغَلِّسِ، حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ، عَنْ عَمْرِو بْنِ دِينَارٍ، عَنْ جَابِرِ بْنِ زَيْدٍ، عَنِ ابْنِ عَبَّاسٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ مَنْ نَسِيَ الصَّلاَةَ عَلَىَّ خَطِئَ طَرِيقَ الْجَنَّةِ ‏\"‏ ‏.‏",
+        "heading": "باب الصَّلاَةِ عَلَى النَّبِيِّ ـ صلى الله عليه وسلم ـ ‏‏"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) said: ‘Whoever forgets to send peace and blessings upon me, then he has missed the road to Paradise.’”",
+        "heading": "Chapter: Sending peace and blessings upon the Prophet (saws)",
+        "narrator": "It was narrated that Ibn ‘Abbas said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 908",
+      "inBookRef": "Book 5, Hadith 106",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46986,
+      "hadithNumber": "909",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ إِبْرَاهِيمَ الدِّمَشْقِيُّ، حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ، حَدَّثَنَا الأَوْزَاعِيُّ، حَدَّثَنِي حَسَّانُ بْنُ عَطِيَّةَ، حَدَّثَنِي مُحَمَّدُ بْنُ أَبِي عَائِشَةَ، قَالَ سَمِعْتُ أَبَا هُرَيْرَةَ، يَقُولُ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِذَا فَرَغَ أَحَدُكُمْ مِنَ التَّشَهُّدِ الأَخِيرِ فَلْيَتَعَوَّذْ بِاللَّهِ مِنْ أَرْبَعٍ مِنْ عَذَابِ جَهَنَّمَ، وَمِنْ عَذَابِ الْقَبْرِ، وَمِنْ فِتْنَةِ الْمَحْيَا وَالْمَمَاتِ، وَمِنْ فِتْنَةِ الْمَسِيحِ الدَّجَّالِ ‏\"‏ ‏.‏",
+        "heading": "باب مَا يُقَالُ فِي التَّشَهُّدِ وَالصَّلاَةِ عَلَى النَّبِيِّ ـ صلى الله عليه وسلم ـ ‏‏"
+      },
+      "english": {
+        "hadith": "“I heard Abu Hurairah say that the Messenger of Allah (ﷺ) said: ‘When anyone of you finishes the last Tashah-hud, let him seek refuge with Allah from four things: From the torment of Hell, from the torment of the grave, from the trials of life and death, and from the Fitnah (tribulation) of Masihud-Dajjal.’",
+        "heading": "Chapter: What is to be said during the Tashah-hud and sending Salat upon the Prophet (saws)",
+        "narrator": "Muhammad bin Abi ‘Aishah said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 909",
+      "inBookRef": "Book 5, Hadith 107",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46987,
+      "hadithNumber": "910",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا يُوسُفُ بْنُ مُوسَى الْقَطَّانُ، حَدَّثَنَا جَرِيرٌ، عَنِ الأَعْمَشِ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ لِرَجُلٍ ‏ \"‏ مَا تَقُولُ فِي الصَّلاَةِ ‏\"‏ ‏.‏ قَالَ أَتَشَهَّدُ ثُمَّ أَسْأَلُ اللَّهَ الْجَنَّةَ وَأَعُوذُ بِهِ مِنَ النَّارِ أَمَا وَاللَّهِ مَا أُحْسِنُ دَنْدَنَتَكَ وَلاَ دَنْدَنَةَ مُعَاذٍ ‏.‏ فَقَالَ ‏\"‏ حَوْلَهُمَا نُدَنْدِنُ ‏\"‏ ‏.‏",
+        "heading": "باب مَا يُقَالُ فِي التَّشَهُّدِ وَالصَّلاَةِ عَلَى النَّبِيِّ ـ صلى الله عليه وسلم ـ ‏‏"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) said to a man: ‘What do you say during your Salat?’ He said: ‘The Tashah-hud, then I ask Allah for Paradise, and I seek refuge with Him from Hell, but I do not understand what you and Mu’adh murmur (during Salat). He said: ‘Our murmuring revolves around the same things.’”",
+        "heading": "Chapter: What is to be said during the Tashah-hud and sending Salat upon the Prophet (saws)",
+        "narrator": "It was narrated that Abu Hurairah said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 910",
+      "inBookRef": "Book 5, Hadith 108",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46988,
+      "hadithNumber": "911",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا وَكِيعٌ، عَنْ عِصَامِ بْنِ قُدَامَةَ، عَنْ مَالِكِ بْنِ نُمَيْرٍ الْخُزَاعِيِّ، عَنْ أَبِيهِ، قَالَ رَأَيْتُ النَّبِيَّ ـ صلى الله عليه وسلم ـ وَاضِعًا يَدَهُ الْيُمْنَى عَلَى فَخِذِهِ الْيُمْنَى فِي الصَّلاَةِ وَيُشِيرُ بَإِصْبَعِهِ ‏.‏",
+        "heading": "باب الإِشَارَةِ فِي التَّشَهُّدِ ‏‏"
+      },
+      "english": {
+        "hadith": "“I saw the Prophet (ﷺ) putting his right hand on his right thigh during prayer, and pointing with his finger.”",
+        "heading": "Chapter: Pointing in Tashah-hud",
+        "narrator": "It was narrated from Malik bin Numair Al-Khuza’i that his father said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 911",
+      "inBookRef": "Book 5, Hadith 109",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46989,
+      "hadithNumber": "912",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ إِدْرِيسَ، عَنْ عَاصِمِ بْنِ كُلَيْبٍ، عَنْ أَبِيهِ، عَنْ وَائِلِ بْنِ حُجْرٍ، قَالَ رَأَيْتُ النَّبِيَّ ـ صلى الله عليه وسلم ـ قَدْ حَلَّقَ الإِبْهَامَ وَالْوُسْطَى وَرَفَعَ الَّتِي تَلِيهِمَا يَدْعُو بِهَا فِي التَّشَهُّدِ ‏.‏",
+        "heading": "باب الإِشَارَةِ فِي التَّشَهُّدِ ‏‏"
+      },
+      "english": {
+        "hadith": "“I saw the Prophet (ﷺ) making a circle with his thumb and middle finger, and raising the one next to it (the index finger), supplicating with it during the Tashah-hud.”",
+        "heading": "Chapter: Pointing in Tashah-hud",
+        "narrator": "It was narrated that Wa’il bin Hujr said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 912",
+      "inBookRef": "Book 5, Hadith 110",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25267,
+      "hadithNumber": "913",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، وَالْحَسَنُ بْنُ عَلِيٍّ، وَإِسْحَاقُ بْنُ مَنْصُورٍ، قَالُوا حَدَّثَنَا عَبْدُ الرَّزَّاقِ، حَدَّثَنَا مَعْمَرٌ، عَنْ عُبَيْدِ اللَّهِ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ كَانَ إِذَا جَلَسَ فِي الصَّلاَةِ وَضَعَ يَدَيْهِ عَلَى رُكْبَتَيْهِ وَرَفَعَ إِصْبَعَهُ الْيُمْنَى الَّتِي تَلِي الإِبْهَامَ فَيَدْعُو بِهَا وَالْيُسْرَى عَلَى رُكْبَتِهِ بَاسِطَهَا عَلَيْهَا ‏.‏",
+        "heading": "باب الإِشَارَةِ فِي التَّشَهُّدِ ‏‏"
+      },
+      "english": {
+        "hadith": "It was narrated from Ibn ‘Umar that the Prophet (ﷺ) used to sit during prayer, putting his hands on his knees and raising his right finger which was next to his thumb, supplicating with it, and with his left hand (spread out) on his knee.",
+        "heading": "Chapter: Pointing in Tashah-hud",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 913",
+      "inBookRef": "Book 5, Hadith 111",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46990,
+      "hadithNumber": "914",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ نُمَيْرٍ، حَدَّثَنَا عُمَرُ بْنُ عُبَيْدٍ، عَنْ أَبِي إِسْحَاقَ، عَنْ أَبِي الأَحْوَصِ، عَنْ عَبْدِ اللَّهِ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ كَانَ يُسَلِّمُ عَنْ يَمِينِهِ وَعَنْ شِمَالِهِ حَتَّى يُرَى بَيَاضُ خَدِّهِ ‏\"‏ السَّلاَمُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ ‏\"‏ ‏.‏",
+        "heading": "باب التَّسْلِيمِ ‏‏"
+      },
+      "english": {
+        "hadith": "“As-salamu ‘alaikum wa rahmatullah (Peace be upon you and the mercy of Allah).”",
+        "heading": "Chapter: The Taslim",
+        "narrator": "It was narrated from ‘Abdullah that the Messenger of Allah (ﷺ) used to say the Salam to his right and his left, until the whiteness of his cheek could be seen (saying):"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 914",
+      "inBookRef": "Book 5, Hadith 112",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25269,
+      "hadithNumber": "915",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مَحْمُودُ بْنُ غَيْلاَنَ، حَدَّثَنَا بِشْرُ بْنُ السَّرِيِّ، عَنْ مُصْعَبِ بْنِ ثَابِتِ بْنِ عَبْدِ اللَّهِ بْنِ الزُّبَيْرِ، عَنْ إِسْمَاعِيلَ بْنِ مُحَمَّدِ بْنِ سَعْدِ بْنِ أَبِي وَقَّاصٍ، عَنْ عَامِرِ بْنِ سَعْدٍ، عَنْ أَبِيهِ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ كَانَ يُسَلِّمُ عَنْ يَمِينِهِ وَعَنْ يَسَارِهِ ‏.‏",
+        "heading": "باب التَّسْلِيمِ ‏‏"
+      },
+      "english": {
+        "hadith": "It was narrated from ‘Amir bin Sa’d, from his father, that the Messenger of Allah (ﷺ) used to say the Salam to his right and to his left.",
+        "heading": "Chapter: The Taslim",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 915",
+      "inBookRef": "Book 5, Hadith 113",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46991,
+      "hadithNumber": "916",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا يَحْيَى بْنُ آدَمَ، حَدَّثَنَا أَبُو بَكْرِ بْنُ عَيَّاشٍ، عَنْ أَبِي إِسْحَاقَ، عَنْ صِلَةَ بْنِ زُفَرَ، عَنْ عَمَّارِ بْنِ يَاسِرٍ، قَالَ كَانَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ يُسَلِّمُ عَنْ يَمِينِهِ وَعَنْ يَسَارِهِ حَتَّى يُرَى بَيَاضُ خَدِّهِ ‏\"‏ السَّلاَمُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ ‏.‏ السَّلاَمُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ ‏\"‏ ‏.‏",
+        "heading": "باب التَّسْلِيمِ ‏‏"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) used to say the Salam to his right and to his left, until the whiteness of his cheek could be seen (saying): ‘As-salamu ‘alaikum wa rahmatullah, as-salamu ‘alaikum wa rahmatullah.’”",
+        "heading": "Chapter: The Taslim",
+        "narrator": "It was narrated that ‘Ammar bin Yasir said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 916",
+      "inBookRef": "Book 5, Hadith 114",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46992,
+      "hadithNumber": "917",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ اللَّهِ بْنُ عَامِرِ بْنِ زُرَارَةَ، حَدَّثَنَا أَبُو بَكْرِ بْنُ عَيَّاشٍ، عَنْ أَبِي إِسْحَاقَ، عَنْ بُرَيْدِ بْنِ أَبِي مَرْيَمَ، عَنْ أَبِي مُوسَى، قَالَ صَلَّى بِنَا عَلِيٌّ يَوْمَ الْجَمَلِ صَلاَةً ذَكَّرَنَا صَلاَةَ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ فَإِمَّا أَنْ نَكُونَ نَسِينَاهَا وَإِمَّا أَنْ نَكُونَ تَرَكْنَاهَا فَسَلَّمَ عَلَى يَمِينِهِ وَعَلَى شِمَالِهِ ‏.‏",
+        "heading": "باب التَّسْلِيمِ ‏‏"
+      },
+      "english": {
+        "hadith": "“Ali led us in prayer on the day of (the battle of) the Camel, in a way that reminded us of the prayer of the Messenger of Allah (ﷺ). Either we had forgotten it or we had abandoned it. He said the Salam to his right and to his left.”",
+        "heading": "Chapter: The Taslim",
+        "narrator": "It was narrated that Abu Musa said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 917",
+      "inBookRef": "Book 5, Hadith 115",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25272,
+      "hadithNumber": "918",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو مُصْعَبٍ الْمَدِينِيُّ، أَحْمَدُ بْنُ أَبِي بَكْرٍ حَدَّثَنَا عَبْدُ الْمُهَيْمِنِ بْنُ عَبَّاسِ بْنِ سَهْلِ بْنِ سَعْدٍ السَّاعِدِيُّ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ سَلَّمَ تَسْلِيمَةً وَاحِدَةً تِلْقَاءَ وَجْهِهِ ‏.‏",
+        "heading": "باب مَنْ يُسَلِّمُ تَسْلِيمَةً وَاحِدَةً ‏"
+      },
+      "english": {
+        "hadith": "‘Abdul-Muhaimin bin ‘Abbas bin Sahl bin Sa’d As-Sa’idi narrated from his father, from his grandfather, that the Messenger of Allah (ﷺ) said one Taslim to the front.",
+        "heading": "Chapter: The one who says one Salam",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 918",
+      "inBookRef": "Book 5, Hadith 116",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25273,
+      "hadithNumber": "919",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا عَبْدُ الْمَلِكِ بْنُ مُحَمَّدٍ الصَّنْعَانِيُّ، حَدَّثَنَا زُهَيْرُ بْنُ مُحَمَّدٍ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ كَانَ يُسَلِّمُ تَسْلِيمَةً وَاحِدَةً تِلْقَاءَ وَجْهِهِ ‏.‏",
+        "heading": "باب مَنْ يُسَلِّمُ تَسْلِيمَةً وَاحِدَةً ‏"
+      },
+      "english": {
+        "hadith": "It was narrated from Hisham bin ‘Urwah, from his father, from ‘Aishah, that the Messenger of Allah (saW) used to say one Salam, to the front.",
+        "heading": "Chapter: The one who says one Salam",
+        "narrator": ""
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 919",
+      "inBookRef": "Book 5, Hadith 117",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46993,
+      "hadithNumber": "920",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الْحَارِثِ الْمِصْرِيُّ، حَدَّثَنَا يَحْيَى بْنُ رَاشِدٍ، عَنْ يَزِيدَ، مَوْلَى سَلَمَةَ عَنْ سَلَمَةَ بْنِ الأَكْوَعِ، قَالَ رَأَيْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ صَلَّى فَسَلَّمَ مَرَّةً وَاحِدَةً ‏.‏",
+        "heading": "باب مَنْ يُسَلِّمُ تَسْلِيمَةً وَاحِدَةً ‏"
+      },
+      "english": {
+        "hadith": "“I saw the Messenger of Allah (ﷺ) performing the prayer, and he said one Salam.”",
+        "heading": "Chapter: The one who says one Salam",
+        "narrator": "It was narrated that Salamah bin Akwa’ said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 920",
+      "inBookRef": "Book 5, Hadith 118",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46994,
+      "hadithNumber": "921",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا إِسْمَاعِيلُ بْنُ عَيَّاشٍ، حَدَّثَنَا أَبُو بَكْرٍ الْهُذَلِيُّ، عَنْ قَتَادَةَ، عَنِ الْحَسَنِ، عَنْ سَمُرَةَ بْنِ جُنْدُبٍ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ إِذَا سَلَّمَ الإِمَامُ فَرُدُّوا عَلَيْهِ ‏\"‏ ‏.‏",
+        "heading": "باب رَدِّ السَّلاَمِ عَلَى الإِمَامِ ‏"
+      },
+      "english": {
+        "hadith": "“When the Imam says the Salam, then respond to him.”",
+        "heading": "Chapter: Responding to the Imam’s Salam",
+        "narrator": "It was narrated from Samurah bin Jundub that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 921",
+      "inBookRef": "Book 5, Hadith 119",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46995,
+      "hadithNumber": "922",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدَةُ بْنُ عَبْدِ اللَّهِ، حَدَّثَنَا عَلِيُّ بْنُ الْقَاسِمِ، أَنْبَأَنَا هَمَّامٌ، عَنْ قَتَادَةَ، عَنِ الْحَسَنِ، عَنْ سَمُرَةَ بْنِ جُنْدُبٍ، قَالَ أَمَرَنَا رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ أَنْ نُسَلِّمَ عَلَى أَئِمَّتِنَا وَأَنْ يُسَلِّمَ بَعْضُنَا عَلَى بَعْضٍ",
+        "heading": "باب رَدِّ السَّلاَمِ عَلَى الإِمَامِ ‏"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) commanded us to greet our Imam with Salam, and to greet one another with Salam.”",
+        "heading": "Chapter: Responding to the Imam’s Salam",
+        "narrator": "It was narrated that Samurah bin Jundab said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 922",
+      "inBookRef": "Book 5, Hadith 120",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46996,
+      "hadithNumber": "923",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الْمُصَفَّى الْحِمْصِيُّ، حَدَّثَنَا بَقِيَّةُ بْنُ الْوَلِيدِ، عَنْ حَبِيبِ بْنِ صَالِحٍ، عَنْ يَزِيدَ بْنِ شُرَيْحٍ، عَنْ أَبِي حَىٍّ الْمُؤَذِّنِ، عَنْ ثَوْبَانَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ لاَ يَؤُمُّ عَبْدٌ فَيَخُصَّ نَفْسَهُ بِدَعْوَةٍ دُونَهُمْ فَإِنْ فَعَلَ فَقَدْ خَانَهُمْ ‏\"‏ ‏.‏",
+        "heading": "باب وَلاَ يَخُصُّ الإِمَامُ نَفْسَهُ بِالدُّعَاءِ ‏"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) said: ‘No person should lead others in prayer, then supplicate only for himself and not for them. If he does that, he has betrayed them.’”",
+        "heading": "Chapter: The Imam should not supplicate for himself only",
+        "narrator": "It was narrated that Thawban said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 923",
+      "inBookRef": "Book 5, Hadith 121",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46997,
+      "hadithNumber": "924",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، ح وَحَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ الْمَلِكِ بْنِ أَبِي الشَّوَارِبِ، حَدَّثَنَا عَبْدُ الْوَاحِدِ بْنُ زِيَادٍ، قَالَ حَدَّثَنَا عَاصِمٌ الأَحْوَلُ، عَنْ عَبْدِ اللَّهِ بْنِ الْحَارِثِ، عَنْ عَائِشَةَ، قَالَتْ كَانَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ إِذَا سَلَّمَ لَمْ يَقْعُدْ إِلاَّ مِقْدَارَ مَا يَقُولُ ‏\"‏ اللَّهُمَّ أَنْتَ السَّلاَمُ وَمِنْكَ السَّلاَمُ، تَبَارَكْتَ يَا ذَا الْجَلاَلِ وَالإِكْرَامِ ‏\"‏ ‏.‏",
+        "heading": "باب مَا يُقَالُ بَعْدَ التَّسْلِيمِ ‏"
+      },
+      "english": {
+        "hadith": "“When the Messenger of Allah (ﷺ) said the Salam, he would sit only for as long as it took to say: ‘Allahumma Antas-Salam wa minkas-salam. Tabarakta ya Dhal-jalali wal- ikram. (O Allah, You are As-Salam, From You is all peace, blessed are You O Possessor of majesty and honour).’”",
+        "heading": "Chapter: What is to be said after the Salam",
+        "narrator": "It was narrated that ‘Aishah said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 924",
+      "inBookRef": "Book 5, Hadith 122",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46998,
+      "hadithNumber": "925",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا شَبَابَةُ، حَدَّثَنَا شُعْبَةُ، عَنْ مُوسَى بْنِ أَبِي عَائِشَةَ، عَنْ مَوْلًى، لأُمِّ سَلَمَةَ عَنْ أُمِّ سَلَمَةَ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ كَانَ يَقُولُ إِذَا صَلَّى الصُّبْحَ حِينَ يُسَلِّمُ ‏ \"‏ اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا، وَرِزْقًا طَيِّبًا، وَعَمَلاً مُتَقَبَّلاً ‏\"‏ ‏.‏",
+        "heading": "باب مَا يُقَالُ بَعْدَ التَّسْلِيمِ ‏"
+      },
+      "english": {
+        "hadith": "‘Allahumma inni as’aluka ‘ilman nafi’an, wa rizqan tayyiban, wa ‘amalan mutaqabbalan (O Allah, I ask You for beneficial knowledge, goodly provision and acceptable deeds).’”",
+        "heading": "Chapter: What is to be said after the Salam",
+        "narrator": "It was narrated from Umm Salamah that when the Prophet (ﷺ) performed the Subh (morning prayer), while he said the Salam, he would say:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 925",
+      "inBookRef": "Book 5, Hadith 123",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46999,
+      "hadithNumber": "926",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا إِسْمَاعِيلُ ابْنُ عُلَيَّةَ، وَمُحَمَّدُ بْنُ فُضَيْلٍ، وَأَبُو يَحْيَى التَّيْمِيُّ وَابْنُ الأَجْلَحِ عَنْ عَطَاءِ بْنِ السَّائِبِ، عَنْ أَبِيهِ، عَنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ خَصْلَتَانِ لاَ يُحْصِيهِمَا رَجُلٌ مُسْلِمٌ إِلاَّ دَخَلَ الْجَنَّةَ وَهُمَا يَسِيرٌ وَمَنْ يَعْمَلُ بِهِمَا قَلِيلٌ يُسَبِّحُ اللَّهَ فِي دُبُرِ كُلِّ صَلاَةٍ عَشْرًا وَيُكَبِّرُ عَشْرًا وَيَحْمَدُهُ عَشْرًا ‏\"‏ ‏.‏ فَرَأَيْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَعْقِدُهَا بِيَدِهِ ‏\"‏ فَذَلِكَ خَمْسُونَ وَمِائَةٌ بِاللِّسَانِ، وَأَلْفٌ وَخَمْسُمِائَةٍ فِي الْمِيزَانِ، وَإِذَا أَوَى إِلَى فِرَاشِهِ سَبَّحَ وَحَمِدَ وَكَبَّرَ مِائَةً، فَتِلْكَ مِائَةٌ بِاللِّسَانِ، وَأَلْفٌ فِي الْمِيزَانِ، فَأَيُّكُمْ يَعْمَلُ فِي الْيَوْمِ أَلْفَيْنِ وَخَمْسَمِائَةِ سَيِّئَةٍ ‏\"‏ ‏.‏ قَالُوا: وَكَيْفَ لاَ يُحْصِيهِمَا قَالَ ‏\"‏ يَأْتِي أَحَدَكُمُ الشَّيْطَانُ، وَهُوَ فِي الصَّلاَةِ، فَيَقُولُ: اذْكُرْ كَذَا وَكَذَا، حَتَّى يَنْفَكَّ الْعَبْدُ لاَ يَعْقِلُ، وَيَأْتِيهِ وَهُوَ فِي مَضْجَعِهِ، فَلاَ يَزَالُ يُنَوِّمُهُ حَتَّى يَنَامَ ‏\"‏ ‏.‏",
+        "heading": "باب مَا يُقَالُ بَعْدَ التَّسْلِيمِ ‏"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) said: ‘There are two characteristics which no Muslim man acquires but he will enter Paradise. They are easy but those who do them are few. At the end of every prayer he should glorify Allah (by saying Subhan Allah) ten times, extol Him (by saying Allahu Akbar) ten times, and praise Him (by saying Al-Hamdu Lillah) ten times.’ I saw the Messenger of Allah (ﷺ) counting them on his hand. ‘That is one hundred and fifty (after all the prayers of the day) on the tongue, and one thousand and five hundred on the Scale. And when he goes to his bed, let him glorify Allah and praise Him and extol Him one hundred times. That will be one hundred on the tongue and one thousand on the Scale. Who among you does two thousand and five hundred evil actions in one day?’ They said: ‘Who would not be keen to do that?’ He said: ‘But the Shaitan comes to anyone of you while he is performing prayer and says: ‘Remember such and such, remember such and such,” until the person becomes distracted and does not understand (what he is saying). And he comes to him when he is in his bed, and makes him sleepy such that he sleeps.’”",
+        "heading": "Chapter: What is to be said after the Salam",
+        "narrator": "It was narrated that ‘Abdullah bin ‘Amr said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 926",
+      "inBookRef": "Book 5, Hadith 124",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47000,
+      "hadithNumber": "927",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا الْحُسَيْنُ بْنُ الْحَسَنِ الْمَرْوَزِيُّ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ بِشْرِ بْنِ عَاصِمٍ، عَنْ أَبِيهِ، عَنْ أَبِي ذَرٍّ، قَالَ قِيلَ لِلنَّبِيِّ ـ صلى الله عليه وسلم ـ - وَرُبَّمَا قَالَ سُفْيَانُ قُلْتُ - يَا رَسُولَ اللَّهِ ذَهَبَ أَهْلُ الأَمْوَالِ وَالدُّثُورِ بِالأَجْرِ يَقُولُونَ كَمَا نَقُولُ وَيُنْفِقُونَ وَلاَ نُنْفِقُ ‏.‏ قَالَ لِي ‏ \"‏ أَلاَ أُخْبِرُكُمْ بِأَمْرٍ إِذَا فَعَلْتُمُوهُ أَدْرَكْتُمْ مَنْ قَبْلَكُمْ وَفُتُّمْ مَنْ بَعْدَكُمْ، تَحْمَدُونَ اللَّهَ فِي دُبُرِ كُلِّ صَلاَةٍ وَتُسَبِّحُونَهُ، وَتُكَبِّرُونَهُ ثَلاَثًا وَثَلاَثِينَ، وَثَلاَثًا وَثَلاَثِينَ، وَأَرْبَعًا وَثَلاَثِينَ ‏\"‏ ‏.‏\nقَالَ سُفْيَانُ لاَ أَدْرِي أَيَّتُهُنَّ أَرْبَعٌ ‏.‏",
+        "heading": "باب مَا يُقَالُ بَعْدَ التَّسْلِيمِ ‏"
+      },
+      "english": {
+        "hadith": "“It was said to the Prophet (ﷺ) and perhaps (one of the narrators) Sufyan said: I said: O Messenger of Allah! Those who have property and wealth have surpassed us in reward. They say the same as we do, and they spend but we do not spend.’ He said to me: ‘Shall I not tell you something which, if you do it, you will catch up with those who have surpassed you and you will excel over those who come after you? Praise Allah (by saying Al- Hamdu Lillah) after every prayer, and glorify Him (by saying Subhan- Allah) and extol Him (by saying Allahu Akbar), thirty-three, thirty- three, and thirty-four times.’” Sufyan said: “I do not know which of them was to be recited thirty-four times.”",
+        "heading": "Chapter: What is to be said after the Salam",
+        "narrator": "It was narrated that Abu Dharr said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 927",
+      "inBookRef": "Book 5, Hadith 125",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47001,
+      "hadithNumber": "928",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا عَبْدُ الْحَمِيدِ بْنُ حَبِيبٍ، حَدَّثَنَا الأَوْزَاعِيُّ، ح وَحَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ إِبْرَاهِيمَ الدِّمَشْقِيُّ، قَالَ حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ، قَالَ حَدَّثَنَا الأَوْزَاعِيُّ، حَدَّثَنِي شَدَّادٌ أَبُو عَمَّارٍ، حَدَّثَنَا أَبُو أَسْمَاءَ الرَّحَبِيُّ، حَدَّثَنِي ثَوْبَانُ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ كَانَ إِذَا انْصَرَفَ مِنْ صَلاَتِهِ اسْتَغْفَرَ ثَلاَثَ مَرَّاتٍ ثُمَّ يَقُولُ ‏\"‏ اللَّهُمَّ أَنْتَ السَّلاَمُ وَمِنْكَ السَّلاَمُ تَبَارَكْتَ يَا ذَا الْجَلاَلِ وَالإِكْرَامِ ‏\"‏ ‏.‏",
+        "heading": "باب مَا يُقَالُ بَعْدَ التَّسْلِيمِ ‏"
+      },
+      "english": {
+        "hadith": "“Allahumma Antas-Salam wa minkas-salam tabarakta ya Dhal-jalali wal- ikram” (O Allah, You are As-Salam and from You is all peace, Blessed are You O Possessor of majesty and honour).”",
+        "heading": "Chapter: What is to be said after the Salam",
+        "narrator": "Thawban narrated that when he finished his prayer, the Messenger of Allah (ﷺ) would ask for forgiveness three times, then he would say:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 928",
+      "inBookRef": "Book 5, Hadith 126",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47002,
+      "hadithNumber": "929",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عُثْمَانُ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَبُو الأَحْوَصِ، عَنْ سِمَاكٍ، عَنْ قَبِيصَةَ بْنِ هُلْبٍ، عَنْ أَبِيهِ، قَالَ أَمَّنَا النَّبِيُّ ـ صلى الله عليه وسلم ـ فَكَانَ يَنْصَرِفُ عَنْ جَانِبَيْهِ جَمِيعًا ‏.‏",
+        "heading": "باب الاِنْصِرَافِ مِنَ الصَّلاَةِ ‏"
+      },
+      "english": {
+        "hadith": "“The Prophet (ﷺ) led us (in prayer), and he used to depart from both sides. (i.e. from either side).”",
+        "heading": "Chapter: Departing after completing the Prayer",
+        "narrator": "It was narrated from Qabisah bin Hulb that his father said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 929",
+      "inBookRef": "Book 5, Hadith 127",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25284,
+      "hadithNumber": "930",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، ح وَحَدَّثَنَا أَبُو بَكْرِ بْنُ خَلاَّدٍ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، قَالاَ حَدَّثَنَا الأَعْمَشُ، عَنْ عُمَارَةَ، عَنِ الأَسْوَدِ، قَالَ قَالَ عَبْدُ اللَّهِ لاَ يَجْعَلَنَّ أَحَدُكُمْ لِلشَّيْطَانِ فِي نَفْسِهِ جُزْءًا يَرَى أَنَّ حَقًّا لِلَّهِ عَلَيْهِ أَنْ لاَ يَنْصَرِفَ إِلاَّ عَنْ يَمِينِهِ قَدْ رَأَيْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ أَكْثَرُ انْصِرَافِهِ عَنْ يَسَارِهِ ‏.‏",
+        "heading": "باب الاِنْصِرَافِ مِنَ الصَّلاَةِ ‏"
+      },
+      "english": {
+        "hadith": "“ ‘Abdullah (bin Mas’ud) said: ‘None of you should apportion within himself a part (of his prayer) thinking that it is a right of Allah upon him that he must only turn to his right to leave after finishing the prayer. I saw the Messenger of Allah (ﷺ) and most of the time he turned to his left.’”",
+        "heading": "Chapter: Departing after completing the Prayer",
+        "narrator": "It was narrated that Aswad said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 930",
+      "inBookRef": "Book 5, Hadith 128",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47003,
+      "hadithNumber": "931",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا بِشْرُ بْنُ هِلاَلٍ الصَّوَّافُ، حَدَّثَنَا يَزِيدُ بْنُ زُرَيْعٍ، عَنْ حُسَيْنٍ الْمُعَلِّمِ، عَنْ عَمْرِو بْنِ شُعَيْبٍ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، قَالَ رَأَيْتُ النَّبِيَّ ـ صلى الله عليه وسلم ـ يَنْفَتِلُ عَنْ يَمِينِهِ وَعَنْ يَسَارِهِ فِي الصَّلاَةِ ‏.‏",
+        "heading": "باب الاِنْصِرَافِ مِنَ الصَّلاَةِ ‏"
+      },
+      "english": {
+        "hadith": "“I saw the Prophet (ﷺ) departing to his right and to his left when he finished the prayer.”",
+        "heading": "Chapter: Departing after completing the Prayer",
+        "narrator": "It was narrated from ‘Amr bin Shu’aib, from his father, that his grandfather said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 931",
+      "inBookRef": "Book 5, Hadith 129",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47004,
+      "hadithNumber": "932",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَحْمَدُ بْنُ عَبْدِ الْمَلِكِ بْنِ وَاقِدٍ، حَدَّثَنَا إِبْرَاهِيمُ بْنُ سَعْدٍ، عَنِ ابْنِ شِهَابٍ، عَنْ هِنْدٍ بِنْتِ الْحَارِثِ، عَنْ أُمِّ سَلَمَةَ، قَالَتْ كَانَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ إِذَا سَلَّمَ قَامَ النِّسَاءُ حِينَ يَقْضِي تَسْلِيمَهُ ثُمَّ يَلْبَثُ فِي مَكَانِهِ يَسِيرًا قَبْلَ أَنْ يَقُومَ ‏.‏",
+        "heading": "باب الاِنْصِرَافِ مِنَ الصَّلاَةِ ‏"
+      },
+      "english": {
+        "hadith": "“When the Messenger of Allah (ﷺ) said the Salam, the women would stand up when he finished his Taslim, and he would stay where he was for a little while before standing up. (i.e. to depart).”",
+        "heading": "Chapter: Departing after completing the Prayer",
+        "narrator": "It was narrated that Umm Salamah said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 932",
+      "inBookRef": "Book 5, Hadith 130",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47005,
+      "hadithNumber": "933",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنِ الزُّهْرِيِّ، عَنْ أَنَسِ بْنِ مَالِكٍ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ إِذَا وُضِعَ الْعَشَاءُ وَأُقِيمَتِ الصَّلاَةُ، فَابْدَءُوا بِالْعَشَاءِ ‏\"‏ ‏.‏",
+        "heading": "باب إِذَا حَضَرَتِ الصَّلاَةُ وَوُضِعَ الْعَشَاءُ ‏"
+      },
+      "english": {
+        "hadith": "“If food is served and the Iqamah for prayer is given, then start with the food.”",
+        "heading": "Chapter: If the time for Prayer comes when food has been served",
+        "narrator": "It was narrated from Anas bin Malik that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 933",
+      "inBookRef": "Book 5, Hadith 131",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47006,
+      "hadithNumber": "934",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَزْهَرُ بْنُ مَرْوَانَ، حَدَّثَنَا عَبْدُ الْوَارِثِ، حَدَّثَنَا أَيُّوبُ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِذَا وُضِعَ الْعَشَاءُ وَأُقِيمَتِ الصَّلاَةُ فَابْدَءُوا بِالْعَشَاءِ ‏\"‏ ‏.‏\nقَالَ فَتَعَشَّى ابْنُ عُمَرَ لَيْلَةً وَهُوَ يَسْمَعُ الإِقَامَةَ ‏.‏",
+        "heading": "باب إِذَا حَضَرَتِ الصَّلاَةُ وَوُضِعَ الْعَشَاءُ ‏"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah (ﷺ) said: ‘If food is served and the Iqamah for prayer is given, then start with the food.”\nHe said: \"Ibn 'Umar ate dinner one night while he could hear the Iqamah.\"",
+        "heading": "Chapter: If the time for Prayer comes when food has been served",
+        "narrator": "It was narrated from Nafi’ that Ibn ‘Umar said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 934",
+      "inBookRef": "Book 5, Hadith 132",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47007,
+      "hadithNumber": "935",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا سَهْلُ بْنُ أَبِي سَهْلٍ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، ح وَحَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، جَمِيعًا عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ إِذَا حَضَرَ الْعَشَاءُ وَأُقِيمَتِ الصَّلاَةُ، فَابْدَءُوا بِالْعَشَاءِ ‏\"‏ ‏.‏",
+        "heading": "باب إِذَا حَضَرَتِ الصَّلاَةُ وَوُضِعَ الْعَشَاءُ ‏"
+      },
+      "english": {
+        "hadith": "“If food is ready and the Iqamah is being given, then start with the food.”",
+        "heading": "Chapter: If the time for Prayer comes when food has been served",
+        "narrator": "It was narrated from ‘Aishah that the Messenger of Allah (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 935",
+      "inBookRef": "Book 5, Hadith 133",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47008,
+      "hadithNumber": "936",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا إِسْمَاعِيلُ بْنُ إِبْرَاهِيمَ، عَنْ خَالِدٍ الْحَذَّاءِ، عَنْ أَبِي الْمَلِيحِ، قَالَ خَرَجْتُ فِي لَيْلَةٍ مَطِيرَةٍ فَلَمَّا رَجَعْتُ اسْتَفْتَحْتُ فَقَالَ أَبِي مَنْ هَذَا قَالَ أَبُو الْمَلِيحِ ‏.‏ قَالَ لَقَدْ رَأَيْتُنَا مَعَ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ يَوْمَ الْحُدَيْبِيَةِ وَأَصَابَتْنَا سَمَاءٌ لَمْ تَبُلَّ أَسَافِلَ نِعَالِنَا فَنَادَى مُنَادِي رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ ‏\"‏ صَلُّوا فِي رِحَالِكُمْ ‏\"‏ ‏.‏",
+        "heading": "باب الْجَمَاعَةِ فِي اللَّيْلَةِ الْمَطِيرَةِ ‏"
+      },
+      "english": {
+        "hadith": "“I went out on a rainy night (for congregational prayer), and when I came back I asked for the door to be opened. My father said: ‘Who is this?’ I said: ‘Abu Malih.’ He said: ‘We were with the Messenger of Allah (ﷺ) at Hudaybiyah and it rained a little, such that the soles of our sandals did not get wet. The announcer of the Messenger of Allah (ﷺ) called out: ‘Perform your prayer at your camps.’”",
+        "heading": "Chapter: Prayer in congregation on a rainy night",
+        "narrator": "It was narrated that Abu Malih said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 936",
+      "inBookRef": "Book 5, Hadith 134",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47009,
+      "hadithNumber": "937",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الصَّبَّاحِ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ أَيُّوبَ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، قَالَ كَانَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ يُنَادِي مُنَادِيهِ فِي اللَّيْلَةِ الْمَطِيرَةِ أَوِ اللَّيْلَةِ الْبَارِدَةِ ذَاتِ الرِّيحِ ‏\"‏ صَلُّوا فِي رِحَالِكُمْ ‏\"‏ ‏.‏",
+        "heading": "باب الْجَمَاعَةِ فِي اللَّيْلَةِ الْمَطِيرَةِ ‏"
+      },
+      "english": {
+        "hadith": "“On rainy nights or on cold windy nights, the Messenger of Allah (ﷺ) would summon his announcer to call out: ‘Perform your prayer at your camps.’”",
+        "heading": "Chapter: Prayer in congregation on a rainy night",
+        "narrator": "It was narrated that Ibn ‘Umar said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 937",
+      "inBookRef": "Book 5, Hadith 135",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47010,
+      "hadithNumber": "938",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ عَبْدِ الْوَهَّابِ، حَدَّثَنَا الضَّحَّاكُ بْنُ مَخْلَدٍ، عَنْ عَبَّادِ بْنِ مَنْصُورٍ، قَالَ سَمِعْتُ عَطَاءً، يُحَدِّثُ عَنِ ابْنِ عَبَّاسٍ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ أَنَّهُ قَالَ فِي يَوْمِ جُمُعَةٍ مَطِيرَةٍ ‏ \"‏ صَلُّوا فِي رِحَالِكُمْ ‏\"‏ ‏.‏",
+        "heading": "باب الْجَمَاعَةِ فِي اللَّيْلَةِ الْمَطِيرَةِ ‏"
+      },
+      "english": {
+        "hadith": "“Perform your prayer at your camps.”",
+        "heading": "Chapter: Prayer in congregation on a rainy night",
+        "narrator": "It was narrated from Ibn ‘Abbas that the Prophet (ﷺ) said, on a Friday that was rainy:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 938",
+      "inBookRef": "Book 5, Hadith 136",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25293,
+      "hadithNumber": "939",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَحْمَدُ بْنُ عَبْدَةَ، حَدَّثَنَا عَبَّادُ بْنُ عَبَّادٍ الْمُهَلَّبِيُّ، حَدَّثَنَا عَاصِمٌ الأَحْوَلُ، عَنْ عَبْدِ اللَّهِ بْنِ الْحَارِثِ بْنِ نَوْفَلٍ، أَنَّ ابْنَ عَبَّاسٍ ، أَمَرَ الْمُؤَذِّنَ أَنْ يُؤَذِّنَ، يَوْمَ الْجُمُعَةِ وَذَلِكَ يَوْمٌ مَطِيرٌ فَقَالَ اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ أَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ أَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ ‏.‏ ثُمَّ قَالَ نَادِ فِي النَّاسِ فَلْيُصَلُّوا فِي بُيُوتِهِمْ ‏.‏ فَقَالَ لَهُ النَّاسُ مَا هَذَا الَّذِي صَنَعْتَ قَالَ قَدْ فَعَلَ هَذَا مَنْ هُوَ خَيْرٌ مِنِّي تَأْمُرُنِي أَنْ أُخْرِجَ النَّاسَ مِنْ بُيُوتِهِمْ فَيَأْتُونِي يَدُوسُونَ الطِّينَ إِلَى رُكَبِهِمْ ‏.‏",
+        "heading": "باب الْجَمَاعَةِ فِي اللَّيْلَةِ الْمَطِيرَةِ ‏"
+      },
+      "english": {
+        "hadith": "“Allahu Akbar, Allahu Akbar, Ashhadu an la ilaha illallah, Ashhadu anna Muhammadan Rasulullah (Allah is the Most Great, Allah is Most Great, I bear witness that none has the right to be worshipped but Allah, I bear witness that Muhammad is the Messenger of Allah).” Then he (Ibn ‘Abbas) said: “Proclaim to the people that they should pray in their houses.” The people said to him: “What is this that you have done?” He said: “One who is better than me did that. Are you telling me that I should bring the people out of their houses and make them come to me wading through the mud up to their knees?”",
+        "heading": "Chapter: Prayer in congregation on a rainy night",
+        "narrator": "It was narrated from ‘Abdullah bin Harith bin Nawfal that Ibn ‘Abbas commanded the Mu’adh-dhin to call the Adhan one Friday, which was a rainy day. He said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 939",
+      "inBookRef": "Book 5, Hadith 137",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47011,
+      "hadithNumber": "940",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ نُمَيْرٍ، حَدَّثَنَا عُمَرُ بْنُ عُبَيْدٍ، عَنْ سِمَاكِ بْنِ حَرْبٍ، عَنْ مُوسَى بْنِ طَلْحَةَ، عَنْ أَبِيهِ، قَالَ كُنَّا نُصَلِّي وَالدَّوَابُّ تَمُرُّ بَيْنَ أَيْدِينَا فَذُكِرَ ذَلِكَ لِرَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ فَقَالَ ‏ \"‏ مِثْلُ مُؤْخِرَةِ الرَّحْلِ تَكُونُ بَيْنَ يَدَىْ أَحَدِكُمْ فَلاَ يَضُرُّهُ مَنْ مَرَّ بَيْنَ يَدَيْهِ ‏\"‏ ‏.‏",
+        "heading": "باب مَا يَسْتُرُ الْمُصَلِّي"
+      },
+      "english": {
+        "hadith": "“We used to perform prayer while the beasts were passing in front of us. That was mentioned to the Messenger of Allah (ﷺ) and he said: ‘If something like the hand of a saddle* is placed in front of anyone of you, it will not matter whoever passes in front of him.”\n* It is the piece of wood on the camel saddle which is held on to (to climb onto the camel).",
+        "heading": "Chapter: What suffices as a Sutrah (screen) for one performing Prayer",
+        "narrator": "It was narrated from Musa bin Talhah that his father said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 940",
+      "inBookRef": "Book 5, Hadith 138",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47012,
+      "hadithNumber": "941",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الصَّبَّاحِ، أَنْبَأَنَا عَبْدُ اللَّهِ بْنُ رَجَاءٍ الْمَكِّيُّ، عَنْ عُبَيْدِ اللَّهِ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، قَالَ كَانَ النَّبِيُّ ـ صلى الله عليه وسلم ـ تُخْرَجُ لَهُ حَرْبَةٌ فِي السَّفَرِ، فَيَنْصِبُهَا فَيُصَلِّي إِلَيْهَا ‏.‏",
+        "heading": "باب مَا يَسْتُرُ الْمُصَلِّي"
+      },
+      "english": {
+        "hadith": "“A small spear (Harbah) would be brought out to the Prophet (ﷺ) when he was travelling; he would plant it (in the ground) to perform prayer while facing it.”",
+        "heading": "Chapter: What suffices as a Sutrah (screen) for one performing Prayer",
+        "narrator": "It was narrated that Ibn ‘Umar said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 941",
+      "inBookRef": "Book 5, Hadith 139",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47013,
+      "hadithNumber": "942",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا مُحَمَّدُ بْنُ بِشْرٍ، عَنْ عُبَيْدِ اللَّهِ بْنِ عُمَرَ، حَدَّثَنِي سَعِيدُ بْنُ أَبِي سَعِيدٍ، عَنْ أَبِي سَلَمَةَ بْنِ عَبْدِ الرَّحْمَنِ، عَنْ عَائِشَةَ، قَالَتْ كَانَ لِرَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ حَصِيرٌ يُبْسَطُ بِالنَّهَارِ وَيَحْتَجِرُهُ بِاللَّيْلِ يُصَلِّي إِلَيْهِ ‏.‏",
+        "heading": "باب مَا يَسْتُرُ الْمُصَلِّي"
+      },
+      "english": {
+        "hadith": "“The Messenger of Allah had a reed mat that he would spread out during the day, and make into a compartment at night, towards which he would perform prayer.”",
+        "heading": "Chapter: What suffices as a Sutrah (screen) for one performing Prayer",
+        "narrator": "It was narrated that ‘Aishah said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 942",
+      "inBookRef": "Book 5, Hadith 140",
+      "gradeArabic": ""
+    },
+    {
+      "id": 25297,
+      "hadithNumber": "943",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا بَكْرُ بْنُ خَلَفٍ أَبُو بِشْرٍ، حَدَّثَنَا حُمَيْدُ بْنُ الأَسْوَدِ، حَدَّثَنَا إِسْمَاعِيلُ بْنُ أُمَيَّةَ، ح وَحَدَّثَنَا عَمَّارُ بْنُ خَالِدٍ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ إِسْمَاعِيلَ بْنِ أُمَيَّةَ، عَنْ أَبِي عَمْرِو بْنِ مُحَمَّدِ بْنِ عَمْرِو بْنِ حُرَيْثٍ، عَنْ جَدِّهِ، حُرَيْثِ بْنِ سُلَيْمٍ عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ إِذَا صَلَّى أَحَدُكُمْ فَلْيَجْعَلْ تِلْقَاءَ وَجْهِهِ شَيْئًا فَإِنْ لَمْ يَجِدْ فَلْيَنْصِبْ عَصًا فَإِنْ لَمْ يَجِدْ فَلْيَخُطَّ خَطًّا ثُمَّ لاَ يَضُرُّهُ مَا مَرَّ بَيْنَ يَدَيْهِ ‏\"‏ ‏.‏",
+        "heading": "باب مَا يَسْتُرُ الْمُصَلِّي"
+      },
+      "english": {
+        "hadith": "“When anyone of you performs prayer, let him put something in front of him. If he cannot find anything then let him put a stick. If he cannot find one, then let him draw a line. Then it will not matter if anything passes in front of him.”",
+        "heading": "Chapter: What suffices as a Sutrah (screen) for one performing Prayer",
+        "narrator": "It was narrated from Abu Hurairah that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 943",
+      "inBookRef": "Book 5, Hadith 141",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47014,
+      "hadithNumber": "944",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ سَالِمٍ أَبِي النَّضْرِ، عَنْ بُسْرِ بْنِ سَعِيدٍ، قَالَ أَرْسَلُونِي إِلَى زَيْدِ بْنِ خَالِدٍ أَسْأَلُهُ عَنِ الْمُرُورِ، بَيْنَ يَدَىِ الْمُصَلِّي فَأَخْبَرَنِي عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ لأَنْ يَقُومَ أَرْبَعِينَ خَيْرٌ لَهُ مِنْ أَنْ يَمُرَّ بَيْنَ يَدَيْهِ ‏\"‏ ‏.‏\nقَالَ سُفْيَانُ فَلاَ أَدْرِي أَرْبَعِينَ سَنَةً أَوْ شَهْرًا أَوْ صَبَاحًا أَوْ سَاعَةً ‏.‏",
+        "heading": "باب الْمُرُورِ بَيْنَ يَدَىِ الْمُصَلِّي ‏"
+      },
+      "english": {
+        "hadith": "“They sent me to Zaid bin Khalid to ask him about passing in front of one who is performing prayer. He told me that the Prophet (ﷺ) said: ‘Waiting for forty is better than passing in front of one who is performing prayer.’”\n(One of the narrators) Sufyan said: \"I do not know if he meant forty years, months, days, or hours.\"",
+        "heading": "Chapter: Passing in front of someone who is performing Prayer",
+        "narrator": "Busr bin Sa’eed said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 944",
+      "inBookRef": "Book 5, Hadith 142",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47015,
+      "hadithNumber": "945",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا سُفْيَانُ، عَنْ سَالِمٍ أَبِي النَّضْرِ، عَنْ بُسْرِ بْنِ سَعِيدٍ، أَنَّ زَيْدَ بْنَ خَالِدٍ، أَرْسَلَ إِلَى أَبِي جُهَيْمٍ الأَنْصَارِيِّ يَسْأَلُهُ مَا سَمِعْتَ مِنَ النَّبِيِّ، ـ صلى الله عليه وسلم ـ فِي الرَّجُلِ يَمُرُّ بَيْنَ يَدَىِ الرَّجُلِ وَهُوَ يُصَلِّي فَقَالَ سَمِعْتُ النَّبِيَّ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ لَوْ يَعْلَمُ أَحَدُكُمْ مَالَهُ أَنْ يَمُرَّ بَيْنَ يَدَىْ أَخِيهِ وَهُوَ يُصَلِّي كَانَ لأَنْ يَقِفَ أَرْبَعِينَ - قَالَ لاَ أَدْرِي أَرْبَعِينَ عَامًا أَوْ أَرْبَعِينَ شَهْرًا أَوْ أَرْبَعِينَ يَوْمًا - خَيْرٌ لَهُ مِنْ ذَلِكَ ‏\"‏ ‏.‏",
+        "heading": "باب الْمُرُورِ بَيْنَ يَدَىِ الْمُصَلِّي ‏"
+      },
+      "english": {
+        "hadith": "“What did you hear from the Prophet (ﷺ) about a man when he is performing prayer?” He said: “I heard the Prophet (ﷺ) saying: ‘If anyone of you knew (how great is the sin involved) when he passed in front of his brother who is performing prayer, then waiting for forty’,”\n(one of the narrators) said: “I do not know if he meant forty years, forty months, or forty days, ‘would be better for him than that.”",
+        "heading": "Chapter: Passing in front of someone who is performing Prayer",
+        "narrator": "It was narrated from Busr bin Sa’eed that Zaid bin Khalid sent word to Abu Juhaim Al-Ansari asking him:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 945",
+      "inBookRef": "Book 5, Hadith 143",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47016,
+      "hadithNumber": "946",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا وَكِيعٌ، عَنْ عُبَيْدِ اللَّهِ بْنِ عَبْدِ الرَّحْمَنِ بْنِ مَوْهَبٍ، عَنْ عَمِّهِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ النَّبِيُّ ـ صلى الله عليه وسلم ـ ‏ \"‏ لَوْ يَعْلَمُ أَحَدُكُمْ مَا لَهُ فِي أَنْ يَمُرَّ بَيْنَ يَدَىْ أَخِيهِ مُعْتَرِضًا فِي الصَّلاَةِ كَانَ لأَنْ يُقِيمَ مِائَةَ عَامٍ خَيْرٌ لَهُ مِنَ الْخَطْوَةِ الَّتِي خَطَاهَا ‏\"‏ ‏.‏",
+        "heading": "باب الْمُرُورِ بَيْنَ يَدَىِ الْمُصَلِّي ‏"
+      },
+      "english": {
+        "hadith": "“The Prophet (ﷺ) said: ‘If anyone of you knew (how great is the sin involved) in passing in front of his brother while he is performing prayer, waiting for one hundred years would be better for him than one step that he takes.’”",
+        "heading": "Chapter: Passing in front of someone who is performing Prayer",
+        "narrator": "It was narrated that Abu Hurairah said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 946",
+      "inBookRef": "Book 5, Hadith 144",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47017,
+      "hadithNumber": "947",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا سُفْيَانُ، عَنِ الزُّهْرِيِّ، عَنْ عُبَيْدِ اللَّهِ بْنِ عَبْدِ اللَّهِ، عَنِ ابْنِ عَبَّاسٍ، قَالَ كَانَ النَّبِيُّ ـ صلى الله عليه وسلم ـ يُصَلِّي بِعَرَفَةَ، فَجِئْتُ أَنَا وَالْفَضْلُ عَلَى أَتَانٍ، فَمَرَرْنَا عَلَى بَعْضِ الصَّفِّ، فَنَزَلْنَا عَنْهَا وَتَرَكْنَاهَا، ثُمَّ دَخَلْنَا فِي الصَّفِّ ‏.‏",
+        "heading": "باب مَا يَقْطَعُ الصَّلاَةَ ‏.‏"
+      },
+      "english": {
+        "hadith": "“The Prophet (ﷺ) was performing prayer at ‘Arafat, and Fadl and I came riding a female donkey. We passed in front of part of the row, then we dismounted and left the donkey, and we came and joined the row.”",
+        "heading": "Chapter: What severs the Prayer",
+        "narrator": "It was narrated that Ibn ‘Abbas said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 947",
+      "inBookRef": "Book 5, Hadith 145",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47018,
+      "hadithNumber": "948",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا وَكِيعٌ، عَنْ أُسَامَةَ بْنِ زَيْدٍ، عَنْ مُحَمَّدِ بْنِ قَيْسٍ، - هُوَ قَاصُّ عُمَرَ بْنِ عَبْدِ الْعَزِيزِ - عَنْ أَبِيهِ، عَنْ أُمِّ سَلَمَةَ، قَالَتْ كَانَ النَّبِيُّ ـ صلى الله عليه وسلم ـ يُصَلِّي فِي حُجْرَةِ أُمِّ سَلَمَةَ فَمَرَّ بَيْنَ يَدَيْهِ عَبْدُ اللَّهِ أَوْ عُمَرُ بْنُ أَبِي سَلَمَةَ فَقَالَ بِيَدِهِ فَرَجَعَ فَمَرَّتْ زَيْنَبُ بِنْتُ أُمِّ سَلَمَةَ فَقَالَ بِيَدِهِ هَكَذَا فَمَضَتْ فَلَمَّا صَلَّى رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ ‏\"‏ هُنَّ أَغْلَبُ ‏\"‏ ‏.‏",
+        "heading": "باب مَا يَقْطَعُ الصَّلاَةَ ‏.‏"
+      },
+      "english": {
+        "hadith": "“The Prophet (ﷺ) was performing prayer in the house of Umm Salamah, and ‘Abdullah or ‘Umar bin Abu Salamah passed in front of him; he gestured his hand, and he went back. Then Zainab bint Umm Salamah passed in front of him, and he gestured his hand, but she kept going. When the Messenger of Allah (ﷺ) finished his prayer, he said: ‘These (women) are more stubborn.’”",
+        "heading": "Chapter: What severs the Prayer",
+        "narrator": "It was narrated that Umm Salamah said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Da’if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 948",
+      "inBookRef": "Book 5, Hadith 146",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47019,
+      "hadithNumber": "949",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ خَلاَّدٍ الْبَاهِلِيُّ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، حَدَّثَنَا شُعْبَةُ، حَدَّثَنَا قَتَادَةُ، حَدَّثَنَا جَابِرُ بْنُ زَيْدٍ، عَنِ ابْنِ عَبَّاسٍ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ يَقْطَعُ الصَّلاَةَ الْكَلْبُ الأَسْوَدُ، وَالْمَرْأَةُ الْحَائِضُ ‏\"‏ ‏.‏",
+        "heading": "باب مَا يَقْطَعُ الصَّلاَةَ ‏.‏"
+      },
+      "english": {
+        "hadith": "“The prayer is severed by a black dog and a woman who has reached the age of menstruation.”",
+        "heading": "Chapter: What severs the Prayer",
+        "narrator": "It was narrated from Ibn ‘Abbas that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 949",
+      "inBookRef": "Book 5, Hadith 147",
+      "gradeArabic": ""
+    },
+    {
+      "id": 47020,
+      "hadithNumber": "950",
+      "chapterId": "5",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا زَيْدُ بْنُ أَخْزَمَ أَبُو طَالِبٍ، حَدَّثَنَا مُعَاذُ بْنُ هِشَامٍ، حَدَّثَنَا أَبِي، عَنْ قَتَادَةَ، عَنْ زُرَارَةَ بْنِ أَوْفَى، عَنْ سَعْدِ بْنِ هِشَامٍ، عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ يَقْطَعُ الصَّلاَةَ الْمَرْأَةُ وَالْكَلْبُ وَالْحِمَارُ ‏\"‏ ‏.‏",
+        "heading": "باب مَا يَقْطَعُ الصَّلاَةَ ‏.‏"
+      },
+      "english": {
+        "hadith": "“The prayer is severed by a woman, a dog and a donkey.”",
+        "heading": "Chapter: What severs the Prayer",
+        "narrator": "It was narrated from Abu Hurairah that the Prophet (ﷺ) said:"
+      },
+      "chapter": {
+        "number": "5",
+        "arabic": "كتاب إقامة الصلاة والسنة فيها",
+        "english": "Establishing the Prayer and the Sunnah Regarding Them"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 950",
+      "inBookRef": "Book 5, Hadith 148",
+      "gradeArabic": ""
+    }
+  ]
+}

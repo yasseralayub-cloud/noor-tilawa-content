@@ -1,0 +1,1265 @@
+{
+  "book": {
+    "slug": "ibnmajah",
+    "name": "Sunan Ibn Majah",
+    "arabicName": "سنن ابن ماجه",
+    "languagePair": "arabic_english",
+    "hadithCount": 4345
+  },
+  "page": 3,
+  "perPage": 50,
+  "total": 4345,
+  "totalPages": 87,
+  "hadiths": [
+    {
+      "id": 46256,
+      "hadithNumber": "101",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَحْمَدُ بْنُ عَبْدَةَ، وَالْحُسَيْنُ بْنُ الْحَسَنِ الْمَرْوَزِيُّ، قَالاَ حَدَّثَنَا الْمُعْتَمِرُ بْنُ سُلَيْمَانَ، عَنْ حُمَيْدٍ، عَنْ أَنَسٍ، قَالَ قِيلَ يَا رَسُولَ اللَّهِ أَىُّ النَّاسِ أَحَبُّ إِلَيْكَ قَالَ ‏ \"‏ عَائِشَةُ ‏\"‏ ‏.‏ قِيلَ مِنَ الرِّجَالِ قَالَ ‏\"‏ أَبُوهَا ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ أَبِي بَكْرٍ الصِّدِّيقِ رضى الله عنه"
+      },
+      "english": {
+        "hadith": "\"It was said: 'O Messenger of Allah, which of the people is most beloved to you?' He said: \"Aishah.' It was asked, 'And among men?' He said: 'Her father.'\"",
+        "heading": "Chapter: The Virtue of Abu Bakr Siddiq (ra)",
+        "narrator": "It was narrated that Anas said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 101",
+      "inBookRef": "Introduction, Hadith 101",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46257,
+      "hadithNumber": "102",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا أَبُو أُسَامَةَ، أَخْبَرَنِي الْجُرَيْرِيُّ، عَنْ عَبْدِ اللَّهِ بْنِ شَقِيقٍ، قَالَ قُلْتُ لِعَائِشَةَ أَىُّ أَصْحَابِهِ كَانَ أَحَبَّ إِلَيْهِ قَالَتْ أَبُو بَكْرٍ ‏.‏ قُلْتُ ثُمَّ أَيُّهُمْ قَالَتْ عُمَرُ ‏.‏ قُلْتُ ثُمَّ أَيُّهُمْ قَالَتْ أَبُو عُبَيْدَةَ ‏.‏",
+        "heading": "باب فَضْلِ عُمَرَ رضى الله عنه"
+      },
+      "english": {
+        "hadith": "\"I said to 'Aishah: 'Which of the (Prophet's) Companions was most beloved to him?' She said: 'Abu Bakr.' I said: 'Then which of them?' She said: ''Umar.' I said: 'Then which of them?' She said: 'Abu 'Ubaidah.'\"",
+        "heading": "Chapter: The Virtue of 'Umar (ra)",
+        "narrator": "It was narrated that 'Abdullah bin Shaqiq said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 102",
+      "inBookRef": "Introduction, Hadith 102",
+      "gradeArabic": ""
+    },
+    {
+      "id": 24457,
+      "hadithNumber": "103",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا إِسْمَاعِيلُ بْنُ مُحَمَّدٍ الطَّلْحِيُّ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ خِرَاشٍ الْحَوْشَبِيُّ، عَنِ الْعَوَّامِ بْنِ حَوْشَبٍ، عَنْ مُجَاهِدٍ، عَنِ ابْنِ عَبَّاسٍ، قَالَ لَمَّا أَسْلَمَ عُمَرُ نَزَلَ جِبْرِيلُ فَقَالَ يَا مُحَمَّدُ لَقَدِ اسْتَبْشَرَ أَهْلُ السَّمَاءِ بِإِسْلاَمِ عُمَرَ ‏.‏",
+        "heading": "باب فَضْلِ عُمَرَ رضى الله عنه"
+      },
+      "english": {
+        "hadith": "\"When 'Umar became Muslim, Jibril came down and said: 'O Muhammed! The people of heaven are rejoicing because of 'Umar's Islam.'\"",
+        "heading": "Chapter: The Virtue of 'Umar (ra)",
+        "narrator": "It was narrated that Ibn 'Abbas said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 103",
+      "inBookRef": "Introduction, Hadith 103",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46258,
+      "hadithNumber": "104",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا إِسْمَاعِيلُ بْنُ مُحَمَّدٍ الطَّلْحِيُّ، أَنْبَأَنَا دَاوُدُ بْنُ عَطَاءٍ الْمَدِينِيُّ، عَنْ صَالِحِ بْنِ كَيْسَانَ، عَنِ ابْنِ شِهَابٍ، عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، عَنْ أُبَىِّ بْنِ كَعْبٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ أَوَّلُ مَنْ يُصَافِحُهُ الْحَقُّ عُمَرُ وَأَوَّلُ مَنْ يُسَلِّمُ عَلَيْهِ وَأَوَّلُ مَنْ يَأْخُذُ بِيَدِهِ فَيُدْخِلُهُ الْجَنَّةَ ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ عُمَرَ رضى الله عنه"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah said: 'The first person with whom Allah will shake hands will be 'Umar, (and he is) the first person to be greeted with the Salam, and the first person who will be taken by the hand and admitted into Paradise.'\"",
+        "heading": "Chapter: The Virtue of 'Umar (ra)",
+        "narrator": "It was narrted that Ubayy bin Ka'b said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 104",
+      "inBookRef": "Introduction, Hadith 104",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46259,
+      "hadithNumber": "105",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عُبَيْدٍ أَبُو عُبَيْدٍ الْمَدِينِيُّ، حَدَّثَنَا عَبْدُ الْمَلِكِ بْنُ الْمَاجِشُونِ، حَدَّثَنِي الزَّنْجِيُّ بْنُ خَالِدٍ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ، قَالَتْ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ اللَّهُمَّ أَعِزَّ الإِسْلاَمَ بِعُمَرَ بْنِ الْخَطَّابِ خَاصَّةً ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ عُمَرَ رضى الله عنه"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah said: 'O Allah! Strengthen Islam with 'Umar bin Khattab in particular.'\"",
+        "heading": "Chapter: The Virtue of 'Umar (ra)",
+        "narrator": "It was narrated that 'Aishah said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 105",
+      "inBookRef": "Introduction, Hadith 105",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46260,
+      "hadithNumber": "106",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا شُعْبَةُ، عَنْ عَمْرِو بْنِ مُرَّةَ، عَنْ عَبْدِ اللَّهِ بْنِ سَلَمَةَ، قَالَ سَمِعْتُ عَلِيًّا، يَقُولُ خَيْرُ النَّاسِ بَعْدَ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ أَبُو بَكْرٍ وَخَيْرُ النَّاسِ بَعْدَ أَبِي بَكْرٍ عُمَرُ ‏.‏",
+        "heading": "باب فَضْلِ عُمَرَ رضى الله عنه"
+      },
+      "english": {
+        "hadith": "\"I heard 'Ali say: 'The best of people after the Messenger of Allah is Abu Bakr, and the best of people after Abu Bakr is 'Umar.'\"",
+        "heading": "Chapter: The Virtue of 'Umar (ra)",
+        "narrator": "It was narrated that 'Abdullah bin Salimah said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 106",
+      "inBookRef": "Introduction, Hadith 106",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46261,
+      "hadithNumber": "107",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ الْحَارِثِ الْمِصْرِيُّ، أَنْبَأَنَا اللَّيْثُ بْنُ سَعْدٍ، حَدَّثَنِي عُقَيْلٌ، عَنِ ابْنِ شِهَابٍ، أَخْبَرَنِي سَعِيدُ بْنُ الْمُسَيَّبِ، أَنَّ أَبَا هُرَيْرَةَ، قَالَ كُنَّا جُلُوسًا عِنْدَ النَّبِيِّ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ بَيْنَا أَنَا نَائِمٌ رَأَيْتُنِي فِي الْجَنَّةِ فَإِذَا أَنَا بِامْرَأَةٍ تَتَوَضَّأُ إِلَى جَانِبِ قَصْرٍ فَقُلْتُ لِمَنْ هَذَا الْقَصْرُ فَقَالَتْ لِعُمَرَ ‏.‏ فَذَكَرْتَ غَيْرَتَهُ فَوَلَّيْتُ مُدْبِرًا ‏\"‏ ‏.‏ قَالَ أَبُو هُرَيْرَةَ فَبَكَى عُمَرُ فَقَالَ أَعَلَيْكَ بِأَبِي وَأُمِّي يَا رَسُولَ اللَّهِ أَغَارُ",
+        "heading": "باب فَضْلِ عُمَرَ رضى الله عنه"
+      },
+      "english": {
+        "hadith": "\"We were sitting with the Prophet and he said: 'While I was sleeping I saw myself in Paradise (in a dream), and I saw a woman performing ablution beside a palace. I asked: \"Whose palace is this?\" She said: \"'Umar's.\" I remembered his protective jealousy, so I turned away and left.'\" Abu Hurairah said: ''Umar wept and said: 'May my father and mother be sacrificed for you, O Messenger of Allah! Would I feel any protective jealousy against you?'\"",
+        "heading": "Chapter: The Virtue of 'Umar (ra)",
+        "narrator": "Abu Hurairah said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 107",
+      "inBookRef": "Introduction, Hadith 107",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46262,
+      "hadithNumber": "108",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو سَلَمَةَ، يَحْيَى بْنُ خَلَفٍ حَدَّثَنَا عَبْدُ الأَعْلَى، عَنْ مُحَمَّدِ بْنِ إِسْحَاقَ، عَنْ مَكْحُولٍ، عَنْ غُضَيْفِ بْنِ الْحَارِثِ، عَنْ أَبِي ذَرٍّ، قَالَ سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ إِنَّ اللَّهَ وَضَعَ الْحَقَّ عَلَى لِسَانِ عُمَرَ يَقُولُ بِهِ ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ عُمَرَ رضى الله عنه"
+      },
+      "english": {
+        "hadith": "\"I heard the Messenger of Allah say: 'Allah has placed the truth on the tongue of 'Umar, and he speaks with that (truth).'\"",
+        "heading": "Chapter: The Virtue of 'Umar (ra)",
+        "narrator": "It was narrated that Abu Dharr said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 108",
+      "inBookRef": "Introduction, Hadith 108",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46263,
+      "hadithNumber": "109",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو مَرْوَانَ، مُحَمَّدُ بْنُ عُثْمَانَ الْعُثْمَانِيُّ حَدَّثَنَا أَبِي عُثْمَانُ بْنُ خَالِدٍ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ أَبِي الزِّنَادِ، عَنْ أَبِيهِ، عَنِ الأَعْرَجِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ لِكُلِّ نَبِيٍّ رَفِيقٌ فِي الْجَنَّةِ وَرَفِيقِي فِيهَا عُثْمَانُ بْنُ عَفَّانَ ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ عُثْمَانَ رضى الله عنه"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah said: \"Every Prophet will have a friend in Paradise, and my friend there will be 'Uthman bin 'Affan.\"",
+        "heading": "Chapter: The Virtues of 'Uthman (ra)",
+        "narrator": "It was narrated from Abu Hurairah that:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 109",
+      "inBookRef": "Introduction, Hadith 109",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46264,
+      "hadithNumber": "110",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو مَرْوَانَ، مُحَمَّدُ بْنُ عُثْمَانَ الْعُثْمَانِيُّ حَدَّثَنَا أَبِي عُثْمَانُ بْنُ خَالِدٍ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ أَبِي الزِّنَادِ، عَنْ أَبِي الزِّنَادِ، عَنِ الأَعْرَجِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ لَقِيَ عُثْمَانَ عِنْدَ بَابِ الْمَسْجِدِ فَقَالَ ‏\"‏ يَا عُثْمَانُ هَذَا جِبْرِيلُ أَخْبَرَنِي أَنَّ اللَّهَ قَدْ زَوَّجَكَ أُمَّ كُلْثُومٍ بِمِثْلِ صَدَاقِ رُقَيَّةَ عَلَى مِثْلِ صُحْبَتِهَا ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ عُثْمَانَ رضى الله عنه"
+      },
+      "english": {
+        "hadith": "The Prophet met 'Uthman at the door of the mosque and said: \"O 'Uthman! Jibril has told me that Allah married you to Umm Kulthum for a dowry like that of Ruqayyah, provided that you treat her as you treated Ruqayyah.\"",
+        "heading": "Chapter: The Virtues of 'Uthman (ra)",
+        "narrator": "It was narrated from Abu Hurairah that:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 110",
+      "inBookRef": "Introduction, Hadith 110",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46265,
+      "hadithNumber": "111",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ إِدْرِيسَ، عَنْ هِشَامِ بْنِ حَسَّانَ، عَنْ مُحَمَّدِ بْنِ سِيرِينَ، عَنْ كَعْبِ بْنِ عُجْرَةَ، قَالَ ذَكَرَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ فِتْنَةً فَقَرَّبَهَا فَمَرَّ رَجُلٌ مُقَنَّعٌ رَأْسُهُ فَقَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ هَذَا يَوْمَئِذٍ عَلَى الْهُدَى ‏\"‏ ‏.‏ فَوَثَبْتُ فَأَخَذْتُ بِضَبْعَىْ عُثْمَانَ ثُمَّ اسْتَقْبَلْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ فَقُلْتُ هَذَا قَالَ ‏\"‏ هَذَا ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ عُثْمَانَ رضى الله عنه"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah mentioned a Fitnah (tribulation) that had drawn nigh. Then a man passed by with his head covered. The Messenger of Allah said: 'On that day, this man will be following right guidance.' I leapt up and took hold of 'Uthman's arms, then I turned to face the Messenger of Allah and said: 'This man?' He said: 'This man.'\"",
+        "heading": "Chapter: The Virtues of 'Uthman (ra)",
+        "narrator": "It was narrated that Ka'b bin 'Ujrah said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 111",
+      "inBookRef": "Introduction, Hadith 111",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46266,
+      "hadithNumber": "112",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، حَدَّثَنَا الْفَرَجُ بْنُ فَضَالَةَ، عَنْ رَبِيعَةَ بْنِ يَزِيدَ الدِّمَشْقِيِّ، عَنِ النُّعْمَانِ بْنِ بَشِيرٍ، عَنْ عَائِشَةَ، قَالَتْ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ يَا عُثْمَانُ إِنْ وَلاَّكَ اللَّهُ هَذَا الأَمْرَ يَوْمًا فَأَرَادَكَ الْمُنَافِقُونَ أَنْ تَخْلَعَ قَمِيصَكَ الَّذِي قَمَّصَكَ اللَّهُ فَلاَ تَخْلَعْهُ ‏\" ‏ ‏.‏ يَقُولُ ذَلِكَ ثَلاَثَ مَرَّاتٍ ‏.‏ قَالَ النُّعْمَانُ فَقُلْتُ لِعَائِشَةَ مَا مَنَعَكِ أَنْ تُعْلِمِي النَّاسَ بِهَذَا قَالَتْ أُنْسِيتُهُ وَاللَّهِ ‏.‏",
+        "heading": "باب فَضْلِ عُثْمَانَ رضى الله عنه"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah said: \"O 'Uthman, if Allah places you in authority over this matter (as the caliph) some day and the hypocrites want to rid you of the garment with which Allah has clothed you (i.e., the position of caliph), do not take it off.\" He said that three times. (One of the narrators) Nu'man said: \"I said to 'Aishah: 'What kept you from telling the people that?' She said: 'I was made to forget it.'\"",
+        "heading": "Chapter: The Virtues of 'Uthman (ra)",
+        "narrator": "It was narrated that 'Aishah said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 112",
+      "inBookRef": "Introduction, Hadith 112",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46267,
+      "hadithNumber": "113",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ نُمَيْرٍ، وَعَلِيُّ بْنُ مُحَمَّدٍ، قَالاَ حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا إِسْمَاعِيلُ بْنُ أَبِي خَالِدٍ، عَنْ قَيْسِ بْنِ أَبِي حَازِمٍ، عَنْ عَائِشَةَ، قَالَتْ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ فِي مَرَضِهِ ‏ \"‏ وَدِدْتُ أَنَّ عِنْدِي بَعْضَ أَصْحَابِي ‏\"‏ ‏.‏ قُلْنَا يَا رَسُولَ اللَّهِ أَلاَ نَدْعُو لَكَ أَبَا بَكْرٍ فَسَكَتَ قُلْنَا أَلاَ نَدْعُو لَكَ عُمَرَ فَسَكَتَ قُلْنَا أَلاَ نَدْعُو لَكَ عُثْمَانَ قَالَ ‏\"‏ نَعَمْ ‏\"‏ ‏.‏ فَجَاءَ عُثْمَانُ فَخَلاَ بِهِ فَجَعَلَ النَّبِيُّ ـ صلى الله عليه وسلم ـ يُكَلِّمُهُ وَوَجْهُ عُثْمَانَ يَتَغَيَّرُ ‏.‏ قَالَ قَيْسٌ فَحَدَّثَنِي أَبُو سَهْلَةَ مَوْلَى عُثْمَانَ أَنَّ عُثْمَانَ بْنَ عَفَّانَ قَالَ يَوْمَ الدَّارِ إِنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ عَهِدَ إِلَىَّ عَهْدًا وَأَنَا صَائِرٌ إِلَيْهِ ‏.‏ وَقَالَ عَلِيٌّ فِي حَدِيثِهِ وَأَنَا صَابِرٌ عَلَيْهِ ‏.‏ قَالَ قَيْسٌ فَكَانُوا يُرَوْنَهُ ذَلِكَ الْيَوْمَ ‏.‏",
+        "heading": "باب فَضْلِ عُثْمَانَ رضى الله عنه"
+      },
+      "english": {
+        "hadith": "\"When he was ill, the Messenger of Allah said: 'I would like to have some of my Companions with me.' We said: 'O Messenger of Allah! Shall we call Abu Bakr for you?' But he remained silent. We said: 'Shall we call 'Umar for you?' But he remained silent. We said: 'Shall we call 'Uthman for you?' He said: 'Yes.' So 'Uthman came and he spoke to him in private. The Prophet started to speak to him and 'Uthman's expression changed.\" Qais said: \"Abu Sahlah, the freed slave of 'Uthman, narrated to me that on the Day of the House, 'Uthman bin 'Affan said: 'The Messenger of Allah told me what would come to pass and now I am coming to that day.'\"In his narration of the Hadith, 'Ali (one of the narrators) said (that he said): \"And I am going to bear it with patience.\" Qais said: \"They used to think that that was the Day of the House.\"",
+        "heading": "Chapter: The Virtues of 'Uthman (ra)",
+        "narrator": "It was narrated that 'Aishah said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 113",
+      "inBookRef": "Introduction, Hadith 113",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46268,
+      "hadithNumber": "114",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، وَأَبُو مُعَاوِيَةَ وَعَبْدُ اللَّهِ بْنُ نُمَيْرٍ عَنِ الأَعْمَشِ، عَنْ عَدِيِّ بْنِ ثَابِتٍ، عَنْ زِرِّ بْنِ حُبَيْشٍ، عَنْ عَلِيٍّ، قَالَ عَهِدَ إِلَىَّ النَّبِيُّ الأُمِّيُّ ـ صلى الله عليه وسلم ـ أَنَّهُ لاَ يُحِبُّنِي إِلاَّ مُؤْمِنٌ وَلاَ يُبْغِضُنِي إِلاَّ مُنَافِقٌ ‏.‏",
+        "heading": "باب فَضْلِ عَلِيِّ بْنِ أَبِي طَالِبٍ رضى الله عنه"
+      },
+      "english": {
+        "hadith": "\"The Unlettered Prophet informed me (saying) that none but a believer would love me and none but a hypocrite would hate me.\"",
+        "heading": "Chapter: The Virtue of `Ali ibn Abi Talib (ra)",
+        "narrator": "It was narrated that 'Ali said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 114",
+      "inBookRef": "Introduction, Hadith 114",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46269,
+      "hadithNumber": "115",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، حَدَّثَنَا شُعْبَةُ، عَنْ سَعْدِ بْنِ إِبْرَاهِيمَ، قَالَ سَمِعْتُ إِبْرَاهِيمَ بْنَ سَعْدِ بْنِ أَبِي وَقَّاصٍ، يُحَدِّثُ عَنْ أَبِيهِ، عَنِ النَّبِيِّ ـ صلى الله عليه وسلم ـ أَنَّهُ قَالَ لِعَلِيٍّ ‏ \"‏ أَلاَ تَرْضَى أَنْ تَكُونَ مِنِّي بِمَنْزِلَةِ هَارُونَ مِنْ مُوسَى ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ عَلِيِّ بْنِ أَبِي طَالِبٍ رضى الله عنه"
+      },
+      "english": {
+        "hadith": "The Prophet said to 'Ali: \"Would it not please you to be to me as Harun was to Musa?\"",
+        "heading": "Chapter: The Virtue of `Ali ibn Abi Talib (ra)",
+        "narrator": "Sa'd bin Abu Waqqas narrated from his father that:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 115",
+      "inBookRef": "Introduction, Hadith 115",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46270,
+      "hadithNumber": "116",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا أَبُو الْحُسَيْنِ، أَخَبَرَنِي حَمَّادُ بْنُ سَلَمَةَ، عَنْ عَلِيِّ بْنِ زَيْدِ بْنِ جُدْعَانَ، عَنْ عَدِيِّ بْنِ ثَابِتٍ، عَنِ الْبَرَاءِ بْنِ عَازِبٍ، قَالَ أَقْبَلْنَا مَعَ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ فِي حَجَّتِهِ الَّتِي حَجَّ فَنَزَلَ فِي الطَّرِيقِ فَأَمَرَ الصَّلاَةَ جَامِعَةً فَأَخَذَ بِيَدِ عَلِيٍّ فَقَالَ ‏ \"‏ أَلَسْتُ أَوْلَى بِالْمُؤْمِنِينَ مِنْ أَنْفُسِهِمْ ‏\"‏ ‏.‏ قَالُوا بَلَى ‏.‏ قَالَ ‏\"‏ أَلَسْتُ أَوْلَى بِكُلِّ مُؤْمِنٍ مِنْ نَفْسِهِ ‏\"‏ ‏.‏ قَالُوا بَلَى ‏.‏ قَالَ ‏\"‏ فَهَذَا وَلِيُّ مَنْ أَنَا مَوْلاَهُ اللَّهُمَّ وَالِ مَنْ وَالاَهُ اللَّهُمَّ عَادِ مَنْ عَادَاهُ ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ عَلِيِّ بْنِ أَبِي طَالِبٍ رضى الله عنه"
+      },
+      "english": {
+        "hadith": "\"We returned with the Messenger of Allah from his Hajj that he had performed, and we stopped at some point on the road. He commanded that prayer should be performed in congregation, then he took the hand of 'Ali and said: 'Am I not dearer to the believers than their own selves?' They said: 'Yes indeed.' He said: 'Am I not dearer to every believer than his own self?' They said: 'Yes indeed.' He said: 'This man is the friend of those whose master I am.' O Allah, take as friends those who take him as a friend, and take as enemies those who take him as an enemy.'\"",
+        "heading": "Chapter: The Virtue of `Ali ibn Abi Talib (ra)",
+        "narrator": "It was narrated that Bara' bin 'Azib said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 116",
+      "inBookRef": "Introduction, Hadith 116",
+      "gradeArabic": ""
+    },
+    {
+      "id": 24471,
+      "hadithNumber": "117",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عُثْمَانُ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا ابْنُ أَبِي لَيْلَى، حَدَّثَنَا الْحَكَمُ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ أَبِي لَيْلَى، قَالَ كَانَ أَبُو لَيْلَى يَسْمُرُ مَعَ عَلِيٍّ فَكَانَ يَلْبَسُ ثِيَابَ الصَّيْفِ فِي الشِّتَاءِ وَثِيَابَ الشِّتَاءِ فِي الصَّيْفِ فَقُلْنَا لَوْ سَأَلْتَهُ فَقَالَ إِنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ بَعَثَ إِلَىَّ وَأَنَا أَرْمَدُ الْعَيْنِ يَوْمَ خَيْبَرَ قُلْتُ يَا رَسُولَ اللَّهِ إِنِّي أَرْمَدُ الْعَيْنِ ‏.‏ فَتَفَلَ فِي عَيْنِي ثُمَّ قَالَ ‏ \"‏ اللَّهُمَّ أَذْهِبْ عَنْهُ الْحَرَّ وَالْبَرْدَ ‏\"‏ ‏.‏ قَالَ فَمَا وَجَدْتُ حَرًّا وَلاَ بَرْدًا بَعْدَ يَوْمِئِذٍ ‏.‏ وَقَالَ ‏\"‏ لأَبْعَثَنَّ رَجُلاً يُحِبُّ اللَّهَ وَرَسُولَهُ وَيُحِبُّهُ اللَّهُ وَرَسُولُهُ لَيْسَ بِفَرَّارٍ ‏\"‏ ‏.‏ فَتَشَوَّفَ لَهَا النَّاسُ فَبَعَثَ إِلَى عَلِيٍّ فَأَعْطَاهَا إِيَّاهُ ‏.‏",
+        "heading": "باب فَضْلِ عَلِيِّ بْنِ أَبِي طَالِبٍ رضى الله عنه"
+      },
+      "english": {
+        "hadith": "\"Abu Laila used to travel with 'Ali, and he used to wear summer clothes in winter and winter clothes in summer. We said: 'Why don't you ask him (about that)?' He said: \"The Messenger of Allah sent for me and my eyes were sore, on the Day of Khaibar. I said: 'O Messenger of Allah, my eyes are sore.' He put some spittle into my eyes, then he said: 'O Allah, take heat and cold away from him.' I never felt hot or cold again after that day. He (the Prophet) said: 'I will send a man who loves Allah and His Messenger, and whom Allah and His Messenger love, and he is not one who flees from the battlefield.' The people craned their necks to see, and he sent for 'Ali and gave it (the banner) to him.\"",
+        "heading": "Chapter: The Virtue of `Ali ibn Abi Talib (ra)",
+        "narrator": "It was narrated that 'Abdur-Rahman bin Abu laila said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 117",
+      "inBookRef": "Introduction, Hadith 117",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46271,
+      "hadithNumber": "118",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ مُوسَى الْوَاسِطِيُّ، حَدَّثَنَا الْمُعَلَّى بْنُ عَبْدِ الرَّحْمَنِ، حَدَّثَنَا ابْنُ أَبِي ذِئْبٍ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ الْحَسَنُ وَالْحُسَيْنُ سَيِّدَا شَبَابِ أَهْلِ الْجَنَّةِ وَأَبُوهُمَا خَيْرٌ مِنْهُمَا ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ عَلِيِّ بْنِ أَبِي طَالِبٍ رضى الله عنه"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah said: 'Hasan and Husain will be the leaders of the youth of Paradise, and their father is better than them.\"",
+        "heading": "Chapter: The Virtue of `Ali ibn Abi Talib (ra)",
+        "narrator": "It was narrated that Ibn 'Umar said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 118",
+      "inBookRef": "Introduction, Hadith 118",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46272,
+      "hadithNumber": "119",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَسُوَيْدُ بْنُ سَعِيدٍ، وَإِسْمَاعِيلُ بْنُ مُوسَى، قَالُوا حَدَّثَنَا شَرِيكٌ، عَنْ أَبِي إِسْحَاقَ، عَنْ حُبْشِيِّ بْنِ جُنَادَةَ، قَالَ سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ عَلِيٌّ مِنِّي وَأَنَا مِنْهُ وَلاَ يُؤَدِّي عَنِّي إِلاَّ عَلِيٌّ ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ عَلِيِّ بْنِ أَبِي طَالِبٍ رضى الله عنه"
+      },
+      "english": {
+        "hadith": "\"I heard the Messenger of Allah say: ''Ali is part of me and I am part of him, and no one will represent me except 'Ali.'\"",
+        "heading": "Chapter: The Virtue of `Ali ibn Abi Talib (ra)",
+        "narrator": "It was narrated that Hubshi bin Junadah said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 119",
+      "inBookRef": "Introduction, Hadith 119",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46273,
+      "hadithNumber": "120",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ إِسْمَاعِيلَ الرَّازِيُّ، حَدَّثَنَا عُبَيْدُ اللَّهِ بْنُ مُوسَى، أَنْبَأَنَا الْعَلاَءُ بْنُ صَالِحٍ، عَنِ الْمِنْهَالِ، عَنْ عَبَّادِ بْنِ عَبْدِ اللَّهِ، قَالَ قَالَ عَلِيٌّ أَنَا عَبْدُ اللَّهِ، وَأَخُو، رَسُولِهِ ـ صلى الله عليه وسلم ـ وَأَنَا الصِّدِّيقُ الأَكْبَرُ، لاَ يَقُولُهَا بَعْدِي إِلاَّ كَذَّابٌ صَلَّيْتُ قَبْلَ النَّاسِ لِسَبْعِ سِنِينَ ‏.‏",
+        "heading": "باب فَضْلِ عَلِيِّ بْنِ أَبِي طَالِبٍ رضى الله عنه"
+      },
+      "english": {
+        "hadith": "\"'Ali said: 'I am the slave of Allah and the brother of His Messenger. I am the greatest teller of the truth (Siddiq Akbar), and no one will say this after me except a liar. I prayed seven years before the people.\"",
+        "heading": "Chapter: The Virtue of `Ali ibn Abi Talib (ra)",
+        "narrator": "It was narrated that 'Abbad bin 'Abdullah said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 120",
+      "inBookRef": "Introduction, Hadith 120",
+      "gradeArabic": ""
+    },
+    {
+      "id": 24475,
+      "hadithNumber": "121",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، حَدَّثَنَا مُوسَى بْنُ مُسْلِمٍ، عَنِ ابْنِ سَابِطٍ، - وَهُوَ عَبْدُ الرَّحْمَنِ - عَنْ سَعْدِ بْنِ أَبِي وَقَّاصٍ، قَالَ قَدِمَ مُعَاوِيَةُ فِي بَعْضِ حَجَّاتِهِ فَدَخَلَ عَلَيْهِ سَعْدٌ فَذَكَرُوا عَلِيًّا فَنَالَ مِنْهُ فَغَضِبَ سَعْدٌ وَقَالَ تَقُولُ هَذَا لِرَجُلٍ سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ مَنْ كُنْتُ مَوْلاَهُ فَعَلِيٌّ مَوْلاَهُ ‏\"‏ ‏.‏ وَسَمِعْتُهُ يَقُولُ ‏\"‏ أَنْتَ مِنِّي بِمَنْزِلَةِ هَارُونَ مِنْ مُوسَى إِلاَّ أَنَّهُ لاَ نَبِيَّ بَعْدِي ‏\"‏ ‏.‏ وَسَمِعْتُهُ يَقُولُ ‏\"‏ لأُعْطِيَنَّ الرَّايَةَ الْيَوْمَ رَجُلاً يُحِبُّ اللَّهَ وَرَسُولَهُ ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ عَلِيِّ بْنِ أَبِي طَالِبٍ رضى الله عنه"
+      },
+      "english": {
+        "hadith": "\"Mu`awiyah came on one of his pilgrimages and Sa`d entered upon him. They mentioned `Ali, and Mu`awiyah criticized him. Sa`d became angry and said: 'Are you saying this of a man of whom I heard the Messenger of Allah (ﷺ) say: \"If I am a person's close friend, `Ali is also his close friend.\" And I heard him say: \"You are to me like Harun was to Musa, except that there will be no Prophet after me.\" And I heard him say: \"I will give the banner today to a man who loves Allah and His Messenger.\"",
+        "heading": "Chapter: The Virtue of `Ali ibn Abi Talib (ra)",
+        "narrator": "It was narrated that Sa`d bin Waqqas said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 121",
+      "inBookRef": "Introduction, Hadith 121",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46274,
+      "hadithNumber": "122",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا سُفْيَانُ، عَنْ مُحَمَّدِ بْنِ الْمُنْكَدِرِ، عَنْ جَابِرٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ يَوْمَ قُرَيْظَةَ ‏ \"‏ مَنْ يَأْتِينَا بِخَبَرِ الْقَوْمِ ‏\"‏ ‏.‏ فَقَالَ الزُّبَيْرُ أَنَا ‏.‏ فَقَالَ ‏\"‏ مَنْ يَأْتِينَا بِخَبَرِ الْقَوْمِ ‏\"‏ ‏.‏ قَالَ الزُّبَيْرُ أَنَا ‏.‏ ثَلاَثًا فَقَالَ النَّبِيُّ ـ صلى الله عليه وسلم ـ ‏\"‏ لِكُلِّ نَبِيٍّ حَوَارِيٌّ وَإِنَّ حَوَارِيَّ الزُّبَيْرُ ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ الزُّبَيْرِ رضى الله عنه"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah said on the Day of Quraizah: 'Who will bring us news of the people?' Zubair said: 'I will.' The Prophet said: 'Who will bring us news of the people?' Zubair said: 'I will,' three times. Every Prophet has a Hawari (sincere supporter or disciple) and my Hawari is Zubair.'\"",
+        "heading": "Chapter: The Virtues of Zubayr (ra)",
+        "narrator": "It was narrated that Jabir said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 122",
+      "inBookRef": "Introduction, Hadith 122",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46275,
+      "hadithNumber": "123",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، حَدَّثَنَا هِشَامُ بْنُ عُرْوَةَ، عَنْ أَبِيهِ، عَنْ عَبْدِ اللَّهِ بْنِ الزُّبَيْرِ، عَنِ الزُّبَيْرِ، قَالَ لَقَدْ جَمَعَ لِي رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ أَبَوَيْهِ يَوْمَ أُحُدٍ ‏.‏",
+        "heading": "باب فَضْلِ الزُّبَيْرِ رضى الله عنه"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah named his parents together for me on the Day of Uhud.\"",
+        "heading": "Chapter: The Virtues of Zubayr (ra)",
+        "narrator": "It was narrated that Zubair said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 123",
+      "inBookRef": "Introduction, Hadith 123",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46276,
+      "hadithNumber": "124",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، وَهَدِيَّةُ بْنُ عَبْدِ الْوَهَّابِ، قَالاَ حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، قَالَ قَالَتْ لِي عَائِشَةُ يَا عُرْوَةُ كَانَ أَبَوَاكَ مِنَ ‏‏{الَّذِينَ اسْتَجَابُوا لِلَّهِ وَالرَّسُولِ مِنْ بَعْدِ مَا أَصَابَهُمُ الْقَرْحُ} أَبُو بَكْرٍ وَالزُّبَيْرُ ‏.‏",
+        "heading": "باب فَضْلِ الزُّبَيْرِ رضى الله عنه"
+      },
+      "english": {
+        "hadith": "''Aishah said to me: 'O 'Urwah, your two fathers were of those who answered (the Call of) Allah and the Messenger (Muhammed) after being wounded,\" (they were) Abu Bakr and Zubair.''",
+        "heading": "Chapter: The Virtues of Zubayr (ra)",
+        "narrator": "It was narrated from Hisham bin 'Urwah that his father said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 124",
+      "inBookRef": "Introduction, Hadith 124",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46277,
+      "hadithNumber": "125",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، وَعَمْرُو بْنُ عَبْدِ اللَّهِ الأَوْدِيُّ، قَالاَ حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا الصَّلْتُ الأَزْدِيُّ، حَدَّثَنَا أَبُو نَضْرَةَ، عَنْ جَابِرٍ، أَنَّ طَلْحَةَ، مَرَّ عَلَى النَّبِيِّ ـ صلى الله عليه وسلم ـ فَقَالَ ‏ \"‏ شَهِيدٌ يَمْشِي عَلَى وَجْهِ الأَرْضِ ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ طَلْحَةَ بْنِ عُبَيْدِ اللَّهِ رضى الله عنه"
+      },
+      "english": {
+        "hadith": "Talhah passed by the Prophet and he said: \"A martyr walking upon the face of the earth.\"",
+        "heading": "Chapter: The Virtues of Talha ibn Ubaidillah (ra)",
+        "narrator": "It was narrated from Jabir that:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 125",
+      "inBookRef": "Introduction, Hadith 125",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46278,
+      "hadithNumber": "126",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَحْمَدُ بْنُ الأَزْهَرِ، حَدَّثَنَا عَمْرُو بْنُ عُثْمَانَ، حَدَّثَنَا زُهَيْرُ بْنُ مُعَاوِيَةَ، حَدَّثَنِي إِسْحَاقُ بْنُ يَحْيَى بْنِ طَلْحَةَ، عَنْ مُوسَى بْنِ طَلْحَةَ، عَنْ مُعَاوِيَةَ بْنِ أَبِي سُفْيَانَ، قَالَ نَظَرَ النَّبِيُّ ـ صلى الله عليه وسلم ـ إِلَى طَلْحَةَ فَقَالَ ‏ \"‏ هَذَا مِمَّنْ قَضَى نَحْبَهُ ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ طَلْحَةَ بْنِ عُبَيْدِ اللَّهِ رضى الله عنه"
+      },
+      "english": {
+        "hadith": "\"The Prophet looked at Talhah and said: 'This is one of those who fulfilled their covenant.'\"",
+        "heading": "Chapter: The Virtues of Talha ibn Ubaidillah (ra)",
+        "narrator": "It was narrated that Mu'awiyah bin Abu Sufyan said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 126",
+      "inBookRef": "Introduction, Hadith 126",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46279,
+      "hadithNumber": "127",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَحْمَدُ بْنُ سِنَانٍ، حَدَّثَنَا يَزِيدُ بْنُ هَارُونَ، أَنْبَأَنَا إِسْحَاقُ، عَنْ مُوسَى بْنِ طَلْحَةَ، قَالَ كُنَّا عِنْدَ مُعَاوِيَةَ فَقَالَ أَشْهَدُ لَسَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ طَلْحَةُ مِمَّنْ قَضَى نَحْبَهُ ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ طَلْحَةَ بْنِ عُبَيْدِ اللَّهِ رضى الله عنه"
+      },
+      "english": {
+        "hadith": "We were with Mu'awiyah and he said: \"I heard the Messenger of Allah say: 'Talhah is one of those who fulfilled their covenant.'\"",
+        "heading": "Chapter: The Virtues of Talha ibn Ubaidillah (ra)",
+        "narrator": "It was narrated that Musa bin Talhah said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 127",
+      "inBookRef": "Introduction, Hadith 127",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46280,
+      "hadithNumber": "128",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، عَنْ إِسْمَاعِيلَ، عَنْ قَيْسٍ، قَالَ رَأَيْتُ يَدَ طَلْحَةَ شَلاَّءَ وَقَى بِهَا رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَوْمَ أُحُدٍ ‏.‏",
+        "heading": "باب فَضْلِ طَلْحَةَ بْنِ عُبَيْدِ اللَّهِ رضى الله عنه"
+      },
+      "english": {
+        "hadith": "\"I saw the paralyzed hand of Talhah, with which he had defended the Messenger of Allah on the Day of Uhud.\"",
+        "heading": "Chapter: The Virtues of Talha ibn Ubaidillah (ra)",
+        "narrator": "It was narrated that Qais said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 128",
+      "inBookRef": "Introduction, Hadith 128",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46281,
+      "hadithNumber": "129",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، حَدَّثَنَا شُعْبَةُ، عَنْ سَعْدِ بْنِ إِبْرَاهِيمَ، عَنْ عَبْدِ اللَّهِ بْنِ شَدَّادٍ، عَنْ عَلِيٍّ، قَالَ مَا رَأَيْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ جَمَعَ أَبَوَيْهِ لأَحَدٍ غَيْرِ سَعْدِ بْنِ مَالِكٍ فَإِنَّهُ قَالَ لَهُ يَوْمَ أُحُدٍ ‏ \"‏ ارْمِ سَعْدُ فِدَاكَ أَبِي وَأُمِّي ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ سَعْدِ بْنِ أَبِي وَقَّاصٍ رضى الله عنه"
+      },
+      "english": {
+        "hadith": "\"I never saw the Messenger of Allah mention his parents together for anyone except Sa'd bin Malik. He said to him on the Day of Uhud: 'Shoot, Sa'd! May my father and mother be sacrificed for you!'\"",
+        "heading": "Chapter: The Virtue of Sa`d ibn Abi Waqqas (ra)",
+        "narrator": "It was narrated that 'Ali said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 129",
+      "inBookRef": "Introduction, Hadith 129",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46282,
+      "hadithNumber": "130",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ رُمْحٍ، أَنْبَأَنَا اللَّيْثُ بْنُ سَعْدٍ، ح وَحَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا حَاتِمُ بْنُ إِسْمَاعِيلَ، وَإِسْمَاعِيلُ بْنُ عَيَّاشٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، قَالَ سَمِعْتُ سَعْدَ بْنَ أَبِي وَقَّاصٍ، يَقُولُ لَقَدْ جَمَعَ لِي رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ يَوْمَ أُحُدٍ أَبَوَيْهِ فَقَالَ ‏ \"‏ ارْمِ سَعْدُ فِدَاكَ أَبِي وَأُمِّي ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ سَعْدِ بْنِ أَبِي وَقَّاصٍ رضى الله عنه"
+      },
+      "english": {
+        "hadith": "\"I heard Sa'd bin Abu Waqqas say: 'The Messenger of Allah mentioned his parents together for me on the Day of Uhud. He said: 'Shoot, Sa'd! May my father and mother be sacrificed for you!'\"",
+        "heading": "Chapter: The Virtue of Sa`d ibn Abi Waqqas (ra)",
+        "narrator": "It was narrated that Sa'eed bin Musayyab said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 130",
+      "inBookRef": "Introduction, Hadith 130",
+      "gradeArabic": ""
+    },
+    {
+      "id": 24485,
+      "hadithNumber": "131",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ إِدْرِيسَ، وَخَالِي، يَعْلَى وَوَكِيعٌ عَنْ إِسْمَاعِيلَ، عَنْ قَيْسٍ، قَالَ سَمِعْتُ سَعْدَ بْنَ أَبِي وَقَّاصٍ، يَقُولُ إِنِّي لأَوَّلُ الْعَرَبِ رَمَى بِسَهْمٍ فِي سَبِيلِ اللَّهِ ‏.‏",
+        "heading": "باب فَضْلِ سَعْدِ بْنِ أَبِي وَقَّاصٍ رضى الله عنه"
+      },
+      "english": {
+        "hadith": "\"I heard Sa'd bin Abu Waqqas say: 'I am the first of the Arabs to shoot an arrow in the cause of Allah.'\"",
+        "heading": "Chapter: The Virtue of Sa`d ibn Abi Waqqas (ra)",
+        "narrator": "It was narrated that Qais said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 131",
+      "inBookRef": "Introduction, Hadith 131",
+      "gradeArabic": ""
+    },
+    {
+      "id": 24486,
+      "hadithNumber": "132",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مَسْرُوقُ بْنُ الْمَرْزُبَانِ، حَدَّثَنَا يَحْيَى بْنُ أَبِي زَائِدَةَ، عَنْ هَاشِمِ بْنِ هَاشِمٍ، قَالَ سَمِعْتُ سَعِيدَ بْنَ الْمُسَيَّبِ، يَقُولُ قَالَ سَعْدُ بْنُ أَبِي وَقَّاصٍ مَا أَسْلَمَ أَحَدٌ فِي الْيَوْمِ الَّذِي أَسْلَمْتُ فِيهِ وَلَقَدْ مَكَثْتُ سَبْعَةَ أَيَّامٍ وَإِنِّي لَثُلُثُ الإِسْلاَمِ ‏.‏",
+        "heading": "باب فَضْلِ سَعْدِ بْنِ أَبِي وَقَّاصٍ رضى الله عنه"
+      },
+      "english": {
+        "hadith": "\"I heard Sa'eed bin Musayyab say: 'Sa'd bin Abu Waqqas said: 'No one else became Muslim on the same day as I did; for seven days I was one-third of Islam.'\"",
+        "heading": "Chapter: The Virtue of Sa`d ibn Abi Waqqas (ra)",
+        "narrator": "It was narrated that Hashim bin Hashim said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 132",
+      "inBookRef": "Introduction, Hadith 132",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46283,
+      "hadithNumber": "133",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا عِيسَى بْنُ يُونُسَ، حَدَّثَنَا صَدَقَةُ بْنُ الْمُثَنَّى أَبُو الْمُثَنَّى النَّخَعِيُّ، عَنْ جَدِّهِ، رِيَاحِ بْنِ الْحَارِثِ سَمِعَ جَدَّهُ، سَعِيدَ بْنَ زَيْدِ بْنِ عَمْرِو بْنِ نُفَيْلٍ يَقُولُ كَانَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ عَاشِرَ عَشَرَةٍ فَقَالَ ‏ \"‏ أَبُو بَكْرٍ فِي الْجَنَّةِ وَعُمَرُ فِي الْجَنَّةِ وَعُثْمَانُ فِي الْجَنَّةِ وَعَلِيٌّ فِي الْجَنَّةِ وَطَلْحَةُ فِي الْجَنَّةِ وَالزُّبَيْرُ فِي الْجَنَّةِ وَسَعْدٌ فِي الْجَنَّةِ وَعَبْدُ الرَّحْمَنِ فِي الْجَنَّةِ ‏\"‏ ‏.‏ فَقِيلَ لَهُ مَنِ التَّاسِعُ قَالَ أَنَا ‏.‏",
+        "heading": "باب فَضَائِلِ الْعَشَرَةِ رضى الله عنهم"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah was one of the Ten (given glad tidings of Paradise). He said: 'Abu Bakr will be in Paradise; 'Umar will be in Paradise; 'Uthman will be in Paradise; 'Ali will be in Paradise; Talhah will be in Paradise; Zubair will be in Paradise; Sa'd will be in Paradise; 'Abdur-Rahman will be in Paradise.\" He was asked: 'Who will be the ninth?' He said: 'I will.'\"",
+        "heading": "Chapter: The Virtue of the Ten (ra)",
+        "narrator": "It was narrated that Sa'eed bin Zaid bin 'Amr bin Nufail said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 133",
+      "inBookRef": "Introduction, Hadith 133",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46284,
+      "hadithNumber": "134",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا ابْنُ أَبِي عَدِيٍّ، عَنْ شُعْبَةَ، عَنْ حُصَيْنٍ، عَنْ هِلاَلِ بْنِ يَسَافٍ، عَنْ عَبْدِ اللَّهِ بْنِ ظَالِمٍ، عَنْ سَعِيدِ بْنِ زَيْدٍ، قَالَ أَشْهَدُ عَلَى رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ أَنِّي سَمِعْتُهُ يَقُولُ ‏ \"‏ اثْبُتْ حِرَاءُ فَمَا عَلَيْكَ إِلاَّ نَبِيٌّ أَوْ صِدِّيقٌ أَوْ شَهِيدٌ ‏\"‏ ‏.‏ وَعَدَّهُمْ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ أَبُو بَكْرٍ وَعُمَرُ وَعُثْمَانُ وَعَلِيٌّ وَطَلْحَةُ وَالزُّبَيْرُ وَسَعْدٌ وَابْنُ عَوْفٍ وَسَعِيدُ بْنُ زَيْدٍ ‏.‏",
+        "heading": "باب فَضَائِلِ الْعَشَرَةِ رضى الله عنهم"
+      },
+      "english": {
+        "hadith": "'I bear witness that I heard the Messenger of Allah say: 'Stand firm, O (mountain of) Hira', for there is no one upon you but a Prophet, a Siddiq or a martyr.' \" Then he listed them as follows: \"The Messenger of Allah, Abu Bakr, 'Umar, 'Uthman, 'Ali, Talhah, Zubair, Sa'd, Ibn 'Awf and Sa'eed bin Zaid.\"",
+        "heading": "Chapter: The Virtue of the Ten (ra)",
+        "narrator": "It was narrated that Sa'eed bin Zaid:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 134",
+      "inBookRef": "Introduction, Hadith 134",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46285,
+      "hadithNumber": "135",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، عَنْ سُفْيَانَ، ح وَحَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، حَدَّثَنَا شُعْبَةُ، جَمِيعًا عَنْ أَبِي إِسْحَاقَ، عَنْ صِلَةَ بْنِ زُفَرَ، عَنْ حُذَيْفَةَ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ لأَهْلِ نَجْرَانَ ‏ \"‏ سَأَبْعَثُ مَعَكُمْ رَجُلاً أَمِينًا حَقَّ أَمِينٍ ‏\"‏ ‏.‏ قَالَ فَتَشَوَّفَ لَهَا النَّاسُ فَبَعَثَ أَبَا عُبَيْدَةَ بْنَ الْجَرَّاحِ ‏.‏",
+        "heading": "باب فَضْلِ أَبِي عُبَيْدَةَ بْنِ الْجَرَّاحِ رضى الله عنه"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah said to the people of Najran: \"I will send you a trustworthy man with you, who is indeed trustworthy.\" The people craned their necks to see, and he sent Abu 'Ubaidah bin Jarrah.",
+        "heading": "Chapter: The Virtue of Abu `Ubaida ibn al-Jarrah (ra)",
+        "narrator": "It was narrated from Hudhaifah that:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 135",
+      "inBookRef": "Introduction, Hadith 135",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46286,
+      "hadithNumber": "136",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا يَحْيَى بْنُ آدَمَ، حَدَّثَنَا إِسْرَائِيلُ، عَنْ أَبِي إِسْحَاقَ، عَنْ صِلَةَ بْنِ زُفَرَ، عَنْ عَبْدِ اللَّهِ، أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ لأَبِي عُبَيْدَةَ بْنِ الْجَرَّاحِ ‏ \"‏ هَذَا أَمِينُ هَذِهِ الأُمَّةِ ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ أَبِي عُبَيْدَةَ بْنِ الْجَرَّاحِ رضى الله عنه"
+      },
+      "english": {
+        "hadith": "The Messenger of Allah said to Abu 'Ubaidah bin Jarrah: \"This is the trustworthy man of this Ummah.\"",
+        "heading": "Chapter: The Virtue of Abu `Ubaida ibn al-Jarrah (ra)",
+        "narrator": "It was narrated from 'Abdullah that:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 136",
+      "inBookRef": "Introduction, Hadith 136",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46287,
+      "hadithNumber": "137",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا سُفْيَانُ، عَنْ أَبِي إِسْحَاقَ، عَنِ الْحَارِثِ، عَنْ عَلِيٍّ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ لَوْ كُنْتُ مُسْتَخْلِفًا أَحَدًا عَنْ غَيْرِ مَشُورَةٍ لاَسْتَخْلَفْتُ ابْنَ أُمِّ عَبْدٍ ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ عَبْدِ اللَّهِ بْنِ مَسْعُودٍ رضى الله عنه"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah said: 'If I were to appoint anyone as my successor without consulting anyone, I would have appointed Ibn Umm 'Abd.'\"",
+        "heading": "Chapter: The Virtue of `Abdullah ibn Mas`ud (ra)",
+        "narrator": "It was narrated that 'Ali said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 137",
+      "inBookRef": "Introduction, Hadith 137",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46288,
+      "hadithNumber": "138",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا الْحَسَنُ بْنُ عَلِيٍّ الْخَلاَّلُ، حَدَّثَنَا يَحْيَى بْنُ آدَمَ، حَدَّثَنَا أَبُو بَكْرِ بْنُ عَيَّاشٍ، عَنْ عَاصِمٍ، عَنْ زِرٍّ، عَنْ عَبْدِ اللَّهِ بْنِ مَسْعُودٍ، ‏.‏ أَنَّ أَبَا بَكْرٍ، وَعُمَرَ، بَشَّرَاهُ أَنَّ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ قَالَ ‏ \"‏ مَنْ أَحَبَّ أَنْ يَقْرَأَ الْقُرْآنَ غَضًّا كَمَا أُنْزِلَ فَلْيَقْرَأْهُ عَلَى قِرَاءَةِ ابْنِ أُمِّ عَبْدٍ ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ عَبْدِ اللَّهِ بْنِ مَسْعُودٍ رضى الله عنه"
+      },
+      "english": {
+        "hadith": "Abu Bakr and 'Umar gave him the glad tidings that the Messenger of Allah had said: \"Whoever would like to recite the Qur'an as fresh as when it was revealed, let him recite it like Ibn Umm 'Abd.'\"",
+        "heading": "Chapter: The Virtue of `Abdullah ibn Mas`ud (ra)",
+        "narrator": "It was narrated from 'Abdullah bin Mas'ud that:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 138",
+      "inBookRef": "Introduction, Hadith 138",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46289,
+      "hadithNumber": "139",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ إِدْرِيسَ، عَنِ الْحَسَنِ بْنِ عُبَيْدِ اللَّهِ، عَنْ إِبْرَاهِيمَ بْنِ سُوَيْدٍ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ يَزِيدَ، عَنْ عَبْدِ اللَّهِ، قَالَ قَالَ لِي رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِذْنُكَ عَلَىَّ أَنْ تَرْفَعَ الْحِجَابَ وَأَنْ تَسْمَعَ سِوَادِي حَتَّى أَنْهَاكَ ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ عَبْدِ اللَّهِ بْنِ مَسْعُودٍ رضى الله عنه"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah said to me: 'The sign that you have been permitted to come in is that you raise the curtain and that you hear me speaking quietly, until I forbid you.' (i.e. unless I forbid you).\"",
+        "heading": "Chapter: The Virtue of `Abdullah ibn Mas`ud (ra)",
+        "narrator": "It was narrated that 'Abdullah said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 139",
+      "inBookRef": "Introduction, Hadith 139",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46290,
+      "hadithNumber": "140",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا مُحَمَّدُ بْنُ طَرِيفٍ، حَدَّثَنَا مُحَمَّدُ بْنُ فُضَيْلٍ، حَدَّثَنَا الأَعْمَشُ، عَنْ أَبِي سَبْرَةَ النَّخَعِيِّ، عَنْ مُحَمَّدِ بْنِ كَعْبٍ الْقُرَظِيِّ، عَنِ الْعَبَّاسِ بْنِ عَبْدِ الْمُطَّلِبِ، قَالَ كُنَّا نَلْقَى النَّفَرَ مِنْ قُرَيْشٍ وَهُمْ يَتَحَدَّثُونَ فَيَقْطَعُونَ حَدِيثَهُمْ فَذَكَرْنَا ذَلِكَ لِرَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ فَقَالَ ‏ \"‏ مَا بَالُ أَقْوَامٍ يَتَحَدَّثُونَ فَإِذَا رَأَوُا الرَّجُلَ مِنْ أَهْلِ بَيْتِي قَطَعُوا حَدِيثَهُمْ وَاللَّهِ لاَ يَدْخُلُ قَلْبَ رَجُلٍ الإِيمَانُ حَتَّى يُحِبَّهُمْ لِلَّهِ وَلِقَرَابَتِهِمْ مِنِّي ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ الْعَبَّاسِ بْنِ عَبْدِ الْمُطَّلِبِ رضى الله عنه"
+      },
+      "english": {
+        "hadith": "\"We used to come across groups of Quraish who would be talking, but they would stop talking (when we approached). We mentioned that to the Messenger of Allah and he said: 'What is the matter with people who talk, then when they see a man from my family they stop talking? By Allah, faith will not enter a person's heart until he loves them for the sake of Allah and because of their closeness to me.'\"",
+        "heading": "Chapter: The Virtue of `Abbas ibn `Abdul Muttalib (ra)",
+        "narrator": "It was narrated that 'Abbas bin 'Abdul-Muttalib said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 140",
+      "inBookRef": "Introduction, Hadith 140",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46291,
+      "hadithNumber": "141",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَبْدُ الْوَهَّابِ بْنُ الضَّحَّاكِ، حَدَّثَنَا إِسْمَاعِيلُ بْنُ عَيَّاشٍ، عَنْ صَفْوَانَ بْنِ عَمْرٍو، عَنْ عَبْدِ الرَّحْمَنِ بْنِ جُبَيْرِ بْنِ نُفَيْرٍ، عَنْ كَثِيرِ بْنِ مُرَّةَ الْحَضْرَمِيِّ، عَنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِنَّ اللَّهَ اتَّخَذَنِي خَلِيلاً كَمَا اتَّخَذَ إِبْرَاهِيمَ خَلِيلاً فَمَنْزِلِي وَمَنْزِلُ إِبْرَاهِيمَ فِي الْجَنَّةِ يَوْمَ الْقِيَامَةِ تِجَاهَيْنِ وَالْعَبَّاسُ بَيْنَنَا مُؤْمِنٌ بَيْنَ خَلِيلَيْنِ ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ الْعَبَّاسِ بْنِ عَبْدِ الْمُطَّلِبِ رضى الله عنه"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah said: 'Allah has taken me as a close friend (Khalil) as He took Ibrahim as a close friend. So my house and the house of Ibrahim will be opposite to one another on the Day of Resurrection, and 'Abbas will be in between us, a believer between two close friends.'\" (Maudu')",
+        "heading": "Chapter: The Virtue of `Abbas ibn `Abdul Muttalib (ra)",
+        "narrator": "It was narrated that 'Abdullah bin 'Amr said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 141",
+      "inBookRef": "Introduction, Hadith 141",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46292,
+      "hadithNumber": "142",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَحْمَدُ بْنُ عَبْدَةَ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ عُبَيْدِ اللَّهِ بْنِ أَبِي يَزِيدَ، عَنْ نَافِعِ بْنِ جُبَيْرٍ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ النَّبِيَّ ـ صلى الله عليه وسلم ـ قَالَ لِلْحَسَنِ ‏ \"‏ اللَّهُمَّ إِنِّي أُحِبُّهُ فَأَحِبَّهُ وَأَحِبَّ مَنْ يُحِبُّهُ ‏\"‏ ‏.‏ قَالَ وَضَمَّهُ إِلَى صَدْرِهِ ‏.‏",
+        "heading": "باب فَضْلِ الْحَسَنِ وَالْحُسَيْنِ ابْنَىْ عَلِيِّ بْنِ أَبِي طَالِبٍ رضى الله عنهم"
+      },
+      "english": {
+        "hadith": "The Prophet said to Hasan: \"O Allah, I love him, so love him and love those who love him.\" He said: \"And he hugged him to his chest.\"",
+        "heading": "Chapter: The Virtue of al-Hasan and al-Husain, the two sons of `Ali ibn Abi Talib (raa)",
+        "narrator": "It was narrated from Abu Hurairah that:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Sahih (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 142",
+      "inBookRef": "Introduction, Hadith 142",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46293,
+      "hadithNumber": "143",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، عَنْ سُفْيَانَ، عَنْ دَاوُدَ بْنِ أَبِي عَوْفٍ أَبِي الْجَحَّافِ، - وَكَانَ مَرْضِيًّا - عَنْ أَبِي حَازِمٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ مَنْ أَحَبَّ الْحَسَنَ وَالْحُسَيْنَ فَقَدْ أَحَبَّنِي وَمَنْ أَبْغَضَهُمَا فَقَدْ أَبْغَضَنِي ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ الْحَسَنِ وَالْحُسَيْنِ ابْنَىْ عَلِيِّ بْنِ أَبِي طَالِبٍ رضى الله عنهم"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah said: 'Whoever loves Hasan and Husain, loves me; and whoever hates them, hates me.'\"",
+        "heading": "Chapter: The Virtue of al-Hasan and al-Husain, the two sons of `Ali ibn Abi Talib (raa)",
+        "narrator": "It was narrated that Abu Hurairah said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 143",
+      "inBookRef": "Introduction, Hadith 143",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46294,
+      "hadithNumber": "144",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا يَعْقُوبُ بْنُ حُمَيْدِ بْنِ كَاسِبٍ، حَدَّثَنَا يَحْيَى بْنُ سُلَيْمٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُثْمَانَ بْنِ خُثَيْمٍ، عَنْ سَعِيدِ بْنِ أَبِي رَاشِدٍ، أَنَّ يَعْلَى بْنَ مُرَّةَ، حَدَّثَهُمْ أَنَّهُمْ، خَرَجُوا مَعَ النَّبِيِّ ـ صلى الله عليه وسلم ـ إِلَى طَعَامٍ دُعُوا لَهُ فَإِذَا حُسَيْنٌ يَلْعَبُ فِي السِّكَّةِ قَالَ فَتَقَدَّمَ النَّبِيُّ ـ صلى الله عليه وسلم ـ أَمَامَ الْقَوْمِ وَبَسَطَ يَدَيْهِ فَجَعَلَ الْغُلاَمُ يَفِرُّ هَا هُنَا وَهَا هُنَا وَيُضَاحِكُهُ النَّبِيُّ ـ صلى الله عليه وسلم ـ حَتَّى أَخَذَهُ فَجَعَلَ إِحْدَى يَدَيْهِ تَحْتَ ذَقَنِهِ وَالأُخْرَى فِي فَأْسِ رَأْسِهِ فَقَبَّلَهُ وَقَالَ ‏ \"‏ حُسَيْنٌ مِنِّي وَأَنَا مِنْ حُسَيْنٍ أَحَبَّ اللَّهُ مَنْ أَحَبَّ حُسَيْنًا حُسَيْنٌ سِبْطٌ مِنَ الأَسْبَاطِ ‏\" ‏ ‏.‏ حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ حَدَّثَنَا وَكِيعٌ عَنْ سُفْيَانَ مِثْلَهُ ‏.‏",
+        "heading": "باب فَضْلِ الْحَسَنِ وَالْحُسَيْنِ ابْنَىْ عَلِيِّ بْنِ أَبِي طَالِبٍ رضى الله عنهم"
+      },
+      "english": {
+        "hadith": "They had gone out with the Prophet to a meal to which they had been invited, and Husain was there playing in the street. The Prophet came in front of the people and stretched out his hands, and the child started to run here and there. The Prophet made him laugh until he caught him, then he put one hand under his chin and the other on his head and kissed him, and said, \"Husain is part of me and I am part of him. May Allah love those who love Husain. Husain is a tribe among tribes.\" (Hasan)(Another chain with similar meaning)",
+        "heading": "Chapter: The Virtue of al-Hasan and al-Husain, the two sons of `Ali ibn Abi Talib (raa)",
+        "narrator": "It was narrated from Sa'eed bin Abu Rashid that Ya'la bin Murrah told them that:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 144",
+      "inBookRef": "Introduction, Hadith 144",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46295,
+      "hadithNumber": "145",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا الْحَسَنُ بْنُ عَلِيٍّ الْخَلاَّلُ، وَعَلِيُّ بْنُ الْمُنْذِرِ، قَالاَ حَدَّثَنَا أَبُو غَسَّانَ، حَدَّثَنَا أَسْبَاطُ بْنُ نَصْرٍ، عَنِ السُّدِّيِّ، عَنْ صُبَيْحٍ، مَوْلَى أُمِّ سَلَمَةَ عَنْ زَيْدِ بْنِ أَرْقَمٍ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ لِعَلِيٍّ وَفَاطِمَةَ وَالْحَسَنِ وَالْحُسَيْنِ ‏\"‏ أَنَا سِلْمٌ لِمَنْ سَالَمْتُمْ وَحَرْبٌ لِمَنْ حَارَبْتُمْ ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ الْحَسَنِ وَالْحُسَيْنِ ابْنَىْ عَلِيِّ بْنِ أَبِي طَالِبٍ رضى الله عنهم"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah said to 'Ali, Fatimah, Hasan and Husain: 'I am peace for those with whom you make peace, and I am war for those with whom you make war.'\"",
+        "heading": "Chapter: The Virtue of al-Hasan and al-Husain, the two sons of `Ali ibn Abi Talib (raa)",
+        "narrator": "It was narrated that Zaid bin Arqam said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 145",
+      "inBookRef": "Introduction, Hadith 145",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46296,
+      "hadithNumber": "146",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا عُثْمَانُ بْنُ أَبِي شَيْبَةَ، وَعَلِيُّ بْنُ مُحَمَّدٍ، قَالاَ حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا سُفْيَانُ، عَنْ أَبِي إِسْحَاقَ، عَنْ هَانِئِ بْنِ هَانِئٍ، عَنْ عَلِيِّ بْنِ أَبِي طَالِبٍ، قَالَ كُنْتُ جَالِسًا عِنْدَ النَّبِيِّ ـ صلى الله عليه وسلم ـ فَاسْتَأْذَنَ عَمَّارُ بْنُ يَاسِرٍ فَقَالَ النَّبِيُّ ـ صلى الله عليه وسلم ـ ‏ \"‏ ائْذَنُوا لَهُ مَرْحَبًا بِالطَّيِّبِ الْمُطَيَّبِ ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ عَمَّارِ بْنِ يَاسِرٍ"
+      },
+      "english": {
+        "hadith": "\"I was sitting with the Prophet, and 'Ammar bin Yasir asked permission to enter. The Prophet said: 'Let him in, welcome to the good and the purified.'\"",
+        "heading": "Chapter: The Virtue of `Ammar ibn Yasir (ra)",
+        "narrator": "It was narrated that 'Ali bin Abu Talib said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 146",
+      "inBookRef": "Introduction, Hadith 146",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46297,
+      "hadithNumber": "147",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا نَصْرُ بْنُ عَلِيٍّ الْجَهْضَمِيُّ، حَدَّثَنَا عَثَّامُ بْنُ عَلِيٍّ، عَنِ الأَعْمَشِ، عَنْ أَبِي إِسْحَاقَ، عَنْ هَانِئِ بْنِ هَانِئٍ، قَالَ دَخَلَ عَمَّارٌ عَلَى عَلِيٍّ فَقَالَ مَرْحَبًا بِالطَّيِّبِ الْمُطَيَّبِ سَمِعْتُ رَسُولَ اللَّهِ ـ صلى الله عليه وسلم ـ يَقُولُ ‏ \"‏ مُلِئَ عَمَّارٌ إِيمَانًا إِلَى مُشَاشِهِ ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ عَمَّارِ بْنِ يَاسِرٍ"
+      },
+      "english": {
+        "hadith": "'Ammar entered upon 'Ali and he said: \"Welcome to the good and the purified. I heard the Messenger of Allah say: 'Ammar's heart overflows with faith (Literally, up to the top of his bones).'\"",
+        "heading": "Chapter: The Virtue of `Ammar ibn Yasir (ra)",
+        "narrator": "It was narrated that Hani bin Hani said that:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 147",
+      "inBookRef": "Introduction, Hadith 147",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46298,
+      "hadithNumber": "148",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عُبَيْدُ اللَّهِ بْنُ مُوسَى، ح وَحَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، وَعَمْرُو بْنُ عَبْدِ اللَّهِ، قَالاَ جَمِيعًا حَدَّثَنَا وَكِيعٌ، عَنْ عَبْدِ الْعَزِيزِ بْنِ سِيَاهٍ، عَنْ حَبِيبِ بْنِ أَبِي ثَابِتٍ، عَنْ عَطَاءِ بْنِ يَسَارٍ، عَنْ عَائِشَةَ، قَالَتْ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ عَمَّارٌ مَا عُرِضَ عَلَيْهِ أَمْرَانِ إِلاَّ اخْتَارَ الأَرْشَدَ مِنْهُمَا ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ عَمَّارِ بْنِ يَاسِرٍ"
+      },
+      "english": {
+        "hadith": "'The Messenger of Allah said: ''Ammar- no two things were shown to him but he chose the better of the two.''",
+        "heading": "Chapter: The Virtue of `Ammar ibn Yasir (ra)",
+        "narrator": "It was narrated that 'Aishah said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 148",
+      "inBookRef": "Introduction, Hadith 148",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46299,
+      "hadithNumber": "149",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا إِسْمَاعِيلُ بْنُ مُوسَى، وَسُوَيْدُ بْنُ سَعِيدٍ، قَالاَ حَدَّثَنَا شَرِيكٌ، عَنْ أَبِي رَبِيعَةَ الإِيَادِيِّ، عَنِ ابْنِ بُرَيْدَةَ، عَنْ أَبِيهِ، قَالَ قَالَ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ ‏ \"‏ إِنَّ اللَّهَ أَمَرَنِي بِحُبِّ أَرْبَعَةٍ وَأَخْبَرَنِي أَنَّهُ يُحِبُّهُمْ ‏\"‏ ‏.‏ قِيلَ يَا رَسُولَ اللَّهِ مَنْ هُمْ قَالَ ‏\"‏ عَلِيٌّ مِنْهُمْ ‏\"‏ ‏.‏ يَقُولُ ذَلِكَ ثَلاَثًا ‏\"‏ وَأَبُو ذَرٍّ وَسَلْمَانُ وَالْمِقْدَادُ ‏\"‏ ‏.‏",
+        "heading": "باب فَضْلِ سَلْمَانَ وَأَبِي ذَرٍّ وَالْمِقْدَادِ"
+      },
+      "english": {
+        "hadith": "\"The Messenger of Allah said: 'Allah has commanded me to love four people, and He told me that He also loves them.' He was asked: 'O Messenger of Allah, who are they?' He said: ''Ali is one of them,' and he said that three times, 'and Abu Dharr, Salman and Miqdad.'\"",
+        "heading": "Chapter: The Virtue of Salman, Abu Dharr, and Miqdad",
+        "narrator": "Ibn Buraidah narrated that his father said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Da'if (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 149",
+      "inBookRef": "Introduction, Hadith 149",
+      "gradeArabic": ""
+    },
+    {
+      "id": 46300,
+      "hadithNumber": "150",
+      "chapterId": "introduction",
+      "bookSlug": "ibnmajah",
+      "arabic": {
+        "hadith": "حَدَّثَنَا أَحْمَدُ بْنُ سَعِيدٍ الدَّارِمِيُّ، حَدَّثَنَا يَحْيَى بْنُ أَبِي بُكَيْرٍ، حَدَّثَنَا زَائِدَةُ بْنُ قُدَامَةَ، عَنْ عَاصِمِ بْنِ أَبِي النَّجُودِ، عَنْ زِرِّ بْنِ حُبَيْشٍ، عَنْ عَبْدِ اللَّهِ بْنِ مَسْعُودٍ، قَالَ كَانَ أَوَّلَ مَنْ أَظْهَرَ إِسْلاَمَهُ سَبْعَةٌ رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ وَأَبُو بَكْرٍ وَعَمَّارٌ وَأُمُّهُ سُمَيَّةُ وَصُهَيْبٌ وَبِلاَلٌ وَالْمِقْدَادُ فَأَمَّا رَسُولُ اللَّهِ ـ صلى الله عليه وسلم ـ فَمَنَعَهُ اللَّهُ بِعَمِّهِ أَبِي طَالِبٍ وَأَمَّا أَبُو بَكْرٍ فَمَنَعَهُ اللَّهُ بِقَوْمِهِ وَأَمَّا سَائِرُهُمْ فَأَخَذَهُمُ الْمُشْرِكُونَ وَأَلْبَسُوهُمْ أَدْرَاعَ الْحَدِيدِ وَصَهَرُوهُمْ فِي الشَّمْسِ فَمَا مِنْهُمْ مِنْ أَحَدٍ إِلاَّ وَقَدْ وَاتَاهُمْ عَلَى مَا أَرَادُوا إِلاَّ بِلاَلاً فَإِنَّهُ قَدْ هَانَتْ عَلَيْهِ نَفْسُهُ فِي اللَّهِ وَهَانَ عَلَى قَوْمِهِ فَأَخَذُوهُ فَأَعْطَوْهُ الْوِلْدَانَ فَجَعَلُوا يَطُوفُونَ بِهِ فِي شِعَابِ مَكَّةَ وَهُوَ يَقُولُ أَحَدٌ أَحَدٌ ‏.‏",
+        "heading": "باب فَضَائِلِ بِلاَلٍ"
+      },
+      "english": {
+        "hadith": "\"The first people to declare their Islam publicly were seven: The Messenger of Allah, Abu Bakr, 'Ammar and his mother Sumayyah, Suhaib, Bilal and Miqdad. With regard to the Messenger of Allah, Allah protected him through his paternal uncle Abu Talib. With regard to Abu Bakr, Allah protected him through his people. As for the rest, the idolators seized them and made them wear coats of chain-mail and exposed them to the intense heat of the sun. There was none of them who did not do what they wanted them to do, except for Bilal. He did not care what happened to him for the sake of Allah, and his people did not care what happened to him. Then they gave him to the children who took him around in the streets of Makkah while he was saying, 'Ahad, Ahad (One, One).'\"",
+        "heading": "Chapter: The Virtues of Bilal",
+        "narrator": "It was narrated that 'Abdullah bin Mas'ud said:"
+      },
+      "chapter": {
+        "number": "introduction",
+        "arabic": "كتاب المقدمة",
+        "english": "The Book of the Sunnah"
+      },
+      "grading": "Hasan (Darussalam)",
+      "source": "Source: sunnahsource.org (https://sunnahsource.org)",
+      "sunnahRef": "Sunan Ibn Majah 150",
+      "inBookRef": "Introduction, Hadith 150",
+      "gradeArabic": ""
+    }
+  ]
+}
